@@ -37,7 +37,7 @@ Quentin Scrimshire of [[Modo Energy]] asks Lars Stephan, who works on policy for
 
 ## Why It Matters
 
-It is a clear map of how a large battery market can grow without central procurement, and of where that model could be disturbed: a new [[Capacity Mechanism|capacity mechanism]], subsidized hydrogen-ready gas plants and de-rating rules. Stephan himself compares the old German idea of [[Scarcity Pricing|scarcity pricing]] with [[Electric Reliability Council of Texas|ERCOT]] and the decentralized capacity option with California, which makes it useful for comparing US designs. The view comes from the sell side. [[Fluence Energy|Fluence]] supplies batteries and built some of the grid-operator projects described, it paid for the 2030 forecast he quotes, and Modo was about to launch in Germany.
+It is a clear map of how a large battery market can grow without central procurement, and of where that model could be disturbed: a new [[Capacity Mechanism|capacity mechanism]], subsidized hydrogen-ready gas plants and de-rating rules. Stephan himself compares the old German idea of [[Scarcity Pricing|scarcity pricing]] with [[Electric Reliability Council of Texas|ERCOT]] and the decentralized capacity option with California, which makes it useful for comparing US designs. The view comes from the sell side. [[Fluence Energy|Fluence]] supplies batteries and is building some of the grid-operator projects described, it paid for the 2030 forecast he quotes, and Modo was about to launch in Germany.
 
 ## Episode Map
 
@@ -54,6 +54,8 @@ It is a clear map of how a large battery market can grow without central procure
 
 ## Key Claims
 
+- Germany sits in the middle of a large interconnected European grid, while Britain is in many ways an electrical island. Stephan says this may be why storage grew faster in the UK and Ireland, but that Europe has now reached a tipping point. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t000730|Transmission 7:30]]; opinion, medium confidence)
+  > maybe also why the UK or Irish storage market had been developing faster than the European one
 - In late 2024 Germany had 1.4 GW (1.7 GWh) of [[Battery Energy Storage System|utility-scale battery]] storage and 8.1 GW (12.7 GWh) of residential batteries, which Stephan calls definitely the largest [[Behind-the-Meter Storage|home battery]] fleet in Europe and probably in the world. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002055|Transmission 20:55]]; number, high confidence)
   > We have 1.4 gigawatt of utility scale storage, that is 1.7 gigawatt-hours right now in Germany
 - German storage demand rests on the fundamentals of adding renewables, not on central procurement or narrow products such as [[Frequency Regulation|frequency regulation]], which Stephan says gives the market deep trading opportunities. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t001938|Transmission 19:38]]; opinion, medium confidence)
@@ -62,13 +64,13 @@ It is a clear map of how a large battery market can grow without central procure
   > we're going to ramp up the German solar fleet from 88 gigawatt today to 215 gigawatt
 - Germany has a single power price zone with the best wind in the north and much of the load in the south, so moving that power requires expensive north-south transmission and raises the question of who pays for it and over how long. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t001713|Transmission 17:13]]; mechanism, high confidence)
   > We have one price zone. That means we need to build transmission north-south at a really high cost
-- German feed-in tariffs pay renewables for each unit produced, a produce-and-forget scheme that gives no reason to follow demand while negative wholesale prices reach record numbers. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t001824|Transmission 18:24]]; mechanism, high confidence)
+- German [[Feed-In Tariff|feed-in tariffs]] pay renewables for each unit produced, a produce-and-forget scheme that gives no reason to follow demand while negative wholesale prices reach record numbers. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t001824|Transmission 18:24]]; mechanism, high confidence)
   > it's kind of produce and forget scheme, which is of course not fit for the future
 - A study by Frontier Economics that [[Fluence Energy|Fluence]] commissioned finds Germany could have up to 15 GW and 57 GWh of market-driven, front-of-the-meter storage by 2030, lowering consumer costs and the need for gas peakers. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002201|Transmission 22:01]]; forecast, medium confidence)
   > by 2030, German energy system could have up to 15 gigawatt and 57 gigawatt-hours of energy storage
 - In their central scenario for 2037, German transmission operators plan on 32 GW and 64 GWh of utility-scale storage, plus about 55 GW and 140 GWh in homes. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002304|Transmission 23:04]]; forecast, high confidence)
   > Germany would have, in the central scenario, 32 gigawatt of energy storage with 64 gigawatt-hours
-- German grid operators use their own batteries, called grid boosters, to run transmission lines above their usual limit: if a line fails, the battery steps in. So far these batteries take no part in the market, although Amprion plans to add market income. Three projects totaling 450 MW are under construction, and Amprion has approval for another 500 MW. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002408|Transmission 24:08]]; mechanism, high confidence)
+- German grid operators use their own batteries, called grid boosters, to run transmission lines above their usual limit: if a line fails, the battery steps in. So far these batteries take no part in the market, although Amprion plans to add market income. Stephan's company, Fluence, is building three projects totaling 450 MW, and Amprion has approval for another 500 MW. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002408|Transmission 24:08]]; mechanism, high confidence)
   > They use the lines to higher capacity than they usually would. And if they have a fault, the batteries jump in as an airbag
 - A German state auction pays solar projects with batteries a higher feed-in tariff that is guaranteed for 20 years. About 820 MW of storage, typically two to three hours, has been awarded, and another 1.5 GW is planned through 2028. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002510|Transmission 25:10]]; fact, high confidence)
   > under this scheme, until today, around 820 megawatt of storage has been awarded
@@ -76,7 +78,7 @@ It is a clear map of how a large battery market can grow without central procure
   > which are both auctioned on a day-ahead basis. So there's no contracted revenue there in there whatsoever
 - In Germany's continuous intraday market a battery can trade up to 10 to 15 times the energy it finally dispatches, because the physical asset backs repeated trades around forecast errors. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002817|Transmission 28:17]]; mechanism, medium confidence)
   > they can trade up to 10 to 15 times amount of energy and collect the spreads from it than what they actually physically dispatch in the end
-- Optimizers claimed that a two-hour German battery earned more than 200,000 euros per MW in 2023, and 38,000 euros per MW in May 2024 alone. Stephan says he does not necessarily trust the figures and suspects a lot of marketing. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t003030|Transmission 30:30]]; number, low confidence)
+- Optimizers claimed more than 200,000 euros per MW for a two-hour German battery in 2023, when gas crisis volatility still helped, and one said it could have realized 38,000 euros per MW in May 2024 and 19,000 in June. Stephan says he does not necessarily trust the figures and suspects a lot of marketing. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t003030|Transmission 30:30]]; number, low confidence)
   > they will give you numbers of revenue for two hour asset per megawatt of north of 200,000 euros per megawatt
 - Stephan says marketers quote mid-teens internal rates of return for German batteries, sometimes a bit lower. He does not believe the 25% he has heard, and says foreign investors often miss risks in the details. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t003134|Transmission 31:34]]; number, low confidence)
   > I heard somebody's talking about 25% IRA, which I don't necessarily think so
@@ -114,7 +116,7 @@ It is a clear map of how a large battery market can grow without central procure
 
 ## Mental Models
 
-- **The battery as an airbag for the grid:** Grid operators normally hold back line capacity in case another line fails. A battery that reacts at once after a fault lets them use that reserve every day, so storage can stand in for new wires. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002408|Transmission 24:08]])
+- **The battery as an airbag for the grid:** Grid operators normally hold back line capacity in case another line fails. A battery that reacts at once after a fault lets them use that reserve every day. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002408|Transmission 24:08]])
 - **Fundamentals-driven or procurement-driven storage:** Ask whether batteries in a market live on a narrow product or tender, or on price swings that grow as renewables are added. The second kind can still dip as batteries saturate it, but more renewables create more need for flexibility. (Lars Stephan, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t003237|Transmission 32:37]])
 - **The asset as trading leverage:** Owning a battery gives a trader access to more revenue whether or not the battery runs, because the physical asset stands behind the trades. It works almost like leverage. (Quentin Scrimshire, [[Transmission 2024-10-03 BESS and the German energy market with Lars Stephan (Senior Manager of Policy (Transcript)#^t002817|Transmission 28:17]])
 
@@ -148,7 +150,7 @@ It is a clear map of how a large battery market can grow without central procure
 - [[Frequency Regulation]]
 - [[Day-Ahead Market]]
 - [[Negative Pricing]]
-- Feed-In Tariff
+- [[Feed-In Tariff]]
 - Grid Booster
 - [[Capacity Market]]
 - [[Capacity Accreditation]]

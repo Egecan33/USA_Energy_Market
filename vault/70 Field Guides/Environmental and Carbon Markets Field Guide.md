@@ -600,7 +600,7 @@ Refiners say full reallocation is unlawful ([[American Fuel & Petrochemical Manu
 
 ### Are biofuel mandates climate policy?
 
-One PNAS study finds the [[Renewable Fuel Standard|RFS]] raised corn prices 30%, expanded corn area by 2.8 Mha, and produced [[Fuel Ethanol|corn ethanol]] with a [[Carbon Intensity|carbon intensity]] no less than gasoline and likely at least 24% higher ([Lark et al. 2022](https://doi.org/10.1073/pnas.2101084119)). EPA now justifies the program on farm income and energy security, and the fact sheet claims over $10 billion for rural economies ([EPA](https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf)). The political version of this debate is largely over, because the government running the program no longer makes the climate case. On the science I have only this one study in hand, so treat its carbon number as one estimate.
+One PNAS study finds the [[Renewable Fuel Standard|RFS]] raised corn prices 30%, expanded corn area by 2.8 Mha, and produced [[Fuel Ethanol|corn ethanol]] with a [[Carbon Intensity|carbon intensity]] no less than gasoline and likely at least 24% higher ([Lark et al. 2022](https://doi.org/10.1073/pnas.2101084119)). EPA now justifies the program on farm income and [[Energy Security|energy security]], and the fact sheet claims over $10 billion for rural economies ([EPA](https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf)). The political version of this debate is largely over, because the government running the program no longer makes the climate case. On the science I have only this one study in hand, so treat its carbon number as one estimate.
 
 ### LCFS: efficient, and at what pump cost?
 

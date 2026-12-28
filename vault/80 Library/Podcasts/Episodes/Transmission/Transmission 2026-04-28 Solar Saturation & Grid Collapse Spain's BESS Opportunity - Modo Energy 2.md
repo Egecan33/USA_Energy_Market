@@ -82,7 +82,7 @@ Spain is a compact test of what happens when solar grows faster than demand and 
   > let's do it as quick as possible before these markets uh cannibalize over time
 - The 2025 [[Iberian Blackout|Iberian blackout]] was mainly a voltage control failure: voltage oscillated, generators disconnected to protect themselves, which caused more voltage spikes, and the lost generation then pulled frequency down. (Pablo Martinez Serrano, [[Transmission 2026-04-28 Solar Saturation & Grid Collapse Spain's BESS Opportunity - Modo Energy 2 (Transcript)#^t001709|Transmission 17:09]]; mechanism, high confidence)
   > the main reason behind the everyone blackout was uh voltage control and voltage issues
-- The Spanish grid operator saw the instability before the April 2025 blackout and was acting on it. At least one gas unit was scheduled to be running about an hour after the collapse happened. (Pablo Martinez Serrano, [[Transmission 2026-04-28 Solar Saturation & Grid Collapse Spain's BESS Opportunity - Modo Energy 2 (Transcript)#^t001812|Transmission 18:12]]; fact, medium confidence)
+- The Spanish grid operator saw the instability before the 2025 blackout and was acting on it. At least one gas unit was scheduled to be running about an hour after the collapse happened. (Pablo Martinez Serrano, [[Transmission 2026-04-28 Solar Saturation & Grid Collapse Spain's BESS Opportunity - Modo Energy 2 (Transcript)#^t001812|Transmission 18:12]]; fact, medium confidence)
   > meant to be scheduled and running one hour after the blackout happened
 - After the blackout, Spain's operator kept many more gas units online because synchronous generators supply voltage control and [[Inertia|inertia]] by default, at the price of displacing renewable output. (Pablo Martinez Serrano, [[Transmission 2026-04-28 Solar Saturation & Grid Collapse Spain's BESS Opportunity - Modo Energy 2 (Transcript)#^t002025|Transmission 20:25]]; mechanism, high confidence)
   > you are displacing renewable generation from the grid in order to allocate uh those thermal generators
@@ -94,6 +94,8 @@ Spain is a compact test of what happens when solar grows faster than demand and 
   > it's just not showing on the headlines because it's not on the [[Day-Ahead Market|day-ahead market]]
 - When gas units are called for grid stability after the day-ahead market, they do not set the power price; their cost lands in balancing costs. Porter thinks other systems may copy this split. (Ed Porter, [[Transmission 2026-04-28 Solar Saturation & Grid Collapse Spain's BESS Opportunity - Modo Energy 2 (Transcript)#^t002758|Transmission 27:58]]; mechanism, medium confidence)
   > they get called on, but that doesn't set the power price
+- Spain has seven nuclear reactors with about 7 GW, and the current government plans to close them, although Martinez calls nuclear key to grid stability and says the grid is less stable when reactors go into maintenance in spring. (Pablo Martinez Serrano, [[Transmission 2026-04-28 Solar Saturation & Grid Collapse Spain's BESS Opportunity - Modo Energy 2 (Transcript)#^t000312|Transmission 3:12]]; fact, medium confidence)
+  > the idea is to close them down, or at least this is the current government's plant
 
 ## Numbers
 

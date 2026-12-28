@@ -83,7 +83,7 @@ It records a regulator who supported [[Retail Choice|retail choice]] losing fait
   > I think Square One should be changing the market and getting the utility out of the market
 - Structural retail reform is hard in Maryland because it needs the legislature, few legislators focus on it, and utilities have lobbyists and no interest in opening their market. (Jason Stanek, [[The Energy Markets Podcast 2023-02-26 EMP S3E4 Maryland PSC Chairman Jason Stanek discusses the (Transcript)#^p0052|The Energy Markets Podcast ¶52]]; opinion, medium confidence)
   > utilities in any state capitol are well-entrenched. They have their lobbyists
-- Stanek warns that Maryland is adding storage, community solar, utility solar and electric vehicle programs all at once and that utility customers cannot carry the whole cost. (Jason Stanek, [[The Energy Markets Podcast 2023-02-26 EMP S3E4 Maryland PSC Chairman Jason Stanek discusses the (Transcript)#^p0048|The Energy Markets Podcast ¶48]]; opinion, medium confidence)
+- Stanek warns that Maryland is adding storage, [[Community Solar|community solar]], utility solar and electric vehicle programs all at once and that utility customers cannot carry the whole cost. (Jason Stanek, [[The Energy Markets Podcast 2023-02-26 EMP S3E4 Maryland PSC Chairman Jason Stanek discusses the (Transcript)#^p0048|The Energy Markets Podcast ¶48]]; opinion, medium confidence)
   > all these programs cannot be born on the backs of utility ratepayers
 
 ## Numbers

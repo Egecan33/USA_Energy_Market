@@ -49,7 +49,7 @@ It gives a planner's view of where [[Interconnection|interconnection]] time goes
 - [[Catalyst with Shayle Kann 2026-08-20 Can AI revolutionize grid operations (Transcript)#^t002040|20:40]] **What operations looks like:** Field equipment runs itself; people handle switching plans, crews and a flood of alarms.
 - [[Catalyst with Shayle Kann 2026-08-20 Can AI revolutionize grid operations (Transcript)#^t002504|25:04]] **Where AI could help operators:** Wong rejects the idea of a lower ceiling in operations and describes continuous analysis and daily closed-loop learning.
 - [[Catalyst with Shayle Kann 2026-08-20 Can AI revolutionize grid operations (Transcript)#^t002714|27:14]] **The seam between planning and operations:** Study results rarely inform operators, and planning horizons themselves do not connect.
-- [[Catalyst with Shayle Kann 2026-08-20 Can AI revolutionize grid operations (Transcript)#^t003127|31:27]] **[[Data Center|Data center]] microgrids:** Wong weighs [[Behind-the-Meter Generation|behind-the-meter generation]] against latent grid capacity and proposes treating the sites as micro utilities.
+- [[Catalyst with Shayle Kann 2026-08-20 Can AI revolutionize grid operations (Transcript)#^t003127|31:27]] **[[Data Center|Data center]] [[Microgrid|microgrids]]:** Wong weighs [[Behind-the-Meter Generation|behind-the-meter generation]] against latent grid capacity and proposes treating the sites as micro utilities.
 
 ## Key Claims
 
@@ -98,7 +98,7 @@ It gives a planner's view of where [[Interconnection|interconnection]] time goes
 - [[Behind-the-Meter Generation|Behind-the-meter generation]] can connect data centers faster where the grid lacks capacity, but it complicates electromagnetic transients and other non-steady states, and the extra studies would bog down utilities further. (Josh Wong, [[Catalyst with Shayle Kann 2026-08-20 Can AI revolutionize grid operations (Transcript)#^t003443|Catalyst with Shayle Kann 34:43]]; mechanism, medium confidence)
   > will get way more complicated with all these behind the meter resources
 - Wong argues that data centers built with their own generation are on the scale of new cities and towns and should be planned as micro utilities with a responsibility to reinforce the grid, not as single customers. (Josh Wong, [[Catalyst with Shayle Kann 2026-08-20 Can AI revolutionize grid operations (Transcript)#^t003443|Catalyst with Shayle Kann 34:43]]; opinion, medium confidence)
-  > rather than microgrids, I would rather say micro utilities
+  > rather than [[Microgrid|microgrids]], I would rather say micro utilities
 
 ## Numbers
 

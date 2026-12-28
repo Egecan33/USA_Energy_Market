@@ -29,13 +29,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Public Utility Commission of Texas|Texas PUC]] Chairman Thomas Gleeson explains how rate rules reward utilities for storm repairs over tree trimming, and says new load, affordability and demand-side programs must now follow the post-Uri focus on generation.
+> [[Public Utility Commission of Texas|Texas PUC]] Chairman Thomas Gleeson explains how rate rules reward utilities for storm repairs over [[Vegetation Management|tree trimming]], and says new load, affordability and demand-side programs must now follow the post-Uri focus on generation.
 
 [[Energy Capital Podcast]] · 2024-09-26 · Guests: [[Thomas Gleeson]] (Chairman, Public Utility Commission of Texas) · [Listen](https://www.texasenergyandpower.com/p/special-episode-with-the-chairman) · [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)|Transcript]]
 
 ## Summary
 
-Doug Lewin interviews [[Thomas Gleeson]], chairman of the [[Public Utility Commission of Texas]], before an energy efficiency audience on September 20, 2024. Gleeson calls the Texas path an expansion, not a transition, because [[Load Growth|load growth]] leaves no room to choose only one resource. He points to a planned [[Data Center|data center]] site of 1,400 MW, about twice the load that Lubbock brought into [[Electric Reliability Council of Texas|ERCOT]], as proof that planning must change, and he backs work on extra high voltage lines. On [[Winter Storm Uri]], he says the commission relaxed too soon after the 2011 outages and that poor communication made demand worse. Policy then swung hard toward reliability, and he sees it moving back toward affordability. Lewin adds that resistance heating drove demand. Gleeson agrees that efficiency matters, but asks who pays. The clearest passage is on utility incentives after Hurricane Beryl. A utility recovers operating costs without profit, so it gains by cutting tree trimming after a [[General Rate Case|rate case]], while trimming done during storm restoration is treated as capital, securitized and earns a return. Intervenors who fight every cost add to the problem. He says the old model can work, but he doubts that it works well. On the [[Texas Energy Fund]], the 16 gas projects approved so far would use the whole first $5 billion. He asks lawmakers for the other half and says the commission must decide, probably in February 2025, whether to pull projects back to pay for backup power at nursing homes and similar sites. He would make crypto miners controllable by ERCOT and perhaps give them their own tariff class. He sees value in integrated resource plans outside ERCOT, and he rules out any grid tie that would bring federal jurisdiction.
+Doug Lewin interviews [[Thomas Gleeson]], chairman of the [[Public Utility Commission of Texas]], before an [[Energy Efficiency|energy efficiency]] audience on September 20, 2024. Gleeson calls the Texas path an expansion, not a transition, because [[Load Growth|load growth]] leaves no room to choose only one resource. He points to a planned [[Data Center|data center]] site of 1,400 MW, about twice the load that Lubbock brought into [[Electric Reliability Council of Texas|ERCOT]], as proof that planning must change, and he backs work on extra high voltage lines. On [[Winter Storm Uri]], he says the commission relaxed too soon after the 2011 outages and that poor communication made demand worse. Policy then swung hard toward reliability, and he sees it moving back toward affordability. Lewin adds that [[Electric Resistance Heating|resistance heating]] drove demand. Gleeson agrees that efficiency matters, but asks who pays. The clearest passage is on utility incentives after Hurricane Beryl. A utility recovers operating costs without profit, so it gains by cutting [[Vegetation Management|tree trimming]] after a [[General Rate Case|rate case]], while trimming done during storm restoration is treated as capital, securitized and earns a return. Intervenors who fight every cost add to the problem. He says the old model can work, but he doubts that it works well. On the [[Texas Energy Fund]], the 16 gas projects approved so far would use the whole first $5 billion. He asks lawmakers for the other half and says the commission must decide, probably in February 2025, whether to pull projects back to pay for backup power at nursing homes and similar sites. He would make crypto miners controllable by ERCOT and perhaps give them their own tariff class. He sees value in integrated resource plans outside ERCOT, and he rules out any grid tie that would bring federal jurisdiction.
 
 ## Why It Matters
 
@@ -49,8 +49,8 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
 - [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0023|¶23]] **Resistance heat and efficiency:** Lewin blames poor weatherization, including homes; Gleeson agrees and raises the cost of retrofits.
 - [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0033|¶33]] **Low-income programs:** The old bill discount fund was drained to balance budgets, so a new one should sit outside the [[US Department of the Treasury|treasury]].
 - [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0036|¶36]] **Disconnections:** Texas does not report utility shutoffs; Gleeson supports measuring them and says moratoriums leave debt behind.
-- [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0043|¶43]] **Beryl and utility incentives:** Rate rules reward capital and repair over routine tree trimming.
-- [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0052|¶52]] **[[Texas Energy Fund]] and backup power:** Approved gas plant loans would absorb the first $5 billion, and the commission has not decided whether to hold some back for microgrids at critical sites.
+- [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0043|¶43]] **Beryl and utility incentives:** Rate rules reward capital and repair over routine [[Vegetation Management|tree trimming]].
+- [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0052|¶52]] **[[Texas Energy Fund]] and backup power:** Approved gas plant loans would absorb the first $5 billion, and the commission has not decided whether to hold some back for [[Microgrid|microgrids]] at critical sites.
 - [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0074|¶74]] **Crypto and [[Computational Load|data center load]]:** He would make crypto load controllable by [[Electric Reliability Council of Texas|ERCOT]] and consider a separate tariff class.
 - [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0079|¶79]] **Resource planning and ties to other grids:** He is open to integrated resource plans outside ERCOT and firmly against federal jurisdiction over ERCOT.
 
@@ -74,7 +74,7 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
   > we'll use two to four times as much power at 14 degrees
 - Estimates of what demand would have been in Winter Storm Uri range from ERCOT's 77 GW to 82 GW from a Texas A&M team and 87 to 92 GW from a University of Texas study, driven by resistance heat. (Doug Lewin, [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0032|Energy Capital Podcast ¶32]]; number, medium confidence)
   > ERCOT had estimated during Uri 77 gigawatts of demand
-- After three years spent on generation incentives and market design, the Texas commission now has to turn to the demand side, and in 2024 it set up a Division of Energy Efficiency to work on efficiency and [[Demand Response|demand response]]. (Thomas Gleeson, [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0030|Energy Capital Podcast ¶30]]; opinion, medium confidence)
+- After three years spent on generation incentives and market design, the Texas commission now has to turn to the demand side, and in 2024 it set up a Division of [[Energy Efficiency]] to work on efficiency and [[Demand Response|demand response]]. (Thomas Gleeson, [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0030|Energy Capital Podcast ¶30]]; opinion, medium confidence)
   > it's just natural that now we have to pivot to the other side of that equation
 - Texas's old low-income bill discount failed partly because its fund sat inside the state [[US Department of the Treasury|treasury]], where lawmakers could leave the money unspent to balance the budget; a new fund should sit outside it. (Thomas Gleeson, [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0033|Energy Capital Podcast ¶33]]; mechanism, high confidence)
   > the corpus of that fund was used to balance the budget
@@ -84,7 +84,7 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
   > Simply not disconnecting people is not the answer because it doesn't address the affordability aspect
 - Texas law lets the commission cut a utility's return for poor performance, but that power had been used only once by September 2024. (Doug Lewin, [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0042|Energy Capital Podcast ¶42]]; fact, high confidence)
   > that power has only been used once
-- Texas wires utilities have an incentive to cut tree trimming after a [[General Rate Case|rate case]], because operating costs are recovered without profit while capital spending earns a return. (Thomas Gleeson, [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0043|Energy Capital Podcast ¶43]]; mechanism, high confidence)
+- Texas wires utilities have an incentive to cut [[Vegetation Management|tree trimming]] after a [[General Rate Case|rate case]], because operating costs are recovered without profit while capital spending earns a return. (Thomas Gleeson, [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0043|Energy Capital Podcast ¶43]]; mechanism, high confidence)
   > they earn a recovery of those costs but not a return on those costs
 - Tree clearing done during storm restoration in Texas counts as capital and can be securitized over 30 years with a return, so the rules pay more for repair after a storm than for prevention. (Thomas Gleeson, [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0044|Energy Capital Podcast ¶44]]; mechanism, high confidence)
   > if you have to do restoration on the back end that includes vegetation management, you earn a return on that
@@ -107,7 +107,7 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
 | --- | --- | --- | --- | --- | --- | --- |
 | Requested load of one planned AI [[Data Center\|data center]] site | 1,400 | MW | 2024-09 | [[Electric Reliability Council of Texas\|ERCOT]] | [[Thomas Gleeson]] | [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0010\|Energy Capital Podcast ¶10]] |
 | Lubbock load moved into ERCOT | around 700 to 800 | MW | 2024 | ERCOT | Thomas Gleeson | [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0010\|Energy Capital Podcast ¶10]] |
-| Cost of retrofitting a house with heat pumps, range of estimates | 1,500 to 35,000 | $/home | 2024 | Texas | Thomas Gleeson | [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0025\|Energy Capital Podcast ¶25]] |
+| Cost of retrofitting a house with [[Heat Pump\|heat pumps]], range of estimates | 1,500 to 35,000 | $/home | 2024 | Texas | Thomas Gleeson | [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0025\|Energy Capital Podcast ¶25]] |
 | Cut in heating use from replacing resistance heat with heat pumps | up to 65 | percent | 2024 | Texas | Thomas Gleeson | [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0025\|Energy Capital Podcast ¶25]] |
 | ERCOT estimate of [[Peak Demand\|peak demand]] in [[Winter Storm Uri]] without outages | 77 | GW | 2021-02 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0032\|Energy Capital Podcast ¶32]] |
 | University of Texas estimate of peak demand in Winter Storm Uri without outages | 87 to 92 | GW | 2021-02 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-09-26 Special Episode with the Chairman of the Texas PUC, Thomas Gleeson (Transcript)#^p0032\|Energy Capital Podcast ¶32]] |
@@ -138,7 +138,7 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
 ## Concepts
 
 - [[Load Growth]]
-- Energy Addition
+- [[Energy Addition]]
 - [[Data Center]]
 - [[Large Load]]
 - [[Speed to Power]]
@@ -146,15 +146,15 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
 - [[Large Load Interconnection]]
 - [[Reconductoring]]
 - [[Winter Storm Uri]]
-- Generator Weatherization
+- [[Generator Weatherization]]
 - [[Gas-Electric Coordination]]
 - [[Energy Affordability]]
 - [[Resource Adequacy]]
 - [[Peak Demand]]
-- Electric Resistance Heating
+- [[Electric Resistance Heating]]
 - [[Winter Peaking]]
-- Heat Pump
-- Energy Efficiency
+- [[Heat Pump]]
+- [[Energy Efficiency]]
 - [[Low-Income Discount Rate]]
 - [[Societal Benefits Charge]]
 - [[Retail Electric Provider]]
@@ -164,7 +164,7 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
 - [[Utility Arrearage]]
 - [[Performance-Based Regulation]]
 - [[Authorized Return on Equity]]
-- Vegetation Management
+- [[Vegetation Management]]
 - [[Cost-of-Service Regulation]]
 - [[Averch-Johnson Effect]]
 - [[Storm Cost Recovery]]
@@ -176,7 +176,7 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
 - Totex [[Frequency Regulation|Regulation]]
 - [[System Resiliency Plan]]
 - Texas Backup Power Package
-- Microgrid
+- [[Microgrid]]
 - [[Cryptocurrency Mining Load]]
 - [[Controllable Load Resource]]
 - [[Integrated Resource Plan]]
@@ -193,7 +193,7 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
 - [[CenterPoint Energy]] (company)
 - Hurricane Beryl (event)
 - [[Winter Storm Uri]] (event)
-- South-central Partnership for Energy Efficiency as a Resource (organization)
+- South-central Partnership for [[Energy Efficiency]] as a Resource (organization)
 - [[Southwest Power Pool]] (market)
 - [[Pablo Vegas]] (person)
 
@@ -206,7 +206,7 @@ A sitting chairman describes, with a worked example, how cost recovery rules dis
 ## Open Questions
 
 - Did the 2025 Texas legislature release the remaining $5 billion for the [[Texas Energy Fund]], and how much reached backup power?
-- Has Texas changed the treatment of tree trimming in rate cases or storm securitization since Hurricane Beryl?
+- Has Texas changed the treatment of [[Vegetation Management|tree trimming]] in rate cases or storm securitization since Hurricane Beryl?
 - Does Texas now publish [[Utility Disconnection|utility disconnection]] data?
 - Were crypto miners required to register as controllable load, and do they follow [[Electric Reliability Council of Texas|ERCOT]] instructions at very high prices?
 - How much would replacing resistance heat cut the ERCOT winter peak, and who would pay for it?

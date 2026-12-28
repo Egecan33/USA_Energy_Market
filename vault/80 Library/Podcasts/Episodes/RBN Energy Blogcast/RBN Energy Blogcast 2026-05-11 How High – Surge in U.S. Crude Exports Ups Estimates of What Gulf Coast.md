@@ -29,7 +29,7 @@ Housley Carr asks how much crude the [[US Gulf Coast]] can export on a sustained
 
 ## Why It Matters
 
-It gives a repeatable method and a baseline for judging whether docks, and not supply, would limit US crude exports in a crisis. On [[RBN Energy|RBN]]'s count they would not: April use was about 5 million of 8.35 million barrels a day. The measure covers loading only. Carr lists inbound pipelines, storage and channel traffic as variables but does not test whether 8.35 million barrels a day of crude could reach the docks, and the figure adds terminal peaks that need not occur together.
+It gives a repeatable method and a baseline for judging whether docks, and not supply, would limit US crude exports in a crisis. On [[RBN Energy|RBN]]'s count they would not: April use was about 5 million of 8.35 million barrels a day. The measure covers loading only. Carr lists inbound pipelines, storage and channel traffic as variables but does not test whether 8.35 million barrels a day of crude could reach the docks, and the blog does not say whether all terminals could reach their best month at the same time.
 
 ## Episode Map
 
@@ -88,7 +88,7 @@ It gives a repeatable method and a baseline for judging whether docks, and not s
 
 ## Predictions
 
-- [ ] Texas GulfLink will come online in the fourth quarter of 2028. **Deadline:** 2028-12-31. (Housley Carr, [[RBN Energy Blogcast 2026-05-11 How High – Surge in U.S. Crude Exports Ups Estimates of What Gulf Coast (Transcript)#^t000802|RBN Energy Blogcast 8:02]])
+- [ ] Texas GulfLink is slated to come online in the fourth quarter of 2028, after a [[Final Investment Decision|final investment decision]] announced on May 5, 2026. **Deadline:** 2028-12-31. (Housley Carr, [[RBN Energy Blogcast 2026-05-11 How High – Surge in U.S. Crude Exports Ups Estimates of What Gulf Coast (Transcript)#^t000802|RBN Energy Blogcast 8:02]])
   > is slated to come online in Q4 2028
 - [ ] Once Texas GulfLink operates, it will likely take supertanker business from less efficient [[US Gulf Coast|Gulf Coast]] terminals. (Housley Carr, [[RBN Energy Blogcast 2026-05-11 How High – Surge in U.S. Crude Exports Ups Estimates of What Gulf Coast (Transcript)#^t001006|RBN Energy Blogcast 10:06]])
   > draw business away from less efficient terminals along the USGC

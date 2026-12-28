@@ -22,7 +22,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Rob Connors argues pay plans predict capital cycles: returns-based pay keeps refining short, gas producers still chase growth, and growth-paid Big Tech is repeating Big Oil's 2000s overspend.
@@ -242,6 +242,6 @@ For anyone following power and gas, this offers a checkable leading indicator fo
 - What would convince executives that higher-for-longer is real enough to move pay back toward growth, and which companies would move first?
 - When will Big Tech incentive plans add a return or free cash flow test, and does it take stock underperformance as it did in oil?
 - How will new exploration happen under current [[Capital Discipline|capital discipline]], and does it require a new crop of companies applying technology to old resources?
-- Will governments fund or restart refining capacity on energy security grounds, and when does that panic mark the peak?
+- Will governments fund or restart refining capacity on [[Energy Security|energy security]] grounds, and when does that panic mark the peak?
 - When will the gas well productivity cycle turn down, and how much of the forecast [[Load Growth|demand growth]] can supply meet before it does?
 - How far will rising labor and capital costs erode the US [[Liquefied Natural Gas|LNG]] cost advantage?

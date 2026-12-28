@@ -25,7 +25,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Scott Sheffield argues that low debt and a willingness to change strategy built Pioneer, that public US independents will fade into private firms, and that banning diesel exports would backfire.
@@ -69,7 +69,7 @@ This is an insider's account of why US oil supply is now governed by [[Capital D
   > one of the most interest rate sensitive sectors and so it's down about 15%
 - Sheffield says leverage is what gets oil companies into trouble and causes layoffs, so his first advice to an industry CEO is to keep leverage minimal and always hold firepower for deals. (Scott Sheffield, [[C.O.B. Tuesday 2026-09-30 You Have to Be Willing to Change Strategy – Scott Sheffield, Author of From (Transcript)#^t001532|C.O.B. Tuesday 15:32]]; opinion, high confidence)
   > leverage is what gets people in trouble
-- Sheffield says shale drilling inventory has peaked, which is why US producers are now looking at international deals again. (Scott Sheffield, [[C.O.B. Tuesday 2026-09-30 You Have to Be Willing to Change Strategy – Scott Sheffield, Author of From (Transcript)#^t002547|C.O.B. Tuesday 25:47]]; fact, medium confidence)
+- Sheffield says shale [[Drilling Inventory|drilling inventory]] has peaked, which is why US producers are now looking at international deals again. (Scott Sheffield, [[C.O.B. Tuesday 2026-09-30 You Have to Be Willing to Change Strategy – Scott Sheffield, Author of From (Transcript)#^t002547|C.O.B. Tuesday 25:47]]; fact, medium confidence)
   > now everybody is going international again
 - Sheffield sold Pioneer's Argentine assets to Apache in 2007 because of politics. He says those assets later sat in the middle of Vaca Muerta, and he names them as the only asset he wishes he had kept, at the cost of a 10-year wait. (Scott Sheffield, [[C.O.B. Tuesday 2026-09-30 You Have to Be Willing to Change Strategy – Scott Sheffield, Author of From (Transcript)#^t002737|C.O.B. Tuesday 27:37]]; fact, high confidence)
   > I sold in 2007 to Apache

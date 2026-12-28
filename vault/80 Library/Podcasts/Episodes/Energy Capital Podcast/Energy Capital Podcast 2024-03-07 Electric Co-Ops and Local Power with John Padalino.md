@@ -129,6 +129,6 @@ It puts real system numbers behind the claim that parts of Texas are now [[Winte
 
 ## Open Questions
 
-- How much of Bandera's gap between summer and winter peaks would insulation and heat pumps remove, and at what cost?
+- How much of Bandera's gap between summer and winter peaks would insulation and [[Heat Pump|heat pumps]] remove, and at what cost?
 - Who should set the rules for when aggregated home batteries may recharge in an emergency?
 - How far could utility control of thermostats replace rotating outages in [[Electric Reliability Council of Texas|ERCOT]]?

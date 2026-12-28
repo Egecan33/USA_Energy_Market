@@ -118,7 +118,7 @@ It is a clear statement of an uncommon reactor business model, with prices that 
 
 ## Concepts
 
-- Molten Salt Reactor
+- [[Molten Salt Reactor]]
 - Thorium [[Nuclear Fuel Cycle|Fuel Cycle]]
 - [[Spent Nuclear Fuel]]
 - [[Fuel Burnup]]

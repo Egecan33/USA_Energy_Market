@@ -24,10 +24,10 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-> [[Bloom Energy]] argues that [[Speed to Power|time to power]], not fuel cost, has turned solid oxide fuel cells into a primary on-site power option for data centers, with supercapacitors covering millisecond AI load swings.
+> [[Bloom Energy]] argues that [[Speed to Power|time to power]], not fuel cost, has turned [[Solid Oxide Fuel Cell|solid oxide fuel cells]] into a primary on-site power option for data centers, with supercapacitors covering millisecond AI load swings.
 
 [[Interchange Recharged]] · 2026-10-20 · Guests: [[Akhil Batheja]] (Director of Technology Strategy, Bloom Energy) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/cdea4f3e-2e30-4792-b2d5-b94d0a46b3d7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)|Transcript]]
 
@@ -63,7 +63,7 @@ The episode is a clear statement of the vendor case for on-site non-combustion p
   > A fuel cell, conversely, is continuously converting the chemical energy that comes in in the form of a fuel into power.
 - Primary power differs from baseload: baseload holds a constant output, while a primary source is always available and is the first supply used, in contrast to a backup asset bought in the hope of never using it. (Akhil Batheja, [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000729|Interchange Recharged 7:29]]; mechanism, high confidence)
   > A backup device is, you know, a capital investment you make and hope to never use.
-- Bloom says its solid oxide fuel cells run in the field on hydrogen, natural gas, biogas and blends of these, so a site could add hydrogen gradually as its economics improve. This is a vendor claim about future-proofing. (Akhil Batheja, [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000729|Interchange Recharged 7:29]]; fact, medium confidence)
+- Bloom says its [[Solid Oxide Fuel Cell|solid oxide fuel cells]] run in the field on hydrogen, natural gas, biogas and blends of these, so a site could add hydrogen gradually as its economics improve. This is a vendor claim about future-proofing. (Akhil Batheja, [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000729|Interchange Recharged 7:29]]; fact, medium confidence)
   > in the field we're running on hydrogen, on natural gas, on biogas
 - Electrical efficiency is chemical energy in versus electrical energy out. Bloom claims a lifetime average in the mid-50s percent, against high-30s to low-40s for simple-cycle turbines, slightly lower for gas engines, and the high 50s to 60 percent for [[Combined-Cycle Gas Turbine|combined cycle]]. (Akhil Batheja, [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000939|Interchange Recharged 9:39]]; mechanism, medium confidence)
   > a single cycle gas turbine is in the high 30s, low 40s, and a gas engine is just slightly below that
@@ -117,7 +117,7 @@ The episode is a clear statement of the vendor case for on-site non-combustion p
 | US [[Data Center\|data center]] announcements, average | 435 | MW per month | 2026-01 | US | Bridget van Dorsten | [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000103\|Interchange Recharged 1:03]] |
 | Committed and under-construction large-load capacity | 175 | GW | 2026-01 | US | Bridget van Dorsten | [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000103\|Interchange Recharged 1:03]] |
 | Committed [[Large Load\|large load]] as share of 2024 [[Peak Demand\|peak load]] | 24 | percent | 2024 | US | Bridget van Dorsten | [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000103\|Interchange Recharged 1:03]] |
-| Natural gas turbine lead time | 5 to 6 | years | 2026-01 | US | Bridget van Dorsten | [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000103\|Interchange Recharged 1:03]] |
+| Natural [[Gas Turbine Lead Time\|gas turbine lead time]] | 5 to 6 | years | 2026-01 | US | Bridget van Dorsten | [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000103\|Interchange Recharged 1:03]] |
 | [[Bloom Energy]] stock gain | over 360 | percent | 2025 |  | Bridget van Dorsten | [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000419\|Interchange Recharged 4:19]] |
 | Bloom Energy deal with Brookfield | 5 | billion (currency not stated) | 2025 |  | Bridget van Dorsten | [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000419\|Interchange Recharged 4:19]] |
 | Bloom Energy deal with [[American Electric Power\|AEP]] | 2.6 | billion as spoken, unit inferred | 2025 |  | Bridget van Dorsten | [[Interchange Recharged 2026-10-20 Re-release Fuel cells are powering AI data center demand they’ve moved (Transcript)#^t000419\|Interchange Recharged 4:19]] |

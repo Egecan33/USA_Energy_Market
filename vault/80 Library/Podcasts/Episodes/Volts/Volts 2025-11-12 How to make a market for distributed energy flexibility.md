@@ -81,7 +81,7 @@ It gives a clear design rule for flexibility procurement, define the need and no
   > then you might want to over-procure and take a more stochastic approach
 - Home flexibility can solve problems at every level of the grid because it adds up from the low-voltage network to the national system, while one large battery or [[Peaking Power Plant|peaker]] helps locally only if it happens to be in the right place. (James Johnston, [[Volts 2025-11-12 How to make a market for distributed energy flexibility (Transcript)#^p0066|Volts ¶66]]; mechanism, medium confidence)
   > it can solve problems at every level of the grid because you can add the capacity up
-- Under Piclo's [[Area Control Error|ACE]] model, a [[Data Center|data center]] waiting to be energized publishes the grid need it must solve, and any seller can bid to meet it, from thermal plants to flexible devices on one feeder or home energy efficiency. (James Johnston, [[Volts 2025-11-12 How to make a market for distributed energy flexibility (Transcript)#^p0076|Volts ¶76]]; mechanism, medium confidence)
+- Under Piclo's [[Area Control Error|ACE]] model, a [[Data Center|data center]] waiting to be energized publishes the grid need it must solve, and any seller can bid to meet it, from thermal plants to flexible devices on one feeder or home [[Energy Efficiency|energy efficiency]]. (James Johnston, [[Volts 2025-11-12 How to make a market for distributed energy flexibility (Transcript)#^p0076|Volts ¶76]]; mechanism, medium confidence)
   > publishing what they need in order to get energized faster
 - Johnston calculates that 3% of the cost of a conservative 100 GW of data centers would bring $40 billion of new revenue to [[Virtual Power Plant|virtual power plants]] and treble that market. The 3% is illustrative and no buyer has committed to it. (James Johnston, [[Volts 2025-11-12 How to make a market for distributed energy flexibility (Transcript)#^p0102|Volts ¶102]]; number, low confidence)
   > 3% at current cost would bring in $40 billion in new revenues for VPPs
@@ -165,7 +165,7 @@ It gives a clear design rule for flexibility procurement, define the need and no
 ## Referenced Sources
 
 - Rewiring America paper on hyperscalers paying for household flexibility to reach the grid sooner, Rewiring America (paper, [[Volts 2025-11-12 How to make a market for distributed energy flexibility (Transcript)#^p0075|Volts ¶75]])
-- Earlier Volts episode on distributed capacity procurement, David Roberts (podcast, [[Volts 2025-11-12 How to make a market for distributed energy flexibility (Transcript)#^p0067|Volts ¶67]])
+- Earlier Volts episode on [[Distributed Capacity Procurement|distributed capacity procurement]], David Roberts (podcast, [[Volts 2025-11-12 How to make a market for distributed energy flexibility (Transcript)#^p0067|Volts ¶67]])
 
 ## Open Questions
 

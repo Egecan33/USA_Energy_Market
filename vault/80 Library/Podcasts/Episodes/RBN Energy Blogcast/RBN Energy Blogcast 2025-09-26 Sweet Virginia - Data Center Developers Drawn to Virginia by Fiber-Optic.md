@@ -112,7 +112,7 @@ It shows that in the largest US [[Data Center|data center]] market, county board
 - [[Large Load Rate Impact]]
 - [[Energy Affordability]]
 - [[Average Retail Price]]
-- Data Center Community Opposition
+- [[Data Center Community Opposition]]
 
 ## Entities
 

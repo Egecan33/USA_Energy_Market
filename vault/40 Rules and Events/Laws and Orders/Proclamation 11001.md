@@ -13,4 +13,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> Jan. 2026 [[Section 232 of the Trade Expansion Act|Section 232]] action on processed critical minerals, which named uranium and chose negotiation.
+> Jan. 2026 [[Section 232 of the Trade Expansion Act|Section 232]] action on processed [[Critical Mineral|critical minerals]], which named uranium and chose negotiation.

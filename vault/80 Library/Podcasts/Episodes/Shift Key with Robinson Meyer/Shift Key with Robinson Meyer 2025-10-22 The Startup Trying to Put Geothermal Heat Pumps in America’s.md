@@ -27,13 +27,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Dig Energy's CEO argues ground source heat pumps stayed near 1% of heating and cooling because drilling costs too much, and that a small purpose-built rig could make them compete with gas on price.
+> Dig Energy's CEO argues ground source [[Heat Pump|heat pumps]] stayed near 1% of heating and cooling because drilling costs too much, and that a small purpose-built rig could make them compete with gas on price.
 
 [[Shift Key with Robinson Meyer]] · 2025-10-22 · Guests: [[Dulcie Madden]] (Co-founder and CEO, Dig Energy) · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)|Transcript]]
 
 ## Summary
 
-Robinson Meyer and Jesse Jenkins interview Dulcie Madden, co-founder and CEO of Dig Energy, a New Hampshire startup. Jenkins discloses that he advises the company and holds equity. Madden explains that ground a little below the frost line stays at a steady temperature, so a heat pump using it bridges a much smaller gap than one using winter air, and runs at roughly twice the efficiency. The technology is old but has stayed at about 1% of heating and cooling because people choose equipment almost only on price. She puts a ground source system for a 2,200 square foot house at $30,000 to $40,000, against about $7,000 to $12,000 for alternatives. Rigs that come from oil and gas are oversized for the job. Dig aims to cut drilling cost by 80 to 90% with a rig about two feet square, for an installed cost near $10,000 to $15,000. These are goals, not results. She wants to start in New England, where delivered fuels and power are costly, and argues the grid there could not supply a switch to air source heat pumps. Jenkins adds that [[ISO New England]] expects its winter and summer peaks to be about equal by 2033. They discuss limits too: buildings that mostly need cooling warm the ground over time, Manhattan-style towers do not suit the rig, and networked systems have been hard to justify at present drilling costs. A 30% commercial tax credit survives, but the residential one is gone. The hosts close with news on a stalled shipping [[Carbon Price|carbon price]] and a record rise in atmospheric carbon dioxide.
+Robinson Meyer and Jesse Jenkins interview Dulcie Madden, co-founder and CEO of Dig Energy, a New Hampshire startup. Jenkins discloses that he advises the company and holds equity. Madden explains that ground a little below the frost line stays at a steady temperature, so a [[Heat Pump|heat pump]] using it bridges a much smaller gap than one using winter air, and runs at roughly twice the efficiency. The technology is old but has stayed at about 1% of heating and cooling because people choose equipment almost only on price. She puts a ground source system for a 2,200 square foot house at $30,000 to $40,000, against about $7,000 to $12,000 for alternatives. Rigs that come from oil and gas are oversized for the job. Dig aims to cut drilling cost by 80 to 90% with a rig about two feet square, for an installed cost near $10,000 to $15,000. These are goals, not results. She wants to start in New England, where delivered fuels and power are costly, and argues the grid there could not supply a switch to air source heat pumps. Jenkins adds that [[ISO New England]] expects its winter and summer peaks to be about equal by 2033. They discuss limits too: buildings that mostly need cooling warm the ground over time, Manhattan-style towers do not suit the rig, and networked systems have been hard to justify at present drilling costs. A 30% commercial tax credit survives, but the residential one is gone. The hosts close with news on a stalled shipping [[Carbon Price|carbon price]] and a record rise in atmospheric carbon dioxide.
 
 ## Why It Matters
 
@@ -42,7 +42,7 @@ It links a home heating choice to the grid's future winter peak: the speakers ar
 ## Episode Map
 
 - [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000205|2:05]] **What Dig does, and a disclosure:** The hosts introduce building-scale geothermal; Jenkins says he advises Dig Energy and holds equity.
-- [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000408|4:08]] **How ground source heat pumps work:** Steady ground temperature narrows the gap a heat pump must bridge, which roughly doubles efficiency.
+- [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000408|4:08]] **How ground source [[Heat Pump|heat pumps]] work:** Steady ground temperature narrows the gap a heat pump must bridge, which roughly doubles efficiency.
 - [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000709|7:09]] **Why the technology stayed at 1%:** High drilling or trenching cost, not awareness, has kept buyers away; Madden gives system costs and Dig's targets.
 - [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t001116|11:16]] **Borehole depth, layout and permits:** About 150 feet of borehole serve one ton of heating and cooling, and a small rig allows different layouts.
 - [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t001332|13:32]] **First markets and the winter peak:** New England combines costly fuels, costly power and a grid that may struggle with air source [[Electrification|electrification]].
@@ -54,7 +54,7 @@ It links a home heating choice to the grid's future winter peak: the speakers ar
 
 ## Key Claims
 
-- Ground source heat pumps run at about twice the efficiency of air source units, because steady ground temperature leaves a much smaller gap to indoor temperature than cold winter air does. (Dulcie Madden, [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000608|Shift Key with Robinson Meyer 6:08]]; mechanism, medium confidence)
+- Ground source [[Heat Pump|heat pumps]] run at about twice the efficiency of air source units, because steady ground temperature leaves a much smaller gap to indoor temperature than cold winter air does. (Dulcie Madden, [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000608|Shift Key with Robinson Meyer 6:08]]; mechanism, medium confidence)
   > you can look at usually like a 2x efficiency
 - Ground source heat pumps have stayed at about 1% of heating and cooling equipment for several decades, although building owners know them and consider them reliable and efficient. (Dulcie Madden, [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000608|Shift Key with Robinson Meyer 6:08]]; number, medium confidence)
   > they've stayed at about 1% of all heating and cooling technology across the entire built environment
@@ -102,7 +102,7 @@ It links a home heating choice to the grid's future winter peak: the speakers ar
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | Share of heating and cooling equipment that is ground source | about 1 | percent | 2025 | North America | Dulcie Madden | [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000608\|Shift Key with Robinson Meyer 6:08]] |
-| Installed cost of a ground source heat pump, 2,200 square foot house | 30,000 to 40,000 | $ | 2025 | United States | Dulcie Madden | [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000914\|Shift Key with Robinson Meyer 9:14]] |
+| Installed cost of a ground source [[Heat Pump\|heat pump]], 2,200 square foot house | 30,000 to 40,000 | $ | 2025 | United States | Dulcie Madden | [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000914\|Shift Key with Robinson Meyer 9:14]] |
 | Dig Energy target for installed cost, same house | 10,000 to 15,000 | $ |  | United States | Dulcie Madden | [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000914\|Shift Key with Robinson Meyer 9:14]] |
 | Cost of a conventional home heating and cooling system | 7,000 to 12,000 | $ | 2025 | United States | Dulcie Madden | [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000914\|Shift Key with Robinson Meyer 9:14]] |
 | Dig Energy target for reduction in drilling cost | 80 to 90 | percent |  | United States | Dulcie Madden | [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000814\|Shift Key with Robinson Meyer 8:14]] |
@@ -115,7 +115,7 @@ It links a home heating choice to the grid's future winter peak: the speakers ar
 
 ## Mental Models
 
-- **The size of the temperature gap sets the bill:** A heat pump moves heat uphill, and the energy it needs depends on how far. Going from 60 to 70 degrees is far easier than from 15 to 70, so the choice of heat source matters most on the coldest nights, when the system is also most stressed. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000508|Shift Key with Robinson Meyer 5:08]])
+- **The size of the temperature gap sets the bill:** A [[Heat Pump|heat pump]] moves heat uphill, and the energy it needs depends on how far. Going from 60 to 70 degrees is far easier than from 15 to 70, so the choice of heat source matters most on the coldest nights, when the system is also most stressed. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t000508|Shift Key with Robinson Meyer 5:08]])
 - **The ground as a battery that must be balanced:** A borehole field stores what a building puts in. Balanced heating and cooling keeps it steady, one-sided use drifts it, and deliberate charging in spring and fall can move load to cheaper seasons. (Dulcie Madden, [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t002159|Shift Key with Robinson Meyer 21:59]])
 - **Purpose-built beats overpowered:** Equipment inherited from a bigger industry can do a small job at the wrong cost. Starting from the actual task, water in a shallow hole and not barrels of oil from deep wells, may remove most of the expense. (Dulcie Madden, [[Shift Key with Robinson Meyer 2025-10-22 The Startup Trying to Put Geothermal Heat Pumps in America’s (Transcript)#^t002710|Shift Key with Robinson Meyer 27:10]])
 
@@ -132,7 +132,7 @@ It links a home heating choice to the grid's future winter peak: the speakers ar
 ## Concepts
 
 - Ground Source Heat Pump
-- Heat Pump
+- [[Heat Pump]]
 - Thermal Energy Network
 - [[Winter Peaking]]
 - [[Electrification]]
@@ -164,6 +164,6 @@ It links a home heating choice to the grid's future winter peak: the speakers ar
 ## Open Questions
 
 - What drilling cost per foot has Dig Energy actually reached in granite and in soft soil?
-- How much would ground source heat pumps lower New England's projected winter peak compared with air source units, and at what total cost?
+- How much would ground source [[Heat Pump|heat pumps]] lower New England's projected winter peak compared with air source units, and at what total cost?
 - Do networked geothermal pilots such as [[Eversource Energy|Eversource]]'s in Framingham pay off for a [[Local Distribution Company|gas utility]] once drilling is cheaper?
 - How much extra borehole length do data centers and cold storage need to keep the ground from warming?

@@ -39,11 +39,11 @@ Ed Crooks hosts a full show on nuclear power with Katy Huff, who leads the [[US 
 
 ## Why It Matters
 
-The episode fixes a set of official expectations from early 2023 that can now be checked: three advanced plants around 2030, a federal request for proposals on high-assay fuel within weeks or months, and a doubling of nuclear by 2050. Its most durable part is the fuel problem, which cuts against the energy security case the guests make. Every speaker has a reason to be favorable. Huff headed the federal nuclear office, Perez sells [[Nuclear Fuel Reprocessing|fuel recycling]] and Lott's research supports firm power, so overruns are mentioned but not weighed against other options.
+The episode fixes a set of official expectations from early 2023 that can now be checked: three advanced plants around 2030, a federal request for proposals on high-assay fuel within weeks or months, and a doubling of nuclear by 2050. Its most durable part is the fuel problem, which cuts against the [[Energy Security|energy security]] case the guests make. Every speaker has a reason to be favorable. Huff headed the federal nuclear office, Perez sells [[Nuclear Fuel Reprocessing|fuel recycling]] and Lott's research supports firm power, so overruns are mentioned but not weighed against other options.
 
 ## Episode Map
 
-- [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t000614|6:14]] **Why interest has returned:** Energy security after the invasion of Ukraine joins climate goals as a reason to look at nuclear again.
+- [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t000614|6:14]] **Why interest has returned:** [[Energy Security|Energy security]] after the invasion of Ukraine joins climate goals as a reason to look at nuclear again.
 - [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t001452|14:52]] **Lessons from the last false dawn:** Huff says Vogtle taught the industry to finish designs first and secure skilled labor.
 - [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t001659|16:59]] **What net zero asks of nuclear:** At least today's capacity in 2050 and possibly double, which means repeating the fastest US build ever.
 - [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t001908|19:08]] **Is the regulator ready:** Lott questions whether the [[Nuclear Regulatory Commission|NRC]] is set up for a build-out; Huff says it needs more capacity and Perez defends strict rules.
@@ -90,7 +90,7 @@ The episode fixes a set of official expectations from early 2023 that can now be
   > you cannot be surprised when we no longer have nuclear welders or draftsmen
 - Huff says distrust of large institutions is at the root of many doubts about nuclear. The federal government is legally required to take spent fuel and has not, so her office restarted a consent-based search for an [[Consolidated Interim Storage|interim storage]] site. (Katy Huff, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t003816|Energy Gang 38:16]]; fact, high confidence)
   > we've been able to restart a process for consent-based siting of an interim storage facility
-- [[Westinghouse Electric Company|Westinghouse]]'s AP1000 can go 72 hours after losing off-site power with no human action, and needs very little after that, which Huff cites as the kind of design Ukraine would likely choose after the threats to the Zaporizhzhia plant. (Katy Huff, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t004548|Energy Gang 45:48]]; fact, high confidence)
+- [[Westinghouse Electric Company|Westinghouse]]'s [[AP1000]] can go 72 hours after losing off-site power with no human action, and needs very little after that, which Huff cites as the kind of design Ukraine would likely choose after the threats to the Zaporizhzhia plant. (Katy Huff, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t004548|Energy Gang 45:48]]; fact, high confidence)
   > the Westinghouse AP1000 has 72 hours after a sort of the beginning of such an event where you don't have to do anything
 - Perez cites [[Lazard]] for a cost of $29/MWh at US nuclear plants that have been refurbished and had their lives extended, among the cheapest power in the country. The figure does not apply to new plants. (Carl Perez, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t005111|Energy Gang 51:11]]; number, medium confidence)
   > actually one of the cheapest sources of electricity uh in the United States at $29 a megawatt-hour
@@ -108,7 +108,7 @@ The episode fixes a set of official expectations from early 2023 that can now be
 | Spent nuclear fuel worldwide | about 400,000 | tons | 2023-01 | World | Carl Perez | [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t003715\|Energy Gang 37:15]] |
 | Global spending on nuclear plant safety upgrades after Fukushima | about 47 billion | $ | 2023-01 | World | Carl Perez | [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t001035\|Energy Gang 10:35]] |
 | Cost of power from refurbished, life-extended US nuclear plants, citing [[Lazard]] | 29 | $/MWh | 2023-01 | United States | Carl Perez | [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t005111\|Energy Gang 51:11]] |
-| AP1000 reactors [[Westinghouse Electric Company\|Westinghouse]] is to build in Poland | 3, possibly 6 | reactors | 2023-01 | Poland | Katy Huff | [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t001237\|Energy Gang 12:37]] |
+| [[AP1000]] reactors [[Westinghouse Electric Company\|Westinghouse]] is to build in Poland | 3, possibly 6 | reactors | 2023-01 | Poland | Katy Huff | [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t001237\|Energy Gang 12:37]] |
 
 ## Mental Models
 
@@ -120,7 +120,7 @@ The episode fixes a set of official expectations from early 2023 that can now be
 
 - [ ] The three cost-shared projects from NuScale, [[TerraPower]] and [[X-energy]] will, if successful, be on the grid commercially around 2030. **Deadline:** 2030-12-31. (Katy Huff, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t002842|Energy Gang 28:42]])
   > those three cost shared projects are going to be commercial on the grid when they reach their deadlines, all around that 2030 timeframe
-- [ ] China will start its liquid-fueled molten salt reactor in Wuwei within a couple of weeks of January 2023. **Deadline:** 2023-02. (Carl Perez, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t003048|Energy Gang 30:48]])
+- [ ] China will start its [[Molten Salt Reactor|liquid-fueled molten salt reactor]] in Wuwei within a couple of weeks of January 2023. **Deadline:** 2023-02. (Carl Perez, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t003048|Energy Gang 30:48]])
   > in a couple of weeks, China's gonna be starting up their liquid-fueled molten salt reactor
 - [ ] The [[US Department of Energy|Energy Department]] will issue a request for proposals on [[High-Assay Low-Enriched Uranium|high-assay low-enriched uranium]] within weeks or months. (Katy Huff, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t003613|Energy Gang 36:13]])
   > that'll result in a request for proposals in the coming weeks or months
@@ -130,7 +130,7 @@ The episode fixes a set of official expectations from early 2023 that can now be
 ## Disagreements
 
 - **Whether nuclear [[Frequency Regulation|regulation]] is a barrier:** Strict regulation is a strength, and other energy industries should be brought up to it instead of nuclear being brought down. Against: Melissa Lott's question whether a safety mandate makes the [[Nuclear Regulatory Commission|NRC]] unfit for a large build-out (Carl Perez, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t002115|Energy Gang 21:15]])
-- **Whether nuclear gives energy security:** Heavy dependence on Russian [[Uranium Enrichment|enrichment]] looks like a huge problem for a technology promoted as secure. Against: The guests' argument that nuclear strengthens energy security; Huff agrees that the fuel dependence is a huge problem (Ed Crooks, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t003405|Energy Gang 34:05]])
+- **Whether nuclear gives [[Energy Security|energy security]]:** Heavy dependence on Russian [[Uranium Enrichment|enrichment]] looks like a huge problem for a technology promoted as secure. Against: The guests' argument that nuclear strengthens energy security; Huff agrees that the fuel dependence is a huge problem (Ed Crooks, [[Energy Gang 2023-01-27 The Renaissance of Nuclear Power (Transcript)#^t003405|Energy Gang 34:05]])
 
 ## Concepts
 
@@ -138,7 +138,7 @@ The episode fixes a set of official expectations from early 2023 that can now be
 - [[Small Modular Reactor]]
 - [[High-Temperature Gas-Cooled Reactor]]
 - [[Tristructural Isotropic Fuel]]
-- Molten Salt Reactor
+- [[Molten Salt Reactor]]
 - [[High-Assay Low-Enriched Uranium]]
 - [[Low-Enriched Uranium]]
 - [[Uranium Enrichment]]
@@ -147,8 +147,8 @@ The episode fixes a set of official expectations from early 2023 that can now be
 - [[Consolidated Interim Storage]]
 - Consent-Based Siting
 - [[Subsequent License Renewal]]
-- Nuclear Licensing Reform
-- Passive Safety
+- [[Nuclear Licensing Reform]]
+- [[Passive Safety]]
 - [[First-of-a-Kind Plant]]
 - [[Capacity Factor]]
 - [[Levelized Cost of Energy]]

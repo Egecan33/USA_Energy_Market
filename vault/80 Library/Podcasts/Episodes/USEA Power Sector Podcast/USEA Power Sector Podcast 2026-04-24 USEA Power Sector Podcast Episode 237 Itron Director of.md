@@ -27,21 +27,21 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Itron's Nick Tumilowicz sorts DERMS into grid, edge and local layers and argues that smart meters able to see and control devices let [[Virtual Power Plant|virtual power plants]] fix a hot transformer, not only a system-wide shortage.
+> Itron's Nick Tumilowicz sorts [[Distributed Energy Resource Management System|DERMS]] into grid, edge and local layers and argues that smart meters able to see and control devices let [[Virtual Power Plant|virtual power plants]] fix a hot transformer, not only a system-wide shortage.
 
 [[USEA Power Sector Podcast]] · 2026-04-24 · Guests: [[Nick Tumilowicz]] (Director of Distributed Energy Management, Itron) · [Listen](https://podcasters.spotify.com/pod/show/us-energy-association/episodes/USEA-Power-Sector-Podcast-Episode-237-Itron-Director-of-Distributed-Energy-Management-Nick-Tumilowicz-e3iceh5) · [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)|Transcript]]
 
 ## Summary
 
-Nick Tumilowicz of Itron explains to Herman K. Trabish what a [[Distributed Energy Resource|distributed energy resource]] management system is and why he thinks 2026 is its turning point. He starts from a federated architecture that he credits to the [[US Department of Energy|Department of Energy]] and [[Electric Power Research Institute|EPRI]], with three layers. Grid DERMS watches and controls large front-of-meter wind, solar and batteries. Edge DERMS is the cloud view of many behind-the-meter devices, which is what most people mean by the word. Local DERMS sits at the meter itself, as in a microgrid that must keep running when the grid is down. Itron works in all three, and its claimed difference is the meter: a new [[Advanced Metering Infrastructure|smart meter]] runs applications and acts as gateway and controller. The point is visibility. SCADA stops at the substation or medium-voltage network, so utilities cannot see a service transformer that runs hot every evening. His main example is [[Pacific Gas and Electric]], where the meter throttles a home EV charger so that a house with a 100 amp panel avoids a costly service upgrade. He then contrasts old [[Demand Response|demand response]], a button in the control room that sheds load everywhere, with bottom-up dispatch that calls only the batteries behind one stressed transformer or feeder. About 17 million of these meters are installed, he says, and about 5 million run the full set of applications. On the complaint that aggregators lack utility data, he agrees that data is critical: a [[Virtual Power Plant|virtual power plant]] needs to know what is wrong, which devices are available and how much they delivered. This is a vendor describing its own product, and he offers examples more than measured results.
+Nick Tumilowicz of Itron explains to Herman K. Trabish what a [[Distributed Energy Resource Management System|distributed energy resource management system]] is and why he thinks 2026 is its turning point. He starts from a federated architecture that he credits to the [[US Department of Energy|Department of Energy]] and [[Electric Power Research Institute|EPRI]], with three layers. Grid DERMS watches and controls large front-of-meter wind, solar and batteries. Edge DERMS is the cloud view of many behind-the-meter devices, which is what most people mean by the word. Local DERMS sits at the meter itself, as in a [[Microgrid|microgrid]] that must keep running when the grid is down. Itron works in all three, and its claimed difference is the meter: a new [[Advanced Metering Infrastructure|smart meter]] runs applications and acts as gateway and controller. The point is visibility. SCADA stops at the substation or medium-voltage network, so utilities cannot see a service transformer that runs hot every evening. His main example is [[Pacific Gas and Electric]], where the meter throttles a home EV charger so that a house with a 100 amp panel avoids a costly service upgrade. He then contrasts old [[Demand Response|demand response]], a button in the control room that sheds load everywhere, with bottom-up dispatch that calls only the batteries behind one stressed transformer or feeder. About 17 million of these meters are installed, he says, and about 5 million run the full set of applications. On the complaint that aggregators lack utility data, he agrees that data is critical: a [[Virtual Power Plant|virtual power plant]] needs to know what is wrong, which devices are available and how much they delivered. This is a vendor describing its own product, and he offers examples more than measured results.
 
 ## Why It Matters
 
-The three-layer split is a useful way to read DERMS claims, because vendors use one word for quite different products. The commercial idea is that a [[Virtual Power Plant|virtual power plant]] can earn its keep on the distribution system by deferring transformers, conductors and panel upgrades, not only by selling capacity. The evidence here comes from a supplier, so the numbers on meters and upgrade costs need a second source.
+The three-layer split is a useful way to read [[Distributed Energy Resource Management System|DERMS]] claims, because vendors use one word for quite different products. The commercial idea is that a [[Virtual Power Plant|virtual power plant]] can earn its keep on the distribution system by deferring transformers, conductors and panel upgrades, not only by selling capacity. The evidence here comes from a supplier, so the numbers on meters and upgrade costs need a second source.
 
 ## Episode Map
 
-- [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000115|1:15]] **Three kinds of DERMS:** Grid, edge and local DERMS manage large plants, aggregated customer devices and a single site.
+- [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000115|1:15]] **Three kinds of [[Distributed Energy Resource Management System|DERMS]]:** Grid, edge and local DERMS manage large plants, aggregated customer devices and a single site.
 - [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000455|4:55]] **Beyond what SCADA can see:** DERMS extends visibility from the substation down to the service transformer and customer devices.
 - [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000620|6:20]] **Utility-grade performance:** Grid operators need years of validated dispatch before they trust the software as they trust SCADA.
 - [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000822|8:22]] **Autonomous [[Demand Response|load management]] at [[Pacific Gas and Electric|PG&E]]:** Meters throttle EV chargers to fit homes with 100 amp panels and avoid service upgrades.
@@ -51,7 +51,7 @@ The three-layer split is a useful way to read DERMS claims, because vendors use 
 
 ## Key Claims
 
-- DERMS covers three layers: grid DERMS for front-of-meter wind, solar and batteries, edge DERMS for a cloud view of behind-the-meter devices, and local DERMS for control at a single meter or microgrid. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000231|USEA Power Sector Podcast 2:31]]; mechanism, high confidence)
+- [[Distributed Energy Resource Management System|DERMS]] covers three layers: grid DERMS for front-of-meter wind, solar and batteries, edge DERMS for a cloud view of behind-the-meter devices, and local DERMS for control at a single meter or [[Microgrid|microgrid]]. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000231|USEA Power Sector Podcast 2:31]]; mechanism, high confidence)
   > Edge DERMS, I think, is where most of the people when they say DERMS are thinking about the comprehensive kind of aggregation view
 - Local DERMS has historically meant running a microgrid behind the meter, optimizing its devices while the grid is up and keeping them running in the small share of time when the grid is disconnected. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000231|USEA Power Sector Podcast 2:31]]; mechanism, high confidence)
   > that small percentage when the grid is disconnected, they still need to be running and optimized
@@ -63,7 +63,7 @@ The three-layer split is a useful way to read DERMS claims, because vendors use 
   > we're making a lot of progress to be close if not already at utility grade as a software control head-end system
 - In [[Pacific Gas and Electric]]'s autonomous [[Demand Response|load management]], the [[Advanced Metering Infrastructure|smart meter]] itself throttles a home's level two EV charger so that the house stays within its electrical service limit. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000822|USEA Power Sector Podcast 8:22]]; mechanism, high confidence)
   > it just autonomously throttles that load in order to prevent any customer impact
-- About 3 million of Pacific Gas and Electric's 6 million customers are limited by a 100 amp main panel, which constrains adding an EV charger, heat pump water heater or induction stove. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000822|USEA Power Sector Podcast 8:22]]; number, medium confidence)
+- About 3 million of Pacific Gas and Electric's 6 million customers are limited by a 100 amp main panel, which constrains adding an EV charger, [[Heat Pump|heat pump]] water heater or induction stove. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000822|USEA Power Sector Podcast 8:22]]; number, medium confidence)
   > 3 million out of the 6 million customers in PG&E territory suffer from this problem
 - Upgrading a home to 200 amp service costs at least $10,000 and sometimes $50,000, a cost that meter-based load management can avoid. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000928|USEA Power Sector Podcast 9:28]]; number, medium confidence)
   > it costs $10,000 minimum, sometimes $50,000 per home to be able to like upgrade to a 200 amp service
@@ -99,7 +99,7 @@ The three-layer split is a useful way to read DERMS claims, because vendors use 
 
 ## Mental Models
 
-- **Grid, edge and local DERMS:** Ask which layer a product controls: large plants in front of the meter, a fleet of customer devices seen from the cloud, or one site at the meter. The three have different buyers, data needs and proof of value. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000231|USEA Power Sector Podcast 2:31]])
+- **Grid, edge and local [[Distributed Energy Resource Management System|DERMS]]:** Ask which layer a product controls: large plants in front of the meter, a fleet of customer devices seen from the cloud, or one site at the meter. The three have different buyers, data needs and proof of value. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t000231|USEA Power Sector Podcast 2:31]])
 - **Top-down versus bottom-up dispatch:** Top-down dispatch solves a system problem by calling every device. Bottom-up dispatch solves a local equipment problem by calling only the devices behind it, which spares customers and creates distribution value. (Nick Tumilowicz, [[USEA Power Sector Podcast 2026-04-24 USEA Power Sector Podcast Episode 237 Itron Director of (Transcript)#^t001441|USEA Power Sector Podcast 14:41]])
 
 ## Predictions
@@ -125,10 +125,10 @@ The three-layer split is a useful way to read DERMS claims, because vendors use 
 - [[System Average Interruption Duration Index]]
 - [[Thermal Limit]]
 - [[Energy Affordability]]
-- Distributed Energy Resource Management System
-- Managed EV Charging
-- Non-Wires Alternative
-- Microgrid
+- [[Distributed Energy Resource Management System]]
+- [[Managed Charging]]
+- [[Non-Wires Alternative]]
+- [[Microgrid]]
 
 ## Entities
 
@@ -145,7 +145,7 @@ The three-layer split is a useful way to read DERMS claims, because vendors use 
 
 ## Open Questions
 
-- What measured change in [[System Average Interruption Duration Index|SAIDI]] or [[System Average Interruption Frequency Index|SAIFI]] can any utility show from meter-based DERMS?
+- What measured change in [[System Average Interruption Duration Index|SAIDI]] or [[System Average Interruption Frequency Index|SAIFI]] can any utility show from meter-based [[Distributed Energy Resource Management System|DERMS]]?
 - How many [[Pacific Gas and Electric]] customers have avoided a panel or service upgrade through autonomous [[Demand Response|load management]]?
 - What rules would give independent aggregators the feeder and transformer data that a utility's own meter vendor already has?
 - How large is the gap between requested and delivered megawatts when dispatch is targeted by location?

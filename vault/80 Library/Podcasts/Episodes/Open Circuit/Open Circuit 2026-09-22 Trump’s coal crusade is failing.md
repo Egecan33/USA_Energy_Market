@@ -35,7 +35,7 @@ The three hosts look at two opposite federal moves on coal. [[Environmental Prot
 
 ## Why It Matters
 
-The hosts separate what a federal order can do, which is run an old plant uneconomically, from what it cannot do, which is make an owner reinvest in it. That is a useful test for any [[Stay-Open Order|stay-open order]]. They also raise a cost that is easy to miss: orders seen as unserious may weaken [[US Department of Energy|DOE]] when it asks utilities to share the risk of new reactors. Read the views with the speakers' positions in mind. Golin is an executive at NRG, and Shah works on clean energy and [[Load Flexibility|demand flexibility]] and ran the [[Federal Loan Guarantee|DOE loan]] office under Biden (outside knowledge; on air he only says he served). No coal owner or DOE voice is heard.
+The hosts separate what a federal order can do, which is run an old plant uneconomically, from what it cannot do, which is make an owner reinvest in it. That is a useful test for any [[Stay-Open Order|stay-open order]]. They also raise a cost that is easy to miss: orders seen as unserious may weaken [[US Department of Energy|DOE]] when it asks utilities to share the risk of new reactors. Read the views with the speakers' positions in mind. Golin is chief growth and policy officer at NRG. Shah co-founded Multiplier, which advises clean energy companies, and ran the [[Federal Loan Guarantee|DOE loan]] office from 2021 to January 2025 (on air he only says he served). Checked 2026-12-28 against NRG's press release of March 4, 2026 and Shah's [[World Resources Institute]] profile. No coal owner or DOE voice is heard.
 
 ## Episode Map
 

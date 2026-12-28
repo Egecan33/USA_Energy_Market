@@ -79,7 +79,7 @@ It explains, as of 2020, why [[Offshore Wind Power|offshore wind]] transmission 
   > requires already-performed system studies to be reexamined and costs to be shifted around
 - PJM sorted proposed transmission into separate categories (economic, reliability, public policy and [[Generator Interconnection|generator interconnection]]), which Burke says misses the combined value one line can provide. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0029|Energy Policy Now ¶29]]; opinion, medium confidence)
   > proposed transmission projects are inefficiently siloed into these different categories
-- Texas solved the timing mismatch between wind farms and power lines by having [[Electric Reliability Council of Texas|ERCOT]] identify strong wind zones and plan transmission to them in advance, the competitive renewable energy zone model. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0031|Energy Policy Now ¶31]]; mechanism, high confidence)
+- Texas solved the timing mismatch between wind farms and power lines by having [[Electric Reliability Council of Texas|ERCOT]] identify strong wind zones and plan transmission to them in advance, the [[Competitive Renewable Energy Zones|competitive renewable energy zone]] model. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0031|Energy Policy Now ¶31]]; mechanism, high confidence)
   > identify high-quality wind resource zones and proactively plan the transmission lines needed for wind generation to occur in those areas
 - Copying the Texas model is harder in multi-state markets, above all PJM, where many inland states have no interest in offshore wind; in [[ISO New England|ISO-NE]] every state except Vermont was pursuing it. (Brandon Burke, [[Energy Policy Now 2020-11-10 Offshore Wind Presents Big Challenge for the Electric Grid (Transcript)#^p0031|Energy Policy Now ¶31]]; opinion, medium confidence)
   > it has numerous inland states that really have no discernable interest in offshore wind
@@ -124,7 +124,7 @@ It explains, as of 2020, why [[Offshore Wind Power|offshore wind]] transmission 
 ## Concepts
 
 - [[Offshore Wind Power]]
-- Floating Offshore Wind
+- [[Floating Offshore Wind]]
 - Offshore Transmission Network
 - [[Interconnection Facility]]
 - [[Interconnection Queue]]
@@ -142,7 +142,7 @@ It explains, as of 2020, why [[Offshore Wind Power|offshore wind]] transmission 
 - [[Transmission Cost Allocation]]
 - [[Transmission Free-Rider Problem]]
 - [[State Agreement Approach]]
-- Competitive Renewable Energy Zone
+- [[Competitive Renewable Energy Zones]]
 - [[Renewable Portfolio Standard]]
 - [[Power Purchase Agreement]]
 - [[Capacity Factor]]

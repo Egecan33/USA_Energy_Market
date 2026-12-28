@@ -40,7 +40,7 @@ David Roberts interviews Eric Gimon and Michelle Solomon, co-authors of a report
 
 They begin with the forecasts. [[Load Growth|Demand growth]] estimates doubled between 2022 and 2023, but from an almost flat base. The [[Energy Information Administration]]'s 2007 outlook also showed steady growth that never came, largely because of efficiency programs and standards. Gimon does not say this wave is false: [[Electrification|electrification]] will need growth, efficiency spending is falling, and nobody knows. His answer is to do the least-regret things first. The guests also note that the regions with the highest forecast growth in percentage terms, the Northwest and Southwest, are not the ones asking loudest for gas.
 
-Gas plants take three to five years to permit and build, they say, while the real need is a short winter peak. Their alternatives are to reuse grid connections at old coal sites, place generation and storage near load, replace wires with advanced conductors, rate lines dynamically, share reserves across Southeastern utilities, move resistance heating to heat pumps and reward flexible industrial load.
+Gas plants take three to five years to permit and build, they say, while the real need is a short winter peak. Their alternatives are to reuse grid connections at old coal sites, place generation and storage near load, replace wires with advanced conductors, rate lines dynamically, share reserves across Southeastern utilities, move [[Electric Resistance Heating|resistance heating]] to [[Heat Pump|heat pumps]] and reward flexible industrial load.
 
 They blame incentives for the preference for gas. Utilities earn on capital they build, some also own gas pipelines, and commissions lack the staff to check long resource plans. Gimon concedes that data centers have little reason to flex while chips are scarce, and that fixed delivery charges give industry no reward for flexibility. For the long term they want new transmission and clean firm technologies, and Gimon stresses that they are not proposing to shut existing gas, only not to add to it.
 
@@ -74,7 +74,7 @@ It is an early, broad statement, from April 2024, of the case against answering 
   > they're assuming that the interconnected projects are only of the 50 megawatts to 75 megawatts size
 - New gas plants do not solve a sudden load problem, since they take about three to five years to permit and build, and utilities were proposing combined-cycle plants although the need from new loads is mostly at the peak. (Eric Gimon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0021|Volts ¶21]]; opinion, medium confidence)
   > Three to five years to permit and build
-- The [[Energy Information Administration|EIA]]'s 2007 forecast of rising US electricity demand proved wrong, and Gimon's review of state efficiency data and appliance standards found that energy efficiency explains a pretty big part of the missing demand. (Eric Gimon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0029|Volts ¶29]]; fact, medium confidence)
+- The [[Energy Information Administration|EIA]]'s 2007 forecast of rising US electricity demand proved wrong, and Gimon's review of state efficiency data and appliance standards found that [[Energy Efficiency|energy efficiency]] explains a pretty big part of the missing demand. (Eric Gimon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0029|Volts ¶29]]; fact, medium confidence)
   > that explained a pretty big chunk of the "missing demand."
 - The flat demand of the past two decades may not repeat, because vehicles and heating are being electrified on purpose while efficiency spending is dropping and codes and standards have slowed. (Eric Gimon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0032|Volts ¶32]]; mechanism, medium confidence)
   > One thing was energy efficiency measures. Well, we're starting to step off the gas on that
@@ -104,7 +104,7 @@ It is an early, broad statement, from April 2024, of the case against answering 
   > a lot of the T&D delivery cost is on a fixed basis, except for places like Texas where they have this [[Four Coincident Peak|4CP]] system
 - A new load does not need its own matching plant, because the whole system has [[Effective Spare Capacity|spare capacity]] most of the time: even a round-the-clock load may cause problems only a few hours a year. (Eric Gimon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0101|Volts ¶101]]; mechanism, medium confidence)
   > even if you add a 24/7 load, it only causes challenges a few hours a year, not thousands of hours a year
-- The Southeast's peak problem is short and in winter, when gas plants are not always reliable, and it comes partly from electric resistance heating, so switching homes to heat pumps would cut the peak itself. (Michelle Solomon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0107|Volts ¶107]]; mechanism, medium confidence)
+- The Southeast's peak problem is short and in winter, when gas plants are not always reliable, and it comes partly from [[Electric Resistance Heating|electric resistance heating]], so switching homes to [[Heat Pump|heat pumps]] would cut the peak itself. (Michelle Solomon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0107|Volts ¶107]]; mechanism, medium confidence)
   > shifting that electric resistance heating over to heat pumps. This would be a really great way to reduce your short duration winter peak
 - Data centers could technically shift some computing, especially [[AI Training Workload|AI training]], but scarce and expensive chips push owners to run them constantly while electricity is a small part of the value, so incentives to flex are weak. (Eric Gimon, [[Volts 2024-04-24 Rising electricity demand requires new gas plants Not so fast (Transcript)#^p0111|Volts ¶111]]; mechanism, medium confidence)
   > you have to kind of run them as much as you can while you have them
@@ -146,7 +146,7 @@ It is an early, broad statement, from April 2024, of the case against answering 
 - [[Combined-Cycle Gas Turbine]]
 - [[Peaking Power Plant]]
 - [[Speed to Power]]
-- Energy Efficiency
+- [[Energy Efficiency]]
 - [[Duplicate Load Request]]
 - [[Surplus Interconnection Service]]
 - [[Interconnection Queue]]
@@ -166,7 +166,7 @@ It is an early, broad statement, from April 2024, of the case against answering 
 - [[Curtailment-Enabled Headroom]]
 - [[Peak Demand]]
 - [[Winter Peaking]]
-- Heat Pump
+- [[Heat Pump]]
 - [[Flexible Data Center]]
 - [[Clean Firm Power]]
 - [[Co-Location]]

@@ -59,7 +59,7 @@ It states clearly the regulatory explanation for low US participation in home fl
   > you see less than 5% of consumers who participate. For flexibility programs where it's device based, so the device may automatically be enrolled, say uh rush hour rewards is a famous one associated with NES thermostats, even there, you're only seeing 25% participation rates
 - Octopus says 60% of its customers who drive an electric vehicle enroll in its flexibility programs, within a range of 50% to 70% that Chaset also gives. The figure is the company's own and covers its own customers, not a utility's whole customer base. (Nick Chaset, [[Interchange Recharged 2026-04-07 Flexibility as a service Can Octopus's acquisition of Uplight finally (Transcript)#^t001906|Interchange Recharged 19:06]]; number, medium confidence)
   > 60% of those customers enroll in our flexibility management programs
-- Chaset blames low US participation on regulatory design: commissions mandated separate programs for thermostats, vehicles, batteries and heat pumps, so customers face several apps, logins and enrollments. (Nick Chaset, [[Interchange Recharged 2026-04-07 Flexibility as a service Can Octopus's acquisition of Uplight finally (Transcript)#^t001800|Interchange Recharged 18:00]]; mechanism, medium confidence)
+- Chaset blames low US participation on regulatory design: commissions mandated separate programs for thermostats, vehicles, batteries and [[Heat Pump|heat pumps]], so customers face several apps, logins and enrollments. (Nick Chaset, [[Interchange Recharged 2026-04-07 Flexibility as a service Can Octopus's acquisition of Uplight finally (Transcript)#^t001800|Interchange Recharged 18:00]]; mechanism, medium confidence)
   > I actually don't think this is a utility program design issue so much as a regulatory design issue
 - Some US flexibility programs prohibit a customer who has enrolled one device, such as a thermostat, from enrolling other devices in other programs. (Nick Chaset, [[Interchange Recharged 2026-04-07 Flexibility as a service Can Octopus's acquisition of Uplight finally (Transcript)#^t001906|Interchange Recharged 19:06]]; fact, medium confidence)
   > I'm now prohibited from participating any of my other assets in other flexibility programs
@@ -111,10 +111,10 @@ It states clearly the regulatory explanation for low US participation in home fl
 - [[Demand Response]]
 - [[Load Flexibility]]
 - [[Retail Choice]]
-- Managed EV Charging
+- [[Managed Charging]]
 - [[Dynamic Pricing]]
 - [[DER Aggregation]]
-- [[Distributed Energy Resource]] Management System
+- [[Distributed Energy Resource Management System]]
 - [[Bring Your Own New Capacity]]
 - [[Data Center]]
 - [[Flexible Data Center]]

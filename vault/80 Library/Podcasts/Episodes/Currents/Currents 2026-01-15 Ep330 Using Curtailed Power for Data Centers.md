@@ -127,7 +127,7 @@ The interview describes a concrete structure for turning [[Transmission Congesti
 - [[Temporal Flexibility]]
 - [[AI Inference Workload]]
 - [[AI Training Workload]]
-- Jevons Paradox
+- [[Jevons Paradox]]
 - [[Load Growth]]
 - [[Project Finance]]
 - [[Letter of Credit]]

@@ -6,90 +6,101 @@ date: '2024-06-14'
 duration_min: 38
 episode_url: https://www.buzzsprout.com/2277253/episodes/15237682-community-solar-101-unlocking-renewable-energy-for-everyone-with-jason-kaplan-of-powermarket.mp3
 transcript: '[[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)]]'
-status: seed
+guests:
+- Jason Kaplan
+pillars:
+- retail-affordability
+- federal-policy-tax
+- project-finance-development
+tags:
+- pillar/retail-affordability
+- pillar/federal-policy-tax
+- pillar/project-finance-development
+signal: 2
+sources:
+- '[[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Green Giants Titans of Clean Energy Podcast]] · 2024-06-14 · [Listen](https://www.buzzsprout.com/2277253/episodes/15237682-community-solar-101-unlocking-renewable-energy-for-everyone-with-jason-kaplan-of-powermarket.mp3) · [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)|Transcript]]
+> PowerMarket's Jason Kaplan says putting savings directly on the utility bill opened [[Community Solar|community solar]] to low-income households that credit score rules and cancellation fees had kept out.
 
-In this episode of Green Giants: Titans of Renewable Energy, host Wes Ashworth welcomes Jason Kaplan, the Chief Operating Officer and General Counsel at PowerMarket. Jason shares his incredible journey from studying geology and environmental law to becoming a pivotal leader in the renewable energy sector. Under his guidance, PowerMarket has transformed into a leading force in community solar, supporting nearly 400 projects across 11 states and servicing over 85,000 subscribers. Discover how PowerMarket combines cutting-edge software with deep energy policy expertise to deliver affordable, clean power to communities, especially low and moderate-income households. Join us as we delve into the transformative potential of community solar and learn how you can make a tangible difference in the fight against climate change.
+[[Green Giants Titans of Clean Energy Podcast]] · 2024-06-14 · Guests: [[Jason Kaplan]] (Chief operating officer and general counsel, PowerMarket) · [Listen](https://www.buzzsprout.com/2277253/episodes/15237682-community-solar-101-unlocking-renewable-energy-for-everyone-with-jason-kaplan-of-powermarket.mp3) · [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)|Transcript]]
 
-Show Notes:
+## Summary
 
-Introduction
+Wes Ashworth interviews Jason Kaplan, chief operating officer and general counsel of PowerMarket, which signs up and bills subscribers for [[Community Solar|community solar]] projects. The first third covers his path from geology and environmental law to a small wind startup and then PowerMarket. He defines community solar as a state-enabled program that lets renters, apartment residents, small businesses, churches and hospitals take part in solar without panels on their own roof. It exists only where legislatures and utility commissions have written the rules. Early programs asked for minimum credit scores and charged cancellation fees, which kept low-income households out. New York, Maryland and New Jersey moved to net crediting, also called utility consolidated billing, where the savings appear on the customer's utility bill, so no credit score or payment details are needed. Kaplan treats these states as models. He gives a nonprofit example, a housing provider for people with disabilities that subscribes 35 properties and reinvests guaranteed savings. The main obstacle is distrust: the offer sounds too good to be true, past bad actors in retail energy left a mark, and people confuse it with [[Behind-the-Meter Solar|rooftop solar]]. On federal policy, he describes the [[Inflation Reduction Act]]'s [[Low-Income Communities Bonus Credit|low-income bonus]], which adds 20% to the [[Investment Tax Credit|investment tax credit]] if enough of the benefit reaches low-income households, and warns that this is hard to carry out in states without net crediting. PowerMarket wants to grow into other energy services alongside utilities.
 
-[00:00] Wes Ashworth introduces Jason Kaplan, COO and General Counsel at PowerMarket.
+## Why It Matters
 
-[01:21] Jason Kaplan shares his excitement about being on the show.
+It isolates a billing rule as the thing that decides who can join [[Community Solar|community solar]], which is a useful test when comparing state programs: ask whether the utility nets the subscription on its own bill. The episode is introductory and partly promotional. Kaplan's company earns its living from subscriber management, and he gives no data on savings, churn or cost to other customers.
 
-Jason Kaplan’s Background
+## Episode Map
 
-[01:24] Jason discusses his transition from environmental law to clean tech.
+- [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000146|1:46]] **From environmental law to clean tech:** Kaplan's path through GE, Superfund litigation and a small wind company.
+- [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000738|7:38]] **What [[Community Solar|community solar]] is:** A state-enabled way to subscribe to solar without owning a suitable roof.
+- [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000937|9:37]] **Low-income access and net crediting:** Credit scores and fees were barriers; savings placed on the utility bill removed them.
+- [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t001305|13:05]] **A nonprofit example:** A housing provider subscribes 35 properties and reinvests the savings.
+- [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t001450|14:50]] **Skepticism and confusion:** Bad actors in retail energy and confusion with [[Behind-the-Meter Solar|rooftop solar]] slow adoption.
+- [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t002235|22:35]] **The federal [[Low-Income Communities Bonus Credit|low-income bonus]]:** A larger tax credit depends on delivering benefits, which is hard without net crediting.
+- [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t003037|30:37]] **Beyond community solar:** PowerMarket plans other energy services and closer work with utilities.
 
-[01:46] His academic journey: from a geology major at Colgate to environmental law at Vermont Law School.
+## Key Claims
 
-[02:42] Early career experiences at General Electric and law firms.
+- [[Community Solar|Community solar]] is a state-enabled program that lets people and organizations who cannot install panels, such as renters, small businesses, churches and hospitals, take part in a solar project located elsewhere. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000738|Green Giants Titans of Clean Energy Podcast 7:38]]; fact, high confidence)
+  > Community solar is a state-enabled program designed to enable those who couldn't otherwise install solar on their roofs
+- Community solar exists only in states where the legislature and the [[Public Utility Commission|public utility commission]] have written rules for it, so access depends on where a customer lives. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t001820|Green Giants Titans of Clean Energy Podcast 18:20]]; fact, high confidence)
+  > it only exists where state legislature and public utility commissions have created the rules
+- Early community solar programs required minimum credit scores and charged cancellation fees, which kept low-income households out. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000937|Green Giants Titans of Clean Energy Podcast 9:37]]; fact, high confidence)
+  > Early community solar programs had FICO requirements and cancellation fees
+- Net crediting, or utility consolidated billing, applies community solar savings directly to the customer's utility bill, which removes the need for credit scores or payment details and opens the program to low-income households. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000937|Green Giants Titans of Clean Energy Podcast 9:37]]; mechanism, high confidence)
+  > applies the savings directly to the customer's bill, eliminating the need for credit scores or payment details
+- Kaplan says New York, New Jersey and Maryland have put net crediting into practice successfully and should serve as models for other states. He gives no enrollment or savings data. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t002713|Green Giants Titans of Clean Energy Podcast 27:13]]; opinion, medium confidence)
+  > States like New York, New Jersey, and Maryland have implemented net crediting successfully
+- The [[Inflation Reduction Act]]'s low-income communities bonus raises the [[Investment Tax Credit|investment tax credit]] by 20% for community solar if, in Kaplan's words, 51% of the project value goes to low-income households. The exact test should be checked against the rule. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t002235|Green Giants Titans of Clean Energy Podcast 22:35]]; number, low confidence)
+  > This aims to boost the ITC benefit by 20% if 51% of the project value goes to low-income households
+- The federal low-income solar bonus is hard to use in states without net crediting, because developers need another way to deliver the benefits without creating new barriers for customers. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t002235|Green Giants Titans of Clean Energy Podcast 22:35]]; mechanism, medium confidence)
+  > the challenge is implementing this in states without net crediting
+- Distrust is a major obstacle to community solar: the offer sounds too good to be true, past bad actors in retail clean energy hurt its reputation, and customers confuse it with [[Behind-the-Meter Solar|rooftop solar]]. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t001450|Green Giants Titans of Clean Energy Podcast 14:50]]; opinion, medium confidence)
+  > People often think it sounds too good to be true, especially with past bad actors in the retail clean energy marketplace
+- Community solar also serves organizations: Redwood, a housing provider for people with intellectual and developmental disabilities, subscribes 35 residential properties and reinvests its guaranteed savings. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t001305|Green Giants Titans of Clean Energy Podcast 13:05]]; fact, high confidence)
+  > participates across 35 residential properties
+- PowerMarket supported nearly 400 community solar projects in 11 states in mid-2024, with over 800 MW of capacity and more than 85,000 subscribers, according to the host's introduction. (Wes Ashworth, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000002|Green Giants Titans of Clean Energy Podcast 0:02]]; number, medium confidence)
+  > nearly 400 community solar projects across 11 states, representing over 800 megawatts of capacity
 
-Entering the Clean Tech World
+## Numbers
 
-[03:53] Jason’s realization that hard environmental law wasn't his passion.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[Community Solar\|Community solar]] projects supported by PowerMarket | nearly 400 | projects | 2024-06 | 11 US states | Wes Ashworth | [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000002\|Green Giants Titans of Clean Energy Podcast 0:02]] |
+| Capacity of projects supported by PowerMarket | over 800 | MW | 2024-06 | 11 US states | Wes Ashworth | [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000002\|Green Giants Titans of Clean Energy Podcast 0:02]] |
+| Subscribers served by PowerMarket | over 85,000 | subscribers | 2024-06 | 11 US states | Wes Ashworth | [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000002\|Green Giants Titans of Clean Energy Podcast 0:02]] |
+| Increase in the [[Investment Tax Credit\|investment tax credit]] under the [[Low-Income Communities Bonus Credit\|low-income bonus]], as stated | 20 | percent | 2024 | United States | Jason Kaplan | [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t002235\|Green Giants Titans of Clean Energy Podcast 22:35]] |
+| Share of project value that must reach low-income households, as stated | 51 | percent | 2024 | United States | Jason Kaplan | [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t002235\|Green Giants Titans of Clean Energy Podcast 22:35]] |
+| Residential properties subscribed by Redwood | 35 | properties | 2024 | United States | Jason Kaplan | [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t001305\|Green Giants Titans of Clean Energy Podcast 13:05]] |
 
-[05:06] The pivotal moment at a New York City clean tech incubator event.
+## Mental Models
 
-[06:02] Joining United Wind and finding his niche in clean tech startups.
+- **The bill decides who can join:** Access to a program can depend on how payment is designed. Early programs screened customers by credit score; where the savings go directly on the customer's bill, that screening is no longer needed. The general rule is an inference from Kaplan's account. (Jason Kaplan, [[Green Giants Titans of Clean Energy Podcast 2024-06-14 Community Solar 101 Unlocking Renewable Energy (Transcript)#^t000937|Green Giants Titans of Clean Energy Podcast 9:37]])
 
-PowerMarket’s Growth and Impact
+## Concepts
 
-[07:03] Jason talks about his role in PowerMarket’s expansion and community solar.
+- [[Investment Tax Credit]]
 
-[07:38] Explanation of community solar and its benefits.
+## Entities
 
-[09:37] Challenges and benefits of including low-income households in community solar.
+- PowerMarket (company)
+- Jason Kaplan (person)
+- Wes Ashworth (person)
+- [[Inflation Reduction Act]] (law)
+- [[Low-Income Communities Bonus Credit]] (law)
+- [[Internal Revenue Service]] (agency)
 
-Practical Insights on Community Solar
+## Open Questions
 
-[13:05] Case study: PowerMarket’s partnership with Redwood Family Care Network.
-
-[14:23] Overcoming skepticism and barriers to community solar adoption.
-
-[18:20] Steps individuals and organizations can take to get involved.
-
-Policy and [[Frequency Regulation|Regulation]]
-
-[22:35] [[US Department of the Treasury|Treasury]] [[Internal Revenue Service|IRS]] guidance on low-income households and its impact on community solar.
-
-[25:04] Addressing frictions and practical solutions for low-income customer inclusion.
-
-Future of Community Solar
-
-[30:37] PowerMarket’s vision and future goals for expanding community solar.
-
-[32:29] Importance of strong relationships with utilities and policy expertise.
-
-Closing Remarks
-
-[34:38] Jason’s passion for renewable energy and making a positive impact.
-
-[35:15] How listeners can get involved with community solar through PowerMarket.
-
-Call to Action
-
-[35:53] Visit PowerMarket to explore community solar projects.
-
-[35:53] Contact Jason Kaplan at jason.kaplan@powermarket.io for more information.
-
-[36:23] Subscribe to the podcast on all major platforms and share this episode with your network.
-
-Keywords:
-
-Community Solar, Renewable Energy, Clean Energy Solutions, Jason Kaplan, PowerMarket, Solar Projects, Clean Tech, Environmental Law, Low-Income Households, Sustainable Energy, Renewable Energy Podcast, Energy Policy, Solar Energy, Climate Change Solutions, Green Energy
-
-Wes Ashworth: https://www.linkedin.com/in/weslgs/
-
-Email: wes@leegroupsearch.com
-
-https://leegroupsearch.com/green-giants-podcast/
-
-https://leegroupsearch.com/
+- How much do low-income subscribers actually save in New York, New Jersey and Maryland under net crediting?
+- What exactly must reach low-income households for the federal bonus: a share of capacity, of financial benefit or of project value?
+- How can developers in states without net crediting prove that savings reached low-income customers?
+- Who pays for the bill credits, and do customers who do not subscribe carry part of the cost?

@@ -103,7 +103,7 @@ The study turns a slogan into hours: at these six modeled sites the flexibility 
   > make sure that data centers are paying bilaterally through a large load tariff or directly through a retailer arrangement
 - Most utilities are not equipped to study flexible connections: in place of one moment and a few contingencies, planners might need to test thousands or tens of thousands of scenarios. Camus sells software for this. (Astrid Atkinson, [[Volts 2026-03-25 For data centers, a little flexibility goes a long way (Transcript)#^p0135|Volts ¶135]]; mechanism, medium confidence)
   > you might need to look at thousands or tens of thousands of scenarios
-- Flexible interconnection has been slowed by each side waiting for the other: data centers doubted that any utility would offer it, and utilities doubted that any data center would accept it. Atkinson says the study was released largely to move that conversation. (Astrid Atkinson, [[Volts 2026-03-25 For data centers, a little flexibility goes a long way (Transcript)#^p0131|Volts ¶131]]; opinion, medium confidence)
+- [[Flexible Interconnection|Flexible interconnection]] has been slowed by each side waiting for the other: data centers doubted that any utility would offer it, and utilities doubted that any data center would accept it. Atkinson says the study was released largely to move that conversation. (Astrid Atkinson, [[Volts 2026-03-25 For data centers, a little flexibility goes a long way (Transcript)#^p0131|Volts ¶131]]; opinion, medium confidence)
   > We’re interested in that, but would any data center really do it?
 - Camus values getting a gigawatt data center online a year earlier at about $7 billion, so an extra one or two billion dollars for batteries in place of a gas plant would pay back in under a year. (Astrid Atkinson, [[Volts 2026-03-25 For data centers, a little flexibility goes a long way (Transcript)#^p0148|Volts ¶148]]; number, medium confidence)
   > getting a data center online a year earlier is about $7 billion for a gigawatt of capacity per year
@@ -145,7 +145,7 @@ The study turns a slogan into hours: at these six modeled sites the flexibility 
 
 ## Concepts
 
-- Flexible [[Interconnection]]
+- [[Flexible Interconnection]]
 - [[Bring Your Own New Capacity]]
 - [[Data Center]]
 - [[Large Load Interconnection]]
@@ -202,7 +202,7 @@ The study turns a slogan into hours: at these six modeled sites the flexibility 
 ## Open Questions
 
 - Do the 7 to 35 hours found in one utility's territory hold in other systems, and what share of sites would face heavy curtailment?
-- Which US utilities have signed a flexible [[Interconnection|interconnection]] with a [[Data Center|data center]], and did it connect sooner than a firm one?
+- Which US utilities have signed a [[Flexible Interconnection|flexible interconnection]] with a [[Data Center|data center]], and did it connect sooner than a firm one?
 - Will transmission owners be required to accept [[Load Flexibility|load flexibility]] as an alternative to an upgrade, and who would order it?
 - How would accreditation change if many data centers relied on batteries during the same grid events?
 - How many of the 85 GW of planned gas plants tracked by [[Halcyon]] are behind the meter, and how many will be built?

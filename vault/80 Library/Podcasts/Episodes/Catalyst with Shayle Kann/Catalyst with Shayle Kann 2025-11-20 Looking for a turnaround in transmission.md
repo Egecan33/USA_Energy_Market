@@ -48,7 +48,7 @@ It warns against reading one good year of line miles as a trend, and gives a cle
 - [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001442|14:42]] **A public good among fierce rivals:** Hyperscalers have little incentive to fund a network their competitors use equally, so federal leadership is needed.
 - [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t001859|18:59]] **[[Southwest Power Pool|SPP]]'s [[765-Kilovolt Transmission|765 kV]] backbone and [[Grain Belt Express|Grain Belt]]:** A large but trimmed SPP plan moves ahead while the Grain Belt loan guarantee falls to a senator's request.
 - [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002135|21:35]] **The outlook for line miles:** Four regions are planning 765 kV lines and California, New York and New England have projects moving.
-- [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002348|23:48]] **Interregional lines and permitting reform:** No system exists to plan between regions; the Manchin-Barrasso bill would address it.
+- [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002348|23:48]] **Interregional lines and [[Permitting Reform|permitting reform]]:** No system exists to plan between regions; the Manchin-Barrasso bill would address it.
 - [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002624|26:24]] **Faster technologies:** High-performance conductors and [[Grid-Enhancing Technology|grid-enhancing technologies]] add [[System Headroom|headroom]] but do not replace new lines.
 - [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002817|28:17]] **How merchant lines get built:** Developers collect voluntary subscriptions from utilities along the route, which works for some high-value paths.
 
@@ -82,9 +82,9 @@ It warns against reading one good year of line miles as a trend, and gives a cle
   > They're the only one who have kind of gone non-stop on transmission
 - The US has no system to plan transmission between neighbouring regions, such as MISO to SPP or SPP to the interior West, although Gramlich sees massive untapped value there. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002348|Catalyst with Shayle Kann 23:48]]; fact, high confidence)
   > we don't really have a system in place to build interreional transmission from region to region
-- The Manchin-Barrasso Energy Permitting Reform Act includes a transmission title on [[Interregional Transmission Planning|interregional planning]], the list of benefits used for cost allocation and some federal permitting; Gramlich supports it and says its Senate committee vote was strongly bipartisan. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002457|Catalyst with Shayle Kann 24:57]]; fact, medium confidence)
+- The Manchin-Barrasso Energy [[Permitting Reform]] Act includes a transmission title on [[Interregional Transmission Planning|interregional planning]], the list of benefits used for cost allocation and some federal permitting; Gramlich supports it and says its Senate committee vote was strongly bipartisan. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002457|Catalyst with Shayle Kann 24:57]]; fact, medium confidence)
   > It has a transmission title that has a big focus on interreional transmission planning
-- Gramlich recalls the Energy Permitting Reform Act passing the Senate Energy Committee 11 to 4 with one Republican opposed. The published vote, which is outside this episode, was 15 to 4. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002457|Catalyst with Shayle Kann 24:57]]; number, low confidence)
+- Gramlich recalls the Energy Permitting Reform Act passing the Senate Energy Committee 11 to 4 with one Republican opposed. Checked 2026-12-28 against the committee's release of July 31, 2024: the vote was 15 to 4. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002457|Catalyst with Shayle Kann 24:57]]; number, low confidence)
   > 11 to four. only one Republican opposed
 - [[Reconductoring]] with high-performance conductors is fast because it needs no new [[Right-of-Way|right-of-way]], and [[Grid-Enhancing Technology|grid-enhancing technologies]] such as dynamic line ratings and [[Topology Optimization|topology optimization]] add [[System Headroom|headroom]] quickly and fairly cheaply. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002624|Catalyst with Shayle Kann 26:24]]; mechanism, high confidence)
   > which is very fast because you don't need a new right ofway for that
@@ -119,7 +119,7 @@ It warns against reading one good year of line miles as a trend, and gives a cle
   > I I expect will go forward. It's a great project
 - [ ] US transmission building could rise to a few thousand or more miles a year as current plans come together, given in answer to a question about the next two to five years. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002240|Catalyst with Shayle Kann 22:40]])
   > We could be getting into the a few thousand or more miles per year
-- [ ] Some merchant interregional lines will be built even without permitting reform, and many more would follow with reform or [[Federal Energy Regulatory Commission|FERC]] action. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002817|Catalyst with Shayle Kann 28:17]])
+- [ ] Some merchant interregional lines will be built even without [[Permitting Reform|permitting reform]], and many more would follow with reform or [[Federal Energy Regulatory Commission|FERC]] action. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002817|Catalyst with Shayle Kann 28:17]])
   > I do think we will get some of those under the current regime even if we don't get permitting reform
 - [ ] The House will move fairly quickly on the [[National Environmental Policy Act|NEPA]] piece of a permitting reform package. (Rob Gramlich, [[Catalyst with Shayle Kann 2025-11-20 Looking for a turnaround in transmission (Transcript)#^t002457|Catalyst with Shayle Kann 24:57]])
   > I expect to see the house moving pretty quickly on on one piece the NEPA related piece
@@ -151,7 +151,7 @@ It warns against reading one good year of line miles as a trend, and gives a cle
 - [[Merchant Transmission]]
 - [[Participant Funding]]
 - [[Speed to Power]]
-- Permitting Reform
+- [[Permitting Reform]]
 
 ## Entities
 
@@ -162,7 +162,7 @@ It warns against reading one good year of line miles as a trend, and gives a cle
 - [[US Department of Energy]] (agency)
 - [[Chris Wright]] (person)
 - [[FERC Order 1920]] (law)
-- Energy Permitting Reform Act (law)
+- Energy [[Permitting Reform]] Act (law)
 - [[Southwest Power Pool]] (market)
 - [[Midcontinent Independent System Operator]] (market)
 - [[PJM Interconnection]] (market)

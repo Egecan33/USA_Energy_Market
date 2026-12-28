@@ -90,7 +90,7 @@ It offers a yardstick for transition claims, the yearly change in renewables' sh
   > the solutions that we're talking about are more expensive than gas
 - Levelized cost comparisons mislead because they say nothing about the systemic cost of meeting demand in a more electrified grid. (Michael Cembalest, [[Open Circuit 2026-03-20 State of the transition The biggest fights in energy (Transcript)#^t002958|Open Circuit 29:58]]; opinion, high confidence)
   > it doesn't do anything to tell you about the systemic cost of meeting grid demand in a more electrified system
-- Electrification stays slow in many countries because a joule of electricity costs much more than a joule of gas or petroleum, even though heat pumps and electric vehicles use energy about three times as efficiently. (Michael Cembalest, [[Open Circuit 2026-03-20 State of the transition The biggest fights in energy (Transcript)#^t003750|Open Circuit 37:50]]; mechanism, high confidence)
+- Electrification stays slow in many countries because a joule of electricity costs much more than a joule of gas or petroleum, even though [[Heat Pump|heat pumps]] and electric vehicles use energy about three times as efficiently. (Michael Cembalest, [[Open Circuit 2026-03-20 State of the transition The biggest fights in energy (Transcript)#^t003750|Open Circuit 37:50]]; mechanism, high confidence)
   > the cost per joule of electricity in a lot of countries in the world is a lot higher than the cost of of a joule of natural gas or petroleum
 - Whether the world is in a transition or an addition depends on the unit: by share of energy consumption renewables are displacing fossil fuels, but in joules they are not. (Michael Cembalest, [[Open Circuit 2026-03-20 State of the transition The biggest fights in energy (Transcript)#^t004216|Open Circuit 42:16]]; mechanism, high confidence)
   > if you look at shares of energy consumption, renewables are displacing fossil fuels
@@ -151,7 +151,7 @@ It offers a yardstick for transition claims, the yearly change in renewables' sh
 
 ## Concepts
 
-- Energy Addition
+- [[Energy Addition]]
 - Final Energy Consumption
 - [[Flexible Data Center]]
 - [[Curtailment-Enabled Headroom]]
@@ -163,13 +163,13 @@ It offers a yardstick for transition claims, the yearly change in renewables' sh
 - Oil Intensity of GDP
 - [[Oil Supply Shock]]
 - [[Liquefied Natural Gas]]
-- Energy Security
+- [[Energy Security]]
 - [[System Levelized Cost of Energy]]
 - [[Levelized Cost of Energy]]
 - [[Electrification]]
-- Heat Pump
+- [[Heat Pump]]
 - Electricity-to-Gas Price Ratio
-- Electrostate
+- [[Electrostate]]
 - [[Large Load Tariff]]
 - [[Stranded Cost]]
 - Off-Balance-Sheet [[Data Center]] Financing
@@ -178,8 +178,8 @@ It offers a yardstick for transition claims, the yearly change in renewables' sh
 - [[Direct Air Capture]]
 - [[Demand Response]]
 - [[Energy Affordability]]
-- Transformer Lead Time
-- Gas Turbine Lead Time
+- [[Transformer Lead Time]]
+- [[Gas Turbine Lead Time]]
 - [[Enhanced Geothermal System]]
 - [[Virtual Power Plant]]
 

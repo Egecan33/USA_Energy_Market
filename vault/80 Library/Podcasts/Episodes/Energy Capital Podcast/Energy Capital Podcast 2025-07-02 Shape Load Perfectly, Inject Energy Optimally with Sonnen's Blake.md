@@ -110,7 +110,7 @@ It shows the order in which a residential battery business can stack its revenue
 | Cost of buying solar and batteries outright, as an example | 75,000 | $ | 2025 | Texas | Blake Richetta | [[Energy Capital Podcast 2025-07-02 Shape Load Perfectly, Inject Energy Optimally with Sonnen's Blake (Transcript)#^t002328\|Energy Capital Podcast 23:28]] |
 | Capital raised by Solrite for Texas homes | over 1 billion | $ | 2025-06 | Texas | Blake Richetta | [[Energy Capital Podcast 2025-07-02 Shape Load Perfectly, Inject Energy Optimally with Sonnen's Blake (Transcript)#^t003304\|Energy Capital Podcast 33:04]] |
 | [[Delivery Charge\|Distribution charge]] in [[Oncor Electric Delivery\|Oncor]] and [[CenterPoint Energy\|CenterPoint]] areas, Lewin's estimate | 5 to 6 | cents per kWh | 2025 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-07-02 Shape Load Perfectly, Inject Energy Optimally with Sonnen's Blake (Transcript)#^t003611\|Energy Capital Podcast 36:11]] |
-| Yearly benefit of non-wires alternatives in Texas in a study Lewin recalls from a few years earlier | about 0.5 billion | $ per year |  | Texas | Doug Lewin | [[Energy Capital Podcast 2025-07-02 Shape Load Perfectly, Inject Energy Optimally with Sonnen's Blake (Transcript)#^t004331\|Energy Capital Podcast 43:31]] |
+| Yearly benefit of [[Non-Wires Alternative\|non-wires alternatives]] in Texas in a study Lewin recalls from a few years earlier | about 0.5 billion | $ per year |  | Texas | Doug Lewin | [[Energy Capital Podcast 2025-07-02 Shape Load Perfectly, Inject Energy Optimally with Sonnen's Blake (Transcript)#^t004331\|Energy Capital Podcast 43:31]] |
 | Share of outages that start on the distribution grid, no source given | 95 | percent | 2025 |  | Doug Lewin | [[Energy Capital Podcast 2025-07-02 Shape Load Perfectly, Inject Energy Optimally with Sonnen's Blake (Transcript)#^t000007\|Energy Capital Podcast 0:07]] |
 
 ## Mental Models
@@ -148,7 +148,7 @@ It shows the order in which a residential battery business can stack its revenue
 - [[Delivery Charge]]
 - [[Rate Design]]
 - [[Transmission and Distribution Utility]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Non-Coincident Peak]]
 - [[Load Growth]]
 - [[Fast Frequency Response]]
@@ -181,7 +181,7 @@ It shows the order in which a residential battery business can stack its revenue
 ## Referenced Sources
 
 - Texas Monthly article on buying a backup generator in Houston, Michael Hardy (other, [[Energy Capital Podcast 2025-07-02 Shape Load Perfectly, Inject Energy Optimally with Sonnen's Blake (Transcript)#^t002202|Energy Capital Podcast 22:02]])
-- Texas Advanced Energy Business Alliance study on the value of non-wires alternatives, Texas Advanced Energy Business Alliance (report, [[Energy Capital Podcast 2025-07-02 Shape Load Perfectly, Inject Energy Optimally with Sonnen's Blake (Transcript)#^t004331|Energy Capital Podcast 43:31]])
+- Texas Advanced Energy Business Alliance study on the value of [[Non-Wires Alternative|non-wires alternatives]], Texas Advanced Energy Business Alliance (report, [[Energy Capital Podcast 2025-07-02 Shape Load Perfectly, Inject Energy Optimally with Sonnen's Blake (Transcript)#^t004331|Energy Capital Podcast 43:31]])
 
 ## Open Questions
 

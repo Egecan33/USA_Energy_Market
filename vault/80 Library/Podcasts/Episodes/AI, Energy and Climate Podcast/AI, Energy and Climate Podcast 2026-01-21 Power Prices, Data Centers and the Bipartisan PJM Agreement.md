@@ -139,7 +139,7 @@ It separates three questions that the public debate runs together: does new load
 - [[Interregional Transmission Planning]]
 - [[Average Retail Price]]
 - [[Energy Affordability]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Net Energy Metering]]
 - [[Renewable Portfolio Standard]]
 

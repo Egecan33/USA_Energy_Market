@@ -47,7 +47,7 @@ It gives a working insider's map of the 2026 Texas [[Large Load|large load]] rul
 - [[Energy Capital Podcast 2026-05-20 How Texas plans to serve ‘infinite demand’ (Transcript)#^p0021|¶21]] **What drives [[Load Growth|load growth]]:** Texas had steady growth for decades; cheap power then drew crypto miners, cloud and AI data centers.
 - [[Energy Capital Podcast 2026-05-20 How Texas plans to serve ‘infinite demand’ (Transcript)#^p0025|¶25]] **An infinite queue:** Demand exceeds anything the grid can serve, so infrastructure is the constraint.
 - [[Energy Capital Podcast 2026-05-20 How Texas plans to serve ‘infinite demand’ (Transcript)#^p0027|¶27]] **[[Batch Zero]]:** One system-wide study replaces serial utility studies that kept triggering restudies and produced no constructable plan.
-- [[Energy Capital Podcast 2026-05-20 How Texas plans to serve ‘infinite demand’ (Transcript)#^p0033|¶33]] **Who pays when transmission serves load:** The CREZ wind lines raised transmission costs without adding customers; [[Large Load|large loads]] add payers, which could lower unit costs.
+- [[Energy Capital Podcast 2026-05-20 How Texas plans to serve ‘infinite demand’ (Transcript)#^p0033|¶33]] **Who pays when transmission serves load:** The [[Competitive Renewable Energy Zones|CREZ]] wind lines raised transmission costs without adding customers; [[Large Load|large loads]] add payers, which could lower unit costs.
 - [[Energy Capital Podcast 2026-05-20 How Texas plans to serve ‘infinite demand’ (Transcript)#^p0037|¶37]] **[[Texas Senate Bill 6|Senate Bill 6]] and flexibility:** The law lets the grid disconnect large loads before an emergency; AI loads will not curtail for price, so storage may supply the flexibility.
 - [[Energy Capital Podcast 2026-05-20 How Texas plans to serve ‘infinite demand’ (Transcript)#^p0043|¶43]] **The dispatchable campus:** Mixed load, storage and generation would be dispatched at one [[Interconnection|interconnection]] point, which ERCOT's systems cannot yet model.
 - [[Energy Capital Podcast 2026-05-20 How Texas plans to serve ‘infinite demand’ (Transcript)#^p0051|¶51]] **A new era of transmission planning:** [[765-Kilovolt Transmission|765 kV]] is a generational step, and economic planning should rest on proven consumer benefit.
@@ -149,7 +149,7 @@ It gives a working insider's map of the 2026 Texas [[Large Load|large load]] rul
 - [[Cluster Restudy]]
 - [[Cryptocurrency Mining Load]]
 - [[Transmission Cost Allocation]]
-- Competitive Renewable Energy Zones
+- [[Competitive Renewable Energy Zones]]
 - [[Large Load Rate Impact]]
 - [[Texas Senate Bill 6]]
 - [[Large Load]]

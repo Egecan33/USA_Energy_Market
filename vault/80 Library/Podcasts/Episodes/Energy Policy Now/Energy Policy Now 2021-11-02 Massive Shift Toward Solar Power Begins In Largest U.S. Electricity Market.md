@@ -37,7 +37,7 @@ Andy Stone and Mike Borgatti of the consultancy Gabel Associates look at [[PJM I
 
 ## Why It Matters
 
-It is a dated record of how an informed market adviser saw [[PJM Interconnection|PJM]] in late 2021, and he asks on air to be checked in five years. The explanation of why queue totals overstate supply still holds as a method. Outside the episode, PJM kept a large coal fleet and saw renewed interest in new gas plants by 2025, so the forecasts for coal and gas did not work out as described.
+It is a dated record of how an informed market adviser saw [[PJM Interconnection|PJM]] in late 2021, and he asks on air to be checked in five years. The explanation of why queue totals overstate supply still holds as a method. Checked 2026-12-28 against PJM reports: coal was still about 20% of [[Installed Capacity Rating|installed capacity]] at the end of 2025, and most of the capacity PJM fast-tracked in May 2025 was gas, so the forecasts for coal and gas did not work out as described.
 
 ## Episode Map
 

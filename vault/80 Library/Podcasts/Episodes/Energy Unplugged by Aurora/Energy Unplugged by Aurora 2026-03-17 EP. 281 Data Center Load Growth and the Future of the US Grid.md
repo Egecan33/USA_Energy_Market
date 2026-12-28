@@ -65,7 +65,7 @@ It gives a concrete reason to discount utility-submitted load forecasts: the sam
   > The latency that matters is just latency within the facility itself
 - Bonahoom reports that 29% of planned and under-construction US data center capacity is outside metro areas, against 14% of active facilities. (Lizzie Bonahoom, [[Energy Unplugged by Aurora 2026-03-17 EP. 281 Data Center Load Growth and the Future of the US Grid (Transcript)#^t000726|Energy Unplugged by Aurora 7:26]]; number, medium confidence)
   > is located outside of metro areas compared to 14% of active facilities
-- Nineteen percent of new US data center capacity sits on gas shale plays, against 10% of operating capacity, Bonahoom reports, as projects seek easy gas access for bridging power. (Lizzie Bonahoom, [[Energy Unplugged by Aurora 2026-03-17 EP. 281 Data Center Load Growth and the Future of the US Grid (Transcript)#^t000833|Energy Unplugged by Aurora 8:33]]; number, medium confidence)
+- Nineteen percent of new US data center capacity sits on gas shale plays, against 10% of operating capacity, Bonahoom reports, as projects seek easy gas access for [[Bridge Power|bridging power]]. (Lizzie Bonahoom, [[Energy Unplugged by Aurora 2026-03-17 EP. 281 Data Center Load Growth and the Future of the US Grid (Transcript)#^t000833|Energy Unplugged by Aurora 8:33]]; number, medium confidence)
   > 19% of new capacity is actually located on gas shale plays today
 - Some data center connections in [[Dominion Energy|Dominion]]'s Northern Virginia territory were delayed in 2022 because the local transmission grid needed upgrades. (Jack Graham, [[Energy Unplugged by Aurora 2026-03-17 EP. 281 Data Center Load Growth and the Future of the US Grid (Transcript)#^t000936|Energy Unplugged by Aurora 9:36]]; fact, high confidence)
   > some load interconnections were delayed just because of kind of impacts uh on the local transmission grid
@@ -175,7 +175,7 @@ It gives a concrete reason to discount utility-submitted load forecasts: the sam
 - [[Capacity Accreditation]]
 - [[Connect and Manage]]
 - [[Capacity Deliverability]]
-- Storage as a Transmission Resource
+- [[Storage as a Transmission Resource]]
 - [[Battery Energy Storage System]]
 - [[Generator Interconnection]]
 

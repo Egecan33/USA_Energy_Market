@@ -26,10 +26,10 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
-> [[US Department of Energy|DOE]]'s Audrey Robertson argues critical minerals are not a true global market, because state-backed processors keep prices uneconomic, which justifies equity stakes, Project Vault and rebuilt US smelting.
+> [[US Department of Energy|DOE]]'s Audrey Robertson argues [[Critical Mineral|critical minerals]] are not a true global market, because state-backed processors keep prices uneconomic, which justifies equity stakes, Project Vault and rebuilt US smelting.
 
 [[Columbia Energy Exchange]] · 2026-09-01 · Guests: [[Audrey Robertson]] (Assistant Secretary of Energy; head of the Office of Critical Minerals and [[Energy Innovation]], US Department of Energy) · [Listen](https://columbiaenergyexchange.libsyn.com/does-audrey-robertson-on-growing-us-critical-mineral-supply) · [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)|Transcript]]
 
@@ -39,14 +39,14 @@ Audrey Robertson, a former oil and gas CFO, describes a reorganized [[US Departm
 
 ## Why It Matters
 
-This is a first-person statement of how the [[US Department of Energy|DOE]] office running the critical minerals and renewables portfolios ranks its priorities and defends intervention. It shows why US policy treats minerals as a distorted market needing state capital rather than an [[Strategic Petroleum Reserve|SPR]]-style insurance problem, and it gives the office's stance on solar, wind, dispatchable power and SMRs, which bears on federal R&D direction, on smelter and processing load, and on developers' expectations.
+This is a first-person statement of how the [[US Department of Energy|DOE]] office running the [[Critical Mineral|critical minerals]] and renewables portfolios ranks its priorities and defends intervention. It shows why US policy treats minerals as a distorted market needing state capital rather than an [[Strategic Petroleum Reserve|SPR]]-style insurance problem, and it gives the office's stance on solar, wind, dispatchable power and SMRs, which bears on federal R&D direction, on smelter and processing load, and on developers' expectations.
 
 ## Episode Map
 
 - [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000012|untimed]] **Background and the reorganized office:** Robertson traces her path from banking and [[Permian Basin|Permian]] operations to [[US Department of Energy|DOE]]. Her office merges renewables R&D with the mine-to-recycling supply chain, plus an affordability and consumer choice arm covering appliance standards, building codes and weatherization.
 - [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000024|untimed]] **Stewarding taxpayer dollars:** She contrasts making payroll with allocating public money as a catalyst, and says she added a column to the funding spreadsheet asking what each investment does for the American people.
 - [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000034|untimed]] **Copper and gallium as opposite cases:** AI needs power and power needs copper, yet the US has only three smelters. A competitive gallium funding opportunity sought production from existing assets in 12 months. Bordoff notes the two sit at opposite ends of the market spectrum.
-- [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000046|untimed]] **Whole-of-government coordination and recycling:** Critical minerals work spans DOE, War, Commerce, [[US Department of the Treasury|Treasury]], EXIM and [[Office of the US Trade Representative|USTR]]. Metals remain above ground after use, so urban mining could be fast, but black mass goes to China and reconstituting it into metal is unsolved. Neither speaker can size recycling's share with confidence.
+- [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000046|untimed]] **Whole-of-government coordination and recycling:** [[Critical Mineral|Critical minerals]] work spans DOE, War, Commerce, [[US Department of the Treasury|Treasury]], EXIM and [[Office of the US Trade Representative|USTR]]. Metals remain above ground after use, so urban mining could be fast, but black mass goes to China and reconstituting it into metal is unsolved. Neither speaker can size recycling's share with confidence.
 - [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000106|untimed]] **Processing as the missing link:** The Century Aluminum smelter proposed for Inola, Oklahoma would be the first new US aluminum smelter in 46 years. Robertson says communities resist because they remember plants from 50 years ago, and draws a parallel to shale's environmental improvement.
 - [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000116|untimed]] **Is state intervention good or risky?:** Bordoff asks whether equity stakes, purchase commitments and price floors are a risky turn. Robertson says minerals are not a competitive global market, because state-supported processors have made them uneconomic, and that the US lacks the time shale had.
 - [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000130|untimed]] **Project Vault versus the [[Strategic Petroleum Reserve|SPR]]:** Project Vault is a voluntary stockpile for manufacturers, financed by EXIM and private capital. Bordoff frames the design question as market stabilizer versus disruption insurance. Robertson steers away from questions about demand-side policy such as procurement and offtake.
@@ -57,7 +57,7 @@ This is a first-person statement of how the [[US Department of Energy|DOE]] offi
 
 ## Key Claims
 
-- [[US Department of Energy|DOE]]'s new Office of Critical Minerals and [[Energy Innovation]] combines the traditional renewables programs with the whole mineral supply chain, from mining technology, refining and metallurgy through batteries, magnets and recycling, while geothermal moved to the office that oversees hydrocarbons and the subsurface. (Audrey Robertson, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000012|Columbia Energy Exchange untimed]]; fact, high confidence)
+- [[US Department of Energy|DOE]]'s new Office of [[Critical Mineral|Critical Minerals]] and [[Energy Innovation]] combines the traditional renewables programs with the whole mineral supply chain, from mining technology, refining and metallurgy through batteries, magnets and recycling, while geothermal moved to the office that oversees hydrocarbons and the subsurface. (Audrey Robertson, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000012|Columbia Energy Exchange untimed]]; fact, high confidence)
   > supply chain starting from the mine, so mining technology, refining, processing, metallurgy, all the way through to batteries, magnets, and recycling
 - Robertson says her first act at the office was to have staff add a spreadsheet column to all existing awards asking what each investment does for the American people, a framing that treats prior funding as lacking a public-return test. (Audrey Robertson, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000030|Columbia Energy Exchange untimed]]; fact, high confidence)
   > add another column to this spreadsheet
@@ -142,7 +142,7 @@ This is a first-person statement of how the [[US Department of Energy|DOE]] offi
 | Years since the last new US aluminum smelter | 46 | years | 2026 | US | Audrey Robertson | [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000106\|Columbia Energy Exchange untimed]] |
 | [[Hydraulic Fracturing\|Fracking]] boom development time | 15-20 | years |  | US | Audrey Robertson | [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000124\|Columbia Energy Exchange untimed]] |
 | Oil price swings over her career | 100-140 | $ |  | Global | Audrey Robertson | [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000120\|Columbia Energy Exchange untimed]] |
-| Minerals eligible under Project Vault (USGS critical mineral list) | 60 | minerals | 2026 | US | Audrey Robertson | [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000138\|Columbia Energy Exchange untimed]] |
+| Minerals eligible under Project Vault (USGS [[Critical Mineral\|critical mineral]] list) | 60 | minerals | 2026 | US | Audrey Robertson | [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000138\|Columbia Energy Exchange untimed]] |
 | Project Vault Export-Import Bank loan, as stated | 2 | $ billion | 2026 | US | Audrey Robertson | [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000138\|Columbia Energy Exchange untimed]] |
 | Project Vault private capital, as stated | nearly 2 | $ billion | 2026 | US | Audrey Robertson | [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000138\|Columbia Energy Exchange untimed]] |
 | Solar panel price reduction since 1977 | 98.5 | % | 2026 | Global | Audrey Robertson | [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000148\|Columbia Energy Exchange untimed]] |
@@ -161,7 +161,7 @@ This is a first-person statement of how the [[US Department of Energy|DOE]] offi
 - **Hidden cost of the lowest-cost supplier:** Buying the cheapest input is rational for a single firm, but the price omits the risk of a cutoff years later that would stop production. The gap between private price and security value is the argument for reserving supply. (Audrey Robertson, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000138|Columbia Energy Exchange untimed]])
 - **Consumed fuel versus retained metal:** A combusted hydrocarbon is gone, whereas metal stays above ground, so end-of-life products are a domestic ore body. The practical limit is whether processing exists to turn recovered material back into finished metal. (Audrey Robertson, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000052|Columbia Energy Exchange untimed]])
 - **Solutions hiding in plain sight:** Before opening new mines, look for by-product recovery from existing assets that was never economic, such as gallium from aluminum smelters or red mud, and use a timed competition to find who can deliver it. (Audrey Robertson, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000034|Columbia Energy Exchange untimed]])
-- **Bottleneck by stage rather than by mineral:** Critical mineral risk differs by supply chain stage and by market size. Copper is a large traded market with a processing concentration, while gallium is a tiny market with no domestic production, so the two call for different remedies. (Jason Bordoff, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000042|Columbia Energy Exchange untimed]])
+- **Bottleneck by stage rather than by mineral:** [[Critical Mineral|Critical mineral]] risk differs by supply chain stage and by market size. Copper is a large traded market with a processing concentration, while gallium is a tiny market with no domestic production, so the two call for different remedies. (Jason Bordoff, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000042|Columbia Energy Exchange untimed]])
 
 ## Predictions
 
@@ -220,12 +220,12 @@ This is a first-person statement of how the [[US Department of Energy|DOE]] offi
 ## Referenced Sources
 
 - [[International Energy Agency|IEA]] recycling and mineral demand scenarios, International Energy Agency (report, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000104|Columbia Energy Exchange untimed]])
-- USGS critical mineral list, US Geological Survey (dataset, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000138|Columbia Energy Exchange untimed]])
+- USGS [[Critical Mineral|critical mineral]] list, US Geological Survey (dataset, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000138|Columbia Energy Exchange untimed]])
 - [[Lawrence Berkeley National Laboratory]] work on electricity price drivers, Lawrence Berkeley National Laboratory (report, [[Columbia Energy Exchange 2026-09-01 DOE's Audrey Robertson on Growing US Critical Mineral Supply (Transcript)#^t000204|Columbia Energy Exchange untimed]])
 
 ## Open Questions
 
-- How much of critical mineral demand can recycling realistically meet, and for which elements?
+- How much of [[Critical Mineral|critical mineral]] demand can recycling realistically meet, and for which elements?
 - Can Project Vault work as a market stabilizer that crowds in private investment, or will it only smooth purchases for large manufacturers?
 - Will communities accept new smelters such as the one proposed for Inola, Oklahoma, and can they get the power they need at competitive cost?
 - What demand-side tools, such as procurement or offtake support, will complement supply-side funding, given that Robertson declined to address them?

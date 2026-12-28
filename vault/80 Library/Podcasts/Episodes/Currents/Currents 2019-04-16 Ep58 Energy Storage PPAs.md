@@ -111,7 +111,7 @@ It is a practical checklist for reading or drafting a storage offtake contract, 
 - [[Storage Duration]]
 - [[Energy Arbitrage]]
 - [[Availability Payment]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Revenue Stacking]]
 - [[Merchant Storage]]
 - [[Ancillary Service]]

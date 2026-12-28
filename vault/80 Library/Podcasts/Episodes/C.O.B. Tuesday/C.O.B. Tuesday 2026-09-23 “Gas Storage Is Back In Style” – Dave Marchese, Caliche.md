@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Gas storage has moved from a [[Seasonal Spread|seasonal spread]] trade to an operational insurance product for [[Liquefied Natural Gas|LNG]] terminals and gas plants, and the 2007-era overbuild that kept rates low is now used up.
@@ -236,5 +236,5 @@ It gives a developer's working account of how storage is now priced, from the ra
 - Will term rates rise toward the 35 to 40 cents that greenfield projects need, or will brownfield expansions cap them below that?
 - Now that most terminals have contracted storage, how much smaller is the [[Henry Hub]] price response to an LNG outage?
 - Which Texas-Louisiana pipeline projects get built, and how much do they relieve the southern border constraint?
-- Can federal permitting reform define the Section 401 hurdle clearly enough to open Northeast storage and pipeline projects?
+- Can [[Permitting Reform|federal permitting reform]] define the Section 401 hurdle clearly enough to open Northeast storage and pipeline projects?
 - Who bears the cost of storage needed for firming intermittent generation as no-notice calls from gas plants grow?

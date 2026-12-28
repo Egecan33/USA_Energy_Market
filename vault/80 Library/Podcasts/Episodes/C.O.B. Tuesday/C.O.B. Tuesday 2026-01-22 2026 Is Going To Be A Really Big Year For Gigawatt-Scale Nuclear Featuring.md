@@ -136,7 +136,7 @@ It explains how a company that spans uranium and reactors thinks about supply: c
 
 - [[Nuclear Fuel Cycle]]
 - [[Front End of the Fuel Cycle]]
-- AP1000
+- [[AP1000]]
 - [[Learning Rate]]
 - [[Uranium Spot Price]]
 - [[Uranium Contracting Cycle]]

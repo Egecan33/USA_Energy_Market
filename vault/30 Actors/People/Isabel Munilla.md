@@ -10,4 +10,4 @@ updated: '2026-12-28'
 sources: []
 ---
 
-> Consultant; former [[US Department of Energy|Department of Energy]] official for critical minerals and international market development.
+> Consultant; former [[US Department of Energy|Department of Energy]] official for [[Critical Mineral|critical minerals]] and international market development.

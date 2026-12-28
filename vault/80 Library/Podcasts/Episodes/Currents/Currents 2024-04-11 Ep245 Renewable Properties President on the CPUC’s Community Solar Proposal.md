@@ -27,21 +27,21 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Developer Aaron Halimi argues that California's proposed community solar decision is dead on arrival, because it rests on avoided-cost programs that developers barely use and rejects the coalition's net value billing tariff.
+> Developer Aaron Halimi argues that California's proposed [[Community Solar|community solar]] decision is dead on arrival, because it rests on avoided-cost programs that developers barely use and rejects the coalition's net value billing tariff.
 
 [[Currents]] · 2024-04-11 · Guests: [[Aaron Halimi]] (Founder and president, Renewable Properties) · [Listen](https://www.spreaker.com/episode/ep245-renewable-properties-president-on-the-cpuc-s-community-solar-proposal--59409674) · [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)|Transcript]]
 
 ## Summary
 
-Aaron Halimi founded Renewable Properties, which develops, owns and operates small solar projects and has California as a main market, so he has a direct interest in the outcome. The host warns that this episode will be more opinionated than most. Halimi attacks a proposed decision of the [[California Public Utilities Commission]] on community solar. He says it would build the program on two existing price methods, [[Public Utility Regulatory Policies Act|PURPA]] [[Avoided Cost|avoided cost]] and ReMAT, which have been used only rarely because the economics do not work for developers. Since a community solar developer must also give subscribers a discount, he reads the proposal as PURPA minus. The alternative he supports is the net value billing tariff, put forward by the Coalition for Community Solar Access with ratepayer advocates, environmental justice groups, labor and home builders. It would pay hourly values from the [[Avoided Cost Calculator|avoided cost calculator]], the same method the commission used in its recent [[Net Energy Metering|net metering]] reform, and would require storage so that energy moves from midday to 6 to 10 p.m. in the three hottest months. He argues that this is faster than waiting for the transmission queue. He also rejects the proposal's claim that community solar conflicts with PURPA and federal [[Frequency Regulation|regulation]], pointing to more than 20 states with programs and no federal intervention, and to testimony by former [[Federal Energy Regulatory Commission|FERC]] chairman Norman Bay. The last part covers his company's move into charging depots for medium and heavy trucks. The skills carry over from small solar, since sites, permits and distribution [[Interconnection|interconnection]] are the core work. He names people, capital and then grid capacity as the limits. The company had not yet built a depot.
+Aaron Halimi founded Renewable Properties, which develops, owns and operates small solar projects and has California as a main market, so he has a direct interest in the outcome. The host warns that this episode will be more opinionated than most. Halimi attacks a proposed decision of the [[California Public Utilities Commission]] on [[Community Solar|community solar]]. He says it would build the program on two existing price methods, [[Public Utility Regulatory Policies Act|PURPA]] [[Avoided Cost|avoided cost]] and ReMAT, which have been used only rarely because the economics do not work for developers. Since a community solar developer must also give subscribers a discount, he reads the proposal as PURPA minus. The alternative he supports is the net value billing tariff, put forward by the Coalition for Community Solar Access with ratepayer advocates, environmental justice groups, labor and home builders. It would pay hourly values from the [[Avoided Cost Calculator|avoided cost calculator]], the same method the commission used in its recent [[Net Energy Metering|net metering]] reform, and would require storage so that energy moves from midday to 6 to 10 p.m. in the three hottest months. He argues that this is faster than waiting for the transmission queue. He also rejects the proposal's claim that community solar conflicts with PURPA and federal [[Frequency Regulation|regulation]], pointing to more than 20 states with programs and no federal intervention, and to testimony by former [[Federal Energy Regulatory Commission|FERC]] chairman Norman Bay. The last part covers his company's move into charging depots for medium and heavy trucks. The skills carry over from small solar, since sites, permits and distribution [[Interconnection|interconnection]] are the core work. He names people, capital and then grid capacity as the limits. The company had not yet built a depot.
 
 ## Why It Matters
 
-It records the developer side of a fight over how California would pay for community solar, and his main point is that the price method decides whether projects get built. No one from the commission, the utilities or other critics is heard, and the episode does not explain their cost arguments, so it should be paired with the decision itself. Outside the episode: the commission adopted a final decision in May 2024 that largely kept its proposed approach.
+It records the developer side of a fight over how California would pay for [[Community Solar|community solar]], and his main point is that the price method decides whether projects get built. No one from the commission, the utilities or other critics is heard, and the episode does not explain their cost arguments, so it should be paired with the decision itself. Checked 2026-12-28 against Decision 24-05-065 and press reports: on May 30, 2024 the commission voted 3 to 1 to reject the net value billing tariff and start its own Community Renewable Energy Program.
 
 ## Episode Map
 
-- [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000108|1:08]] **Renewable Properties:** Halimi describes a developer and owner of small-scale utility and community solar in 15 states, with California a primary focus.
+- [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000108|1:08]] **Renewable Properties:** Halimi describes a developer and owner of small-scale utility and [[Community Solar|community solar]] in 15 states, with California a primary focus.
 - [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000312|3:12]] **The proposed decision:** The commission would rely on [[Public Utility Regulatory Policies Act|PURPA]] [[Avoided Cost|avoided cost]] and ReMAT and pass over the net value billing tariff.
 - [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000535|5:35]] **Why the economics fail:** Subscribers must receive a discount, so revenue would fall below a price that already fails to attract projects.
 - [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000757|7:57]] **The net value billing tariff:** Hourly avoided cost values and mandatory storage would pay for energy when the California grid needs it.
@@ -50,7 +50,7 @@ It records the developer side of a fight over how California would pay for commu
 
 ## Key Claims
 
-- The California commission's 2024 proposed decision on community solar would rely on [[Public Utility Regulatory Policies Act|PURPA]] [[Avoided Cost|avoided cost]] and ReMAT, two long-standing programs that have seen little use because their prices do not work for project developers. (Aaron Halimi, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000312|Currents 3:12]]; fact, medium confidence)
+- The California commission's 2024 proposed decision on [[Community Solar|community solar]] would rely on [[Public Utility Regulatory Policies Act|PURPA]] [[Avoided Cost|avoided cost]] and ReMAT, two long-standing programs that have seen little use because their prices do not work for project developers. (Aaron Halimi, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000312|Currents 3:12]]; fact, medium confidence)
   > That's primarily due to the economics being infeasible uh for project developers
 - The proposed California community solar rule appears to pay avoided cost minus a further amount, because developers must sell the [[Universal Bill Credit|bill credit]] to subscribers at a discount. Halimi says the text is light on details and this is what it implies. (Aaron Halimi, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000535|Currents 5:35]]; mechanism, medium confidence)
   > light on details, but infers that it would be a PURPA minus program
@@ -84,7 +84,7 @@ It records the developer side of a fight over how California would pay for commu
 | Projects developed by Renewable Properties to date | a little over 155 | MW | 2024-04 | United States | Aaron Halimi | [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000211\|Currents 2:11]] |
 | Number of projects developed by Renewable Properties to date | 38 | projects | 2024-04 | United States | Aaron Halimi | [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000211\|Currents 2:11]] |
 | Renewable Properties projects entering construction in the next six to nine months | about 100 | MW | 2024-04 | United States | Aaron Halimi | [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000211\|Currents 2:11]] |
-| States that have adopted community solar | over 20 | states | 2024-04 | United States | Aaron Halimi | [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t001109\|Currents 11:09]] |
+| States that have adopted [[Community Solar\|community solar]] | over 20 | states | 2024-04 | United States | Aaron Halimi | [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t001109\|Currents 11:09]] |
 | Size of a medium and heavy-duty EV charging depot | 2 to 5 | MW | 2024-04 | California | Aaron Halimi | [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t001532\|Currents 15:32]] |
 | First fleet milestone for zero-emission vehicles in California, as stated | 10 | percent | 2025 | California | Aaron Halimi | [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t001643\|Currents 16:43]] |
 
@@ -95,7 +95,7 @@ It records the developer side of a fight over how California would pay for commu
 
 ## Disagreements
 
-- **Which price method California community solar should use:** The net value billing tariff with hourly values and required storage would work, while [[Public Utility Regulatory Policies Act|PURPA]] [[Avoided Cost|avoided cost]] and ReMAT have already failed to scale. Against: The [[California Public Utilities Commission]]'s proposed decision (Aaron Halimi, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000639|Currents 6:39]])
+- **Which price method California [[Community Solar|community solar]] should use:** The net value billing tariff with hourly values and required storage would work, while [[Public Utility Regulatory Policies Act|PURPA]] [[Avoided Cost|avoided cost]] and ReMAT have already failed to scale. Against: The [[California Public Utilities Commission]]'s proposed decision (Aaron Halimi, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000639|Currents 6:39]])
 - **Whether community solar conflicts with PURPA:** Programs run in more than 20 states without federal intervention, so the claim of a conflict is factually wrong. Against: The California Public Utilities Commission, which said in the proposed decision that community solar conflicts with PURPA and [[Federal Energy Regulatory Commission|FERC]] rules (Aaron Halimi, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t001109|Currents 11:09]])
 
 ## Concepts
@@ -114,7 +114,7 @@ It records the developer side of a fight over how California would pay for commu
 
 - [[California Public Utilities Commission]] (agency)
 - Renewable Properties (company)
-- Coalition for Community Solar Access (organization)
+- Coalition for [[Community Solar]] Access (organization)
 - [[Federal Energy Regulatory Commission]] (agency)
 - [[Public Utility Regulatory Policies Act]] (law)
 - Advanced Clean Fleets (law)
@@ -125,12 +125,12 @@ It records the developer side of a fight over how California would pay for commu
 
 ## Referenced Sources
 
-- [[California Public Utilities Commission]] proposed decision on community solar (2024), California Public Utilities Commission (other, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000312|Currents 3:12]])
+- [[California Public Utilities Commission]] proposed decision on [[Community Solar|community solar]] (2024), California Public Utilities Commission (other, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t000312|Currents 3:12]])
 - Testimony on community solar and [[Public Utility Regulatory Policies Act|PURPA]] filed with the Coalition for Community Solar Access, Norman Bay (other, [[Currents 2024-04-11 Ep245 Renewable Properties President on the CPUC’s Community Solar Proposal (Transcript)#^t001214|Currents 12:14]])
 
 ## Open Questions
 
 - What would the net value billing tariff cost customers who do not subscribe, compared with the commission's approach?
-- What price per kilowatt-hour would developers need for community solar with storage in California?
+- What price per kilowatt-hour would developers need for [[Community Solar|community solar]] with storage in California?
 - On what legal reasoning did the commission find a conflict between community solar and [[Public Utility Regulatory Policies Act|PURPA]]?
 - How much distribution capacity is left in California's industrial parks for truck charging depots of 2 to 5 MW?

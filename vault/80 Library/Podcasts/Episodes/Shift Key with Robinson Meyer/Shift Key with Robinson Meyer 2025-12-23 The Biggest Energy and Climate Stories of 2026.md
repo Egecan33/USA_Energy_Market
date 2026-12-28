@@ -59,7 +59,7 @@ The transmission argument gives a testable reason why a coalition that failed a 
   > it's extremely unlikely that you will see Democrats in the Northeast pushing for the [[Constitution Pipeline|constitution pipeline]]
 - Emily Pontecorvo does not expect the US climate movement to make a big comeback in 2026; its groups will keep working locally, on building codes and in utility commission cases, without a visible plan for the next national push. (Emily Pontecorvo, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t001629|Shift Key with Robinson Meyer 16:29]]; opinion, medium confidence)
   > I don't see the environmental movement or the climate movement making a big comeback in 2026 specifically
-- Some California cities are adopting a rule that a broken air conditioner must be replaced with a heat pump that both heats and cools. An advocate Pontecorvo interviewed did not want to discuss whether bills would rise in the near term. (Emily Pontecorvo, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t001835|Shift Key with Robinson Meyer 18:35]]; fact, high confidence)
+- Some California cities are adopting a rule that a broken air conditioner must be replaced with a [[Heat Pump|heat pump]] that both heats and cools. An advocate Pontecorvo interviewed did not want to discuss whether bills would rise in the near term. (Emily Pontecorvo, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t001835|Shift Key with Robinson Meyer 18:35]]; fact, high confidence)
   > if your air conditioner dies, you have to put in a heat pump that can both heat and cool
 - Robinson Meyer argues that if US politics turns from prices to unemployment, which stood at 4.6% in December 2025, ideas for creating economic activity through decarbonization would return quickly. (Robinson Meyer, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t002044|Shift Key with Robinson Meyer 20:44]]; opinion, low confidence)
   > all the ideas about generating economic activity by doing kind of pro-social decarbonization activities are going to swing right back into the conversation
@@ -69,7 +69,7 @@ The transmission argument gives a testable reason why a coalition that failed a 
   > nuclear policy really ends up trying to benefit these advanced designs, these designs that haven't been tested yet
 - The [[SPEED Act]] permitting bill passed the House in December 2025 with amendments that drove away what clean energy support it had. In its original form it was backed by essentially the whole oil and gas industry, which also wants to stop presidents from cancelling projects at will. (Matthew Zeitlin, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t002530|Shift Key with Robinson Meyer 25:30]]; fact, medium confidence)
   > it has all these amendments that has caused the clean energy industry to the extent it had embraced it at all to run away from it
-- Sources told a [[Heatmap]] journalist repeatedly that the best thing that could happen for renewable energy under Trump is more transmission, won through a permitting reform law. Whether such a bill reaches the president's desk was called a toss-up. (Unclear speaker, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t002630|Shift Key with Robinson Meyer 26:30]]; opinion, medium confidence)
+- Sources told a [[Heatmap]] journalist repeatedly that the best thing that could happen for renewable energy under Trump is more transmission, won through a [[Permitting Reform|permitting reform]] law. Whether such a bill reaches the president's desk was called a toss-up. (Unclear speaker, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t002630|Shift Key with Robinson Meyer 26:30]]; opinion, medium confidence)
   > the best thing that could happen for renewable energy under Trump is getting like help for transmission
 - The Climate United lawsuit over the [[Environmental Protection Agency|EPA]]'s attempt to claw back $20 billion for green banks may reach the [[US Supreme Court|Supreme Court]] and settle how far a president can cancel spending under the Impoundment Control Act, Emily Pontecorvo says. (Emily Pontecorvo, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t002741|Shift Key with Robinson Meyer 27:41]]; fact, high confidence)
   > the EPA is trying to claw back this 20 billion dollars meant for to set up a bunch of green banks around the country
@@ -132,7 +132,7 @@ The transmission argument gives a testable reason why a coalition that failed a 
 - [[Energy Affordability]]
 - [[Small Modular Reactor]]
 - [[Microreactor]]
-- Fusion Power
+- [[Fusion Energy]]
 - [[Project Certainty]]
 - [[Interregional Transmission Planning]]
 - [[Transmission Cost Allocation]]
@@ -165,7 +165,7 @@ The transmission argument gives a testable reason why a coalition that failed a 
 ## Referenced Sources
 
 - Obama Supported It. The Left in Canada and Norway Does. Why Don't Democrats? (New York Times op-ed), Matthew Yglesias (other, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t000319|Shift Key with Robinson Meyer 3:19]])
-- [[Heatmap]] story on California cities' heat pump rules, Emily Pontecorvo (other, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t001835|Shift Key with Robinson Meyer 18:35]])
+- [[Heatmap]] story on California cities' [[Heat Pump|heat pump]] rules, Emily Pontecorvo (other, [[Shift Key with Robinson Meyer 2025-12-23 The Biggest Energy and Climate Stories of 2026 (Transcript)#^t001835|Shift Key with Robinson Meyer 18:35]])
 
 ## Open Questions
 

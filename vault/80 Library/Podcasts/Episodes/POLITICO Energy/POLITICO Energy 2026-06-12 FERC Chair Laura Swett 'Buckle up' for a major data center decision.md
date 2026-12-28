@@ -27,7 +27,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Days before [[Federal Energy Regulatory Commission|FERC]]'s large-load action, Chair Laura Swett says data centers must pay their own way, FERC will stay inside its jurisdiction, [[PJM Interconnection|PJM]] need not be broken up yet, and states' [[Clean Water Act]] vetoes should end.
@@ -50,7 +50,7 @@ It records the [[Federal Energy Regulatory Commission|FERC]] chair's stated posi
 - [[POLITICO Energy 2026-06-12 FERC Chair Laura Swett 'Buckle up' for a major data center decision (Transcript)#^t000630|6:30]] **Federal and state jurisdiction:** Swett says she will stay within jurisdiction drawn by Congress and the courts, responds to Mark Christie's criticism, and recounts state concerns raised through [[National Association of Regulatory Utility Commissioners|NARUC]].
 - [[POLITICO Energy 2026-06-12 FERC Chair Laura Swett 'Buckle up' for a major data center decision (Transcript)#^t001006|10:06]] **[[Co-Location|Co-location]] and [[Interconnection|interconnection]] queues:** Swett says grid connection is commercially preferable to co-location, notes firms considering islanding and calls expedited queues a short-term fix.
 - [[POLITICO Energy 2026-06-12 FERC Chair Laura Swett 'Buckle up' for a major data center decision (Transcript)#^t001107|11:07]] **Relations with the administration:** Swett describes contacts with [[Chris Wright|Secretary Wright]] and the White House as respectful and says no one has pressed her to act against her judgment.
-- [[POLITICO Energy 2026-06-12 FERC Chair Laura Swett 'Buckle up' for a major data center decision (Transcript)#^t001216|12:16]] **[[PJM Interconnection|PJM]] governance and a possible breakup:** Swett describes a July technical conference, declines to forecast a PJM breakup and praises the board's revised [[Reliability Backstop Procurement|backstop procurement]] proposal.
+- [[POLITICO Energy 2026-06-12 FERC Chair Laura Swett 'Buckle up' for a major data center decision (Transcript)#^t001216|12:16]] **[[RTO Governance|PJM governance]] and a possible breakup:** Swett describes a July technical conference, declines to forecast a [[PJM Interconnection|PJM]] breakup and praises the board's revised [[Reliability Backstop Procurement|backstop procurement]] proposal.
 - [[POLITICO Energy 2026-06-12 FERC Chair Laura Swett 'Buckle up' for a major data center decision (Transcript)#^t001457|14:57]] **Gas permitting and [[Clean Water Act]] vetoes:** Swett wants to cut FERC processes not required by law and asks Congress to end state Clean Water Act permit denials for federal projects, which she says also block transmission.
 
 ## Key Claims

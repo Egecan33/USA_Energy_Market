@@ -10,4 +10,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> Host of Energy Security Cubed.
+> Host of [[Energy Security]] Cubed.

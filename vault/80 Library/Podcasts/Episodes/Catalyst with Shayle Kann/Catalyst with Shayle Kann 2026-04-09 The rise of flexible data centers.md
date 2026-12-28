@@ -48,7 +48,7 @@ The episode moves the question from whether AI computing can bend to whether uti
 - [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t001505|15:05]] **The economics of curtailing GPUs:** Bill savings rarely justify lost tokens, but connection speed and size can.
 - [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t001939|19:39]] **Which workloads can bend:** An 18 to 55% range across workload types, and demonstrations of throttling and moving work.
 - [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t002407|24:07]] **A problem with many parties:** Owner, operator, tenant, inference service and end user all have to act together at the grid connection.
-- [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t002818|28:18]] **On-site power and hybrid AI factories:** Bridge power can be coordinated with compute flexibility and later serve the grid.
+- [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t002818|28:18]] **On-site power and hybrid AI factories:** [[Bridge Power|Bridge power]] can be coordinated with compute flexibility and later serve the grid.
 - [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t003145|31:45]] **A dispatch curve inside the [[Data Center|data center]]:** Workload flexibility first, then batteries and generators, in an order that changes over time.
 - [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t003658|36:58]] **Charging batteries, and what comes next:** Large on-site batteries themselves require [[Load Flexibility|load flexibility]]; a 100 MW flexible facility is planned for later in 2026.
 
@@ -86,7 +86,7 @@ The episode moves the question from whether AI computing can bend to whether uti
   > we showcased migrating AI workloads from one location, Virginia, to another, Chicago
 - A flexible data center needs its owner, operator, cloud tenant, inference service and end user to act together so that net withdrawal at the [[Point of Interconnection|point of interconnection]] follows the grid [[Signal Energy|signal]]. Sivaram says they will cooperate once the grid offers a real economic reward. (Varun Sivaram, [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t002612|Catalyst with Shayle Kann 26:12]]; mechanism, medium confidence)
   > all of those layers have to work together so that the data center at the point of common coupling
-- Sivaram argues data centers should not stay off-grid for good, because the system would lose what he calls its biggest source of anchor tenant revenue. He accepts [[Behind-the-Meter Generation|on-site generation]] as rational bridge power in the near term. (Varun Sivaram, [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t002928|Catalyst with Shayle Kann 29:28]]; opinion, medium confidence)
+- Sivaram argues data centers should not stay off-grid for good, because the system would lose what he calls its biggest source of anchor tenant revenue. He accepts [[Behind-the-Meter Generation|on-site generation]] as rational [[Bridge Power|bridge power]] in the near term. (Varun Sivaram, [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t002928|Catalyst with Shayle Kann 29:28]]; opinion, medium confidence)
   > the system loses their biggest source of anchor tenant revenue
 - [[NVIDIA]]'s DSX reference design for AI factories includes a flexibility element with Emerald AI as a software partner. Emerald and six large US power companies say sites with bridge power will be treated as hybrid AI factories that can serve the grid as one unit. (Varun Sivaram, [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t003034|Catalyst with Shayle Kann 30:34]]; fact, medium confidence)
   > even if you are putting on bridge power, we're gonna incorporate that into the DSX reference design
@@ -94,6 +94,8 @@ The episode moves the question from whether AI computing can bend to whether uti
   > if you need to flex down 20%, it actually might make more sense in most cases just to do the workload flex
 - A 200 MW data center with a 200 MW connection cannot charge a large on-site battery at full load. It needs either a bigger connection or workload flexibility to make room for charging. (Shayle Kann, [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t003658|Catalyst with Shayle Kann 36:58]]; mechanism, high confidence)
   > you need to figure out how to be flexible on your power consumption from the data center
+- Sivaram hopes that data center flexibility takes off in late 2026 and 2027, once more utilities offer differentiated service tiers with faster and larger connections, and that it then helps with connection speed, rates and reliability at once. His company sells the software for it. (Varun Sivaram, [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t003905|Catalyst with Shayle Kann 39:05]]; forecast, low confidence)
+  > late 2026 and 2027, this really takes off
 
 ## Numbers
 
@@ -102,7 +104,7 @@ The episode moves the question from whether AI computing can bend to whether uti
 | Forecast increase in summer [[Peak Demand\|peak demand]] ([[North American Electric Reliability Corporation\|NERC]], as cited) | 224 | GW | 2026-01 | NERC footprint | Varun Sivaram | [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t000412\|Catalyst with Shayle Kann 4:12]] |
 | [[Data Center\|Data center]] share of [[PJM Interconnection\|PJM]] projected peak [[Load Growth\|load growth]] | 94 | percent | 2026 | PJM | Varun Sivaram | [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t000412\|Catalyst with Shayle Kann 4:12]] |
 | Upper forecast of data center share of US power ([[Electric Power Research Institute\|EPRI]], as cited) | up to 17 | percent | 2030 | United States | Varun Sivaram | [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t000412\|Catalyst with Shayle Kann 4:12]] |
-| Grid utilization during most of the year | roughly 50 or less | percent | 2026 | United States | Varun Sivaram | [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t000739\|Catalyst with Shayle Kann 7:39]] |
+| [[System Utilization\|Grid utilization]] during most of the year | roughly 50 or less | percent | 2026 | United States | Varun Sivaram | [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t000739\|Catalyst with Shayle Kann 7:39]] |
 | Unused grid capacity open to flexible data centers, as claimed | more than 100 | GW | 2026 | United States | Varun Sivaram | [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t000739\|Catalyst with Shayle Kann 7:39]] |
 | [[Google]]'s contracted flexible capacity | 1 | GW | 2026 | United States | Varun Sivaram | [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t001254\|Catalyst with Shayle Kann 12:54]] |
 | Curtailment implied by a lower service tier, rough estimate | 50 to 200 | hours per year | 2026 | United States | Varun Sivaram | [[Catalyst with Shayle Kann 2026-04-09 The rise of flexible data centers (Transcript)#^t001505\|Catalyst with Shayle Kann 15:05]] |
@@ -183,4 +185,4 @@ The episode moves the question from whether AI computing can bend to whether uti
 - Does the 18 to 55% flexibility range hold outside demonstrations, with paying customers and tight service agreements?
 - Who pays, and who is liable, when one layer of the owner, cloud, inference and end-user chain does not respond?
 - How much of the claimed 100 GW of unused capacity sits where data centers want to connect?
-- Will on-site bridge power join the grid later, or become permanent?
+- Will on-site [[Bridge Power|bridge power]] join the grid later, or become permanent?

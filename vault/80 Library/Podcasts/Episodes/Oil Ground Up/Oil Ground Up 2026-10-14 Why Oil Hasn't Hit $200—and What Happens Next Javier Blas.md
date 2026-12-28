@@ -20,7 +20,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Oil never hit $200 in the 2026 Hormuz crisis because China left the seaborne market, reserves flowed and traders ran dark shuttles, while $30-a-barrel freight split the global market into regional ones.
@@ -231,7 +231,7 @@ US crude and products now clear the Atlantic and Asian markets at the margin, so
 - **Whether reported Hormuz transits are real:** Transit volumes up to 16 million b/d on a seven-day basis were real. Against: Twitter naysayers disputing the numbers or alleging double counting (Rory Johnston, [[Oil Ground Up 2026-10-14 Why Oil Hasn't Hit $200—and What Happens Next Javier Blas (Transcript)#^t003843|Oil Ground Up 38:43]])
 - **Future of tanker rates:** Shipping markets go vertical then collapse, so rates will come down a lot. Against: Ship owners who say rates will not collapse (Javier Blas, [[Oil Ground Up 2026-10-14 Why Oil Hasn't Hit $200—and What Happens Next Javier Blas (Transcript)#^t005154|Oil Ground Up 51:54]])
 - **Saudi Arabia's Hormuz stance:** Saudi Arabia could have run shuttles but chose not to, possibly as a shadow cut. Against: The view that the East-West Pipeline alone explains Saudi absence, and US government unhappiness that Riyadh did not join [[Abu Dhabi National Oil Company|ADNOC]] (Javier Blas, [[Oil Ground Up 2026-10-14 Why Oil Hasn't Hit $200—and What Happens Next Javier Blas (Transcript)#^t010917|Oil Ground Up 1:09:17]])
-- **Peak oil demand:** Demand will flatten, not peak and fall, with some continued growth. Against: Peak oil advocates (Javier Blas, [[Oil Ground Up 2026-10-14 Why Oil Hasn't Hit $200—and What Happens Next Javier Blas (Transcript)#^t011129|Oil Ground Up 1:11:29]])
+- **[[Peak Oil Demand|Peak oil demand]]:** Demand will flatten, not peak and fall, with some continued growth. Against: Peak oil advocates (Javier Blas, [[Oil Ground Up 2026-10-14 Why Oil Hasn't Hit $200—and What Happens Next Javier Blas (Transcript)#^t011129|Oil Ground Up 1:11:29]])
 
 ## Concepts
 

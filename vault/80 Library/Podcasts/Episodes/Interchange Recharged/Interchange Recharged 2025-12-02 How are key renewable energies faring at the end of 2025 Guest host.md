@@ -41,12 +41,12 @@ Guest host Bridget van Dorsten, a hydrogen analyst at [[Wood Mackenzie]], replay
 
 ## Why It Matters
 
-It is a useful year-end check on which hydrogen projects were moving: those with an offtaker or a mandate. The clips date from earlier in 2025, and the wind discussion describes a House draft; outside the episode, the enacted law set different wind deadlines, so do not take 2028 as the current rule, although van Dorsten still speaks of a 2028 tax credit window in her December update. Several speakers have a stake: Dell invests in gas and [[Liquefied Natural Gas|LNG]], and Plack works on geothermal for federal and utility clients.
+It is a useful year-end check on which hydrogen projects were moving: those with an offtaker or a mandate. The clips date from earlier in 2025, and the wind discussion describes a House draft. Checked 2026-12-28 against [[IRS Notice 2025-42]]: the enacted law ends the credit for wind [[Placed-in-Service Date|placed in service]] after 2027, unless construction begins by [[Wind and Solar Construction-Start Deadline|July 4]], 2026, so do not take 2028 as the current rule, although van Dorsten still speaks of a 2028 tax credit window in her December update. Several speakers have a stake: Dell invests in gas and [[Liquefied Natural Gas|LNG]], and Plack works on geothermal for federal and utility clients.
 
 ## Episode Map
 
 - [[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)#^t000214|2:14]] **Oil majors step back:** [[BP]], Shell and Equinor cut renewable investment, and Ellacott and Dell discuss what worked better.
-- [[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)#^t000844|8:44]] **Hydrogen: cost and mandates:** The green premium is large, and only Europe has legislated demand.
+- [[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)#^t000844|8:44]] **Hydrogen: cost and mandates:** The [[Green Premium|green premium]] is large, and only Europe has legislated demand.
 - [[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)#^t001526|15:26]] **Hydrogen update, December 2025:** Delays and withdrawals in the US and Europe, with progress where offtake is firm.
 - [[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)#^t001953|19:53]] **Geothermal:** Tax support survived, and federal customers value on-site, round-the-clock supply.
 - [[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)#^t002620|26:20]] **Wind and the House tax bill:** In May 2025 foreign entity rules and a 2028 in-service date alarmed developers.
@@ -90,6 +90,8 @@ It is a useful year-end check on which hydrogen projects were moving: those with
   > it tanked uh announced turbine order intake
 - Wind projects usually need 18 to 24 months from the turbine order announcement to delivery, so the House draft's end-2028 in-service date left little room. He also supposes that megaprojects such as the 3.5 GW [[SunZia]] tie up some of the few suitable cranes. (Stephen Maldonado, [[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)#^t003254|Interchange Recharged 32:54]]; mechanism, medium confidence)
   > from the time of announcement to turbine delivery is usually between 18 and 24 months
+- The EU's RED III rules create real demand for green hydrogen: refiners such as Repsol and TotalEnergies have confirmed that it is their most competitive way to comply, although many member states are late in writing the directive into law and penalties remain unclear. (Bridget van Dorsten, [[Interchange Recharged 2025-12-02 How are key renewable energies faring at the end of 2025 Guest host (Transcript)#^t001847|Interchange Recharged 18:47]]; fact, medium confidence)
+  > green hydrogen is their most competitive route to regulatory compliance
 
 ## Numbers
 
@@ -125,9 +127,9 @@ It is a useful year-end check on which hydrogen projects were moving: those with
 - [[Capital Discipline]]
 - [[Liquefied Natural Gas]]
 - Low-Carbon Hydrogen
-- Green Premium
+- [[Green Premium]]
 - Hydrogen Hub
-- Carbon Border Adjustment
+- [[Carbon Border Adjustment]]
 - [[Final Investment Decision]]
 - [[Beginning of Construction]]
 - Winner's Curse

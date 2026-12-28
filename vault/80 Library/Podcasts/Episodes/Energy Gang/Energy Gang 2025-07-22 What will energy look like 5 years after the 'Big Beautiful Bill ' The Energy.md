@@ -51,7 +51,7 @@ It is a dated set of expectations that can be checked in 2030: wind and solar gr
 - [[Energy Gang 2025-07-22 What will energy look like 5 years after the 'Big Beautiful Bill ' The Energy (Transcript)#^t003921|39:21]] **The rush to start construction:** Wind and solar developers race the deadlines while the definition of [[Beginning of Construction|construction start]] is uncertain.
 - [[Energy Gang 2025-07-22 What will energy look like 5 years after the 'Big Beautiful Bill ' The Energy (Transcript)#^t004454|44:54]] **Nuclear, geothermal, hydrogen and [[Carbon Capture and Storage|carbon capture]]:** Nuclear credits were restored, hydrogen eligibility was cut short and carbon capture gained.
 - [[Energy Gang 2025-07-22 What will energy look like 5 years after the 'Big Beautiful Bill ' The Energy (Transcript)#^t005330|53:30]] **Climate consequences:** The loss is acceleration; Swiss Re scenarios put a large GDP cost on warming above three degrees.
-- [[Energy Gang 2025-07-22 What will energy look like 5 years after the 'Big Beautiful Bill ' The Energy (Transcript)#^t010934|1:09:34]] **Rare earths price floor:** Crooks praises the federal stake and price floor for the Mountain Pass mine as a way to break a price cycle.
+- [[Energy Gang 2025-07-22 What will energy look like 5 years after the 'Big Beautiful Bill ' The Energy (Transcript)#^t010934|1:09:34]] **[[Critical Mineral|Rare earths]] price floor:** Crooks praises the federal stake and price floor for the Mountain Pass mine as a way to break a price cycle.
 
 ## Key Claims
 
@@ -161,7 +161,7 @@ It is a dated set of expectations that can be checked in 2030: wind and solar gr
 - [[Levelized Cost of Energy]]
 - Corporate Average Fuel Economy
 - Green Hydrogen
-- Critical Mineral Price Floor
+- [[Critical Mineral]] Price Floor
 
 ## Entities
 

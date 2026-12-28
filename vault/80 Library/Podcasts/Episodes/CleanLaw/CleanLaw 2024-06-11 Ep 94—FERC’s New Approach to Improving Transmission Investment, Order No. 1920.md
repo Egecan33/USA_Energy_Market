@@ -36,7 +36,7 @@ updated: '2026-12-28'
 
 ## Why It Matters
 
-It shows where to look when a regional plan says that little is needed: the load, retirement and value-of-lost-load assumptions, and who supplied them. For anyone following [[FERC Order 1920|Order 1920]] compliance, the tests are the default [[Transmission Cost Allocation|cost allocation method]] and whether plans lead to selected projects. Outside the episode, [[Federal Energy Regulatory Commission|FERC]] later amended the rule in Orders 1920-A and 1920-B, so check the current text before relying on details.
+It shows where to look when a regional plan says that little is needed: the load, retirement and value-of-lost-load assumptions, and who supplied them. For anyone following [[FERC Order 1920|Order 1920]] compliance, the tests are the default [[Transmission Cost Allocation|cost allocation method]] and whether plans lead to selected projects. Checked 2026-12-28 against the Federal Register: [[Federal Energy Regulatory Commission|FERC]] later changed and clarified the rule in [[FERC Order 1920-A|Order 1920-A]] (November 21, 2024) and [[FERC Order 1920-B|Order 1920-B]] (April 11, 2025), so check the current text before relying on details.
 
 ## Episode Map
 

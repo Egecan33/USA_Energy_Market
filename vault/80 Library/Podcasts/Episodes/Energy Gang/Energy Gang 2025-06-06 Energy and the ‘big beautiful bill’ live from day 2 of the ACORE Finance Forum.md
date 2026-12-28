@@ -36,11 +36,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-Ed Crooks and Amy Myers Jaffe record at the [[American Council on Renewable Energy|ACORE]] Finance Forum while the Senate drafts its answer to the House reconciliation bill. Joseph Webster of the Atlantic Council speaks first, on China. He treats Chinese equipment as a real but case-by-case risk: internet-connected parts such as inverters matter more than panels, and he knows of no documented attack. He prefers deterrence and spot checks to blanket bans, but expects connected Chinese parts to have to come out within five years. He sorts views of AI into sprinters, marathoners and skeptics. The sprinter view favors whatever can be built fastest, and he calls it incoherent for the US to hold back solar, wind and batteries while favoring gas. Seth Hanlon, who helped run the tax credit guidance at [[US Department of the Treasury|Treasury]], and Lesley Hunter of ACORE then take up the bill. Hanlon says the foreign entity rules reach every part and raw material, and Hunter says many companies could not administer them. Hanlon thinks the authors knew this, and that the rules amount to repeal presented as a gradual phase-out. Hunter calls the requirement to start construction within 60 days very onerous, and explains that capital raised by selling credits makes up a third to two thirds of a project's funding. Both want clear rules, and Hunter wants time to adjust. In the closing talk the hosts broadly agree that credits for mature technologies should end, since they add political risk to the cost of capital, but over years and not two months. They also fault Washington for pulling in different directions on AI, tax, tariffs and permitting. Jaffe adds that subsidies for electric car buyers are hard to defend beside Medicaid.
+Ed Crooks and Amy Myers Jaffe record at the [[American Council on Renewable Energy|ACORE]] Finance Forum while the Senate drafts its answer to the House [[Budget Reconciliation|reconciliation bill]]. Joseph Webster of the Atlantic Council speaks first, on China. He treats Chinese equipment as a real but case-by-case risk: internet-connected parts such as inverters matter more than panels, and he knows of no documented attack. He prefers deterrence and spot checks to blanket bans, but expects connected Chinese parts to have to come out within five years. He sorts views of AI into sprinters, marathoners and skeptics. The sprinter view favors whatever can be built fastest, and he calls it incoherent for the US to hold back solar, wind and batteries while favoring gas. Seth Hanlon, who helped run the tax credit guidance at [[US Department of the Treasury|Treasury]], and Lesley Hunter of ACORE then take up the bill. Hanlon says the foreign entity rules reach every part and raw material, and Hunter says many companies could not administer them. Hanlon thinks the authors knew this, and that the rules amount to repeal presented as a gradual phase-out. Hunter calls the requirement to start construction within 60 days very onerous, and explains that capital raised by selling credits makes up a third to two thirds of a project's funding. Both want clear rules, and Hunter wants time to adjust. In the closing talk the hosts broadly agree that credits for mature technologies should end, since they add political risk to the cost of capital, but over years and not two months. They also fault Washington for pulling in different directions on AI, tax, tariffs and permitting. Jaffe adds that subsidies for electric car buyers are hard to defend beside Medicaid.
 
 ## Why It Matters
 
-It records what the clean energy side was asking for just before the Senate text appeared: bright-line foreign entity rules, a named list of strategic components, and an end to the 60-day construction deadline. It also explains why credit changes hit financing at once, because many developers sell credits to raise capital. [[American Council on Renewable Energy|ACORE]] hosted the show and lobbies on this bill, and Hanlon helped write the rules being replaced, so the case for the House text is mostly absent. Outside knowledge, not from the episode: the bill was signed on [[Wind and Solar Construction-Start Deadline|July 4]], 2025, earlier than Hanlon expected.
+It records what the clean energy side was asking for just before the Senate text appeared: bright-line foreign entity rules, a named list of strategic components, and an end to the 60-day construction deadline. It also explains why credit changes hit financing at once, because many developers sell credits to raise capital. [[American Council on Renewable Energy|ACORE]] hosted the show and lobbies on this bill, and Hanlon helped write the rules being replaced, so the case for the House text is mostly absent. Checked 2026-12-28 against the [[Internal Revenue Service|IRS]]: the bill became law on [[Wind and Solar Construction-Start Deadline|July 4]], 2025, earlier than Hanlon expected.
 
 ## Episode Map
 
@@ -94,7 +94,7 @@ It records what the clean energy side was asking for just before the Senate text
   > Two months, which is what is planned under the House version of the bill that was passed, is definitely too short
 - Jaffe says putting energy into one large bill made credits compete with Medicaid and state tax relief, and that a subsidy for buying electric cars cannot win against medical care, even though she sees competitive and security reasons for it. (Amy Myers Jaffe, [[Energy Gang 2025-06-06 Energy and the ‘big beautiful bill’ live from day 2 of the ACORE Finance Forum (Transcript)#^t010541|Energy Gang 1:05:41]]; opinion, medium confidence)
   > I certainly can't tell someone I'm taking away their support for their vital necessary medical treatments to give someone a subsidy on an electric vehicle
-- Crooks says the US is one of the most expensive places in the world to install solar, more expensive than Europe, and that permitting reform could cut costs without taking money from other priorities. (Ed Crooks, [[Energy Gang 2025-06-06 Energy and the ‘big beautiful bill’ live from day 2 of the ACORE Finance Forum (Transcript)#^t011102|Energy Gang 1:11:02]]; fact, medium confidence)
+- Crooks says the US is one of the most expensive places in the world to install solar, more expensive than Europe, and that [[Permitting Reform|permitting reform]] could cut costs without taking money from other priorities. (Ed Crooks, [[Energy Gang 2025-06-06 Energy and the ‘big beautiful bill’ live from day 2 of the ACORE Finance Forum (Transcript)#^t011102|Energy Gang 1:11:02]]; fact, medium confidence)
   > the United States is one of the most expensive jurisdictions in the world, if not the most expensive, to install new solar capacity
 
 ## Numbers
@@ -117,7 +117,7 @@ It records what the clean energy side was asking for just before the Senate text
 
 ## Predictions
 
-- [ ] The Senate's version of the reconciliation bill will be more moderate than the House's on clean energy credits. (Seth Hanlon, [[Energy Gang 2025-06-06 Energy and the ‘big beautiful bill’ live from day 2 of the ACORE Finance Forum (Transcript)#^t003339|Energy Gang 33:39]])
+- [ ] The Senate's version of the [[Budget Reconciliation|reconciliation bill]] will be more moderate than the House's on clean energy credits. (Seth Hanlon, [[Energy Gang 2025-06-06 Energy and the ‘big beautiful bill’ live from day 2 of the ACORE Finance Forum (Transcript)#^t003339|Energy Gang 33:39]])
   > the Senate bill will be more moderate than the House bill with regard to the clean energy credits
 - [ ] The reconciliation bill will most likely be enacted around the start of the August 2025 recess, not by [[Wind and Solar Construction-Start Deadline|July 4]]. **Deadline:** 2025-08-31. (Seth Hanlon, [[Energy Gang 2025-06-06 Energy and the ‘big beautiful bill’ live from day 2 of the ACORE Finance Forum (Transcript)#^t003441|Energy Gang 34:41]])
   > a lot of people are looking at the beginning of the August recess as really the most likely time that a bill might actually be enacted
@@ -152,8 +152,8 @@ It records what the clean energy side was asking for just before the Senate text
 - [[Speed to Power]]
 - [[Load Growth]]
 - [[Stranded Cost]]
-- Permitting Reform
-- Budget Reconciliation
+- [[Permitting Reform]]
+- [[Budget Reconciliation]]
 
 ## Entities
 

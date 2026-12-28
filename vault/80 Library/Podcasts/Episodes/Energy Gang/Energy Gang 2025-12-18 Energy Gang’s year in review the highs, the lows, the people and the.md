@@ -29,13 +29,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> The Energy Gang's 2025 review picks battery growth, flexible data centers and momentum on permitting as highs, and splits over whether [[Westinghouse Electric Company|Westinghouse]]'s AP1000 or small modular reactors matter more for US nuclear power.
+> The Energy Gang's 2025 review picks battery growth, flexible data centers and momentum on permitting as highs, and splits over whether [[Westinghouse Electric Company|Westinghouse]]'s [[AP1000]] or small modular reactors matter more for US nuclear power.
 
 [[Energy Gang]] · 2025-12-18 · Guests: [[Amy Myers Jaffe]] (Director, Energy, Climate Justice and Sustainability Lab, New York University), [[Shanu Mathew]] (Portfolio manager and investor), [[Melissa Lott]] (Partner for Energy Technologies, speaking in a personal capacity, [[Microsoft]]) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/b3d2eb14-c569-44b3-86c3-267c9ad89cb7.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)|Transcript]]
 
 ## Summary
 
-Host Ed Crooks and three regulars, Amy Myers Jaffe of NYU, portfolio manager Shanu Mathew and Melissa Lott, a [[Microsoft]] partner speaking in a personal capacity, trade picks for the year. The format is light, so most points are short opinions. Crooks starts with permitting reform, where the clean power and petroleum lobbies signed the same statement, though he warns the [[SPEED Act]] could still be blocked. Mathew picks flexible computing and bring-your-own capacity, which could turn data centers from a grid problem into a help. Jaffe picks electricity becoming a daily news topic; Crooks notes that power prices are now rising faster than general inflation. Lott picks batteries: just over 10 GW of US utility-scale additions in 2024 and an [[Energy Information Administration|EIA]] projection of about 18.2 GW for 2025, with a bet on more in 2026. The group adds the main risk, the foreign entity rules that now attach to storage tax credits.
+Host Ed Crooks and three regulars, Amy Myers Jaffe of NYU, portfolio manager Shanu Mathew and Melissa Lott, a [[Microsoft]] partner speaking in a personal capacity, trade picks for the year. The format is light, so most points are short opinions. Crooks starts with [[Permitting Reform|permitting reform]], where the clean power and petroleum lobbies signed the same statement, though he warns the [[SPEED Act]] could still be blocked. Mathew picks flexible computing and bring-your-own capacity, which could turn data centers from a grid problem into a help. Jaffe picks electricity becoming a daily news topic; Crooks notes that power prices are now rising faster than general inflation. Lott picks batteries: just over 10 GW of US utility-scale additions in 2024 and an [[Energy Information Administration|EIA]] projection of about 18.2 GW for 2025, with a bet on more in 2026. The group adds the main risk, the foreign entity rules that now attach to storage tax credits.
 
 On people, Mathew names Sam Altman for pushing the AI build-out from big promises to questions of financing and execution, Lott names the [[International Energy Agency|IEA]]'s Fatih Birol for his workforce work, and Crooks names New York Governor Kathy Hochul for [[Transmission Congestion|congestion]] pricing. Jaffe adds her record on [[Offshore Wind Power|offshore wind]], nuclear and a gas pipeline.
 
@@ -47,17 +47,17 @@ It records what four well-placed observers thought mattered at the end of 2025, 
 
 ## Episode Map
 
-- [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t000205|2:05]] **Highlights: permitting and [[Flexible Data Center|data center flexibility]]:** Crooks picks cross-industry support for permitting reform; Mathew picks flexible computing and bring-your-own capacity.
+- [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t000205|2:05]] **Highlights: permitting and [[Flexible Data Center|data center flexibility]]:** Crooks picks cross-industry support for [[Permitting Reform|permitting reform]]; Mathew picks flexible computing and bring-your-own capacity.
 - [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t000617|6:17]] **Electricity as the new gasoline:** Jaffe welcomes public attention to power supply; Crooks notes that prices are rising in real terms.
 - [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t000936|9:36]] **Batteries and their supply chain:** Lott celebrates record battery additions; the group weighs surviving tax credits against foreign entity rules.
 - [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t001714|17:14]] **People of the year:** Altman, Birol and Hochul are named for AI financing questions, workforce focus and [[Transmission Congestion|congestion]] pricing.
 - [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003158|31:58]] **AI tools and their limits:** Mathew is impressed by new AI tools; Jaffe's class found they work best for people who already know the answer.
-- [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003732|37:32]] **AP1000 against small modular reactors:** Crooks and Jaffe disagree on which reactor counts; Lott argues for a portfolio and Mathew asks for a built plant first.
+- [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003732|37:32]] **[[AP1000]] against small modular reactors:** Crooks and Jaffe disagree on which reactor counts; Lott argues for a portfolio and Mathew asks for a built plant first.
 - [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t004818|48:18]] **Free electrons:** Fermi's share price collapse and the possible load from self-driving cars and home robots.
 
 ## Key Claims
 
-- In late 2025 the [[American Clean Power Association]] and the American Petroleum Institute signed the same statement in favor of federal permitting reform, a sign of support across technologies. (Ed Crooks, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t000205|Energy Gang 2:05]]; fact, high confidence)
+- In late 2025 the [[American Clean Power Association]] and the American Petroleum Institute signed the same statement in favor of [[Permitting Reform|federal permitting reform]], a sign of support across technologies. (Ed Crooks, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t000205|Energy Gang 2:05]]; fact, high confidence)
   > signing on to the same statement in favor of permitting reform
 - [[Computational Load|Data center load]] can help the grid when computing is flexible, because work can be shifted across locations and time in a way an industrial plant cannot. (Shanu Mathew, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t000412|Energy Gang 4:12]]; mechanism, medium confidence)
   > the load is actually pretty flexible in terms of sense that we can move it across geography or space um or time temporally
@@ -83,7 +83,7 @@ It records what four well-placed observers thought mattered at the end of 2025, 
   > they approved permits for the Northeast Supply Enhancement Natural Gas Pipeline
 - A Cornell study found that fine particulate pollution (PM2.5) fell by about 22% after New York City began [[Transmission Congestion|congestion]] pricing in January 2025, as Lott recalls it. (Melissa Lott, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t002950|Energy Gang 29:50]]; number, medium confidence)
   > And it dropped by something like 22%
-- Crooks argues that the [[Westinghouse Electric Company|Westinghouse]] AP1000 is the only reactor likely to matter for US nuclear output in the next ten years, because it exists and is in service, and that the vast majority of proposed small modular reactors are vaporware. (Ed Crooks, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003850|Energy Gang 38:50]]; opinion, medium confidence)
+- Crooks argues that the [[AP1000|Westinghouse AP1000]] is the only reactor likely to matter for US nuclear output in the next ten years, because it exists and is in service, and that the vast majority of proposed small modular reactors are vaporware. (Ed Crooks, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003850|Energy Gang 38:50]]; opinion, medium confidence)
   > the vast majority of uh proposed SMRs, which are basically vaporware, don't exist and never will exist
 - Jaffe counters that small modular reactors were the technology of 2025: people who never considered nuclear now discuss them, and China has already built a helium-cooled pebble bed unit that resembles [[X-energy]]'s design. (Amy Myers Jaffe, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003954|Energy Gang 39:54]]; opinion, medium confidence)
   > let's not forget that the Chinese built the Pebble bed helium coolant, their HTRPM uh [[Small Modular Reactor|SMR]]
@@ -106,7 +106,7 @@ It records what four well-placed observers thought mattered at the end of 2025, 
 | [[Energy Information Administration\|EIA]] projection of utility-scale battery additions | about 18.2 | GW | 2025 | United States | Melissa Lott | [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t000936\|Energy Gang 9:36]] |
 | Price of [[Constellation Energy\|Constellation]]'s purchase of [[Calpine]], as stated | 26 | billion $ | 2025 | United States | Amy Myers Jaffe | [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t000617\|Energy Gang 6:17]] |
 | Drop in PM2.5 after New York [[Transmission Congestion\|congestion]] pricing began, citing a Cornell study | something like 22 | percent | 2025 | New York City | Melissa Lott | [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t002950\|Energy Gang 29:50]] |
-| Trump administration support for new AP1000 reactors, as stated | 80 plus | billion $ | 2025 | United States | Ed Crooks | [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003732\|Energy Gang 37:32]] |
+| Trump administration support for new [[AP1000]] reactors, as stated | 80 plus | billion $ | 2025 | United States | Ed Crooks | [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003732\|Energy Gang 37:32]] |
 | First-of-a-kind [[Small Modular Reactor\|small modular reactor]] cost | 15,000 to 20,000 | $/kW | 2025 | United States | Shanu Mathew | [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t004401\|Energy Gang 44:01]] |
 | Planned power capacity at Fermi's West Texas project | 11 | GW | 2025-12 | Texas | Ed Crooks | [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t004818\|Energy Gang 48:18]] |
 | Fall in Fermi's share price since its October IPO | about 74 | percent | 2025-12 | United States | Ed Crooks | [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t004818\|Energy Gang 48:18]] |
@@ -120,19 +120,19 @@ It records what four well-placed observers thought mattered at the end of 2025, 
 
 - [ ] US [[Battery Energy Storage System|utility-scale battery]] additions in 2026 will be larger than in 2025. **Deadline:** 2026-12-31. (Melissa Lott, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t001041|Energy Gang 10:41]])
   > I'm gonna place a bet that they're gonna be a lot even bigger next year
-- [ ] Over the next ten years only AP1000 reactors, not small modular reactors, will make a material difference to US nuclear generation. **Deadline:** 2035-12-31. (Ed Crooks, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003850|Energy Gang 38:50]])
+- [ ] Over the next ten years only [[AP1000]] reactors, not small modular reactors, will make a material difference to US nuclear generation. **Deadline:** 2035-12-31. (Ed Crooks, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003850|Energy Gang 38:50]])
   > making a material difference to nuclear generation in the US in the next 10 years, let's say it's to me it's AP1000s or nothing
 - [ ] New York City's [[Transmission Congestion|congestion]] pricing will stay in place. (Ed Crooks, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t002642|Energy Gang 26:42]])
   > now it's here, I think it's here to stay
 
 ## Disagreements
 
-- **Which reactor matters for US nuclear growth:** Only the AP1000 will make a material difference in the next ten years, because it has been built and most small modular reactors have not. Against: Amy Myers Jaffe, who names small modular reactors the technology of the year (Ed Crooks, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003850|Energy Gang 38:50]])
+- **Which reactor matters for US nuclear growth:** Only the [[AP1000]] will make a material difference in the next ten years, because it has been built and most small modular reactors have not. Against: Amy Myers Jaffe, who names small modular reactors the technology of the year (Ed Crooks, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t003850|Energy Gang 38:50]])
 - **One reactor type or a portfolio:** Large and small reactors are different tools for different places, so several should be developed at the same time. Against: Ed Crooks's view that it is AP1000s or nothing (Melissa Lott, [[Energy Gang 2025-12-18 Energy Gang’s year in review the highs, the lows, the people and the (Transcript)#^t004504|Energy Gang 45:04]])
 
 ## Concepts
 
-- Permitting Reform
+- [[Permitting Reform]]
 - [[Flexible Data Center]]
 - [[Bring Your Own New Capacity]]
 - [[Resource Adequacy]]

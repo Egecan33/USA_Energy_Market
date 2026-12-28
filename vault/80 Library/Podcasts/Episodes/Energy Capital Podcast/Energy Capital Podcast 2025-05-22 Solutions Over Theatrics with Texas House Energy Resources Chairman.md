@@ -35,7 +35,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Doug Lewin interviews Drew Darby, chairman of the Texas House Energy Resources Committee, on May 22, 2025, about eleven days before the end of the legislative session. Darby has practiced oil and gas law in San Angelo for more than 50 years, and he starts from the oil embargo, the bust of the 1980s and the shale revival. He treats oil, gas, wind, solar and storage as players on one team, and says rural Texas needs schools, roads, health care, water and jobs, with energy paying for part of it. His example is a solar and battery project next to San Angelo: hundreds worked on building it, two people run it, it cycles its batteries four to six times a day on price, and the landowner is only renting out the surface. Water is his main reason for wanting nuclear. Treating produced water from oilfields is mostly an energy problem, he says, and small reactors or renewables could be placed where the water is. On transmission, he puts [[Transmission Congestion|congestion]] at about $2 billion a year and says the test for new lines looks only three years ahead, which his House Bill 3069 would extend. On [[Large Load|large loads]], he wants to blend his flexibility bill, House Bill 3970, with [[Texas Senate Bill 6|Senate Bill 6]], because investors will go to other states if Texas is slow. He also questions whether Texas still trusts its deregulated market, since legislators keep adjusting it. The talk ends on finding agreement across parties. It is a friendly interview: nobody presses him on who pays for new lines, on what flexibility would cost data centers, or on the case made by supporters of the bills he opposes.
+Doug Lewin interviews Drew Darby, chairman of the Texas House Energy Resources Committee, on May 22, 2025, about eleven days before the end of the legislative session. Darby has practiced oil and gas law in San Angelo for more than 50 years, and he starts from the oil embargo, the bust of the 1980s and the shale revival. He treats oil, gas, wind, solar and storage as players on one team, and says rural Texas needs schools, roads, health care, water and jobs, with energy paying for part of it. His example is a solar and battery project next to San Angelo: hundreds worked on building it, two people run it, it cycles its batteries four to six times a day on price, and the landowner is only renting out the surface. Water is his main reason for wanting nuclear. Treating [[Produced Water|produced water]] from oilfields is mostly an energy problem, he says, and small reactors or renewables could be placed where the water is. On transmission, he puts [[Transmission Congestion|congestion]] at about $2 billion a year and says the test for new lines looks only three years ahead, which his House Bill 3069 would extend. On [[Large Load|large loads]], he wants to blend his flexibility bill, House Bill 3970, with [[Texas Senate Bill 6|Senate Bill 6]], because investors will go to other states if Texas is slow. He also questions whether Texas still trusts its deregulated market, since legislators keep adjusting it. The talk ends on finding agreement across parties. It is a friendly interview: nobody presses him on who pays for new lines, on what flexibility would cost data centers, or on the case made by supporters of the bills he opposes.
 
 ## Why It Matters
 
@@ -46,9 +46,9 @@ Darby shows how a Republican committee chairman from an oil district defends win
 - [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t000320|3:20]] **From the oil embargo to shale:** Darby's career as a rural oil and gas lawyer through boom, bust and the return of the [[Permian Basin|Permian]].
 - [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001056|10:56]] **Energy as a team:** Wind, solar, storage, oil and gas each play a part, and co-located batteries help with dispatch.
 - [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001519|15:19]] **What rural Texas needs:** Education, roads, health care, water and jobs, with energy paying for part of it.
-- [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001830|18:30]] **Produced water and small reactors:** Treatment is known; cheap energy in the right place and liability protection are missing.
+- [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001830|18:30]] **[[Produced Water|Produced water]] and small reactors:** Treatment is known; cheap energy in the right place and liability protection are missing.
 - [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002327|23:27]] **A solar and battery project near San Angelo:** Local taxes, lease income and price-driven cycling several times a day.
-- [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002645|26:45]] **Transmission and [[Transmission Congestion|congestion]]:** CREZ worked, but current approval rests on reliability and a three-year cost horizon.
+- [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002645|26:45]] **Transmission and [[Transmission Congestion|congestion]]:** [[Competitive Renewable Energy Zones|CREZ]] worked, but current approval rests on reliability and a three-year cost horizon.
 - [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t003215|32:15]] **Geothermal:** Oilfield drilling methods and level [[Frequency Regulation|regulation]] could bring steady power close to Texas cities.
 - [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t003529|35:29]] **[[Large Load|Large loads]]:** Darby wants to combine House Bill 3970 with [[Texas Senate Bill 6|Senate Bill 6]] and use spare grid capacity outside peaks.
 - [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t004104|41:04]] **Markets and pragmatism:** Doubts about constant changes to the deregulated market, and working across party lines.
@@ -63,7 +63,7 @@ Darby shows how a Republican committee chairman from an oil district defends win
   > they're going to be obligated by contract to remove every bit of that
 - Rural Texas needs good schools, roads, health care, water and jobs if people are to stay and supply cities with food, clothing and power; energy projects support the jobs and the schools. (Drew Darby, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001519|Energy Capital Podcast 15:19]]; opinion, medium confidence)
   > these resources are developed and managed in rural Texas so that they can be delivered to people who want to live in urban Texas
-- The chemistry of treating oilfield produced water is understood; what decides whether it happens is an energy source at the right place and an affordable cost. The alternative is injecting it deep underground, which he links to earthquakes. (Drew Darby, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001830|Energy Capital Podcast 18:30]]; mechanism, medium confidence)
+- The chemistry of treating [[Produced Water|oilfield produced water]] is understood; what decides whether it happens is an energy source at the right place and an affordable cost. The alternative is injecting it deep underground, which he links to earthquakes. (Drew Darby, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001830|Energy Capital Podcast 18:30]]; mechanism, medium confidence)
   > The big challenge is energy. What is the energy source to do that? Where is it located and what does it cost?
 - Darby wants liability protection for operators who treat produced water according to their permits, absent gross negligence, so that they spend extra to return it to the state's water supply. The transcript labels this passage as Lewin's, but the content is Darby's. (Drew Darby, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001928|Energy Capital Podcast 19:28]]; opinion, medium confidence)
   > absent gross negligence, you're covered in that process
@@ -71,7 +71,7 @@ Darby shows how a Republican committee chairman from an oil district defends win
   > these small modular nuclear units, I think are particularly well adapted to simply locate them where we have large amounts of produced water
 - Darby doubts that Texas will build another large conventional nuclear plant, but expects small ones, and backs House Bill 4 on nuclear development. (Drew Darby, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001350|Energy Capital Podcast 13:50]]; forecast, low confidence)
   > I don't know that we're going to see another one of those type of facilities built
-- Texas approved more than $6 billion of CREZ transmission lines to West and North Texas before the generation existed, and a wave of privately financed wind and solar followed. (Drew Darby, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002645|Energy Capital Podcast 26:45]]; fact, high confidence)
+- Texas approved more than $6 billion of [[Competitive Renewable Energy Zones|CREZ]] transmission lines to West and North Texas before the generation existed, and a wave of privately financed wind and solar followed. (Drew Darby, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002645|Energy Capital Podcast 26:45]]; fact, high confidence)
   > invested six-plus billion dollars in transmission to rural West Texas and North Texas, but yet there was no generation
 - Lewin cites work by University of Texas researchers finding that the CREZ transmission investment saved $20 to $30 billion, with the amount depending on the year and the price of gas. (Doug Lewin, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002734|Energy Capital Podcast 27:34]]; number, medium confidence)
   > that CREZ investment saved $20-30 billion
@@ -101,11 +101,11 @@ Darby shows how a Republican committee chairman from an oil district defends win
 | Yearly cost of [[Transmission Congestion\|transmission congestion]] in Texas | about 2 | $ billion/year | 2025 | [[Electric Reliability Council of Texas\|ERCOT]] | Drew Darby | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002954\|Energy Capital Podcast 29:54]] |
 | Generic transmission constraints in ERCOT | 16 to 17 | constraints | 2025-05 | ERCOT | Drew Darby | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002954\|Energy Capital Podcast 29:54]] |
 | Horizon of the current cost test for transmission | 3 | years | 2025 | ERCOT | Drew Darby | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002954\|Energy Capital Podcast 29:54]] |
-| CREZ transmission investment | more than 6 | $ billion |  | ERCOT | Drew Darby | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002645\|Energy Capital Podcast 26:45]] |
+| [[Competitive Renewable Energy Zones\|CREZ]] transmission investment | more than 6 | $ billion |  | ERCOT | Drew Darby | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002645\|Energy Capital Podcast 26:45]] |
 | Savings from CREZ, University of Texas research as cited by Lewin | 20 to 30 | $ billion |  | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002734\|Energy Capital Podcast 27:34]] |
 | Daily charge and discharge cycles at a San Angelo solar and battery project | 4 to 6 | cycles/day | 2025 | West Texas | Drew Darby | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002327\|Energy Capital Podcast 23:27]] |
 | Operating staff at the San Angelo solar and battery project | 2 | people | 2025 | West Texas | Drew Darby | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002327\|Energy Capital Podcast 23:27]] |
-| Largest earthquake mentioned in connection with produced water disposal | 5.2 | magnitude |  | Texas | Drew Darby | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001922\|Energy Capital Podcast 19:22]] |
+| Largest earthquake mentioned in connection with [[Produced Water\|produced water]] disposal | 5.2 | magnitude |  | Texas | Drew Darby | [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t001922\|Energy Capital Podcast 19:22]] |
 
 ## Mental Models
 
@@ -122,7 +122,7 @@ Darby shows how a Republican committee chairman from an oil district defends win
 
 - [[Transmission Congestion]]
 - Generic Transmission Constraint
-- Competitive Renewable Energy Zones
+- [[Competitive Renewable Energy Zones]]
 - Economic Transmission Planning
 - [[Transmission Benefit-Cost Ratio]]
 - [[Large Load Interconnection]]
@@ -133,7 +133,7 @@ Darby shows how a Republican committee chairman from an oil district defends win
 - [[Small Modular Reactor]]
 - [[Enhanced Geothermal System]]
 - Closed-Loop Geothermal
-- Produced Water
+- [[Produced Water]]
 - Induced Seismicity
 - [[Energy-Only Market]]
 
@@ -154,11 +154,11 @@ Darby shows how a Republican committee chairman from an oil district defends win
 
 - Texas' [[Load Growth]] Challenges and Opportunities, with Arushi Sharma Frank (Energy Capital Podcast), Doug Lewin (podcast, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t003529|Energy Capital Podcast 35:29]])
 - Climate of Contempt, David Spence (book, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t004206|Energy Capital Podcast 42:06]])
-- University of Texas study of savings from CREZ transmission (paper, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002734|Energy Capital Podcast 27:34]])
+- University of Texas study of savings from [[Competitive Renewable Energy Zones|CREZ]] transmission (paper, [[Energy Capital Podcast 2025-05-22 Solutions Over Theatrics with Texas House Energy Resources Chairman (Transcript)#^t002734|Energy Capital Podcast 27:34]])
 
 ## Open Questions
 
 - Would a longer cost horizon for transmission have approved the South Texas lines before they became a reliability problem?
 - Which parts of House Bill 3970 made it into the final [[Large Load|large load]] law?
-- What would it cost to treat [[Permian Basin|Permian]] produced water to a reusable level, and who would buy the water?
+- What would it cost to treat [[Permian Basin|Permian]] [[Produced Water|produced water]] to a reusable level, and who would buy the water?
 - Who should pay for new lines that serve both distant generators and large loads?

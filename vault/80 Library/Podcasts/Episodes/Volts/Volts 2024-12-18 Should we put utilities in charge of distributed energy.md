@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-David Roberts opens with the usual complaint: investor-owned utilities earn on big spending, so they resist distributed energy. Pier LaFarge, whose company Sparkfund sells the service he describes, turns that around. When demand was flat, he says, distributed energy rarely fit the utility's mandate. Now that he expects the grid to double, it does, because they can be built faster than large ones and placed where they avoid distribution upgrades. His model, Distributed Capacity Procurement, has three layers. The utility decides how much is needed and where, and earns its regulated return on it. A deployment company signs up buildings to host equipment for a payment. Local installers then bid to build tranches. Legal title matters less than who capitalizes and dispatches. Most of the grid value is in batteries, with solar as a supplement. Roberts presses him. Would this end private aggregation of customers? Largely yes, LaFarge says, though suppliers would still compete. Would one large battery at the substation be cheaper? He answers that space is short, that injecting everything at one point forces upgrades, and that transformers also need relief. Would utilities overspend? Here he leans on claims about cheap utility capital and lower rates in non-restructured states, and asks listeners to check the second. He says no new law is needed, only commission approval in a resource or distribution plan, and cites filings by [[Xcel Energy|Xcel]] in Minnesota and [[Southern Company]]. His boldest view is that restructured markets will return to [[Vertically Integrated Utility|vertically integrated utilities]] by 2050.
+David Roberts opens with the usual complaint: investor-owned utilities earn on big spending, so they resist distributed energy. Pier LaFarge, whose company Sparkfund sells the service he describes, turns that around. When demand was flat, he says, distributed energy rarely fit the utility's mandate. Now that he expects the grid to double, it does, because they can be built faster than large ones and placed where they avoid distribution upgrades. His model, [[Distributed Capacity Procurement]], has three layers. The utility decides how much is needed and where, and earns its regulated return on it. A deployment company signs up buildings to host equipment for a payment. Local installers then bid to build tranches. Legal title matters less than who capitalizes and dispatches. Most of the grid value is in batteries, with solar as a supplement. Roberts presses him. Would this end private aggregation of customers? Largely yes, LaFarge says, though suppliers would still compete. Would one large battery at the substation be cheaper? He answers that space is short, that injecting everything at one point forces upgrades, and that transformers also need relief. Would utilities overspend? Here he leans on claims about cheap utility capital and lower rates in non-restructured states, and asks listeners to check the second. He says no new law is needed, only commission approval in a resource or distribution plan, and cites filings by [[Xcel Energy|Xcel]] in Minnesota and [[Southern Company]]. His boldest view is that restructured markets will return to [[Vertically Integrated Utility|vertically integrated utilities]] by 2050.
 
 ## Why It Matters
 
@@ -42,7 +42,7 @@ It is an early, detailed statement of the utility-led alternative to third-party
 ## Episode Map
 
 - [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0004|¶4]] **From consumer choice to infrastructure:** LaFarge splits the energy transition into a consumer-driven first chapter and an infrastructure-driven second one set off by [[Load Growth|demand growth]].
-- [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0019|¶19]] **What Distributed Capacity Procurement is:** Utilities would plan and buy distributed capacity the way they buy other resources, siting it where the grid needs it.
+- [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0019|¶19]] **What [[Distributed Capacity Procurement]] is:** Utilities would plan and buy distributed capacity the way they buy other resources, siting it where the grid needs it.
 - [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0037|¶37]] **How it works for a customer:** The utility plans and pays, a middle company recruits host buildings, and local installers bid to build.
 - [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0055|¶55]] **What happens to private aggregators:** LaFarge sees the model as a utility-run [[Virtual Power Plant|virtual power plant]] and criticizes door-to-door aggregation.
 - [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0071|¶71]] **The market objection:** Roberts raises competition, regulator capacity and price signals; LaFarge keeps competition at the supplier level.
@@ -54,7 +54,7 @@ It is an early, detailed statement of the utility-led alternative to third-party
 
 ## Key Claims
 
-- Distributed Capacity Procurement means a utility puts distributed resources into its core planning, says where and how many are needed, and buys them to offset spending on distribution network upgrades. (Pier LaFarge, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0024|Volts ¶24]]; mechanism, high confidence)
+- [[Distributed Capacity Procurement]] means a utility puts distributed resources into its core planning, says where and how many are needed, and buys them to offset spending on distribution network upgrades. (Pier LaFarge, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0024|Volts ¶24]]; mechanism, high confidence)
   > utilities can incorporate distributed energy resources into their core planning
 - In Sparkfund's version of the model, a middle company recruits building owners to host utility assets for an ongoing payment instead of selling them equipment, and then coordinates the local installers who bid to build. (Pier LaFarge, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0044|Volts ¶44]]; mechanism, high confidence)
   > we ask a customer to host a utility asset
@@ -90,7 +90,7 @@ It is an early, detailed statement of the utility-led alternative to third-party
   > They took the cap off their utility-owned, "Hey, would you host this?" program, and in like a year, it's now 10 times the size of the other program
 - Planning for large numbers of distributed devices is manageable with existing software, but operating them is harder because batteries both absorb and inject power. (Pier LaFarge, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0195|Volts ¶195]]; mechanism, medium confidence)
   > the hardest part of what I'm proposing is actually the fact that the DERs go both directions
-- LaFarge says a 9% regulated return is a gross figure from which operating costs are paid, leaving investors a dividend of about 3.2%. Utility rates normally recover operating costs separately from the [[Authorized Return on Equity|return on equity]] (outside knowledge), so this likely understates what shareholders earn. (Pier LaFarge, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0148|Volts ¶148]]; opinion, low confidence)
+- LaFarge says a 9% regulated return is a gross figure from which operating costs are paid, leaving investors a dividend of about 3.2%. Utility rates normally recover operating costs separately from the [[Authorized Return on Equity|return on equity]], so this likely understates what shareholders earn. Checked 2026-12-28 against [[National Association of Regulatory Utility Commissioners|NARUC]]'s desk reference manual for commissioners: revenue is the return on [[Rate Base|rate base]] plus operating costs, depreciation and taxes. (Pier LaFarge, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0148|Volts ¶148]]; opinion, low confidence)
   > that's a 9% gross return that is then tariffed by all the operating costs
 - LaFarge believes states with integrated investor-owned utilities have cheaper power and more industrial growth than restructured states over the last 20 years, but says he is only pretty sure and asks for a fact-check. (Pier LaFarge, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0146|Volts ¶146]]; opinion, low confidence)
   > [[Investor-Owned Utility|IOUs]] on average have cheaper power and more industrial growth and more economic growth in their states
@@ -103,7 +103,7 @@ It is an early, detailed statement of the utility-led alternative to third-party
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[Xcel Energy\|Xcel]] Minnesota distributed capacity procurement under discussion | 400 to 1,000 | MW | 2024-08-09 | Minnesota | Pier LaFarge | [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0221\|Volts ¶221]] |
+| [[Xcel Energy\|Xcel]] Minnesota [[Distributed Capacity Procurement\|distributed capacity procurement]] under discussion | 400 to 1,000 | MW | 2024-08-09 | Minnesota | Pier LaFarge | [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0221\|Volts ¶221]] |
 | [[Southern Company]] distributed energy program approved in its last [[Integrated Resource Plan\|integrated resource plan]] | 250 | MW | 2024 | Southern Company territory | Pier LaFarge | [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0219\|Volts ¶219]] |
 | Size of [[Green Mountain Energy\|Green Mountain]] Power's hosted battery program relative to its bring-your-own-device program | 10 | times | 2024 | Vermont | Pier LaFarge | [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0225\|Volts ¶225]] |
 | Distributed capacity after ten years in LaFarge's 50-utility thought experiment | 250 | GW |  | United States | Pier LaFarge | [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0245\|Volts ¶245]] |
@@ -148,8 +148,8 @@ It is an early, detailed statement of the utility-led alternative to third-party
 - [[Vertically Integrated Utility]]
 - [[Capacity Accreditation]]
 - [[Data Center]]
-- Distributed Capacity Procurement
-- Distributed Energy Resource Management System
+- [[Distributed Capacity Procurement]]
+- [[Distributed Energy Resource Management System]]
 
 ## Entities
 
@@ -166,7 +166,7 @@ It is an early, detailed statement of the utility-led alternative to third-party
 
 ## Referenced Sources
 
-- [[Xcel Energy]] distributed capacity procurement comments, [[Minnesota Public Utilities Commission|Minnesota PUC]] docket, August 9, 2024, Xcel Energy (other, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0221|Volts ¶221]])
+- [[Xcel Energy]] [[Distributed Capacity Procurement|distributed capacity procurement]] comments, [[Minnesota Public Utilities Commission|Minnesota PUC]] docket, August 9, 2024, Xcel Energy (other, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0221|Volts ¶221]])
 - Volts conversation on distributed energy with Lorenzo Kristov, David Roberts (podcast, [[Volts 2024-12-18 Should we put utilities in charge of distributed energy (Transcript)#^p0115|Volts ¶115]])
 
 ## Open Questions

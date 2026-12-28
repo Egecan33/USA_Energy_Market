@@ -53,7 +53,7 @@ The [[Tolling Agreement|tolling]] and trading split is a practical way to sort p
 
 ## Key Claims
 
-- Jeff Currie of Carlyle argues that energy security has replaced climate as the main driver of the energy transition, and that this might speed clean energy adoption more than the net zero framework could. (Stephen Lacey, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t000617|Open Circuit 6:17]]; opinion, medium confidence)
+- Jeff Currie of Carlyle argues that [[Energy Security|energy security]] has replaced climate as the main driver of the energy transition, and that this might speed clean energy adoption more than the net zero framework could. (Stephen Lacey, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t000617|Open Circuit 6:17]]; opinion, medium confidence)
   > this security-driven paradigm might actually accelerate clean energy adoption faster than the net zero framework ever could
 - Since World War II US naval power kept oil shipping lanes open for everyone, which let countries depend on imports. As the largest oil producer, the US now has less interest in paying for that protection, which raises supply risk for importers. (Stephen Lacey, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t000806|Open Circuit 8:06]]; mechanism, medium confidence)
   > it has less of an interest in protecting global shipping lanes
@@ -71,7 +71,7 @@ The [[Tolling Agreement|tolling]] and trading split is a practical way to sort p
   > in tolling assets, your costs are largely fixed. You pay a lot upfront to build it
 - In markets like Texas, batteries often lack fixed-payment contracts, so lenders provide less of the capital and developers need more equity, which costs more. Where a utility pays a fixed amount per kilowatt-month, the utility carries that risk instead. (Jigar Shah, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t003142|Open Circuit 31:42]]; mechanism, high confidence)
   > the debt providers provide you less of the [[Capital Stack|capital stack]] because the guaranteed payments are less
-- When Shah ran the [[US Department of Energy|Department of Energy]] loan office, almost none of its deals were 20-year power contracts with utilities. Many, such as aviation fuel and critical minerals, had buyers for the volume but a price tied to an index. (Jigar Shah, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t003142|Open Circuit 31:42]]; fact, high confidence)
+- When Shah ran the [[US Department of Energy|Department of Energy]] loan office, almost none of its deals were 20-year power contracts with utilities. Many, such as aviation fuel and [[Critical Mineral|critical minerals]], had buyers for the volume but a price tied to an index. (Jigar Shah, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t003142|Open Circuit 31:42]]; fact, high confidence)
   > the number of 20-year PPAs that we were financing with utility offtakers was basically zero
 - Shah says buyers no longer reliably pay extra for clean technology, and that investors now ask whether a project serves pollution, affordability and resilience or energy security, since a project that fits is more likely to have its contract honored. (Jigar Shah, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t003507|Open Circuit 35:07]]; opinion, medium confidence)
   > you now have a framework that is basically pollution affordability and resiliency
@@ -115,7 +115,7 @@ The [[Tolling Agreement|tolling]] and trading split is a practical way to sort p
 
 ## Predictions
 
-- [ ] Groups of around 15 countries will form to build supply chains together, for critical minerals and also for nuclear and geothermal power. ([[Jigar Shah]], [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002231|Open Circuit 22:31]])
+- [ ] Groups of around 15 countries will form to build supply chains together, for [[Critical Mineral|critical minerals]] and also for nuclear and geothermal power. ([[Jigar Shah]], [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002231|Open Circuit 22:31]])
   > I think you're going to start seeing these types of coalitions come together for nuclear power, for geothermal
 - [ ] China's 30 nuclear plants under construction in April 2025 will be finished by the end of the decade. **Deadline:** 2030. (Jigar Shah, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t001644|Open Circuit 16:44]])
   > China now has 30 nuclear plants under construction as we speak and they'll be done by the end of the decade
@@ -165,7 +165,7 @@ The [[Tolling Agreement|tolling]] and trading split is a practical way to sort p
 ## Referenced Sources
 
 - The New Joule Order, Jeff Currie, Carlyle (report, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t000617|Open Circuit 6:17]])
-- World Economic Forum article on energy security and the transition to net zero, Jason Bordoff (other, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002011|Open Circuit 20:11]])
+- World Economic Forum article on [[Energy Security|energy security]] and the transition to net zero, Jason Bordoff (other, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002011|Open Circuit 20:11]])
 - Redefining Energy, March 2025 interview with the head of Eurelectric, Redefining Energy (podcast, [[Open Circuit 2025-04-04 Tariffs, localization, and a new global energy order (Transcript)#^t002432|Open Circuit 24:32]])
 
 ## Open Questions

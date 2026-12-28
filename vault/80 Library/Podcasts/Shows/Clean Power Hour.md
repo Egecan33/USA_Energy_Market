@@ -22,7 +22,7 @@ updated: '2026-11-02'
 
 ## Focus
 
-Commercial solar, storage and microgrid interviews.
+Commercial solar, storage and [[Microgrid|microgrid]] interviews.
 
 ## Perspective
 

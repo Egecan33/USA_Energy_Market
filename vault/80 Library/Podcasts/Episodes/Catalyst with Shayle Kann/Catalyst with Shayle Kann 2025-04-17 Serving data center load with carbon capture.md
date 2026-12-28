@@ -35,7 +35,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Shayle Kann asks whether the gas build-out for data centers is finally the moment for [[Carbon Capture and Storage|carbon capture]] or another mirage. Julio Friedmann, chief scientist at Carbon Direct, says buyers want speed first, then cost, then carbon, and that the gas plants are being built anyway. The real choice, he argues, is between capture and uncontrolled emissions. Capture itself is old: about 40 facilities take in some 60 million tons a year. None is on a gas power plant, and the first new one, at Teesside in the UK, is planned for 2026. Gas has dilute flue gas, so capture costs more per ton than at a coal plant, but it adds less per megawatt-hour because gas emits less CO2 [[Per-Unit Voltage|per unit]] of energy. His firm's estimate for a new US plant with $3 gas is $70 to $100 per MWh for everything, and $40 to $70 for retrofitting a depreciated plant. Kann presses on whether capture-ready means never. Friedmann accepts the worry, says the field must move from capture ready to capture committed, and admits nobody has committed. Location is the hard limit. With no CO2 transport and storage there is no project, which rules out New England and complicates Virginia, though rail and barge widen the map. Kann notes that this works against speed; Friedmann replies that the gas plant can run first and capture can follow, with the risk that the second step never comes. Class VI well permits are moving faster. He expects Congress to keep the [[Carbon Oxide Sequestration Credit|45Q]] credit, but warns that threatened cuts to demonstration funds and general uncertainty are killing investment decisions.
+Shayle Kann asks whether the gas build-out for data centers is finally the moment for [[Carbon Capture and Storage|carbon capture]] or another mirage. Julio Friedmann, chief scientist at Carbon Direct, says buyers want speed first, then cost, then carbon, and that the gas plants are being built anyway. The real choice, he argues, is between capture and uncontrolled emissions. Capture itself is old: about 40 facilities take in some 60 million tons a year. None is on a gas power plant, and the first new one, at Teesside in the UK, is planned for 2026. Gas has dilute flue gas, so capture costs more per ton than at a coal plant, but it adds less per megawatt-hour because gas emits less CO2 [[Per-Unit Voltage|per unit]] of energy. His firm's estimate for a new US plant with $3 gas is $70 to $100 per MWh for everything, and $40 to $70 for retrofitting a depreciated plant. Kann presses on whether capture-ready means never. Friedmann accepts the worry, says the field must move from capture ready to capture committed, and admits nobody has committed. Location is the hard limit. With no CO2 transport and storage there is no project, which rules out New England and complicates Virginia, though rail and barge widen the map. Kann notes that this works against speed; Friedmann replies that the gas plant can run first and capture can follow, with the risk that the second step never comes. [[Class VI Well|Class VI well]] permits are moving faster. He expects Congress to keep the [[Carbon Oxide Sequestration Credit|45Q]] credit, but warns that threatened cuts to demonstration funds and general uncertainty are killing investment decisions.
 
 ## Why It Matters
 
@@ -124,14 +124,14 @@ It sets out the cost basis and the siting test for gas with capture as a [[Data 
 ## Concepts
 
 - [[Carbon Capture and Storage]]
-- Geologic CO2 Storage
-- Class VI Well
-- CO2 Pipeline
+- [[Geologic CO2 Storage]]
+- [[Class VI Well]]
+- [[CO2 Pipeline]]
 - Amine Solvent Capture
 - [[Speed to Power]]
 - [[Data Center]]
 - [[Hyperscale Data Center]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Clean Firm Power]]
 - [[Levelized Cost of Energy]]
 - [[Combined-Cycle Gas Turbine]]

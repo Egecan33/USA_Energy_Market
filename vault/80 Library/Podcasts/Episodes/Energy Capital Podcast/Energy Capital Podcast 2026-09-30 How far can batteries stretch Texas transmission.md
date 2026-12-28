@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Batteries sited next to the transmission constraints a [[Data Center|data center]] creates can relieve them more per MW than curtailing the data center itself, until load size and rare severing failures make the fleet explode.
@@ -141,7 +141,7 @@ It gives a concrete, shift-factor-based way to think about whether storage can s
 | Share of monitored constraints a reasonable fleet can handle | 80 to 85 | percent | 2026-09 | ERCOT | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0043\|Energy Capital Podcast ¶43]] |
 | Data center size range suited to home battery aggregation | 100 to 300 | MW | 2026-09 | ERCOT | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0041\|Energy Capital Podcast ¶41]] |
 | Time to build [[765-Kilovolt Transmission\|765 kV]] lines in Texas | 10 at best | years | 2026-09 | ERCOT | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0052\|Energy Capital Podcast ¶52]] |
-| Texas opportunity for storage as a transmission resource | on the order of gigawatts |  | 2026-09 | ERCOT | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0052\|Energy Capital Podcast ¶52]] |
+| Texas opportunity for [[Storage as a Transmission Resource\|storage as a transmission resource]] | on the order of gigawatts |  | 2026-09 | ERCOT | Chase Dowling | [[Energy Capital Podcast 2026-09-30 How far can batteries stretch Texas transmission (Transcript)#^p0052\|Energy Capital Podcast ¶52]] |
 
 ## Mental Models
 

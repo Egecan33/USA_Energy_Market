@@ -51,7 +51,7 @@ It documents the gap between a program that dispatches at power plant scale and 
 - [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This (Transcript)#^t002949|29:49]] **Toward a self-sustaining market:** [[California Senate Bill 913|SB 913]] orders a compensation framework, and the guests discuss [[Rate Design|rate design]], [[Cost Shifting|cost shift]] arguments and a [[The Brattle Group|Brattle]] report.
 - [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This (Transcript)#^t003844|38:44]] **If funding lapses:** The guests expect higher costs, look to the emergency program as a partial backstop and call for [[Resource Adequacy|resource adequacy]] credit.
 - [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This (Transcript)#^t004456|44:56]] **Data centers and other states:** Nevitt links home batteries to bring-your-own-capacity rules and says California trails other states.
-- [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This (Transcript)#^t004839|48:39]] **Other bills and the commission:** García reviews bills on portable solar, grid utilization and transmission delays, and Nevitt criticizes the utilities commission.
+- [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This (Transcript)#^t004839|48:39]] **Other bills and the commission:** García reviews bills on portable solar, [[System Utilization|grid utilization]] and transmission delays, and Nevitt criticizes the utilities commission.
 
 ## Key Claims
 
@@ -90,8 +90,8 @@ It documents the gap between a program that dispatches at power plant scale and 
 - Very low or free midday power would work in California because solar is so abundant that about 10% of it is sent to other states, by Nevitt's recollection; customers could charge cars and batteries or pre-cool homes then. (Lauren Nevitt, [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This (Transcript)#^t003309|Factor This 33:09]]; mechanism, low confidence)
   > I think it's about 10% of our solar generation is getting shipped off to other states currently
 - California's [[California Senate Bill 905|SB 905]] requires publication of how much of the distribution grid is used and when, so that planners can avoid new construction by using existing wires more. (Brandon García, [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This (Transcript)#^t004939|Factor This 49:39]]; fact, high confidence)
-  > there's going to be a publication of grid utilization metrics in California
-- Nevitt has very little faith that the [[California Public Utilities Commission]] will carry out the new laws, saying it has not followed through on earlier directives such as community solar. (Lauren Nevitt, [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This (Transcript)#^t005450|Factor This 54:50]]; opinion, low confidence)
+  > there's going to be a publication of [[System Utilization|grid utilization]] metrics in California
+- Nevitt has very little faith that the [[California Public Utilities Commission]] will carry out the new laws, saying it has not followed through on earlier directives such as [[Community Solar|community solar]]. (Lauren Nevitt, [[Factor This 2026-10-22 California left the nation's largest VPP in limbo. What's next Factor This (Transcript)#^t005450|Factor This 54:50]]; opinion, low confidence)
   > I have very little faith that the Public Utilities Commission, as it stands today
 
 ## Numbers

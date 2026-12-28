@@ -29,21 +29,21 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Lucy Yu of the Centre for Net Zero, founded by Octopus Energy, says the UK pushed out coal but lags on heat pumps, and that without market reform gas will keep setting its single power price.
+> Lucy Yu of the Centre for Net Zero, founded by Octopus Energy, says the UK pushed out coal but lags on [[Heat Pump|heat pumps]], and that without market reform gas will keep setting its single power price.
 
 [[Volts]] · 2025-04-18 · Guests: [[Lucy Yu]] (Head of the Centre for Net Zero; member of the UK's Clean Power 2030 commission, Centre for Net Zero (founded by Octopus Energy Group)) · [Listen](https://www.volts.wtf/p/how-is-decarbonization-going-in-the) · [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)|Transcript]]
 
 ## Summary
 
-David Roberts asks Lucy Yu, who runs the Centre for Net Zero, a nonprofit research body set up by the retailer Octopus Energy Group, how UK decarbonization is going. She starts with demand. Heat pumps sit in about 1 to 2% of homes, while the government's climate advisers say as many as 600,000 installations a year are needed by 2028. The upgrade subsidy works, by her center's own analysis, but levies on electricity that gas does not carry make a heat pump dearer to run than a boiler. Electric cars are further along, at about 20% of new sales, backed by a rising mandate on manufacturers. On supply, coal left after a sequence of policies: a renewables obligation, European carbon trading, the 2008 Climate Change Act, a [[Auction Reserve Price|carbon price floor]] in 2013 and contracts for difference that gave [[Offshore Wind Power|offshore wind]] long-term certainty. The Clean Power 2030 plan now wants large increases in solar and in offshore and [[Onshore Wind Power|onshore wind]]. Yu points to a queue of people asking Octopus for a local turbine as a sign that shared benefits can win consent. Her main theme is price. Britain has one national electricity price, and gas sets it as much as 97% of the time by a figure she attributes to Mario Draghi. The government is weighing zonal pricing against a lighter reform of the national price; she describes a trade-off between investment signals and efficient operation. Flexible demand is the other tool. Early results from a public charging trial show a 40% price cut doubling charging. Curtailment is rising and its cost ends up on bills. Yu rejects the Conservative leader's claim that renewables mean paying for two systems, and thinks public support is stronger than the media suggest. Roberts repeatedly raises the counterweight: high prices make a backlash easier.
+David Roberts asks Lucy Yu, who runs the Centre for Net Zero, a nonprofit research body set up by the retailer Octopus Energy Group, how UK decarbonization is going. She starts with demand. [[Heat Pump|Heat pumps]] sit in about 1 to 2% of homes, while the government's climate advisers say as many as 600,000 installations a year are needed by 2028. The upgrade subsidy works, by her center's own analysis, but levies on electricity that gas does not carry make a heat pump dearer to run than a boiler. Electric cars are further along, at about 20% of new sales, backed by a rising mandate on manufacturers. On supply, coal left after a sequence of policies: a renewables obligation, European carbon trading, the 2008 Climate Change Act, a [[Auction Reserve Price|carbon price floor]] in 2013 and contracts for difference that gave [[Offshore Wind Power|offshore wind]] long-term certainty. The Clean Power 2030 plan now wants large increases in solar and in offshore and [[Onshore Wind Power|onshore wind]]. Yu points to a queue of people asking Octopus for a local turbine as a sign that shared benefits can win consent. Her main theme is price. Britain has one national electricity price, and gas sets it as much as 97% of the time by a figure she attributes to Mario Draghi. The government is weighing zonal pricing against a lighter reform of the national price; she describes a trade-off between investment signals and efficient operation. Flexible demand is the other tool. Early results from a public charging trial show a 40% price cut doubling charging. Curtailment is rising and its cost ends up on bills. Yu rejects the Conservative leader's claim that renewables mean paying for two systems, and thinks public support is stronger than the media suggest. Roberts repeatedly raises the counterweight: high prices make a backlash easier.
 
 ## Why It Matters
 
-It is a compact outside comparison for US readers: policy sequence removed coal, but a single price zone hides the value of cheap wind and of flexible demand. (Outside the episode: US nodal markets already price by location.) Yu's center was founded by Octopus, which sells the tariffs, EV charging and heat pumps she describes, and the pricing decision was still open in April 2025.
+It is a compact outside comparison for US readers: policy sequence removed coal, but a single price zone hides the value of cheap wind and of flexible demand. (US nodal markets already price by location. Checked 2026-12-28 against [[Federal Energy Regulatory Commission|FERC]]'s explainer on western markets: the [[Locational Marginal Pricing|locational marginal price]] is the price at each location on the grid.) Yu's center was founded by Octopus, which sells the tariffs, EV charging and [[Heat Pump|heat pumps]] she describes, and the pricing decision was still open in April 2025.
 
 ## Episode Map
 
-- [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0007|¶7]] **Heating and heat pumps:** Adoption is very low; subsidies help, but installers, awareness and the levies on electricity hold it back.
+- [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0007|¶7]] **Heating and [[Heat Pump|heat pumps]]:** Adoption is very low; subsidies help, but installers, awareness and the levies on electricity hold it back.
 - [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0023|¶23]] **Electric vehicles:** EVs are about 4% of the fleet and 20% of new sales, with a rising sales mandate; drivers without home parking lag.
 - [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0031|¶31]] **Industry and the national price:** Industry pays high power prices under a single national price that gas usually sets.
 - [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0036|¶36]] **How coal left the system:** Liberalization, the renewables obligation, carbon trading, the Climate Change Act, a [[Auction Reserve Price|carbon price floor]] and contracts for difference acted in sequence.
@@ -56,7 +56,7 @@ It is a compact outside comparison for US readers: policy sequence removed coal,
 
 ## Key Claims
 
-- Only about 1 to 2% of UK homes have heat pumps, against something like 60% in Norway by Yu's recollection; most UK homes heat with gas boilers. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0008|Volts ¶8]]; number, medium confidence)
+- Only about 1 to 2% of UK homes have [[Heat Pump|heat pumps]], against something like 60% in Norway by Yu's recollection; most UK homes heat with gas boilers. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0008|Volts ¶8]]; number, medium confidence)
   > it's around about 1 to 2% of all UK housing stock
 - The UK's Climate Change Committee says meeting net zero needs as many as 600,000 heat pump installations a year by 2028. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0012|Volts ¶12]]; number, high confidence)
   > we need to be installing as many as 600,000 installations per year by 2028
@@ -86,7 +86,7 @@ It is a compact outside comparison for US readers: policy sequence removed coal,
   > it's a trade-off between the optimal signals for investment and the efficient operation of the system
 - In a Centre for Net Zero trial on public EV chargers, a 40% price cut brought a 100% increase in charging and created new demand at times of excess renewable output; the full analysis had not been published. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0109|Volts ¶109]]; number, medium confidence)
   > when we dropped the price by 40%, we saw a 100% increase in charging
-- The Clean Power 2030 plan looks for consumer-led flexibility in Britain to grow from about 3 GW to 10 to 12 GW by 2030, with much of it expected from smart charging of electric vehicles. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0107|Volts ¶107]]; number, high confidence)
+- The Clean Power 2030 plan looks for consumer-led flexibility in Britain to grow from about 3 GW to 10 to 12 GW by 2030, with much of it expected from [[Managed Charging|smart charging]] of electric vehicles. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0107|Volts ¶107]]; number, high confidence)
   > This is what's called consumer-led flexibility. 10 to 12 gigawatts by 2030
 - UK [[Renewable Curtailment|wind curtailment]] is rising because windy Scotland is far from demand in London and the southeast, and the cost of curtailing is spread over all customers' bills. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0126|Volts ¶126]]; mechanism, high confidence)
   > every time we are curtailing renewables in that way, there are costs to the system
@@ -99,7 +99,7 @@ It is a compact outside comparison for US readers: policy sequence removed coal,
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Share of UK homes with heat pumps | 1 to 2 | percent | 2025-04 | United Kingdom | Lucy Yu | [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0008\|Volts ¶8]] |
+| Share of UK homes with [[Heat Pump\|heat pumps]] | 1 to 2 | percent | 2025-04 | United Kingdom | Lucy Yu | [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0008\|Volts ¶8]] |
 | Heat pump installations needed per year by 2028, Climate Change Committee | as many as 600,000 | installations/year | 2028 | United Kingdom | Lucy Yu | [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0012\|Volts ¶12]] |
 | Additional heat pump installers needed by 2028, Centre for Net Zero model estimate | 25,000 to 30,000 | installers | 2028 | United Kingdom | Lucy Yu | [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0016\|Volts ¶16]] |
 | Electric share of all cars | around 4 | percent | 2025-04 | United Kingdom | Lucy Yu | [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0024\|Volts ¶24]] |
@@ -117,7 +117,7 @@ It is a compact outside comparison for US readers: policy sequence removed coal,
 
 ## Mental Models
 
-- **Subsidize until critical mass, then stop:** Upfront support is for building the first group of adopters, installers and suppliers. Yu says the UK is past that point for electric cars, whose supply subsidies have ended, and not yet there for heat pumps. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0030|Volts ¶30]])
+- **Subsidize until critical mass, then stop:** Upfront support is for building the first group of adopters, installers and suppliers. Yu says the UK is past that point for electric cars, whose supply subsidies have ended, and not yet there for [[Heat Pump|heat pumps]]. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0030|Volts ¶30]])
 - **Total system cost, not installation cost:** Compare power systems on construction plus fuel and operation over time. Looking only at the capital cost of renewables leaves out the fuel a fossil system must keep buying. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0055|Volts ¶55]])
 - **New demand or moved demand:** When cheap prices raise use at windy hours, check whether the demand is new or just shifted from another place. The two have different effects on the system. (Lucy Yu, [[Volts 2025-04-18 How is decarbonization going in the UK (Transcript)#^p0109|Volts ¶109]])
 
@@ -136,7 +136,7 @@ It is a compact outside comparison for US readers: policy sequence removed coal,
 
 ## Concepts
 
-- Heat Pump
+- [[Heat Pump]]
 - [[Electrification]]
 - Electricity-to-Gas Price Ratio
 - [[Learning Rate]]
@@ -158,7 +158,7 @@ It is a compact outside comparison for US readers: policy sequence removed coal,
 - [[Retail Choice]]
 - [[Virtual Power Plant]]
 - [[Data Center]]
-- Jevons Paradox
+- [[Jevons Paradox]]
 
 ## Entities
 
@@ -188,6 +188,6 @@ It is a compact outside comparison for US readers: policy sequence removed coal,
 
 - Will the UK adopt zonal pricing or keep a reformed national price, and what does either do to the cost of the next wind auctions?
 - Does the charging response in the trial hold at larger scale once the full analysis is published?
-- Who should pay the levies now charged on electricity if they are moved off heat pump users?
+- Who should pay the levies now charged on electricity if they are moved off [[Heat Pump|heat pump]] users?
 - How much of the interest in local turbines survives once specific sites and permits are proposed?
 - How would spending on defense affect the clean energy money available from the National Wealth Fund?

@@ -45,8 +45,8 @@ It moves the question on Canadian crude from the border to the pipes south of [[
 - Western Canadian crude production grew by about 170,000 b/d a year over the past 15 years and by nearly 190,000 b/d in 2025, while regional demand grew by only 10,000 to 15,000 b/d a year. (Mike Dunn and Matthew Lewis, [[RBN Energy Blogcast 2026-04-21 Four Sticks – Will More Pipeline Capacity Be Needed to Move Canadian (Transcript)#^t000107|RBN Energy Blogcast 1:07]]; number, high confidence)
   > averaged about 170,000 barrels per day annually over the past 15 years
 - US Midwest ([[Petroleum Administration for Defense District|PADD]] 2) refiners were already taking nearly as much Western Canadian [[Heavy Crude Oil|heavy crude]] as they can in early 2026, so additional barrels entering the US must go on to the [[US Gulf Coast|Gulf Coast]]. (Mike Dunn and Matthew Lewis, [[RBN Energy Blogcast 2026-04-21 Four Sticks – Will More Pipeline Capacity Be Needed to Move Canadian (Transcript)#^t000002|RBN Energy Blogcast 0:02]]; mechanism, high confidence)
-  > are already taking nearly as much WCSB heavy crude as they can
-- [[RBN Energy|RBN]] forecasts slower Western Canadian crude growth over the five years from 2026 than in the past, because the big oil sands producers appear to be waiting for federal and provincial rules on greenhouse gas emissions. (Mike Dunn and Matthew Lewis, [[RBN Energy Blogcast 2026-04-21 Four Sticks – Will More Pipeline Capacity Be Needed to Move Canadian (Transcript)#^t000107|RBN Energy Blogcast 1:07]]; forecast, medium confidence)
+  > are already taking nearly as much [[Western Canadian Sedimentary Basin|WCSB]] heavy crude as they can
+- [[RBN Energy|RBN]] forecasts slower Western Canadian crude growth over the five years from 2026 than in the past, because the big [[Oil Sands|oil sands]] producers appear to be waiting for federal and provincial rules on greenhouse gas emissions. (Mike Dunn and Matthew Lewis, [[RBN Energy Blogcast 2026-04-21 Four Sticks – Will More Pipeline Capacity Be Needed to Move Canadian (Transcript)#^t000107|RBN Energy Blogcast 1:07]]; forecast, medium confidence)
   > Our current forecasts are for a slower pace of production growth over the next five years
 - About 980,000 b/d of new pipeline capacity from Western Canada into the US was under way or proposed in April 2026: about 430,000 b/d from [[Enbridge]] and about 550,000 b/d from the South Bow and Bridger proposals. (Mike Dunn and Matthew Lewis, [[RBN Energy Blogcast 2026-04-21 Four Sticks – Will More Pipeline Capacity Be Needed to Move Canadian (Transcript)#^t000107|RBN Energy Blogcast 1:07]]; number, high confidence)
   > about 980,000 barrels per day of new capacity into the US that is either underway or proposed
@@ -108,14 +108,14 @@ It moves the question on Canadian crude from the border to the pipes south of [[
 
 ## Concepts
 
-- Western Canadian Sedimentary Basin
+- [[Western Canadian Sedimentary Basin]]
 - [[Takeaway Capacity]]
 - [[Heavy Crude Oil]]
 - [[Light Crude Oil]]
 - [[Petroleum Administration for Defense District]]
 - [[Crude Slate]]
 - Crude Oil Pipeline Optimization
-- Pipeline Flow Reversal
+- [[Pipeline Flow Reversal]]
 - [[Pipeline Open Season]]
 
 ## Entities

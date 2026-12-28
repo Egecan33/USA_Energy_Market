@@ -135,7 +135,7 @@ It names a practical barrier behind the slow growth of [[Virtual Power Plant|vir
 - [[Hourly Matching]]
 - [[Renewable Energy Certificate]]
 - [[Unbundled Renewable Energy Certificate]]
-- Distribution System Operator
+- [[Distribution System Operator]]
 - [[Integrated Resource Plan]]
 - [[Load Flexibility]]
 - [[Flex Alert]]

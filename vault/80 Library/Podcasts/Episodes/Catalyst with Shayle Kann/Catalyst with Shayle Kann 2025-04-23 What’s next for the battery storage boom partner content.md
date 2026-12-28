@@ -35,7 +35,7 @@ This is partner content: Powin, a US storage integrator, paid for the episode, a
 
 ## Why It Matters
 
-The useful parts are the seller's description of how tariff risk is pushed along the contract chain and why projects are sized to the [[Interconnection|interconnection]]. Read the optimism with care, because this is sponsored content from a company that sells storage systems. Context from outside this episode: Powin was among the storage and solar firms that went bankrupt in June 2025, about two months later.
+The useful parts are the seller's description of how tariff risk is pushed along the contract chain and why projects are sized to the [[Interconnection|interconnection]]. Read the optimism with care, because this is sponsored content from a company that sells storage systems. Checked 2026-12-28 against [[Bloomberg]] Law and Energy-Storage.news: Powin, another storage supplier, filed for Chapter 11 in New Jersey in June 2025, about two months later.
 
 ## Episode Map
 

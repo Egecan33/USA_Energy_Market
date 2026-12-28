@@ -26,13 +26,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[National Grid]] Ventures will test one 250 kW Mainspring linear generator on hydrogen and compressed gas at Northport, arguing that a machine able to switch fuels carries less risk than a big hydrogen turbine while hydrogen is scarce.
+> [[National Grid]] Ventures will test one 250 kW [[Linear Generator|Mainspring linear generator]] on hydrogen and compressed gas at Northport, arguing that a machine able to switch fuels carries less risk than a big hydrogen turbine while hydrogen is scarce.
 
 [[Interchange Recharged]] · 2026-05-05 · Guests: [[Shannon Miller]] (CEO, Mainspring Energy), [[Will Hazelip]] (National Grid Ventures) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/06c89e41-0ec6-4e06-ba8b-c52d51cd0ee2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)|Transcript]]
 
 ## Summary
 
-Bridget van Dorsten interviews Shannon Miller, CEO of Mainspring Energy, and Will Hazelip of [[National Grid]] Ventures. Miller describes the linear generator as a machine rebuilt around the power electronics used in inverters and EVs. Software adjusts the reaction to each fuel, there is no flame, and temperatures stay low enough to avoid typical NOx emissions. Hazelip gives the reason for the project. National Grid owns about 65% of Long Island's generating capacity, the island is in a non-attainment zone, and New York will need dispatchable emissions-free resources as older plants run less. One 250 kW unit is due to start around September 2026 at the 1,500 MW Northport plant and run for a year on trucked green hydrogen and compressed natural gas, with Stony Brook University measuring the results. The economic argument is about risk more than measured cost. Van Dorsten cites [[Wood Mackenzie]] estimates of $3,500 to $4,000 per kW for hydrogen-capable turbines and power at $300 to $900/MWh, mostly because of fuel. Miller answers that a machine able to burn whatever is cheapest will not be stranded. Hazelip adds that a large turbine could be overbuilt if hydrogen takes ten years to arrive. Both stress small units: one can be serviced while the rest run, and installation is mainly a concrete pad and hookups. Hazelip would generally use the units about half the time, and still sees a place for turbines where space is short. Miller says the factory can make 325 MW a year and double in 12 to 15 months. No cost, efficiency or emissions figure for the generator itself is given, and both guests are promoting the project.
+Bridget van Dorsten interviews Shannon Miller, CEO of Mainspring Energy, and Will Hazelip of [[National Grid]] Ventures. Miller describes the [[Linear Generator|linear generator]] as a machine rebuilt around the power electronics used in inverters and EVs. Software adjusts the reaction to each fuel, there is no flame, and temperatures stay low enough to avoid typical NOx emissions. Hazelip gives the reason for the project. National Grid owns about 65% of Long Island's generating capacity, the island is in a non-attainment zone, and New York will need dispatchable emissions-free resources as older plants run less. One 250 kW unit is due to start around September 2026 at the 1,500 MW Northport plant and run for a year on trucked green hydrogen and compressed natural gas, with Stony Brook University measuring the results. The economic argument is about risk more than measured cost. Van Dorsten cites [[Wood Mackenzie]] estimates of $3,500 to $4,000 per kW for hydrogen-capable turbines and power at $300 to $900/MWh, mostly because of fuel. Miller answers that a machine able to burn whatever is cheapest will not be stranded. Hazelip adds that a large turbine could be overbuilt if hydrogen takes ten years to arrive. Both stress small units: one can be serviced while the rest run, and installation is mainly a concrete pad and hookups. Hazelip would generally use the units about half the time, and still sees a place for turbines where space is short. Miller says the factory can make 325 MW a year and double in 12 to 15 months. No cost, efficiency or emissions figure for the generator itself is given, and both guests are promoting the project.
 
 ## Why It Matters
 
@@ -40,7 +40,7 @@ It shows how a large plant owner is approaching New York's need for dispatchable
 
 ## Episode Map
 
-- [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000202|2:02]] **What a linear generator is:** Power electronics and software replace mechanical systems, and fuel reacts without a flame.
+- [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000202|2:02]] **What a [[Linear Generator|linear generator]] is:** Power electronics and software replace mechanical systems, and fuel reacts without a flame.
 - [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000302|3:02]] **The Long Island project:** One unit, one year, two fuels, with state, utility and university partners.
 - [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000629|6:29]] **Why [[National Grid]] chose it:** Older plants will run less but some dispatchable zero-emission source is still needed.
 - [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000851|8:51]] **[[Coal-Gas Switching|Fuel switching]] and hydrogen supply:** Software adapts to fuels; hydrogen arrives by truck about once a month.
@@ -52,7 +52,7 @@ It shows how a large plant owner is approaching New York's need for dispatchable
 
 ## Key Claims
 
-- A linear generator makes power from a chemical reaction without a flame and at lower temperature than an engine or turbine, which avoids the NOx emissions those machines typically produce, according to its maker Mainspring Energy. (Shannon Miller, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000302|Interchange Recharged 3:02]]; mechanism, medium confidence)
+- A [[Linear Generator|linear generator]] makes power from a chemical reaction without a flame and at lower temperature than an engine or turbine, which avoids the NOx emissions those machines typically produce, according to its maker Mainspring Energy. (Shannon Miller, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000302|Interchange Recharged 3:02]]; mechanism, medium confidence)
   > there's still a chemical reaction, but it's at much lower temperatures and there's no flame
 - Mainspring's generator changes fuel through software that adjusts its pressure cycle in real time, so the same hardware can run on hydrogen, natural gas, biogas, propane or blends, the company says. (Shannon Miller, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000851|Interchange Recharged 8:51]]; mechanism, medium confidence)
   > we use something called an adaptive pressure cycle, which allows us to adjust how we're operating in real time to different fuels
@@ -82,7 +82,7 @@ It shows how a large plant owner is approaching New York's need for dispatchable
   > the hydrogen supply takes 10 years to get that hydrogen supply, then you know, maybe you've overbuilt
 - National Grid Ventures would generally run linear generators about half the time on a wide system and more steadily in a load pocket, and might still pick a turbine for baseload where space is short. (Will Hazelip, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t002734|Interchange Recharged 27:34]]; opinion, medium confidence)
   > we would look at this as more of a mid merit uh type of uh type of asset
-- Will Hazelip says, in round numbers, that US hydrogen output would not power one 500 MW plant. Outside the episode, total US output is about 10 million tonnes a year, mostly from natural gas, which is far more than such a plant needs, so he may mean clean hydrogen only. (Will Hazelip, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t003300|Interchange Recharged 33:00]]; number, low confidence)
+- Will Hazelip says, in round numbers, that US hydrogen output would not power one 500 MW plant. Checked 2026-12-28 against [[Energy Information Administration|EIA]]: total US output is about 10 million tonnes a year, mostly from natural gas. By my arithmetic such a plant needs about 0.2 million tonnes a year at 60% efficiency, so he may mean clean hydrogen only. (Will Hazelip, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t003300|Interchange Recharged 33:00]]; number, low confidence)
   > produced in the United States today isn't even enough to power a 500 megawatt um facility
 - Demand for linear generators is strong from industrial customers, data centers and utilities for the same reason, says Mainspring's CEO: they cannot get power fast enough, a need made stronger by AI and [[Electrification|electrification]]. (Shannon Miller, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t003509|Interchange Recharged 35:09]]; opinion, medium confidence)
   > they're all trying to solve the same problem. They can't get power fast enough
@@ -91,7 +91,7 @@ It shows how a large plant owner is approaching New York's need for dispatchable
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Size of one Mainspring linear generator | 250 | kW | 2026-05 | New York | Will Hazelip | [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000415\|Interchange Recharged 4:15]] |
+| Size of one [[Linear Generator\|Mainspring linear generator]] | 250 | kW | 2026-05 | New York | Will Hazelip | [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000415\|Interchange Recharged 4:15]] |
 | Capacity of the Northport power plant | over 1,500 | MW | 2026-05 | Long Island | Will Hazelip | [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t001102\|Interchange Recharged 11:02]] |
 | [[National Grid]] share of Long Island generating capacity | about 65 | percent | 2026-05 | Long Island | Will Hazelip | [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000302\|Interchange Recharged 3:02]] |
 | Mainspring factory capacity | about 325 | MW/year | 2026-05 | United States | Shannon Miller | [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t002030\|Interchange Recharged 20:30]] |
@@ -107,7 +107,7 @@ It shows how a large plant owner is approaching New York's need for dispatchable
 
 ## Predictions
 
-- [ ] The hydrogen-fueled linear generator at Northport on Long Island will start operating in about September 2026 and then run for a year. **Deadline:** 2026-12. (Will Hazelip, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000522|Interchange Recharged 5:22]])
+- [ ] The hydrogen-fueled [[Linear Generator|linear generator]] at Northport on Long Island will start operating in about September 2026 and then run for a year. **Deadline:** 2026-12. (Will Hazelip, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t000522|Interchange Recharged 5:22]])
   > plan to have the this unit running uh in the fall in about September
 - [ ] Mainspring's yearly manufacturing capacity will grow from about 325 MW to a gigawatt over the next few years, its CEO says. (Shannon Miller, [[Interchange Recharged 2026-05-05 Beyond combustion Long Island's first hydrogen-powered linear (Transcript)#^t002136|Interchange Recharged 21:36]])
   > So scaling to a gigawatt fairly quickly over the next few years
@@ -152,7 +152,7 @@ It shows how a large plant owner is approaching New York's need for dispatchable
 
 ## Open Questions
 
-- What does a linear generator cost per kW and per MWh? The interview gives turbine figures but none for Mainspring.
+- What does a [[Linear Generator|linear generator]] cost per kW and per MWh? The interview gives turbine figures but none for Mainspring.
 - What efficiency and NOx levels will Stony Brook measure on hydrogen and on natural gas?
 - How will New York regulate a unit that can switch between zero-emission and fossil fuel?
 - Where would enough green hydrogen come from to fuel more than a trial on Long Island?

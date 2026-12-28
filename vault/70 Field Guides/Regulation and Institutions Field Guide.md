@@ -523,11 +523,11 @@ Many Virginia officials oppose [[NextEra Energy|NextEra]]-[[Dominion Energy|Domi
 | Date | Event | Why it matters | Source |
 |---|---|---|---|
 | Nov. 3 | Midterms; [[Georgia Public Service Commission\|Georgia PSC]] Districts 3 and 5 | Could flip a major [[Elected Utility Commission\|elected PUC]] | [Wikipedia](https://en.wikipedia.org/wiki/2026_Georgia_Public_Service_Commission_election) |
-| Nov. 9 | Senate cloture on [[Bipartisan American Affordability and Jobs Act\|BAAJA]]'s motion to proceed (scheduled) | First floor test of permitting reform | [Utility Dive](https://www.utilitydive.com/news/baaja-permitting-reform-interregional-transmission-harder/873041/) |
+| Nov. 9 | Senate cloture on [[Bipartisan American Affordability and Jobs Act\|BAAJA]]'s motion to proceed (scheduled) | First floor test of [[Permitting Reform\|permitting reform]] | [Utility Dive](https://www.utilitydive.com/news/baaja-permitting-reform-interregional-transmission-harder/873041/) |
 | About Nov. 9 | [[PJM Interconnection\|PJM]] compliance filing on [[Large Load]] definition and registry | 30 days from Oct. 9 lands on a Sunday | [197 FERC ¶ 61,019](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9207/20261009-er26-3515-000.pdf) |
 | Nov. 10 | [[Energy Information Administration\|EIA]] [[Short-Term Energy Outlook\|STEO]] | Retail and wholesale forecasts | [EIA](https://www.eia.gov/outlooks/steo/) |
 | Nov. 13 | Backstop initial briefs, unless [[Abeyance\|held in abeyance]] | 45 days from Sept. 29 | [196 FERC ¶ 61,245](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf) |
-| Nov. 14 | Sixth [[J.H. Campbell Emergency Orders\|Campbell order]] expires (a Saturday) | First [[J.H. Campbell Section 202(c) Ruling\|Campbell decision]] after the vacatur | [Order 202-26-39](https://www.energy.gov/documents/doe-order-no-202-26-39) |
+| Nov. 14 | Sixth [[J.H. Campbell Emergency Orders\|Campbell order]] expires (a Saturday) | First [[J.H. Campbell Section 202(c) Ruling\|Campbell decision]] after the [[Vacatur\|vacatur]] | [Order 202-26-39](https://www.energy.gov/documents/doe-order-no-202-26-39) |
 | Nov. 16 | Show-cause responses or [[Federal Power Act Section 205\|Section 205]] filings in PJM, NYISO and [[ISO New England\|ISO-NE]]; comments on [[Federal Energy Regulatory Commission\|FERC]]'s air-modeling draft | Regional large-load rules take shape | [196 FERC ¶ 61,129](https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260814-el26-67-000.pdf); [PL26-3-000](https://www.federalregister.gov/documents/2026/10/20/2026-21442/environmental-review-of-natural-gas-act-applications-notice-of-availability-of-draft-policy) |
 | Nov. 19 | Requested PJM [[FERC Order 1920\|Order 1920]] compliance date | Cost-allocation deadlock | [PJM joint motion](https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20260925-rm21-17-000.pdf) |
 | Nov. 20 | [[Eddystone Emergency Orders\|Eddystone order]] expires | | [Order 202-26-40](https://www.energy.gov/documents/doe-order-no-202-26-40) |
@@ -753,7 +753,7 @@ Research and analysis
 109. Hausman, AER, 2025. https://doi.org/10.1257/aer.20240276
 110. [[Resources for the Future|RFF]], US Electricity Markets 101. https://www.rff.org/publications/explainers/us-electricity-markets-101/
 111. NaturalGas.org, regulatory history. https://naturalgas.org/regulation/history/
-112. [[Nuclear Innovation Alliance]], The Urgency of NRC Reform, Sept. 2026. https://www.nuclearinnovationalliance.org/sites/default/files/2026-09/The%20Urgency%20of%20NRC%20Reform%20%28Updated%20September%202026%29%20.pdf
+112. [[Nuclear Innovation Alliance]], The Urgency of [[Nuclear Licensing Reform|NRC Reform]], Sept. 2026. https://www.nuclearinnovationalliance.org/sites/default/files/2026-09/The%20Urgency%20of%20NRC%20Reform%20%28Updated%20September%202026%29%20.pdf
 113. [[PowerLines]], Q3 2026 Utility Bills Are Rising report. https://powerlines.org/wp-content/uploads/2026/10/PowerLines_UBAR-Q3-2026.pdf
 114. PowerLines, $1.4 trillion capex analysis, Apr. 14, 2026. https://powerlines.org/utilities-are-planning-to-spend-1-4-trillion-on-capital-expenditures-through-2030-as-utility-bills-rise-study-finds/
 115. EEI, Industry Capital Expenditures. https://www.eei.org/-/media/Project/EEI/Documents/Issues-and-Policy/Finance-And-Tax/EEI-Industry-Capital-Expenditures.pdf

@@ -14,7 +14,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -42,7 +42,7 @@ Startup-friendly and sponsored; it re-runs at least one Critical Capital episode
 - Catalogued episodes: 178
 - Episode notes: 1
 - Transcripts: 1
-- Mined episodes: 0
+- Mined episodes: 1
 
 ## Episodes
 

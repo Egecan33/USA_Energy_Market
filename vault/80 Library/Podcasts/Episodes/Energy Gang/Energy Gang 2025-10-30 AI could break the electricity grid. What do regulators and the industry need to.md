@@ -37,7 +37,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-In a live session at the Council on Foreign Relations, [[Neil Chatterjee]] opens with a confession. As a [[Federal Energy Regulatory Commission|FERC]] commissioner he treated Energy Secretary Rick Perry's proposal to pay coal and nuclear plants for on-site fuel as a politician would, spoke about it publicly and moved markets before voting it down with his colleagues. He now sees both parties bending market rules toward favored fuels. His own answer is [[Hybrid Power Plant|solar plus storage]] with gas peakers for balance, since gas turbines are backed up for years. Cecilio Velasco, who invests in infrastructure at [[KKR]], says private capital can fund the build-out without government money if policy holds still, because projects take years to plan. Chatterjee adds that FERC was the stable agency, but it is becoming politicized, and he doubts investors will rely on [[FERC Order 1920|Order 1920]] if it might be undone. Asked about the [[US Department of Energy|Energy Department]]'s July reliability report, he defends its authors and accepts keeping some plants open under [[Federal Power Act Section 202(c)|Section 202(c)]], while calling [[Chris Wright|Secretary Wright]]'s remark on solar absurd. Amy Myers Jaffe reports student work showing [[PJM Interconnection|PJM]]'s outages several times higher than those of California or Texas, and argues that AI could save more energy than it uses. Velasco notes that data centers are less than half of [[Load Growth|demand growth]] and AI a small part of that. Questions from the floor cover the end of [[Chevron Deference|Chevron deference]], permitting reform as a start for a lasting energy law, and wind, where Jaffe says safety and engineering must be settled before speed.
+In a live session at the Council on Foreign Relations, [[Neil Chatterjee]] opens with a confession. As a [[Federal Energy Regulatory Commission|FERC]] commissioner he treated Energy Secretary Rick Perry's proposal to pay coal and nuclear plants for on-site fuel as a politician would, spoke about it publicly and moved markets before voting it down with his colleagues. He now sees both parties bending market rules toward favored fuels. His own answer is [[Hybrid Power Plant|solar plus storage]] with gas peakers for balance, since gas turbines are backed up for years. Cecilio Velasco, who invests in infrastructure at [[KKR]], says private capital can fund the build-out without government money if policy holds still, because projects take years to plan. Chatterjee adds that FERC was the stable agency, but it is becoming politicized, and he doubts investors will rely on [[FERC Order 1920|Order 1920]] if it might be undone. Asked about the [[US Department of Energy|Energy Department]]'s July reliability report, he defends its authors and accepts keeping some plants open under [[Federal Power Act Section 202(c)|Section 202(c)]], while calling [[Chris Wright|Secretary Wright]]'s remark on solar absurd. Amy Myers Jaffe reports student work showing [[PJM Interconnection|PJM]]'s outages several times higher than those of California or Texas, and argues that AI could save more energy than it uses. Velasco notes that data centers are less than half of [[Load Growth|demand growth]] and AI a small part of that. Questions from the floor cover the end of [[Chevron Deference|Chevron deference]], [[Permitting Reform|permitting reform]] as a start for a lasting energy law, and wind, where Jaffe says safety and engineering must be settled before speed.
 
 ## Why It Matters
 
@@ -97,7 +97,7 @@ It records a former [[Federal Energy Regulatory Commission|FERC]] chairman and a
   > we might actually see more energy savings from the AI than the AI itself actually uses
 - Data centers are less than half of US power [[Load Growth|demand growth]] and most of that is cloud computing, with AI a small share, so ordinary commercial, industrial and residential demand carries much of the trend. (Cecilio Velasco, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t004954|Energy Gang 49:54]]; opinion, medium confidence)
   > data centers are less than half. And of that, the majority of it is cloud, and you have more visibility
-- US energy policy since the [[Energy Policy Act of 2005]] has mostly been made through the tax code and budget reconciliation, which Chatterjee calls an unstable basis for long-lived investment. (Neil Chatterjee, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t004530|Energy Gang 45:30]]; opinion, medium confidence)
+- US energy policy since the [[Energy Policy Act of 2005]] has mostly been made through the tax code and [[Budget Reconciliation|budget reconciliation]], which Chatterjee calls an unstable basis for long-lived investment. (Neil Chatterjee, [[Energy Gang 2025-10-30 AI could break the electricity grid. What do regulators and the industry need to (Transcript)#^t004530|Energy Gang 45:30]]; opinion, medium confidence)
   > most energy policy has been done vis-a-vis the tax code or budget reconciliation, which is not stable
 
 ## Numbers
@@ -150,13 +150,13 @@ It records a former [[Federal Energy Regulatory Commission|FERC]] chairman and a
 - [[Speed to Power]]
 - [[Hybrid Power Plant]]
 - [[Peaking Power Plant]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Nuclear Plant Restart]]
 - [[First-of-a-Kind Plant]]
 - [[Independent Power Producer]]
 - [[Data Center]]
-- Energy Efficiency
-- Permitting Reform
+- [[Energy Efficiency]]
+- [[Permitting Reform]]
 - [[Chevron Deference]]
 - [[Virtual Power Plant]]
 - [[Offshore Wind Power]]

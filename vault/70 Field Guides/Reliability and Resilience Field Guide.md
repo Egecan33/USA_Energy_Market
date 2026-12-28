@@ -549,7 +549,7 @@ Sources: [Utility Dive, 2026-09-11](https://www.utilitydive.com/news/unplanned-p
 
 ### Section 202(c)
 
-*[[Michigan v. Department of Energy|Michigan v. DOE]]* (D.C. Cir. No. 25-1159, argued May 15, decided Sept. 11, 2026) holds that Section 202(c) "is best read to apply where the Department identifies a risk of substantial harm from inadequate electricity supply that calls for immediate action by DOE in particular, as opposed to by the states." DOE's long-term adequacy rationale "falls even farther outside the meaning of 'emergency.'" The court vacated only the first [[J.H. Campbell Emergency Orders|Campbell order]], noting vacatur "will not be disruptive because the Order under review has already expired" ([opinion](https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf)). Challenges to extension orders are in [[Abeyance|abeyance]] ([ArentFox Schiff](https://www.afslaw.com/perspectives/energy-cleantech-counsel/dc-circuit-decision-emphasizes-limits-does-emergency-grid)).
+*[[Michigan v. Department of Energy|Michigan v. DOE]]* (D.C. Cir. No. 25-1159, argued May 15, decided Sept. 11, 2026) holds that Section 202(c) "is best read to apply where the Department identifies a risk of substantial harm from inadequate electricity supply that calls for immediate action by DOE in particular, as opposed to by the states." DOE's long-term adequacy rationale "falls even farther outside the meaning of 'emergency.'" The court vacated only the first [[J.H. Campbell Emergency Orders|Campbell order]], noting [[Vacatur|vacatur]] "will not be disruptive because the Order under review has already expired" ([opinion](https://media.cadc.uscourts.gov/opinions/docs/2026/09/25-1159-2192454.pdf)). Challenges to extension orders are in [[Abeyance|abeyance]] ([ArentFox Schiff](https://www.afslaw.com/perspectives/energy-cleantech-counsel/dc-circuit-decision-emphasizes-limits-does-emergency-grid)).
 
 The [[Stay-Open Order|stay-open orders]] continue. I read these end dates in each order.
 
@@ -674,7 +674,7 @@ After Moore County, where a substation attack cut power to about 45,000 customer
 
 On cyber, [[FERC Order 918|Order 918]] rests on the aggregate risk of coordinated attacks on low-impact sites. A Black & Veatch practitioner notes that "low impact" is "a reliability term, not a security risk rating" ([Utility Dive op-ed](https://www.utilitydive.com/news/when-low-impact-doesnt-mean-low-risk-cyber-nerc/819730/)).
 
-On equipment, the White House cites "undue risk of sabotage," manufacturers want clarity on software origin, and China holds 80% or more of production of some equipment ([Utility Dive](https://www.utilitydive.com/news/trump-declares-emergency-moves-to-block-some-foreign-made-equipment-from-g/828959/)). Banning equipment during a transformer shortage trades one reliability risk for another, and I found no published estimate of that trade-off.
+On equipment, the White House cites "undue risk of sabotage," manufacturers want clarity on software origin, and China holds 80% or more of production of some equipment ([Utility Dive](https://www.utilitydive.com/news/trump-declares-emergency-moves-to-block-some-foreign-made-equipment-from-g/828959/)). Banning equipment during a [[Transformer Lead Time|transformer shortage]] trades one reliability risk for another, and I found no published estimate of that trade-off.
 
 ## What Practitioners Watch
 

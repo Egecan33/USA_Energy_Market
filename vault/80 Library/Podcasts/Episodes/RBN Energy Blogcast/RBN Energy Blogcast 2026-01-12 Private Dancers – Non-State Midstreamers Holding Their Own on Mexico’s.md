@@ -43,7 +43,7 @@ Mexico is a growing outlet for [[Permian Basin|Permian]] and [[Eagle Ford Shale|
 
 ## Key Claims
 
-- US pipeline gas exports to Mexico averaged more than 6.7 [[Billion Cubic Feet per Day|Bcf/d]] in the first ten months of 2025, 3.6 times the level of the same period in 2013. (Housley Carr, [[RBN Energy Blogcast 2026-01-12 Private Dancers – Non-State Midstreamers Holding Their Own on Mexico’s (Transcript)#^t000103|RBN Energy Blogcast 1:03]]; number, high confidence)
+- US [[US-Mexico Pipeline Gas Exports|pipeline gas exports to Mexico]] averaged more than 6.7 [[Billion Cubic Feet per Day|Bcf/d]] in the first ten months of 2025, 3.6 times the level of the same period in 2013. (Housley Carr, [[RBN Energy Blogcast 2026-01-12 Private Dancers – Non-State Midstreamers Holding Their Own on Mexico’s (Transcript)#^t000103|RBN Energy Blogcast 1:03]]; number, high confidence)
   > Pipeline exports of U.S. natural gas to Mexico average more than 6.7 BCF per day in the first 10 months of 2025, 3.6x what they were in the same period in 2013
 - US gas exports to Mexico are seasonal, higher in warm months. They set a monthly record of 7.2 Bcf/d in May 2025 and a daily record of 8 Bcf/d in August 2025. (Housley Carr, [[RBN Energy Blogcast 2026-01-12 Private Dancers – Non-State Midstreamers Holding Their Own on Mexico’s (Transcript)#^t000103|RBN Energy Blogcast 1:03]]; number, high confidence)
   > A monthly record 7.2 BCF per day was exported in May 2025, and a daily record of 8 BCF per day was set in August
@@ -74,7 +74,7 @@ Mexico is a growing outlet for [[Permian Basin|Permian]] and [[Eagle Ford Shale|
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| US pipeline gas exports to Mexico, average for January to October 2025 | more than 6.7 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2025-10 | Mexico | Housley Carr | [[RBN Energy Blogcast 2026-01-12 Private Dancers – Non-State Midstreamers Holding Their Own on Mexico’s (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
+| US [[US-Mexico Pipeline Gas Exports\|pipeline gas exports to Mexico]], average for January to October 2025 | more than 6.7 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2025-10 | Mexico | Housley Carr | [[RBN Energy Blogcast 2026-01-12 Private Dancers – Non-State Midstreamers Holding Their Own on Mexico’s (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
 | Record monthly US pipeline gas exports to Mexico | 7.2 | Bcf/d | 2025-05 | Mexico | Housley Carr | [[RBN Energy Blogcast 2026-01-12 Private Dancers – Non-State Midstreamers Holding Their Own on Mexico’s (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
 | Record daily US pipeline gas exports to Mexico | 8 | Bcf/d | 2025-08 | Mexico | Housley Carr | [[RBN Energy Blogcast 2026-01-12 Private Dancers – Non-State Midstreamers Holding Their Own on Mexico’s (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
 | Pemex natural gas production, past couple of years | less than 4 | Bcf/d | 2025 | Mexico | Housley Carr | [[RBN Energy Blogcast 2026-01-12 Private Dancers – Non-State Midstreamers Holding Their Own on Mexico’s (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
@@ -92,7 +92,7 @@ Mexico is a growing outlet for [[Permian Basin|Permian]] and [[Eagle Ford Shale|
 
 ## Concepts
 
-- US-Mexico Pipeline Gas Exports
+- [[US-Mexico Pipeline Gas Exports]]
 - [[Billion Cubic Feet per Day]]
 - [[Marketed Natural Gas Production]]
 - [[Power Burn]]

@@ -20,7 +20,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Latin America could add about 5 million b/d in a decade because geology was never the limit, but only short-cycle barrels are safe until politics and contracts in Venezuela and Argentina prove credible.
@@ -33,7 +33,7 @@ Francisco Monaldi argues that Latin America is having an oil-led renaissance, an
 
 ## Why It Matters
 
-For oil market followers, the episode gives a staged supply outlook separating barrels that need only cash flow from barrels that need political credibility, and it flags electricity, diluent accounting, opaque crude sales and ministerial fiscal discretion as the variables to watch. Monaldi is a specialist observer, not an operator, and most figures are his own estimates as of October 2026.
+For oil market followers, the episode gives a staged supply outlook separating barrels that need only cash flow from barrels that need political credibility, and it flags electricity, [[Diluent|diluent]] accounting, opaque crude sales and ministerial fiscal discretion as the variables to watch. Monaldi is a specialist observer, not an operator, and most figures are his own estimates as of October 2026.
 
 ## Episode Map
 
@@ -47,7 +47,7 @@ For oil market followers, the episode gives a staged supply outlook separating b
 - [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t003708|37:08]] **Production staging and the transition:** About $15 billion could bring output to 1.7 to 1.8 million b/d in three to four years, but greenfield development depends on political clarity. Reported production is uncertain and any increase so far is small.
 - [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t004052|40:52]] **Oil revenue, transparency and electricity:** [[US Department of the Treasury|Treasury]] oil revenue has more than doubled as black market discounts fell away, but sales prices and account balances remain opaque. Blackouts make electricity a key constraint, and US control of revenue enables equipment suppliers to invest.
 - [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t004537|45:37]] **China, Russia and workforce limits:** Chinese and Russian partners still hold assets and get no payment, and [[ExxonMobil|Exxon]] is reported to be studying the Russian assets. Skilled personnel are being poached, and PDVSA now operates only about 10% of production.
-- [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t005303|53:03]] **Critical minerals and illegal mining:** Venezuela has mapped potential, but environmental limits, illegal mining and armed groups make the sector harder than oil and close to impossible without US government involvement.
+- [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t005303|53:03]] **[[Critical Mineral|Critical minerals]] and illegal mining:** Venezuela has mapped potential, but environmental limits, illegal mining and armed groups make the sector harder than oil and close to impossible without US government involvement.
 - [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t005452|54:52]] **Machado, Rodriguez and Rubio:** Monaldi explains why Washington kept the Rodriguez government, why a marginalized leader with 70% approval is unstable, and how Rubio's focus extends to Cuba and Nicaragua.
 
 ## Key Claims
@@ -76,7 +76,7 @@ For oil market followers, the episode gives a staged supply outlook separating b
   > they haven't done it retroactively until Doula has done it
 - Betting markets put Bolsonaro's chance of winning Brazil's election at 80% or more before Lula won, which helps explain the size of the market shock. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t001527|C.O.B. Tuesday 15:27]]; fact, medium confidence)
   > 80% probability or or more of uh Bolson winning
-- The US action in Venezuela made credible a western hemisphere focus, the so-called Donroe doctrine, aimed at reducing Chinese and Russian influence through partnerships in critical minerals, oil and gas. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t002004|C.O.B. Tuesday 20:04]]; opinion, medium confidence)
+- The US action in Venezuela made credible a western hemisphere focus, the so-called Donroe doctrine, aimed at reducing Chinese and Russian influence through partnerships in [[Critical Mineral|critical minerals]], oil and gas. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t002004|C.O.B. Tuesday 20:04]]; opinion, medium confidence)
   > reducing the influence of China and Russia in the region
 - Polls show majorities in every country in the region supported Maduro's removal, which Monaldi says would have been unthinkable in the past and partly explains limited pushback from regional leaders. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t002206|C.O.B. Tuesday 22:06]]; fact, medium confidence)
   > the majority of citizens supported the removal of Nicolas Maduro
@@ -104,7 +104,7 @@ For oil market followers, the episode gives a staged supply outlook separating b
   > with about $15 billion to about 1.7 1.8 8 million barrels in the next say 3 years, four years
 - Venezuelan growth past about 1.8 million b/d requires greenfield projects with massive infrastructure before first oil, which Monaldi considers unlikely until politics are much clearer, while short-term high-return investment will proceed anyway. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t003708|C.O.B. Tuesday 37:08]]; mechanism, medium confidence)
   > is anyone really going to develop green fields that require massive infrastructure
-- True Venezuelan output is uncertain because official figures are suspected of counting imported diluent as production; output has fully recovered from the blockade, with an increase of only about 50,000 to 70,000 b/d beyond it. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t004052|C.O.B. Tuesday 40:52]]; mechanism, medium confidence)
+- True Venezuelan output is uncertain because official figures are suspected of counting imported [[Diluent|diluent]] as production; output has fully recovered from the blockade, with an increase of only about 50,000 to 70,000 b/d beyond it. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t004052|C.O.B. Tuesday 40:52]]; mechanism, medium confidence)
   > the increase is about 50 to 70,000 barrels
 - Oil money reaching Venezuela's [[US Department of the Treasury|treasury]] has clearly more than doubled because prices rose and the sale discount shrank from a sanctions-era black market discount plus money laundering and intermediary costs to only the normal market discount for heavy oil. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t004244|C.O.B. Tuesday 42:44]]; mechanism, medium confidence)
   > the discount is just the market discount of uh heavy oil
@@ -177,7 +177,7 @@ For oil market followers, the episode gives a staged supply outlook separating b
 - **Long-cycle projects price retroactivity:** Deepwater commits billions up to 10 years before production, so a single retroactive fiscal change, even a temporary one, damages credibility far more than a rule change that applies only to new projects. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t001724|C.O.B. Tuesday 17:24]])
 - **Competition for capital disciplines host governments:** High prices normally encourage resource nationalism, but when many basins open at once, governments must compete with both fiscal and institutional terms, which is why a reopened Venezuela forces Colombia to offer better deals. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t002834|C.O.B. Tuesday 28:34]])
 - **Controlled revenue as a payment guarantee:** An insolvent state utility cannot contract with equipment vendors, but a third party controlling the oil revenue stream can guarantee payment, turning crude receipts into [[Collateral Requirement|credit support]] for power infrastructure that in turn unlocks more oil. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t004403|C.O.B. Tuesday 44:03]])
-- **Discount stack on sanctioned crude:** [[Generator Net Revenue|Net revenue]] on sanctioned barrels equals the benchmark less the [[Crude Oil Differential|quality differential]], a black market discount, and laundering and intermediary leakage. Removing the last two can more than double [[US Department of the Treasury|treasury]] receipts without any change in volume. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t004244|C.O.B. Tuesday 42:44]])
+- **Discount stack on [[Oil Sanctions|sanctioned crude]]:** [[Generator Net Revenue|Net revenue]] on sanctioned barrels equals the benchmark less the [[Crude Oil Differential|quality differential]], a black market discount, and laundering and intermediary leakage. Removing the last two can more than double [[US Department of the Treasury|treasury]] receipts without any change in volume. (Francisco Monaldi, [[C.O.B. Tuesday 2026-10-28 This Time, Hopefully, Is Different – Dr. Francisco Monaldi, Rice University’s (Transcript)#^t004244|C.O.B. Tuesday 42:44]])
 
 ## Predictions
 
@@ -256,7 +256,7 @@ For oil market followers, the episode gives a staged supply outlook separating b
 ## Open Questions
 
 - Will Venezuela's discretionary royalty and tax range be narrowed by rule or legislation so that long-cycle investors can price it?
-- How much of Venezuela's reported production is imported diluent rather than crude?
+- How much of Venezuela's reported production is imported [[Diluent|diluent]] rather than crude?
 - What are the actual sale prices of Venezuelan crude and the balance held in the US-controlled [[US Department of the Treasury|treasury]] account?
 - Who will develop Venezuelan greenfields, and under what political conditions?
 - Will the US alignment of Latin American governments outlast the Trump administration, or will nationalist backlash return?

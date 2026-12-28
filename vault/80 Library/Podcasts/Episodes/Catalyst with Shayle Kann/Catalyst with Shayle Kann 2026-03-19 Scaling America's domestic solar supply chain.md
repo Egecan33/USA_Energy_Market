@@ -131,14 +131,14 @@ It separates "assembled in the US" from "made in the US": the domestic gap is in
 ## Concepts
 
 - Solar Module Supply Chain
-- Permitting Reform
+- [[Permitting Reform]]
 - [[Domestic Content Bonus]]
 - [[Power Purchase Agreement]]
 - [[Speed to Power]]
 - [[Load Growth]]
 - [[Levelized Cost of Energy]]
 - [[Market Value of Renewable Generation]]
-- Solar Soft Cost
+- [[Soft Costs]]
 
 ## Entities
 

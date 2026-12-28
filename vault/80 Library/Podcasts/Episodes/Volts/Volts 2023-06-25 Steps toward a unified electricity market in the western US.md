@@ -142,7 +142,7 @@ It explains the governance side of western market integration and lists the term
 ## Concepts
 
 - [[Regional Transmission Organization]]
-- RTO Governance
+- [[RTO Governance]]
 - [[Merit Order]]
 - [[Planning Reserve Margin]]
 - [[Vertically Integrated Utility]]

@@ -13,7 +13,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -36,7 +36,7 @@ Price reporter's editorial view that also promotes S&P assessments.
 - Catalogued episodes: 543
 - Episode notes: 46
 - Transcripts: 46
-- Mined episodes: 0
+- Mined episodes: 46
 
 ## Episodes
 

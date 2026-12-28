@@ -49,7 +49,7 @@ Autonomous fleet charging is a new kind of urban load: small next to a [[Data Ce
 - [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)#^t002902|29:02]] **Depots and pit stops:** One industrial-zone depot handles maintenance; several open-air charging lots sit close to demand.
 - [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)#^t003110|31:10]] **Finding the power:** Sites need megawatts from the distribution grid, new transformers and early work with utilities.
 - [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)#^t003625|36:25]] **[[Load Flexibility|Flexible load]] or mini [[Data Center|data center]]:** Human drivers respond to time-of-use prices; autonomous fleets run almost all day and do not yet.
-- [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)#^t004049|40:49]] **Fleets as grid assets:** Vehicle-to-grid is plausible eventually, but the guests doubt it is near and do not know if it would pay.
+- [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)#^t004049|40:49]] **Fleets as grid assets:** [[Vehicle-to-Grid|Vehicle-to-grid]] is plausible eventually, but the guests doubt it is near and do not know if it would pay.
 - [[Energy Gang 2026-04-28 Uber's electric bet on electric vehicles What does the rise of EVs and (Transcript)#^t004729|47:29]] **Chinese EVs and trade barriers:** Adoption differs by access to cheap vehicles; Jaffe argues US carmakers risk losing export markets.
 
 ## Key Claims
@@ -148,9 +148,9 @@ Autonomous fleet charging is a new kind of urban load: small next to a [[Data Ce
 - [[Load Factor]]
 - [[Behind-the-Meter Gas Generation]]
 - [[Time-of-Use Rate]]
-- Managed EV Charging
+- [[Managed Charging]]
 - [[Load Flexibility]]
-- Vehicle-to-Grid
+- [[Vehicle-to-Grid]]
 - [[Virtual Power Plant]]
 
 ## Entities

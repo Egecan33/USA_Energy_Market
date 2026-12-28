@@ -45,7 +45,7 @@ The interview separates two shocks that are often merged: an oil disruption that
 
 - [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000122|1:22]] **Oil: prices, reserves and sanctions:** Moniz reviews the limits of each proposed remedy and says only physical barrels will help.
 - [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000438|4:38]] **[[Liquefied Natural Gas|LNG]] and coal:** Damaged Qatari capacity may take years to replace; Asia turns to coal while US gas prices barely move.
-- [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000806|8:06]] **Low carbon as energy security:** A 2014 G7 and EU declaration made the link, but earlier shocks had little lasting effect.
+- [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000806|8:06]] **Low carbon as [[Energy Security|energy security]]:** A 2014 G7 and EU declaration made the link, but earlier shocks had little lasting effect.
 - [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t001022|10:22]] **US LNG exports and consumers:** Export capacity under construction could roughly double US exports as Qatar's plans slip.
 - [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t001343|13:43]] **Electric vehicles and affordability:** Chinese costs set the target; hybrids may serve as a transition.
 - [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t001701|17:01]] **Nuclear and breakthrough technologies:** Scale needs an order book and government risk sharing; geothermal, fusion and geological hydrogen are possible breakthroughs.
@@ -67,7 +67,7 @@ The interview separates two shocks that are often merged: an oil disruption that
   > they're talking about needing the order of up to five years to replace that capacity
 - Some US coal plants scheduled to close have been required to keep running, although many of those closures were economic decisions and running the plants costs their owners money, Ernest Moniz says. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000658|Energy Evolution 6:58]]; fact, medium confidence)
   > those shutdown decisions were in many cases economic decisions, and it's costing them money to run those plants
-- The G7 and the EU agreed in June 2014, after Russia first invaded Ukraine, that moving to low-carbon energy also serves energy security. Moniz thinks it was the first official government document to say so. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000806|Energy Evolution 8:06]]; fact, medium confidence)
+- The G7 and the EU agreed in June 2014, after Russia first invaded Ukraine, that moving to low-carbon energy also serves [[Energy Security|energy security]]. Moniz thinks it was the first official government document to say so. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000806|Energy Evolution 8:06]]; fact, medium confidence)
   > official government documents confirmed that moving to low carbon energy sources was good for energy security, not just a climate move, but a security move
 - Past oil shocks have not been the principal driver of low-carbon progress, because their lessons wore off quickly; cheaper technology may make the response larger this time, but Ernest Moniz says that remains to be seen. (Ernest Moniz, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000913|Energy Evolution 9:13]]; opinion, medium confidence)
   > the role of oil shocks has not exactly been the principal driver of that
@@ -129,7 +129,7 @@ The interview separates two shocks that are often merged: an oil disruption that
 - [[Stay-Open Order]]
 - [[Small Modular Reactor]]
 - [[Enhanced Geothermal System]]
-- Fusion Power
+- [[Fusion Energy]]
 - [[Load Growth]]
 - [[Long-Term Load Forecast]]
 - [[Data Center]]
@@ -151,7 +151,7 @@ The interview separates two shocks that are often merged: an oil disruption that
 
 ## Referenced Sources
 
-- G7 and EU energy security declaration, June 2014, G7 (other, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000806|Energy Evolution 8:06]])
+- G7 and EU [[Energy Security|energy security]] declaration, June 2014, G7 (other, [[Energy Evolution 2026-04-07 Former Energy Secretary Moniz discusses the Iran war, new technology and (Transcript)#^t000806|Energy Evolution 8:06]])
 
 ## Open Questions
 

@@ -6,52 +6,107 @@ date: '2025-10-25'
 duration_min: 9
 episode_url: https://arjunmurti.substack.com/p/super-spiked-videopods-ep82-long
 transcript: '[[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)]]'
-status: seed
+pillars:
+- demand-load-growth
+- oil-refined-products
+- natural-gas
+tags:
+- pillar/demand-load-growth
+- pillar/oil-refined-products
+- pillar/natural-gas
+signal: 3
+sources:
+- '[[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
+
+> Arjun Murti argues that a third energy super-cycle has begun with power rather than crude oil at its center, and that new energy sources add to supply more than they replace each other.
 
 [[Super-Spiked Podcast]] · 2025-10-25 · [Listen](https://arjunmurti.substack.com/p/super-spiked-videopods-ep82-long) · [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)|Transcript]]
 
-WATCH the video on Substack by clicking the play button above or on YouTube (here).
+## Summary
 
-STREAM audio only on [[Apple]] Podcasts (here), Spotify (here), or your favorite podcast player app.
+In a short solo video after three weeks of board, management and industry meetings, Arjun Murti of Veriten gives five takeaways on the power sector, where he describes himself as a newcomer after a career in oil and gas. First, he sees a third energy super-cycle in his lifetime. The 1970s embargo years were about geopolitical security and the 2000s about growth in China and other emerging markets; both were crude oil events. This one joins the two themes, but power is at its heart, driven by AI data centers, aging grids in rich countries and, most important in his view, the unmet needs of the other seven billion people. Second, the world will need every form of energy, including small reactors and [[Enhanced Geothermal System|enhanced geothermal]], whose timing is uncertain. He adds a less common point: cheap Chinese renewables sold into Africa are creating power markets, growth and, with them, more oil demand. Third, sources are not fighting over a fixed pool of demand. [[Liquefied Natural Gas|LNG]] at world oil prices is unlikely to displace coal in China or India, though it diversifies their grids and can replace some oil in trucks. Fourth, power stays local or regional but now has a global overlay. Fifth, he welcomes large technology and industrial companies joining the policy debate, and says his firm's client base is widening to include them. He criticizes what he calls the failed energy transition era throughout, and closes with praise for Arizona State University's new energy initiative. No data beyond a few round figures is offered.
 
-We have just wrapped up an especially heavy 3-week stretch of board, management, and industry meetings. Included have been various meetings in and around the power sector. As someone who has spent his career on the other side of energy--i.e., oil & gas--it has been a lot of fun ramping up on the power side of the business. Historically oil & gas and power have been essentially two completely separate industries, each with their own macro drivers, corporate outlooks, and analyst coverage. And while today many differences of course remain, there are a growing number of areas of convergence. In this short video, we will give a few thoughts from our recent travels that we will expand upon in coming months. There are five points we want to highlight:
+## Why It Matters
 
-First, we think energy is in the early days of the 3rd major super-cycle in our lifetime. The first was the Arab Oil Embargo years of the 1970s and the second was the Chia/BRICs expansion of the 2000s. Both were at their core crude oil market events. Geopolitical security was the dominant narrative of the 1970s. Billion-person scale emerging market (EM) [[Load Growth|demand growth]] characterized the latter. The current super-cycle marries both drivers but it is power, rather than crude oil, that is at the heart of this era. AI datacenters rightfully get a lot of attention. But aging developed market grids that need new investment is also an important trend. Perhaps most importantly, the substantial unmet energy needs of the other 7 billion people on Earth will arguably be the greatest driver of global power demand. This super-cycle is all about global power needs on multiple fronts.
+The useful idea is the link between power and oil in poorer countries: more electricity, even from solar panels, can raise oil demand by raising incomes. It runs against models that treat each new renewable plant as displaced fuel. The rest is a statement of Murti's framework from an adviser whose clients now include some large energy users, so it shows a point of view and does not prove it.
 
-Second point and a key lesson from the mis-guided “The Energy Transition” era is that the world clearly is going to need all forms of energy, including many newer technologies where the timing of scaling economics is still uncertain. Examples of that last point are nuclear SMRs and [[Enhanced Geothermal System|enhanced geothermal]] to name just two. Power is an enabling driver of crude oil demand in the developing world. We suspect this is most visible in Africa today as an example. It is interesting and ironic: growth in renewables power is boosting oil demand.
+## Episode Map
 
-Third point: energy sources and technologies are not in competition with each other for a finite pool of demand. That is the energy substitution argument being trotted out by those that in recent years believed in The Energy Transition. Rather, relative economics, reliability, and geopolitical security are going to cause periods of strong and weaker demand at various points of time for different areas. As an example, [[Liquefied Natural Gas|LNG]] priced at world oil prices we do not think displaces domestic coal demand in places like India and China. But it is a complementary and diversifying fuel for power generation which is important to having a healthy power market. And new areas like LNG trucks can help reduce dependence on crude oil imports from what would otherwise be the case. Again, it is additive, not substitutive.
+- [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000008|0:08]] **The third super-cycle:** After the 1970s and the 2000s, both crude oil events, Murti sees a cycle centered on power.
+- [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000132|1:32]] **Three drivers and all forms of energy:** Data centers, aging grids and above all developing-world needs, with African oil demand as an unexpected result.
+- [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000334|3:34]] **Addition, not substitution:** [[Liquefied Natural Gas|LNG]] shows how a fuel can diversify a grid without displacing coal.
+- [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000439|4:39]] **Local power, global overlay:** Power remains regional, but developing-world growth and data centers give it a global element.
+- [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000546|5:46]] **Big energy users join the debate:** Technology and industrial firms are taking part in energy policy talks, which he hopes will calm them.
+- [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000658|6:58]] **A note on Arizona State University:** Murti praises its new energy initiative and asks for more varied voices.
 
-Fourth, where crude oil cycles are inherently global in nature, power is typically highly local or regional, but today also has a global overlay via EM growth.
+## Key Claims
 
-Fifth, we are perhaps most optimistic to see major energy consumers, in particular Big Tech and Big Industrials, proactively engaging in energy macro and policy discussions. We see this at Veriten via an expanding and increasingly diversified client base. We see it in the many meetings we have attended. This in our view significantly raises the odds that we move away from the divisive rhetoric and policies that characterized The Energy Transition era to one that appropriately prioritizes energy’s natural hierarchy of needs.
+- Murti sees a third energy super-cycle under way, after the 1970s embargo years and the emerging-market boom of the 2000s. The first two centered on crude oil, while this one centers on power. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000132|Super-Spiked Podcast 1:32]]; opinion, medium confidence)
+  > it is power not crude oil that is at the heart of this s super cycle
+- AI data centers get most of the attention, but Murti argues that the unmet energy needs of the other seven billion people will be the most important driver of global power demand in the coming decades, with aging grids in developed markets another major trend. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000132|Super-Spiked Podcast 1:32]]; forecast, medium confidence)
+  > it is that massive unmet energy needs of the other 7 billion people on earth that are making this a global super cycle
+- Growth in power supply can raise oil demand in developing countries: low-priced Chinese renewables are helping to create power markets in Africa, which supports economic growth and lifts crude demand. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000132|Super-Spiked Podcast 1:32]]; mechanism, medium confidence)
+  > Power is an enabling driver of crude oil demand especially in the developing world
+- Africa is set to have the second-fastest oil [[Load Growth|demand growth]] of any continent in 2025, after Asia, and is surprising to the upside. Murti gives no source. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000132|Super-Spiked Podcast 1:32]]; forecast, medium confidence)
+  > the continent with the second fastest oil demand growth in 2025 after Asia
+- Energy sources do not compete for a fixed amount of demand. Relative cost, reliability and geopolitical security make each one stronger or weaker at different times, and new sources mostly add to the total. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000334|Super-Spiked Podcast 3:34]]; opinion, medium confidence)
+  > energy sources and technologies are not in competition with each other for a finite amount of global energy's needs
+- [[Liquefied Natural Gas|LNG]] priced at world oil prices is unlikely to displace coal in China and India, but it is likely to have a place in their grids as a diversifying fuel, and in LNG trucks it can replace some oil. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000334|Super-Spiked Podcast 3:34]]; opinion, medium confidence)
+  > is unlikely to displace coal in places like China and India
+- Oil cycles are global by nature, while power is local or regional. Demand growth in the developing world, and presumably data centers, now adds a global element to power. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000439|Super-Spiked Podcast 4:39]]; mechanism, high confidence)
+  > While crude oil cycles are inherently global in nature, power is typically highly local or perhaps regional
+- Large technology and industrial companies are starting to take part in energy policy discussions, which Murti believes significantly raises the odds of a less divisive debate. His firm Veriten counts some of them among its clients. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000546|Super-Spiked Podcast 5:46]]; opinion, medium confidence)
+  > major energy consumers in particular big tech and big industrials starting to proactively engage in energy macro and policy discussions
 
-🔔 4 Ways to Subscribe
+## Numbers
 
-* All Content: If you subscribe to Super-Spiked via email, you will receive all content to your inbox and it is also all on the Super-Spiked website. I have been aiming to publish about once a week, usually on Saturday.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| People outside the richest group whose energy needs are unmet, as Murti frames it | 7 | billion people | 2025 | Global | Arjun Murti | [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000132\|Super-Spiked Podcast 1:32]] |
 
-Subscribe to Super-Spiked to receive all content directly via email.
+## Mental Models
 
-* Veriten: You can also subscribe to Super-Spiked content via the Veriten website (here) and receive Veriten’s flagship COBT video podcast.
+- **Three super-cycles:** Sort energy eras by their driver and their center. The 1970s were security and oil, the 2000s were emerging-market growth and oil, and the present combines security with growth, centered on power. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000132|Super-Spiked Podcast 1:32]])
+- **Addition, not substitution:** Do not assume one more unit of a new source removes a unit of an old one. Check relative cost, reliability and security, and allow for the new source raising total demand. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000334|Super-Spiked Podcast 3:34]])
+- **Power as an enabler of oil demand:** Where electricity is scarce, new supply raises incomes and activity, and oil use grows with them. Renewables and oil demand can therefore rise together. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000132|Super-Spiked Podcast 1:32]])
 
-* YouTube channel for video only: You can subscribe directly to the video feed of
+## Predictions
 
-Super-Spiked Videopods on my YouTube channel Super-Spiked by Arjun Murti.
+- [ ] Africa will post the second-fastest oil [[Load Growth|demand growth]] of any continent in 2025, behind Asia. **Deadline:** 2025-12-31. (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000132|Super-Spiked Podcast 1:32]])
+  > It's actually going to be the continent with the second fastest oil demand growth in 2025 after Asia
 
-* Apple Podcasts, Spotify for audio only. You can subscribe directly to the audio only feed on Apple Podcasts, Spotify or your favorite podcast player app. The podcast is simply the audio for the YouTube videos.
+## Disagreements
 
-📜 Credits
+- **Whether new energy replaces old energy:** Energy is additive, and the world will need all forms of it. Against: Supporters of the energy transition, who he says argue that sources substitute for each other in a finite pool (Arjun Murti, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000334|Super-Spiked Podcast 3:34]])
 
-* Intro & Outro music: Wolf Hoffman: Concerto for 2 Cellos in G Minor, Rv 531: I. Allegro Moderato.
+## Concepts
 
-* This episode of Super-Spiked Videopods was edited and produced by Veriten Productions.
+- [[Load Growth]]
+- [[Liquefied Natural Gas]]
+- [[Data Center]]
+- [[Coal-Gas Switching]]
+- [[Electrification]]
+- [[Hyperscale Data Center]]
 
-⚖️Disclaimer
+## Entities
 
-I certify that these are my personal, strongly held views at the time of this post. My views are my own and not attributable to any affiliation, past or present. This is not an investment newsletter and there is no financial advice explicitly or implicitly provided here. My views can and will change in the future as warranted by updated analyses and developments. Some of my comments are made in jest for entertainment purposes; I sincerely mean no offense to anyone that takes issue.
+- Arjun Murti (person)
+- Veriten (company)
+- Arizona State University (organization)
+- Michael Crow (person)
+- [[Goldman Sachs]] (company)
 
-This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit arjunmurti.substack.com
+## Referenced Sources
+
+- C.O.B. Tuesday episode with Michael Crow, president of Arizona State University, Veriten (podcast, [[Super-Spiked Podcast 2025-10-25 Super-Spiked Videopods (EP82) Long-Takes From The Road Power Surge! (Transcript)#^t000658|Super-Spiked Podcast 6:58]])
+
+## Open Questions
+
+- How much of Africa's 2025 oil [[Load Growth|demand growth]] can be traced to new power supply, and how much to population, prices or subsidies?
+- At what [[Liquefied Natural Gas|LNG]] price would gas begin to displace coal in India or China?
+- What evidence would show that a power super-cycle had ended, or had not begun?

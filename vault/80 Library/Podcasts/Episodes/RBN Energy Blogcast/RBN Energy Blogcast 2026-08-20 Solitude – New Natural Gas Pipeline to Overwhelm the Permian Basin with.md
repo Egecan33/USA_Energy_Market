@@ -20,7 +20,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[RBN Energy|RBN]]'s Aero model says [[WhiteWater]]'s 4.5 [[Billion Cubic Feet per Day|Bcf/d]] Solitude, more than twice the pipe RBN thought was needed and about three years early, turns [[Permian Basin|Permian]] gas takeaway from scarcity into a glut that leaves other outbound pipes partly empty.
@@ -29,7 +29,7 @@ updated: '2026-11-04'
 
 ## Summary
 
-This is a narrated [[RBN Energy|RBN]] blog of August 20, 2026, credited to an author the machine transcript renders as John Abelan; the spelling is unverified, so passages are attributed to Unclear speaker. It opens with the [[Permian Basin|Permian]]'s recent story of takeaway constraints and [[Negative Gas Price|negative Waha]] prices, and the news that a [[WhiteWater]]-led consortium has taken [[Final Investment Decision|FID]] on the Solitude Pipeline System: two 48-inch lines of 2.25 [[Billion Cubic Feet per Day|Bcf/d]] each, 4.5 Bcf/d in total, from the Permian to Katy, the first in late 2029 and the second in 2030. Ownership is WhiteWater 50%, Devon 25%, [[MPLX]] 10%, [[Diamondback Energy|Diamondback]] 7.5% and Western Midstream 7.5%. Solitude arrives after five projects ([[Gulf Coast Express Pipeline|GCX]] expansion, [[Hugh Brinson Pipeline|Hugh Brinson]], [[Blackcomb Pipeline|Blackcomb]], [[Eiger Express Pipeline|Eiger Express]] and [[Energy Transfer]]'s [[Desert Southwest Pipeline|Desert Southwest]] expansion) add 11.3 Bcf/d of outbound capacity. RBN then explains its Aero model: 11 regions across Texas and Louisiana, linked by arrows of pipelines with capacity tranches that mimic how rates steer flows, solved for flows and the basis that motivates them. Its mid case assumes $4.25/[[Million British Thermal Units|MMBtu]] [[Henry Hub]] and $70/bbl [[West Texas Intermediate|WTI]], but oil price drives Permian gas. RBN forecasts 11.2 Bcf/d of Permian gas growth from 2026 to 2036, about 6% a year in 2027 to 2029, and its August 13 report called for one roughly 2 Bcf/d line to [[US Gulf Coast|Gulf Coast]] Texas in 2033. Solitude is more than twice that size and about three years early. In Aero with Solitude, flows to Northeast Texas fall to 0.6 Bcf/d in 2031, leaving most of Hugh Brinson's 2.2 Bcf/d unused; the Gulf Coast arrow rises only 2.5 to 2.8 Bcf/d, taking volume from legacy [[Kinder Morgan]] Texas and Oasis and newer pipes; flows to Corpus Christi and [[Agua Dulce Hub|Agua Dulce]] fall 0.8 Bcf/d. West and Mexico flows are unchanged but depend on gas-fired power growth. RBN explains the early build by the producer-heavy owners: Diamondback has said [[Waha Hub|Waha]] below about $3/MMBtu erodes [[Natural Gas Liquid|NGL]] [[Uplift|uplift]] and below $4 eats into oil value, and Waha spent most of March to May 2026 below that level. The blog closes with a Black Sabbath note.
+This is a narrated [[RBN Energy|RBN]] blog of August 20, 2026, credited to an author the machine transcript renders as John Abelan; the spelling is unverified, so passages are attributed to Unclear speaker. It opens with the [[Permian Basin|Permian]]'s recent story of takeaway constraints and [[Negative Gas Price|negative Waha]] prices, and the news that a [[WhiteWater]]-led consortium has taken [[Final Investment Decision|FID]] on the [[Solitude Pipeline]] System: two 48-inch lines of 2.25 [[Billion Cubic Feet per Day|Bcf/d]] each, 4.5 Bcf/d in total, from the Permian to Katy, the first in late 2029 and the second in 2030. Ownership is WhiteWater 50%, Devon 25%, [[MPLX]] 10%, [[Diamondback Energy|Diamondback]] 7.5% and Western Midstream 7.5%. Solitude arrives after five projects ([[Gulf Coast Express Pipeline|GCX]] expansion, [[Hugh Brinson Pipeline|Hugh Brinson]], [[Blackcomb Pipeline|Blackcomb]], [[Eiger Express Pipeline|Eiger Express]] and [[Energy Transfer]]'s [[Desert Southwest Pipeline|Desert Southwest]] expansion) add 11.3 Bcf/d of outbound capacity. RBN then explains its Aero model: 11 regions across Texas and Louisiana, linked by arrows of pipelines with capacity tranches that mimic how rates steer flows, solved for flows and the basis that motivates them. Its mid case assumes $4.25/[[Million British Thermal Units|MMBtu]] [[Henry Hub]] and $70/bbl [[West Texas Intermediate|WTI]], but oil price drives Permian gas. RBN forecasts 11.2 Bcf/d of Permian gas growth from 2026 to 2036, about 6% a year in 2027 to 2029, and its August 13 report called for one roughly 2 Bcf/d line to [[US Gulf Coast|Gulf Coast]] Texas in 2033. Solitude is more than twice that size and about three years early. In Aero with Solitude, flows to Northeast Texas fall to 0.6 Bcf/d in 2031, leaving most of Hugh Brinson's 2.2 Bcf/d unused; the Gulf Coast arrow rises only 2.5 to 2.8 Bcf/d, taking volume from legacy [[Kinder Morgan]] Texas and Oasis and newer pipes; flows to Corpus Christi and [[Agua Dulce Hub|Agua Dulce]] fall 0.8 Bcf/d. West and Mexico flows are unchanged but depend on gas-fired power growth. RBN explains the early build by the producer-heavy owners: Diamondback has said [[Waha Hub|Waha]] below about $3/MMBtu erodes [[Natural Gas Liquid|NGL]] [[Uplift|uplift]] and below $4 eats into oil value, and Waha spent most of March to May 2026 below that level. The blog closes with a Black Sabbath note.
 
 ## Why It Matters
 
@@ -47,7 +47,7 @@ Anyone forecasting [[Waha Hub|Waha]] basis, [[Permian Basin|Permian]] pipeline u
 
 ## Key Claims
 
-- A [[WhiteWater|WhiteWater Midstream]]-led consortium reached a [[Final Investment Decision|final investment decision]] on the Solitude Pipeline System, announced by August 20, 2026, giving 4.5 [[Billion Cubic Feet per Day|Bcf/d]] of new [[Permian Basin|Permian]] gas takeaway by the early 2030s. (Unclear speaker, [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000002|RBN Energy Blogcast 0:02]]; fact, high confidence)
+- A [[WhiteWater|WhiteWater Midstream]]-led consortium reached a [[Final Investment Decision|final investment decision]] on the [[Solitude Pipeline]] System, announced by August 20, 2026, giving 4.5 [[Billion Cubic Feet per Day|Bcf/d]] of new [[Permian Basin|Permian]] gas takeaway by the early 2030s. (Unclear speaker, [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000002|RBN Energy Blogcast 0:02]]; fact, high confidence)
   > reached a final investment decision, or FID, on the Solitude Pipeline system
 - Solitude will be two 48-inch pipelines of 2.25 Bcf/d each, 4.5 Bcf/d in total (2 x 2.25), running from the Permian to Katy, west of Houston, the same route as WhiteWater's [[Matterhorn Express Pipeline|Matterhorn]] Express and [[Eiger Express Pipeline|Eiger Express]]. (Unclear speaker, [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000105|RBN Energy Blogcast 1:05]]; fact, high confidence)
   > two 48-inch pipelines, each capable of transporting 2.25 BCF per day, for a total of 4.5 BCF per day
@@ -96,7 +96,7 @@ Anyone forecasting [[Waha Hub|Waha]] basis, [[Permian Basin|Permian]] pipeline u
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Solitude Pipeline System capacity | 4.5 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2026-08-20 | [[Permian Basin]] to Katy, Texas | Unclear speaker | [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000105\|RBN Energy Blogcast 1:05]] |
+| [[Solitude Pipeline]] System capacity | 4.5 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2026-08-20 | [[Permian Basin]] to Katy, Texas | Unclear speaker | [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000105\|RBN Energy Blogcast 1:05]] |
 | Solitude capacity per pipe (two 48-inch pipes) | 2.25 | Bcf/d | 2026-08-20 | Permian Basin to Katy, Texas | Unclear speaker | [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000105\|RBN Energy Blogcast 1:05]] |
 | [[WhiteWater]] ownership of Solitude | 50 | % | 2026-08-20 | Texas | Unclear speaker | [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000105\|RBN Energy Blogcast 1:05]] |
 | [[Devon Energy]] ownership of Solitude | 25 | % | 2026-08-20 | Texas | Unclear speaker | [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000105\|RBN Energy Blogcast 1:05]] |
@@ -131,7 +131,7 @@ Anyone forecasting [[Waha Hub|Waha]] basis, [[Permian Basin|Permian]] pipeline u
 
 ## Predictions
 
-- [ ] The first Solitude pipeline will flow gas in late 2029 and the second in 2030. **Deadline:** 2030-12-31. (Unclear speaker, [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000219|RBN Energy Blogcast 2:19]])
+- [ ] The first [[Solitude Pipeline|Solitude pipeline]] will flow gas in late 2029 and the second in 2030. **Deadline:** 2030-12-31. (Unclear speaker, [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000219|RBN Energy Blogcast 2:19]])
   > first Solitude Pipeline flowing gas in late 2029, with the second to follow in 2030
 - [ ] Once Solitude is in service, not enough [[Permian Basin|Permian]] gas will be available to fill every outbound pipeline, leaving some partly empty. **Deadline:** 2032-12-31. (Unclear speaker, [[RBN Energy Blogcast 2026-08-20 Solitude – New Natural Gas Pipeline to Overwhelm the Permian Basin with (Transcript)#^t000542|RBN Energy Blogcast 5:42]])
   > it seems very likely that not enough gas will be available to fill each outbound pipeline
@@ -146,7 +146,7 @@ Anyone forecasting [[Waha Hub|Waha]] basis, [[Permian Basin|Permian]] pipeline u
 
 ## Concepts
 
-- Solitude Pipeline
+- [[Solitude Pipeline]]
 - [[Takeaway Capacity]]
 - [[Permian Basin]]
 - [[Waha Hub]]
@@ -187,7 +187,7 @@ Anyone forecasting [[Waha Hub|Waha]] basis, [[Permian Basin|Permian]] pipeline u
 - [[Energy Transfer]] (company)
 - [[Kinder Morgan]] (company)
 - Novi Labs (company)
-- Solitude Pipeline (company)
+- [[Solitude Pipeline]] (company)
 - [[Hugh Brinson Pipeline]] (company)
 - [[Blackcomb Pipeline]] (company)
 - [[Eiger Express Pipeline]] (company)

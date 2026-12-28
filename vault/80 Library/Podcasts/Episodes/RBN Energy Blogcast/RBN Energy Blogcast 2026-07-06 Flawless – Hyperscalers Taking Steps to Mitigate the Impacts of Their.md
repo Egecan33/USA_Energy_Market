@@ -24,16 +24,16 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
-> Speed-to-power needs push hyperscalers onto gas-fired generation now, so they are offsetting it through certified gas, [[Carbon Capture and Storage|CCS]], renewables and nuclear deals rather than avoiding gas.
+> Speed-to-power needs push hyperscalers onto gas-fired generation now, so they are offsetting it through [[Certified Low-Leak Natural Gas|certified gas]], [[Carbon Capture and Storage|CCS]], renewables and nuclear deals rather than avoiding gas.
 
 [[RBN Energy Blogcast]] · 2026-07-06 · [Listen](https://rbn-polly.s3.amazonaws.com/entity-10979/combined.mp3) · [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)|Transcript]]
 
 ## Summary
 
-Housley Carr's [[RBN Energy|RBN]] blog (audio, July 6, 2026) opens a series on how hyperscalers such as [[Amazon]], [[Google]], [[Meta Platforms|Meta]] and [[Microsoft]] reconcile heavy near-term reliance on gas-fired power for data centers with their net-zero goals. Carr names [[Liquefied Natural Gas|LNG]] exports and data centers as the two main drivers of US gas demand in the late 2020s and early 2030s. He puts data centers under active development at more than 200 GW and says most of that load will be met, at least at first, by gas. A growing share will come from behind-the-meter plants, because they can be sited, permitted and built faster than grid-connected plants stuck in years-long [[Interconnection|interconnection]] queues. The catch is corporate climate pledges: Microsoft targets carbon-negative operations by 2030, Meta net zero by 2030 and Amazon by 2040, while Google has backed away from its 2030 goals. Carr uses NScale's 8 GW Monarch Compute Campus in Mason County, West Virginia, as the case study. It is set to be the first state-certified AI microgrid under a West Virginia law that lets large microgrids operate as independent utilities. Its first 2 GW phase, due by January 2028, runs on about 800 Caterpillar G3520K reciprocating engines of 2.5 MW each plus a large battery system that handles compute-driven load spikes. NScale is weighing RNG, geothermal, solar with thermal storage and [[Carbon Capture and Storage|CCS]] using 800 million metric tons of secured pore space, and tenants may buy low-methane-intensity gas certificates. Carr then sets out four mitigation categories that later blogs cover: certified gas (national book and claim, regional book and claim, trace and claim); CCS at gas plants, such as Google's offtake from the 400 MW Broadwing Energy Center; nearby or distant wind, solar and geothermal; and nuclear deals and [[Small Modular Reactor|SMR]] investment.
+Housley Carr's [[RBN Energy|RBN]] blog (audio, July 6, 2026) opens a series on how hyperscalers such as [[Amazon]], [[Google]], [[Meta Platforms|Meta]] and [[Microsoft]] reconcile heavy near-term reliance on gas-fired power for data centers with their net-zero goals. Carr names [[Liquefied Natural Gas|LNG]] exports and data centers as the two main drivers of US gas demand in the late 2020s and early 2030s. He puts data centers under active development at more than 200 GW and says most of that load will be met, at least at first, by gas. A growing share will come from behind-the-meter plants, because they can be sited, permitted and built faster than grid-connected plants stuck in years-long [[Interconnection|interconnection]] queues. The catch is corporate climate pledges: Microsoft targets carbon-negative operations by 2030, Meta net zero by 2030 and Amazon by 2040, while Google has backed away from its 2030 goals. Carr uses NScale's 8 GW Monarch Compute Campus in Mason County, West Virginia, as the case study. It is set to be the first state-certified AI [[Microgrid|microgrid]] under a West Virginia law that lets large microgrids operate as independent utilities. Its first 2 GW phase, due by January 2028, runs on about 800 Caterpillar G3520K reciprocating engines of 2.5 MW each plus a large battery system that handles compute-driven load spikes. NScale is weighing RNG, geothermal, solar with [[Thermal Energy Storage|thermal storage]] and [[Carbon Capture and Storage|CCS]] using 800 million metric tons of secured pore space, and tenants may buy low-methane-intensity gas certificates. Carr then sets out four mitigation categories that later blogs cover: [[Certified Low-Leak Natural Gas|certified gas]] (national book and claim, regional book and claim, trace and claim); CCS at gas plants, such as Google's offtake from the 400 MW Broadwing Energy Center; nearby or distant wind, solar and geothermal; and nuclear deals and [[Small Modular Reactor|SMR]] investment.
 
 ## Why It Matters
 
@@ -46,7 +46,7 @@ Most new [[Computational Load|data center load]] will be served by gas at first,
 - [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000207|2:07]] **Behind-the-meter power and speed to market:** A growing share of gas power will come from on-site plants that avoid grid [[Interconnection|interconnection]] queues.
 - [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000207|2:07]] **Corporate net-zero pledges:** [[Microsoft]], [[Google]], [[Meta Platforms|Meta]] and [[Amazon]] targets, and how AI compute growth makes them harder to meet.
 - [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000313|3:13]] **NScale's Monarch campus:** An 8 GW West Virginia campus whose first 2 GW phase runs on 800 reciprocating engines plus a battery system, with RNG, [[Carbon Capture and Storage|CCS]] and renewables under evaluation.
-- [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000529|5:29]] **Four mitigation categories:** Certified gas, CCS, wind, solar and geothermal offsets, and nuclear deals, with examples from Google, Amazon, Meta and Microsoft.
+- [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000529|5:29]] **Four mitigation categories:** [[Certified Low-Leak Natural Gas|Certified gas]], CCS, wind, solar and geothermal offsets, and nuclear deals, with examples from Google, Amazon, Meta and Microsoft.
 
 ## Key Claims
 
@@ -62,7 +62,7 @@ Most new [[Computational Load|data center load]] will be served by gas at first,
   > Microsoft has said its global operations will be carbon-negative by 2030
 - A 1 GW [[Data Center|data center]] needs about as much around-the-clock power as Austin or Denver, and 2 GW is roughly the load of the [[Houston Ship Channel]] or Miami-Dade County. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000313|RBN Energy Blogcast 3:13]]; number, medium confidence)
   > A 1 GW data center, for instance, needs about as much around-the-clock power as Austin or Denver
-- NScale's 8 GW Monarch Compute Campus in Mason County, West Virginia, near the southwestern edge of the [[Appalachian Basin|Marcellus]]-Utica production area, will be the first state-certified AI microgrid in the US, developed in phases over five years. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000420|RBN Energy Blogcast 4:20]]; fact, medium confidence)
+- NScale's 8 GW Monarch Compute Campus in Mason County, West Virginia, near the southwestern edge of the [[Appalachian Basin|Marcellus]]-Utica production area, will be the first state-certified AI [[Microgrid|microgrid]] in the US, developed in phases over five years. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000420|RBN Energy Blogcast 4:20]]; fact, medium confidence)
   > the U.S.'s first state-certified AI microgrid
 - West Virginia's legislature voted in 2025 to let large microgrid developments operate as independent utilities, to attract power-hungry industries such as data centers. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000420|RBN Energy Blogcast 4:20]]; fact, medium confidence)
   > allow large microgrid developments to operate as independent utilities
@@ -70,9 +70,9 @@ Most new [[Computational Load|data center load]] will be served by gas at first,
   > a fleet of about 800 gas-fired caterpillar G3520K reciprocating engines
 - Data center power demand can spike up and down moment by moment with compute load, so Monarch pairs its engines with a large [[Battery Energy Storage System|battery energy storage system]] that supplies instantaneous bursts of power. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000420|RBN Energy Blogcast 4:20]]; mechanism, medium confidence)
   > can spike up and down with shifts in compute demand
-- NScale is evaluating renewable natural gas, geothermal, solar with thermal energy storage and [[Carbon Capture and Storage|carbon capture]] using 800 million metric tons of secured CO2 pore space to cut Monarch's emissions; Class VI permit applications were filed in 2024 with approvals expected in Q2 2027. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000529|RBN Energy Blogcast 5:29]]; fact, medium confidence)
+- NScale is evaluating renewable natural gas, geothermal, solar with [[Thermal Energy Storage|thermal energy storage]] and [[Carbon Capture and Storage|carbon capture]] using 800 million metric tons of secured CO2 pore space to cut Monarch's emissions; [[Class VI Well|Class VI permit]] applications were filed in 2024 with approvals expected in Q2 2027. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000529|RBN Energy Blogcast 5:29]]; fact, medium confidence)
   > utilizing 800 million metric tons of already secured CO2 poor space
-- Certified low-methane gas can be claimed three ways: national book and claim (buying and retiring unbundled certificates), regional book and claim (certified gas must come from nearby basins and flow into the buyer's pipeline network), and trace and claim (the buyer proves a plausible physical path from certified wells to the burner tip). (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000635|RBN Energy Blogcast 6:35]]; mechanism, high confidence)
+- Certified low-methane gas can be claimed three ways: national book and claim (buying and retiring unbundled certificates), regional book and claim ([[Certified Low-Leak Natural Gas|certified gas]] must come from nearby basins and flow into the buyer's pipeline network), and trace and claim (the buyer proves a plausible physical path from certified wells to the burner tip). (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000635|RBN Energy Blogcast 6:35]]; mechanism, high confidence)
   > flow into the same pipeline network that supplies the buyer
 - Google has a long-term agreement to buy most of the output of the 400 MW Broadwing Energy Center in Decatur, Illinois, developed by I Squared Capital's Low Carbon Infrastructure, which will capture and sequester more than 90% of its CO2 in an existing on-site Class VI well. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000735|RBN Energy Blogcast 7:35]]; fact, medium confidence)
   > More than 90% of the plant's CO2 will be captured and sequestered
@@ -107,7 +107,7 @@ Most new [[Computational Load|data center load]] will be served by gas at first,
 ## Mental Models
 
 - **Gas now, offset later:** Hyperscalers treat gas as the only fuel that can deliver firm power at [[Data Center|data center]] speed and scale, then layer mitigation on top rather than waiting for clean supply. The four mitigation levers differ in what they change: certificates change the claimed methane footprint of the fuel, [[Carbon Capture and Storage|CCS]] cuts stack CO2 at the plant, renewables either displace on-site [[Power Burn|gas burn]] or generate green power elsewhere, and nuclear deals add carbon-free supply to the grid. Sizing check at Monarch: 800 engines x 2.5 MW = 2,000 MW, the 2 GW first phase. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000635|RBN Energy Blogcast 6:35]])
-- **Certified gas claim strictness ladder:** Claims on low-methane gas tighten from national book and claim (any certificate, no physical link), to regional book and claim (certified gas from nearby basins entering the buyer's pipeline network), to trace and claim (a plausible physical path from wells to burner tip). Each step up raises credibility and complexity and narrows eligible supply. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000635|RBN Energy Blogcast 6:35]])
+- **[[Certified Low-Leak Natural Gas|Certified gas]] claim strictness ladder:** Claims on low-methane gas tighten from national book and claim (any certificate, no physical link), to regional book and claim (certified gas from nearby basins entering the buyer's pipeline network), to trace and claim (a plausible physical path from wells to burner tip). Each step up raises credibility and complexity and narrows eligible supply. (Housley Carr, [[RBN Energy Blogcast 2026-07-06 Flawless – Hyperscalers Taking Steps to Mitigate the Impacts of Their (Transcript)#^t000635|RBN Energy Blogcast 6:35]])
 
 ## Predictions
 
@@ -129,15 +129,15 @@ Most new [[Computational Load|data center load]] will be served by gas at first,
 - [[Liquefied Natural Gas]]
 - [[Behind-the-Meter Gas Generation]]
 - [[Interconnection Queue]]
-- Microgrid
+- [[Microgrid]]
 - [[Reciprocating Internal Combustion Engine]]
 - [[Battery Energy Storage System]]
 - [[Appalachian Basin]]
 - [[Carbon Capture and Storage]]
-- Class VI Well
-- Geologic CO2 Storage
-- Certified Low-Leak Natural Gas
-- Methane Intensity
+- [[Class VI Well]]
+- [[Geologic CO2 Storage]]
+- [[Certified Low-Leak Natural Gas]]
+- [[Methane Intensity]]
 - Book and Claim
 - [[Hourly Matching]]
 - [[Power Purchase Agreement]]
@@ -170,6 +170,6 @@ Most new [[Computational Load|data center load]] will be served by gas at first,
 ## Open Questions
 
 - How much of the more than 200 GW of data centers under development will actually be built, and what share will be served by [[Behind-the-Meter Gas Generation|behind-the-meter gas]] rather than grid power?
-- Will West Virginia's microgrid-as-independent-utility model spread to other states, and how will it interact with utility franchise rules?
+- Will West Virginia's [[Microgrid|microgrid]]-as-independent-utility model spread to other states, and how will it interact with utility franchise rules?
 - Can national book and claim certificates support credible emissions claims for [[Data Center|data center]] [[Power Burn|gas burn]], or will buyers move to regional book and claim or trace and claim?
 - Does buying output from a grid-connected [[Carbon Capture and Storage|CCS]] gas plant like Broadwing reduce emissions attributable to a hyperscaler's data centers, given the power flows into the regional grid?

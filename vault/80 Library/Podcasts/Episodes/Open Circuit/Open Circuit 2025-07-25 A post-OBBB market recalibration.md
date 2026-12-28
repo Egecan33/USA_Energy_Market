@@ -74,7 +74,7 @@ For developers the message is that eligibility risk now sits in guidance and per
   > I don't know if we're going to make it and they'll just put their money elsewhere
 - A new [[US Department of the Interior|Interior Department]] directive in 2025 sends solar and wind projects on federal lands to [[Doug Burgum|Secretary Burgum]] for review, in a department where Hamilton says approvals were already hard to get. (Stephen Lacey, [[Open Circuit 2025-07-25 A post-OBBB market recalibration (Transcript)#^t002347|Open Circuit 23:47]]; fact, high confidence)
   > requires any solar and wind projects being developed on federal lands to go straight to Secretary Bergam for review
-- Samaras argues that the climate community cannot leave permitting reform to others: the status quo will not build enough clean energy, transmission and storage to reach net zero, even apart from current policy. (Costa Samaras, [[Open Circuit 2025-07-25 A post-OBBB market recalibration (Transcript)#^t002656|Open Circuit 26:56]]; opinion, medium confidence)
+- Samaras argues that the climate community cannot leave [[Permitting Reform|permitting reform]] to others: the status quo will not build enough clean energy, transmission and storage to reach net zero, even apart from current policy. (Costa Samaras, [[Open Circuit 2025-07-25 A post-OBBB market recalibration (Transcript)#^t002656|Open Circuit 26:56]]; opinion, medium confidence)
   > the current status quo is untenable
 - The DOE's 2025 reliability report assumed 104 GW of plant retirements by 2030 and 210 GW of new generation, only 22 GW of it firm, and projected annual outage hours rising from about 8 to 818. (Katherine Hamilton, [[Open Circuit 2025-07-25 A post-OBBB market recalibration (Transcript)#^t003329|Open Circuit 33:29]]; number, medium confidence)
   > we would go from 8 hours a year to 818 hours a year
@@ -164,7 +164,7 @@ For developers the message is that eligibility risk now sits in guidance and per
 - [[Princeton ZERO Lab]] (organization)
 - [[Energy Innovation]] (organization)
 - [[Center for Climate and Energy Solutions]] (organization)
-- Foundation for Energy Security and Innovation (organization)
+- Foundation for [[Energy Security]] and Innovation (organization)
 - 38 North Solutions (company)
 - [[Doug Burgum]] (person)
 - Costa Samaras (person)

@@ -22,10 +22,10 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-> Pila's CEO argues small plug-in batteries win by removing installation friction rather than by cheaper kWh, with residential value resting on backup and utility peak payments, not time-of-use savings.
+> Pila's CEO argues small [[Plug-In Battery|plug-in batteries]] win by removing installation friction rather than by cheaper kWh, with residential value resting on backup and utility peak payments, not time-of-use savings.
 
 [[Volts]] · 2026-09-23 · Guests: [[Cole Ashman]] (CEO, Pila) · [Listen](https://www.volts.wtf/p/do-small-residential-batteries-make) · [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)|Transcript]]
 
@@ -69,7 +69,7 @@ The episode separates the two economics of residential storage: customer bill sa
   > by distributing storage, you actually reduce the risk profile
 - Pila says its battery safety testing follows the same core UL standards as Powerwall, although the end-product standard differs because the unit plugs in. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0060|Volts ¶60]]; fact, medium confidence)
   > we test to the same core set of UL standards that something like a Powerwall would
-- Plug-in batteries sit in a regulatory gray area in New York City: Pila does not list as an energy storage system because the current product standard is not written for it, and it is in talks with FDNY and the building department. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0068|Volts ¶68]]; fact, high confidence)
+- [[Plug-In Battery|Plug-in batteries]] sit in a regulatory gray area in New York City: Pila does not list as an energy storage system because the current product standard is not written for it, and it is in talks with FDNY and the building department. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0068|Volts ¶68]]; fact, high confidence)
   > we do not list today as an energy storage system
 - Pila's price rose from $1,000 at pre-order in March 2025 to $1,500 at the time of the episode in September 2026. (David Roberts, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0079|Volts ¶79]]; number, high confidence)
   > Your pre-orders back in March 2025 were $1,000. Today it’s $1,500.
@@ -119,7 +119,7 @@ The episode separates the two economics of residential storage: customer bill sa
   > the 10% of homes that are buying pull-start generators
 - Ashman claims lifetime value is high enough that the batteries are worth multiples of their build cost, which could let partners give them away, but he offers no figures. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0120|Volts ¶120]]; opinion, low confidence)
   > these batteries are actually worth multiples of the cost it takes to build them
-- A battery that sits next to a load and senses its temperature can modulate power to stretch limited energy, because a refrigerator is itself thermal storage; Ashman describes this as a control still being developed. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0245|Volts ¶245]]; mechanism, medium confidence)
+- A battery that sits next to a load and senses its temperature can modulate power to stretch limited energy, because a refrigerator is itself [[Thermal Energy Storage|thermal storage]]; Ashman describes this as a control still being developed. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0245|Volts ¶245]]; mechanism, medium confidence)
   > what is a fridge if not a thermal battery
 - Ashman argues utilities have poor visibility of the last mile of the grid, which opt-in appliance-level telemetry from distributed devices could help map, and [[Pacific Gas and Electric|PG&E]] is testing Pila batteries at its San Ramon facility. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0249|Volts ¶249]]; opinion, medium confidence)
   > utilities don’t have very good visibility on the last mile of the grid
@@ -166,7 +166,7 @@ The episode separates the two economics of residential storage: customer bill sa
 ## Mental Models
 
 - **Big engine, small tank:** Size residential storage to the grid job. A 12-hour solar shift calls for a medium engine and a big tank; a problem that lasts one or two peak hours calls for high power and little energy. Ashman says utility need is moving toward the second shape. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0168|Volts ¶168]])
-- **Cost per kWh versus landed cost of deployment:** Price / capacity is not the competitive metric when soft costs dominate. Pila at $1,500 / 1.6 kWh is near an installed Powerwall per kWh, but removing permits, electricians and truck rolls changes who can buy and how fast a coordinated fleet grows. (David Roberts, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0091|Volts ¶91]])
+- **Cost per kWh versus landed cost of deployment:** Price / capacity is not the competitive metric when [[Soft Costs|soft costs]] dominate. Pila at $1,500 / 1.6 kWh is near an installed Powerwall per kWh, but removing permits, electricians and truck rolls changes who can buy and how fast a coordinated fleet grows. (David Roberts, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0091|Volts ¶91]])
 - **Realized versus [[Installed Capacity Rating|nameplate]] [[Load Flexibility|flexible load]]:** Judge a [[Virtual Power Plant|VPP]] resource by expected reduction at the event hour, not rated power. Expected reduction is nameplate discounted by whether the device is online, connected and actually drawing at that time: an EV charger of 7 to 8 kW nets about 400 W on Ashman's figures, while thermostat events carry rebound on both sides. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0164|Volts ¶164]])
 - **Mesh Wi-Fi for power:** Replace one central battery and meter-level controller with many simple nodes beside the loads, which share information locally and act as one system. The mesh has two jobs: staying connected without depending on home Wi-Fi, and coordinating so that several units do not act as selfish boxes. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0200|Volts ¶200]])
 - **Roku stage of a category:** A standalone add-on can be the fast route into a market that will later be absorbed into the host product, as streaming sticks preceded smart TVs. On this view storage moves into appliances and the durable asset is the coordination layer. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0231|Volts ¶231]])
@@ -183,7 +183,7 @@ The episode separates the two economics of residential storage: customer bill sa
 
 ## Disagreements
 
-- **Whether plug-in batteries are cheaper than whole-home systems:** Roberts calculates Pila's cost per kWh is about equal to an installed Powerwall 3, so eliminating installation does not lower the cost [[Per-Unit Voltage|per unit]] of energy. Against: Pila's framing that half of a large battery's price is installation, which implies a saving. (David Roberts, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0091|Volts ¶91]])
+- **Whether [[Plug-In Battery|plug-in batteries]] are cheaper than whole-home systems:** Roberts calculates Pila's cost per kWh is about equal to an installed Powerwall 3, so eliminating installation does not lower the cost [[Per-Unit Voltage|per unit]] of energy. Against: Pila's framing that half of a large battery's price is installation, which implies a saving. (David Roberts, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0091|Volts ¶91]])
 - **Whether utilities should bother with small batteries:** Ashman rejects the either-or, saying water heater control needs installers, thermostats rebound, and a drop-shipped battery gives reliable peak reduction of about 2 kW. Against: Roberts's view that a utility building a [[Virtual Power Plant|VPP]] would prioritize cheap control of large HVAC and water heater loads. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0158|Volts ¶158]])
 - **Size of residential bill savings:** Roberts says time-of-use savings of about $50 to $60 a year are not a substantial amount of money. Ashman partly agrees but says some regions have much larger spreads. Against: Marketing of home batteries as money printers, and the idea that bill savings justify a small unit. (David Roberts, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0137|Volts ¶137]])
 - **Whether customer bill savings require time-of-use rates:** Ashman calls that a good first approximation but adds [[Reservation Charge|demand charge]] management, solar arbitrage and grid service payments. Against: Roberts's statement that the bill savings portion only works with time-of-use rates. (Cole Ashman, [[Volts 2026-09-23 Do small residential batteries make sense (Transcript)#^p0128|Volts ¶128]])
@@ -240,5 +240,5 @@ The episode separates the two economics of residential storage: customer bill sa
 - What is the unit's power rating? A 2 kW reduction per customer may need more than one 1.6 kWh unit, and the episode does not state the output limit of a 120-volt device.
 - Is the New Jersey peak Ashman describes a transmission charge or [[PJM Interconnection|PJM]]'s capacity allocation? He attributes five coincident peaks to transmission cost, while the KB defines [[Five Coincident Peak|5CP]] as a capacity allocator.
 - Can utilities count on repeated, drop-shipped load reduction without [[Public Utility Commission|PUC]] approval, as Ashman suggests, or will regulators treat utility-owned batteries in homes as rate-based assets?
-- Will New York City treat plug-in batteries as consumer appliances or energy storage systems once FDNY and building department talks end?
+- Will New York City treat [[Plug-In Battery|plug-in batteries]] as consumer appliances or energy storage systems once FDNY and building department talks end?
 - Does the [[Standalone Storage|standalone battery]] keep any value once appliance makers build storage in, and will they use a shared coordination layer or their own?

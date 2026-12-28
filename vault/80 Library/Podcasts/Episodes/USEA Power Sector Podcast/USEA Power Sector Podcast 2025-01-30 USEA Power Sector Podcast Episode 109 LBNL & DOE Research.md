@@ -64,7 +64,7 @@ It is a compact guide to what an [[Integrated Resource Plan|integrated resource 
   > we need much more sophisticated reliability models that run on their own with a vast array of data
 - Integrated resource plans usually look 10 to 20 years ahead, a horizon that has slowly lengthened, and most include an action plan of near-term decisions the utility commits to. (JP Carvallo, [[USEA Power Sector Podcast 2025-01-30 USEA Power Sector Podcast Episode 109 LBNL & DOE Research (Transcript)#^t000649|USEA Power Sector Podcast 6:49]]; fact, high confidence)
   > IRPs are usually developed over a 10 to 20 year horizon
-- The integrated resource plan grew out of least cost planning in the 1980s with two changes: a public proceeding that stakeholders can contest, and equal footing for energy efficiency and [[Demand Response|demand response]] beside generation. (JP Carvallo, [[USEA Power Sector Podcast 2025-01-30 USEA Power Sector Podcast Episode 109 LBNL & DOE Research (Transcript)#^t000752|USEA Power Sector Podcast 7:52]]; fact, high confidence)
+- The integrated resource plan grew out of least cost planning in the 1980s with two changes: a public proceeding that stakeholders can contest, and equal footing for [[Energy Efficiency|energy efficiency]] and [[Demand Response|demand response]] beside generation. (JP Carvallo, [[USEA Power Sector Podcast 2025-01-30 USEA Power Sector Podcast Episode 109 LBNL & DOE Research (Transcript)#^t000752|USEA Power Sector Podcast 7:52]]; fact, high confidence)
   > energy efficiency and demand response are also considered an equal footing to supply side resources
 - In most cases a utility makes a large resource plan filing every three to four years with shorter updates in between, and the work takes a year or two, so planning departments almost never stop. (JP Carvallo, [[USEA Power Sector Podcast 2025-01-30 USEA Power Sector Podcast Episode 109 LBNL & DOE Research (Transcript)#^t000901|USEA Power Sector Podcast 9:01]]; fact, high confidence)
   > you have a large filing that happens every three to four years
@@ -110,7 +110,7 @@ It is a compact guide to what an [[Integrated Resource Plan|integrated resource 
 - [[Demand Response]]
 - Distribution System Planning
 - [[Averch-Johnson Effect]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Battery Energy Storage System]]
 - Hosting Capacity
 - [[Distributed Energy Resource]]

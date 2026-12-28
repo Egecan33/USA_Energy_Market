@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Bills will rise even without data centers because a roughly 55-year-old, nearly depreciated US grid must be replaced, so the costly risk is building the wrong 30-to-50-year assets, which open planning models aim to avoid.
@@ -52,7 +52,7 @@ It separates two drivers usually merged in the affordability debate: the replace
 - [[Columbia Energy Exchange 2026-07-07 Alice Yake on Planning for a Reliable, Cleaner Grid (Transcript)#^t000148|untimed]] **Why prices rise even without data centers:** With assets near the end of their depreciation lives, replacement resets [[Rate Base|rate base]] high. She works a $100 million, 50-year example and warns that prematurely replaced assets must still be paid off.
 - [[Columbia Energy Exchange 2026-07-07 Alice Yake on Planning for a Reliable, Cleaner Grid (Transcript)#^t000204|untimed]] **Data centers, [[Load Factor|load factor]] and reliability:** Location decides incremental cost. High load factor loads change how operators run plants and raise maintenance costs. She judges the grid less reliable than five and ten years ago.
 - [[Columbia Energy Exchange 2026-07-07 Alice Yake on Planning for a Reliable, Cleaner Grid (Transcript)#^t000218|untimed]] **[[PJM Interconnection|PJM]] lessons, cost allocation and local consent:** She cites market imperfection, time mismatch and unintended consequences from interventions, recommends Abundance and California Burning, then treats transmission as a question of who pays, who benefits and who bears the pylons, with Uruguay as an alignment case.
-- [[Columbia Energy Exchange 2026-07-07 Alice Yake on Planning for a Reliable, Cleaner Grid (Transcript)#^t000240|untimed]] **National studies, cross-border lines and energy security:** Nationwide models are only directionally accurate while delivery is local. She discusses [[Regional Transmission Organization|RTO]] cost sharing, EU corridors and the ten-year network development plan, and the power-sector side of energy security and long-term flexibility.
+- [[Columbia Energy Exchange 2026-07-07 Alice Yake on Planning for a Reliable, Cleaner Grid (Transcript)#^t000240|untimed]] **National studies, cross-border lines and [[Energy Security|energy security]]:** Nationwide models are only directionally accurate while delivery is local. She discusses [[Regional Transmission Organization|RTO]] cost sharing, EU corridors and the ten-year network development plan, and the power-sector side of energy security and long-term flexibility.
 - [[Columbia Energy Exchange 2026-07-07 Alice Yake on Planning for a Reliable, Cleaner Grid (Transcript)#^t000300|untimed]] **AI in the control room and [[Data Center|data center]] capital:** Operator data has outgrown human comprehension, so AI assistance is needed. She draws on Oxy and Southwestern Public Service [[Large Load|large load]] agreements, notes the system is now largely full, and sets conditions for [[Behind-the-Meter Generation|behind-the-meter generation]] and [[Bring Your Own New Capacity|bring your own power]].
 
 ## Key Claims

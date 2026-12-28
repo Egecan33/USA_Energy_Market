@@ -16,7 +16,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[Enbridge]] is stacking cheap brownfield fixes (optimizations, unused Spearhead space, a DAPL link with [[Energy Transfer]]) to add up to 500,000 b/d of Western Canadian crude egress by 2028.
@@ -25,7 +25,7 @@ updated: '2026-11-04'
 
 ## Summary
 
-This is a narrated [[RBN Energy|RBN]] blog (November 19, 2025), credited as published by Housley Carr. RBN starts from two bets it made in summer 2025: Western Canadian [[Heavy Crude Oil|heavy crude]] output keeps rising, and new takeaway will be needed. [[Enbridge]]'s mainline delivered a record 3.1 MMb/d to the US Midwest in Q3 2025, and the company has laid out what may be its largest expansion program, up to 500,000 b/d of added capacity by 2028. On its November 7 Q3 call Enbridge announced FIDs on two projects: the 56-mile, 100,000 b/d Southern Illinois Connector with [[Energy Transfer]] from Wood River to Patoka, and a 30,000 b/d Express-Platte expansion to 340,000 b/d. With 70,000 b/d of unused space on the Flanagan-Wood River part of Spearhead, they create 100,000 b/d of fully contracted Alberta-to-[[US Gulf Coast|Gulf Coast]] capacity that reaches Nederland, Texas, on the underused 470,000 b/d ECOP line. On November 14 Enbridge took [[Final Investment Decision|FID]] on the C$1.4 billion (US$1 billion) Mainline Optimization phase 1 (MLO1), adding 150,000 b/d to the 3.2 MMb/d mainline and 100,000 b/d to the 660,000 b/d Flanagan South line in 2027, through pumps and terminal work. MLO2 would add 250,000 b/d in 2028 by diverting Canadian barrels into the Dakota Access Pipeline, which moves 500,000-550,000 b/d against 750,000 b/d of capacity. FID is expected by mid-2026 and an [[Pipeline Open Season|open season]] early in 2026. The link is not described; RBN guesses Enbridge's 145,000 b/d Line 26 could be reversed, and notes that heavy Canadian and light [[Bakken Formation|Bakken]] crude would need batching and probably new North Dakota storage. Energy Transfer's Mackey McCrea says Bakken output looks flat and Bakken producers get first claim on DAPL space, under 15-year deals with Canadian producers. Enbridge's management cites low oil sands depletion, a strong US dollar for netbacks, and 500,000-600,000 b/d of Western Canadian supply growth by 2030, and says MLO3 and MLO4 are in early study. The closing music trivia segment is skipped.
+This is a narrated [[RBN Energy|RBN]] blog (November 19, 2025), credited as published by Housley Carr. RBN starts from two bets it made in summer 2025: Western Canadian [[Heavy Crude Oil|heavy crude]] output keeps rising, and new takeaway will be needed. [[Enbridge]]'s mainline delivered a record 3.1 MMb/d to the US Midwest in Q3 2025, and the company has laid out what may be its largest expansion program, up to 500,000 b/d of added capacity by 2028. On its November 7 Q3 call Enbridge announced FIDs on two projects: the 56-mile, 100,000 b/d Southern Illinois Connector with [[Energy Transfer]] from Wood River to Patoka, and a 30,000 b/d Express-Platte expansion to 340,000 b/d. With 70,000 b/d of unused space on the Flanagan-Wood River part of Spearhead, they create 100,000 b/d of fully contracted Alberta-to-[[US Gulf Coast|Gulf Coast]] capacity that reaches Nederland, Texas, on the underused 470,000 b/d ECOP line. On November 14 Enbridge took [[Final Investment Decision|FID]] on the C$1.4 billion (US$1 billion) Mainline Optimization phase 1 (MLO1), adding 150,000 b/d to the 3.2 MMb/d mainline and 100,000 b/d to the 660,000 b/d Flanagan South line in 2027, through pumps and terminal work. MLO2 would add 250,000 b/d in 2028 by diverting Canadian barrels into the Dakota Access Pipeline, which moves 500,000-550,000 b/d against 750,000 b/d of capacity. FID is expected by mid-2026 and an [[Pipeline Open Season|open season]] early in 2026. The link is not described; RBN guesses Enbridge's 145,000 b/d Line 26 could be reversed, and notes that heavy Canadian and light [[Bakken Formation|Bakken]] crude would need batching and probably new North Dakota storage. Energy Transfer's Mackey McCrea says Bakken output looks flat and Bakken producers get first claim on DAPL space, under 15-year deals with Canadian producers. Enbridge's management cites low [[Oil Sands|oil sands]] depletion, a strong US dollar for netbacks, and 500,000-600,000 b/d of Western Canadian supply growth by 2030, and says MLO3 and MLO4 are in early study. The closing music trivia segment is skipped.
 
 ## Why It Matters
 
@@ -33,7 +33,7 @@ Western Canadian egress sets the [[Heavy Crude Oil|heavy crude]] discount and ho
 
 ## Episode Map
 
-- [[RBN Energy Blogcast 2025-11-19 Let’s Get It Started – Enbridge In Early Stages of Major Crude Oil (Transcript)#^t000002|0:02]] **A bigger [[Enbridge]] expansion program:** Record mainline flows and expected WCSB growth lead Enbridge to plan up to 500,000 b/d of added crude capacity by 2028.
+- [[RBN Energy Blogcast 2025-11-19 Let’s Get It Started – Enbridge In Early Stages of Major Crude Oil (Transcript)#^t000002|0:02]] **A bigger [[Enbridge]] expansion program:** Record mainline flows and expected [[Western Canadian Sedimentary Basin|WCSB]] growth lead Enbridge to plan up to 500,000 b/d of added crude capacity by 2028.
 - [[RBN Energy Blogcast 2025-11-19 Let’s Get It Started – Enbridge In Early Stages of Major Crude Oil (Transcript)#^t000102|1:02]] **Enbridge's network and record flows:** The mainline delivered 3.1 MMb/d to the Midwest in Q3 2025; Express-Platte and partner lines reach [[Cushing Hub|Cushing]], Patoka and the [[US Gulf Coast|Gulf Coast]].
 - [[RBN Energy Blogcast 2025-11-19 Let’s Get It Started – Enbridge In Early Stages of Major Crude Oil (Transcript)#^t000215|2:15]] **Southern Illinois Connector and Express-Platte FIDs:** Two sanctioned projects plus unused Spearhead space give 100,000 b/d of contracted Alberta-to-Gulf Coast capacity via ECOP.
 - [[RBN Energy Blogcast 2025-11-19 Let’s Get It Started – Enbridge In Early Stages of Major Crude Oil (Transcript)#^t000322|3:22]] **Mainline Optimization phase 1:** A C$1.4 billion project adds 150,000 b/d to the mainline and 100,000 b/d to Flanagan South in 2027.
@@ -73,7 +73,7 @@ Western Canadian egress sets the [[Heavy Crude Oil|heavy crude]] discount and ho
   > the two grades of oil would need to be batched
 - Energy Transfer says its first priority is to offer North Dakota producers DAPL capacity on whatever term they want, its second is keeping the pipe full, and the Canadian deals would be 15-year agreements running into the 2040s. (Housley Carr, [[RBN Energy Blogcast 2025-11-19 Let’s Get It Started – Enbridge In Early Stages of Major Crude Oil (Transcript)#^t000643|RBN Energy Blogcast 6:43]]; fact, high confidence)
   > these are 15-year agreements that we'll be working on with the Canadian producers
-- Enbridge's CEO argued Canadian supply growth differs from the Bakken because oil sands producers lack shale-style depletion and a strong US dollar supports their netbacks; Enbridge is an interested party as the pipeline owner. (Housley Carr, [[RBN Energy Blogcast 2025-11-19 Let’s Get It Started – Enbridge In Early Stages of Major Crude Oil (Transcript)#^t000643|RBN Energy Blogcast 6:43]]; opinion, medium confidence)
+- Enbridge's CEO argued Canadian supply growth differs from the Bakken because [[Oil Sands|oil sands]] producers lack shale-style depletion and a strong US dollar supports their netbacks; Enbridge is an interested party as the pipeline owner. (Housley Carr, [[RBN Energy Blogcast 2025-11-19 Let’s Get It Started – Enbridge In Early Stages of Major Crude Oil (Transcript)#^t000643|RBN Energy Blogcast 6:43]]; opinion, medium confidence)
   > oil sands producers don't have the type of depletion issues that are going on in some shale plays
 - Enbridge liquids president Colin Gruending said the company sees 500,000-600,000 b/d of Western Canadian supply growth by the end of the decade. (Housley Carr, [[RBN Energy Blogcast 2025-11-19 Let’s Get It Started – Enbridge In Early Stages of Major Crude Oil (Transcript)#^t000745|RBN Energy Blogcast 7:45]]; forecast, medium confidence)
   > Enbridge sees 500 600,000 barrels per day of supply growth in western Canada by the end of the decade
@@ -123,7 +123,7 @@ Western Canadian egress sets the [[Heavy Crude Oil|heavy crude]] discount and ho
 ## Concepts
 
 - [[Takeaway Capacity]]
-- Western Canadian Sedimentary Basin
+- [[Western Canadian Sedimentary Basin]]
 - [[Heavy Crude Oil]]
 - [[Light Crude Oil]]
 - [[API Gravity]]

@@ -159,7 +159,7 @@ It is the [[Electric Reliability Council of Texas|ERCOT]] market designer's own 
 - [[Virtual Bidding]]
 - [[765-Kilovolt Transmission]]
 - [[Transmission Congestion]]
-- Generator Weatherization
+- [[Generator Weatherization]]
 - [[Behind-the-Meter Storage]]
 - [[Dual-Fuel Capability]]
 - [[Data Center]]

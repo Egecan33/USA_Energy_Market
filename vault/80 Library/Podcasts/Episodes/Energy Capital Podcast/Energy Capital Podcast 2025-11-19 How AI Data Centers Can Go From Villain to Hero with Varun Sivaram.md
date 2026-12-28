@@ -133,7 +133,7 @@ It gives one concrete test result to set against the common claim that AI load c
 - [[Connect and Manage]]
 - [[Controllable Load Resource]]
 - [[Curtailment-Enabled Headroom]]
-- Flexible [[Interconnection]]
+- [[Flexible Interconnection]]
 - [[Large Load Interconnection]]
 - [[Speed to Power]]
 - [[Demand Response]]

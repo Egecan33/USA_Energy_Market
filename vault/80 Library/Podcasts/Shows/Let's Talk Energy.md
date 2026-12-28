@@ -16,7 +16,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -44,7 +44,7 @@ Consultancy promoting its data; global scope.
 - Catalogued episodes: 52
 - Episode notes: 4
 - Transcripts: 4
-- Mined episodes: 0
+- Mined episodes: 4
 
 ## Episodes
 

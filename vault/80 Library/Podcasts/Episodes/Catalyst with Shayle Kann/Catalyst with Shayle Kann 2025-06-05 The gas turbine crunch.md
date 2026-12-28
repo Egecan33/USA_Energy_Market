@@ -27,7 +27,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Turbine consultant [[Tony Brough]] says the 2025 gas turbine shortage rests on several real demand drivers, unlike the Enron-era bubble, and that aerospace and oil and gas compete for the same castings and alloys.
+> Turbine consultant [[Tony Brough]] says the 2025 [[Gas Turbine Lead Time|gas turbine shortage]] rests on several real demand drivers, unlike the Enron-era bubble, and that aerospace and oil and gas compete for the same castings and alloys.
 
 [[Catalyst with Shayle Kann]] · 2025-06-05 · Guests: [[Anthony Brough]] (President and founder, [[Dora Partners]]) · [Listen](https://traffic.megaphone.fm/PSMI6893048605.mp3?updated=1750889078) · [[Catalyst with Shayle Kann 2025-06-05 The gas turbine crunch (Transcript)|Transcript]]
 
@@ -100,7 +100,7 @@ It explains why turbine lead times cannot be read from the power sector alone: t
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Average gas turbine lead time | around 48 | months | 2025-06 |  | Anthony Brough | [[Catalyst with Shayle Kann 2025-06-05 The gas turbine crunch (Transcript)#^t002237\|Catalyst with Shayle Kann 22:37]] |
+| Average [[Gas Turbine Lead Time\|gas turbine lead time]] | around 48 | months | 2025-06 |  | Anthony Brough | [[Catalyst with Shayle Kann 2025-06-05 The gas turbine crunch (Transcript)#^t002237\|Catalyst with Shayle Kann 22:37]] |
 | Longest gas turbine lead time quoted by some makers | up to 60 | months | 2025-06 |  | Anthony Brough | [[Catalyst with Shayle Kann 2025-06-05 The gas turbine crunch (Transcript)#^t002237\|Catalyst with Shayle Kann 22:37]] |
 | Non-refundable deposit paid by turbine buyers | 15 to 25 | percent | 2025-06 |  | Anthony Brough | [[Catalyst with Shayle Kann 2025-06-05 The gas turbine crunch (Transcript)#^t002052\|Catalyst with Shayle Kann 20:52]] |
 | Price increase over the last five years | around 30 to 35 | percent | 2025 |  | Anthony Brough | [[Catalyst with Shayle Kann 2025-06-05 The gas turbine crunch (Transcript)#^t001946\|Catalyst with Shayle Kann 19:46]] |

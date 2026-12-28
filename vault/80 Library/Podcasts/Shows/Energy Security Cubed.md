@@ -21,7 +21,7 @@ updated: '2026-11-02'
 
 ## Focus
 
-Canadian energy security view on cross-border oil and gas; the feed is the mixed CGAI network.
+Canadian [[Energy Security|energy security]] view on cross-border oil and gas; the feed is the mixed CGAI network.
 
 ## Perspective
 

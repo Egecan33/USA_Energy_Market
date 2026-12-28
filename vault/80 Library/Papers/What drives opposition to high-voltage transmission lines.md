@@ -26,4 +26,4 @@ Nicholas L. Cain, Hal T. Nelson (2013). *What drives opposition to high-voltage 
 
 ## Why It Matters
 
-Core reference on local opposition to high-voltage lines, the social constraint that permitting reform alone does not remove.
+Core reference on local opposition to high-voltage lines, the social constraint that [[Permitting Reform|permitting reform]] alone does not remove.

@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Blue Energy's CEO argues nuclear overruns come from field construction overhead and interest, not reactors, and that barge-delivered fixed-price [[Small Modular Reactor|SMR]] modules could make nuclear project-financeable.
@@ -69,7 +69,7 @@ The episode gives a concrete cost decomposition for why US nuclear has needed go
   > from the $15,000 per kilowatt that we're experiencing today closer to uh you know sub $5,000, maybe even closer to $3,000 a kilowatt
 - Blue Energy picks barge-accessible sites so it can ship fully outfitted modules of 2,000 tons or more, some tested and commissioned in the fab yard, borrowing offshore oil and gas practice of moving 2,000 to 10,000-ton modules. (Jake Jurewicz, [[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)#^t001656|Interchange Recharged 16:56]]; mechanism, medium confidence)
   > on the order of 2,000 tons or more modules that are basically fully functional subsystems
-- Large reactors such as the AP1000 force on-site fabrication because their containment can weigh on the order of 100,000 tons; light-water SMRs of about 50 to 300 MW are small enough to prefabricate. (Jake Jurewicz, [[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)#^t001801|Interchange Recharged 18:01]]; fact, medium confidence)
+- Large reactors such as the [[AP1000]] force on-site fabrication because their containment can weigh on the order of 100,000 tons; light-water SMRs of about 50 to 300 MW are small enough to prefabricate. (Jake Jurewicz, [[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)#^t001801|Interchange Recharged 18:01]]; fact, medium confidence)
   > it can weigh on the order of a hundred thousand tons
 - Traditional nuclear EPCs will not give fixed prices because they lack experience and will not take the risk of procuring and retaining scarce nuclear-qualified labor, whereas fab yards and shipyards with resident craft labor can. (Jake Jurewicz, [[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)#^t002119|Interchange Recharged 21:19]]; mechanism, medium confidence)
   > you can actually go and get fixed price contracts, whereas you can't get that from a traditional EPC
@@ -83,7 +83,7 @@ The episode gives a concrete cost decomposition for why US nuclear has needed go
   > firing it early with two combustion turbines as a two-on-one combined cycle plant
 - Jurewicz says the gas-first conversion lowers cost of capital on about half the capex of the first [[Small Modular Reactor|SMR]] and accelerates [[Commercial Operation Date|commercial operation]] without federal or state loan support. (Jake Jurewicz, [[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)#^t003651|Interchange Recharged 36:51]]; opinion, low confidence)
   > reduce our cost of capital for half the capex for that first small modular reactor
-- Jurewicz says the [[Nuclear Regulatory Commission|NRC]] recently approved a Blue Energy topical report on balance-of-plant resequencing, allowing the gas-fired balance of plant to be built without an NRC construction permit before nuclear licensing. (Jake Jurewicz, [[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)#^t004013|Interchange Recharged 40:13]]; fact, medium confidence)
+- Jurewicz says the [[Nuclear Regulatory Commission|NRC]] recently approved a Blue Energy topical report on balance-of-plant resequencing, allowing the gas-fired balance of plant to be built without an [[Nuclear Construction Permit|NRC construction permit]] before nuclear licensing. (Jake Jurewicz, [[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)#^t004013|Interchange Recharged 40:13]]; fact, medium confidence)
   > we've recently gotten the NRC approval on a topical report
 - Restarts and uprates are the lowest-hanging new nuclear capacity but are limited: only a few shut sites such as Three Mile Island, [[Palisades Restart|Palisades]] and [[Duane Arnold Restart|Duane Arnold]] are restartable, and existing units have already been uprated a lot. (Jake Jurewicz, [[Interchange Recharged 2026-03-24 The muscle we forgot SMRs, hyperscalers, and why this nuclear (Transcript)#^t004115|Interchange Recharged 41:15]]; opinion, high confidence)
   > there's only so much uh low-hanging fruit to pick
@@ -147,7 +147,7 @@ The episode gives a concrete cost decomposition for why US nuclear has needed go
 - [[Small Modular Reactor]]
 - [[Project Finance]]
 - [[Vogtle Units 3 and 4 Completion]]
-- AP1000
+- [[AP1000]]
 - [[Nuclear Plant Restart]]
 - [[Nuclear Power Uprate]]
 - [[Palisades Restart]]

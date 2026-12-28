@@ -33,11 +33,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-Robinson Meyer and Jesse Jenkins, in his last episode as regular co-host, review how the Northeast grid handled about three weeks of extreme cold in early 2026. Jenkins says generation stayed adequate: outages came from transmission and mostly distribution failures, though high wholesale prices will reach bills. [[PJM Interconnection|PJM]] peaked near 139 GW, below its 143 GW winter record. Winter is harder than summer because solar contributes little, demand spikes before dawn, coal piles and valves freeze, and gas plants without firm contracts can be cut off while homes are heated. The two then disagree about oil. Meyer sees 40% oil generation in New England as a sign something went wrong. Jenkins answers that it lasts a week or two and is probably 0.5% to 1.5% of annual output. A pipeline is a large fixed cost that would sit idle, while oil in a tank costs little up front and a lot only when burned. He calls oil today's default [[Long-Duration Energy Storage|long-duration storage]], and concedes he has not done the math on the pipeline. How rising winter load changes the picture depends on how efficiently homes electrify: resistance heat uses more gas than a furnace, a good heat pump less. Meyer also asks whether the new line from Quebec failed when imports fell to zero days after it opened. Jenkins says the contract never promised firm winter supply and the line works more like a battery. His wish list is ground source heat pumps and nuclear. He discloses that he advises Dig Energy, a heat pump company, and has co-founded a startup selling clean capacity to data centers.
+Robinson Meyer and Jesse Jenkins, in his last episode as regular co-host, review how the Northeast grid handled about three weeks of extreme cold in early 2026. Jenkins says generation stayed adequate: outages came from transmission and mostly distribution failures, though high wholesale prices will reach bills. [[PJM Interconnection|PJM]] peaked near 139 GW, below its 143 GW winter record. Winter is harder than summer because solar contributes little, demand spikes before dawn, coal piles and valves freeze, and gas plants without firm contracts can be cut off while homes are heated. The two then disagree about oil. Meyer sees 40% oil generation in New England as a sign something went wrong. Jenkins answers that it lasts a week or two and is probably 0.5% to 1.5% of annual output. A pipeline is a large fixed cost that would sit idle, while oil in a tank costs little up front and a lot only when burned. He calls oil today's default [[Long-Duration Energy Storage|long-duration storage]], and concedes he has not done the math on the pipeline. How rising winter load changes the picture depends on how efficiently homes electrify: resistance heat uses more gas than a furnace, a good [[Heat Pump|heat pump]] less. Meyer also asks whether the new line from Quebec failed when imports fell to zero days after it opened. Jenkins says the contract never promised firm winter supply and the line works more like a battery. His wish list is ground source heat pumps and nuclear. He discloses that he advises Dig Energy, a heat pump company, and has co-founded a startup selling clean capacity to data centers.
 
 ## Why It Matters
 
-It offers a clean way to judge winter fuel choices: match rare peaks with low fixed cost and high fuel cost, and test a pipeline against the hours it would run. It also separates energy from capacity for solar, wind and Canadian hydro lines. The economics are reasoned, not calculated, and Jenkins has business ties to heat pumps and to clean capacity for data centers.
+It offers a clean way to judge winter fuel choices: match rare peaks with low fixed cost and high fuel cost, and test a pipeline against the hours it would run. It also separates energy from capacity for solar, wind and Canadian hydro lines. The economics are reasoned, not calculated, and Jenkins has business ties to [[Heat Pump|heat pumps]] and to clean capacity for data centers.
 
 ## Episode Map
 
@@ -47,7 +47,7 @@ It offers a clean way to judge winter fuel choices: match rare peaks with low fi
 - [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t000939|9:39]] **Why winter peaks differ from summer peaks:** Demand surges before sunrise, solar adds little, and accreditation is moving toward winter risk.
 - [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t002329|23:29]] **How thermal plants fail in winter:** Coal handling freezes, gas plants without firm supply are curtailed, pressures drop and wells freeze off.
 - [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t002744|27:44]] **Is oil the right answer?:** Jenkins defends oil tanks as a low fixed cost option for a rare peak compared with an idle pipeline.
-- [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t003059|30:59]] **Electrified heating and gas demand:** Heat pumps can cut total gas use even as they raise the electric peak; resistance heating does the opposite.
+- [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t003059|30:59]] **Electrified heating and gas demand:** [[Heat Pump|Heat pumps]] can cut total gas use even as they raise the electric peak; [[Electric Resistance Heating|resistance heating]] does the opposite.
 - [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t003508|35:08]] **The Quebec line in its first storm:** Imports fell to zero days after opening; Jenkins says the contract was interruptible in winter and planners knew it.
 - [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t003927|39:27]] **What to add for winter:** Ground source heat pumps on the demand side, nuclear on the supply side.
 
@@ -85,7 +85,7 @@ It offers a clean way to judge winter fuel choices: match rare peaks with low fi
   > They chose instead to install oil tanks, diesel tanks on site, and to convert to dual fuel generators
 - Jenkins calls oil stored at power plants the default [[Long-Duration Energy Storage|long-duration energy storage]] of today's grid, until something better and cleaner is invented. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t002953|Shift Key with Robinson Meyer 29:53]]; opinion, medium confidence)
   > Oil is our default long-duration energy storage right now
-- Heating with resistance electricity from a gas plant is about 50% efficient, worse than a furnace at 80% to 85%, while heat pumps with a winter coefficient of performance above two, or four and more for ground source units, can lower total gas use. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t003159|Shift Key with Robinson Meyer 31:59]]; mechanism, high confidence)
+- Heating with resistance electricity from a gas plant is about 50% efficient, worse than a furnace at 80% to 85%, while [[Heat Pump|heat pumps]] with a winter coefficient of performance above two, or four and more for ground source units, can lower total gas use. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t003159|Shift Key with Robinson Meyer 31:59]]; mechanism, high confidence)
   > the coefficient of performance of heat pumps that are sized appropriately for winter conditions are greater than two
 - Whether New England should build a new gas pipeline is less obvious than its 40% oil share suggests, Jenkins argues, because the fuel savings from a few peak events would have to pay for it; he says he has not done the math. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t003301|Shift Key with Robinson Meyer 33:01]]; opinion, medium confidence)
   > the savings of that oil cost would have to justify building the pipeline
@@ -153,7 +153,7 @@ It offers a clean way to judge winter fuel choices: match rare peaks with low fi
 - [[Peaking Power Plant]]
 - [[Firm Transportation]]
 - [[Long-Duration Energy Storage]]
-- Heat Pump
+- [[Heat Pump]]
 - [[Heat Rate]]
 - [[Volumetric Rate]]
 - [[Rate Design]]
@@ -177,12 +177,12 @@ It offers a clean way to judge winter fuel choices: match rare peaks with low fi
 
 ## Referenced Sources
 
-- Shift Key episode on Dig Energy and ground source heat pumps, [[Heatmap]] (podcast, [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t003927|Shift Key with Robinson Meyer 39:27]])
+- Shift Key episode on Dig Energy and ground source [[Heat Pump|heat pumps]], [[Heatmap]] (podcast, [[Shift Key with Robinson Meyer 2026-02-13 The Power Grid Just Passed Its Biggest Test in Years (Transcript)#^t003927|Shift Key with Robinson Meyer 39:27]])
 
 ## Open Questions
 
 - Would the oil and [[Liquefied Natural Gas|LNG]] cost saved in cold snaps ever pay for a new pipeline into New England? Jenkins says he has not done the calculation.
 - If winter load grows about three times faster than summer load, how long does stored oil remain a tolerable share of annual generation?
 - How much would [[Offshore Wind Power|offshore wind]] off New York and New England have produced, and saved, during the early 2026 freeze?
-- What [[Rate Design|rate design]] would pay a household for choosing a heat pump that avoids winter grid investment?
+- What [[Rate Design|rate design]] would pay a household for choosing a [[Heat Pump|heat pump]] that avoids winter grid investment?
 - Can the grid stay as resilient as winter demand grows and fossil plants retire?

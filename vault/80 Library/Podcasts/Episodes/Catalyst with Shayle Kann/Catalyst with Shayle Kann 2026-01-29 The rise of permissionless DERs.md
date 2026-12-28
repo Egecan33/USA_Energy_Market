@@ -25,13 +25,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> James McGinniss of David Energy argues that small plug-in batteries and solar can cut out permits, electricians and sales costs, which makes distributed energy a way to lower bills and not a premium backup product.
+> James McGinniss of David Energy argues that small [[Plug-In Battery|plug-in batteries]] and solar can cut out permits, electricians and sales costs, which makes distributed energy a way to lower bills and not a premium backup product.
 
 [[Catalyst with Shayle Kann]] · 2026-01-29 · Guests: [[James McGinniss]] (Co-founder and CEO, David Energy) · [Listen](https://traffic.megaphone.fm/PSMI3430027549.mp3?updated=1769636493) · [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)|Transcript]]
 
 ## Summary
 
-Shayle Kann asks James McGinniss, whose company David Energy installs plug-in batteries at small businesses in New York, whether this new class of device can matter. McGinniss separates two terms. Permissionless covers anything, small or large, that avoids an [[Interconnection|interconnection]] agreement. Plug-in is the consumer part of it: a battery or solar panel that uses an ordinary outlet, which he describes as an interconnection point that already exists. He calls the rules murky. Many certified products are allowed under the electrical code today, but exporting to the grid is a separate question, and bills in about 24 states would allow it, typically up to 1.2 kW. Some utility people want a permit even without export. The economic case is soft costs. Permits, labor and customer acquisition are half or more of a normal home installation, and he says plug-in devices can bring that close to zero, leaving hardware. Germany is his evidence: high prices led to about 4 million systems and more than a gigawatt in some four years, though Kann notes that this was mostly solar, not storage. Kann presses on scale, since a small battery shaves little, and on the cost of explaining bill savings to customers. McGinniss answers with renters, for whom a small device is a large part of the load, and with New York businesses, where a kilowatt shaved is worth about $50 a month. Kann's rough sum gives a payback under one year. McGinniss would not be surprised by tens of gigawatts in the US within 5 to 10 years, and he expects many new product shapes.
+Shayle Kann asks James McGinniss, whose company David Energy installs [[Plug-In Battery|plug-in batteries]] at small businesses in New York, whether this new class of device can matter. McGinniss separates two terms. Permissionless covers anything, small or large, that avoids an [[Interconnection|interconnection]] agreement. Plug-in is the consumer part of it: a battery or solar panel that uses an ordinary outlet, which he describes as an interconnection point that already exists. He calls the rules murky. Many certified products are allowed under the electrical code today, but exporting to the grid is a separate question, and bills in about 24 states would allow it, typically up to 1.2 kW. Some utility people want a permit even without export. The economic case is [[Soft Costs|soft costs]]. Permits, labor and customer acquisition are half or more of a normal home installation, and he says plug-in devices can bring that close to zero, leaving hardware. Germany is his evidence: high prices led to about 4 million systems and more than a gigawatt in some four years, though Kann notes that this was mostly solar, not storage. Kann presses on scale, since a small battery shaves little, and on the cost of explaining bill savings to customers. McGinniss answers with renters, for whom a small device is a large part of the load, and with New York businesses, where a kilowatt shaved is worth about $50 a month. Kann's rough sum gives a payback under one year. McGinniss would not be surprised by tens of gigawatts in the US within 5 to 10 years, and he expects many new product shapes.
 
 ## Why It Matters
 
@@ -41,16 +41,16 @@ It shifts the question about home batteries from cell prices to everything aroun
 
 - [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t000308|3:08]] **Permissionless versus plug-in:** Permissionless means avoiding an [[Interconnection|interconnection]] agreement at any size; plug-in is the consumer version that uses an outlet.
 - [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t000817|8:17]] **What the rules allow:** Certified products can be plugged in today, export needs new laws, and utilities disagree about systems that never export.
-- [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001317|13:17]] **Affordability over resilience:** McGinniss says removing soft costs turns the product from premium backup into bill savings.
+- [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001317|13:17]] **Affordability over resilience:** McGinniss says removing [[Soft Costs|soft costs]] turns the product from premium backup into bill savings.
 - [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001807|18:07]] **Is it big enough to save money:** Kann doubts the savings from small batteries; McGinniss points to renters and to Germany.
 - [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t002127|21:27]] **Small business economics in New York:** Demand charges make each kilowatt shaved worth about $50 a month, which gives a short payback on Kann's rough math.
 - [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t002500|25:00]] **Selling it and enrolling it:** Online purchase cuts acquisition cost; [[Demand Response|demand response]] rules on minimum size differ by program.
 - [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t002806|28:06]] **Can it reach gigawatts:** McGinniss sees tens of gigawatts as possible; Kann works out the number of premises needed to serve a [[Data Center|data center]].
-- [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t003236|32:36]] **New product shapes:** Batteries may move from camping units into cooktops, fridges, heat pumps and infrastructure-grade boxes.
+- [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t003236|32:36]] **New product shapes:** Batteries may move from camping units into cooktops, fridges, [[Heat Pump|heat pumps]] and infrastructure-grade boxes.
 
 ## Key Claims
 
-- A normal wall outlet is an existing two-way connection point to the grid, so a plug-in battery can avoid the panel work that an electrician does in a traditional home installation. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t000552|Catalyst with Shayle Kann 5:52]]; mechanism, medium confidence)
+- A normal wall outlet is an existing two-way connection point to the grid, so a [[Plug-In Battery|plug-in battery]] can avoid the panel work that an electrician does in a traditional home installation. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t000552|Catalyst with Shayle Kann 5:52]]; mechanism, medium confidence)
   > we're basically doing an open heart surgery on the panel
 - The rules for plug-in batteries are murky: many UL-certified products are allowed under the electrical code, but local authorities or fire departments may have their own views on size and location. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t000934|Catalyst with Shayle Kann 9:34]]; fact, medium confidence)
   > at the sort of electrical code level, these are this is already allowed under the current guidance
@@ -62,7 +62,7 @@ It shifts the question about home batteries from cell prices to everything aroun
   > some utility people even say even if it's not exporting, there should be a permit
 - A battery plugged into the wall with an appliance plugged into it sends no power back to the circuit, so it does not seem to need an [[Interconnection|interconnection]] agreement if the product is certified. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001317|Catalyst with Shayle Kann 13:17]]; mechanism, medium confidence)
   > You're just removing loads from the grid that doesn't seem to need an interconnection agreement
-- Soft costs, mainly permitting, labor and customer acquisition, are typically half or more of a residential installation, and plug-in devices can bring them close to zero. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001422|Catalyst with Shayle Kann 14:22]]; number, medium confidence)
+- [[Soft Costs|Soft costs]], mainly permitting, labor and customer acquisition, are typically half or more of a residential installation, and plug-in devices can bring them close to zero. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001422|Catalyst with Shayle Kann 14:22]]; number, medium confidence)
   > soft costs are typically 50% or more of a residential install
 - As solar and storage hardware gets cheaper, a traditional installation keeps its soft costs, while a plug-in product's cost floor is close to the hardware alone. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001528|Catalyst with Shayle Kann 15:28]]; mechanism, medium confidence)
   > in permissionless, your floor your floor is like all the way down to just the the hardware costs
@@ -104,7 +104,7 @@ It shifts the question about home batteries from cell prices to everything aroun
 
 - **Use the connection that already exists:** When a new connection is slow and costly, look for one that is already approved and unused. A wall outlet is a small version of this; any product that fits an existing connection skips the queue, the permit and the specialist. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t000552|Catalyst with Shayle Kann 5:52]])
 - **Small is relative to the load:** A one kilowatt battery is a toy in a large house and a big share of the load in a small apartment. Judge device size against the customer, not against the largest product in the market. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001927|Catalyst with Shayle Kann 19:27]])
-- **Soft costs set the floor:** When hardware prices fall, the costs that do not fall become most of the price. A smaller, less efficient product can win if it removes permits, labor and selling cost. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001528|Catalyst with Shayle Kann 15:28]])
+- **[[Soft Costs|Soft costs]] set the floor:** When hardware prices fall, the costs that do not fall become most of the price. A smaller, less efficient product can win if it removes permits, labor and selling cost. (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001528|Catalyst with Shayle Kann 15:28]])
 
 ## Predictions
 
@@ -116,16 +116,16 @@ It shifts the question about home batteries from cell prices to everything aroun
 ## Disagreements
 
 - **What a [[Behind-the-Meter Storage|home battery]] is for:** The main value of plug-in systems is lower bills, not backup power. Against: The industry's usual resilience pitch, and Shayle Kann's point that home battery economics outside California rest on backup (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001317|Catalyst with Shayle Kann 13:17]])
-- **Whether non-exporting plug-in batteries need permission:** A certified plug-in battery that never exports can be used under current code without an [[Interconnection|interconnection]] agreement. Against: Some utility people who say that any such device is interconnected and needs a permit (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001132|Catalyst with Shayle Kann 11:32]])
+- **Whether non-exporting [[Plug-In Battery|plug-in batteries]] need permission:** A certified plug-in battery that never exports can be used under current code without an [[Interconnection|interconnection]] agreement. Against: Some utility people who say that any such device is interconnected and needs a permit (James McGinniss, [[Catalyst with Shayle Kann 2026-01-29 The rise of permissionless DERs (Transcript)#^t001132|Catalyst with Shayle Kann 11:32]])
 
 ## Concepts
 
-- Plug-In Battery
+- [[Plug-In Battery]]
 - [[Plug-In Solar]]
 - Permissionless Distributed Energy Resource
 - [[Distributed Energy Resource]]
 - [[Behind-the-Meter Storage]]
-- Soft Cost
+- [[Soft Costs]]
 - [[Virtual Power Plant]]
 - [[Net Energy Metering]]
 - [[Net Billing]]
@@ -156,7 +156,7 @@ It shifts the question about home batteries from cell prices to everything aroun
 ## Open Questions
 
 - Will the state bills that allow export of up to 1.2 kW also cover small businesses?
-- Does a plug-in battery that never exports need utility permission, and who decides?
+- Does a [[Plug-In Battery|plug-in battery]] that never exports need utility permission, and who decides?
 - How much accredited capacity would thousands of one-kilowatt batteries earn?
 - How much of the $50 a month per kilowatt can a one-hour battery capture reliably, given that peaks can last longer?
 - Can German [[Plug-In Solar|balcony solar]] growth repeat in places with lower retail prices?

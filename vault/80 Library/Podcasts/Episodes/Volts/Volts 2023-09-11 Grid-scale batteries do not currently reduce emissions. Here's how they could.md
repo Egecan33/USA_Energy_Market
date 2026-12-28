@@ -62,7 +62,7 @@ It is a clear explanation of why storage is not automatically clean, and a remin
 - Battery arbitrage does not always raise emissions: the effect depends strongly on location, but power markets do not reward batteries for siting where they would cut carbon. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0021|Volts ¶21]]; mechanism, high confidence)
   > energy markets and power markets do not incentivize batteries to site in those places
 - Lithium-ion batteries on the grid have an average [[Round-Trip Efficiency|round-trip efficiency]] of about 85%, and the energy lost in storage is the main reason why arbitrage can add emissions. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0021|Volts ¶21]]; mechanism, high confidence)
-  > the big reason is because of the round trip energy efficiency of batteries
+  > the big reason is because of the round trip [[Energy Efficiency|energy efficiency]] of batteries
 - Ancillary service duty can raise battery emissions, because a battery may charge at uneconomic times to hold the required [[State of Charge|state of charge]], or cycle quickly to follow a frequency [[Signal Energy|signal]] that has nothing to do with carbon. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0027|Volts ¶27]]; mechanism, high confidence)
   > a battery might charge uneconomically in the [[Real-Time Market|real-time market]] to satisfy a state of charge requirement
 - In Tierra Climate's study of 24 batteries in ERCOT in 2022, 19 increased carbon emissions and five reduced them; only one, paired with solar, did so meaningfully. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0033|Volts ¶33]]; number, medium confidence)
@@ -91,6 +91,8 @@ It is a clear explanation of why storage is not automatically clean, and a remin
   > Meta did a pilot transaction with a battery developer in Texas called Broad Reach
 - The problem should fade when the grid has enough renewables and transmission for batteries to cut emissions by simply following prices, but Konet thinks that point is quite far away. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0047|Volts ¶47]]; opinion, medium confidence)
   > Yeah, I think it's quite far away
+- The [[Greenhouse Gas Protocol]]'s [[GHG Protocol Scope 2 Guidance|Scope 2 guidance]] was in its biggest overhaul in a decade in September 2023. Mansfield expects it to move toward the emissions effect of power purchases, so companies are pushed that way by the standard and not only by choice. (Jacob Mansfield, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0067|Volts ¶67]]; fact, medium confidence)
+  > is going through its biggest overhaul in the last decade
 
 ## Numbers
 

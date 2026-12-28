@@ -25,17 +25,17 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Doug Lewin argues that the [[US Department of Energy|Energy Department]]'s July 2025 warning of Texas outages rests on assuming almost no new plants get built, an outcome that federal policy against renewables could itself bring about.
+> Doug Lewin argues that the [[US Department of Energy|Energy Department]]'s July 2025 warning of Texas outages rests on counting only near-certain new projects, and that federal policy against renewables could itself bring the predicted scarcity about.
 
 [[Energy Capital Podcast]] · 2025-07-17 · [Listen](https://www.texasenergyandpower.com/p/energy-scarcity) · [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)|Transcript]]
 
 ## Summary
 
-In this short solo episode Doug Lewin reads his article on two federal-level reports that disagree about Texas. The [[Texas Reliability Entity]], which has the statutory duty to report on the region's risk, found in June 2025 that [[Electric Reliability Council of Texas|ERCOT]] performance remains strong, helped by new solar and storage, with no [[Energy Emergency Alert|energy emergency alert]] for lack of reserves in 2024. About a week later the [[US Department of Energy]] said Texas faces a severe likelihood of outages every year. Lewin sides with the first. He quotes ERCOT chief executive [[Pablo Vegas]] saying the risk of an emergency at peak fell from over 10% to under 1% in a year, and says ERCOT expected 35 GW to spare at the next week's peak. His main objection is to one assumption. The department counts only Tier 1 projects, about 29 GW in Texas, and none of the 112 GW in Tiers 2 and 3, although Texas added about 50% more than the Tier 1 amount in the past four years. He reads the report as groundwork for emergency orders that keep old coal and gas plants open, and points out that forced outages at such plants are up 50% in ten years. He then says the alternatives cannot fill the gap in time: a gas turbine ordered now arrives after the president's term, and new nuclear is a matter for the 2030s. His conclusion is that the new budget law and the tax credit instructions to the [[US Department of the Treasury|Treasury]] make the scarcity forecast self-fulfilling, because they remove the projects that had been improving reliability.
+In this short solo episode Doug Lewin reads his article on two reports that disagree about Texas. The [[Texas Reliability Entity]], which has the statutory duty to report on the region's risk, found in June 2025 that [[Electric Reliability Council of Texas|ERCOT]] performance remains strong, helped by new solar and storage, with no [[Energy Emergency Alert|energy emergency alert]] for lack of reserves in 2024. About a week later the [[US Department of Energy]] said Texas faces a severe likelihood of outages every year. Lewin sides with the first. He quotes ERCOT chief executive [[Pablo Vegas]] saying the risk of an emergency at peak fell from over 10% to under 1% in a year, and says ERCOT expected 35 GW to spare at the next week's peak. His main objection is to one assumption. The department counts only Tier 1 projects, about 29 GW in Texas, and none of the 112 GW in Tiers 2 and 3, although Texas added about 50% more than the Tier 1 amount in the past four years. He reads the report as groundwork for emergency orders that keep old coal and gas plants open, and points out that forced outages at such plants are up 50% in ten years. He then says the alternatives cannot fill the gap in time: a gas turbine ordered now arrives after the president's term, and new nuclear is a matter for the 2030s. His conclusion is that the new budget law and the tax credit instructions to the [[US Department of the Treasury|Treasury]] make the scarcity forecast self-fulfilling, because they remove the projects that had been improving reliability.
 
 ## Why It Matters
 
-The useful part is the method point. An adequacy study that counts only projects certain to finish will always show a cliff in later years, so readers should check which tiers are included before using any shortfall figure. This is an opinion piece by a writer who favors renewables, and it does not test the department's assumptions on retirements and [[Load Growth|load growth]].
+The useful part is the method point. Lewin traces the federal shortfall to a study that counts only the most certain projects, which suggests checking which tiers are included before using any shortfall figure. This is an opinion piece by a writer who favors renewables, and it does not test the department's assumptions on retirements and [[Load Growth|load growth]].
 
 ## Episode Map
 
@@ -50,11 +50,13 @@ The useful part is the method point. An adequacy study that counts only projects
 
 - The [[Texas Reliability Entity]]'s June 2025 report found the [[Electric Reliability Council of Texas|ERCOT]] region strong in 2024, helped by new solar and storage, with no energy emergency alerts caused by insufficient responsive reserves. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000119|Energy Capital Podcast 1:19]]; fact, high confidence)
   > the region did not experience any energy emergency alerts related to insufficient responsive reserves in 2024
-- ERCOT chief executive [[Pablo Vegas]] told his board in June 2025 that the risk of an emergency event at peak had fallen from over 10% a year earlier to under 1%. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000227|Energy Capital Podcast 2:27]]; number, high confidence)
-  > dropping from over 10% a year ago to under 1%
 - ERCOT expected about 35 GW more supply than demand when it approached a record peak in July 2025, a margin Lewin credits to solar and storage. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000119|Energy Capital Podcast 1:19]]; number, medium confidence)
   > we'll have 35 more gigawatts than we need when demand peaks
-- The [[US Department of Energy|Energy Department]]'s July 2025 reliability report counts only Tier 1 projects over the next six years. In Texas that is roughly 29 GW, while 112 GW in Tiers 2 and 3 is assumed never to be built. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000335|Energy Capital Podcast 3:35]]; mechanism, high confidence)
+- ERCOT chief executive [[Pablo Vegas]] told his board in June 2025 that the risk of an emergency event at peak had fallen from over 10% a year earlier to under 1%. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000227|Energy Capital Podcast 2:27]]; number, high confidence)
+  > dropping from over 10% a year ago to under 1%
+- [[Thomas Gleeson]], chairman of the [[Public Utility Commission of Texas]], called solar and storage key for reliability in the state in late 2024 and said they "saved us" that summer, as quoted by Lewin. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000227|Energy Capital Podcast 2:27]]; opinion, medium confidence)
+  > Solar and storage are key for reliability in this state
+- The [[US Department of Energy|Energy Department]]'s July 2025 reliability report counts only Tier 1 projects over the next six years. In Texas that is roughly 29 GW, while 112 GW in Tiers 2 and 3 is assumed not to be built, by Lewin's account. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000335|Energy Capital Podcast 3:35]]; mechanism, medium confidence)
   > the DOE assumes that only tier one energy generation projects will be built over the next six years
 - Texas added about 50% more capacity in the past four years than the whole Tier 1 pipeline that the Energy Department assumes for the next six, which Lewin uses to argue that the assumption is far too low. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000335|Energy Capital Podcast 3:35]]; number, medium confidence)
   > Texas has added 50% more than that to the URKT grid in just the last four years
@@ -64,13 +66,15 @@ The useful part is the method point. An adequacy study that counts only projects
   > This report seems designed from the ground up to justify keeping coal plants open with emergency orders
 - Forced outages at coal and gas plants in the Texas region are up 50% from ten years ago, according to Lewin's reading of the Texas Reliability Entity's report. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000555|Energy Capital Podcast 5:55]]; number, medium confidence)
   > gas and coal plants are up 50% compared to 10 years ago
-- New gas plants cannot solve a near-term shortage, because a turbine ordered in mid-2025 would arrive a year or two after the presidential term ends in January 2029. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000658|Energy Capital Podcast 6:58]]; mechanism, medium confidence)
-  > If you order a turbine today, you'll get it a year or two after [[Donald Trump|President Trump]]'s term ends
+- New gas plants cannot solve a near-term shortage, because a turbine ordered in mid-2025 would arrive a year or two after [[Donald Trump|President Trump]]'s term ends. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000658|Energy Capital Podcast 6:58]]; mechanism, medium confidence)
+  > If you order a turbine today, you'll get it a year or two after President Trump's term ends
 - New nuclear power cannot supply meaningful amounts of US electricity until well into the 2030s, in Lewin's view, although he supports building it. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000658|Energy Capital Podcast 6:58]]; forecast, medium confidence)
   > at least not until well into the 2030s
+- ERCOT expects to meet fast [[Load Growth|demand growth]] with a mix of renewables, storage, gas [[Peaking Power Plant|peaker]] plants and [[Demand Response|demand response]], and a new energy waste advisory committee will take up efficiency under a 2025 legislative requirement, Lewin says. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000658|Energy Capital Podcast 6:58]]; fact, medium confidence)
+  > a mix of renewables, storage, gas peaker plants, and demand response programs in coming years
 - Asked by a state legislator whether market forces could meet the [[Long-Term Load Forecast|load forecast]] without heavy government involvement, Pablo Vegas said the ERCOT market as structured in 2025 is well suited to support the growth. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000815|Energy Capital Podcast 8:15]]; opinion, medium confidence)
   > The market as structured today is very well suited to support the growth trajectories
-- ERCOT's generating resources grew 35% in the four years to early 2025, and 92% of that growth came from wind, solar and storage. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000815|Energy Capital Podcast 8:15]]; number, high confidence)
+- ERCOT's generating resources grew 35% in the four years to early 2025, a figure Lewin takes from [[Greg Abbott|Governor Abbott]], and Lewin says 92% of that growth came from wind, solar and storage. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000815|Energy Capital Podcast 8:15]]; number, medium confidence)
   > Of that growth, 92% came from wind, solar, and storage
 - Wholesale power in ERCOT costs 15% less than the US average, according to the [[Energy Information Administration]] figure Lewin cites in July 2025. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000815|Energy Capital Podcast 8:15]]; number, medium confidence)
   > the wholesale cost of power in Urkott is 15% below the national average
@@ -79,8 +83,8 @@ The useful part is the method point. An adequacy study that counts only projects
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Risk of an emergency event at [[Electric Reliability Council of Texas\|ERCOT]] peak, a year earlier and in June 2025 | over 10, then under 1 | percent | 2025-06 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000227\|Energy Capital Podcast 2:27]] |
-| Expected supply above demand at the July 2025 peak | 35 | GW | 2025-07 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000119\|Energy Capital Podcast 1:19]] |
+| Expected supply above demand at the July 2025 peak | 35 | GW | 2025-07 | [[Electric Reliability Council of Texas\|ERCOT]] | Doug Lewin | [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000119\|Energy Capital Podcast 1:19]] |
+| Risk of an emergency event at ERCOT peak, a year earlier and in June 2025 | over 10, then under 1 | percent | 2025-06 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000227\|Energy Capital Podcast 2:27]] |
 | Tier 1 generation projects in Texas | about 29 | GW | 2024-12 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000335\|Energy Capital Podcast 3:35]] |
 | Tier 2 and Tier 3 generation projects in Texas | 112 | GW | 2024-12 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000335\|Energy Capital Podcast 3:35]] |
 | Increase in forced outages at gas and coal plants over ten years | 50 | percent | 2025-06 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000555\|Energy Capital Podcast 5:55]] |
@@ -90,22 +94,22 @@ The useful part is the method point. An adequacy study that counts only projects
 
 ## Mental Models
 
-- **Check which project tiers an adequacy study counts:** Projects are sorted by certainty. A study that counts only the most certain tier will show a widening gap in every later year, because later projects have not yet matured. Compare the assumed additions with the recent pace of building before trusting the gap. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000335|Energy Capital Podcast 3:35]])
+- **Check which project tiers an adequacy study counts:** Projects are sorted by certainty, and a study that counts only the most certain tier leaves out everything still maturing. Compare the assumed additions with the recent pace of building before trusting the gap; this general rule is drawn from Lewin's single example. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000335|Energy Capital Podcast 3:35]])
 - **The self-fulfilling scarcity forecast:** A government that forecasts too little supply and also restricts the supply being built can make its own forecast true. Judge the forecast and the policy together. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000938|Energy Capital Podcast 9:38]])
 
 ## Predictions
 
-- [ ] Many Tier 2 and Tier 3 projects in Texas will not be built, because federal instructions make tax credits as hard as possible to obtain. **Deadline:** 2030-12-31. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000454|Energy Capital Podcast 4:54]])
-  > many of these projects won't get built to service rapidly rising [[Load Growth|load growth]]
-- [ ] New nuclear plants will not deliver the electricity the United States needs until well into the 2030s. **Deadline:** 2033-12-31. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000658|Energy Capital Podcast 6:58]])
-  > Nuclear power also can't deliver the amount of electricity we need, at least not until well into the 2030s
-- [ ] Solar and storage will carry Texas through summer 2025 as they did in 2024. **Deadline:** 2025-09-30. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000335|Energy Capital Podcast 3:35]])
+- [ ] Solar and storage will almost certainly prove key to getting Texas through summer 2025, as the state's utility commission chairman said they did in 2024. **Deadline:** 2025-09-30. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000335|Energy Capital Podcast 3:35]])
   > It's almost certain to be true this summer as well
+- [ ] Many Tier 2 and Tier 3 projects in Texas will not be built, because the president has told the [[US Department of the Treasury|Treasury]] to make tax credits as hard as possible to qualify for. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000454|Energy Capital Podcast 4:54]])
+  > many of these projects won't get built to service rapidly rising [[Load Growth|load growth]]
+- [ ] New nuclear plants will not deliver the electricity the United States needs until well into the 2030s. (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000658|Energy Capital Podcast 6:58]])
+  > Nuclear power also can't deliver the amount of electricity we need, at least not until well into the 2030s
 
 ## Disagreements
 
 - **Outage risk in Texas:** The [[Electric Reliability Council of Texas|ERCOT]] grid is increasingly reliable, and the federal warning rests on flawed assumptions. Against: The [[US Department of Energy]]'s July 2025 report, which sees a severe likelihood of outages every year (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000000|Energy Capital Podcast 0:00]])
-- **Keeping old coal and gas plants open:** Aging plants have rising forced outages, so holding on to them is a weak temporary fix. Against: Federal officials who use emergency orders to stop retirements (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000555|Energy Capital Podcast 5:55]])
+- **Keeping old coal and gas plants open:** Aging plants have rising forced outages, so holding on to them is a weak temporary fix. Against: Trump administration officials who, in Lewin's reading, want grounds to force old coal and gas plants to keep running (Doug Lewin, [[Energy Capital Podcast 2025-07-17 Energy Scarcity (Transcript)#^t000555|Energy Capital Podcast 5:55]])
 
 ## Concepts
 

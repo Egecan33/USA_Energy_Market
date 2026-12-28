@@ -16,7 +16,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[Permian Basin|Permian]] Express, built from reversed old pipe plus new line, is [[Energy Transfer]]'s 600 Mb/d route to Nederland; flows have slipped to about 400 Mb/d, but its value is the onward links to refineries, Houston and Louisiana.
@@ -147,7 +147,7 @@ This is a narrated [[RBN Energy|RBN]] blog in a series on crude oil pipelines le
 - Bayou Bridge Pipeline
 - Permian Express Pipeline
 - West Texas Gulf Pipeline
-- Pipeline Flow Reversal
+- [[Pipeline Flow Reversal]]
 
 ## Entities
 

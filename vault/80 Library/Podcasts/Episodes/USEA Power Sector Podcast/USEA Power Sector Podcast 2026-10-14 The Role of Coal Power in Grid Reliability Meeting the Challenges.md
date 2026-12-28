@@ -31,7 +31,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Peak-hour dispatch data, [[North American Electric Reliability Corporation|NERC]]'s risk map and a gas-constrained [[PJM Interconnection|PJM]] model all point to an aging coal fleet staying on as a winter stopgap, because gas deliverability and new build cannot yet replace it.
@@ -57,7 +57,7 @@ The webinar came a day after a [[Stay-Open Order|DOE emergency order]] touching 
 - [[USEA Power Sector Podcast 2026-10-14 The Role of Coal Power in Grid Reliability Meeting the Challenges (Transcript)#^t005258|52:58]] **Foss: global coal, materials and fair metrics:** Foss argues coal demand has moved to Asia, asks what happens if the US must produce or import coal, and calls for replacing [[Levelized Cost of Energy|LCOE]] with full system integration and materials accounting; she expects refurbishment by default.
 - [[USEA Power Sector Podcast 2026-10-14 The Role of Coal Power in Grid Reliability Meeting the Challenges (Transcript)#^t010659|1:06:59]] **[[National Energy Technology Laboratory|NETL]]: macro break, daily versus seasonal reliability, federal policy:** Balash covers the end of flat growth, the distinction between duck-curve and multi-day problems, PJM's 2018 versus 2026 fuel swap, the stabilize-optimize-grow strategy and the stopgap role of the fleet.
 - [[USEA Power Sector Podcast 2026-10-14 The Role of Coal Power in Grid Reliability Meeting the Challenges (Transcript)#^t011551|1:15:51]] **[[Carbon Capture and Storage|CCS]] debate:** Caravaggio says decarbonization requires CCS because of Asian coal, Foss and Homer challenge its cost and thermodynamics with an Alberta example, and the panel lands on no free lunch.
-- [[USEA Power Sector Podcast 2026-10-14 The Role of Coal Power in Grid Reliability Meeting the Challenges (Transcript)#^t012554|1:25:54]] **[[Data Center|Data center]] backlash and efficiency:** Balash doubts extrapolated demand lines and bring-your-own-power slogans, Caravaggio expects the AI race to keep demand coming, and Foss notes design efficiency is real but hidden by a land rush.
+- [[USEA Power Sector Podcast 2026-10-14 The Role of Coal Power in Grid Reliability Meeting the Challenges (Transcript)#^t012554|1:25:54]] **[[Data Center Community Opposition|Data center backlash]] and efficiency:** Balash doubts extrapolated demand lines and bring-your-own-power slogans, Caravaggio expects the AI race to keep demand coming, and Foss notes design efficiency is real but hidden by a land rush.
 
 ## Key Claims
 

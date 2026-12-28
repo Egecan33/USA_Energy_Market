@@ -6,64 +6,125 @@ date: '2026-08-01'
 duration_min: 18
 episode_url: https://arjunmurti.substack.com/p/soh-crisis-takeaways-sustainable
 transcript: '[[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)]]'
-status: seed
+pillars:
+- regulation-institutions
+- oil-refined-products
+- demand-load-growth
+tags:
+- pillar/regulation-institutions
+- pillar/oil-refined-products
+- pillar/demand-load-growth
+signal: 2
+sources:
+- '[[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
+
+> Arjun Murti argues the Strait of Hormuz crisis vindicates neither net zero advocates nor opponents of new technology, and that sustainability is one function of a well-run company, not a strategy.
 
 [[Super-Spiked Podcast]] · 2026-08-01 · [Listen](https://arjunmurti.substack.com/p/soh-crisis-takeaways-sustainable) · [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)|Transcript]]
 
-We are now recording an audio version of written posts that we will upload to [[Apple]], Spotify, and YouTube, which you can listen to by clicking the play button above.
+## Summary
 
-We conclude our month long series on Strait of Hormuz (SoH) Crisis takeaways with a look at what this conflict means for the related topics of sustainability, climate, and the environment.
+This is the audio version of the last of four posts by Arjun Murti on lessons from the Strait of Hormuz crisis. It takes up sustainability and climate, and most of it is opinion, set out as eight questions and answers.
 
-Three key messages this week:
+His starting point is prosperity. Countries, he says, observably want energy that is abundant and reliable, then affordable, and they care about geopolitical security because it protects both. The right mix of sources therefore differs by country. Net zero by 2050 was wrong, in his view, because it made carbon the organizing principle of economic activity, and the crisis does not change that. He also rejects the opposite claim that renewables and other new technologies are a boondoggle: the energy needs of about seven billion people outside the rich world will drive them, as he sees in China and elsewhere in Asia.
 
-* Many proponents and opponents of “Net Zero” are drawing the wrong conclusions about what this war means for different energy sources and technologies. Energy’s natural hierarchy of needs applied at the country level mean the optimal mix of various energy sources and technologies will vary for any given country—a reality the crisis reinforces.
+He praises Norway and Canada for turning back toward oil and gas, and contrasts the UK, which he says lost industry while restricting domestic supply, with China, which raised coal, renewable, nuclear, gas and oil supply and built a large oil reserve.
 
-* The topic of Sustainability needs to be right-sized and recognized for where it fits into corporate level strategies. Companies exist to generate growth and profitability for investors. Certain sustainability objectives are core to being successful over the long run. Sustainability is not a strategy in and of itself.
+For companies, safety, water, flaring and community relations matter because they protect the license to operate. He says ordinary people protest over water, noise, pollution and traffic, not a project's carbon emissions, and offers no survey evidence. He advises firms to be truthful about whether old net zero goals still make sense, and tells hyperscalers to learn from oil and gas: do not try to appease climate activists, let the chief executive speak plainly to communities, and push back on policies that weaken domestic energy. He states that his climate views are close to those of Energy Secretary [[Chris Wright]].
 
-* We shall offer free advice on what hyperscalers can learn from the oil & gas industry.
+## Why It Matters
 
-We are going to do our best to not rehash our now well-known pushbacks on the excesses of the 2020-23 “Net Zero” era. The madness of that period we don’t think ever returns, no matter who wins the US presidency in 2028. But we do get the question—and we are appreciative of those of you that ask—how does sustainability, climate, and the environment factor into our outlook for the energy sector, public policy, and corporate strategy and how does the SoH Crisis change or impact the views we have been articulating?
+It shows how a pro-industry analyst read the Hormuz crisis for policy and boardrooms: as support for more supply of every kind and not for a switch away from fossil fuels. The most practical part is for [[Data Center|data center]] developers, who face local concerns over water, noise and traffic that oil and gas firms have dealt with before.
 
-We will start with a grounding on how we think about environmental and climate considerations. Our title gives it away: increasing global prosperity is our centering point, both for countries and companies. In terms of our concern level around the need to address climate change, we would characterize our specific climate opinions as broadly consistent with US Energy Secretary [[Chris Wright]] and former University of Colorado professor and Substack author (here) Roger Pielke Jr.
+## Episode Map
 
-At the country level, energy’s natural hierarchy of needs that we frequently discuss is observably all any country cares about at all times (Exhibit 1). Abundant and reliable energy is a 24/7/365 pre-requisite. It needs to be affordable the vast bulk of the time. Country leaders care about geopolitical security in order to protect reliability and affordability. Clean air and clean water are 100% correlated with societal wealth. Addressing carbon emissions goes hand-in-hand with a maximum prosperity scenario where billion person-scale economies like China and India are highly motivated to crack the code on new energy technologies that are de facto lower in [[Carbon Intensity|carbon intensity]]. Pretending that society and companies can be forced onto prescriptive “Paris-aligned Net Zero by 2050 pathways” was the fatal flaw of the 2020-2023 era.
+- [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000008|0:08]] **Three messages:** Murti says both sides of the net zero debate misread the war and that sustainability needs to be right-sized.
+- [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000209|2:09]] **Prosperity and the hierarchy of needs:** Reliability comes first, then affordability, with geopolitical security protecting both.
+- [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000424|4:24]] **What the crisis does not prove:** Neither net zero pathways nor the dismissal of new technologies follows from the crisis.
+- [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000533|5:33]] **Norway and Canada:** Two countries that Murti says are correcting course toward more domestic oil and gas supply.
+- [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000845|8:45]] **The UK against China:** A contrast between restricting supply and expanding every source.
+- [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000954|9:54]] **Sustainability inside companies:** It supports the license to operate, like safety or legal work, and does not define the business.
+- [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t001418|14:18]] **Lessons for hyperscalers:** Five pieces of advice drawn from the oil and gas industry's experience.
 
-For companies, the only goal is to generate competitive returns and growth for shareholders. Sustainability exists at the level of community engagement, license to operate, and as a possible alternative to government [[Frequency Regulation|regulation]]. It is a component of running a company similar to many other functions; it is not a strategy in its own right (e.g., pressuring oil & gas companies to transition business models in the name of addressing climate change never made sense).
+## Key Claims
 
-With that grounding, we are going to use a Q&A styled format to address how we think the related topics of sustainability, climate, and the environment will be impacted by the Strait of Hormuz Crisis.
+- Countries put abundant and reliable energy first, then affordability, and care about geopolitical security because it protects both, so the best mix of sources differs by country, Murti argues. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000209|Super-Spiked Podcast 2:09]]; opinion, medium confidence)
+  > Country leaders care about geopolitical security in order to protect reliability and affordability
+- Murti rejects net zero by 2050 because it treats carbon emissions as the organizing principle for economic activity, and he sees nothing in the 2026 Strait of Hormuz crisis that makes such pathways more relevant. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000424|Super-Spiked Podcast 4:24]]; opinion, medium confidence)
+  > it incorrectly treats carbon emissions as the organizing principle for economic activity
+- Renewables, EVs and other new technologies are not a boondoggle in Murti's view: the unmet energy needs of about seven billion people, and concern for reliability, cost and security, will drive them whatever one thinks about climate. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000533|Super-Spiked Podcast 5:33]]; opinion, medium confidence)
+  > Reliability, affordability, and geopolitical security are the motivations to figure out new technologies
+- Norway shows a sensible path, Murti says, because it pushes EVs at home as a rich country's choice while raising oil and gas supply from the Norwegian North Sea for its own and Europe's security. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000533|Super-Spiked Podcast 5:33]]; opinion, medium confidence)
+  > increasing oil and natural gas supply from the Norwegian North Sea is critically important to geopolitical security
+- Canada's move away from net zero policies under Prime Minister Carney looks to Murti as much a reaction to [[Donald Trump|President Trump]]'s rhetoric as a change of mind about developing its [[Oil Sands|oil sands]] and gas. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000633|Super-Spiked Podcast 6:33]]; opinion, medium confidence)
+  > seems as much of a reaction to unfavorable rhetoric towards the country from President Trump
+- Close energy integration makes both the US and Canada stronger, Murti argues, and he backs an idea he credits to Deputy Commerce Secretary Paul Dabbar for an energy and technology alliance of the US, Canada and Norway. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000739|Super-Spiked Podcast 7:39]]; opinion, medium confidence)
+  > US plus Canada plus Norway would make for an outstanding transatlantic alliance of energy and technology superpowers
+- Murti's test of an energy and environmental policy is whether it comes with competitive energy prices and growth in business and manufacturing; restricting domestic supply and offshoring industry fails it and does not help the environment. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000845|Super-Spiked Podcast 8:45]]; opinion, medium confidence)
+  > energy and environmental policies come with competitive energy prices and business and manufacturing growth
+- The UK cut coal power and North Sea exploration while its refining, petrochemical and wider industry moved offshore, and Murti says energy and climate policy was almost certainly a meaningful contributor though not the only cause. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000845|Super-Spiked Podcast 8:45]]; opinion, medium confidence)
+  > those are foundational and almost certainly a meaningful contributing factor
+- UK progress toward domestic net zero is irrelevant to global emissions and may even have been negative for the climate given China's higher emissions profile, Murti asserts, implying that industry moved there; he gives no figures. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000954|Super-Spiked Podcast 9:54]]; opinion, low confidence)
+  > has been net negative for the climate given China's higher emissions profile
+- Sustainability is a component of running a company, comparable to human resources, legal or cybersecurity, and not a defining objective; worker safety and the community around an asset come first, Murti argues. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000954|Super-Spiked Podcast 9:54]]; opinion, medium confidence)
+  > sustainability is a component of running a successful company, but not a defining objective
+- Water disposal in the [[Permian Basin]] and water use by AI data centers are issues on which communities deserve answers, and Murti also supports near-zero methane flaring and venting for the oil and gas industry. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t001202|Super-Spiked Podcast 12:02]]; opinion, medium confidence)
+  > water usage by AI data centers are hot button issues that communities understandably want answers to
+- Local opposition to oil fields and data centers concerns water, noise, particulate pollution and traffic and not carbon emissions, so a carbon profile is not relevant to a company's license to operate, Murti claims without survey evidence. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t001309|Super-Spiked Podcast 13:09]]; opinion, low confidence)
+  > No regular person is protesting an oil field or a [[Data Center|data center]] due to its carbon emissions intensity
+- Few if any companies could have met the net zero goals they set in 2020 to 2023, so they should say truthfully whether keeping them serves the company and is possible on any horizon that can be modeled, Murti advises. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t001418|Super-Spiked Podcast 14:18]]; opinion, medium confidence)
+  > companies should be truthful about whether sticking with prior net zero aspirations is something they think is one in the best interest of their companies
+- Murti tells hyperscalers to have the chief executive speak plainly to host communities about real project impacts, to stop trying to appease climate activists and to oppose policies that weaken domestic energy development where they invest. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t001524|Super-Spiked Podcast 15:24]]; opinion, medium confidence)
+  > speak sincerely and directly to the general public and the communities where you are investing about the actual impacts of your projects
 
-Exhibit 1: Energy’s natural hierarch of needs
+## Mental Models
 
-Source: Veriten.
+- **Hierarchy of energy needs:** Rank a country's energy goals in order: abundant and reliable supply at all times, affordability most of the time, and geopolitical security to protect both. Murti ties clean air, clean water and lower carbon to rising wealth, and calls forcing net zero pathways on society the fatal flaw of 2020 to 2023. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000209|Super-Spiked Podcast 2:09]])
+- **The opposite test for energy policy:** Look at which countries combine competitive energy prices with growth in business and manufacturing, and be wary of policies that restrict supply, raise prices and push industry abroad. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000845|Super-Spiked Podcast 8:45]])
 
-Subscribe to Super-Spiked to receive all content via email. Also available on https://veriten.com.
+## Predictions
 
-Q1: Does the SoH Crisis mean that the core tenet of Net Zero by 2050—which was to switch out of crude oil, natural gas, and coal into renewables, EVs, and other new tech—was correct after all?
+- [ ] The net zero policy environment of 2020 to 2023 will not return, whoever wins the 2028 US presidential election. (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000109|Super-Spiked Podcast 1:09]])
+  > we don't think ever returns, no matter who wins the US presidency in 2028
 
-No. It does not. Our issue with Net Zero by 2050, or any other year for that matter, is that it incorrectly treats carbon emissions as the organizing principle for economic activity. It is not nor will it ever be, irrespective of how much (or little) concern any specific leader or group of citizens has about climate. There is nothing about the Strait of Hormuz Crisis that suddenly makes Net Zero pathways more relevant.
+## Disagreements
 
-Q2: So the opponents to Net Zero are correct that renewables and other new technologies are a boondoggle that plays on climate alarmism?
+- **What the Hormuz crisis says about net zero:** It does not make net zero pathways more relevant, since carbon is not what organizes economic activity. Against: Net zero proponents who say the crisis proves the case for switching out of oil, gas and coal (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000424|Super-Spiked Podcast 4:24]])
+- **Whether renewables and new technologies are a boondoggle:** They will grow because billions of people need more energy and countries want reliability, low cost and security. Against: Net zero opponents who call them a product of climate alarmism (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000424|Super-Spiked Podcast 4:24]])
+- **Pressing oil and gas companies to change their business:** Companies exist to earn competitive returns and growth, and forcing a move into low-carbon technology never made sense. Against: A segment of the finance world in Europe and the United States that pushed sustainability goals (Arjun Murti, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t000954|Super-Spiked Podcast 9:54]])
 
-No. It does not mean that either. The focus on non-oil, natural gas, and coal technologies will be driven by the massive unmet energy needs of the other 7 billion people on Earth that seek their own version of the prosperous lifestyles The Lucky 1 Billion of us take for granted. A specific view on climate is largely irrelevant to technology development. Reliability, affordability, and geopolitical security are the motivations to figure out new technologies. We are seeing this in real time in places like China and other Asian countries.
+## Concepts
 
-Q3: Are there examples of countries that are adjusting away from a prior emphasis on Net Zero pathways as a result of geopolitical turmoil?
+- Energy Hierarchy of Needs
+- [[Energy Security]]
+- [[Energy Affordability]]
+- [[Carbon Leakage]]
+- [[Data Center]]
+- [[Hyperscale Data Center]]
 
-We are optimistic about Norway and Canada, as two countries that are showing signs of appropriate course corrections. In the case of Norway, as a small, wealthy country, de facto mandating 100% EVs in order to not burn gasoline for consumer transportation is a choice they are free to make. More importantly, Norway is remembering that increasing oil and natural gas supply from the Norwegian North Sea is critically important to the geopolitical security and economic health of Norway, Europe, and its allies. Norway is also the home to a vibrant community of new technology companies. More oil, more natural gas, and investing in new technologies—yes!
+## Entities
 
-Canada’s post Trudeau pivot away from Net Zero zealotry seems as much of a reaction to unfavorable rhetoric toward the country from [[Donald Trump|President Trump]] than necessarily a recognition of how little sense it made for Canada to pursue energy policies that sought to limit the development of its massive oil sands and natural gas resources. Still, we will accept the directional improvement under PM Carney, irrespective of the apparent motivations.
+- Arjun Murti (person)
+- Veriten (company)
+- [[Strait of Hormuz Closure]] (event)
+- [[Chris Wright]] (person)
+- Roger Pielke Jr. (person)
+- Paul Dabbar (person)
+- Mark Carney (person)
+- [[Donald Trump]] (person)
 
-Long-time Super-Spiked subscribers know how critically important we believe energy and power integration between the United States and Canada is, making the recent political schism deeply unfortunate, even as it has seemingly improved energy policy decision making in Canada. The United States is economically and geopolitically stronger thanks to our close energy integration with Canada. The same is true for Canada. We credit our friend, former colleague, and current Deputy Secretary of Commerce Paul Dabbar for the idea that US + Canada + Norway would make for an outstanding trans-Atlantic alliance of energy and technology super powers (here).
+## Referenced Sources
 
-Q4: What else does geopolitical turmoil reveal about where the Net Zero mindset went wrong?
+- World Bank report on gas flaring, World Bank (report, [[Super-Spiked Podcast 2026-08-01 SoH Crisis Takeaways Sustainable Prosperity (EP223) (Transcript)#^t001202|Super-Spiked Podcast 12:02]])
 
-The practical application of Net Zero by 2050 policies in many rich-world countries, states, and provinces has been to restrict domestic oil, natural gas, and coal production, mandate the use of new technologies, all while losing competitiveness in manufacturing and business more broadly. Restricting domestic energy supply, making energy prices uncompetitive, and offshoring industrial manufacturing should not be the objective of any country, state, or province. It is without question bad for geopolitical security, bad for domestic economic growth, and bad for the environment.
+## Open Questions
 
-Rather, we recommend a play on the George Castanza (Seinfeld) line (here): Show me an energy policy strategy that does the opposite. The litmus test is which country’s energy and environmental policies come with competitive energy prices and business and manufacturing growth?
-
-The United Kingdom versus China is case in point. U.K. leaders have spoken glowingly about e…
-
-This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit arjunmurti.substack.com
+- How much of the UK's industrial decline came from energy and climate policy, and how much from other causes that Murti mentions but does not name?
+- Do surveys of communities near data centers and oil fields support the claim that carbon emissions play no part in local opposition?
+- How would the hierarchy of needs treat a country whose lowest-cost secure supply is also its lowest-carbon one?
+- Which hyperscalers have changed or dropped net zero goals since 2023, and what did they say about it?

@@ -22,7 +22,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Venezuela's oil law reform makes it more investable, but real capital hinges on sanctions durability, legitimate politics, unpaid debts and state capacity the June earthquakes exposed as hollowed out.
@@ -56,11 +56,11 @@ Venezuelan [[Heavy Crude Oil|heavy crude]] is back in the [[US Gulf Coast]] slat
   > recovery of oil production to 1.2 million barrels per day in June, according to OPEC numbers
 - The most consequential effect of the 2026 US action on Venezuela was not extra output but the redirection of exports from illegal channels to the [[US Gulf Coast]], Palacios argues. (Luisa Palacios, [[Columbia Energy Exchange 2026-08-11 Luisa Palacios on Rebuilding Venezuela's Oil Industry After the (Transcript)#^t000047|Columbia Energy Exchange untimed]]; opinion, medium confidence)
   > the most dramatic change of what we saw in terms of US policy, that redirection of oil exports
-- Venezuelan crude exports to the US Gulf Coast run at about 600,000 barrels per day on a recent four-week average, above the level before the 2019 oil sanctions. (Luisa Palacios, [[Columbia Energy Exchange 2026-08-11 Luisa Palacios on Rebuilding Venezuela's Oil Industry After the (Transcript)#^t000047|Columbia Energy Exchange untimed]]; number, high confidence)
+- Venezuelan crude exports to the US Gulf Coast run at about 600,000 barrels per day on a recent four-week average, above the level before the 2019 [[Oil Sanctions|oil sanctions]]. (Luisa Palacios, [[Columbia Energy Exchange 2026-08-11 Luisa Palacios on Rebuilding Venezuela's Oil Industry After the (Transcript)#^t000047|Columbia Energy Exchange untimed]]; number, high confidence)
   > 600,000 barrels per day of oil exports, Venezuelan oil exports flowing to the Gulf Coast are higher even than the pre-oil sanctions
 - Under US policy, all Venezuelan oil exports must go to the US or to other US-approved markets, which has made Venezuela the second largest supplier of crude exports to the US after Canada and a top-five supplier to India. (Luisa Palacios, [[Columbia Energy Exchange 2026-08-11 Luisa Palacios on Rebuilding Venezuela's Oil Industry After the (Transcript)#^t000057|Columbia Energy Exchange untimed]]; fact, high confidence)
   > Venezuela is now the second most important supplier of all exports to the US after Canada
-- Redirection brought about 1 million barrels per day of Venezuelan oil into free-flowing markets; before, it went to Chinese teapot refineries or possibly into Chinese storage, outside the globally traded system. (Luisa Palacios, [[Columbia Energy Exchange 2026-08-11 Luisa Palacios on Rebuilding Venezuela's Oil Industry After the (Transcript)#^t000057|Columbia Energy Exchange untimed]]; mechanism, medium confidence)
+- Redirection brought about 1 million barrels per day of Venezuelan oil into free-flowing markets; before, it went to Chinese [[Teapot Refinery|teapot refineries]] or possibly into Chinese storage, outside the globally traded system. (Luisa Palacios, [[Columbia Energy Exchange 2026-08-11 Luisa Palacios on Rebuilding Venezuela's Oil Industry After the (Transcript)#^t000057|Columbia Energy Exchange untimed]]; mechanism, medium confidence)
   > That is one million barrels per day that were not in the market
 - Barrels going into storage serve future rather than current demand, so moving them into compliant markets adds to the supply that can be counted against about 100 million barrels per day of demand and about 1 million barrels per day of annual [[Load Growth|demand growth]]. (Luisa Palacios, [[Columbia Energy Exchange 2026-08-11 Luisa Palacios on Rebuilding Venezuela's Oil Industry After the (Transcript)#^t000101|Columbia Energy Exchange untimed]]; mechanism, medium confidence)
   > it's for future demand, not for current demand

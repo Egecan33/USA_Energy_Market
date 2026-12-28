@@ -146,13 +146,13 @@ It lays out a specific business model for new nuclear, with who pays for which r
 - Non-Light-Water Reactor
 - [[Learning Rate]]
 - [[Final Investment Decision]]
-- Nuclear Licensing Reform
+- [[Nuclear Licensing Reform]]
 - [[Speed to Power]]
 - [[Combined-Cycle Gas Turbine]]
 - [[Authorized Return on Equity]]
 - [[Commercial Operation Date]]
 - Early Site Permit
-- Nuclear Construction Permit
+- [[Nuclear Construction Permit]]
 - Coal-to-Nuclear Site Reuse
 - [[Interconnection]]
 - [[Overnight Capital Cost]]

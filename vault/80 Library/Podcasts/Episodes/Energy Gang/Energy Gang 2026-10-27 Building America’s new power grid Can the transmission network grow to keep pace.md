@@ -29,10 +29,10 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-> Agreement that the US needs more transmission will not build it; lines need paid-for capacity value, cap-and-floor style de-risking, cost certainty before the queue, and probably federal permitting reform.
+> Agreement that the US needs more transmission will not build it; lines need paid-for capacity value, cap-and-floor style de-risking, cost certainty before the queue, and probably [[Permitting Reform|federal permitting reform]].
 
 [[Energy Gang]] · 2026-10-27 · Guests: [[Madeline Gould Laughlin]] (Director of regulatory affairs, [[Grid United]]), [[Jenny Chen]] (Principal, [[Regulatory Assistance Project]]), [[Adam Stern]] (Director of market policy, Clearway Energy), [[Colin Meehan]] (Vice president for grid campaigns, [[American Council on Renewable Energy]]) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/148fb2c2-2c2c-4be0-8cae-8ed5468703f0.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)|Transcript]]
 
@@ -48,7 +48,7 @@ It shows where the transmission debate has moved: from whether lines are needed 
 
 - [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t000203|2:03]] **Landowner-first development at [[Grid United]]:** Gould Laughlin explains the [[North Plains Connector]] and how starting with landowners and local grants, not commissions, built support and avoided eminent domain.
 - [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t000747|7:47]] **Capacity value of interregional transmission:** Utilities cannot count [[High-Voltage Direct Current Transmission|HVDC]] lines toward [[Resource Adequacy|resource adequacy]]. Accreditation rules credit resources, not lines, and capturing the value needs multi-system [[Loss of Load Expectation|LOLE]] modelling and new tariff rules in [[Midcontinent Independent System Operator|MISO]] and [[Southwest Power Pool|SPP]].
-- [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t001749|17:49]] **Development timelines and permitting reform:** Lines take 16 to 20 years; a 21-month [[Environmental Impact Statement|EIS]] suggests the timeline can shrink. Grid United plans on the status quo and treats permitting reform as upside.
+- [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t001749|17:49]] **Development timelines and [[Permitting Reform|permitting reform]]:** Lines take 16 to 20 years; a 21-month [[Environmental Impact Statement|EIS]] suggests the timeline can shrink. Grid United plans on the status quo and treats permitting reform as upside.
 - [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t002203|22:03]] **Two US transmission models and the British hybrid:** Chen contrasts cost-allocated planning with merchant lines and explains Great Britain's cap and floor: who backs the floor, who takes above-cap revenue, and why the developer is pushed toward high-value projects.
 - [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t002817|28:17]] **Can cap and floor work across US jurisdictions:** Crooks challenges the analogy. Chen answers that Ofgem also negotiates with neighbours, that any creditworthy entity can back the floor, and that state authorities or data centers could use variants.
 - [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t003615|36:15]] **De-risking does not create revenue:** Chen says any financing mechanism still needs market rules that pay transmission for services, citing British revenue streams beyond [[Congestion Revenue|congestion rent]].
@@ -165,7 +165,7 @@ It shows where the transmission debate has moved: from whether lines are needed 
   > the Senate is going to take up the Baja bill
 - [ ] If BAAJA passes, within five years all states and [[Regional Transmission Organization|RTOs]] will be committed to [[Interregional Transmission Planning|interregional transmission planning]] because they will be required to. **Deadline:** 2031. (Colin Meehan, [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t010907|Energy Gang 1:09:07]])
   > you have all states and regional transmission organizations committed to and invested in interregional transmission planning
-- [ ] Without federal permitting reform in the next five years, the US risks failing to meet [[Load Growth|demand growth]], leading to higher prices and lower reliability. **Deadline:** 2031. (Colin Meehan, [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t011114|Energy Gang 1:11:14]])
+- [ ] Without [[Permitting Reform|federal permitting reform]] in the next five years, the US risks failing to meet [[Load Growth|demand growth]], leading to higher prices and lower reliability. **Deadline:** 2031. (Colin Meehan, [[Energy Gang 2026-10-27 Building America’s new power grid Can the transmission network grow to keep pace (Transcript)#^t011114|Energy Gang 1:11:14]])
   > we really risk not being able to meet the demand growth
 
 ## Disagreements

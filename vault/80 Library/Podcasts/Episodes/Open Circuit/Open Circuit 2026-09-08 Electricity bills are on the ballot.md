@@ -27,7 +27,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[PowerLines]]' Charles Hua argues that bills rose mostly from aging grids, storms and fuel prices, and that $1.4 trillion of planned utility capex is the real affordability risk for regulators.
@@ -49,7 +49,7 @@ The episode gives a usable decomposition for rate debates: past bill increases f
 - [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t000418|4:18]] **What has driven bills so far:** Hua separates past from future drivers and names an aging grid, extreme weather and volatile fuel costs as the last five years' causes, predating data centers.
 - [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t000619|6:19]] **[[PowerLines]]' $1.4 trillion capex finding:** Hua debuts research that utilities plan $1.4 trillion of capex by 2030, questions how much is necessary, and blames [[Frequency Regulation|regulation]] that rewards capex over opex.
 - [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t000836|8:36]] **Who the regulators are:** About 200 commissioners oversee about $200 billion a year, are mostly governor-appointed, and work long hours with small staffs across many regulated industries.
-- [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t001157|11:57]] **[[Computational Load|Data center load]] as opportunity and tariff experiments:** Hua argues a grid needing investment and a customer wanting to fund it should be matched, citing [[Large Load|large load]] tariffs in the upper Midwest and clean transition tariffs in Utah and Nevada.
+- [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t001157|11:57]] **[[Computational Load|Data center load]] as opportunity and tariff experiments:** Hua argues a grid needing investment and a customer wanting to fund it should be matched, citing [[Large Load|large load]] tariffs in the upper Midwest and [[Clean Transition Tariff|clean transition tariffs]] in Utah and Nevada.
 - [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t001401|14:01]] **Nobody is doing it well; the election stakes:** Hua says no state handles this well, cites 40% price growth over five years and Sherrill's executive order, and expects bills to feature in 36 governor races and key Senate races.
 - [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t001721|17:21]] **What data centers actually do to rates:** Hua says monopoly cost is driven by supply-side capex, demand raised [[PJM Interconnection|PJM]] capacity prices, and elsewhere load growth has correlated with lower rates through fixed-cost spreading.
 - [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t002047|20:47]] **Correcting the narrative and practical advice:** Voters blame data centers for bills that rose earlier; Hua calls for consumer education, regulator engagement in [[Integrated Resource Plan|IRP]] proceedings, and rethinking regulatory as well as physical infrastructure.
@@ -76,7 +76,7 @@ The episode gives a usable decomposition for rate debates: past bill increases f
   > most of these commissioners are appointed by the governors
 - Hua says many commissions operate with staffs of roughly 30 to 50 people while regulating electricity, gas, water, telecommunications and safety, and are under-resourced for current [[Load Growth|load growth]]. (Charles Hua, [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t001047|Open Circuit 10:47]]; opinion, medium confidence)
   > teams of staff of double digits, you know, 30, 40, 50 folks
-- Hua frames [[Computational Load|data center load]] as an opportunity: a grid that needs large investment meets a customer that wants to pay for grid investment, with [[Large Load|large load]] tariffs in the upper Midwest and clean transition tariffs in Utah and Nevada as early attempts. (Charles Hua, [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t001259|Open Circuit 12:59]]; opinion, medium confidence)
+- Hua frames [[Computational Load|data center load]] as an opportunity: a grid that needs large investment meets a customer that wants to pay for grid investment, with [[Large Load|large load]] tariffs in the upper Midwest and [[Clean Transition Tariff|clean transition tariffs]] in Utah and Nevada as early attempts. (Charles Hua, [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t001259|Open Circuit 12:59]]; opinion, medium confidence)
   > clean transition tariffs in Utah and Nevada
 - Hua says US electricity prices have risen 40% over the last five years and that no state is handling the affordability and load-growth problem well. (Charles Hua, [[Open Circuit 2026-09-08 Electricity bills are on the ballot (Transcript)#^t001401|Open Circuit 14:01]]; opinion, low confidence)
   > electric prices have increased 40% of the last five years
@@ -177,4 +177,4 @@ The episode gives a usable decomposition for rate debates: past bill increases f
 - What share of the $1.4 trillion of planned utility capex is replacement needed to keep the system working, and what share is discretionary?
 - Does the [[PowerLines]] 21% growth figure refer to the $1.1 trillion and $1.4 trillion totals Hua quoted, given that 1.1 times 1.21 is about 1.33?
 - Under what conditions does large-[[Load Growth|load growth]] outside [[PJM Interconnection|PJM]] raise rather than lower average rates, once its specific capex is included?
-- Do [[Large Load|large load]] and clean transition tariffs actually keep [[Data Center|data center]] costs off other customers' bills?
+- Do [[Large Load|large load]] and [[Clean Transition Tariff|clean transition tariffs]] actually keep [[Data Center|data center]] costs off other customers' bills?

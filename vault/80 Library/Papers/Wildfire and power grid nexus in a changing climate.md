@@ -32,4 +32,4 @@ Soroush Vahedi, Junbo Zhao, Brian Pierre, Fangni Lei, Emmanouil N. Anagnostou, K
 
 ## Why It Matters
 
-Review of the two-way link between wildfire and the grid, from power line ignition and infrastructure damage to operational and vegetation management risks.
+Review of the two-way link between wildfire and the grid, from power line ignition and infrastructure damage to operational and [[Vegetation Management|vegetation management]] risks.

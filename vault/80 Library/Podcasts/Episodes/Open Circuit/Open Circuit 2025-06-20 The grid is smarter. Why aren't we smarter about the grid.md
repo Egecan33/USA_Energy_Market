@@ -47,7 +47,7 @@ It moves the question from whether flexible resources work to whether planning m
 - [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t000515|5:15]] **Why flexibility is worth having:** Hamilton compares the grid to an orchestra; Shah explains how peaks leave costly equipment idle and which loads can move.
 - [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t001221|12:21]] **Planners do not trust distributed resources:** Worst-case planning leaves out resources that operations teams already rely on.
 - [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t001838|18:38]] **Three reasons the market is stuck:** Utility returns on capital, weak recovery of software costs and no settled way to mix private and utility finance.
-- [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t002225|22:25]] **Utilities as buyers, regulators as brake:** Shah says utilities now want the service while regulators resist putting it in rates; advocates confuse it with energy efficiency.
+- [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t002225|22:25]] **Utilities as buyers, regulators as brake:** Shah says utilities now want the service while regulators resist putting it in rates; advocates confuse it with [[Energy Efficiency|energy efficiency]].
 - [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t002957|29:57]] **State action and the customer damage function:** Legislatures are forcing the issue, and households buy backup power because outages now cost them more.
 - [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t004037|40:37]] **California versus Texas:** California adds programs on top of customer purchases; Texas lets retailers bid aggregated batteries into the market.
 - [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t004650|46:50]] **Value pricing and a serious industry:** Cost-plus programs hold back investment, and providers must be able to solve a whole circuit's problem.
@@ -73,7 +73,7 @@ It moves the question from whether flexible resources work to whether planning m
   > they refuse to raise that cap to 700,000 EVs
 - Even a tiny rate increase can sink a battery program politically: in Puerto Rico, Sharma Frank says a mayor's call to the governor's office about a fraction-of-a-cent increase lay behind the regulator not approving the program. (Arushi Sharma Frank, [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t002537|Open Circuit 25:37]]; fact, medium confidence)
   > Even a fraction of a cent increase in rates that doesn't actually look like anything real on paper can be a political reason
-- Treating distributed resources as a form of energy efficiency misleads regulators and advocates, because efficiency saves kilowatt-hours while distributed resources earn their value by moving use in time. (Jigar Shah, [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t002645|Open Circuit 26:45]]; mechanism, medium confidence)
+- Treating distributed resources as a form of [[Energy Efficiency|energy efficiency]] misleads regulators and advocates, because efficiency saves kilowatt-hours while distributed resources earn their value by moving use in time. (Jigar Shah, [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t002645|Open Circuit 26:45]]; mechanism, medium confidence)
   > Deers only care about time shifting
 - Shah says Texas and Florida are building virtual power plants at scale ahead of California and Massachusetts, where he blames a belief in price signals alone and a state utility department directed by the governor. (Jigar Shah, [[Open Circuit 2025-06-20 The grid is smarter. Why aren't we smarter about the grid (Transcript)#^t002838|Open Circuit 28:38]]; opinion, medium confidence)
   > How is it Texas and Florida that's doing it first
@@ -150,7 +150,7 @@ It moves the question from whether flexible resources work to whether planning m
 - [[DER Aggregation]]
 - [[Aggregate Distributed Energy Resource]]
 - [[Advanced Metering Infrastructure]]
-- Distributed Energy Resource Management System
+- [[Distributed Energy Resource Management System]]
 - [[N-1 Criterion]]
 - [[Integrated Resource Plan]]
 - [[Cost-of-Service Regulation]]
@@ -158,7 +158,7 @@ It moves the question from whether flexible resources work to whether planning m
 - [[Load Flexibility]]
 - [[Temporal Flexibility]]
 - [[Electric Vehicle Charging Load]]
-- Managed Charging
+- [[Managed Charging]]
 - [[Value of Lost Load]]
 - Customer Damage Function
 - [[Behind-the-Meter Storage]]

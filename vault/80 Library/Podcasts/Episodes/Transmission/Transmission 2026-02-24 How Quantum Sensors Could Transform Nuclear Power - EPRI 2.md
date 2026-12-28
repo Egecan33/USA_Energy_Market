@@ -9,14 +9,14 @@ transcript: '[[Transmission 2026-02-24 How Quantum Sensors Could Transform Nucle
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 [[Transmission]] · 2026-02-24 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=24lru2easp) · [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI 2 (Transcript)|Transcript]]
 
 The energy grid fails in silence, long before the lights go out. The real problem is that most of the infrastructure keeping the grid alive is inspected too slowly, too infrequently, and with sensors that drift. We pour billions into building new power infrastructure, yet some of our biggest reliability gains might come from simply seeing existing assets more clearly. [[Quantum Commodity Intelligence|Quantum]] sensing promises exactly that, and it is closer to deployment than most people realise.
 
-In this conversation, Alex sits down with Emma Wong, Nuclear Principal Lead for Innovation, Quantum Technologies, and International Engagement at the [[Electric Power Research Institute]] (EPRI), to explore how quantum sensing technology could transform grid reliability, reduce costly downtime at nuclear plants, and reshape how we think about energy security, from US utilities to communities in sub-Saharan Africa.
+In this conversation, Alex sits down with Emma Wong, Nuclear Principal Lead for Innovation, Quantum Technologies, and International Engagement at the [[Electric Power Research Institute]] (EPRI), to explore how quantum sensing technology could transform grid reliability, reduce costly downtime at nuclear plants, and reshape how we think about [[Energy Security|energy security]], from US utilities to communities in sub-Saharan Africa.
 
 Chapters
 

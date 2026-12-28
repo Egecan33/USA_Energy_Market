@@ -37,13 +37,13 @@ Andy Stone interviews Scott Moore, who directs China programs at the University 
 
 ## Why It Matters
 
-The episode separates what protected China in the crisis (barrels in storage and pipelines) from what may pay off later (clean-tech manufacturing), two things often merged under the electrostate label. For the US it frames tariffs on Chinese clean tech as an affordability question, and it offers a specific bargain, market access for technology transfer. The evidence on demand spikes is, in Moore's words, preliminary, and he argues for a policy position he has published.
+The episode separates what protected China in the crisis (barrels in storage and pipelines) from what may pay off later (clean-tech manufacturing), two things often merged under the [[Electrostate|electrostate]] label. For the US it frames tariffs on Chinese clean tech as an affordability question, and it offers a specific bargain, market access for technology transfer. The evidence on demand spikes is, in Moore's words, preliminary, and he argues for a policy position he has published.
 
 ## Episode Map
 
 - [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t000156|1:56]] **Hormuz as a natural experiment:** Moore frames the closure as a test of US and Chinese energy policies that had been diverging for a year.
 - [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t000430|4:30]] **Why the impact on China was muted:** Two decades of deliberate preparation: stockpiling, overland supply from Russia and an all-of-the-above strategy.
-- [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t000745|7:45]] **Oil, coal and the electrostate label:** Oil matters in transport, coal still anchors Chinese power, and [[Electrification|electrification]] played little part in limiting exposure.
+- [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t000745|7:45]] **Oil, coal and the [[Electrostate|electrostate]] label:** Oil matters in transport, coal still anchors Chinese power, and [[Electrification|electrification]] played little part in limiting exposure.
 - [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t001203|12:03]] **China's opaque oil reserves:** State-owned companies hold most of the reserve, so its size is unclear, and it was expanded before the crisis.
 - [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t001425|14:25]] **Short run versus long run:** Both models coped in the short run, but Moore expects lasting [[Load Growth|demand growth]] for clean technology that the US cannot capture.
 - [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t001856|18:56]] **Clean-tech export spikes:** Chinese EV exports to Thailand and the Philippines jumped; Moore credits Hormuz for a big part, not all.
@@ -124,13 +124,13 @@ The episode separates what protected China in the crisis (barrels in storage and
 
 ## Disagreements
 
-- **Whether [[Electrification|electrification]] protected China:** Stockpiles and overland Russian supply did most of the work; electrification played little part in limiting the exposure. Against: The view, held in some quarters, that China is an electrostate whose electrified economy let it weather the crisis (Scott Moore, [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t000954|Energy Policy Now 9:54]])
+- **Whether [[Electrification|electrification]] protected China:** Stockpiles and overland Russian supply did most of the work; electrification played little part in limiting the exposure. Against: The view, held in some quarters, that China is an [[Electrostate|electrostate]] whose electrified economy let it weather the crisis (Scott Moore, [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t000954|Energy Policy Now 9:54]])
 - **Fossil fuels as the US strategic advantage:** The argument has some truth in the short run, but it means taking a larger share of a contracting market. Against: The Trump administration's case for expanding domestic fossil fuel production, as described by Stone (Scott Moore, [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t001748|Energy Policy Now 17:48]])
 - **Tariffs on Chinese clean technology:** Lift or lower them in exchange for investment and technology transfer, because Chinese products are the cheapest way to cut energy costs. Against: The bipartisan tariff wall built by the first Trump and Biden administrations (Scott Moore, [[Energy Policy Now 2026-09-08 Hormuz and China’s Energy Advantage (Transcript)#^t002752|Energy Policy Now 27:52]])
 
 ## Concepts
 
-- Electrostate
+- [[Electrostate]]
 - [[Energy Affordability]]
 - Precautionary Oil Stockpiling
 - [[Electrification]]

@@ -108,7 +108,7 @@ It sets one supplier's position beside an independent check on the [[Long-Term L
 | ERCOT [[Adjusted Load Forecast\|adjusted load forecast]] around 2030, as recalled by Rhodes | about 140 | GW | 2030 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-04-29 Texas Bets on Speed, with Gin Kinney (Transcript)#^p0075\|Energy Capital Podcast ¶75]] |
 | ERCOT [[Long-Term Load Forecast\|load forecast]] around 2030 with all unsigned load, as recalled by Rhodes | about 210 | GW | 2030 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-04-29 Texas Bets on Speed, with Gin Kinney (Transcript)#^p0075\|Energy Capital Podcast ¶75]] |
 | Size of a [[Data Center\|data center]] near El Paso to be run on about 800 small generators | roughly 350 | MW | 2026 | El Paso, Texas (outside ERCOT) | Josh Rhodes | [[Energy Capital Podcast 2026-04-29 Texas Bets on Speed, with Gin Kinney (Transcript)#^p0079\|Energy Capital Podcast ¶79]] |
-| [[Google]] and [[DTE Energy\|DTE]] special contract under negotiation in Michigan | 2.7 | GW | 2026-04 | Michigan | Matt Boms | [[Energy Capital Podcast 2026-04-29 Texas Bets on Speed, with Gin Kinney (Transcript)#^p0072\|Energy Capital Podcast ¶72]] |
+| [[Google]] and [[DTE Energy\|DTE]] [[Special Contract\|special contract]] under negotiation in Michigan | 2.7 | GW | 2026-04 | Michigan | Matt Boms | [[Energy Capital Podcast 2026-04-29 Texas Bets on Speed, with Gin Kinney (Transcript)#^p0072\|Energy Capital Podcast ¶72]] |
 
 ## Mental Models
 

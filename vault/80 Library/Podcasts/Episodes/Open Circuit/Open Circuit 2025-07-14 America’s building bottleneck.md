@@ -33,11 +33,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-Brian Deese, who ran the National Economic Council from 2021 to 2023, joins Stephen Lacey, [[Jigar Shah]] and Katherine Hamilton a week after Congress passed the July 2025 tax and spending law. His premise is that, for the first time in generations, US growth is limited by the ability to build physical things, because electricity demand is rising again, AI needs scale, and world trade is fragmenting. He says the obstacles are stacked, and both parties added to them. His method is zero-based budgeting for process: assume no step is needed and make each one defend itself, without cutting the staff who run the steps that remain. Shah adds that fast lanes for favored projects miss the cost that review imposes on ordinary ones. Deese expects AI to take much of the cost out of site studies and environmental documents. The talk then turns to politics. Hamilton explains that the new law gives wind and solar projects a year to start construction or a 2027 deadline to be in service, and that pending [[US Department of the Treasury|Treasury]] rules on construction starts and foreign entities could do further damage. Shah is blunt that wind and solar lost because they had little political power: they invest more than oil and gas, spend far less on influence, and ignored counties that banned them. He also notes that storage and most other credits survived. Deese draws the lesson that batteries were sold as security, and that clean energy must win on strength and reliability as well as cost. He closes by placing 80% of project obstacles at state, municipal and local level, where reform can be copied from place to place.
+Brian Deese, who ran the National Economic Council from 2021 to 2023, joins Stephen Lacey, [[Jigar Shah]] and Katherine Hamilton a week after Congress passed the July 2025 tax and spending law. His premise is that, for the first time in decades, US growth is limited by the ability to build physical things, because electricity demand is rising again, AI needs scale, and world trade is fragmenting. He says the obstacles are stacked, and both parties added to them. His method is zero-based budgeting for process: assume no step is needed and make each one defend itself, without cutting the staff who run the steps that remain. Shah adds that fast lanes for favored projects miss the cost that review imposes on ordinary ones. Deese expects AI to take much of the cost out of site studies and environmental documents. The talk then turns to politics. Hamilton explains that the new law gives wind and solar projects a year to start construction or a 2027 deadline to be in service, and that pending [[US Department of the Treasury|Treasury]] rules on construction starts and foreign entities could do further damage. Shah is blunt that wind and solar lost because they had little political power: they invest more than oil and gas, spend far less on influence, and ignored counties that banned them. He also notes that storage and most other credits survived. Deese draws the lesson that batteries were sold as security, and that clean energy must win on strength and reliability as well as cost. He closes by placing 80% of project obstacles at state, municipal and local level, where reform can be copied from place to place, and by pointing to the chance to get more out of the existing energy system.
 
 ## Why It Matters
 
-It is a clear statement of the view that permitting reform is mainly a state and local job, from someone who designed federal industrial policy. For project risk, the useful signals are the count of counties with bans and the reading of which credits survived the 2025 law. The speakers share a political side and several figures are round numbers without a source.
+It is a clear statement of the view that [[Permitting Reform|permitting reform]] is mainly a state and local job, from a former White House economic policy chief who helped make the policies he defends. It also records which credits the speakers think survived the 2025 law and which rules were still open. Deese served Presidents Obama and Biden, Hamilton speaks for clients in the industry, and several figures are round numbers without a source.
 
 ## Episode Map
 
@@ -55,25 +55,29 @@ It is a clear statement of the view that permitting reform is mainly a state and
 
 - Deese argues that for the first time in decades US [[Coal Productive Capacity|productive capacity]] is limited by the ability to build, because [[Load Growth|load growth]], AI and a shift from global integration to resilience all need more physical capacity at once. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t000542|Open Circuit 5:42]]; opinion, medium confidence)
   > is rate limited today by our capacity to build
-- Electricity transmission shows how building fights are lost: the public debate is full of acronyms, so voters never hear that blocking a line means higher electricity prices for them. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t001136|Open Circuit 11:36]]; opinion, medium confidence)
+- Deese says transmission fights are hard to win because most of the debate is full of acronyms and not about what matters to people: whether they pay higher electricity prices and have less money for groceries. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t001136|Open Circuit 11:36]]; opinion, medium confidence)
   > you're going to either have to pay more higher electricity prices and you're going to have less money for groceries or not
 - Deese proposes zero-based budgeting for permitting: assume that no process is needed, require each step to be justified, and keep the staff and skills that the remaining steps depend on. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t001405|Open Circuit 14:05]]; opinion, medium confidence)
   > why is there any process at all and let's justify any process
 - Cutting agency staff while claiming to streamline permitting makes projects stall, because the steps that remain have nobody to carry them out. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t001405|Open Circuit 14:05]]; mechanism, medium confidence)
   > we've also gotten rid of all of the humans or we've gotten rid of all of the capability in the system and so nothing is getting done
+- Deese thinks it is possible that the ten years from 2025 bring more progress on building than the 50 years before, because thinking in a number of blue states is changing quickly and demand growth and rising prices add pressure. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t001809|Open Circuit 18:09]]; opinion, low confidence)
+  > in that 10-year period, we made more progress than we had in the prior 50 years
 - Fast-tracking favored projects misses the wider cost of [[Frequency Regulation|regulation]], because even exempt projects pay consultants, about $85,000 in Shah's example, to prove that they qualify for the exemption. ([[Jigar Shah]], [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t001405|Open Circuit 14:05]]; mechanism, medium confidence)
   > they have to hire some consultant for $85,000 to give them the
-- Deese says a site study that costs about $250,000 and takes three months is the kind of work that AI tools can now do for far less, as they have in other sectors, if regulators accept the results. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t002121|Open Circuit 21:21]]; opinion, low confidence)
-  > AIdriven technology is coming in and taking radical cost out
+- Deese says a site study that takes three months and costs about $250,000 is the kind of work where AI tools can take out radical cost, as in other sectors, if the rules allow it. He gives no measured saving. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t002121|Open Circuit 21:21]]; opinion, low confidence)
+  > your business is to take three months and charge $250,000 for a study
 - When supply is constrained by building rules, a larger subsidy does not produce more building; it raises the share of the subsidy that developers keep, as Deese argues for the low-income housing tax credit. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t002646|Open Circuit 26:46]]; mechanism, medium confidence)
   > what you end up with is a higher share of the subsidy going to developers
+- [[Permitting Reform|Permitting reform]] faces resistance because many groups draw their power from being able to force developers to negotiate with their constituency through unnecessary process, and Shah expects giving that up to be a very hard conversation. (Jigar Shah, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t002752|Open Circuit 27:52]]; opinion, medium confidence)
+  > people who define their power by the ability to force people to negotiate with their constituency through unnecessary process
 - Under the July 2025 tax law, wind and solar projects that start construction within 12 months of enactment get about four years to finish; others must be [[Placed-in-Service Date|placed in service]] by the end of 2027 to keep the credit. (Katherine Hamilton, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t003304|Open Circuit 33:04]]; fact, high confidence)
   > Otherwise you have to um have placed in service um by December of 2027
 - A White House executive order after the July 2025 tax law gave the administration 45 days to define the [[Beginning of Construction|start of construction]] and foreign entity compliance, which left wind and solar developers unsure whether their projects would qualify. (Katherine Hamilton, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t003304|Open Circuit 33:04]]; fact, high confidence)
   > the administration has 45 days to put into place definitions for commence construction
 - The federal credit for home solar, [[Internal Revenue Code Section 25D|Section 25D]], ends at the end of 2025, and the home energy and electric vehicle credits were cut as well. (Katherine Hamilton, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t003505|Open Circuit 35:05]]; fact, high confidence)
   > the 25D solar rooftop ends at the end of this year
-- Clean energy investors spend about twice as much capital a year as the US oil and gas sector but apparently only about one twelfth as much on political influence, which Shah blames for the industry's losses in the 2025 tax law. (Jigar Shah, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t003940|Open Circuit 39:40]]; number, low confidence)
+- Shah says clean energy deploys about twice as much capital a year as the US oil and gas sector but spends a small fraction as much on political influence (one twelfth, if the transcript's "12th" is right), which he blames for the industry's losses in the 2025 tax law. (Jigar Shah, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t003940|Open Circuit 39:40]]; number, low confidence)
   > When you are deploying twice as much capex per year as the oil and gas sector
 - More than 20% of US counties have banned wind and solar development, a problem the industry long ignored because it could build in the other 80%. (Jigar Shah, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t003940|Open Circuit 39:40]]; number, medium confidence)
   > We have over 20% of all the counties in the United States now that have banned solar and wind deployment on their land
@@ -87,6 +91,8 @@ It is a clear statement of the view that permitting reform is mainly a state and
   > those battery tax credits were fully maintained and juiced all the way to 2033
 - Battery credits survived in 2025 partly because storage had been presented as economic security, through US control of the battery supply chain, and not grouped with wind and solar. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t005043|Open Circuit 50:43]]; opinion, medium confidence)
   > that is because of a narrative architecture around batteries being key to our economic security
+- Hamilton expects the 2025 tax law and the pending rules on construction starts and foreign entities to slow clean energy and raise its difficulty, for other technologies as well as wind and solar, but not to stop it. (Katherine Hamilton, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t005345|Open Circuit 53:45]]; opinion, medium confidence)
+  > it's going to actually make it harder for the other technologies as well
 - About 80% of the obstacles that US building projects face come from state, municipal and local rules, which is why Deese sees states as the fastest route to reform. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t005450|Open Circuit 54:50]]; number, medium confidence)
   > 80% of the challenge that projects face are connected with state, municipal and local regulations and processes
 - As electricity prices and volatility rise, getting more output from the existing energy system becomes a large business opportunity, especially in states and regions willing to drop process. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t005606|Open Circuit 56:06]]; opinion, medium confidence)
@@ -108,16 +114,14 @@ It is a clear statement of the view that permitting reform is mainly a state and
 ## Mental Models
 
 - **Zero-based budgeting for process:** Start from no process and make each requirement argue for its place, as a budget does with spending. The answer is not zero, but the burden of proof moves from those who would remove a step to those who would keep it. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t001405|Open Circuit 14:05]])
-- **Subsidy into a fixed supply:** If rules hold supply fixed, more subsidy raises the return on the same projects instead of the number of projects. Fix the constraint first, then judge the subsidy. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t002646|Open Circuit 26:46]])
-- **Win on economics and on instinct:** Policy lasts when people both see the money and feel the strength. A technology framed as security or independence keeps support that a purely economic case loses. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t004622|Open Circuit 46:22]])
+- **Subsidy into a fixed supply:** If it is really hard to build, more subsidy does not bring more units; it raises the share of the subsidy that goes to developers of the same stock. Deese's example is the low-income housing tax credit. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t002646|Open Circuit 26:46]])
+- **Win on economics and on instinct:** A policy has to win on jobs, wealth and household cost, and also on a gut sense of strength, security and reliability. Deese's example is batteries, which he thinks did better in the 2025 law partly because they were tied to economic security. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t004622|Open Circuit 46:22]])
 
 ## Predictions
 
-- [ ] After the [[2026 Midterm Elections|2026 midterm elections]], Congress will extend the [[Advanced Manufacturing Production Credit|Section 45X]] manufacturing credit for producers that need it. **Deadline:** 2028-12-31. ([[Jigar Shah]], [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t004755|Open Circuit 47:55]])
+- [ ] After the midterm elections, Congress will grant extensions of the [[Advanced Manufacturing Production Credit|Section 45X]] manufacturing credit to the extent that manufacturers in members' districts need them. ([[Jigar Shah]], [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t004755|Open Circuit 47:55]])
   > to the extent there are any manufacturers in people's districts that need extensions of 45x that Congress will willfully grant it
-- [ ] The ten years from 2025 may bring more progress on the capacity to build than the 50 years before. **Deadline:** 2035-07-14. (Brian Deese, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t001809|Open Circuit 18:09]])
-  > in that 10-year period, we made more progress than we had in the prior 50 years
-- [ ] Every US distributed generation and microgrid project will be able to move forward under the July 2025 tax law. (Jigar Shah, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t002752|Open Circuit 27:52]])
+- [ ] Every US distributed generation and [[Microgrid|microgrid]] project is going to move forward under the July 2025 tax law. (Jigar Shah, [[Open Circuit 2025-07-14 America’s building bottleneck (Transcript)#^t002752|Open Circuit 27:52]])
   > every every distributed generation and micro grid project is going to move forward now
 
 ## Disagreements
@@ -139,8 +143,8 @@ It is a clear statement of the view that permitting reform is mainly a state and
 - [[Energy Community Bonus]]
 - [[Behind-the-Meter Solar]]
 - [[System Headroom]]
-- Permitting Reform
-- Energy Security
+- [[Permitting Reform]]
+- [[Energy Security]]
 - Local Renewable Siting Ban
 
 ## Entities
@@ -153,7 +157,6 @@ It is a clear statement of the view that permitting reform is mainly a state and
 - National Economic Council (agency)
 - [[US Department of the Treasury]] (agency)
 - [[Greenhouse Gas Reduction Fund]] (organization)
-- [[Grain Belt Express]] (company)
 - [[PJM Interconnection]] (market)
 - Brian Deese (person)
 - [[Jigar Shah]] (person)
@@ -172,3 +175,4 @@ It is a clear statement of the view that permitting reform is mainly a state and
 - What evidence supports the estimate that 80% of project obstacles are state and local?
 - Which states have removed permitting steps outright, and did build times fall?
 - Will regulators accept AI-assisted site studies and environmental documents, and under what checks?
+- Does clean energy spend one twelfth or one half as much on political influence as oil and gas? The transcript's "12th" is unclear and no source is given.

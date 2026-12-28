@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Josh Rhodes interviews Rod Wetsel, a Sweetwater lawyer who has worked on Texas wind leases since 1999. The first one, a 50-page draft that favored the developer completely, looked to him like an old oil and gas form, and he told the rancher to throw it away. The rancher made him negotiate, and the word spread. Because one project can involve 300 or 400 owners, he began holding town hall meetings where all owners bargain together for the same terms, which was efficient and gave them more leverage. Money decided the matter: cattle and oil were weak around 2000, and a turbine paid $8,000 to $12,000 a year. Repowered machines of 3.5 to 6 MW may pay about $25,000. In wind the payment follows installed megawatts, so a lease with only two turbines is a poor lease; in solar it follows acres. Data centers usually buy the land, and he has seen offers from $50,000 to $350,000 an acre. Some owners now combine wind, solar and a [[Data Center|data center]] on one property. Deals fail mostly when an owner demands a guaranteed number of megawatts. Transmission sets the limits. The CREZ lines ended a period of curtailment and opened the Panhandle, but he says they are filling up, and the planned [[765-Kilovolt Transmission|765 kV]] [[Permian Basin|Permian]] lines should open far West Texas to solar. Support is strongest where people live from the land and weakest in scenic areas, near air bases and among second-home owners. He credits wind with a much larger tax base, new schools and younger towns, though some counties now offer less generous abatements.
+Josh Rhodes interviews Rod Wetsel, a Sweetwater lawyer who has worked on Texas wind leases since 1999. The first one, a 50-page draft that favored the developer completely, looked to him like an old oil and gas form, and he told the rancher to throw it away. The rancher made him negotiate, and the word spread. Because one project can involve 300 or 400 owners, he began holding town hall meetings where all owners bargain together for the same terms, which was efficient and gave them more leverage. Money decided the matter: cattle and oil were weak around 2000, and a turbine paid $8,000 to $12,000 a year. Repowered machines of 3.5 to 6 MW may pay about $25,000. In wind the payment follows installed megawatts, so a lease with only two turbines is a poor lease; in solar it follows acres. Data centers usually buy the land, and he has seen offers from $50,000 to $350,000 an acre. Some owners now combine wind, solar and a [[Data Center|data center]] on one property. Deals fail mostly when an owner demands a guaranteed number of megawatts. Transmission sets the limits. The [[Competitive Renewable Energy Zones|CREZ lines]] ended a period of curtailment and opened the Panhandle, but he says they are filling up, and the planned [[765-Kilovolt Transmission|765 kV]] [[Permian Basin|Permian]] lines should open far West Texas to solar. Support is strongest where people live from the land and weakest in scenic areas, near air bases and among second-home owners. He credits wind with a much larger tax base, new schools and younger towns, though some counties now offer less generous abatements.
 
 ## Why It Matters
 
@@ -48,7 +48,7 @@ It gives first-hand price points for land in Texas: annual income per turbine be
 - [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0027|¶27]] **Solar, storage and [[Data Center|data center]] deals:** Solar leases now outnumber wind about three to one, and data center buyers pay very high prices per acre.
 - [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0033|¶33]] **Hybrid projects and owner-led marketing:** Some owners stack wind, solar and data center income; the Roscoe owners organized first and then found a developer.
 - [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0037|¶37]] **When negotiations fail:** Talks usually break down when an owner asks for a guaranteed megawatt count.
-- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|¶39]] **CREZ and the [[Permian Basin|Permian]] lines:** CREZ relieved curtailment and opened the Panhandle; new [[765-Kilovolt Transmission|765 kV]] lines should do the same for solar further west.
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|¶39]] **[[Competitive Renewable Energy Zones|CREZ]] and the [[Permian Basin|Permian]] lines:** CREZ relieved curtailment and opened the Panhandle; new [[765-Kilovolt Transmission|765 kV]] lines should do the same for solar further west.
 - [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0043|¶43]] **Who wants development and who does not:** Rural working landowners favor projects, while scenic areas, air bases and recreational buyers resist them.
 - [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0050|¶50]] **Tax base, schools and jobs:** Wind raised county tax values and paid for schools, and construction work brought younger residents.
 
@@ -78,7 +78,7 @@ It gives first-hand price points for land in Texas: annual income per turbine be
   > those people got banded together and managed to find a developer that ended up selling out to a larger developer
 - Wind lease talks most often fail when a landowner demands a guaranteed number of megawatts, such as 60 or 100, that the developer cannot promise. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0037|Energy Capital Podcast ¶37]]; mechanism, high confidence)
   > the developer just says, we can’t guarantee that and the negotiations break down
-- Texas's CREZ transmission lines added about 18,000 MW of capacity, relieved curtailment in West Texas and let Panhandle wind projects sell into [[Electric Reliability Council of Texas|ERCOT]] without coming under [[Federal Energy Regulatory Commission|FERC]] jurisdiction. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|Energy Capital Podcast ¶39]]; mechanism, medium confidence)
+- Texas's [[Competitive Renewable Energy Zones|CREZ]] transmission lines added about 18,000 MW of capacity, relieved curtailment in West Texas and let Panhandle wind projects sell into [[Electric Reliability Council of Texas|ERCOT]] without coming under [[Federal Energy Regulatory Commission|FERC]] jurisdiction. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|Energy Capital Podcast ¶39]]; mechanism, medium confidence)
   > added an extra 18,000 megawatts of transmission so a lot more projects could be built
 - Most of the CREZ lines in West Texas were filling up again by 2026, so the region will probably need another round of transmission or upgrades. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|Energy Capital Podcast ¶39]]; opinion, medium confidence)
   > most of the CREZ lines are getting filled up
@@ -108,7 +108,7 @@ It gives first-hand price points for land in Texas: annual income per turbine be
 | Starting price of [[Data Center\|data center]] land on about 1,200 acres | 50,000 or above | $/acre | 2026 | Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0029\|Energy Capital Podcast ¶29]] |
 | Highest data center land price seen by Wetsel | 350,000 | $/acre | 2026 | Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0029\|Energy Capital Podcast ¶29]] |
 | Capacity of the Roscoe Wind Farm | about 781 | MW | 2026 | West Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0035\|Energy Capital Podcast ¶35]] |
-| Transmission capacity added by CREZ | 18,000 | MW | 2014 | [[Electric Reliability Council of Texas\|ERCOT]] | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039\|Energy Capital Podcast ¶39]] |
+| Transmission capacity added by [[Competitive Renewable Energy Zones\|CREZ]] | 18,000 | MW | 2014 | [[Electric Reliability Council of Texas\|ERCOT]] | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039\|Energy Capital Podcast ¶39]] |
 | Sweetwater tax base | about 435 million | $ | 1999 | Sweetwater, Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0050\|Energy Capital Podcast ¶50]] |
 | Sweetwater tax base | about 3.5 billion | $ | 2026 | Sweetwater, Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0050\|Energy Capital Podcast ¶50]] |
 | Workers on the Abilene data center project | 1,500 | workers | 2026 | Abilene, Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0054\|Energy Capital Podcast ¶54]] |
@@ -117,11 +117,11 @@ It gives first-hand price points for land in Texas: annual income per turbine be
 
 - **Bargain as a block:** When a project needs many small parcels, owners who negotiate together with one set of terms gain leverage and lower the developer's transaction cost at once, so both sides can prefer the group deal to hundreds of separate ones. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0010|Energy Capital Podcast ¶10]])
 - **The lease pays for megawatts, not acres:** Under a wind lease the value lies in how much capacity the developer actually installs on the tract. An owner should look at the build commitment before the headline rate, knowing that a hard guarantee is also the term most likely to end the talks. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0029|Energy Capital Podcast ¶29]])
-- **Transmission opens the land:** New lines change what remote land is worth. Wind followed CREZ, and solar is expected to follow the [[765-Kilovolt Transmission|765 kV]] [[Permian Basin|Permian]] lines even though they are justified by oil and gas load. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0041|Energy Capital Podcast ¶41]])
+- **Transmission opens the land:** New lines change what remote land is worth. Wind followed [[Competitive Renewable Energy Zones|CREZ]], and solar is expected to follow the [[765-Kilovolt Transmission|765 kV]] [[Permian Basin|Permian]] lines even though they are justified by oil and gas load. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0041|Energy Capital Podcast ¶41]])
 
 ## Predictions
 
-- [ ] West Texas will need another CREZ-style transmission program or a major upgrade before long because the existing lines are filling up. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|Energy Capital Podcast ¶39]])
+- [ ] West Texas will need another [[Competitive Renewable Energy Zones|CREZ]]-style transmission program or a major upgrade before long because the existing lines are filling up. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|Energy Capital Podcast ¶39]])
   > probably gonna need another CREZ or some upgrade system before too long
 
 ## Disagreements
@@ -138,13 +138,13 @@ It gives first-hand price points for land in Texas: annual income per turbine be
 - [[Powered Land]]
 - [[Co-Location]]
 - [[Hybrid Power Plant]]
-- Competitive Renewable Energy Zones
+- [[Competitive Renewable Energy Zones]]
 - [[Renewable Curtailment]]
 - [[Federal-State Jurisdictional Divide]]
 - [[Transmission Congestion]]
 - [[765-Kilovolt Transmission]]
 - [[Oil and Gas Electrification]]
-- Local Siting Opposition
+- [[Local Siting Opposition]]
 - Property Tax Abatement
 
 ## Entities

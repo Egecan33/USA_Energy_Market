@@ -9,7 +9,7 @@ transcript: '[[Transmission 2026-03-10 Speed to Power vs Net Zero The Data Cente
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 [[Transmission]] · 2026-03-10 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=wjujntr1un) · [[Transmission 2026-03-10 Speed to Power vs Net Zero The Data Center Dilemma - Clarke Energy 2 (Transcript)|Transcript]]
@@ -38,7 +38,7 @@ Chapters
 
 - 7:00 — Biggest project: 450 MW peaking station, London
 
-- 7:45 — Gas engines vs batteries: what fills the dunkelflaute gap
+- 7:45 — Gas engines vs batteries: what fills the [[Dunkelflaute|dunkelflaute]] gap
 
 - 9:00 — What US data centers actually buy
 

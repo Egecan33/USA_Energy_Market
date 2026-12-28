@@ -35,11 +35,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-Bridget van Dorsten interviews Kay Aikin, founder of Dynamic Grid, which sells microgrid controllers and software for managing distributed resources. Aikin begins with [[AI Training Workload|AI training]] sites. Their processors run at full load, then stop to save progress, so demand can drop from 90% or 100% to 10% at once, which looks to the grid like a nuclear unit tripping. She says the 10 GW Stargate project could in theory remove about 10% of [[Electric Reliability Council of Texas|ERCOT]] in four seconds. Such behavior is random, and she says it calls for new ways to connect loads, not better models alone. The same problem exists in small form on distribution circuits, where averages look smooth but single circuits swing. [[Virtual Power Plant|Virtual power plants]] that follow wholesale prices can compete on one circuit and overload transformers. Her answer is an AI controller at the substation that sends price signals and a 24-hour operating envelope to large sites and aggregators. She says it costs under $100,000 installed, and also that her company has not deployed the circuit-visibility product yet. A colleague puts the cost of rebuilding US distribution without coordination at $10 trillion; her own older estimate was about $2 trillion. Software spreads slowly because utilities earn returns on capital, and she calls a regulators' resolution to capitalize software helpful but not enough. She prefers payment for grid utilization and utilities reduced to line companies. She concedes that software cannot do it all, since full [[Electrification|electrification]] would need far more energy and triple the peaks. Without change she expects wealthy and industrial customers to leave and others to carry the cost.
+Bridget van Dorsten interviews Kay Aikin, founder of Dynamic Grid, which sells [[Microgrid|microgrid]] controllers and software for managing distributed resources. Aikin begins with [[AI Training Workload|AI training]] sites. Their processors run at full load, then stop to save progress, so demand can drop from 90% or 100% to 10% at once, which looks to the grid like a nuclear unit tripping. She says the 10 GW Stargate project could in theory remove about 10% of [[Electric Reliability Council of Texas|ERCOT]] in four seconds. Such behavior is random, and she says it calls for new ways to connect loads, not better models alone. The same problem exists in small form on distribution circuits, where averages look smooth but single circuits swing. [[Virtual Power Plant|Virtual power plants]] that follow wholesale prices can compete on one circuit and overload transformers. Her answer is an AI controller at the substation that sends price signals and a 24-hour operating envelope to large sites and aggregators. She says it costs under $100,000 installed, and also that her company has not deployed the circuit-visibility product yet. A colleague puts the cost of rebuilding US distribution without coordination at $10 trillion; her own older estimate was about $2 trillion. Software spreads slowly because utilities earn returns on capital, and she calls a regulators' resolution to capitalize software helpful but not enough. She prefers payment for [[System Utilization|grid utilization]] and utilities reduced to line companies. She concedes that software cannot do it all, since full [[Electrification|electrification]] would need far more energy and triple the peaks. Without change she expects wealthy and industrial customers to leave and others to carry the cost.
 
 ## Why It Matters
 
-It connects two problems usually treated apart, sudden load swings at AI sites and uncoordinated devices on local circuits, and explains why a cheap fix may still not be bought. The cost comparison is the vendor's own and comes without a field result, so what to watch is whether states such as Maine, Virginia and Maryland adopt grid utilization metrics that would pay for software.
+It connects two problems usually treated apart, sudden load swings at AI sites and uncoordinated devices on local circuits, and explains why a cheap fix may still not be bought. The cost comparison is the vendor's own and comes without a field result, so what to watch is whether states such as Maine, Virginia and Maryland adopt [[System Utilization|grid utilization]] metrics that would pay for software.
 
 ## Episode Map
 
@@ -79,13 +79,13 @@ It connects two problems usually treated apart, sudden load swings at AI sites a
   > even though they can capitalize this, which is a very good step, it's still they capitalize a lot less money
 - Coordination cannot replace all grid construction: Aikin cites a national laboratory study in which full [[Electrification|electrification]] needs 80% more energy and peaks three times as high as today. (Kay Aikin, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t002726|Interchange Recharged 27:26]]; number, medium confidence)
   > we need to actually produce 80% more energy if we fully electrify. And the peaks are going to be three times higher than they are today
-- Aikin would pay utilities extra for each percentage point of grid utilization they gain, so that cheaper [[Grid-Enhancing Technology|grid-enhancing technology]] could earn as much as new hardware. She is working on such metrics for Maine's public advocate. (Kay Aikin, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t003146|Interchange Recharged 31:46]]; opinion, medium confidence)
+- Aikin would pay utilities extra for each percentage point of [[System Utilization|grid utilization]] they gain, so that cheaper [[Grid-Enhancing Technology|grid-enhancing technology]] could earn as much as new hardware. She is working on such metrics for Maine's public advocate. (Kay Aikin, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t003146|Interchange Recharged 31:46]]; opinion, medium confidence)
   > one way to do it is to incentivize with extra dollars for every percentage of grid utilization you get
 - US utility commissions act like courts: they rule only on what a docket brings to them, and most commissioners are lawyers, so no case ever asks what the overall grid architecture should be. (Kay Aikin, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t003400|Interchange Recharged 34:00]]; opinion, medium confidence)
   > there's no overarching docket on what should the architecture look like
 - The UK's RIIO model sets the infrastructure spending a utility is expected to need and lets it keep part of the savings if it spends less, so it gains by building less. Aikin says US states could adapt the idea. (Kay Aikin, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t003501|Interchange Recharged 35:01]]; mechanism, high confidence)
   > you will get a portion of the delta between what you actually spend and what you would have spent
-- Aikin wants US utilities to become line companies that only maintain and coordinate the wires, taking the distribution system operator role themselves instead of adding another authority on top. (Kay Aikin, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t003922|Interchange Recharged 39:22]]; opinion, medium confidence)
+- Aikin wants US utilities to become line companies that only maintain and coordinate the wires, taking the [[Distribution System Operator|distribution system operator]] role themselves instead of adding another authority on top. (Kay Aikin, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t003922|Interchange Recharged 39:22]]; opinion, medium confidence)
   > turn utilities into line companies where their job is to maintain the lines, to coordinate what's going on on the lines, and that's it
 - If incentives do not change, Aikin expects a nationwide affordability crisis: as rates rise, industrial and wealthier customers supply themselves, and those who cannot are left paying for the grid. (Kay Aikin, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t004034|Interchange Recharged 40:34]]; forecast, low confidence)
   > We're gonna have an affordability crisis nationwide
@@ -124,7 +124,7 @@ It connects two problems usually treated apart, sudden load swings at AI sites a
 - [[Duck Curve]]
 - [[Distributed Energy Resource]]
 - [[Virtual Power Plant]]
-- Distributed Energy Resource Management System
+- [[Distributed Energy Resource Management System]]
 - Operating Envelope
 - [[Cost-of-Service Regulation]]
 - [[Averch-Johnson Effect]]
@@ -133,7 +133,7 @@ It connects two problems usually treated apart, sudden load swings at AI sites a
 - [[Performance-Based Regulation]]
 - [[Grid-Enhancing Technology]]
 - [[Electrification]]
-- Distribution System Operator
+- [[Distribution System Operator]]
 - Utility Death Spiral
 - [[Energy Affordability]]
 
@@ -154,7 +154,7 @@ It connects two problems usually treated apart, sudden load swings at AI sites a
 
 - Elsevier book chapter on distribution grid investment, Kay Aikin (book, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t001840|Interchange Recharged 18:40]])
 - National laboratory study of full [[Electrification|electrification]], with 80% more energy and peaks three times higher, [[National Laboratory of the Rockies]] (formerly NREL) (report, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t002726|Interchange Recharged 27:26]])
-- Maine study of a distribution system operator (report, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t003712|Interchange Recharged 37:12]])
+- Maine study of a [[Distribution System Operator|distribution system operator]] (report, [[Interchange Recharged 2026-06-02 The grid's missing operating system Why a $100,000 AI controller could (Transcript)#^t003712|Interchange Recharged 37:12]])
 
 ## Open Questions
 

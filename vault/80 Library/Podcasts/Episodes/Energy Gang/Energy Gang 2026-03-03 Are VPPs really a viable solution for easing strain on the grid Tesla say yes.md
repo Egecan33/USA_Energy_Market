@@ -34,7 +34,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Ed Crooks and Amy Myers Jaffe question Colby Hastings, who runs residential energy at [[Tesla]]. She defines a [[Virtual Power Plant|virtual power plant]] broadly, as any group of assets controlled together to serve the grid, but insists that home batteries are a class of their own: they export, respond fast and need no change in the customer's demand. Homeowners buy them for bill savings or backup, and the VPP payment is icing on the cake, so fleets grew first where those motives were strong, as in California and Texas. Vermont did the reverse, with a utility subsidizing batteries to cut its peak charges. To the criticism that customers cannot be relied on, she answers with Tesla's own data from California: a test event of almost 500 MW, forecast accuracy of 0.5% and opt-outs of 1% to 2.5% per event. Owners can set a backup reserve and leave any event, and she wants [[Pay-for-Performance|pay for performance]], not subsidies. She then turns to barriers. Most wholesale pathways were written for load reduction and give no credit for exports, which she puts at about 80% of the value. [[PJM Interconnection|PJM]] shuts out homes on [[Net Energy Metering|net metering]] from the energy market, and so from [[Capacity Accreditation|capacity accreditation]], out of concern about [[Double Compensation|double payment]]. She says the overlap can be netted out. Jaffe calls it unfair that data centers may count their own power while homeowners may not. Hastings closes with vehicle-to-grid plans for the Cybertruck and with Puerto Rico, where Powerwalls were dispatched many times in the previous summer to avoid blackouts.
+Ed Crooks and Amy Myers Jaffe question Colby Hastings, who runs residential energy at [[Tesla]]. She defines a [[Virtual Power Plant|virtual power plant]] broadly, as any group of assets controlled together to serve the grid, but insists that home batteries are a class of their own: they export, respond fast and need no change in the customer's demand. Homeowners buy them for bill savings or backup, and the VPP payment is icing on the cake, so fleets grew first where those motives were strong, as in California and Texas. Vermont did the reverse, with a utility subsidizing batteries to cut its peak charges. To the criticism that customers cannot be relied on, she answers with Tesla's own data from California: a test event of almost 500 MW, forecast accuracy of 0.5% and opt-outs of 1% to 2.5% per event. Owners can set a backup reserve and leave any event, and she wants [[Pay-for-Performance|pay for performance]], not subsidies. She then turns to barriers. Most wholesale pathways were written for load reduction and give no credit for exports, which she puts at about 80% of the value. [[PJM Interconnection|PJM]] shuts out homes on [[Net Energy Metering|net metering]] from the energy market, and so from [[Capacity Accreditation|capacity accreditation]], out of concern about [[Double Compensation|double payment]]. She says the overlap can be netted out. Jaffe calls it unfair that data centers may count their own power while homeowners may not. Hastings closes with [[Vehicle-to-Grid|vehicle-to-grid]] plans for the Cybertruck and with Puerto Rico, where Powerwalls were dispatched many times in the previous summer to avoid blackouts.
 
 ## Why It Matters
 
@@ -50,7 +50,7 @@ It sets out why, by Hastings' account, a [[Behind-the-Meter Storage|home battery
 - [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t002751|27:51]] **Can customers be relied on:** Hastings cites forecast accuracy and low opt-out rates from [[Tesla]]'s California program.
 - [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t003213|32:13]] **Backup power versus grid service:** Reserve settings and per-event opt-outs let owners protect their own backup.
 - [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t003631|36:31]] **Why market pathways do not work:** No credit for exports and exclusion of net-metered homes block batteries in [[California Independent System Operator|CAISO]] and [[PJM Interconnection|PJM]].
-- [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t004709|47:09]] **Vehicle-to-grid:** Tesla plans to enroll Cybertrucks in Texas and then California, with controls for drivers.
+- [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t004709|47:09]] **[[Vehicle-to-Grid|Vehicle-to-grid]]:** Tesla plans to enroll Cybertrucks in Texas and then California, with controls for drivers.
 - [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t005140|51:40]] **Puerto Rico:** A large Powerwall fleet acted as the [[Marginal Unit|marginal resource]] during generation shortfalls.
 
 ## Key Claims
@@ -63,6 +63,8 @@ It sets out why, by Hastings' account, a [[Behind-the-Meter Storage|home battery
   > real scale get built in VPPs in places where there was a significant driver for people to put storage at their homes before there was ever a big VPP program
 - In Vermont the utility drove adoption itself: it judged that subsidizing home batteries to shave the [[Peak Demand|system peak]] would cost less than the peak charges it was paying. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t001351|Energy Gang 13:51]]; mechanism, medium confidence)
   > using them to shave system peak is going to be more cost-effective for us than paying these system peak charges
+- VPPs and customer outages are both concentrated in Florida and Texas, by maps Jaffe's students made, with Vermont an exception. The outage data ends in 2023, before most VPP growth, so she says the jury is still out on how far VPPs cut outages, though she reads recent calm in California and Texas as support. (Amy Myers Jaffe, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t001458|Energy Gang 14:58]]; opinion, low confidence)
+  > So the jury's still out on how much the VPP's remedied it
 - Over 60% of [[Tesla]]'s Powerwall fleet has access to some kind of VPP program, by the company's own count in early 2026. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t001709|Energy Gang 17:09]]; number, medium confidence)
   > over 60% of our Powerwall fleet does actually have access to a VPP program of some kind
 - Utility-run VPP programs can capture local distribution and resiliency value, but they depend on how much each utility and its regulator want one, and they stop at the utility's border. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t001813|Energy Gang 18:13]]; mechanism, high confidence)
@@ -79,7 +81,7 @@ It sets out why, by Hastings' account, a [[Behind-the-Meter Storage|home battery
   > the per event opt-out rates are one, maybe two and a half percent
 - Tesla lets owners keep part of the battery out of reach of the VPP, for example 70% held for backup, and opt out of single events, because backup is the main reason many buy one. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t003213|Energy Gang 32:13]]; fact, high confidence)
   > you can only touch 30% of my battery because I want 70% of it to sit there all the time
-- VPP programs should [[Pay-for-Performance|pay for performance]] and not hand out upfront incentives, because customers stay enrolled when they can link each battery dispatch to a payment. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t003420|Energy Gang 34:20]]; opinion, medium confidence)
+- VPP programs should [[Pay-for-Performance|pay for performance]] and not rely on subsidies or incentives, because customers stay enrolled when they can link each battery dispatch to a payment. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t003420|Energy Gang 34:20]]; opinion, medium confidence)
   > we really don't want subsidies or incentives here. It's important that programs have a pay for performance aspect
 - Most US wholesale pathways for home batteries are demand response frameworks that pay for load reduction and not exports. With an 11 kW inverter on a home that averages 1 to 2 kW, Hastings puts about 80% of the value in exports. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t003631|Energy Gang 36:31]]; mechanism, medium confidence)
   > 80% of the value for behind the meter storage is going to be in your exports back to the grid
@@ -95,6 +97,8 @@ It sets out why, by Hastings' account, a [[Behind-the-Meter Storage|home battery
   > we can't change the rules for homeowners that have a battery. But we could change the rules for a data center that has a battery
 - VPPs can be fast to build: Tesla says most of its California program, now about 500 MW, was enrolled within two years, while gas plants wait years for turbines and [[Interconnection|interconnection]]. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t004349|Energy Gang 43:49]]; fact, medium confidence)
   > at 500 megawatt level scale, most of that was enrolled in only the last two years
+- A workable market route for home batteries is Hastings' first priority. She adds that solar and storage cost much more to install in the US than in many other countries, and that permitting and interconnection reform could cut the cost and the wait. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t004505|Energy Gang 45:05]]; opinion, medium confidence)
+  > solar and storage is much more expensive to install here than it is in many other parts of the world
 - Puerto Rico has more than 100,000 Powerwalls, about 10% of homes, and Hastings says those in the VPP were dispatched many times in summer 2025 as the [[Marginal Unit|marginal resource]] that kept reserves from going negative. (Colby Hastings, [[Energy Gang 2026-03-03 Are VPPs really a viable solution for easing strain on the grid Tesla say yes (Transcript)#^t005244|Energy Gang 52:44]]; fact, medium confidence)
   > we were dispatched many, many times last summer as actually the marginal resource on the grid
 
@@ -141,7 +145,7 @@ It sets out why, by Hastings' account, a [[Behind-the-Meter Storage|home battery
 - [[Aggregate Distributed Energy Resource]]
 - [[Coincident Peak]]
 - [[Vertically Integrated Utility]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Primary Frequency Response]]
 - [[Ancillary Service]]
 - [[Pay-for-Performance]]
@@ -155,10 +159,10 @@ It sets out why, by Hastings' account, a [[Behind-the-Meter Storage|home battery
 - [[Customer Baseline]]
 - [[Energy Affordability]]
 - [[Speed to Power]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Third-Party-Owned Solar]]
-- Vehicle-to-Grid
-- Permitting Reform
+- [[Vehicle-to-Grid]]
+- [[Permitting Reform]]
 - [[Operating Reserve]]
 - [[Grid Resilience]]
 
@@ -186,4 +190,4 @@ It sets out why, by Hastings' account, a [[Behind-the-Meter Storage|home battery
 - Would [[PJM Interconnection|PJM]] accept a netting rule that lets net-metered batteries earn [[Capacity Accreditation|capacity credit]] without [[Double Compensation|double payment]]?
 - How do [[Tesla]]'s forecast accuracy and opt-out figures hold up in a multi-day winter storm, when owners want their backup most?
 - What share of the 37.5 GW in US VPPs is batteries that can export, and how much is thermostats and behavioral programs?
-- Will Cybertruck owners stay enrolled in vehicle-to-grid events after the first summer?
+- Will Cybertruck owners stay enrolled in [[Vehicle-to-Grid|vehicle-to-grid]] events after the first summer?

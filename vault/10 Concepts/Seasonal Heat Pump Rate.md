@@ -13,4 +13,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> A discounted winter electric rate for homes that heat with heat pumps, required of major utilities in Massachusetts.
+> A discounted winter electric rate for homes that heat with [[Heat Pump|heat pumps]], required of major utilities in Massachusetts.

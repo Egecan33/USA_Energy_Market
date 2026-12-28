@@ -37,7 +37,7 @@ Kevin Stitt, Oklahoma's governor and chair of the National Governors Association
 
 ## Why It Matters
 
-It shows how a Republican governor who leads the bipartisan governors' group frames permitting reform: as certainty for investors in wind lines and gas pipelines alike. The Oklahoma self-supply law is the concrete item to follow, since it bypasses the utility and leaves the grid sale question open. Several facts are secondhand or rounded, so check them before reuse.
+It shows how a Republican governor who leads the bipartisan governors' group frames [[Permitting Reform|permitting reform]]: as certainty for investors in wind lines and gas pipelines alike. The Oklahoma self-supply law is the concrete item to follow, since it bypasses the utility and leaves the grid sale question open. Several facts are secondhand or rounded, so check them before reuse.
 
 ## Episode Map
 
@@ -156,4 +156,4 @@ It shows how a Republican governor who leads the bipartisan governors' group fra
 - Which project had permits that cost twice its construction, and what does that figure include?
 - How would one federal regulator with a deadline handle state water reviews, tribal rights and court challenges?
 - If large users leave the utility to supply themselves, who pays for the fixed cost of the grid they no longer use?
-- Would Congress pass permitting reform that protects approved wind projects as well as pipelines?
+- Would Congress pass [[Permitting Reform|permitting reform]] that protects approved wind projects as well as pipelines?

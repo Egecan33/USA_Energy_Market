@@ -17,16 +17,16 @@ tags:
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-Kacper Szulecki, Indra Øverland (2023). *Russian nuclear energy diplomacy and its implications for energy security in the context of the war in Ukraine*. Nature Energy.
+Kacper Szulecki, Indra Øverland (2023). *Russian nuclear energy diplomacy and its implications for [[Energy Security|energy security]] in the context of the war in Ukraine*. Nature Energy.
 
 [doi:10.1038/s41560-023-01228-5](https://doi.org/10.1038/s41560-023-01228-5)
 
 ## Why It Matters
 
-Maps Russia's role across the global nuclear sector and what it means for energy security after the invasion of Ukraine, the main academic account of the dependence behind the US ban.
+Maps Russia's role across the global nuclear sector and what it means for [[Energy Security|energy security]] after the invasion of Ukraine, the main academic account of the dependence behind the US ban.
 
 ## Abstract
 

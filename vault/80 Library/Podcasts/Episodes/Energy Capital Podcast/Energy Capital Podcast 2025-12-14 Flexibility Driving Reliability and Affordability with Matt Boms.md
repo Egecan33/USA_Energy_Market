@@ -45,7 +45,7 @@ It states the advocates' case in Texas clearly: the energy market already gives 
 ## Episode Map
 
 - [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t000004|0:04]] **A handover to several hosts:** Lewin introduces Boms and explains that the podcast will continue with more than one host.
-- [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t000409|4:09]] **Lewin's start in Texas energy policy:** He recalls the 2005 to 2009 legislature, the transmission expansion known as CREZ and an efficiency bill.
+- [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t000409|4:09]] **Lewin's start in Texas energy policy:** He recalls the 2005 to 2009 legislature, the transmission expansion known as [[Competitive Renewable Energy Zones|CREZ]] and an efficiency bill.
 - [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t000736|7:36]] **Politics and common ground:** Both argue that competition and shared goals make energy less polarized than other subjects.
 - [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001310|13:10]] **Meeting [[Load Growth|load growth]]:** Lewin cites an Aurora study and names supply, transmission and the demand side as the three needs.
 - [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002026|20:26]] **Flexibility and distributed resources:** Boms says small resources are not paid for their value in the few hours that matter.

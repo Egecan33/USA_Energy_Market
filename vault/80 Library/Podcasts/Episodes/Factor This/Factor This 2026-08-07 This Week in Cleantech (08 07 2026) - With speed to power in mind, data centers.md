@@ -143,5 +143,5 @@ The useful part is Clancy's account of why data centers choose fuel cells: speed
 ## Open Questions
 
 - How long are fuel cell back orders compared with gas turbines, and does the speed advantage last as orders grow?
-- Will quieter, cleaner on-site power change local opposition to data centers?
+- Will quieter, cleaner on-site power change [[Data Center Community Opposition|local opposition to data centers]]?
 - What does a fast-tracked mine owe the communities next to it?

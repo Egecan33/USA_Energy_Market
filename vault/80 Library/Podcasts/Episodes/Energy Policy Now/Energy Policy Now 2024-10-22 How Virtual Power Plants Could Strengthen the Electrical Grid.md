@@ -96,7 +96,7 @@ It is a clear short explanation of what holds these programs back. The obstacle 
 ## Mental Models
 
 - **Three generations of flexible demand:** [[Demand Response|Demand response]] cuts use on a few peak days, [[Load Flexibility|demand flexibility]] shifts use every day, and [[Virtual Power Plant|virtual power plants]] also send power back. Naming the generation shows what a program can and cannot supply. (Ryan Hledik, [[Energy Policy Now 2024-10-22 How Virtual Power Plants Could Strengthen the Electrical Grid (Transcript)#^t000215|Energy Policy Now 2:15]])
-- **Capacity with a brake:** When demand forecasts are uncertain, compare resources by how easily they can be stopped as well as by cost. A program paid through yearly incentives can shrink; a plant with steel in the ground cannot. (Ryan Hledik, [[Energy Policy Now 2024-10-22 How Virtual Power Plants Could Strengthen the Electrical Grid (Transcript)#^t002306|Energy Policy Now 23:06]])
+- **Capacity with a brake:** When demand forecasts are uncertain, compare resources by how easily they can be stopped as well as by cost. A program paid through ongoing incentives can shrink; a plant with steel in the ground cannot. (Ryan Hledik, [[Energy Policy Now 2024-10-22 How Virtual Power Plants Could Strengthen the Electrical Grid (Transcript)#^t002306|Energy Policy Now 23:06]])
 
 ## Disagreements
 

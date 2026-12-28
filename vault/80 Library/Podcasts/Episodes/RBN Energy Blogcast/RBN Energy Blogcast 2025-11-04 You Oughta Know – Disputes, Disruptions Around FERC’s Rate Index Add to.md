@@ -112,7 +112,7 @@ It is a compact guide to how a pipeline's rate ceiling is built and why a change
 - [[Pipeline Shipper]]
 - [[Cost-of-Service Regulation]]
 - [[Just and Reasonable Standard]]
-- Vacatur
+- [[Vacatur]]
 - [[Independent Regulatory Agency]]
 
 ## Entities

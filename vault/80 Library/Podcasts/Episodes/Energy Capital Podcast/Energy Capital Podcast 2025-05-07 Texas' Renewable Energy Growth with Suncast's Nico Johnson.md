@@ -51,7 +51,7 @@ It is a clear account of why [[Merchant Storage|merchant storage]] and solar cam
 - [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t001627|16:27]] **Senate Bill 819:** Lewin calls the pending wind and solar permitting bill the biggest threat to growth.
 - [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t001916|19:16]] **Oil and gas, words and alliances:** Both reject us versus them and discuss hydrogen, geothermal and the term energy expansion.
 - [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t002519|25:19]] **US solar manufacturing:** Johnson explains why he changed his mind about domestic manufacturing.
-- [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t003125|31:25]] **[[Behind-the-Meter Solar|Distributed solar]] and microgrids:** Commercial rooftops, small distribution-connected projects near [[Transmission Congestion|congestion]], and a $1.8 billion Texas program for critical facilities.
+- [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t003125|31:25]] **[[Behind-the-Meter Solar|Distributed solar]] and [[Microgrid|microgrids]]:** Commercial rooftops, small distribution-connected projects near [[Transmission Congestion|congestion]], and a $1.8 billion Texas program for critical facilities.
 
 ## Key Claims
 
@@ -125,13 +125,13 @@ It is a clear account of why [[Merchant Storage|merchant storage]] and solar cam
   > Some of the projections out there I think might be a little bit overheated right now
 - [ ] The [[Advanced Manufacturing Production Credit|Section 45X]] manufacturing credit seems very secure, according to more than a handful of Johnson's sources. (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t003046|Energy Capital Podcast 30:46]])
   > from more than a handful of sources that 45X seems very secure
-- [ ] Local or super-regional brands, not major national companies, will dominate the microgrid and distributed generation business within two to three years. **Deadline:** 2028. (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t003440|Energy Capital Podcast 34:40]])
+- [ ] Local or super-regional brands, not major national companies, will dominate the [[Microgrid|microgrid]] and distributed generation business within two to three years. **Deadline:** 2028. (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t003440|Energy Capital Podcast 34:40]])
   > we're going to see a return instead of major national brands to local, maybe even super regional brands
 
 ## Disagreements
 
 - **Oil and gas against renewables:** There is no us versus them, since oil and gas capital owns large solar developers and its skills are needed for the transition. Against: The view that clean energy must defeat the oil and gas industry (Nico Johnson, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t002126|Energy Capital Podcast 21:26]])
-- **Permitting reform that targets one technology:** Permitting should be eased across the board. A state cannot want energy dominance and squash renewables at the same time. Against: Supporters of Texas Senate Bill 819 (Doug Lewin, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t001701|Energy Capital Podcast 17:01]])
+- **[[Permitting Reform|Permitting reform]] that targets one technology:** Permitting should be eased across the board. A state cannot want energy dominance and squash renewables at the same time. Against: Supporters of Texas Senate Bill 819 (Doug Lewin, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t001701|Energy Capital Podcast 17:01]])
 - **Whether the Texas battery boom can last:** Large [[Load Growth|load growth]] can absorb new solar and storage, even if storage growth slows in the short term. Against: Johnson's point that [[Energy Arbitrage|battery arbitrage]] will eat its own lunch (Doug Lewin, [[Energy Capital Podcast 2025-05-07 Texas' Renewable Energy Growth with Suncast's Nico Johnson (Transcript)#^t001413|Energy Capital Podcast 14:13]])
 
 ## Concepts

@@ -165,7 +165,7 @@ The interview gives a vendor's view of what separates a whole-home [[Virtual Pow
 - [[Data Center]]
 - [[Speed to Power]]
 - [[Rate Base]]
-- Distributed Capacity Procurement
+- [[Distributed Capacity Procurement]]
 - [[Investment Tax Credit]]
 - [[Domestic Content Bonus]]
 - [[Prohibited Foreign Entity]]
@@ -196,7 +196,7 @@ The interview gives a vendor's view of what separates a whole-home [[Virtual Pow
 
 - Volts interview with the founders of [[Base Power]], July 2024, David Roberts (podcast, [[Volts 2026-03-18 A Tesla vet tries to master the VPP market (Transcript)#^p0002|Volts ¶2]])
 - EnergyHub white paper on levels of [[Virtual Power Plant|VPP]] readiness and the Huels test, EnergyHub (report, [[Volts 2026-03-18 A Tesla vet tries to master the VPP market (Transcript)#^p0088|Volts ¶88]])
-- Volts episode on distributed capacity procurement with Pier LaFarge, David Roberts (podcast, [[Volts 2026-03-18 A Tesla vet tries to master the VPP market (Transcript)#^p0133|Volts ¶133]])
+- Volts episode on [[Distributed Capacity Procurement|distributed capacity procurement]] with Pier LaFarge, David Roberts (podcast, [[Volts 2026-03-18 A Tesla vet tries to master the VPP market (Transcript)#^p0133|Volts ¶133]])
 
 ## Open Questions
 

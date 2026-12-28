@@ -34,7 +34,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Dan Testa hosts [[S&P Global]] Energy reporter Abbie Bennett, who gives an overview of advanced nuclear and plays her interview with Craig Bealmear, CFO of the reactor developer [[Oklo]]. Bennett says S&P analysts track more than 120 designs from about 90 developers, yet none has been commercialized in the US. Some have reached initial criticality, but none sends power to the broader grid, and experts she spoke to think many 2030s timelines are still ambitious without faster permitting or construction. She points to Ontario's Darlington project, NuScale's approved design and [[TerraPower]]'s licensed Wyoming project as leading efforts, with money and early deals coming from [[Google]], [[Meta Platforms|Meta]] and [[Amazon]]. Bealmear argues that demand is almost unconstrained and that supply is the problem. He names five constraints: [[Frequency Regulation|regulation]], fuel, the wider supply chain, construction capability and capital. Oklo targets 2028 for its first plant in Idaho, financed from its own balance sheet of more than $3 billion, and about 2030 for the first plants of a 1.2 GW project in Ohio with Meta, which has made a prepayment. He expects costs to fall as identical units repeat, and points to Vogtle 4 being cheaper and faster than Vogtle 3, although the first plant will cost more than the tenth. He gives no cost figure for either. Bennett closes on competition from large reactors: the AP1000 is no longer [[First-of-a-Kind Plant|first of a kind]], federal support for it is growing, and [[Duke Energy]] says its size may suit it better.
+Dan Testa hosts [[S&P Global]] Energy reporter Abbie Bennett, who gives an overview of advanced nuclear and plays her interview with Craig Bealmear, CFO of the reactor developer [[Oklo]]. Bennett says S&P analysts track more than 120 designs from about 90 developers, yet none has been commercialized in the US. Some have reached initial criticality, but none sends power to the broader grid, and experts she spoke to think many 2030s timelines are still ambitious without faster permitting or construction. She points to Ontario's Darlington project, NuScale's approved design and [[TerraPower]]'s licensed Wyoming project as leading efforts, with money and early deals coming from [[Google]], [[Meta Platforms|Meta]] and [[Amazon]]. Bealmear argues that demand is almost unconstrained and that supply is the problem. He names five constraints: [[Frequency Regulation|regulation]], fuel, the wider supply chain, construction capability and capital. Oklo targets 2028 for its first plant in Idaho, financed from its own balance sheet of more than $3 billion, and about 2030 for the first plants of a 1.2 GW project in Ohio with Meta, which has made a prepayment. He expects costs to fall as identical units repeat, and points to Vogtle 4 being cheaper and faster than Vogtle 3, although the first plant will cost more than the tenth. He gives no cost figure for either. Bennett closes on competition from large reactors: the [[AP1000]] is no longer [[First-of-a-Kind Plant|first of a kind]], federal support for it is growing, and [[Duke Energy]] says its size may suit it better.
 
 ## Why It Matters
 
@@ -50,7 +50,7 @@ The five constraints are a practical checklist for judging any reactor developer
 - [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t001503|15:03]] **Timeline, [[Meta Platforms|Meta]] and fuel:** First power targeted for 2028 in Idaho and around 2030 in Ohio, with several fuel options.
 - [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t002012|20:12]] **Cost claims:** Proven technology, ordinary components and repetition are meant to bring cost down.
 - [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t002322|23:22]] **Financing the first plants:** Balance sheet first, then federal loans, tax credits, [[Project Finance|project finance]] and customer prepayments.
-- [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t002758|27:58]] **Large reactors as rivals:** The AP1000 has federal support and is past the first-of-a-kind stage.
+- [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t002758|27:58]] **Large reactors as rivals:** The [[AP1000]] has federal support and is past the first-of-a-kind stage.
 
 ## Key Claims
 
@@ -84,7 +84,7 @@ The five constraints are a practical checklist for judging any reactor developer
   > the first project at Idaho Falls can be financed off of our balance sheet
 - Vogtle Unit 4 was built faster and at lower cost than Vogtle Unit 3, which Oklo's CFO uses as evidence that repeating a reactor design brings down cost and time. (Craig Bealmear, [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t002543|Energy Evolution 25:43]]; fact, high confidence)
   > did come down in terms of cost and time relative to Vogel three
-- The AP1000 has an advantage over small designs because it is no longer first of a kind, and the Trump administration offers low-interest loans to interested utilities, although utilities remain wary of such large projects. (Abbie Bennett, [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t002909|Energy Evolution 29:09]]; opinion, medium confidence)
+- The [[AP1000]] has an advantage over small designs because it is no longer first of a kind, and the Trump administration offers low-interest loans to interested utilities, although utilities remain wary of such large projects. (Abbie Bennett, [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t002909|Energy Evolution 29:09]]; opinion, medium confidence)
   > There is something to be said for the AP 1000 no longer being first of a kind
 - [[Duke Energy]]'s plans call for 1.1 GW of combined small modular and light water reactors by 2037, and its CEO said in August 2026 that the AP1000's size may suit the utility's needs better. (Abbie Bennett, [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t003014|Energy Evolution 30:14]]; fact, high confidence)
   > Duke's plans now call for 1.1 gigawatts of combined SMR and light water reactors by 2037
@@ -122,7 +122,7 @@ The five constraints are a practical checklist for judging any reactor developer
 
 ## Disagreements
 
-- **Whether federal support for the AP1000 hurts small reactor developers:** It does not make it tougher, as there is room for both, but small developers have to show that they can build in competitive time and at competitive cost. Against: The view, raised by Abbie Bennett, that large reactors crowd out small ones (Craig Bealmear, [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t001910|Energy Evolution 19:10]])
+- **Whether federal support for the [[AP1000]] hurts small reactor developers:** It does not make it tougher, as there is room for both, but small developers have to show that they can build in competitive time and at competitive cost. Against: The view, raised by Abbie Bennett, that large reactors crowd out small ones (Craig Bealmear, [[Energy Evolution 2026-09-15 AI demand is intensifying the race to build advanced nuclear reactors (Transcript)#^t001910|Energy Evolution 19:10]])
 
 ## Concepts
 
@@ -171,5 +171,5 @@ The five constraints are a practical checklist for judging any reactor developer
 - What will [[Oklo]]'s first plant cost? Bealmear says only that it is not the $3 billion held on the balance sheet.
 - How much of the plan depends on [[Nuclear Fuel Reprocessing|fuel recycling]] that is not yet licensed or built?
 - Will the Ohio plants for [[Meta Platforms|Meta]] be ordered before the Idaho plant has shown its cost and performance?
-- If utilities choose the AP1000 for its size, which customers remain for reactors of 75 to 300 MW?
+- If utilities choose the [[AP1000]] for its size, which customers remain for reactors of 75 to 300 MW?
 - Which of the 90 developers will still be funded if stock market interest keeps cooling?

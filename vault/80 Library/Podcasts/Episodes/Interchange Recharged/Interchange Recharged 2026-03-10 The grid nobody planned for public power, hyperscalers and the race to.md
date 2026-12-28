@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > LPPC's Tom Falcone argues data-center growth is an old cost-allocation problem at new scale: [[Large Load|large load]] tariffs cut speculative requests, but [[US Department of the Treasury|Treasury]] private use rules threaten [[Public Power Utility|public power]]'s growth.
@@ -48,7 +48,7 @@ It gives a [[Public Power Utility|public power]] view of data-center load, with 
 - [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t000836|8:36]] **Why data centers choose public power:** Access to local leadership, no incentive to own assets, and rural sites; new assets add rate pressure while [[Effective Spare Capacity|spare capacity]] lowers average cost.
 - [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t001152|11:52]] **Load and generation pipeline:** LPPC's 4 GW to 18 GW data-center forecast, 16 GW of added [[Large Load|large load]] and about 60 GW of planned generation by technology.
 - [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t001358|13:58]] **Large load tariffs and speculative requests:** Free first-come [[Interconnection|interconnection]] produced a land rush; commitments of about 80% of request for 12 to 20 years remove about two-thirds of requests.
-- [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t002043|20:43]] **Affordability: new costs, classes and peak:** Who pays for incremental assets, formula contracts, lumpy forecasting, interruptibility and the 50% average grid utilization.
+- [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t002043|20:43]] **Affordability: new costs, classes and peak:** Who pays for incremental assets, formula contracts, lumpy forecasting, interruptibility and the 50% average [[System Utilization|grid utilization]].
 - [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t003602|36:02]] **Clean energy, gas, nuclear and [[Carbon Capture and Storage|CCS]]:** Renewables are mostly utility-driven, firm needs fall to gas, nuclear is unlikely before 2035, and CCS depends on geography.
 - [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t004119|41:19]] **Nuclear risk and the order book:** Member nuclear projects, why first units cost most, why hyperscalers have not taken construction risk, and the federal role.
 - [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t004836|48:36]] **Build timelines and the surprise of [[Load Growth|load growth]]:** Five to seven years to build without a pipeline, permitting at state and federal levels, and capex rising from $95 billion to $170 billion.
@@ -92,7 +92,7 @@ It gives a [[Public Power Utility|public power]] view of data-center load, with 
   > really comes down in the United States mostly to natural gas
 - No LPPC member expects new nuclear to serve load before 2035; within ten years only uprates are in the forecast. (Tom Falcone, [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t003811|Interchange Recharged 38:11]]; forecast, medium confidence)
   > nobody is expecting that that nuclear is going to meet and load before 2035
-- Falcone says [[Carbon Capture and Storage|CCS]] on new gas plants has not been seen at large scale in the US and depends on proximity to geologic storage or a CO2 pipeline. (Tom Falcone, [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t003912|Interchange Recharged 39:12]]; opinion, medium confidence)
+- Falcone says [[Carbon Capture and Storage|CCS]] on new gas plants has not been seen at large scale in the US and depends on proximity to geologic storage or a [[CO2 Pipeline|CO2 pipeline]]. (Tom Falcone, [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t003912|Interchange Recharged 39:12]]; opinion, medium confidence)
   > we have not seen at large scale a CCS applied to a new natural gas facility
 - Falcone says about 10 LPPC members are pursuing nuclear in some form, including Santee Cooper's look at restarting the roughly 40%-built V.C. Summer units and NYPA's plan for 1 to 2 GW or more. (Tom Falcone, [[Interchange Recharged 2026-03-10 The grid nobody planned for public power, hyperscalers and the race to (Transcript)#^t004119|Interchange Recharged 41:19]]; fact, medium confidence)
   > about 10 of them in some way are doing it

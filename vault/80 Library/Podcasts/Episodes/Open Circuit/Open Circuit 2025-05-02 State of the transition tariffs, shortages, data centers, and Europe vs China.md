@@ -52,7 +52,7 @@ It gives a sober way to read transition headlines: check the share of final ener
 - [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t003656|36:56]] **Tariffs and the tax bill:** Clean energy credits are a likely source of savings for tax cuts, and markets may be underpricing the aim of a long-term economic rebalancing.
 - [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t004011|40:11]] **Data centers and AI:** Spending continues without proof of corporate demand. Cembalest and Shah both expect less AI power demand than forecasts suggest.
 - [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t004822|48:22]] **Europe and China:** Europe shows high renewable shares at an economic cost. China adds more of everything, and its nuclear construction may decide the fate of its coal.
-- [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t005859|58:59]] **What era is this?:** Policy swings make planning hard, energy security is gaining weight, and US gas is not infinite.
+- [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t005859|58:59]] **What era is this?:** Policy swings make planning hard, [[Energy Security|energy security]] is gaining weight, and US gas is not infinite.
 
 ## Key Claims
 
@@ -102,7 +102,7 @@ It gives a sober way to read transition headlines: check the share of final ener
   > China has effectively been investing in a lot of renewables which are meeting incremental demand growth on the grid
 - Nuclear plants cost several times more and take about twice as long to build in developed countries as in emerging ones. Cembalest does not know the cause and calls finding it one of the most important tasks for a nuclear revival. (Michael Cembalest, [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t005517|Open Circuit 55:17]]; fact, medium confidence)
   > the costs are multiples higher and the time the building time frames are doubled
-- US natural gas is not a permanent basis for energy security: measured as consumption against probable reserves, the US is in a weaker position than Qatar, Turkmenistan or Russia, Cembalest says. (Michael Cembalest, [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t010046|Open Circuit 1:00:46]]; opinion, medium confidence)
+- US natural gas is not a permanent basis for [[Energy Security|energy security]]: measured as consumption against probable reserves, the US is in a weaker position than Qatar, Turkmenistan or Russia, Cembalest says. (Michael Cembalest, [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t010046|Open Circuit 1:00:46]]; opinion, medium confidence)
   > This natural gas boom is not going to last forever
 
 ## Numbers
@@ -127,7 +127,7 @@ It gives a sober way to read transition headlines: check the share of final ener
 
 ## Mental Models
 
-- **The scorpion bowl test:** Measure the transition by the renewable share of final energy consumption. Every effort, from heat pumps to hydrogen, shows up there, so it reveals whether a boom in one technology is changing the whole system. (Michael Cembalest, [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t000740|Open Circuit 7:40]])
+- **The scorpion bowl test:** Measure the transition by the renewable share of final energy consumption. Every effort, from [[Heat Pump|heat pumps]] to hydrogen, shows up there, so it reveals whether a boom in one technology is changing the whole system. (Michael Cembalest, [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t000740|Open Circuit 7:40]])
 - **Core revenue test:** Split a clean energy company's income into what customers pay for the product and what comes from tax credits and voluntary carbon credits. If the second part carries the profit, the business rests on policy and on other companies' goals, not on its market. (Michael Cembalest, [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t001307|Open Circuit 13:07]])
 - **Arbitrage consumes itself:** A profitable price spread attracts capacity, and that capacity narrows the spread. Value a storage project on the spread that remains after others arrive, not on the spread seen today. (Michael Cembalest, [[Open Circuit 2025-05-02 State of the transition tariffs, shortages, data centers, and Europe vs China (Transcript)#^t001423|Open Circuit 14:23]])
 

@@ -98,6 +98,8 @@ It explains why, in Seiple's view, data centers put more pressure on customer pr
   > because of how expensive it's become to build new gas fire generation, renewable energy is incredibly competitive
 - Utilities were slow to adopt dynamic line ratings and topology control because these earn them less than new lines. Cost pressure and the need to connect load quickly now make them look again; [[Dominion Energy|Dominion]] is one example. (Chris Seiple, [[Interchange Recharged 2026-02-10 Building the plane while it’s flying data centers, utilities, and the (Transcript)#^t003645|Interchange Recharged 36:45]]; mechanism, medium confidence)
   > they don't make more money when they embrace those technologies and they would rather build transmission plants or new transmission lines
+- Seiple advises US renewable developers to use their state lobbying groups to watch how utility procurement rules are written, so that they are not shut out of serving [[Computational Load|data center load]], and to think about who the end customer is. (Chris Seiple, [[Interchange Recharged 2026-02-10 Building the plane while it’s flying data centers, utilities, and the (Transcript)#^t003749|Interchange Recharged 37:49]]; opinion, medium confidence)
+  > so that they're not precluded from being able to serve this load
 
 ## Numbers
 

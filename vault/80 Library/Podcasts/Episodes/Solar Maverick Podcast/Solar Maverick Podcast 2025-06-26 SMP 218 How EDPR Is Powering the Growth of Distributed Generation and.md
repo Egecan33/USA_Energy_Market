@@ -6,98 +6,121 @@ date: '2025-06-26'
 duration_min: 25
 episode_url: https://solarmaverick.podbean.com/e/smp-218-inside-edpr-s-us-strategy-distributed-generation-policy-risks-and-the-future-of-community-solar/
 transcript: '[[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)]]'
-status: seed
+guests:
+- João Barreto
+pillars:
+- generation
+- federal-policy-tax
+- project-finance-development
+- transmission-interconnection
+tags:
+- pillar/generation
+- pillar/federal-policy-tax
+- pillar/project-finance-development
+- pillar/transmission-interconnection
+signal: 2
+sources:
+- '[[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
-[[Solar Maverick Podcast]] · 2025-06-26 · [Listen](https://solarmaverick.podbean.com/e/smp-218-inside-edpr-s-us-strategy-distributed-generation-policy-risks-and-the-future-of-community-solar/) · [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)|Transcript]]
+> EDPR's distributed generation chief João Barreto says small solar is a policy business: pick a few states, learn their local rules, and rush safe-harbored projects into service before the House bill's end-2028 cliff.
 
-In this episode, Benoy Thanjan speaks with João Barreto, CEO of EDPR NA Distributed Generation, at the [[American Council on Renewable Energy|ACORE]] Finance Forum. They explore the rapid evolution of distributed generation (DG) in the U.S., community solar market trends, and how EDPR is deploying capital to meet growing clean energy demand.
+[[Solar Maverick Podcast]] · 2025-06-26 · Guests: [[João Barreto]] (Chief Executive Officer, EDPR NA Distributed Generation) · [Listen](https://solarmaverick.podbean.com/e/smp-218-inside-edpr-s-us-strategy-distributed-generation-policy-risks-and-the-future-of-community-solar/) · [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)|Transcript]]
 
-Topics Covered:
+## Summary
 
-The origin and growth of EDPR NA DG and its 12 GW+ [[Installed Capacity Rating|installed capacity]] in North America
+Benoy Thanjan interviews João Barreto, who runs EDP Renewables' North American distributed generation unit, at the [[American Council on Renewable Energy|ACORE]] Finance Forum on June 5, 2025. Barreto starts with scale: EDPR has put more than $18 billion and about 12 GW into North America since 2007, mostly utility-scale wind and solar, and added distributed generation in 2021. That unit has about 300 MW operating across 25 states and aims for 70 to 100 MW a year, centered on California behind-the-meter projects and [[Community Solar|community solar]] in New York, Illinois, Maine and Massachusetts. Both men call California's rejection of a community solar program, which would have paired solar with storage, a large lost opportunity. On storage, Barreto is cautious: tariffs cloud its cost more than solar's, and storage in New York does not pencil for him yet. On the tax bill then passed by the House, he says projects [[Placed-in-Service Date|placed in service]] by the end of 2028 still have a path. Distributed projects are quick to build and EDPR has safe-harbored equipment, so the plan is to advance good projects now and wait for policy after that. His main operating lesson is about inconsistency. [[Interconnection]] and permitting rules change from place to place, and sometimes the requirement depends on the individual official, which is why he prefers a few markets where his team is known over chasing projects nationwide. He admits that new state programs take years to appear, and says stakeholders must first be convinced that community solar will not raise utility bills.
 
-Why distributed generation is a key complement to utility-scale solar and wind
+## Why It Matters
 
-EDPR’s strategic focus on Northeast and California DG markets
+It shows how a large owner of [[Behind-the-Meter Solar|distributed solar]] reacted between the House and Senate versions of the 2025 tax bill: speed up what can be finished by 2028 and leave later investment open. The view is a developer's, and the host develops projects in New York too, so claims about lost economic activity and customer benefits come without the utility or ratepayer side.
 
-Insights on the impact of the House tax bill on renewable investment timelines
+## Episode Map
 
-The policy-driven nature of community solar, and why California’s program rollback was a missed opportunity
+- [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000316|3:16]] **EDPR in North America:** From utility-scale wind in 2007 to solar, batteries and, since 2021, distributed generation.
+- [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000524|5:24]] **Chosen markets and California's missed program:** Focus on California behind-the-meter and Northeast [[Community Solar|community solar]]; regret over California's failed program.
+- [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000832|8:32]] **Storage alongside [[Behind-the-Meter Solar|distributed solar]]:** Mostly behind the meter so far; tariffs and New York economics hold back more.
+- [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001041|10:41]] **The House tax bill:** A cliff at the end of 2028 and the value of safe-harbored equipment.
+- [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001509|15:09]] **Build or partner:** A mix of in-house greenfield development and co-development with local partners.
+- [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001724|17:24]] **What is particular to small projects:** Distribution-level [[Interconnection|interconnection]], county permitting and dependence on state policy.
+- [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001954|19:54]] **Inconsistent rules and local focus:** Requirements vary by place and even by person, so the firm concentrates on a few markets.
 
-EDPR’s balanced strategy between greenfield development and co-development partnerships
+## Key Claims
 
-The challenge of navigating [[Interconnection|interconnection]] and permitting inconsistency across the U.S.
+- EDPR directs 40% to 50% of its global investment to North America, its largest renewable market, and has invested more than $18 billion there since 2007. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000418|Solar Maverick Podcast 4:18]]; number, high confidence)
+  > we deploy 40 to 50 percent of our capital of our investment envelopes
+- EDPR's North American distributed generation unit had about 300 MW operating in June 2025 and planned to add 70 to 100 MW a year, split between behind-the-meter commercial projects and [[Community Solar|community solar]]. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000418|Solar Maverick Podcast 4:18]]; number, high confidence)
+  > Our intention is to keep growing, let's say at 70 to 100 megawatts per year
+- Although present in 25 US states, EDPR's small-project business concentrates on California for behind-the-meter commercial solar and on New York, Illinois, Maine and Massachusetts for community solar. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000626|Solar Maverick Podcast 6:26]]; fact, high confidence)
+  > our key presence is in the northeast of the country
+- Barreto calls California's failure to adopt a strong community solar program a massive lost opportunity, since the proposal drew on New York's value-based tariff and added storage; he still hopes it returns. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000731|Solar Maverick Podcast 7:31]]; opinion, medium confidence)
+  > the program that was looking to be approved was also basically leaning on the best practices in the sector
+- Tariff uncertainty in mid-2025 weighed more on [[Battery Energy Storage System|battery storage]] than on solar, so EDPR's distributed unit held back until it could see where storage costs would settle. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000940|Solar Maverick Podcast 9:40]]; opinion, medium confidence)
+  > it brings particularly more uncertainty to the storage space even more than to the solar space
+- EDPR's distributed unit found storage economics in New York hard to make work in June 2025 and kept its focus there on the solar part of the state's program. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000940|Solar Maverick Podcast 9:40]]; opinion, medium confidence)
+  > I think the economics from our perspective are challenging to pencil right now
+- Under the House tax bill as it stood in June 2025, EDPR saw being [[Placed-in-Service Date|placed in service]] by the end of 2028 as the binding condition, because it had already safe-harbored equipment and with it the [[Beginning of Construction|start of construction]]. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001256|Solar Maverick Podcast 12:56]]; fact, high confidence)
+  > our key, let's say active restriction is really the placing service condition until the end of 2028
+- [[Behind-the-Meter Solar|Distributed solar]] has an advantage when tax credits are due to expire, because it can be deployed faster than other technologies and so more of the pipeline fits before the deadline. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001256|Solar Maverick Podcast 12:56]]; mechanism, medium confidence)
+  > DG has the advantage that it's faster to deploy relatively to other technologies
+- Barreto warns that the House bill's limits on renewables would put [[Energy Security|energy security]], manufacturing and AI-driven growth at risk, because renewables could not be deployed at the speed and scale needed. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001149|Solar Maverick Podcast 11:49]]; opinion, medium confidence)
+  > the level of uh negative economic impact also to the renewable industry that the current language of the bill
+- Small solar projects connect at distribution level and are permitted mostly by counties or local bodies, so developers face different counterparties and less consistent rules than utility-scale projects. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001724|Solar Maverick Podcast 17:24]]; mechanism, high confidence)
+  > [[Interconnection|interconnection]] is different in DG than it is in utility scale
+- Community solar depends on state policy, so developers must track debates in many states, some of which have gone on for years, and be in position when a strong program finally opens. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001724|Solar Maverick Podcast 17:24]]; mechanism, high confidence)
+  > it's a policy-driven segment of the market
+- Permit requirements for small solar can depend on the individual official and not only on the agency, which is why Barreto prefers a few markets where local officials already know his team. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001954|Solar Maverick Podcast 19:54]]; opinion, high confidence)
+  > sometimes it's not the entity it's the actual person requirement for you to be comfortable with the project
+- New community solar programs stall partly because stakeholders need to be convinced that they will not raise utility bills, which Barreto blames on political rhetoric; he believes they make clean power more affordable. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t002209|Solar Maverick Podcast 22:09]]; opinion, low confidence)
+  > in the current political environment there's a lot of rhetoric that needs to be, you know, overcome
+- EDPR's distributed unit develops many projects itself, through [[Site Control|site control]], permitting and interconnection, and also co-develops with local partners that are strong in the state programs it wants to enter. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001617|Solar Maverick Podcast 16:17]]; fact, high confidence)
+  > it's a combined strategy of in-house and co-development or development partnerships
 
-How EDPR differentiates in the DG space through experience, local presence, and global customer relationships
+## Numbers
 
-Perspectives on integrating storage with DG, and current limitations in markets like New York
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| EDPR investment in North America since 2007 | more than 18 billion | $ | 2025-06 | North America | João Barreto | [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000418\|Solar Maverick Podcast 4:18]] |
+| EDPR [[Installed Capacity Rating\|installed capacity]] in North America | around 12 | GW | 2025-06 | North America | João Barreto | [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000418\|Solar Maverick Podcast 4:18]] |
+| EDPR distributed generation operating in the US | 300 | MW | 2025-06 | United States | João Barreto | [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000418\|Solar Maverick Podcast 4:18]] |
+| Planned yearly growth of EDPR's US distributed generation | 70 to 100 | MW/year | 2025-06 | United States | João Barreto | [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000418\|Solar Maverick Podcast 4:18]] |
+| Economic opportunity of one 5 MW [[Community Solar\|community solar]] project in California, trade association figure relayed by the host | 14 million | $ | 2025-05 | California | Benoy Thanjan | [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000731\|Solar Maverick Podcast 7:31]] |
 
-Key Quote:
+## Mental Models
 
-“Distributed generation is policy-driven—and understanding how to position in the right markets at the right time is what creates long-term value.” – João Barreto
+- **Depth in a few markets:** Where rules differ by county and even by official, knowledge and relationships are the scarce asset. Repeating projects in a few places reuses that asset, while chasing projects everywhere pays the learning cost each time. (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t001954|Solar Maverick Podcast 19:54]])
 
-Benoy Thanjan
+## Disagreements
 
-Benoy Thanjan is the Founder and CEO of Reneu Energy and he is also an advisor for several solar startup companies.  He has extensive project origination, development, and financial experience in the renewable energy industry and in the environmental commodities market.
+- **[[Community Solar|Community solar]] in California:** A community solar program with storage makes obvious sense for California and should have been approved. Against: The [[California Public Utilities Commission]]'s ruling of May 2024 (João Barreto, [[Solar Maverick Podcast 2025-06-26 SMP 218 How EDPR Is Powering the Growth of Distributed Generation and (Transcript)#^t000731|Solar Maverick Podcast 7:31]])
 
-This includes initial site evaluation, permitting, financing, sourcing equipment, and negotiating the long-term energy and environmental commodities off-take agreements. He manages due diligence processes on land, permitting, and utility interconnection and is in charge of financing
+## Concepts
 
-and structuring through Note to Proceed (“[[Notice to Proceed|NTP]]”) to [[Commercial Operation Date]] (“COD”). Benoy composes teams suitable for all project development and construction tasks. He is also involved in project planning and pipeline financial modeling. He has been part of all sides of the
+- [[Distributed Energy Resource]]
+- [[Behind-the-Meter Solar]]
+- [[Behind-the-Meter Storage]]
+- [[Placed-in-Service Date]]
+- [[Beginning of Construction]]
+- [[Safe-Harbored Pipeline]]
+- [[Investment Tax Credit]]
+- [[Generator Interconnection]]
+- [[Development Pipeline]]
+- [[Site Control]]
 
-transaction and this allows him to provide unique perspectives and value.
+## Entities
 
-Benoy has extensive experience in financial engineering to make solar projects profitable.
+- João Barreto (person)
+- Benoy Thanjan (person)
+- EDP Renewables North America (company)
+- [[American Council on Renewable Energy]] (organization)
+- [[California Public Utilities Commission]] (agency)
 
-Before founding Reneu Energy, he was the [[Solar Renewable Energy Certificate|SREC]] Trader in the [[Project Finance]] Group for SolarCity which merged with [[Tesla]] in 2016.  He originated SREC trades with buyers and co-developed their SREC monetization and hedging strategy with the senior management of SolarCity to move into the east coast markets.
+## Open Questions
 
-Benoy was the Vice President at Vanguard Energy Partners which is a national solar installer where he focused on project finance solutions for commercial scale solar projects.  He also worked for Ridgewood Renewable Power, a private equity fund, where he analyzed potential investments in renewable energy projects and worked on maximizing the financial return of the projects in the portfolio.  Benoy also worked on the sale of all of the renewable energy projects in Ridgewood’s portfolio.
-
-He was in the Energy Structured Finance practice for Deloitte & Touche and in Financial Advisory Services practice at Ernst & Young.  Benoy received his first experience in Finance as an intern at D.E. Shaw & Co., which is a global investment firm with 37 billion dollars in investment capital. He has a MBA in Finance from Rutgers University and a BS in Finance and Economics from the Stern School of Business at New York University.  Benoy was an Alumni Scholar at the Stern School of Business.
-
-João Salvação Barreto
-
-Chief Executive Officer, EDPR NA Distributed Generation
-
-João Salvação Barreto is the CEO of EDPR North America Distributed Generation, the [[Behind-the-Meter Solar|distributed solar]] and storage business unit of EDP Renewables NA. Promoted to this role in June 2024, Barreto leads a fast-growing platform that manages over 280 MW AC of solar and storage assets across 25 U.S. states—with substantial expansions in key markets like New York, Maine, and Illinois.
-
-He joined EDP in 2014 as part of its Global M&A and Corporate Development group. Over the next decade, he held leadership roles including Chief Commercial Officer, during which he oversaw major acquisitions such as Sunseap (now EDPR APAC) and C2 (now EDPR NA DG). He also chaired EDP’s Investment Committee from 2020 to 2023, guiding the company’s strategic investment priorities
-
-João’s professional experience spans 23 years in real estate, 13 years in medical investments, and work in the defense industry, where he built relationships with international governments and organizations
-
-He holds a degree from the Nova School of Business and Economics and is fluent in leveraging his multidisciplinary background to advance distributed solar finance, partnerships, and [[Grid Resilience|grid resilience]]
-
-Under his leadership, EDPR NA DG is focused on expanding its community solar, C&I, and behind-the-meter portfolios while emphasizing partnerships, innovation, and operational excellence. João is a frequent participant and speaker at industry finance events, including the Financial Times/Nikkei Investing in America Summit and Infocast Solar Power Finance & Investment forums, where he highlights the importance of distributed generation in the energy transition
-
-Stay Connected:
-
-Benoy Thanjan
-
-Email: info@reneuenergy.com
-
-LinkedIn: Benoy Thanjan
-
-Website: https://www.reneuenergy.com
-
-João Salvação Barreto
-
-Website:  https://www.edp.com/en
-
-Linkedin:  https://www.linkedin.com/in/joão-salvação-barreto-90929a3b/
-
-WRISE 20th Anniversary Gala
-
-Date & Time: Thursday, June 26, 2025 from 6:00 PM to 10:00 PM
-
-Location: Gotham Hall, New York City
-
-Occasion: Celebrating 20 years of championing women and underrepresented groups in the renewable & sustainable energy sector
-
-Host & Highlight: Presented by Women of Renewable Industries & Sustainable Energy (WRISE); evening includes networking, recognition of community leaders, and celebration of industry milestones
-
-The link to register is below.
-
-https://wrise20thanniversarygala.rsvpify.com/?mc_cid=2c22b50623&mc_eid=0dfa02be45&securityToken=qZn8wqQI1mC1uMRPyb08kNwbscQ23wtX
+- How much of EDPR's 70 to 100 MW a year would remain if no tax credit applied to projects finished after 2028?
+- Do [[Community Solar|community solar]] programs raise or lower bills for customers who do not subscribe?
+- Which states will open the next community solar programs, after years of debate in places such as Pennsylvania and Ohio?

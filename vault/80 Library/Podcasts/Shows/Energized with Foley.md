@@ -20,7 +20,7 @@ updated: '2026-11-02'
 
 ## Focus
 
-Energy security, tax credits and commodities from a law firm.
+[[Energy Security|Energy security]], tax credits and commodities from a law firm.
 
 ## Perspective
 

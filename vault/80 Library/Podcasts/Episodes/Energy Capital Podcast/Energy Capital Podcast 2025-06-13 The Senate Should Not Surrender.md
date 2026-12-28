@@ -31,7 +31,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-This is a solo episode in which Doug Lewin argues a position, using clips from the All-In podcast in place of a guest. He starts with investment data showing about $3 trillion of global energy spending in 2024, with $2 trillion going to power, grids, storage, nuclear and efficiency. China leads that shift, and he borrows the Financial Times term electrostate for a country that runs on electricity and controls the supply chains behind it. He then plays Interior Secretary [[Doug Burgum]], who worries about China's coal building and says the fastest new US supply before 2030 will be "[[Liquefied Natural Gas|LNG]] power plants". Lewin says no such thing exists: export terminals consume power, 700 MW at one Texas site. He also corrects Burgum's coal figure and says China is developing five times as much renewable capacity as coal. Next he plays an All-In speaker who says private firms using transferable tax credits supplied 81% of new US energy last year and that the House changed the rules at the last minute. Another clip calls energy the gating factor for growth. Lewin links this to federal debt, saying growth needs power. He rejects an all-gas grid as expensive and exposed to [[Correlated Failure|correlated failure]], notes that turbines are hard to get, and says exporting gas raises its price at home. His alternative is a mix of gas, wind, solar, storage, demand-side resources, geothermal and advanced nuclear. He does not discuss what the credits cost the budget or give any estimate of how much capacity the bill would remove.
+This is a solo episode in which Doug Lewin argues a position, using clips from the All-In podcast in place of a guest. He starts with investment data showing about $3 trillion of global energy spending in 2024, with $2 trillion going to power, grids, storage, nuclear and efficiency. China leads that shift, and he borrows the Financial Times term [[Electrostate|electrostate]] for a country that runs on electricity and controls the supply chains behind it. He then plays Interior Secretary [[Doug Burgum]], who worries about China's coal building and says the fastest new US supply before 2030 will be "[[Liquefied Natural Gas|LNG]] power plants". Lewin says no such thing exists: export terminals consume power, 700 MW at one Texas site. He also corrects Burgum's coal figure and says China is developing five times as much renewable capacity as coal. Next he plays an All-In speaker who says private firms using transferable tax credits supplied 81% of new US energy last year and that the House changed the rules at the last minute. Another clip calls energy the gating factor for growth. Lewin links this to federal debt, saying growth needs power. He rejects an all-gas grid as expensive and exposed to [[Correlated Failure|correlated failure]], notes that turbines are hard to get, and says exporting gas raises its price at home. His alternative is a mix of gas, wind, solar, storage, demand-side resources, geothermal and advanced nuclear. He does not discuss what the credits cost the budget or give any estimate of how much capacity the bill would remove.
 
 ## Why It Matters
 
@@ -39,8 +39,8 @@ It is a clear record of the competitiveness argument made for keeping clean ener
 
 ## Episode Map
 
-- [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000000|0:00]] **The bill and what is at stake:** Lewin says the House-passed reconciliation bill affects the whole economy and not only renewable energy.
-- [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000132|1:32]] **Global investment and the electrostate:** He cites investment and capacity data and a Financial Times article on China's electricity strategy.
+- [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000000|0:00]] **The bill and what is at stake:** Lewin says the House-passed [[Budget Reconciliation|reconciliation bill]] affects the whole economy and not only renewable energy.
+- [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000132|1:32]] **Global investment and the [[Electrostate|electrostate]]:** He cites investment and capacity data and a Financial Times article on China's electricity strategy.
 - [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000551|5:51]] **Burgum on China and coal:** A clip of the Interior Secretary leads to a correction of his coal figure and a comparison with China's solar additions.
 - [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000910|9:10]] **The [[Liquefied Natural Gas|LNG]] power plant claim:** Lewin rejects the idea that LNG plants will supply the grid, because export terminals are large consumers of power.
 - [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t001110|11:10]] **Private capital and transferable credits:** All-In speakers criticize the House changes; Lewin warns of a capacity crunch if the bill passes.
@@ -51,7 +51,7 @@ It is a clear record of the competitiveness argument made for keeping clean ener
 
 - Global energy investment was about $3 trillion in 2024, with about $1 trillion in oil and gas and $2 trillion in power, a group that includes renewables, grids, storage, nuclear and efficiency. (Doug Lewin, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000132|Energy Capital Podcast 1:32]]; number, medium confidence)
   > global investment in energy is about $3 trillion in 2024. 1 trillion in oil and gas and 2 trillion in power production
-- Lewin borrows the word electrostate from a May 2025 Financial Times article: a country whose energy comes increasingly from electricity and that has power over the markets for the materials behind it, as opposed to a petrostate. (Doug Lewin, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000259|Energy Capital Podcast 2:59]]; mechanism, high confidence)
+- Lewin borrows the word [[Electrostate|electrostate]] from a May 2025 Financial Times article: a country whose energy comes increasingly from electricity and that has power over the markets for the materials behind it, as opposed to a petrostate. (Doug Lewin, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000259|Energy Capital Podcast 2:59]]; mechanism, high confidence)
   > it's the first time that I have heard the phrase electrostate
 - Interior Secretary [[Doug Burgum]] said China brought on about 95 GW of coal power in 2024. Lewin replies that this was construction started, and that completed coal was somewhere between 30 and 50 GW. (Doug Lewin, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000732|Energy Capital Podcast 7:32]]; number, medium confidence)
   > they commenced construction on 95, but what they actually built was about 30 or 40
@@ -65,7 +65,7 @@ It is a clear record of the competitiveness argument made for keeping clean ener
   > where there's not enough pipeline capacity, they might liquefy some natural gas and then use it in the winter
 - An All-In podcast speaker said 81% of the energy added in the United States last year came from private firms using short-term power sources with a tax credit and a [[Transferable Tax Credit Market|transfer market]], a system large investors rely on to move capital. (Unclear speaker, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t001110|Energy Capital Podcast 11:10]]; number, low confidence)
   > 81% of the incremental energy that's generated in the United States last year came from private enterprises
-- Lewin says passing the House version of the 2025 reconciliation bill would remove private capital's ability to invest in new power capacity just as a shortage approaches. He gives no estimate of the capacity lost. (Doug Lewin, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t001216|Energy Capital Podcast 12:16]]; opinion, low confidence)
+- Lewin says passing the House version of the 2025 [[Budget Reconciliation|reconciliation bill]] would remove private capital's ability to invest in new power capacity just as a shortage approaches. He gives no estimate of the capacity lost. (Doug Lewin, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t001216|Energy Capital Podcast 12:16]]; opinion, low confidence)
   > the bill that just moved through the House will take away the ability for private capital to invest in power capacity
 - David Friedberg argued on the All-In podcast that energy is the gating factor for growth, because gains from automation and other new technology cannot happen without enough power. (David Friedberg, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t001658|Energy Capital Podcast 16:58]]; opinion, medium confidence)
   > you can't have the labor savings without the energy and the productivity improvements without the energy
@@ -93,7 +93,7 @@ It is a clear record of the competitiveness argument made for keeping clean ener
 
 ## Mental Models
 
-- **Electrostate against petrostate:** Countries can seek energy security by owning fuel or by running the economy on electricity and controlling the equipment and materials that make it. The second path suits a country without oil of its own. (Doug Lewin, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000402|Energy Capital Podcast 4:02]])
+- **[[Electrostate]] against petrostate:** Countries can seek [[Energy Security|energy security]] by owning fuel or by running the economy on electricity and controlling the equipment and materials that make it. The second path suits a country without oil of its own. (Doug Lewin, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t000402|Energy Capital Podcast 4:02]])
 - **A generation mix as an investment portfolio:** Every resource has a weakness. Holding only one means a single cause can take out the whole system, so value lies in combining sources that fail for different reasons. (Doug Lewin, [[Energy Capital Podcast 2025-06-13 The Senate Should Not Surrender (Transcript)#^t002102|Energy Capital Podcast 21:02]])
 
 ## Predictions
@@ -124,7 +124,7 @@ It is a clear record of the competitiveness argument made for keeping clean ener
 - [[Winter Storm Uri]]
 - [[Winter Storm Elliott]]
 - [[Winter Peaking]]
-- Electrostate
+- [[Electrostate]]
 
 ## Entities
 

@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Hyperscalers leaning on gas plants for data centers are offsetting the emissions with on-site [[Carbon Capture and Storage|CCS]], colocated renewables and storage, and nuclear restarts and [[Small Modular Reactor|SMR]] offtake, with most of the clean supply arriving 2028 or later.
@@ -33,7 +33,7 @@ updated: '2026-11-04'
 
 ## Summary
 
-Housley Carr's [[RBN Energy|RBN]] blog (audio, July 22, 2026) closes a three-part series on how [[Amazon]], [[Google]], [[Meta Platforms|Meta]] and [[Microsoft]] reconcile heavy reliance on gas-fired generation for new data centers with their net-zero goals. Part 2 covered certified low-methane gas certificates; this part covers three other approaches. First, [[Carbon Capture and Storage|carbon capture]] and sequestration: Nscale's 8 GW Monarch campus in West Virginia plans to capture CO2 into 800 million metric tons of secured pore space, with Class VI approvals expected in Q2 2027; Google buys most output of the 400 MW Broadwing Energy Center in Decatur, Illinois, which will sequester more than 90% of its CO2 in an existing Class VI well. [[Chevron Corporation|Chevron]]'s 2.67 GW behind-the-meter Project Kilby for Microsoft in Reeves County starts without CCS in 2028 but uses [[GE Vernova]] 7HA turbines designed for retrofit, while [[ExxonMobil]]'s [[US Gulf Coast|Gulf Coast]] project of at least 1.5 GW would use CCS from the start via its CO2 pipeline network. Second, wind, solar and geothermal: intermittency rules out wind and solar for 24/7 [[Data Center|data center]] supply, so new projects pair with batteries, and hyperscalers site renewables near campuses to reduce [[Power Burn|gas burn]]. Examples are Amazon's 1.2 GW solar plus 1.2 GW storage Sunstone site in Oregon, Google and [[Fervo Energy|Fervo]]'s framework for up to 3 GW of geothermal by 2033, and Google's anchor stake in the 2.5 GW Steel River solar project in Arkansas. Natural State Renewables' Project Nimbus in Arkansas shows a hybrid path: modular gas first, then BECCS and [[Combined-Cycle Gas Turbine|CCGT]] plants, reaching 1 GW or more by the early 2030s. Third, nuclear: restarts of Crane (835 MW, 2028) and [[Duane Arnold Restart|Duane Arnold]] (615 MW, 2029), Amazon's up to 1.9 GW from Susquehanna, and [[Small Modular Reactor|SMR]] backing by Amazon ([[X-energy]]), Google ([[Kairos Power|Kairos]]) and Meta ([[TerraPower]] Natrium, 2.8 GW). The final passages are a song note with no energy content.
+Housley Carr's [[RBN Energy|RBN]] blog (audio, July 22, 2026) closes a three-part series on how [[Amazon]], [[Google]], [[Meta Platforms|Meta]] and [[Microsoft]] reconcile heavy reliance on gas-fired generation for new data centers with their net-zero goals. Part 2 covered certified low-methane gas certificates; this part covers three other approaches. First, [[Carbon Capture and Storage|carbon capture]] and sequestration: Nscale's 8 GW Monarch campus in West Virginia plans to capture CO2 into 800 million metric tons of secured pore space, with Class VI approvals expected in Q2 2027; Google buys most output of the 400 MW Broadwing Energy Center in Decatur, Illinois, which will sequester more than 90% of its CO2 in an existing [[Class VI Well|Class VI well]]. [[Chevron Corporation|Chevron]]'s 2.67 GW behind-the-meter Project Kilby for Microsoft in Reeves County starts without CCS in 2028 but uses [[GE Vernova]] 7HA turbines designed for retrofit, while [[ExxonMobil]]'s [[US Gulf Coast|Gulf Coast]] project of at least 1.5 GW would use CCS from the start via its [[CO2 Pipeline|CO2 pipeline]] network. Second, wind, solar and geothermal: intermittency rules out wind and solar for 24/7 [[Data Center|data center]] supply, so new projects pair with batteries, and hyperscalers site renewables near campuses to reduce [[Power Burn|gas burn]]. Examples are Amazon's 1.2 GW solar plus 1.2 GW storage Sunstone site in Oregon, Google and [[Fervo Energy|Fervo]]'s framework for up to 3 GW of geothermal by 2033, and Google's anchor stake in the 2.5 GW Steel River solar project in Arkansas. Natural State Renewables' Project Nimbus in Arkansas shows a hybrid path: modular gas first, then BECCS and [[Combined-Cycle Gas Turbine|CCGT]] plants, reaching 1 GW or more by the early 2030s. Third, nuclear: restarts of Crane (835 MW, 2028) and [[Duane Arnold Restart|Duane Arnold]] (615 MW, 2029), Amazon's up to 1.9 GW from Susquehanna, and [[Small Modular Reactor|SMR]] backing by Amazon ([[X-energy]]), Google ([[Kairos Power|Kairos]]) and Meta ([[TerraPower]] Natrium, 2.8 GW). The final passages are a song note with no energy content.
 
 ## Why It Matters
 
@@ -44,7 +44,7 @@ Hyperscaler decarbonization claims increasingly rest on project-specific measure
 - [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000002|0:02]] **Gas is king, but hyperscalers want offsets:** Gas-fired generation dominates near-term [[Data Center|data center]] supply; [[Amazon]], [[Google]], [[Meta Platforms|Meta]] and [[Microsoft]] are adding [[Carbon Capture and Storage|CCS]], renewables and nuclear to mitigate it. Third part of a series; Part 2 covered certified low-methane gas certificates.
 - [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000208|2:08]] **Carbon capture and sequestration:** Nscale's Monarch campus and Google's Broadwing offtake use Class VI sequestration; [[Chevron Corporation|Chevron]]'s Project Kilby is retrofit-ready only; [[ExxonMobil]]'s [[US Gulf Coast|Gulf Coast]] project will use CCS from the start.
 - [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000434|4:34]] **Wind, solar and geothermal:** Intermittency pushes new wind and solar to pair with batteries; examples from Amazon (Sunstone), Google and [[Fervo Energy|Fervo]] (geothermal framework) and Google and [[Cypress Creek Renewables|Cypress Creek]] (Steel River).
-- [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000637|6:37]] **Project Nimbus hybrid:** A three-phase Arkansas campus moving from modular gas generators to BECCS plus [[Combined-Cycle Gas Turbine|CCGT]], reaching 1 GW or more by the early 2030s, pending a Class VI well approval in mid-2027.
+- [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000637|6:37]] **Project Nimbus hybrid:** A three-phase Arkansas campus moving from modular gas generators to BECCS plus [[Combined-Cycle Gas Turbine|CCGT]], reaching 1 GW or more by the early 2030s, pending a [[Class VI Well|Class VI well]] approval in mid-2027.
 - [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000741|7:41]] **Nuclear restarts and SMRs:** Crane, Susquehanna and [[Duane Arnold Restart|Duane Arnold]] contracts, plus [[Small Modular Reactor|SMR]] backing by Amazon with [[X-energy]], Google with [[Kairos Power]] and Meta with [[TerraPower]].
 - [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000949|9:49]] **Song note:** History of Beyonce's 'Flawless'; no energy content.
 
@@ -52,7 +52,7 @@ Hyperscaler decarbonization claims increasingly rest on project-specific measure
 
 - Major hyperscalers ([[Amazon]], [[Google]], [[Meta Platforms|Meta]], [[Microsoft]]) rely heavily on gas-fired generation for near-term [[Data Center|data center]] power, which conflicts with their long-stated net-zero GHG goals, so they are adopting mitigation measures. (Housley Carr, [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000107|RBN Energy Blogcast 1:07]]; opinion, medium confidence)
   > these gas-dependent plans conflict head on with the company's long stated net zero goals
-- Nscale, developer of the 8 GW Monarch Compute Campus in West Virginia, plans to capture CO2 from on-site gas-fired units and store it in 800 million metric tons of already secured pore space; Class VI well permit applications were filed in 2024 with approvals expected in Q2 2027. (Housley Carr, [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000208|RBN Energy Blogcast 2:08]]; fact, medium confidence)
+- Nscale, developer of the 8 GW Monarch Compute Campus in West Virginia, plans to capture CO2 from on-site gas-fired units and store it in 800 million metric tons of already secured pore space; [[Class VI Well|Class VI well]] permit applications were filed in 2024 with approvals expected in Q2 2027. (Housley Carr, [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000208|RBN Energy Blogcast 2:08]]; fact, medium confidence)
   > utilize 800 million metric tons of already secured CO2 pore space
 - Google has a long-term agreement to buy most of the output of the new 400 MW gas-fired Broadwing Energy Center in Decatur, Illinois, developed by Low Carbon Infrastructure (an I Squared Capital portfolio company), which will capture and sequester more than 90% of its CO2 in an existing on-site Class VI well. (Housley Carr, [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000208|RBN Energy Blogcast 2:08]]; fact, high confidence)
   > More than 90% of the plant's CO2 will be captured and sequestered
@@ -60,7 +60,7 @@ Hyperscaler decarbonization claims increasingly rest on project-specific measure
   > The electricity produced at the plant will flow into the regional grid
 - [[Chevron Corporation|Chevron]]'s Project Kilby is a planned 2.67 GW [[Behind-the-Meter Gas Generation|behind-the-meter gas]]-fired complex in Reeves County, Texas ([[Delaware Basin]]), to power a colocated Microsoft data center; it will start in 2028 without [[Carbon Capture and Storage|CCS]], but its [[GE Vernova]] 7HA turbines are designed for later CCS retrofit. (Housley Carr, [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000311|RBN Energy Blogcast 3:11]]; fact, high confidence)
   > its massive power complex will not be connected to CCS
-- [[ExxonMobil]] is in front-end engineering design for a behind-the-meter gas-fired complex at an unidentified [[US Gulf Coast|Gulf Coast]] site to supply at least 1.5 GW to nearby data centers, using CCS from the start with CO2 fed into its coastal CO2 pipeline and sequestration network. (Housley Carr, [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000311|RBN Energy Blogcast 3:11]]; fact, high confidence)
+- [[ExxonMobil]] is in front-end engineering design for a behind-the-meter gas-fired complex at an unidentified [[US Gulf Coast|Gulf Coast]] site to supply at least 1.5 GW to nearby data centers, using CCS from the start with CO2 fed into its coastal [[CO2 Pipeline|CO2 pipeline]] and sequestration network. (Housley Carr, [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000311|RBN Energy Blogcast 3:11]]; fact, high confidence)
   > will employ CCS from the get-go
 - The intermittency of wind and solar has precluded their use for the 24/7 supply data centers need, so many new wind and solar projects are being built with [[Battery Energy Storage System|battery storage]] nearby to shift output. (Housley Carr, [[RBN Energy Blogcast 2026-07-22 Flawless – Hyperscalers Add Carbon Capture, Renewables and Nuclear to (Transcript)#^t000434|RBN Energy Blogcast 4:34]]; mechanism, medium confidence)
   > The intermittent nature of wind and solar power production
@@ -133,9 +133,9 @@ Hyperscaler decarbonization claims increasingly rest on project-specific measure
 - [[Hyperscale Data Center]]
 - [[Data Center]]
 - [[Carbon Capture and Storage]]
-- Class VI Well
-- Geologic CO2 Storage
-- CO2 Pipeline
+- [[Class VI Well]]
+- [[Geologic CO2 Storage]]
+- [[CO2 Pipeline]]
 - [[Behind-the-Meter Gas Generation]]
 - [[Battery Energy Storage System]]
 - [[Co-Located Storage]]
@@ -146,7 +146,7 @@ Hyperscaler decarbonization claims increasingly rest on project-specific measure
 - [[Duane Arnold Restart]]
 - [[Small Modular Reactor]]
 - [[Power Purchase Agreement]]
-- Certified Low-Leak Natural Gas
+- [[Certified Low-Leak Natural Gas]]
 
 ## Entities
 

@@ -53,7 +53,7 @@ It sets out honestly what has to be true for [[Pumped Storage Hydropower|pumped 
 
 - The US has 43 operating [[Pumped Storage Hydropower|pumped storage]] projects with 23 GW of capacity, and the last major one was built more than 30 years ago. (Erik Steimle, [[Volts 2025-01-22 What's the deal with pumped-hydro energy storage (Transcript)#^p0006|Volts ¶6]]; fact, high confidence)
   > There are 43 pumped storage projects that are in operation in the US — 23 gigawatts
-- Steimle says pumped storage accounts for over 90% of US utility-scale storage. This looks out of date for early 2025: from outside knowledge, battery capacity in the US had already passed pumped storage in gigawatts by then. (Erik Steimle, [[Volts 2025-01-22 What's the deal with pumped-hydro energy storage (Transcript)#^p0006|Volts ¶6]]; number, low confidence)
+- Steimle says pumped storage accounts for over 90% of US utility-scale storage. This looks out of date for early 2025, since battery capacity in the US had already passed pumped storage in gigawatts. Checked 2026-12-28 against [[S&P Global]] (September 2024): over 23.5 GW of batteries in August 2024, against under 23.3 GW of pumped storage. (Erik Steimle, [[Volts 2025-01-22 What's the deal with pumped-hydro energy storage (Transcript)#^p0006|Volts ¶6]]; number, low confidence)
   > Pumped storage accounts for currently over 90% of the country's utility-scale storage
 - Closed-loop pumped storage moves one fill of water between two lined artificial reservoirs, so it does not disturb a river, is typically easier to permit and can be built in more places than traditional [[Conventional Hydropower|hydropower]]. (Erik Steimle, [[Volts 2025-01-22 What's the deal with pumped-hydro energy storage (Transcript)#^p0012|Volts ¶12]]; mechanism, high confidence)
   > the water is just moving back and forth between two artificial ponds based on the demands of the grid
@@ -87,7 +87,7 @@ It sets out honestly what has to be true for [[Pumped Storage Hydropower|pumped 
   > you're looking at a four to five-year permitting timeframe and then a four to five-year period of time after permitting
 - Federal regulators assess closed-loop pumped storage through the same process as a large dam on a river, although its impacts are much smaller, according to Steimle; he says this is why permitting takes so long. (Erik Steimle, [[Volts 2025-01-22 What's the deal with pumped-hydro energy storage (Transcript)#^p0116|Volts ¶116]]; mechanism, medium confidence)
   > They are still assessed the same way. You still have to go through the same process
-- An effort in the previous Congress to cut closed-loop pumped storage permitting to three years failed together with wider permitting reform. (Erik Steimle, [[Volts 2025-01-22 What's the deal with pumped-hydro energy storage (Transcript)#^p0124|Volts ¶124]]; fact, high confidence)
+- An effort in the previous Congress to cut closed-loop pumped storage permitting to three years failed together with wider [[Permitting Reform|permitting reform]]. (Erik Steimle, [[Volts 2025-01-22 What's the deal with pumped-hydro energy storage (Transcript)#^p0124|Volts ¶124]]; fact, high confidence)
   > its potential to reduce that total permitting timeline to three years
 - Rye's Goldendale project in Washington State is designed for 1,200 MW and 12 hours with two 60-acre ponds; Steimle says that could supply every residence in Seattle for 12 hours. (Erik Steimle, [[Volts 2025-01-22 What's the deal with pumped-hydro energy storage (Transcript)#^p0142|Volts ¶142]]; number, high confidence)
   > this is a 1200 megawatt, 12-hour project. The largest features are just two 60-acre ponds
@@ -166,5 +166,5 @@ It sets out honestly what has to be true for [[Pumped Storage Hydropower|pumped 
 - What will lithium-ion cost for 12 hours or more when the first new [[Pumped Storage Hydropower|pumped storage]] plants open in the 2030s?
 - Which US utility will sign the first long-term contract that lets a closed-loop project start construction?
 - Would a three-year permit process be enough, when the years after permitting take as long again?
-- Who opposes these projects? Steimle names no opponents; from outside knowledge, the Yakama Nation has objected to Goldendale because of cultural sites.
+- Who opposes these projects? Steimle names no opponents. Checked 2026-12-28 against the Yakama Nation's release of January 23, 2026: it objects to Goldendale because of cultural sites.
 - How does the levelized cost compare with lithium-ion over a 20 to 30 year contract and not over 100 years?

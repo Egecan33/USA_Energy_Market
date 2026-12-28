@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > A single capacity price paid to new and existing plants alike cannot survive fast [[Load Growth|load growth]] politically, so new supply will be paid for outside the markets and capacity prices for incumbents will disappoint.
@@ -93,7 +93,7 @@ For anyone underwriting capacity revenue or a [[Merchant Tail|merchant tail]] in
   > we're going to curtail you unless you show us that you brought generation along for the ride.
 - If bring-your-own-generation rules spread widely, new generation is compensated outside the markets and capacity markets clear only existing generation, giving much lower prices than incumbent owners hope for. (Brent Nelson, [[Currents 2026-08-27 Ep362 Load Growth and the Future of Capacity Markets (Transcript)#^t001206|Currents 12:06]]; forecast, medium confidence)
   > what's left in the markets is no longer a new generation. It's all the existing generation
-- Load growth outside data centers differs by place: Texas has new [[Liquefied Natural Gas|LNG]], industrial and manufacturing load, some areas still decline, and replacing resistance heating with heat pumps can reduce heating demand. (Brent Nelson, [[Currents 2026-08-27 Ep362 Load Growth and the Future of Capacity Markets (Transcript)#^t001307|Currents 13:07]]; fact, medium confidence)
+- Load growth outside data centers differs by place: Texas has new [[Liquefied Natural Gas|LNG]], industrial and manufacturing load, some areas still decline, and replacing [[Electric Resistance Heating|resistance heating]] with [[Heat Pump|heat pumps]] can reduce heating demand. (Brent Nelson, [[Currents 2026-08-27 Ep362 Load Growth and the Future of Capacity Markets (Transcript)#^t001307|Currents 13:07]]; fact, medium confidence)
   > moving to heat pumps actually gives you a reduction in heating demand.
 - Even with bring-your-own-generation rules for large loads, organic growth from smaller loads still needs a way to pay for new generation. (Brent Nelson, [[Currents 2026-08-27 Ep362 Load Growth and the Future of Capacity Markets (Transcript)#^t001307|Currents 13:07]]; opinion, medium confidence)
   > you still have a structural market problem for um organic load growth and smaller loads.

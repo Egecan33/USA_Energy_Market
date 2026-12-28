@@ -33,11 +33,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-David Roberts interviews Colin Campbell, chief technology officer of [[Redwood Materials]], about Redwood Energy, which wires used electric vehicle packs into grid-scale storage before recycling them. The old objection was variety: every pack differs in chemistry, wear and software. Campbell says two choices solved it. Redwood does not open the packs, since labor would kill the economics, and it connects each one to a box it calls a universal translator, which controls voltage and power pack by pack and speaks each maker's protocol. Grid duty is gentle compared with driving, so no liquid cooling is needed, and sites are spread out, which lowers installed cost, eases swaps and lets a burning pack stop on its own. Testing takes under a minute and more than nine in ten packs pass. The remaining capacity is worth at least as much as the metals. Since a year or about 500 cycles is enough to pay, exact knowledge of battery health is unnecessary. Redwood claims to beat new lithium-ion systems on installed cost over life, without giving a number. Because its energy is cheap while power electronics cost the same, its edge grows with duration, and the first model was a 24-hour system. The pilot in Nevada, 12 MW and 63 MWh with solar and no grid connection, feeds two small [[Crusoe]] data centers and took about four months to build. Campbell expects projects five to ten times larger. Redwood receives about 5 GWh of batteries a year, which he sets against roughly 50 GWh of US storage additions, and supply should grow as cars made today retire in about a decade.
+David Roberts interviews Colin Campbell, chief technology officer of [[Redwood Materials]], about Redwood Energy, which wires used electric vehicle packs into grid-scale storage before recycling them. The old objection was variety: every pack differs in chemistry, wear and software. Campbell says two choices solved it. Redwood does not open the packs, since labor would kill the economics, and it connects each one to a box it calls a universal translator, which controls voltage and power pack by pack and speaks each maker's protocol. Grid duty is gentle compared with driving, so no liquid cooling is needed, and sites are spread out, which lowers installed cost, eases swaps and is meant to let a burning pack burn out on its own. Testing takes under a minute and a share in the high 90s percent passes the first time. The remaining capacity is worth at least as much as the metals. Since a year or about 500 cycles is enough to pay, exact knowledge of battery health is unnecessary. Redwood claims to beat new lithium-ion systems on installed cost over life, without giving a number. Because its energy is cheap while power electronics cost the same, its edge grows with duration, and the first model was a 24-hour system. The pilot in Nevada, 12 MW and 63 MWh with solar and no grid connection, feeds two small [[Crusoe]] data centers and took about four months to build. Several projects five to ten times larger or more are lined up across the country, some of them grid-connected. Redwood receives about 5 GWh of batteries a year, which he sets against roughly 50 GWh of US storage additions, and supply should grow as cars made today retire in about a decade.
 
 ## Why It Matters
 
-If used packs are close to free and duration is where they win, second-life storage competes for the long-duration and [[Off-Grid Data Center|off-grid data center]] market instead of the crowded four-hour market. It also changes recycling economics, since residual capacity may be worth more than metals. The evidence is one pilot that had run for two or three months, described by the company's own CTO, and no price was given.
+If used packs are close to free and duration is where they win, second-life storage becomes a contender for long-duration and [[Off-Grid Data Center|off-grid data center]] projects, while Campbell says it also competes at two and four hours. It also changes recycling economics, since residual capacity may be worth more than metals. The evidence is one pilot that had run for two or three months, described by the company's own CTO, and no price was given.
 
 ## Episode Map
 
@@ -46,7 +46,7 @@ If used packs are close to free and duration is where they win, second-life stor
 - [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0057|¶57]] **Site design, density and safety:** Spread-out sites lower cost, simplify pack swaps and allow passive fire safety.
 - [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0085|¶85]] **Ownership and logistics:** Any commercial structure works as long as Redwood gets the packs back for recycling.
 - [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0091|¶91]] **Cost against new batteries:** Cheap energy plus a simpler balance of system gives an edge that grows with duration.
-- [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0103|¶103]] **The Nevada microgrid and data centers:** An off-grid solar and storage plant serves modular data centers and was built in about four months.
+- [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0103|¶103]] **The Nevada [[Microgrid|microgrid]] and data centers:** An off-grid solar and storage plant serves modular data centers and was built in about four months.
 - [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0143|¶143]] **Collecting packs and working with GM:** Sources are scattered, transport is cheap, and new batteries could one day enter the same system.
 - [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0159|¶159]] **Design for recycling:** Campbell expects bulk processing to win over packs designed for disassembly.
 - [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0169|¶169]] **How big it could get:** Redwood's inflow equals 10 to 15 percent of the storage market now, with much larger projects lined up.
@@ -63,13 +63,13 @@ If used packs are close to free and duration is where they win, second-life stor
   > it’s ready for battery packs anywhere from 200 to 900 volts
 - Redwood handles more than 70 to 80 percent of the lithium-ion batteries recycled in the US, counting all types and not only car packs. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0030|Volts ¶30]]; number, medium confidence)
   > It’s north of 70 or 80%
-- Redwood needs no precise measure of a used pack's health, because the economics work with little remaining [[Cycle Aging|cycle life]]. A test of under a minute sorts packs, and more than nine in ten pass. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0046|Volts ¶46]]; mechanism, high confidence)
+- Redwood needs no precise measure of a used pack's health, because the economics work with little remaining [[Cycle Aging|cycle life]]. A test of under a minute sorts packs, and a share in the high 90s percent is accepted on the first pass. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0046|Volts ¶46]]; mechanism, high confidence)
   > you don’t need that much cycle life out of a used battery in order for it to make economic sense to put it into service
 - The storage value left in a retired EV pack equals or exceeds the value of its recovered metals, and may be several times greater. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0054|Volts ¶54]]; opinion, medium confidence)
   > equal to or greater and maybe several times greater
 - Where land is cheap, a storage site with lower energy density costs less per installed kilowatt-hour, because widely spaced packs need less care and are easier to service. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0062|Volts ¶62]]; mechanism, medium confidence)
   > you would actually get a lower cost dollars per kilowatt-hour installed with less energy density
-- Redwood designs second-life sites for passive safety: if one pack burns, the fire stops there without sprinklers or a fire crew. No [[Thermal Runaway|thermal runaway]] had occurred as of October 2025. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0066|Volts ¶66]]; fact, medium confidence)
+- Redwood designs second-life sites for [[Passive Safety|passive safety]]: if one pack burns, the fire stops there without sprinklers or a fire crew. No [[Thermal Runaway|thermal runaway]] had occurred as of October 2025. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0066|Volts ¶66]]; fact, medium confidence)
   > if you do have a fire for whatever reason, that it stops on its own, that no fire response is needed
 - Redwood does not yet know how long second-life packs last, but says one year or about 500 cycles of service is enough to make the business work. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0074|Volts ¶74]]; fact, medium confidence)
   > if we deploy them for a year, for 500 cycles, something like that, that makes sense
@@ -77,12 +77,14 @@ If used packs are close to free and duration is where they win, second-life stor
   > Yes, we can, and that’s installed over life. So there’s a little bit of pack replacement that has to happen
 - Because second-life energy is cheap while power electronics cost the same, the advantage over new batteries grows with duration: competitive at two and four hours, strongest at eight hours and beyond. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0100|Volts ¶100]]; mechanism, medium confidence)
   > we have a real advantage for eight-hour and beyond energy storage
-- Redwood's Nevada pilot is a 12 MW, 63 MWh [[Second-Life Battery|second-life battery]] charged by solar with no grid connection, serving 2 to 3 MW of data centers. The company calls it the largest microgrid in North America. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0106|Volts ¶106]]; fact, high confidence)
+- Redwood's Nevada pilot is a 12 MW, 63 MWh [[Second-Life Battery|second-life battery]] charged by solar with no grid connection, serving 2 to 3 MW of data centers. The company calls it the largest [[Microgrid|microgrid]] in North America. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0106|Volts ¶106]]; fact, high confidence)
   > it’s a 12-megawatt AC, 63-megawatt-hour grid supporting about 2 or 3 megawatts of data centers and run by solar
 - Redwood's off-grid solar and storage plant went from bare ground to full operation in about four months. Campbell expects 12 to 18 months for projects in general, depending on scale. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0124|Volts ¶124]]; fact, high confidence)
   > the one we built from empty dirt pad to fully commissioned was like four months
 - [[Hybrid Power Plant|Solar plus storage]] can start a [[Data Center|data center]] while its owner waits for a grid [[Interconnection|interconnection]] or a gas turbine, both of which take longer to arrive. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0116|Volts ¶116]]; mechanism, medium confidence)
   > You can go set up a data center quite quickly and run it off solar and storage while you wait for your grid interconnection
+- Large batteries paired with a data center could make both its uninterruptible power supplies and its diesel generators obsolete, whatever the site's main power source is. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0112|Volts ¶112]]; opinion, low confidence)
+  > We can make both of those things obsolete
 - Second-life packs need no liquid cooling on the grid, even in a desert summer, because the fastest discharge takes about two hours instead of the 20 minutes of a fast charge. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0132|Volts ¶132]]; mechanism, high confidence)
   > if we’re discharging, say at the fastest, over two hours, that’s pretty chill for a battery
 - The hard part of battery collection is the number of places packs end up, such as junkyards, dealers and homes. Transport cost itself is a small part of the problem. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0152|Volts ¶152]]; mechanism, medium confidence)
@@ -91,6 +93,8 @@ If used packs are close to free and duration is where they win, second-life stor
   > having packs be disassembled by hand or even with automation, the sort of design for recyclability, that’s pretty expensive
 - Redwood receives about 5 GWh of batteries a year, which Campbell compares with about 50 GWh of US storage installed in 2025, so its current inflow could serve 10 to 15 percent of the market. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0184|Volts ¶184]]; number, medium confidence)
   > we’re receiving something like 5 gigawatt-hours a year. And I think the US put 50 into service this year
+- Land for the batteries is not the constraint on off-grid solar and storage: at Redwood's Nevada pilot the battery field takes about one tenth of the area of the solar array, and Campbell says it could be one twentieth or one thirtieth. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0186|Volts ¶186]]; number, medium confidence)
+  > If you look at the size of the battery compared to the size of the solar array, it’s 1/10 the size
 - If balance-of-system cost falls far enough, Redwood's design would not need used batteries at all and could compete as a general storage supplier, though that is not its current focus. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0154|Volts ¶154]]; opinion, medium confidence)
   > if we can do a good enough job on the balance of system costs, then they don’t
 
@@ -109,11 +113,13 @@ If used packs are close to free and duration is where they win, second-life stor
 | Share of battery cells in the US that go into storage | about 25 | percent | 2025 | United States | Colin Campbell | [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0172\|Volts ¶172]] |
 | Annual growth in batteries coming to Redwood | 50 | percent | 2025 | North America | Colin Campbell | [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0210\|Volts ¶210]] |
 | Smallest pack likely worth using in second-life storage | 10 to 14 | kWh | 2025 |  | Colin Campbell | [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0142\|Volts ¶142]] |
+| Used EV packs accepted on first test | high 90s | percent | 2025 |  | Colin Campbell | [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0050\|Volts ¶50]] |
+| Battery field area relative to the solar array at the Nevada pilot | 1/10 | ratio | 2025-10 | Nevada | Colin Campbell | [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0186\|Volts ¶186]] |
 
 ## Mental Models
 
 - **Cheap energy favors long duration:** Storage cost has an energy part and a power part. When the energy part gets cheap, adding hours costs little and the power electronics dominate, so the product should be sold at longer durations. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0100|Volts ¶100]])
-- **Good enough testing:** When an asset only has to survive a short time to pay back, precise measurement of its condition is wasted money. A fast pass or fail test captures most of the value. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0046|Volts ¶46]])
+- **Good enough testing:** When an asset only has to survive a short time to pay back, precise measurement of its condition is unnecessary. A fast pass or fail test is good enough. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0046|Volts ¶46]])
 - **Density is a price, not a goal:** Packing storage tightly adds safety and service cost. It is worth paying for only where land is expensive, so the best layout depends on the site's land value. (Colin Campbell, [[Volts 2025-10-22 Can second life EV batteries work as grid-scale energy storage (Transcript)#^p0062|Volts ¶62]])
 
 ## Predictions
@@ -142,7 +148,7 @@ If used packs are close to free and duration is where they win, second-life stor
 - [[Lithium Iron Phosphate Battery]]
 - [[Thermal Runaway]]
 - [[Off-Grid Data Center]]
-- Microgrid
+- [[Microgrid]]
 - [[Hybrid Power Plant]]
 - [[Speed to Power]]
 - [[Virtual Inertia]]
@@ -164,6 +170,6 @@ If used packs are close to free and duration is where they win, second-life stor
 
 - What is Redwood's installed cost per kilowatt-hour over life, and how does it move as new battery prices fall?
 - How many cycles do second-life packs deliver in the field before replacement?
-- Do insurers and fire marshals accept passive safety at sites far larger than the Nevada pilot?
+- Do insurers and fire marshals accept [[Passive Safety|passive safety]] at sites far larger than the Nevada pilot?
 - Is the pilot's solar array 20 MW, as the introduction says, or 12 MW, as Campbell says, and is the gap a DC and AC difference?
 - Will carmakers sell retired packs to recyclers cheaply once their storage value is widely known?

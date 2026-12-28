@@ -41,7 +41,7 @@ The cost breakdown is useful beyond hydrogen: it shows why a cheap component doe
 
 ## Episode Map
 
-- [[Catalyst with Shayle Kann 2025-11-13 Driving down the cost of green hydrogen (Transcript)#^t000213|2:13]] **Three reality checks:** Kann lists high delivered cost, poor target markets and a weak green premium as the reasons hype faded.
+- [[Catalyst with Shayle Kann 2025-11-13 Driving down the cost of green hydrogen (Transcript)#^t000213|2:13]] **Three reality checks:** Kann lists high delivered cost, poor target markets and a weak [[Green Premium|green premium]] as the reasons hype faded.
 - [[Catalyst with Shayle Kann 2025-11-13 Driving down the cost of green hydrogen (Transcript)#^t000430|4:30]] **The hype cycle:** Garabedian describes the boom from 2021 to 2022 and the slow climb out of the trough.
 - [[Catalyst with Shayle Kann 2025-11-13 Driving down the cost of green hydrogen (Transcript)#^t000739|7:39]] **Why the bubble burst:** Willingness to pay for deep decarbonization fell while power and capital costs rose.
 - [[Catalyst with Shayle Kann 2025-11-13 Driving down the cost of green hydrogen (Transcript)#^t001246|12:46]] **Where $3 a watt comes from:** About half of installed cost is engineering, procurement and construction, not the electrolyzer.
@@ -53,7 +53,7 @@ The cost breakdown is useful beyond hydrogen: it shows why a cheap component doe
 
 ## Key Claims
 
-- Kann gives three reasons for the end of green hydrogen hype after 2024: delivered costs of the first projects were far too high, markets such as light-duty transport and building heat made little sense, and buyers would not pay the hoped-for green premium. (Shayle Kann, [[Catalyst with Shayle Kann 2025-11-13 Driving down the cost of green hydrogen (Transcript)#^t000213|Catalyst with Shayle Kann 2:13]]; opinion, high confidence)
+- Kann gives three reasons for the end of green hydrogen hype after 2024: delivered costs of the first projects were far too high, markets such as light-duty transport and building heat made little sense, and buyers would not pay the hoped-for [[Green Premium|green premium]]. (Shayle Kann, [[Catalyst with Shayle Kann 2025-11-13 Driving down the cost of green hydrogen (Transcript)#^t000213|Catalyst with Shayle Kann 2:13]]; opinion, high confidence)
   > the actual delivered cost of green hydrogen from the first wave of projects that were being developed was far too high
 - Unsubsidized green hydrogen in southern Europe costs very roughly $6 a kilogram, split about evenly between power and the cost of building the plant. (Raffi Garabedian, [[Catalyst with Shayle Kann 2025-11-13 Driving down the cost of green hydrogen (Transcript)#^t000739|Catalyst with Shayle Kann 7:39]]; number, medium confidence)
   > That can be broken down roughly 50/50 into capex and opex

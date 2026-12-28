@@ -108,7 +108,7 @@ The useful idea is the planning test: the same peak calls for a different answer
 - Load Disaggregation
 - [[Demand Response]]
 - [[Load Flexibility]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Behind-the-Meter Solar]]
 - [[Electric Vehicle Charging Load]]
 - [[Energy Affordability]]

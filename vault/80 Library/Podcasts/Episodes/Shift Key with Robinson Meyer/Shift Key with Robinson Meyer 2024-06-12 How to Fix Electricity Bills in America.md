@@ -81,7 +81,7 @@ It gives a compact test for any retail rate: does the customer's saving equal th
   > it doesn't actually save the retailer any money because they're still charged against this shadow profile
 - Retail competition needs more rules, not fewer. In Texas one retailer passed unhedged wholesale prices to customers, and when prices stayed in the thousands of dollars for several days it ruined the company and hurt its customers. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-06-12 How to Fix Electricity Bills in America (Transcript)#^t002641|Shift Key with Robinson Meyer 26:41]]; opinion, medium confidence)
   > what must accompany any effort to turn consumer retail electricity buying into a marketplace is more [[Frequency Regulation|regulation]]
-- Octopus Energy grew from nothing to the largest retailer in the UK in about five years by offering tariffs for smart charging, solar owners and smart homes, which Jenkins credits to retail competition. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-06-12 How to Fix Electricity Bills in America (Transcript)#^t002538|Shift Key with Robinson Meyer 25:38]]; fact, medium confidence)
+- Octopus Energy grew from nothing to the largest retailer in the UK in about five years by offering tariffs for [[Managed Charging|smart charging]], solar owners and smart homes, which Jenkins credits to retail competition. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-06-12 How to Fix Electricity Bills in America (Transcript)#^t002538|Shift Key with Robinson Meyer 25:38]]; fact, medium confidence)
   > they've been able to grow from nothing to the largest retailer in the UK in just five years' time
 - The cost of persuading a household to buy solar in the United States is much larger than the cost of the panels. In countries where people simply call an installer, that cost is close to zero. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-06-12 How to Fix Electricity Bills in America (Transcript)#^t003405|Shift Key with Robinson Meyer 34:05]]; mechanism, medium confidence)
   > It's much larger than the actual cost of the modules, the solar panels put on the roof
@@ -133,7 +133,7 @@ It gives a compact test for any retail rate: does the customer's saving equal th
 - [[Retail Choice]]
 - Average Load Profile Settlement
 - [[Advanced Metering Infrastructure]]
-- Solar Soft Cost
+- [[Soft Costs]]
 - [[Market Value of Renewable Generation]]
 - [[Load Flexibility]]
 - [[Electrification]]

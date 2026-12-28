@@ -140,14 +140,14 @@ For US readers it is mainly a comparison: Europe shows long grid queues, traded 
 - [[Interconnection Queue]]
 - [[Point of Interconnection]]
 - [[Speed to Power]]
-- Bridge Power
+- [[Bridge Power]]
 - [[Behind-the-Meter Gas Generation]]
 - [[Behind-the-Meter Generation]]
 - [[Behind-the-Meter Storage]]
 - [[Load Flexibility]]
 - [[Non-Firm Load Service]]
 - [[Flexible Data Center]]
-- Permitting Reform
+- [[Permitting Reform]]
 - [[Hourly Matching]]
 - [[Battery Energy Storage System]]
 - Waste Heat Recovery
@@ -163,7 +163,7 @@ For US readers it is mainly a comparison: Europe shows long grid queues, traded 
 - German [[Data Center|Datacenter]] Association (organization)
 - [[Microsoft]] (company)
 - Equinix (company)
-- German Energy Efficiency Act (law)
+- German [[Energy Efficiency]] Act (law)
 - Nadine Gelke (person)
 - Peter Pohlschröder (person)
 - Jochem Steman (person)

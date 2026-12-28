@@ -16,7 +16,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[Phillips 66]] and [[Kinder Morgan]]'s Western Gateway would push 200 Mb/d of Midcontinent fuel to Arizona and California, competing with ONEOK's Sunbelt Connector as California refining shrinks.
@@ -117,7 +117,7 @@ California refinery closures are turning the West Coast's fuel supply from in-st
 
 - Western Gateway Pipeline
 - Sunbelt Connector Pipeline
-- Pipeline Flow Reversal
+- [[Pipeline Flow Reversal]]
 - [[Pipeline Open Season]]
 - [[Takeaway Capacity]]
 - [[Petroleum Administration for Defense District]]

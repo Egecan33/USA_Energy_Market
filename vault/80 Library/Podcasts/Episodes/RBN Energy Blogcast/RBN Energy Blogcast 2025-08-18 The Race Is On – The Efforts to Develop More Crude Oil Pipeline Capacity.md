@@ -95,13 +95,13 @@ It explains where the next constraint on Canadian [[Heavy Crude Oil|heavy crude]
 
 ## Concepts
 
-- Oil Sands
+- [[Oil Sands]]
 - Crude Oil Pipeline Optimization
 - [[Crude Slate]]
 - [[Petroleum Administration for Defense District]]
 - [[Pipeline Open Season]]
 - [[Final Investment Decision]]
-- Permitting Reform
+- [[Permitting Reform]]
 
 ## Entities
 

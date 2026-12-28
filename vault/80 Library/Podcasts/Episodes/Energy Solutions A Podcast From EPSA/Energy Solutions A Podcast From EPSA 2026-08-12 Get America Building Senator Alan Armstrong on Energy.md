@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Senator and former Williams CEO Alan Armstrong says permitting reform is stuck more on Senate leadership and floor time than on content, and wants state 401 water reviews folded into one [[Federal Energy Regulatory Commission|FERC]]-led process.
+> Senator and former Williams CEO Alan Armstrong says [[Permitting Reform|permitting reform]] is stuck more on Senate leadership and floor time than on content, and wants state 401 water reviews folded into one [[Federal Energy Regulatory Commission|FERC]]-led process.
 
 [[Energy Solutions A Podcast From EPSA]] · 2026-08-12 · Guests: [[Alan Armstrong]] (US Senator from Oklahoma, former president and CEO of Williams, US Senate) · [Listen](https://www.buzzsprout.com/1731509/episodes/19633407-get-america-building-senator-alan-armstrong-on-energy-infrastructure-and-permitting-reform.mp3) · [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)|Transcript]]
 
@@ -39,7 +39,7 @@ Todd Snitchler of EPSA, a power supplier trade group that endorsed the bill unde
 
 ## Why It Matters
 
-It gives an insider's account, dated August 2026, of where federal permitting reform is stuck: floor time and leadership, state 401 authority, and [[Project Certainty|permit certainty]], which he says is being held as a Democratic bargaining issue. Armstrong spent his career at a pipeline company and the host's association endorsed his bill, so the account of what blocks projects is one side of the argument.
+It gives an insider's account, dated August 2026, of where [[Permitting Reform|federal permitting reform]] is stuck: floor time and leadership, state 401 authority, and [[Project Certainty|permit certainty]], which he says is being held as a Democratic bargaining issue. Armstrong spent his career at a pipeline company and the host's association endorsed his bill, so the account of what blocks projects is one side of the argument.
 
 ## Episode Map
 
@@ -49,7 +49,7 @@ It gives an insider's account, dated August 2026, of where federal permitting re
 - [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t001404|14:04]] **Odds of a deal and the cost of failure:** Eight in ten for something, six for something meaningful, and a warning that opposition to building is becoming mainstream.
 - [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t001824|18:24]] **Building a cross-sector coalition:** Outreach to renewables, transmission and utilities, and a request that industry speak loudly and with one voice.
 - [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t002239|22:39]] **One lead agency and the 401 certificate:** Why state water certificates after the federal review restart the route process, and why transmission should care.
-- [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t002721|27:21]] **[[National Environmental Policy Act|NEPA]] after [[Seven County Infrastructure Coalition v. Eagle County|Seven County]]:** A vacated certificate for an operating Williams pipeline, and how the ruling limits what agencies must study.
+- [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t002721|27:21]] **[[National Environmental Policy Act|NEPA]] after [[Seven County Infrastructure Coalition v. Eagle County|Seven County]]:** A [[Vacatur|vacated certificate]] for an operating Williams pipeline, and how the ruling limits what agencies must study.
 - [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t003132|31:32]] **The contested issues and the path to a vote:** States' rights objections to the 401 change, [[Project Certainty|permit certainty]] as a bargaining chip, the defense bill as a vehicle and pressure on leadership.
 
 ## Key Claims
@@ -103,7 +103,7 @@ It gives an insider's account, dated August 2026, of where federal permitting re
 | --- | --- | --- | --- | --- | --- | --- |
 | Armstrong's odds that some permitting bill comes out, on a scale of one to ten | probably an eight | out of 10 | 2026-08 | United States | Alan Armstrong | [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t001404\|Energy Solutions A Podcast From EPSA 14:04]] |
 | Armstrong's odds that the permitting bill is meaningful, on a scale of one to ten | probably a six | out of 10 | 2026-08 | United States | Alan Armstrong | [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t001404\|Energy Solutions A Podcast From EPSA 14:04]] |
-| Chance of permitting reform that most people gave Armstrong before he took the Senate seat | better than 10, not better than 50 | percent | 2026 | United States | Alan Armstrong | [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t003658\|Energy Solutions A Podcast From EPSA 36:58]] |
+| Chance of [[Permitting Reform\|permitting reform]] that most people gave Armstrong before he took the Senate seat | better than 10, not better than 50 | percent | 2026 | United States | Alan Armstrong | [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t003658\|Energy Solutions A Podcast From EPSA 36:58]] |
 | Generation resources of the suppliers EPSA represents, as stated by EPSA | about 225,000 | MW | 2026-08 | United States | Todd Snitchler | [[Energy Solutions A Podcast From EPSA 2026-08-12 Get America Building Senator Alan Armstrong on Energy (Transcript)#^t004007\|Energy Solutions A Podcast From EPSA 40:07]] |
 
 ## Mental Models

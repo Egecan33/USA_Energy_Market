@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Leah Stokes argues the IRA's surviving factories, not its lost policies, are shifting climate politics, and that collective pressure on systems beats individual footprints.
@@ -51,7 +51,7 @@ A first-hand account of how the largest US climate law was built and why parts f
 - [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0165|¶165]] **Audience: transmission gridlock:** Roberts and Stokes name state-bound planning, cost allocation and unpopular siting as the barriers, and Stokes adds distribution-level storage as a complement.
 - [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0179|¶179]] **Institutions, speed and structural reform:** Stokes argues for joining groups and for faster grant delivery. Roberts blames the filibuster and other structural features for the bill's shape.
 - [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0197|¶197]] **What to do if Democrats win:** Stokes says Trump's rollback left more shovel-ready projects, and the speakers urge simple policies placed early because Congress offers only a few legislative swings.
-- [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0209|¶209]] **Permitting reform:** Stokes frames the deal as near-term fossil risk against long-run gains for clean power. Roberts argues against waiting because Republicans may turn against it.
+- [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0209|¶209]] **[[Permitting Reform|Permitting reform]]:** Stokes frames the deal as near-term fossil risk against long-run gains for clean power. Roberts argues against waiting because Republicans may turn against it.
 - [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0223|¶223]] **State utility commissions and coal:** A [[Sierra Club|Beyond Coal]] volunteer and the speakers stress that commissions decide coal plant fates and that small turnouts carry outsized weight.
 
 ## Key Claims
@@ -62,7 +62,7 @@ A first-hand account of how the largest US climate law was built and why parts f
   > clean electricity plus electrification actually can cut about three-quarters of all of our carbon pollution
 - Saul Griffith counted about 1 billion machines running on fossil fuels in the United States, according to Stokes, which turns decarbonization into a problem of replacing specific devices. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0062|Volts ¶62]]; number, medium confidence)
   > he counted up all the machines that run on fossil fuels in the United States, and it’s 1 billion
-- Large industrial heat pumps can supply low and medium temperature steam for food processing such as potato chips and milk, replacing on-site fossil fuel, according to Stokes. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0062|Volts ¶62]]; mechanism, medium confidence)
+- Large industrial [[Heat Pump|heat pumps]] can supply low and medium temperature steam for food processing such as potato chips and milk, replacing on-site fossil fuel, according to Stokes. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0062|Volts ¶62]]; mechanism, medium confidence)
   > you can plug in a giant heat pump, which can then make low and medium temperature steam
 - Advocates proposed a $150 billion Clean Electricity Performance Program to pay utilities to build more clean electricity, but Stokes says utilities struggled to see the offer as attractive. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0082|Volts ¶82]]; fact, high confidence)
   > pay the utilities 150 billion, with a B, dollars to do the right thing
@@ -109,7 +109,7 @@ A first-hand account of how the largest US climate law was built and why parts f
 - Stokes calls slow IRA grant delivery a major lesson: money for disadvantaged communities moved too slowly to be protected, whereas awards further along, such as one in Speaker Johnson's district, would have been easier to keep. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0180|Volts ¶180]]; opinion, medium confidence)
   > it took too long to get that money out the door
 - Roberts says the filibuster forced the IRA into reconciliation because 60 Senate votes were out of reach, and that many odd policy choices in the law followed from that constraint. (David Roberts, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0181|Volts ¶181]]; mechanism, high confidence)
-  > this had to be a reconciliation bill
+  > this had to be a [[Budget Reconciliation|reconciliation bill]]
 - The 2009 Recovery Act held $90 billion for clean energy, a sum Stokes says was capped by a lack of shovel-ready ideas, whereas plans left unfunded after Trump's rollback now form a ready pipeline. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0200|Volts ¶200]]; fact, medium confidence)
   > there’s $90 billion in that law for clean energy
 - Roberts says policy design took too long in the IRA era and that because time is the scarce resource the next attempt should be big, simple and fast rather than clever. (David Roberts, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0205|Volts ¶205]]; opinion, medium confidence)
@@ -139,12 +139,12 @@ A first-hand account of how the largest US climate law was built and why parts f
 | Share of counted clean technology factories still in existence | nine in 10 | share of factories | 2026 | United States | Leah Stokes | [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0149\|Volts ¶149]] |
 | Solar energy wasted per year in California and Texas | about 10% | share of annual solar output | 2026 | California and Texas | Leah Stokes | [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0171\|Volts ¶171]] |
 | Clean energy funding in the Recovery Act | 90 billion | USD | 2009 | United States | Leah Stokes | [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0200\|Volts ¶200]] |
-| Insider odds that permitting reform happens | 20% | probability | 2026-09 | United States | Leah Stokes | [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0215\|Volts ¶215]] |
+| Insider odds that [[Permitting Reform\|permitting reform]] happens | 20% | probability | 2026-09 | United States | Leah Stokes | [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0215\|Volts ¶215]] |
 | Protest size at the Arizona Corporation Commission | 400 | people |  | Arizona | Leah Stokes | [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0236\|Volts ¶236]] |
 
 ## Mental Models
 
-- **Carbon wave versus carbon footprint:** Measure action by the structures it changes, not personal emissions. A heat pump stays with a house when it is sold, while a closed coal plant or an electrified school dwarfs any individual choice, and these changes come through groups acting on systems. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0033|Volts ¶33]])
+- **Carbon wave versus carbon footprint:** Measure action by the structures it changes, not personal emissions. A [[Heat Pump|heat pump]] stays with a house when it is sold, while a closed coal plant or an electrified school dwarfs any individual choice, and these changes come through groups acting on systems. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0033|Volts ¶33]])
 - **Clean electricity plus [[Electrification|electrification]]:** Reduce the sectoral emissions pie to two moves: decarbonize the power system, then run every machine that can be electrified on that power. Machine counts, not sector budgets, then become the unit of work. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0059|Volts ¶59]])
 - **Replace at end of life:** Griffith's rule as Roberts states it: whenever a combustion machine dies, replace it with one that does not burn fuel, and repeat across the economy until the stock has turned over. (David Roberts, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0068|Volts ¶68]])
 - **Adopt a machine:** Split the billion-machine task into pieces people or groups can claim, from a home furnace to a school's boiler, a bus fleet or a coal plant, which often means working at the system level. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0063|Volts ¶63]])
@@ -160,7 +160,7 @@ A first-hand account of how the largest US climate law was built and why parts f
   > These tax credits will get extended again.
 - [ ] Stokes predicts a very big Democratic wave in the fall 2026 elections, citing political science and current measures. **Deadline:** 2026-11. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0190|Volts ¶190]])
   > there’s gonna be a very big blue wave this fall
-- [ ] A source Stokes describes as close to the issue gave permitting reform about 20% odds of happening, as of the weeks before the September 2026 taping. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0215|Volts ¶215]])
+- [ ] A source Stokes describes as close to the issue gave [[Permitting Reform|permitting reform]] about 20% odds of happening, as of the weeks before the September 2026 taping. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0215|Volts ¶215]])
   > he gave it a 20% odds that it’ll happen
 
 ## Disagreements
@@ -171,7 +171,7 @@ A first-hand account of how the largest US climate law was built and why parts f
 - **How to read Joe Manchin:** He is more than a cartoon villain: he had genuine inflation concerns alongside conflicts of interest, sold the bill on Fox News and kept his word on amendments. Against: David Roberts's view that Manchin was vain, shallow and swayed by whoever spoke to him last. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0127|Volts ¶127]])
 - **Net climate progress after Trump:** The US is at ten steps forward and three back, a net gain, because factories and credits survive. Against: The common view, voiced in part by David Roberts, that Trump has more than undone the IRA. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0149|Volts ¶149]])
 - **Process versus speed:** Progressive spaces lionize process that opponents can weaponize, and speed itself should be treated as a progressive value. Against: Progressive groups that prioritize process over speed. (Leah Stokes, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0180|Volts ¶180]])
-- **Timing of permitting reform:** Advocates should take the current deal, despite its costs, because a bipartisan bill is required and Republican support may vanish. Against: Those who would wait for more Democrats in Congress to get a better deal. (David Roberts, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0218|Volts ¶218]])
+- **Timing of [[Permitting Reform|permitting reform]]:** Advocates should take the current deal, despite its costs, because a bipartisan bill is required and Republican support may vanish. Against: Those who would wait for more Democrats in Congress to get a better deal. (David Roberts, [[Volts 2026-10-07 The grueling fight to pass the Inflation Reduction Act (Transcript)#^p0218|Volts ¶218]])
 
 ## Concepts
 

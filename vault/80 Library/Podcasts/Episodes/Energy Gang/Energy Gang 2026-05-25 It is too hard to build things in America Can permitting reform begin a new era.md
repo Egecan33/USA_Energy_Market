@@ -73,7 +73,7 @@ It sets out, from one of the negotiators, what each party wants in a permitting 
   > reinforced that you can't pull the plug from something that's already been permitted
 - Peters says a wind project on federal land needs Interior Secretary [[Doug Burgum]]'s personal sign-off on all 69 steps of a permit, including permission to test the wind. (Scott Peters, [[Energy Gang 2026-05-25 It is too hard to build things in America Can permitting reform begin a new era (Transcript)#^t001451|Energy Gang 14:51]]; fact, medium confidence)
   > is himself assigned with having to sign off on all 69 steps of a permit
-- Challenges to US agency decisions face a default six-year statute of limitations. Permitting reform would cut the window for a lawsuit to a number of months, which Peters calls the big change in timing. (Scott Peters, [[Energy Gang 2026-05-25 It is too hard to build things in America Can permitting reform begin a new era (Transcript)#^t001903|Energy Gang 19:03]]; fact, high confidence)
+- Challenges to US agency decisions face a default six-year statute of limitations. [[Permitting Reform|Permitting reform]] would cut the window for a lawsuit to a number of months, which Peters calls the big change in timing. (Scott Peters, [[Energy Gang 2026-05-25 It is too hard to build things in America Can permitting reform begin a new era (Transcript)#^t001903|Energy Gang 19:03]]; fact, high confidence)
   > Right now, the default uh statute of limitations in United States administrative law is six years
 - Adding staff cannot fix NEPA review on its own, Peters argues, because the [[Inflation Reduction Act]] was expected to bring tens of thousands of projects and the system cannot keep up with that volume. (Scott Peters, [[Energy Gang 2026-05-25 It is too hard to build things in America Can permitting reform begin a new era (Transcript)#^t001653|Energy Gang 16:53]]; opinion, medium confidence)
   > we're talking about tens of thousands of projects um that we anticipated under the IRA
@@ -138,7 +138,7 @@ It sets out, from one of the negotiators, what each party wants in a permitting 
 ## Disagreements
 
 - **How much [[National Environmental Policy Act|NEPA]] matters among permitting obstacles:** NEPA is the biggest obstacle and the most important thing to change at the federal level. Against: Melissa Lott, who says fixing NEPA is an important step but will not make building swift and easy (Scott Peters, [[Energy Gang 2026-05-25 It is too hard to build things in America Can permitting reform begin a new era (Transcript)#^t002451|Energy Gang 24:51]])
-- **How radical permitting reform should be:** The need for new investment is urgent enough that the country should accept some costs from faster approval. Against: Melissa Lott's more careful position, which keeps environmental and community considerations in the process (Ed Crooks, [[Energy Gang 2026-05-25 It is too hard to build things in America Can permitting reform begin a new era (Transcript)#^t003826|Energy Gang 38:26]])
+- **How radical [[Permitting Reform|permitting reform]] should be:** The need for new investment is urgent enough that the country should accept some costs from faster approval. Against: Melissa Lott's more careful position, which keeps environmental and community considerations in the process (Ed Crooks, [[Energy Gang 2026-05-25 It is too hard to build things in America Can permitting reform begin a new era (Transcript)#^t003826|Energy Gang 38:26]])
 - **Whether federal limits on oil and gas compare with the wind stoppages:** The Biden administration may have slowed oil and gas but would never have pulled an issued permit, so revocation is completely new. Against: Ed Crooks's suggestion that executive authority was used against oil and gas in a similar way in the past (Scott Peters, [[Energy Gang 2026-05-25 It is too hard to build things in America Can permitting reform begin a new era (Transcript)#^t002139|Energy Gang 21:39]])
 - **Whether US politics and law make slow building permanent:** The US will not be China, but it can do a lot better, and Europe and South America already build more interregional lines. Against: Ed Crooks, who wonders whether reform can only help a little given federalism and the legal system (Scott Peters, [[Energy Gang 2026-05-25 It is too hard to build things in America Can permitting reform begin a new era (Transcript)#^t005021|Energy Gang 50:21]])
 
@@ -165,7 +165,7 @@ It sets out, from one of the negotiators, what each party wants in a permitting 
 - [[SPEED Act]] (law)
 - CERTAIN Act (law)
 - [[Clean Water Act]] (law)
-- Energy Permitting Reform Act (law)
+- Energy [[Permitting Reform]] Act (law)
 - [[Inflation Reduction Act]] (law)
 - [[Energy Policy Act of 2005]] (law)
 - [[Federal Energy Regulatory Commission]] (agency)
@@ -193,4 +193,4 @@ It sets out, from one of the negotiators, what each party wants in a permitting 
 - Will Senate Republicans accept permit-certainty language that protects wind projects, after House Republicans removed it from the [[SPEED Act]]?
 - What would change on the ground within five years if the package passed, given the state, local and landowner approvals it does not touch?
 - Can Section 401 relief for pipelines and statutory methane rules be traded in the same bill?
-- Which state structures, like Texas's competitive renewable energy zones, could move transmission forward without Congress?
+- Which state structures, like Texas's [[Competitive Renewable Energy Zones|competitive renewable energy zones]], could move transmission forward without Congress?

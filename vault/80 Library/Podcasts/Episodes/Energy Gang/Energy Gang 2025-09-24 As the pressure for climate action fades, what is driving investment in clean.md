@@ -28,17 +28,17 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> At Climate Week 2025, [[Barclays Bank|Barclays]]' Will Thompson says power access, not AI returns, is the limit on hyperscaler spending, while Helen Clarkson warns that the US is falling behind a decarbonizing world.
+> At Climate Week 2025, [[Barclays Bank|Barclays]]' Will Thompson says power access, more than AI returns, may be the risk to hyperscaler spending, while Helen Clarkson warns that the US is falling behind a decarbonizing world.
 
 [[Energy Gang]] · 2025-09-24 · Guests: [[Will Thompson]] (Director, thematic investment research, Barclays Investment Bank), [[Helen Clarkson]] (CEO, Climate Group) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/40e0ab27-ee1e-4a86-bc4a-c6a0f499acd2.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)|Transcript]]
 
 ## Summary
 
-Ed Crooks opens [[Wood Mackenzie]]'s Climate Week coverage with two short interviews. Will Thompson of [[Barclays Bank|Barclays]] says investors have moved from climate to AI load. He cites [[US Department of Energy|DOE]] estimates that data centers used 4.4% of US power in 2024 and could reach 9% to 12% by 2030, and he reads DeepSeek's efficient model as a sign that reasoning raises inference demand, not that demand will shrink. The real risk to hyperscaler spending, he argues, is a power wall: capacity under construction has flattened while the [[Development Pipeline|project pipeline]] keeps growing. He blames two decades of flat demand, crowded primary markets, thin grid investment, permitting, a four year wait for gas turbines, three to four year waits for large transformers and a single US supplier of the steel they need. Developers respond with their own generation, as [[xAI]] has in Memphis and [[Meta Platforms|Meta]] plans in Ohio, and states such as Texas now require on-site backup. That raises near-term emissions, since most of these plants burn gas while companies still claim annual renewable matching. Helen Clarkson of the Climate Group then defends Climate Week as the place where countries prepare for COP30. She expects a smaller summit focused on implementation, sees a widening gap between the US and faster movers such as China and Pakistan, and says campaigners need several messages about daily life and the cost of inaction, without dropping the word climate.
+Ed Crooks opens [[Wood Mackenzie]]'s Climate Week coverage with two short interviews. Will Thompson of [[Barclays Bank|Barclays]] says investors have moved from climate to AI load. He cites [[US Department of Energy|DOE]] estimates that data centers used 4.4% of US power in 2024 and could reach 9% to 12% by 2030, and he reads DeepSeek's efficient model as a sign that reasoning raises inference demand, not that demand will shrink. Crooks raises the fear of a bubble and stranded assets. Thompson grants that nobody knows the return on generative AI, but argues that the bigger risk to hyperscaler spending may be a power wall: capacity under construction has flattened while the [[Development Pipeline|project pipeline]] keeps growing. He blames two decades of flat demand, crowded primary markets, thin grid investment, permitting, three to four year waits for large transformers and a single US supplier of the steel they need, and Crooks adds a four year wait for gas turbines. Developers respond with their own generation, as [[xAI]] has in Memphis and [[Meta Platforms|Meta]] plans in Ohio, and states such as Texas push for on-site backup. That raises near-term emissions, since most of these plants burn gas while companies still claim annual renewable matching. Helen Clarkson of the Climate Group, which runs the event and works with [[Google]] on round-the-clock clean power, then defends Climate Week as the place where countries prepare for COP30. She expects a smaller summit focused on implementation, sees a widening gap between the US and faster movers such as China and Pakistan, and says campaigners need several messages about daily life and the cost of inaction, without dropping the word climate.
 
 ## Why It Matters
 
-The first half dates the moment when bank analysts began to treat electricity supply, not AI returns, as the constraint on [[Data Center|data center]] growth, and it lists the equipment bottlenecks behind it. The numbers are round and second-hand, so use [[US Department of Energy|DOE]] and manufacturer sources instead. The second half is mostly about climate diplomacy and adds little for US power markets.
+The first half records how a [[Barclays Bank|Barclays]] analyst saw [[Data Center|data center]] growth in September 2025, with electricity supply more than AI returns as the constraint, and it lists the equipment bottlenecks behind it. The numbers are round and mostly second-hand. The second half is mostly about climate diplomacy and adds little for US power markets.
 
 ## Episode Map
 
@@ -54,15 +54,15 @@ The first half dates the moment when bank analysts began to treat electricity su
 
 ## Key Claims
 
-- [[US Department of Energy|DOE]] put data centers at about 4.4% of US electricity demand in 2024, rising to roughly 9% to 12% by 2030, as Thompson recalls the figures; [[Barclays Bank|Barclays]] considers that range consistent with its own view. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t000337|Energy Gang 3:37]]; number, medium confidence)
+- [[US Department of Energy|DOE]] put data centers at about 4.4% of US electricity demand in 2024, potentially growing to 9% to 12%, as Thompson recalls the figures (by 2030, according to the show notes); he says the range fits how [[Barclays Bank|Barclays]] sees the market. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t000337|Energy Gang 3:37]]; number, medium confidence)
   > I think that was in 2024 and potentially growing to 9 to 12%
 - DeepSeek's efficient model did not reduce expected power demand, because reasoning models spend more compute answering each request, which moves growth from training to inference. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t000337|Energy Gang 3:37]]; mechanism, medium confidence)
   > letting the models think and that's actually leading to a large surge in inference demand
-- Access to power, not the return on AI, is the main risk to hyperscaler capital spending, because the companies treat AI as an existential threat to their business and will keep investing. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t000539|Energy Gang 5:39]]; opinion, medium confidence)
+- The risk to hyperscaler capital spending may be access to power more than the return on AI, because the companies seem to treat AI as an existential risk to their business models and are putting everything they have behind it. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t000539|Energy Gang 5:39]]; opinion, medium confidence)
   > biggest concern is not the return of these investments but actually access to power
 - By September 2025 [[Data Center|data center]] capacity under construction had flattened or begun to fall in the US and worldwide even as the [[Development Pipeline|project pipeline]] and pre-leasing stayed strong, which Thompson reads as a sign of power constraints. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t000741|Energy Gang 7:41]]; fact, medium confidence)
   > data center capacity under construction has plateaued if not started to decline US and globally
-- Hyperscalers are moving to on-site power because the grid cannot serve them in time: [[xAI]] did so at its Colossus sites in Memphis, and [[Meta Platforms|Meta]] is building a 1 GW data center in Ohio that will run largely on distributed generation. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t000741|Energy Gang 7:41]]; fact, high confidence)
+- Hyperscalers are moving some projects to on-site power, which Thompson reads as a sign that they cannot get the grid power they need: [[xAI]] did so at its Colossus sites in Memphis, and [[Meta Platforms|Meta]] is building a 1 GW data center in Ohio that will run largely on distributed generation. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t000741|Energy Gang 7:41]]; fact, medium confidence)
   > Meta is building a one gigawatt data center in Ohio that will be largely powered by distributed power solutions
 - US electricity demand was flat for about two decades despite economic growth because of LED lighting, better appliances and industrial efficiency; Thompson thinks those easy gains are now used up. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t000855|Energy Gang 8:55]]; mechanism, medium confidence)
   > the [[Load Growth|demand growth]] has been flat for two decades because of the efficiencies we've been able to get in terms of LED lights
@@ -70,7 +70,7 @@ The first half dates the moment when bank analysts began to treat electricity su
   > if you order a new gas turbine you're going to wait four years for it today
 - Large power transformers had lead times of three to four years in 2025. The US depends on European imports and has a single domestic supplier of the grain-oriented electrical steel they require. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t001230|Energy Gang 12:30]]; fact, medium confidence)
   > We have one supplier of what's called grain electric steel in the United States
-- Average US electricity bills were rising by about 7% in 2025, and the resulting anger fed political resistance to data centers even among Republicans such as Florida governor Ron DeSantis. (Ed Crooks, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t001021|Energy Gang 10:21]]; number, medium confidence)
+- Average US electricity bills were rising by about 7% in 2025, while political resistance to data centers was appearing in several areas and from Republicans such as Florida governor Ron DeSantis. (Ed Crooks, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t001021|Energy Gang 10:21]]; number, medium confidence)
   > electricity bills rising on average by 7% or so in the US this year
 - Solar plus batteries is arguably the quickest way to add power in the US, but it would need a large expansion of battery capacity to serve data centers. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t001558|Energy Gang 15:58]]; opinion, medium confidence)
   > arguably the best option for [[Speed to Power|speed to power]] right now is is solar plus batteries
@@ -82,8 +82,14 @@ The first half dates the moment when bank analysts began to treat electricity su
   > most of these projects are being supported by natural gas. So, clearly there's an emission implication there
 - High grid prices, light [[Frequency Regulation|regulation]] and cheap Chinese panels set off a household solar boom in Pakistan, where Clarkson says about half of rural village homes have [[Behind-the-Meter Solar|rooftop solar]]. (Helen Clarkson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t002801|Energy Gang 28:01]]; fact, low confidence)
   > Even in rural villages about 50% have solar on the roof
-- Leaving climate policy will cost US businesses competitiveness, because the rest of the world is decarbonizing faster and the US will eventually have to catch up. (Helen Clarkson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t002801|Energy Gang 28:01]]; opinion, low confidence)
+- Moving away from climate policy may hurt the competitiveness of US businesses, because the rest of the world is decarbonizing faster and the US will at some point need to catch up. (Helen Clarkson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t002801|Energy Gang 28:01]]; opinion, low confidence)
   > this division between the rest of the world decarbonizing and the US kind of being left behind
+- Whoever wins the energy race can win the AI race, so hyperscalers care less about the cost of electricity than about when they can get it. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t001558|Energy Gang 15:58]]; opinion, medium confidence)
+  > the hyperscalers are less sensitive around the cost of of electricity and more focused on when can I get it
+- Clarkson cites research, not named on air, that smart use of AI in logistics, supply chains and building management could bring about three times the savings; the Climate Group she leads works with [[Google]] on round-the-clock clean power. (Helen Clarkson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t003025|Energy Gang 30:25]]; number, low confidence)
+  > you could get about three times the number of savings through smart use of AI
+- Reaching net zero is expensive, but not doing it costs far more, both in money and in risk, and Clarkson says climate advocates have let that argument drop off the agenda. (Helen Clarkson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t003356|Energy Gang 33:56]]; opinion, medium confidence)
+  > we can agree that it's expensive. Not doing it is way more expensive
 
 ## Numbers
 
@@ -105,9 +111,9 @@ The first half dates the moment when bank analysts began to treat electricity su
 
 ## Predictions
 
-- [ ] Whichever country wins the race to build energy supply will win the race for AI. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t001558|Energy Gang 15:58]])
-  > I think whoever wins the energy race can win the
-- [ ] Local opposition and higher prices will make [[Data Center|data center]] growth a highly politicized issue in the United States. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t001129|Energy Gang 11:29]])
+- [ ] The COP30 climate summit in Belem in November 2025 will be smaller, partly because of capacity constraints. **Deadline:** 2025-11-30. (Helen Clarkson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t002413|Energy Gang 24:13]])
+  > even though I think the cop will be smaller and that some of that is capacity constraints
+- [ ] Thompson worries that local opposition and higher prices will make [[Data Center|data center]] growth a highly politicized issue in the United States. (Will Thompson, [[Energy Gang 2025-09-24 As the pressure for climate action fades, what is driving investment in clean (Transcript)#^t001129|Energy Gang 11:29]])
   > I do worry that this will get highly politicized
 
 ## Disagreements
@@ -163,6 +169,7 @@ The first half dates the moment when bank analysts began to treat electricity su
 ## Open Questions
 
 - Is the plateau in [[Data Center|data center]] construction caused by power shortages, or by land, labor and financing?
+- What do the threefold savings from AI that Clarkson mentions refer to, and which research is it?
 - How much would on-site gas generation for data centers add to US emissions by 2030?
 - How far are the large technology companies from round-the-clock clean power on the grids where they operate?
 - Can a second US supplier of grain-oriented electrical steel shorten transformer waits?

@@ -145,7 +145,7 @@ It shows how one country proposes to finance assets with long lives and high up-
 - British [[Conventional Hydropower|Hydropower]] Association (organization)
 - National Energy System Operator (organization)
 - Ofgem (agency)
-- Department for Energy Security and Net Zero (agency)
+- Department for [[Energy Security]] and Net Zero (agency)
 - SSE (company)
 - [[Modo Energy]] (company)
 - LCP Delta (company)

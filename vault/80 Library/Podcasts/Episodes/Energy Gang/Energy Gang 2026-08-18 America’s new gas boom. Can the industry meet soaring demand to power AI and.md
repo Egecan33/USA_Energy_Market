@@ -99,7 +99,7 @@ It sets out the supply-side argument in the US gas export debate in one place, w
   > It's gonna require about 300 million cubic feet of natural gas
 - Rice says EQT is the first energy business of scale to reach net zero on scope 1 and 2, with operating emissions of about 800,000 tons a year. The claim rests partly on nature-based [[Carbon Credit|carbon offsets]] and leaves out emissions from burning the gas it sells. (Toby Rice, [[Energy Gang 2026-08-18 America’s new gas boom. Can the industry meet soaring demand to power AI and (Transcript)#^t000309|Energy Gang 3:09]]; fact, medium confidence)
   > we are the first energy business of scale to achieve net zero on a scope one and two basis
-- The Appalachian Methane Initiative flies over almost 16 million acres to find leaks, which are then reported to operators for repair. Rice likens the area to France, but France is several times larger, a point from outside the episode. (Toby Rice, [[Energy Gang 2026-08-18 America’s new gas boom. Can the industry meet soaring demand to power AI and (Transcript)#^t000727|Energy Gang 7:27]]; fact, medium confidence)
+- The Appalachian Methane Initiative flies over almost 16 million acres to find leaks, which are then reported to operators for repair. Rice likens the area to France. Checked 2026-12-28 against the CIA World Factbook: metropolitan France covers 551,500 square km, about 8.5 times 16 million acres. (Toby Rice, [[Energy Gang 2026-08-18 America’s new gas boom. Can the industry meet soaring demand to power AI and (Transcript)#^t000727|Energy Gang 7:27]]; fact, medium confidence)
   > we are monitoring an area over six, almost 16 million acres
 
 ## Numbers
@@ -165,7 +165,7 @@ It sets out the supply-side argument in the US gas export debate in one place, w
 - [[Hedge Ratio]]
 - [[Capital Discipline]]
 - [[Carbon Credit]]
-- Energy Security
+- [[Energy Security]]
 - Enhanced Oil Recovery
 
 ## Entities

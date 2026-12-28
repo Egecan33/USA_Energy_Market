@@ -10,4 +10,4 @@ updated: '2026-12-28'
 sources: []
 ---
 
-> VP of [[Data Center]] Solutions, Scale Microgrids.
+> VP of [[Data Center]] Solutions, Scale [[Microgrid|Microgrids]].

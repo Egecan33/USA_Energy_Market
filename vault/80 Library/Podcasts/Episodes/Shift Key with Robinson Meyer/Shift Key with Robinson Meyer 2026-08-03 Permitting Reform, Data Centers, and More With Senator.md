@@ -27,7 +27,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Heinrich and Granholm blame Trump policy for rising energy costs and argue faster [[Interconnection|interconnection]], [[Connect and Manage|connect-and-manage]], and data centers that pay their way are the Democratic answer.
@@ -144,7 +144,7 @@ This is a dated read of where leading Democrats stood in mid-2026 on permitting,
 
 ## Concepts
 
-- Permitting Reform
+- [[Permitting Reform]]
 - [[Connect and Manage]]
 - [[Interconnection Queue]]
 - [[Cluster Study]]
@@ -164,7 +164,7 @@ This is a dated read of where leading Democrats stood in mid-2026 on permitting,
 - [[Data Center]]
 - [[Load Growth]]
 - [[Long-Term Load Forecast]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Virtual Power Plant]]
 - [[Distributed Energy Resource]]
 - [[Base Residual Auction]]
@@ -175,7 +175,7 @@ This is a dated read of where leading Democrats stood in mid-2026 on permitting,
 - [[Large Load Rate Impact]]
 - [[Ratepayer Protection Pledge]]
 - [[Data Center Moratorium]]
-- Data Center Community Opposition
+- [[Data Center Community Opposition]]
 - [[Battery Energy Storage System]]
 - [[National Environmental Policy Act]]
 - [[National Historic Preservation Act]]

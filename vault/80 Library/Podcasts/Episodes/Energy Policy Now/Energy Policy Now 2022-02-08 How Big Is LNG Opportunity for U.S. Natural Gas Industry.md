@@ -79,7 +79,7 @@ It is a record of expert opinion from early February 2022, useful to test which 
   > It’s just a question of cost and scale
 - Blue and green hydrogen each suit certain places: green where wind, water or sun is in surplus, such as Chile or Morocco, and blue where gas, reformers and carbon storage exist, such as Alberta or Houston. (Robert Johnston, [[Energy Policy Now 2022-02-08 How Big Is LNG Opportunity for U.S. Natural Gas Industry (Transcript)#^p0033|Energy Policy Now ¶33]]; mechanism, medium confidence)
   > I think it’s very location-specific, and I think there’s a lot of room for both
-- Displacing gas too early would put heavy pressure on grids, critical minerals, batteries and local distribution, so energy security calls for several fuels and technologies on the way to net zero. (Robert Johnston, [[Energy Policy Now 2022-02-08 How Big Is LNG Opportunity for U.S. Natural Gas Industry (Transcript)#^p0035|Energy Policy Now ¶35]]; opinion, medium confidence)
+- Displacing gas too early would put heavy pressure on grids, [[Critical Mineral|critical minerals]], batteries and local distribution, so [[Energy Security|energy security]] calls for several fuels and technologies on the way to net zero. (Robert Johnston, [[Energy Policy Now 2022-02-08 How Big Is LNG Opportunity for U.S. Natural Gas Industry (Transcript)#^p0035|Energy Policy Now ¶35]]; opinion, medium confidence)
   > resilience means having multiple fuels and multiple technologies and multiple geographies
 
 ## Numbers

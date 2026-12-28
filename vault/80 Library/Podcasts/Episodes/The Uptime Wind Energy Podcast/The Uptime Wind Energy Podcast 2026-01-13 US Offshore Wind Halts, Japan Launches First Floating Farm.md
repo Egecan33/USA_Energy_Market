@@ -29,11 +29,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-This is a news discussion among the four regular voices of a wind energy podcast, with no outside guest. Allen Hall opens with the [[US Department of the Interior|Interior Department]] order of December 22, 2025, which stopped construction on US [[Offshore Wind Power|offshore wind]] projects on national security grounds. Equinor, [[Ørsted]] and [[Dominion Energy]] have sued. He reports Equinor saying a 90-day pause will likely mean cancelling Empire Wind, and Dominion losing more than about $5 million a day. Joel Saxum sees the order as a posturing move and expects talks to release the projects before the lawsuits run their course, but warns that no company can absorb losses near $450 million over 90 days. Saxum argues that losing this supply will raise prices, without offering an analysis. He and Hall then ask who would remove steel already in the water, noting that bonds may be too small and that project companies could simply go bankrupt. In Massachusetts, two contracts won in September 2024 are still unsigned, with June as the new target; Hall suspects the state wants room to change the price. The second subject is Japan's Goto floating wind farm, eight 2.1 MW Hitachi turbines on hybrid spar foundations. Rosemary Barnes says its size understates its importance, because Japan has little good land for turbines and no good fixed-bottom sites, so floating wind there competes against imported energy. Saxum explains that small turbines can be assembled at the quay and towed out. The last segment covers a vessel seized by Finland after a cable was cut on New Year's Eve, which Saxum believes was deliberate.
+This is a news discussion among the four regular voices of a wind energy podcast, with no outside guest. Allen Hall opens with the [[US Department of the Interior|Interior Department]] order of December 22, 2025, which stopped construction on US [[Offshore Wind Power|offshore wind]] projects on national security grounds. Equinor, [[Ørsted]] and [[Dominion Energy]] have sued. He reports Equinor saying a 90-day pause will likely mean cancelling Empire Wind, and Dominion losing more than about $5 million a day. Joel Saxum sees the order as a posturing move and expects talks to release the projects before the lawsuits run their course, but warns that no company can absorb losses near $450 million over 90 days. Saxum argues that losing this supply will raise prices, without offering an analysis. He and Hall then ask who would remove steel already in the water, noting that bonds may be too small and that project companies could simply go bankrupt. In Massachusetts, two contracts won in September 2024 are still unsigned, with June as the new target; Hall suspects the state wants room to change the price. The second subject is Japan's Goto [[Floating Offshore Wind|floating wind]] farm, eight 2.1 MW Hitachi turbines on hybrid spar foundations. Rosemary Barnes says its size understates its importance, because Japan has little good land for turbines and no good fixed-bottom sites, so floating wind there competes against imported energy. Saxum explains that small turbines can be assembled at the quay and towed out. The last segment covers a vessel seized by Finland after a cable was cut on New Year's Eve, which Saxum believes was deliberate.
 
 ## Why It Matters
 
-It shows how a temporary federal order can act like a cancellation: fixed daily costs run while work is stopped, and cleanup duties for half-built projects are unclear even to people in the trade. The market claims come from people who speak for the wind trade, are mostly unsupported on air and should not be cited as evidence on prices. The floating wind part gives a useful account of why turbine size and port depth drive installation cost.
+It shows how a temporary federal order can act like a cancellation: fixed daily costs run while work is stopped, and cleanup duties for half-built projects are unclear even to people in the trade. The market claims come from people who speak for the wind trade, are mostly unsupported on air and should not be cited as evidence on prices. The [[Floating Offshore Wind|floating wind]] part gives a useful account of why turbine size and port depth drive installation cost.
 
 ## Episode Map
 
@@ -41,7 +41,7 @@ It shows how a temporary federal order can act like a cancellation: fixed daily 
 - [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0003|¶3]] **Power prices and demand:** Saxum says halting [[Offshore Wind Power|offshore wind]] will raise prices as demand grows; Hall says offshore wind is not what is driving rates up.
 - [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0006|¶6]] **Who cleans up abandoned steel:** The hosts compare lease bonds and removal practice in oil and gas with half-built wind foundations.
 - [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0014|¶14]] **Massachusetts contract delays:** Two contracts won in September 2024 remain unsigned, and idle ships and workers add to the cost.
-- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021|¶21]] **Japan's Goto floating wind farm:** Eight small turbines on hybrid spar foundations begin operating; the panel weighs small against large machines.
+- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021|¶21]] **Japan's Goto [[Floating Offshore Wind|floating wind]] farm:** Eight small turbines on hybrid spar foundations begin operating; the panel weighs small against large machines.
 - [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0036|¶36]] **Baltic Sea cable cutting:** Finland seized a ship that dragged its anchor; the hosts discuss monitoring and hidden vessel ownership.
 
 ## Key Claims
@@ -70,7 +70,7 @@ It shows how a temporary federal order can act like a cancellation: fixed daily 
   > I think they would like to be able to change the pricing for the offtake is most likely what is happening
 - Specialized vessels brought from Europe for US offshore wind construction keep costing money during a halt, because crews, fuel and food continue while the ships are paid standby rates. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0017|The Uptime Wind Energy Podcast ¶17]]; mechanism, medium confidence)
   > ’cause the standby rates are insane. Uh, ’cause you still gotta run fuel
-- Japan's Goto floating wind farm began [[Commercial Operation Date|commercial operation]] in January 2026 with eight 2.1 MW Hitachi turbines on hybrid spar foundations, the first wind farm of its kind in Japan. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021|The Uptime Wind Energy Podcast ¶21]]; fact, high confidence)
+- Japan's Goto [[Floating Offshore Wind|floating wind]] farm began [[Commercial Operation Date|commercial operation]] in January 2026 with eight 2.1 MW Hitachi turbines on hybrid spar foundations, the first wind farm of its kind in Japan. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021|The Uptime Wind Energy Podcast ¶21]]; fact, high confidence)
   > Eight turbines on hybrid spar foundations anchored in water is too deep for anything fixed
 - Floating offshore wind in Japan competes against energy imports, not against [[Onshore Wind Power|onshore wind]], because the country has little good land for turbines and no good fixed-bottom sites. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0022|The Uptime Wind Energy Podcast ¶22]]; mechanism, medium confidence)
   > For Japan, it’s competing against energy imports
@@ -94,7 +94,7 @@ It shows how a temporary federal order can act like a cancellation: fixed daily 
 | US [[Load Growth\|electricity demand growth]], as stated by the host | 3 to 5 | percent per year | 2026 | United States | Joel Saxum | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0003\|The Uptime Wind Energy Podcast ¶3]] |
 | Offshore wind employees sidelined, last number the host saw and thinks low | around 4,000 | employees | 2026-01 | United States | Allen Hall | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0016\|The Uptime Wind Energy Podcast ¶16]] |
 | Build cost of the service vessel Eco Edison, host's recollection | upwards of 500 | million $ | 2025 | United States | Joel Saxum | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0017\|The Uptime Wind Energy Podcast ¶17]] |
-| Turbines at the Goto floating wind farm | 8 | turbines of 2.1 MW | 2026-01 | Japan | Allen Hall | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021\|The Uptime Wind Energy Podcast ¶21]] |
+| Turbines at the Goto [[Floating Offshore Wind\|floating wind]] farm | 8 | turbines of 2.1 MW | 2026-01 | Japan | Allen Hall | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021\|The Uptime Wind Energy Podcast ¶21]] |
 | Japanese floating offshore wind goal, as stated by the host | 10 | GW | 2030 | Japan | Joel Saxum | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0028\|The Uptime Wind Energy Podcast ¶28]] |
 
 ## Mental Models
@@ -121,7 +121,7 @@ It shows how a temporary federal order can act like a cancellation: fixed daily 
 - [[Load Growth]]
 - [[Energy Affordability]]
 - [[Grid Resilience]]
-- Floating Offshore Wind
+- [[Floating Offshore Wind]]
 
 ## Entities
 
@@ -143,4 +143,4 @@ It shows how a temporary federal order can act like a cancellation: fixed daily 
 - Did the halted US [[Offshore Wind Power|offshore wind]] projects resume, and did any owner cancel because of the daily losses?
 - What do federal offshore wind leases require when a project is abandoned with foundations already installed, and do the bonds cover it?
 - Were the two Massachusetts contracts signed by June 2026, and at what price?
-- At what turbine size does quayside assembly of floating wind stop being practical in existing ports?
+- At what turbine size does quayside assembly of [[Floating Offshore Wind|floating wind]] stop being practical in existing ports?

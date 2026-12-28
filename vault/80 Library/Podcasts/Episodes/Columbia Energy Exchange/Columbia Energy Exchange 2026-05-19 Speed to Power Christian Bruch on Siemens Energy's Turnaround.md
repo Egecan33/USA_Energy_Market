@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[Siemens Energy]]'s CEO argues that AI-driven demand has made [[Speed to Power|speed to power]] a new axis of energy policy, with equipment constrained for two to three years and interest rates, not technology, deciding renewables and grid build-out.
@@ -35,7 +35,7 @@ updated: '2026-11-04'
 
 ## Summary
 
-Jason Bordoff interviews Christian Bruch, CEO of [[Siemens Energy]], a supplier with a direct commercial stake in gas turbines, grid equipment and wind. Bruch recounts the 2023 crisis, when a roughly four billion euro loss in the roughly 10 billion wind business (Siemens Gamesa) threatened the company's bank guarantees and liquidity, and says it was rebuilt through quarterly accountability and some market tailwinds. On wind he says the market is still as large in gigawatts as gas, sees no new US [[Offshore Wind Power|offshore wind]] market for several years, and stresses that offshore wind depends on stable policy, citing a German auction redesign that delayed investment and the UK's Allocation Round 7 as the model. He calls Europe a better investment market than its reputation, investing proportionally more in grids, but says Europe will always pay more for electricity than the US or Middle East. US policy swings changed less than expected outside wind; Siemens Energy is investing a billion dollars in US grid and gas factories. He sees no government shift toward energy security after the Hormuz shock. On demand, he sees no stop to the build-out, adds [[Speed to Power|speed to power]] to sustainability, reliability and supply as a policy dimension, and expects two to three tight years of supply-chain shortfalls before capacity, roughly 50% more in grid and gas turbines by 2030, catches up, along with [[Engineering Procurement and Construction Contract|EPC]] and civil contractors. He argues interest rates (4% versus 2%) decide capital-heavy offshore wind and grids, so policymakers should de-risk with backstops. He says thousands of gigawatts wait for grid connection, so software and AI must squeeze existing assets. He sees gas holding about 20% of global generation, coal at 30% as the first target, no near-term green hydrogen market, and robotics, AI and materials as the near-term innovation platforms, with fusion after his retirement.
+Jason Bordoff interviews Christian Bruch, CEO of [[Siemens Energy]], a supplier with a direct commercial stake in gas turbines, grid equipment and wind. Bruch recounts the 2023 crisis, when a roughly four billion euro loss in the roughly 10 billion wind business (Siemens Gamesa) threatened the company's bank guarantees and liquidity, and says it was rebuilt through quarterly accountability and some market tailwinds. On wind he says the market is still as large in gigawatts as gas, sees no new US [[Offshore Wind Power|offshore wind]] market for several years, and stresses that offshore wind depends on stable policy, citing a German auction redesign that delayed investment and the UK's Allocation Round 7 as the model. He calls Europe a better investment market than its reputation, investing proportionally more in grids, but says Europe will always pay more for electricity than the US or Middle East. US policy swings changed less than expected outside wind; Siemens Energy is investing a billion dollars in US grid and gas factories. He sees no government shift toward [[Energy Security|energy security]] after the Hormuz shock. On demand, he sees no stop to the build-out, adds [[Speed to Power|speed to power]] to sustainability, reliability and supply as a policy dimension, and expects two to three tight years of supply-chain shortfalls before capacity, roughly 50% more in grid and gas turbines by 2030, catches up, along with [[Engineering Procurement and Construction Contract|EPC]] and civil contractors. He argues interest rates (4% versus 2%) decide capital-heavy offshore wind and grids, so policymakers should de-risk with backstops. He says thousands of gigawatts wait for grid connection, so software and AI must squeeze existing assets. He sees gas holding about 20% of global generation, coal at 30% as the first target, no near-term green hydrogen market, and robotics, AI and materials as the near-term innovation platforms, with fusion after his retirement.
 
 ## Why It Matters
 
@@ -47,12 +47,12 @@ This is the view of a top gas turbine and grid equipment maker on how long the e
 - [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000018|untimed]] **The 2023 wind crisis and turnaround:** Bruch describes the roughly four billion euro Siemens Gamesa loss, the threat to guarantees and bank support, and rebuilding trust through communication and quarterly accountability.
 - [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000033|untimed]] **Wind outlook and policy stability:** Wind is still as large as gas in gigawatts; [[Offshore Wind Power|offshore wind]] is a roughly ten-country market, needs stable auction frameworks, and has no new US market for several years. The UK is the model.
 - [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000054|untimed]] **Europe, Germany and the US policy swing:** Europe invests more in grids than generation and will always have higher electricity costs; Germany's gas package and no nuclear revival; US policy shifts changed little outside wind, with a billion dollars of new US factory investment.
-- [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000112|untimed]] **Energy security after the Hormuz shock:** Bruch sees no deliberate policy shift toward energy security from the current conflict, unlike after the Ukraine war.
+- [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000112|untimed]] **[[Energy Security|Energy security]] after the Hormuz shock:** Bruch sees no deliberate policy shift toward energy security from the current conflict, unlike after the Ukraine war.
 - [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000126|untimed]] **AI demand, [[Speed to Power|speed to power]] and supply chains:** No stop to the build-out; speed to power as a new policy dimension; two to three years of industry shortfalls; financing costs and de-risking.
 - [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000152|untimed]] **China dependence and emerging markets:** Diversify rather than seek independence, which will take decades; higher equipment prices squeeze poorer countries.
 - [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000206|untimed]] **Using existing grids better:** Thousands of gigawatts wait for connection, so software, AI and digital grid tools must route more power through existing lines.
 - [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000220|untimed]] **Pragmatism, hydrogen, gas and coal:** Both the earlier hype and the current dismissal of the transition are overrated; no green hydrogen market this decade; gas as a system stabilizer at about 20% of generation; coal at 30% is the first target; system cost over single-technology [[Levelized Cost of Energy|LCOE]].
-- [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000244|untimed]] **Turbine backlog and capacity expansion:** Roughly 50% more grid and gas turbine capacity by 2030; gas turbine demand may fall from 100 GW toward 70 GW; the whole [[Engineering Procurement and Construction Contract|EPC]] and civil chain must also scale.
+- [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000244|untimed]] **[[Gas Turbine Lead Time|Turbine backlog]] and capacity expansion:** Roughly 50% more grid and gas turbine capacity by 2030; gas turbine demand may fall from 100 GW toward 70 GW; the whole [[Engineering Procurement and Construction Contract|EPC]] and civil chain must also scale.
 - [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000250|untimed]] **Innovation and workforce:** Robotics, AI and new materials as enabling platforms that act faster than fusion; workers replaced by people who know AI and robotics.
 
 ## Key Claims
@@ -75,7 +75,7 @@ This is the view of a top gas turbine and grid equipment maker on how long the e
   > Germany and I think Europe in total will always be disadvantaged if it comes to electricity cost
 - Outside wind, US policy changes made less difference to Siemens Energy than expected; it postponed re-entering the US [[Onshore Wind Power|onshore wind]] new-unit market but announced a billion-dollar US investment in grid and gas turbine factories. (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000108|Columbia Energy Exchange untimed]]; fact, high confidence)
   > our announcement to invest a billion dollars in the US
-- Bruch sees no deliberate government shift in energy security policy or investment in response to the Strait of Hormuz disruption, unlike the change Europe made after the Ukraine war. (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000120|Columbia Energy Exchange untimed]]; opinion, medium confidence)
+- Bruch sees no deliberate government shift in [[Energy Security|energy security]] policy or investment in response to the Strait of Hormuz disruption, unlike the change Europe made after the Ukraine war. (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000120|Columbia Energy Exchange untimed]]; opinion, medium confidence)
   > I don't see this change in mindset yet
 - Bruch says [[Speed to Power|speed to power]] has joined sustainability, reliability and availability of supply as a policy dimension, because speed of deployment decides AI dominance. (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000128|Columbia Energy Exchange untimed]]; opinion, medium confidence)
   > now there comes the dimension of speed to power because that is determining at the end the dominance of AI or not
@@ -87,7 +87,7 @@ This is the view of a top gas turbine and grid equipment maker on how long the e
   > if you have an interest rate with a 4% instead of 2%, then you have a problem to roll out that energy infrastructure
 - Bruch says private capital is available and policymakers should de-risk projects with backstops to take out uncertainty. (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000144|Columbia Energy Exchange untimed]]; opinion, medium confidence)
   > you might want to de- risk projects, giving a backstop
-- Bruch argues no country can become independent of concentrated supply chains such as China's within a decade; it can diversify or create counter-dependencies, and critical minerals security must be led by government. (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000156|Columbia Energy Exchange untimed]]; opinion, medium confidence)
+- Bruch argues no country can become independent of concentrated supply chains such as China's within a decade; it can diversify or create counter-dependencies, and [[Critical Mineral|critical minerals]] security must be led by government. (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000156|Columbia Energy Exchange untimed]]; opinion, medium confidence)
   > there's no way to create an independence over the next decade in certain supply chain
 - High global demand has raised prices for grid equipment and gas turbines, which squeezes poorer countries in Southeast Asia and Africa trying to build capacity affordably. (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000202|Columbia Energy Exchange untimed]]; fact, medium confidence)
   > you have seen prices going up on grid equipment, on gas turbines
@@ -150,7 +150,7 @@ This is the view of a top gas turbine and grid equipment maker on how long the e
 ## Disagreements
 
 - **Whether the energy transition is off the table:** Both the hype of six years ago around renewables and green hydrogen and today's belief that the transition is finished are overrated; renewables remain the fastest growing generation capacity globally. Against: Public and financial-market narratives that renewables or the energy transition are off the table (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000222|Columbia Energy Exchange untimed]])
-- **Whether geopolitical shocks accelerate the transition:** The Hormuz disruption has not produced deliberate government action on energy security; planners expect a return to normal flows. Against: Bordoff's suggestion, and a common view since 2022, that oil and gas shocks spur a faster transition and new security investment (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000114|Columbia Energy Exchange untimed]])
+- **Whether geopolitical shocks accelerate the transition:** The Hormuz disruption has not produced deliberate government action on [[Energy Security|energy security]]; planners expect a return to normal flows. Against: Bordoff's suggestion, and a common view since 2022, that oil and gas shocks spur a faster transition and new security investment (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000114|Columbia Energy Exchange untimed]])
 - **Whether the investment climate in Europe is poor:** Europe is much better for investment than believed, with order share near the US and heavy grid investment. Against: Investors who find Europe hard to invest in because of [[Frequency Regulation|regulation]] and slow Draghi report reforms, as relayed by Bordoff (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000056|Columbia Energy Exchange untimed]])
 - **Whether energy cost is Europe's main competitiveness problem:** Labor costs matter more than energy costs to European companies; Europe will never match the US or Middle East on energy costs and must compete in other ways. Against: The focus on energy and electricity costs as Europe's main competitiveness problem (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000102|Columbia Energy Exchange untimed]])
 - **Single-technology [[Levelized Cost of Energy|LCOE]] comparisons:** Arguing for one technology on its LCOE misses that a system's value comes from diversity; compare system cost. Against: People who discuss energy infrastructure one technology at a time on LCOE (Christian Bruch, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000232|Columbia Energy Exchange untimed]])
@@ -158,7 +158,7 @@ This is the view of a top gas turbine and grid equipment maker on how long the e
 ## Concepts
 
 - [[Speed to Power]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Offshore Wind Power]]
 - [[Onshore Wind Power]]
 - [[Data Center]]
@@ -167,14 +167,14 @@ This is the view of a top gas turbine and grid equipment maker on how long the e
 - [[Weighted Average Cost of Capital]]
 - [[Interconnection Queue]]
 - [[Grid-Enhancing Technology]]
-- Critical Mineral
-- Energy Security
+- [[Critical Mineral]]
+- [[Energy Security]]
 - [[Levelized Cost of Energy]]
 - [[System Levelized Cost of Energy]]
 - [[Strait of Hormuz Closure]]
 - [[Inflation Reduction Act]]
 - [[Aeroderivative Gas Turbine]]
-- Fusion Energy
+- [[Fusion Energy]]
 
 ## Entities
 
@@ -190,7 +190,7 @@ This is the view of a top gas turbine and grid equipment maker on how long the e
 ## Referenced Sources
 
 - Draghi report on European competitiveness, Mario Draghi (report, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000054|Columbia Energy Exchange untimed]])
-- Report by a former UK national security official on European energy security risks from dependence on China (report, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000152|Columbia Energy Exchange untimed]])
+- Report by a former UK national security official on European [[Energy Security|energy security]] risks from dependence on China (report, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000152|Columbia Energy Exchange untimed]])
 - Jason Bordoff's biweekly email newsletter, Jason Bordoff (other, [[Columbia Energy Exchange 2026-05-19 Speed to Power Christian Bruch on Siemens Energy's Turnaround (Transcript)#^t000152|Columbia Energy Exchange untimed]])
 
 ## Open Questions

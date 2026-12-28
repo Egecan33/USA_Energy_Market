@@ -59,7 +59,7 @@ The Australian case is a useful warning for storage finance: a project model can
   > you can program a piece of electronic equipment to provide that inertia
 - New load strains the US grid in three separate ways: higher total demand, a higher peak that needs more reserve capacity, and the volatility of AI data centers, whose demand can drop precipitously. (Ruchira Shah, [[Interchange Recharged 2025-11-04 Will energy storage save the grid How batteries and the software (Transcript)#^t001345|Interchange Recharged 13:45]]; mechanism, high confidence)
   > The data centers can demand a lot, and then that demand can drop precipitously
-- Balancing the grid also means cutting supply very quickly: if a 1 GW load falls suddenly to 200 MW, generation must fall with it, and not every type of plant can do that. (Ruchira Shah, [[Interchange Recharged 2025-11-04 Will energy storage save the grid How batteries and the software (Transcript)#^t001452|Interchange Recharged 14:52]]; mechanism, high confidence)
+- Balancing the grid also means cutting supply very quickly: if a 1 GW load falls suddenly to 200 MW, generation has to fall with it. (Ruchira Shah, [[Interchange Recharged 2025-11-04 Will energy storage save the grid How batteries and the software (Transcript)#^t001452|Interchange Recharged 14:52]]; mechanism, high confidence)
   > you also sometimes have to very quickly reduce supply to meet demand
 - A small number of US data centers are building their own gas engine power, because [[Interconnection|interconnection]] queues can take anywhere from three to ten years and some local grids cannot take the load. (Joanna Martin Ziegenfuss, [[Interchange Recharged 2025-11-04 Will energy storage save the grid How batteries and the software (Transcript)#^t001553|Interchange Recharged 15:53]]; fact, medium confidence)
   > very long interconnecting queues in the US that can span anything from three to ten years
@@ -83,6 +83,8 @@ The Australian case is a useful warning for storage finance: a project model can
   > you have older batteries and older inverters and older power plant controllers that cannot meet that need
 - Shah argues that regulators who fear change raise risk, because [[Load Growth|load growth]], volatility and renewables are changing the grid whether or not the rules respond; Leyva Martinez agrees that regulators are more change averse than risk averse. (Ruchira Shah, [[Interchange Recharged 2025-11-04 Will energy storage save the grid How batteries and the software (Transcript)#^t003340|Interchange Recharged 33:40]]; opinion, medium confidence)
   > by not responding to our changing circumstances, we're actually increasing risk
+- Host Leyva Martinez argues that batteries can stand in for expensive utility grid upgrades when data centers connect, at lower capital cost, which would keep the expense away from ratepayers. (Sylvia Leyva Martinez, [[Interchange Recharged 2025-11-04 Will energy storage save the grid How batteries and the software (Transcript)#^t001756|Interchange Recharged 17:56]]; opinion, low confidence)
+  > instead of the utility investing in grid upgrades, which are quite expensive, instead they can use batteries
 
 ## Numbers
 
@@ -129,6 +131,7 @@ The Australian case is a useful warning for storage finance: a project model can
 - [[Non-Firm Load Service]]
 - [[Behind-the-Meter Gas Generation]]
 - [[Speed to Power]]
+- [[Energy Affordability]]
 
 ## Entities
 

@@ -47,7 +47,7 @@ It is a clear record of the industry's case during the 2024 pause, with the volu
 - [[The Energy Markets Podcast 2024-03-08 S4E5 The Center for LNG's Charlie Riedl on the Biden (Transcript)#^p0040|¶40]] **Politics and the study:** Earlier federal studies did not need a pause; four approved projects now wait on the [[US Department of Energy|Department of Energy]].
 - [[The Energy Markets Podcast 2024-03-08 S4E5 The Center for LNG's Charlie Riedl on the Biden (Transcript)#^p0052|¶52]] **From import terminals to the top exporter:** Shale gas turned planned import sites into export plants within a few years.
 - [[The Energy Markets Podcast 2024-03-08 S4E5 The Center for LNG's Charlie Riedl on the Biden (Transcript)#^p0059|¶59]] **Pipelines and the [[Jones Act]]:** New England buys foreign LNG because it can get neither pipelines nor US cargoes.
-- [[The Energy Markets Podcast 2024-03-08 S4E5 The Center for LNG's Charlie Riedl on the Biden (Transcript)#^p0081|¶81]] **[[Federal Energy Regulatory Commission|FERC]] policy and permitting reform:** A draft climate policy for pipelines remains open, lawsuits raise costs and reform prospects depend on a retiring senator.
+- [[The Energy Markets Podcast 2024-03-08 S4E5 The Center for LNG's Charlie Riedl on the Biden (Transcript)#^p0081|¶81]] **[[Federal Energy Regulatory Commission|FERC]] policy and [[Permitting Reform|permitting reform]]:** A draft climate policy for pipelines remains open, lawsuits raise costs and reform prospects depend on a retiring senator.
 
 ## Key Claims
 

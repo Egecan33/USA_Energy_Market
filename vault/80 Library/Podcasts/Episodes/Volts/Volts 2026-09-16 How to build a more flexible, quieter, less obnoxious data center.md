@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Verrus argues a [[Data Center|data center]] built around a medium-voltage power plane and a four-hour [[Lithium Iron Phosphate Battery|LFP battery]] gets far more compute from a fixed [[Interconnection|interconnection]], yet engineering answers have not ended local opposition.
@@ -257,5 +257,5 @@ Flexible large-load arguments usually stay at the level of grid studies. This ep
 - Which water figure was stated to Lyon Township in December 2025, given the gap between 15,000 and 12 million gallons, and what will metered use show?
 - Will measured sound at the property line match the modeled library level, and will third-party monitoring be agreed?
 - Do Salem customers' demands for diesel mean tenants will not accept battery-only backup at scale?
-- Can any combination of benefits, zoning and engineering overcome local opposition to data centers, or is the process itself the objection?
+- Can any combination of benefits, zoning and engineering overcome [[Data Center Community Opposition|local opposition to data centers]], or is the process itself the objection?
 - How much does Verrus's advantage erode if [[Ride-Through|ride-through]] becomes mandatory nationally through [[North American Electric Reliability Corporation|NERC]] standards?

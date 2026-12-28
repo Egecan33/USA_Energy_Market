@@ -147,7 +147,7 @@ It links two debates that are often held apart: who pays if data centers do not 
 - [[Forced Outage Rate]]
 - [[Power Purchase Agreement]]
 - [[Long-Term Regional Transmission Planning]]
-- Jevons Paradox
+- [[Jevons Paradox]]
 
 ## Entities
 

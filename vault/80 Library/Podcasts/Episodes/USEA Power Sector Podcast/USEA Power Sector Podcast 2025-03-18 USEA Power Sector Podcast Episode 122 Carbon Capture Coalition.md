@@ -81,7 +81,7 @@ It records what the [[Carbon Capture and Storage|carbon capture]] lobby saw as i
 
 ## Predictions
 
-- [ ] Congress will keep discussing permitting reform for energy projects during its 2025 to 2026 term. **Deadline:** 2027-01. (Jessie Stolark, [[USEA Power Sector Podcast 2025-03-18 USEA Power Sector Podcast Episode 122 Carbon Capture Coalition (Transcript)#^t000634|USEA Power Sector Podcast 6:34]])
+- [ ] Congress will keep discussing [[Permitting Reform|permitting reform]] for energy projects during its 2025 to 2026 term. **Deadline:** 2027-01. (Jessie Stolark, [[USEA Power Sector Podcast 2025-03-18 USEA Power Sector Podcast Episode 122 Carbon Capture Coalition (Transcript)#^t000634|USEA Power Sector Podcast 6:34]])
   > I absolutely expect that conversation to continue um in this Congress
 
 ## Concepts
@@ -111,6 +111,6 @@ It records what the [[Carbon Capture and Storage|carbon capture]] lobby saw as i
 ## Open Questions
 
 - What does [[Carbon Capture and Storage|carbon capture]] on a power plant cost per MWh, and how much of that does [[Carbon Oxide Sequestration Credit|45Q]] cover?
-- How long do Class VI well approvals take, and would state control of the permits be faster?
+- How long do [[Class VI Well|Class VI well]] approvals take, and would state control of the permits be faster?
 - Would federal siting of carbon dioxide pipelines pass Congress when states control them now?
 - What area and period does the 7% annual [[Load Growth|demand growth]] figure cover?

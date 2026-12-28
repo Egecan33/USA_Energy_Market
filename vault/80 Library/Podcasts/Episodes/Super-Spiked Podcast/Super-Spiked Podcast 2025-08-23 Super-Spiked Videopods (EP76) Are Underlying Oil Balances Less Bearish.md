@@ -6,52 +6,126 @@ date: '2025-08-23'
 duration_min: 14
 episode_url: https://arjunmurti.substack.com/p/super-spiked-videopods-ep76-are-underlying
 transcript: '[[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)]]'
-status: seed
+pillars:
+- oil-refined-products
+- trading-risk
+- data-analytics
+tags:
+- pillar/oil-refined-products
+- pillar/trading-risk
+- pillar/data-analytics
+signal: 4
+sources:
+- '[[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
+
+> Arjun Murti argues that fears of an oil crash rest on [[International Energy Agency|IEA]] total liquids balances, while a crude-only balance built from [[Organization of the Petroleum Exporting Countries|OPEC]]'s monthly report shows far smaller inventory builds into 2026.
 
 [[Super-Spiked Podcast]] · 2025-08-23 · [Listen](https://arjunmurti.substack.com/p/super-spiked-videopods-ep76-are-underlying) · [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)|Transcript]]
 
-WATCH the video on Substack by clicking the play button above or on YouTube (here).
+## Summary
 
-STREAM audio only on [[Apple]] Podcasts (here), Spotify (here), or your favorite podcast player app.
+In a short solo episode recorded a week before release, Arjun Murti asks why crude prices held up in the summer of 2025 despite larger [[Organization of the Petroleum Exporting Countries|OPEC]] quotas and a weak economy. His answer is about measurement. Most analysts start from the [[International Energy Agency|IEA]]'s Oil Market Report and speak of the oil market when they mean total liquids. In round numbers, crude is only about 80% of that total; [[Natural Gas Liquid|natural gas liquids]] are about 15% and biofuels and others about 5%, and the last two have been growing. [[West Texas Intermediate|WTI]] and [[Brent Crude Oil|Brent]], however, are prices for crude. He therefore builds a crude-only balance, using refinery runs as crude demand, because refineries are the only real buyers of crude. He also compares the IEA with OPEC's research arm, whose numbers have moved apart since 2024. OPEC assumes higher demand, less non-OPEC supply and lower OPEC production than the IEA, partly offset by lower refinery runs. On that basis, the large builds implied for late 2025 and early 2026 mostly shrink to modest ones that ordinary error could erase or worsen. He notes that a crude-only version of the IEA figures would still show much larger builds, so the choice of agency matters as well as the choice of measure. Both balances simply hold July 2025 OPEC production flat, and neither is his own forecast. He agrees there is some risk of softness in late 2025 and early 2026, and repeats that companies should always be ready for $50 oil lasting twelve months. What he rejects is a severe crash or long downturn, and he expects price risk to shift upward from mid-2026 into 2027.
 
-We have a bonus Super-Spiked video podcast on a week we were not expecting to publish due to a college drop off. But last weekend we couldn’t resist digging into trying to understand why crude oil prices have been far more resilient in the face of unexpected [[Organization of the Petroleum Exporting Countries|OPEC]] quota increases and a seemingly lackluster economic backdrop. Our punchline is that while we agree there is risk of oil price softness in the back-half of this year and early 2026, underlying crude oil supply/demand balances are not anywhere near as oversupplied as consensus fears. We believe fears of a crash and potential extended bear market are way overdone. We are also gaining confidence that by the time we get to 2H2026 and 2027, oil price risk shifts more meaningfully to the upside.
+## Why It Matters
 
-The main points of difference in our more constructive outlook are (1) to disaggregate black crude oil from the more widely reported and followed overall liquids figures; and (2) to give greater consideration to OPEC Research’s Monthly Oil Market Report versus the more broadly used equivalent report (Oil Market Report) from the [[International Energy Agency|IEA]]. Over the past month, we have published several posts (here, here, and here) that have examined the long-term outlook from various macro forecasting agencies, consultants, and oil companies. We conclude OPEC Research leads the pack on being most realistic and pragmatic and was least impacted by “net zero / energy transition” madness of the prior 4-5 years. That doesn’t mean they are necessarily better at short-term supply/demand balances, but we don’t think they should be entirely ignored or dismissed either.
+It gives a quick check for any oil glut claim: which agency, liquids or crude, and what [[Organization of the Petroleum Exporting Countries|OPEC]] output is assumed. The test cuts both ways, since much of the gap comes from choosing OPEC's numbers over the [[International Energy Agency|IEA]]'s. Murti says OPEC's short-term forecasts are not necessarily better, only that they should not be ignored.
 
-As a reminder, at Super-Spiked and Veriten, our focus is on the long-term outlook for energy markets and companies. We have zero interest in joining the short-term oil price guessing game that the Street and others tend to focus on. But in this case, the prevailing bearish narrative around crude oil is so pronounced and at odds with what we are seeing, we thought it worth commenting.
+## Episode Map
 
-It remains our view that prudent risk management suggests oil companies and investors should always be prepared for the potential to have a “normal” trough, which we would describe as low $50s for a 12-month period. Our message today is not to ignore that long-standing advice. But rather to recognize that sentiment is likely way too bearish and that medium- and longer-term risks are skewed toward better outcomes than consensus narratives suggest.
+- [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000008|0:08]] **Why has crude held up:** Murti sets out his view that glut fears are overdone and names the two differences in his approach.
+- [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000136|1:36]] **[[Organization of the Petroleum Exporting Countries|OPEC]] research against the [[International Energy Agency|IEA]]:** Why he takes OPEC's monthly report seriously, and his standing advice to prepare for a $50 trough.
+- [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000439|4:39]] **Liquids are not crude:** The split between crude, [[Natural Gas Liquid|natural gas liquids]] and biofuels, and how it has changed.
+- [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000541|5:41]] **Two agencies drifting apart:** The IEA and OPEC have diverged since 2024, with OPEC's numbers tighter.
+- [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000654|6:54]] **Implied inventory builds:** A chart compares IEA liquids builds with OPEC-based crude-only builds, holding July OPEC output flat.
+- [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000939|9:39]] **What explains the gap:** Demand, non-OPEC supply and OPEC output lean bullish in OPEC's data; refinery runs lean the other way.
 
-Exhibit 1: Underlying “black crude oil” balances using OPEC’s MOMR appears significantly less bearish than implied “liquids” oversupply using IEA OMR balances
+## Key Claims
 
-Source: IEA, OPEC, Veriten.
+- In round numbers, crude oil is about 80% of the 100 to 105 million barrels a day quoted as the oil market in 2025, [[Natural Gas Liquid|natural gas liquids]] about 15% and biofuels and others about 5%; crude's share was about 85% twenty to thirty years earlier. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000439|Super-Spiked Podcast 4:39]]; number, high confidence)
+  > black crude oil is about 80% of that liquids number. Natural gas liquids which have been growing at a fast rate is about 15%
+- [[West Texas Intermediate|WTI]] and [[Brent Crude Oil|Brent]] prices are set by crude oil, so a forecast of crude prices should use a crude-only balance and account separately for natural gas liquids and biofuels, which can replace some crude demand. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000541|Super-Spiked Podcast 5:41]]; mechanism, high confidence)
+  > WTI and Brent, they are driven by black crude oil
+- Refinery runs are effectively crude oil demand, because refineries are the only buyers that actually use crude. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t001140|Super-Spiked Podcast 11:40]]; mechanism, high confidence)
+  > we think of refinery runs as essentially crude oil demand
+- Most sell-side oil balances start from the [[International Energy Agency|IEA]]'s Oil Market Report and then adjust for the analyst's own view of the economy, US shale, Russia or [[Organization of the Petroleum Exporting Countries|OPEC]], so one agency's assumptions shape the consensus. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000337|Super-Spiked Podcast 3:37]]; fact, medium confidence)
+  > almost everybody starts with the IA's flagship oil market report as the basis for their oil supply demand modeling
+- The IEA's and OPEC's monthly oil reports have moved apart on demand, non-OPEC supply and OPEC production, most clearly since 2024, with OPEC generally showing a tighter market. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000541|Super-Spiked Podcast 5:41]]; fact, high confidence)
+  > there's been a growing divergence between the IEA's oil market report and OPEC researches
+- IEA forecasts of demand and non-OPEC supply implied very large liquids inventory builds in the second half of 2025 and first half of 2026, a more bearish outlook than during COVID by Murti's reading, which he finds implausible. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000939|Super-Spiked Podcast 9:39]]; fact, medium confidence)
+  > frankly a more bearish outlook than we saw during COVID
+- Large builds implied by IEA data for the first half of 2025 did not show up in prices, since oil markets generally did better than those builds would have suggested. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000654|Super-Spiked Podcast 6:54]]; fact, medium confidence)
+  > oil markets generally did better than what those bills would have would have suggested
+- A crude-only balance built from OPEC's monthly report removes a large part of the inventory builds implied by IEA liquids data, leaving modest builds that normal error in demand or supply could erase or worsen. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000654|Super-Spiked Podcast 6:54]]; fact, medium confidence)
+  > you end up eliminating a large chunk of those inventory bills. You don't eliminate all of them
+- Converting the IEA's own figures to crude only would still leave much larger builds than OPEC's data, so the milder outlook depends on trusting OPEC's numbers and not only on removing natural gas liquids and biofuels. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000817|Super-Spiked Podcast 8:17]]; fact, high confidence)
+  > if you did that for the IIA you would still get much larger inventory bills
+- OPEC's balance is tighter than the IEA's for three reasons, higher liquids demand, less non-OPEC supply and lower OPEC production, with one offset: OPEC assumes lower refinery runs. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000939|Super-Spiked Podcast 9:39]]; mechanism, high confidence)
+  > OPEC research actually has lower crude oil refinery runs than does the IEA
+- The comparison holds OPEC production flat at each agency's July 2025 figure through the end of 2026, because neither agency forecasts it, so sanctions, quota changes or a weaker economy could change both balances. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000817|Super-Spiked Podcast 8:17]]; fact, high confidence)
+  > The one assumption we did need to make for both of these two reports is that neither projects crude oil production
+- Oil companies and investors should always be prepared for $50 oil lasting twelve months, which Murti calls a normal trough, but that is different from expecting a severe crash or extended downturn. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000136|Super-Spiked Podcast 1:36]]; opinion, medium confidence)
+  > you always have to be prepared that you can always see $50 oil for a 12-month period
+- OPEC's research arm has the most realistic long-term oil outlook of the major forecasters and was least swayed by net zero thinking, in Murti's view, though he says that does not make its short-term forecasts better. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000136|Super-Spiked Podcast 1:36]]; opinion, medium confidence)
+  > that doesn't mean that OPEC research is necessarily going to be right or better at short-term forecasting
 
-🔔 4 Ways to Subscribe
+## Numbers
 
-* All Content: If you subscribe to Super-Spiked via email, you will receive all content to your inbox and it is also all on the Super-Spiked website. I have been aiming to publish about once a week, usually on Saturday.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Crude oil share of total liquids | about 80 | percent | 2025 | World | Arjun Murti | [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000439\|Super-Spiked Podcast 4:39]] |
+| [[Natural Gas Liquid\|Natural gas liquids]] share of total liquids | about 15 | percent | 2025 | World | Arjun Murti | [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000439\|Super-Spiked Podcast 4:39]] |
+| Biofuels and other share of total liquids | about 5 | percent | 2025 | World | Arjun Murti | [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000439\|Super-Spiked Podcast 4:39]] |
+| Crude oil share of total liquids 20 to 30 years earlier | 85 | percent |  | World | Arjun Murti | [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000439\|Super-Spiked Podcast 4:39]] |
+| Oil price trough to plan for, over 12 months | 50 | $/bbl | 2025 |  | Arjun Murti | [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000136\|Super-Spiked Podcast 1:36]] |
 
-Subscribe to Super-Spiked to receive all content via email. Also available at https://veriten.com.
+## Mental Models
 
-* Veriten: You can also subscribe to Super-Spiked content via the Veriten website (here) and receive Veriten’s flagship COBT video podcast.
+- **Ask which barrel the forecast counts:** Before using an oil balance, check whether it measures total liquids or crude. Growth in [[Natural Gas Liquid|natural gas liquids]] and biofuels can make liquids look oversupplied while the crude market that sets [[West Texas Intermediate|WTI]] and [[Brent Crude Oil|Brent]] is closer to balance. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000541|Super-Spiked Podcast 5:41]])
+- **Plan for the trough, but weigh both sides:** Keep the balance sheet ready for a year of $50 oil at all times, and separately ask how risk is distributed. Prudence about the downside is not a forecast of it. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000136|Super-Spiked Podcast 1:36]])
+- **Test a forecast against prices:** When a balance implies very large builds and prices do not fall, question the balance. Murti uses the first half of 2025 as an example. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000654|Super-Spiked Podcast 6:54]])
 
-* YouTube channel for video only: You can subscribe directly to the video feed of
+## Predictions
 
-Super-Spiked Videopods on my YouTube channel Super-Spiked by Arjun Murti.
+- [ ] Oil price risk will shift to the upside between mid-2026 and 2027, after possible softness in late 2025 and early 2026. **Deadline:** 2027. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000008|Super-Spiked Podcast 0:08]])
+  > by the time we get to the middle part of 2026 and 2027 oil price risks are starting to shift uh to the upside
+- [ ] Crude oil will avoid the severe crash and extended downturn that many feared in August 2025, even if prices soften for a time. (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000136|Super-Spiked Podcast 1:36]])
+  > But the idea that we're going to have a severe crash and perhaps even an extended downturn, that is what we're
 
-* Apple Podcasts, Spotify for audio only. You can subscribe directly to the audio only feed on Apple Podcasts, Spotify or your favorite podcast player app. The podcast is simply the audio for the YouTube videos.
+## Disagreements
 
-📜 Credits
+- **How oversupplied crude oil is:** Crude-only balances based on [[Organization of the Petroleum Exporting Countries|OPEC]] data show modest builds, and the extreme bearish view is overdone. Against: Street consensus built on the [[International Energy Agency|IEA]]'s Oil Market Report, which implies very large liquids builds in late 2025 and early 2026 (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000939|Super-Spiked Podcast 9:39]])
+- **Whether to use OPEC's research:** OPEC's monthly report should be given real weight, since its long-term work looks the most realistic among major forecasters. Against: Analysts who dismiss OPEC's report and rely only on the IEA (Arjun Murti, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000136|Super-Spiked Podcast 1:36]])
 
-* Intro & Outro music: Wolf Hoffman: Concerto for 2 Cellos in G Minor, Rv 531: I. Allegro Moderato.
+## Concepts
 
-* This episode of Super-Spiked Videopods was edited and produced by Veriten Productions.
+- [[Natural Gas Liquid]]
+- Crude-Only Balance
+- [[Refinery Utilization]]
+- Implied Inventory Build
+- [[Required Production]]
+- [[Capital Discipline]]
 
-⚖️Disclaimer
+## Entities
 
-I certify that these are my personal, strongly held views at the time of this post. My views are my own and not attributable to any affiliation, past or present. This is not an investment newsletter and there is no financial advice explicitly or implicitly provided here. My views can and will change in the future as warranted by updated analyses and developments. Some of my comments are made in jest for entertainment purposes; I sincerely mean no offense to anyone that takes issue.
+- Arjun Murti (person)
+- Veriten (company)
+- [[International Energy Agency]] (organization)
+- [[Organization of the Petroleum Exporting Countries]] (organization)
+- [[West Texas Intermediate]] (market)
 
-This is a public episode. If you would like to discuss this with other subscribers or get access to bonus episodes, visit arjunmurti.substack.com
+## Referenced Sources
+
+- Oil Market Report, [[International Energy Agency]] (report, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000136|Super-Spiked Podcast 1:36]])
+- Monthly Oil Market Report, [[Organization of the Petroleum Exporting Countries|OPEC]] (report, [[Super-Spiked Podcast 2025-08-23 Super-Spiked Videopods (EP76) Are Underlying Oil Balances Less Bearish (Transcript)#^t000136|Super-Spiked Podcast 1:36]])
+
+## Open Questions
+
+- How large were actual inventory builds from the third quarter of 2025 through mid-2026, and which agency came closer?
+- Why have the [[International Energy Agency|IEA]] and [[Organization of the Petroleum Exporting Countries|OPEC]] drifted apart since 2024 on current OPEC production, which should be observable?
+- How much of the difference comes from removing [[Natural Gas Liquid|natural gas liquids]] and biofuels, and how much from choosing OPEC's data?
+- What would the crude-only balance look like with OPEC output above the July 2025 level?

@@ -22,7 +22,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Murti argues oil near $80-100 despite recovered Gulf flows refutes the glut narrative, that CAFE swings never moved US gasoline demand, and that Super Vol is a roughly 10-15 year oil era that began in 2021.
@@ -43,7 +43,7 @@ The episode gives a falsifiable frame for oil: the 3 million b/d [[International
 - [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t000212|2:12]] **The oil glut narrative:** With flows recovered and oil still at $80 to $100, Murti rejects the claim that trend GDP growth would bring sub-$60 oil, reduces the debate to [[Organization of the Petroleum Exporting Countries|OPEC]] research's 108 versus the [[International Energy Agency|IEA]]'s 105 million b/d for 2027, and sides with OPEC while conceding a risk premium and low inventories.
 - [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t000638|6:38]] **CAFE changes as political theater:** Murti argues no president's raising or lowering of CAFE has changed the gasoline demand trend, since 75 to 95 percent of mandated gains are missed as vehicle weights rise, and that weight limits are what would actually matter.
 - [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t000852|8:52]] **Grading the Super Vol framework:** Murti defends Super Vol as a frame of mind for planning, sets out the $50-60 trough, $100 spikes, $70 mid-cycle and $10 [[Backwardation|backwardation]], and backdates the era's start to 2021.
-- [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t000956|9:56]] **What comes after, and relative growth across energy:** He places the industry one third to one half through the era, says nobody can date peak oil demand, ranks growth from renewables and batteries down to flat coal, and frames the strategic choice for oil companies.
+- [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t000956|9:56]] **What comes after, and relative growth across energy:** He places the industry one third to one half through the era, says nobody can date [[Peak Oil Demand|peak oil demand]], ranks growth from renewables and batteries down to flat coal, and frames the strategic choice for oil companies.
 - [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t001208|12:08]] **Energy talks at universities:** A closing personal note that students have been receptive to his views and that informed people should engage directly on campus.
 
 ## Key Claims
@@ -78,9 +78,9 @@ The episode gives a falsifiable frame for oil: the 3 million b/d [[International
   > we like month one to 60 backwardation of about $10 a barrel
 - Murti backdates the start of the Super Vol era to 2021 and says oil market paradigms tend to last 10 or 15 years in total, which puts 2026 between one third and 50% through it. (Arjun Murti, [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t000956|Super-Spiked Podcast 9:56]]; mechanism, medium confidence)
   > they tend to last 10 or 15 years in total duration
-- Murti says no one can articulate the decade, let alone the year, of peak oil demand, under his Lucky One Billion framing. (Arjun Murti, [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t000956|Super-Spiked Podcast 9:56]]; opinion, medium confidence)
+- Murti says no one can articulate the decade, let alone the year, of [[Peak Oil Demand|peak oil demand]], under his Lucky One Billion framing. (Arjun Murti, [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t000956|Super-Spiked Podcast 9:56]]; opinion, medium confidence)
   > we don't think anyone can articulate uh what decade and certainly not what year we're gonna have peak oil demand
-- Murti expects [[Load Growth|demand growth]] to rank, fastest first: renewables and batteries; total power, metals, critical minerals and rare earths; natural gas, which he says outgrows oil; oil-based transport fuels; and flattish coal. (Arjun Murti, [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t001106|Super-Spiked Podcast 11:06]]; forecast, medium confidence)
+- Murti expects [[Load Growth|demand growth]] to rank, fastest first: renewables and batteries; total power, metals, [[Critical Mineral|critical minerals]] and rare earths; natural gas, which he says outgrows oil; oil-based transport fuels; and flattish coal. (Arjun Murti, [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t001106|Super-Spiked Podcast 11:06]]; forecast, medium confidence)
   > Uh, oil probably continues to grow faster than coal, which we think is flattish
 - Murti frames the strategic choice for oil companies as either gaining exposure to faster-growing energy value chains, or finding low-cost resource, getting molecules to market and supplementing slower growth with buybacks and dividends. (Arjun Murti, [[Super-Spiked Podcast 2026-10-10 EP231 Good Call Bad Call FAQ on Oil Markets (Transcript)#^t001106|Super-Spiked Podcast 11:06]]; opinion, medium confidence)
   > supplement what might be slower inherent growth in your sector with a greater amount of stock buybacks and dividends
@@ -158,7 +158,7 @@ The episode gives a falsifiable frame for oil: the 3 million b/d [[International
 ## Open Questions
 
 - How long does the Super Vol era last, and what market paradigm comes after it?
-- In which decade does global oil demand peak?
+- In which decade does [[Peak Oil Demand|global oil demand peak]]?
 - Are the current routes for moving Middle East oil sustainable, and how much of today's price is risk premium versus low inventories?
 - Would vehicle weight restrictions actually close the gap between mandated and realized fuel economy, and could either party enact them?
 - Should oil companies buy into faster-growing energy value chains, or rely on low-cost resource and shareholder returns?

@@ -29,7 +29,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Shayle Kann asks Ben Lee, a University of Pennsylvania engineering professor and visiting researcher at [[Google]], whether AI computing could leave the giant data centers that now drive power demand. Lee describes three places for it: hyperscale sites, edge data centers in the same city or region, and personal devices. Training will stay central, he says, because hundreds of thousands of GPUs learn from slices of the data and must keep comparing results. Inference is different. A prompt is usually handled by one GPU or perhaps eight in one machine, so he knows of little technical penalty in moving it. Low latency is the main reason to move, above all for vehicles and robots, though chatbots have taught people to wait. Kann adds a power argument: at some point many sites of about 10 MW may be easier to find than one of 1 GW, and Lee agrees. Existing edge sites would need new power delivery and cooling, because they were built for CPUs. Lee also gives the case against the shift. If training stops growing, the large sites will have spare GPUs that can serve inference, and smaller sites become hard to justify unless AI companies start to compete on speed. Devices are held back by memory, battery life and heat, so they will run much smaller models. Pressed for a guess about 2035, he applies an 80/20 rule: 80% of inference could be local, almost all of it at the edge, with about 1% on devices. Both men think this could use more energy in total, because small sites lose economies of scale. Lee closes by noting that software agents will generate most requests, and some of those are best served where the software already runs, in the largest data centers.
+Shayle Kann asks Ben Lee, a University of Pennsylvania engineering professor and visiting researcher at [[Google]], whether AI computing could leave the giant data centers that now drive power demand. Lee describes three places for it: hyperscale sites, [[Edge Data Center|edge data centers]] in the same city or region, and personal devices. Training will stay central, he says, because hundreds of thousands of GPUs learn from slices of the data and must keep comparing results. Inference is different. A prompt is usually handled by one GPU or perhaps eight in one machine, so he knows of little technical penalty in moving it. Low latency is the main reason to move, above all for vehicles and robots, though chatbots have taught people to wait. Kann adds a power argument: at some point many sites of about 10 MW may be easier to find than one of 1 GW, and Lee agrees. Existing edge sites would need new power delivery and cooling, because they were built for CPUs. Lee also gives the case against the shift. If training stops growing, the large sites will have spare GPUs that can serve inference, and smaller sites become hard to justify unless AI companies start to compete on speed. Devices are held back by memory, battery life and heat, so they will run much smaller models. Pressed for a guess about 2035, he applies an 80/20 rule: 80% of inference could be local, almost all of it at the edge, with about 1% on devices. Both men think this could use more energy in total, because small sites lose economies of scale. Lee closes by noting that software agents will generate most requests, and some of those are best served where the software already runs, in the largest data centers.
 
 ## Why It Matters
 
@@ -50,7 +50,7 @@ Load forecasts often treat AI as gigawatt campuses. If a large share of inferenc
 
 ## Key Claims
 
-- Computing happens at three levels: hyperscale data centers with hundreds of thousands of machines, edge data centers in the user's city or region, and personal devices. Edge sites offer strong servers without the delay of a distant site. (Ben Lee, [[Catalyst with Shayle Kann 2025-12-18 Will inference move to the edge (Transcript)#^t000555|Catalyst with Shayle Kann 5:55]]; mechanism, high confidence)
+- Computing happens at three levels: hyperscale data centers with hundreds of thousands of machines, [[Edge Data Center|edge data centers]] in the user's city or region, and personal devices. Edge sites offer strong servers without the delay of a distant site. (Ben Lee, [[Catalyst with Shayle Kann 2025-12-18 Will inference move to the edge (Transcript)#^t000555|Catalyst with Shayle Kann 5:55]]; mechanism, high confidence)
   > You might want to access some compute that's a little bit closer to you, maybe in the same city, maybe the same geographic region
 - Hyperscale data centers use less overhead energy than smaller ones. Lee puts [[Google]]'s [[Power Usage Effectiveness|power usage effectiveness]] near 1.1, meaning about 0.1 watt for cooling and power delivery for each watt of computing. (Ben Lee, [[Catalyst with Shayle Kann 2025-12-18 Will inference move to the edge (Transcript)#^t000719|Catalyst with Shayle Kann 7:19]]; number, high confidence)
   > So Google's PUE is close to 1.1
@@ -127,7 +127,7 @@ Load forecasts often treat AI as gigawatt campuses. If a large share of inferenc
 
 - [[Data Center]]
 - [[Hyperscale Data Center]]
-- Edge Data Center
+- [[Edge Data Center]]
 - [[AI Inference Workload]]
 - [[AI Training Workload]]
 - [[Power Usage Effectiveness]]

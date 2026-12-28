@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > [[Emerald AI]]'s CEO argues software that slows, moves and backs up compute can make AI data centers dispatchable, trading contractually enforced curtailment for faster, larger grid connections at lower cost than batteries alone.
@@ -44,7 +44,7 @@ This is the vendor's case for treating large AI load as a dispatchable resource,
 ## Episode Map
 
 - [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0003|¶3]] **Temporal, spatial and resource flexibility:** Sivaram defines the three ways a [[Data Center|data center]] can flex and describes Conductor as orchestrating all three, including on-site batteries within their state-of-charge and discharge limits.
-- [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0011|¶11]] **What Conductor touches on site:** Conductor works through partners such as Siemens, Eaton and [[GE Vernova]] to reach batteries, microgrids and UPS systems, combining them with IT flexibility so the site becomes a controllable power user.
+- [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0011|¶11]] **What Conductor touches on site:** Conductor works through partners such as Siemens, Eaton and [[GE Vernova]] to reach batteries, [[Microgrid|microgrids]] and UPS systems, combining them with IT flexibility so the site becomes a controllable power user.
 - [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0013|¶13]] **Workload tiers and who sets them:** Customers tag jobs with priority and flexibility attributes; a benchmarking run cannot be downclocked, a fine-tuning run can be deferred, and serving inference may need geo-shifting. A normalizer converts tags into actions.
 - [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0015|¶15]] **Liability and contract counterparties:** Stakes run across grid reliability, AI quality of service and security. Who pays for a failure is decided by contract, and Emerald's counterparties span utilities, operators, AI companies and clouds.
 - [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0026|¶26]] **The value: larger and faster connections:** Connection access is the main value, as with 75 MW instead of 50 MW. Flexibility market and [[Demand Response|demand response]] revenue is secondary, though inference cost pressure may raise the value of power savings.
@@ -131,7 +131,7 @@ This is the vendor's case for treating large AI load as a dispatchable resource,
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Grid utilization relative to capability, as stated by Sivaram | 50 | percent | 2026-08 | US | Varun Sivaram | [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0012\|Volts ¶12]] |
+| [[System Utilization\|Grid utilization]] relative to capability, as stated by Sivaram | 50 | percent | 2026-08 | US | Varun Sivaram | [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0012\|Volts ¶12]] |
 | AI [[Data Center\|data center]] capacity that could fit on the existing grid if flexible, attributed to a [[Tyler Norris]] paper | 100 | GW | 2026-08 | US | Varun Sivaram | [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0016\|Volts ¶16]] |
 | Connection wait a flexible connection is said to avoid for a new data center | 12 | years | 2026-08 | US | Varun Sivaram | [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0027\|Volts ¶27]] |
 | Illustrative existing data center connection with flexibility, compared with 50 MW firm | 75 | MW | 2026-08 | US | Varun Sivaram | [[Volts 2026-08-26 Making data centers flexible so they can serve the grid rather than stress it out (Transcript)#^p0027\|Volts ¶27]] |

@@ -35,7 +35,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Recorded on March 11, 2026, with the Strait of Hormuz shut and Qatar declaring force majeure on some [[Liquefied Natural Gas|LNG]] exports, the episode links two subjects. The first is the shock itself. Stephen Lacey, [[Jigar Shah]] and Julia Hamm expect uneven effects: Asia worst, Europe far less than in the Ukraine crisis so far, and within the United States New England and Hawaii more than other regions. Shah argues that the lasting damage is to trust. If the United States will not protect shipping lanes, countries weighing a costly switch from coal to gas may skip it and go straight to solar and batteries, keeping coal plants as rarely used capacity. Hamm is more cautious: a short war will be forgotten, and one senior industry contact fears gas-to-coal switching instead. Shah also thinks the United States will move more slowly than importers because it is a petrostate. The second subject is [[Bring Your Own New Capacity|bring your own distributed capacity]], in which a large customer such as a [[Data Center|data center]] pays for batteries, heat pumps and efficiency in homes near a constraint to free up room on the grid. Hamm, whose firm wrote a paper on it with the Alliance to Save Energy, says it will not supply all the capacity a hyperscaler needs. A [[The Brattle Group|Brattle]] study put [[Demand Response|demand response]] and efficiency at up to 18% of one Midwestern utility's 2030 seasonal peak, while Rewiring America claims household upgrades could cover all data center [[Load Growth|demand growth]]. Adoption is early: [[Google]] put $50 million into [[Xcel Energy|Xcel]]'s program in Minnesota, but Nevada regulators sent a similar [[NV Energy]] plan back. Shah says the missing piece is a shared story about grid utilization, and that [[Duke Energy|Duke]] openly resists it. Lacey doubts that environmental groups and industry will agree on serving AI load.
+Recorded on March 11, 2026, with the Strait of Hormuz shut and Qatar declaring force majeure on some [[Liquefied Natural Gas|LNG]] exports, the episode links two subjects. The first is the shock itself. Stephen Lacey, [[Jigar Shah]] and Julia Hamm expect uneven effects: Asia worst, Europe far less than in the Ukraine crisis so far, and within the United States New England and Hawaii more than other regions. Shah argues that the lasting damage is to trust. If the United States will not protect shipping lanes, countries weighing a costly switch from coal to gas may skip it and go straight to solar and batteries, keeping coal plants as rarely used capacity. Hamm is more cautious: a short war will be forgotten, and one senior industry contact fears gas-to-coal switching instead. Shah also thinks the United States will move more slowly than importers because it is a petrostate. The second subject is [[Bring Your Own New Capacity|bring your own distributed capacity]], in which a large customer such as a [[Data Center|data center]] pays for batteries, [[Heat Pump|heat pumps]] and efficiency in homes near a constraint to free up room on the grid. Hamm, whose firm wrote a paper on it with the Alliance to Save Energy, says it will not supply all the capacity a hyperscaler needs. A [[The Brattle Group|Brattle]] study put [[Demand Response|demand response]] and efficiency at up to 18% of one Midwestern utility's 2030 seasonal peak, while Rewiring America claims household upgrades could cover all data center [[Load Growth|demand growth]]. Adoption is early: [[Google]] put $50 million into [[Xcel Energy|Xcel]]'s program in Minnesota, but Nevada regulators sent a similar [[NV Energy]] plan back. Shah says the missing piece is a shared story about [[System Utilization|grid utilization]], and that [[Duke Energy|Duke]] openly resists it. Lacey doubts that environmental groups and industry will agree on serving AI load.
 
 ## Why It Matters
 
@@ -51,7 +51,7 @@ The useful part is the early evidence on [[Bring Your Own New Capacity|bring you
 - [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t003458|34:58]] **Drones and grid security:** Utilities have planned for drone attacks for years, while their own drones mostly come from China.
 - [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t003834|38:34]] **[[Bring Your Own New Capacity|Bring your own distributed capacity]]:** How large customers could fund demand-side resources, what the studies say and who benefits.
 - [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005017|50:17]] **Utilities, regulators and the first deals:** [[Xcel Energy|Xcel]] and [[Google]] have started, Nevada asked for more proof, and Hamm wants all parties educated together.
-- [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005224|52:24]] **Grid utilization as the new narrative:** Shah wants green groups to fund it; Hamm warns of unintended consequences, and Lacey doubts the coalition will hold.
+- [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005224|52:24]] **[[System Utilization|Grid utilization]] as the new narrative:** Shah wants green groups to fund it; Hamm warns of unintended consequences, and Lacey doubts the coalition will hold.
 
 ## Key Claims
 
@@ -85,11 +85,11 @@ The useful part is the early evidence on [[Bring Your Own New Capacity|bring you
   > we are going to transition more slowly than states that are desperate for solutions
 - Utilities have worried about drones since the 2013 Metcalf attack, when they told the government that walls around substations would not stop them. Most drones, cameras and related gear that utilities themselves use still come from China. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t003458|Open Circuit 34:58]]; fact, medium confidence)
   > Big walls do not keep the drones out
-- In [[Bring Your Own New Capacity|bring your own distributed capacity]], a large customer such as a hyperscaler funds heat pumps, [[Behind-the-Meter Solar|rooftop solar]], batteries and efficiency at homes and businesses. It can run through a utility program or through a bilateral deal with an aggregator. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t003944|Open Circuit 39:44]]; mechanism, high confidence)
+- In [[Bring Your Own New Capacity|bring your own distributed capacity]], a large customer such as a hyperscaler funds [[Heat Pump|heat pumps]], [[Behind-the-Meter Solar|rooftop solar]], batteries and efficiency at homes and businesses. It can run through a utility program or through a bilateral deal with an aggregator. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t003944|Open Circuit 39:44]]; mechanism, high confidence)
   > hyperscalers essentially creating the capacity [[System Headroom|headroom]] that they need
 - Bring your own distributed capacity is not meant to supply all of a hyperscaler's capacity. Hamm describes it as headroom that bridges the time until the utility can build the infrastructure, and in some places as a long-term solution. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t003944|Open Circuit 39:44]]; opinion, high confidence)
   > create a bridge to when the utility actually can get the necessary infrastructure
-- A [[The Brattle Group|Brattle]] study modeled [[Demand Response|demand response]] and energy efficiency for one Midwestern utility and found that together they could meet up to 18% of its 2030 seasonal [[Peak Demand|peak load]]. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t004127|Open Circuit 41:27]]; number, medium confidence)
+- A [[The Brattle Group|Brattle]] study modeled [[Demand Response|demand response]] and [[Energy Efficiency|energy efficiency]] for one Midwestern utility and found that together they could meet up to 18% of its 2030 seasonal [[Peak Demand|peak load]]. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t004127|Open Circuit 41:27]]; number, medium confidence)
   > could meet up to 18% of that utilities 2030 seasonal peak load
 - Rewiring America estimates that household heat pumps, rooftop solar and storage could together provide capacity equal to all projected US [[Load Growth|electricity demand growth]] from data centers. Hamm calls this theoretical and guesses the real share lies between it and Brattle's 18%. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t004233|Open Circuit 42:33]]; number, low confidence)
   > 100% of projected electricity demand growth from data centers
@@ -101,7 +101,7 @@ The useful part is the early evidence on [[Bring Your Own New Capacity|bring you
   > $50 million being put in by Google specifically to Xcel's capacity connect program
 - Nevada regulators declined to approve an [[NV Energy]] proposal similar to Xcel's distributed battery program and asked the utility for more proof that it is the right approach. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005117|Open Circuit 51:17]]; fact, medium confidence)
   > Interesting concept. We're not ready to approve this yet
-- Virginia passed legislation requiring investor-owned utilities to assess and disclose grid utilization. Hamm sees real benefit but worries that policymakers who do not understand the system could write rules from the data with unintended consequences. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005539|Open Circuit 55:39]]; opinion, medium confidence)
+- Virginia passed legislation requiring investor-owned utilities to assess and disclose [[System Utilization|grid utilization]]. Hamm sees real benefit but worries that policymakers who do not understand the system could write rules from the data with unintended consequences. (Julia Hamm, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005539|Open Circuit 55:39]]; opinion, medium confidence)
   > put in place laws and [[Frequency Regulation|regulation]] that actually have unintended consequences because they don't understand how the system really works
 - Shah reports that at a March 2026 conference Southern said it was deploying dynamic line ratings and about 6 GW of batteries, while [[Duke Energy|Duke]] disparaged dynamic line ratings and was raising capital spending 18% to $103 billion. (Jigar Shah, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005643|Open Circuit 56:43]]; fact, low confidence)
   > Duke was actively badmouthing dynamic line readings at the conference
@@ -148,7 +148,7 @@ The useful part is the early evidence on [[Bring Your Own New Capacity|bring you
 
 - **Was the closure of Hormuz unforeseen:** The risk was discussed openly with allies and officials for weeks, so the failure was indifference, which Shah considers worse than incompetence. Against: Stephen Lacey's view that the administration had not planned for a closure ([[Jigar Shah]], [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t001820|Open Circuit 18:20]])
 - **Free capacity from [[Behind-the-Meter Gas Generation|onsite gas]]:** Building plants that nobody needs or uses is still bad for affordability. Against: Jigar Shah's view that rarely used [[Data Center|data center]] gas plants are free capacity for everyone (Stephen Lacey, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t002631|Open Circuit 26:31]])
-- **Will environmental groups back grid utilization for AI load:** Their base is cynical about the AI build-out, so industry and environmental messages may never align. Against: Jigar Shah, who says environmental justice groups are fully behind it and only a degrowth wing objects (Stephen Lacey, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005808|Open Circuit 58:08]])
+- **Will environmental groups back [[System Utilization|grid utilization]] for AI load:** Their base is cynical about the AI build-out, so industry and environmental messages may never align. Against: Jigar Shah, who says environmental justice groups are fully behind it and only a degrowth wing objects (Stephen Lacey, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005808|Open Circuit 58:08]])
 - **Where green groups should focus on utilities:** They should put donor money into grid utilization and distributed capacity. Against: Large environmental groups that, in Shah's telling, mostly argue for lower utility returns on equity (Jigar Shah, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t005643|Open Circuit 56:43]])
 
 ## Concepts
@@ -157,20 +157,20 @@ The useful part is the early evidence on [[Bring Your Own New Capacity|bring you
 - [[Virtual Power Plant]]
 - [[Distributed Energy Resource]]
 - [[Demand Response]]
-- Energy Efficiency
+- [[Energy Efficiency]]
 - [[Speed to Power]]
 - [[Data Center]]
-- Data Center Community Opposition
+- [[Data Center Community Opposition]]
 - [[Energy Burden]]
 - [[Energy Affordability]]
 - [[Oil Supply Shock]]
 - [[Liquefied Natural Gas]]
 - [[Coal-Gas Switching]]
-- Energy Security
+- [[Energy Security]]
 - [[Behind-the-Meter Gas Generation]]
 - [[Dynamic Line Rating]]
 - [[Grid Utilization Metric]]
-- System Utilization
+- [[System Utilization]]
 
 ## Entities
 
@@ -196,7 +196,7 @@ The useful part is the early evidence on [[Bring Your Own New Capacity|bring you
 ## Referenced Sources
 
 - Paper on [[Bring Your Own New Capacity|bring your own distributed capacity]], Ad Hoc Group and the Alliance to Save Energy (report, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t003944|Open Circuit 39:44]])
-- Study of [[Demand Response|demand response]] and energy efficiency potential at a Midwestern utility, [[The Brattle Group]] (report, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t004127|Open Circuit 41:27]])
+- Study of [[Demand Response|demand response]] and [[Energy Efficiency|energy efficiency]] potential at a Midwestern utility, [[The Brattle Group]] (report, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t004127|Open Circuit 41:27]])
 - Homegrown Energy, Rewiring America (report, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t004233|Open Circuit 42:33]])
 - The New Joule Order, Carlyle (report, [[Open Circuit 2026-03-13 Iran, energy shocks, and the case for distributed power (Transcript)#^t001520|Open Circuit 15:20]])
 

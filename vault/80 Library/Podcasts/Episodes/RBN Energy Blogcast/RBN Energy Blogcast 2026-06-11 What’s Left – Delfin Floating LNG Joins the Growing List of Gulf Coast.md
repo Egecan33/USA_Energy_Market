@@ -18,7 +18,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Delfin's [[Final Investment Decision|FID]] gives the US its first floating [[Liquefied Natural Gas|LNG]] export project, but [[Feedgas|feedgas]] access, a damaged pipeline and FLNG's poor record abroad make it the riskiest of the 2026 FIDs.
@@ -140,8 +140,8 @@ Delfin tests whether floating liquefaction, licensed through [[Maritime Administ
 - [[Energia Costa Azul]]
 - [[US Gulf Coast]]
 - [[Henry Hub]]
-- LNG Portfolio Player
-- US-Mexico Pipeline Gas Exports
+- [[LNG Portfolio Player]]
+- [[US-Mexico Pipeline Gas Exports]]
 
 ## Entities
 

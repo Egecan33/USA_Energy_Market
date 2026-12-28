@@ -44,8 +44,8 @@ It places the weak link in the low-methane gas market on the demand side: certif
 - [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t000956|9:56]] **Flaring, leaks and how to fix them:** Why oil producers flare gas, and why repair starts with leak detection upstream.
 - [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t001439|14:39]] **Progress when climate has slipped down the agenda:** Super-emitters, satellites and the negative-cost half of the abatement curve.
 - [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002018|20:18]] **If it pays, will industry do it anyway?:** Crooks puts the industry objection; Conway answers with company targets and buyer incentives.
-- [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002706|27:06]] **Is there a market for differentiated gas?:** Certified supply has outrun demand, so a price premium is hard to see.
-- [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t003250|32:50]] **The EU methane [[Frequency Regulation|regulation]]:** Phases to 2030, the energy security tension, and how to trace blended US gas.
+- [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002706|27:06]] **Is there a market for [[Certified Low-Leak Natural Gas|differentiated gas]]?:** Certified supply has outrun demand, so a price premium is hard to see.
+- [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t003250|32:50]] **The EU methane [[Frequency Regulation|regulation]]:** Phases to 2030, the [[Energy Security|energy security]] tension, and how to trace blended US gas.
 - [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t004226|42:26]] **Financing methane abatement:** The Methane Finance Working Group's two structures: use of proceeds and KPI-linked.
 - [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t004709|47:09]] **What success would look like:** Emissions remain on a plateau; Conway keeps a 75% cut as the goal.
 
@@ -73,13 +73,13 @@ It places the weak link in the low-methane gas market on the demand side: certif
   > over 150 companies altogether covering about 50% of production
 - About 25% of US gas supply is now certified by MiQ, the methane performance standard that RMI incubated and spun out in 2023. (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002706|Energy Gang 27:06]]; number, medium confidence)
   > about 25% of U.S. supply is now certified by MIQ
-- A clear premium for certified low-leak gas is hard to identify because certification expanded supply without the same focus on buyers, leaving the market out of balance. (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002806|Energy Gang 28:06]]; mechanism, high confidence)
+- A clear premium for certified [[Certified Low-Leak Natural Gas|low-leak gas]] is hard to identify because certification expanded supply without the same focus on buyers, leaving the market out of balance. (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002806|Energy Gang 28:06]]; mechanism, high confidence)
   > there's an imbalance in the market where it's hard to identify a clear market premium
 - Buyers of low-methane gas want to count the purchase in their emissions inventories, but they do not necessarily have the guidance to do that today, which holds back demand. (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002449|Energy Gang 24:49]]; mechanism, high confidence)
   > they don't necessarily have sufficient guidance and clarity that they need to do that today
 - The premium for low-methane gas should track the cost of abating the methane, so it need not be prohibitively large to make reductions viable. (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002932|Energy Gang 29:32]]; opinion, medium confidence)
   > the premium should be related to the cost to mitigate those methane emissions
-- The EU methane [[Frequency Regulation|regulation]] works as demand-side policy: oil, gas and coal sold in Europe, imports included, are to meet a methane intensity threshold that is still to be defined. (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002449|Energy Gang 24:49]]; fact, high confidence)
+- The EU methane [[Frequency Regulation|regulation]] works as demand-side policy: oil, gas and coal sold in Europe, imports included, are to meet a [[Methane Intensity|methane intensity]] threshold that is still to be defined. (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002449|Energy Gang 24:49]]; fact, high confidence)
   > should satisfy a methane intensity threshold that will be defined
 - EU methane rules phase in from reporting and transparency in 2025 and 2026, through monitoring, verification and equivalence for foreign suppliers, to methane intensity methods and thresholds in 2027 to 2030. (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t003353|Energy Gang 33:53]]; fact, high confidence)
   > core focus area in the 2027 to 2030 period
@@ -127,7 +127,7 @@ It places the weak link in the low-methane gas market on the demand side: certif
 
 ## Disagreements
 
-- **Whether the EU methane rule threatens Europe's gas supply:** That is perhaps a bit of an overstatement: the [[Frequency Regulation|regulation]] tries to balance energy security with methane cuts, and has enough flexibility to handle energy shocks. Against: Ed Crooks's suggestion that strict application could shut gas out of Europe, a concern raised by the energy industry and the United States (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t003520|Energy Gang 35:20]])
+- **Whether the EU methane rule threatens Europe's gas supply:** That is perhaps a bit of an overstatement: the [[Frequency Regulation|regulation]] tries to balance [[Energy Security|energy security]] with methane cuts, and has enough flexibility to handle energy shocks. Against: Ed Crooks's suggestion that strict application could shut gas out of Europe, a concern raised by the energy industry and the United States (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t003520|Energy Gang 35:20]])
 - **Whether methane cuts need policy or outside pressure:** Incentives must be built into company and buyer decisions, through both voluntary buying and regulation, for a methane-based market to form. Against: The industry view, relayed by Ed Crooks, that profitable cuts will happen anyway and others should not be forced (TJ Conway, [[Energy Gang 2026-06-15 Methane is both a problem and an opportunity How market-based solutions can cut (Transcript)#^t002235|Energy Gang 22:35]])
 
 ## Concepts
@@ -135,8 +135,8 @@ It places the weak link in the low-methane gas market on the demand side: certif
 - [[Liquefied Natural Gas]]
 - [[Associated Natural Gas]]
 - [[Feedgas]]
-- Methane Intensity
-- Certified Low-Leak Natural Gas
+- [[Methane Intensity]]
+- [[Certified Low-Leak Natural Gas]]
 - Leak Detection and Repair
 - Methane Super-Emitter
 - Marginal Abatement Cost Curve
@@ -169,6 +169,6 @@ It places the weak link in the low-methane gas market on the demand side: certif
 ## Open Questions
 
 - If half of methane abatement is profitable, why have emissions stayed near 80 million tons a year?
-- What methane intensity threshold and calculation method will the EU set, and will US [[Liquefied Natural Gas|LNG]] meet it?
-- Will emissions accounting rules let utilities, industrial buyers and hyperscalers count certified low-leak gas in their inventories?
+- What [[Methane Intensity|methane intensity]] threshold and calculation method will the EU set, and will US [[Liquefied Natural Gas|LNG]] meet it?
+- Will emissions accounting rules let utilities, industrial buyers and hyperscalers count certified [[Certified Low-Leak Natural Gas|low-leak gas]] in their inventories?
 - How large a premium will buyers pay for certified gas once accounting guidance exists?

@@ -112,7 +112,7 @@ It gives a usable filter for nuclear news: ask which document was submitted, acc
   > I would be surprised if by 2032, we haven't seen real new advanced reactor electrons on the grid
 - [ ] Not many reactors in the [[US Department of Energy|DOE]] pilot are on pace for real, full-power criticality by [[Wind and Solar Construction-Start Deadline|July 4]], 2026. **Deadline:** 2026-07-04. (Katy Huff, [[Catalyst with Shayle Kann 2026-02-05 The path to market for new nuclear reactors (Transcript)#^t002154|Catalyst with Shayle Kann 21:54]])
   > I don't think a lot of reactors really are on pace for that July 4th milestone
-- [ ] Several companies could get [[Nuclear Regulatory Commission|NRC]] construction permit decisions for commercial reactors in late 2026 or 2027, with [[TerraPower]], [[X-energy]] and [[Kairos Power|Kairos]] close, if the NRC meets its short review targets. **Deadline:** 2027-12-31. (Katy Huff, [[Catalyst with Shayle Kann 2026-02-05 The path to market for new nuclear reactors (Transcript)#^t003303|Catalyst with Shayle Kann 33:03]])
+- [ ] Several companies could get [[Nuclear Construction Permit|NRC construction permit]] decisions for commercial reactors in late 2026 or 2027, with [[TerraPower]], [[X-energy]] and [[Kairos Power|Kairos]] close, if the [[Nuclear Regulatory Commission|NRC]] meets its short review targets. **Deadline:** 2027-12-31. (Katy Huff, [[Catalyst with Shayle Kann 2026-02-05 The path to market for new nuclear reactors (Transcript)#^t003303|Catalyst with Shayle Kann 33:03]])
   > neck andneck for construction permit decisions for real commercial reactors, you know, late this year or 2027
 
 ## Disagreements

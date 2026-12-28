@@ -28,7 +28,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> WeaveGrid's CEO argues that managed EV charging earns its keep by deferring transformers and substations, not by trading power, and only if utilities can count on it every day.
+> WeaveGrid's CEO argues that [[Managed Charging|managed EV charging]] earns its keep by deferring transformers and substations, not by trading power, and only if utilities can count on it every day.
 
 [[Energy Gang]] · 2026-01-06 · Guests: [[Apoorv Bhargava]] (Co-founder and chief executive officer, WeaveGrid), [[Amy Myers Jaffe]] (Director, Energy, Climate Justice and Sustainability Lab, New York University) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/f5709910-265f-4fd7-8861-2072c41fac11.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-01-06 Electric vehicles create problems for the grid. Could they also help solve them (Transcript)|Transcript]]
 
@@ -169,7 +169,7 @@ It gives a usable test for claims about distributed resources: ask when and wher
 
 ## Open Questions
 
-- What independent evidence shows that managed charging delivers at the 95th to 99.9th percentile that distribution planners need?
+- What independent evidence shows that [[Managed Charging|managed charging]] delivers at the 95th to 99.9th percentile that distribution planners need?
 - How much distribution spending has managed charging actually deferred, and how was it measured?
 - Will utilities that earn on capital spending buy software meant to reduce it?
 - Did batteries and [[Virtual Power Plant|virtual power plants]] cut Texas outages after 2022, or did weather and other changes?

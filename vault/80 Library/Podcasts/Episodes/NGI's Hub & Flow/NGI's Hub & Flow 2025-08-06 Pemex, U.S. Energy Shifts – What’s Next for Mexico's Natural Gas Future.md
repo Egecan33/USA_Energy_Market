@@ -107,7 +107,7 @@ Mexico is a large and growing buyer of US pipeline gas, and this interview expla
 - [[Production Decline Rate]]
 - [[Hydraulic Fracturing]]
 - [[Associated Natural Gas]]
-- US-Mexico Pipeline Gas Exports
+- [[US-Mexico Pipeline Gas Exports]]
 - Upstream Service Contract
 
 ## Entities

@@ -9,7 +9,7 @@ transcript: '[[Transmission 2024-12-12 Hydropower and long-duration energy stora
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 [[Transmission]] · 2024-12-12 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=tju2197hwn) · [[Transmission 2024-12-12 Hydropower and long-duration energy storage with Kate Gilmartin (CEO @ The 2 (Transcript)|Transcript]]
@@ -30,7 +30,7 @@ How the cap and floor mechanism provides a potential solution for investment sec
 
 About our guest
 
-The British Hydropower Association (BHA) is the leading trade membership association solely representing the interests of the UK hydropower industry. Striving to ensure that the full potential and associated economic and community benefits are fully realised, the BHA is open to all types of organizations, with the aim of driving growth in the sector by engaging, influencing and promoting hydropower, tidal range and pumped storage hydro as proven, reliable, renewable power, providing critical infrastructure for achieving net zero and energy security. For more information on what the BHA do, check out their website.
+The British Hydropower Association (BHA) is the leading trade membership association solely representing the interests of the UK hydropower industry. Striving to ensure that the full potential and associated economic and community benefits are fully realised, the BHA is open to all types of organizations, with the aim of driving growth in the sector by engaging, influencing and promoting hydropower, tidal range and pumped storage hydro as proven, reliable, renewable power, providing critical infrastructure for achieving net zero and [[Energy Security|energy security]]. For more information on what the BHA do, check out their website.
 
 About [[Modo Energy]]
 

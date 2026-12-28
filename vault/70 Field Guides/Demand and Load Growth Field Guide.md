@@ -271,7 +271,7 @@ Industrial load grows 1.2% in 2026 and 2.7% in 2027 in EIA's forecast. Manufactu
 
 West Texas load rose 12.3% in 2025 on [[Oil and Gas Electrification|oil and gas electrification]] and crypto, against 6.1% for ERCOT as a whole. Crypto demand was about 4,600 MW and is highly price responsive ([ERCOT monitor](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf)).
 
-EVs used nearly 14 BkWh in 1H26, up 8% from 2H25 against 13%-24% in recent half-years, as sales fell after federal credits ended Sept. 30, 2025 ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=68224)). Battery EVs were 6% of new light-duty sales in 3Q26, down from 10% a year earlier ([EIA, Oct. 19, 2026](https://www.eia.gov/todayinenergy/detail.php?id=68325)). PJM's 2026 forecast was cut partly on EV updates ([2026 Load Report](https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf)). Heat pumps matter mostly for winter peaks. [[RMI]] finds about half of states have winter headroom, and that in 24 states plus D.C. adoption could help spread fixed costs ([Canary Media, Oct. 28, 2026](https://www.canarymedia.com/articles/heat-pumps/more-heat-pumps-good-for-grid)).
+EVs used nearly 14 BkWh in 1H26, up 8% from 2H25 against 13%-24% in recent half-years, as sales fell after federal credits ended Sept. 30, 2025 ([EIA](https://www.eia.gov/todayinenergy/detail.php?id=68224)). Battery EVs were 6% of new light-duty sales in 3Q26, down from 10% a year earlier ([EIA, Oct. 19, 2026](https://www.eia.gov/todayinenergy/detail.php?id=68325)). PJM's 2026 forecast was cut partly on EV updates ([2026 Load Report](https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf)). [[Heat Pump|Heat pumps]] matter mostly for winter peaks. [[RMI]] finds about half of states have winter headroom, and that in 24 states plus D.C. adoption could help spread fixed costs ([Canary Media, Oct. 28, 2026](https://www.canarymedia.com/articles/heat-pumps/more-heat-pumps-good-for-grid)).
 
 ### Mapping from the Turkish market
 
@@ -740,7 +740,7 @@ Items marked "lead only" were read only up to a paywall or as a teaser. [[Federa
 128. [[Heatmap]], *[[Anthropic]]'s IPO Filing*, Oct. 26, 2026. https://heatmap.news/energy/anthropic-ipo
 129. Heatmap, *Public Support for Data Centers Has Slightly Recovered*, Oct. 26, 2026. https://heatmap.news/daily/data-center-polling-october-2026
 130. Canary Media, *Google plans big [[Virtual Power Plant|virtual power plant]] in energy-strapped PJM grid*, Oct. 22, 2026. https://www.canarymedia.com/articles/virtual-power-plants/google-plans-big-virtual-power-plant-in-energy-strapped-pjm-grid
-131. Canary Media, heat pumps and the grid, Oct. 28, 2026. https://www.canarymedia.com/articles/heat-pumps/more-heat-pumps-good-for-grid
+131. Canary Media, [[Heat Pump|heat pumps]] and the grid, Oct. 28, 2026. https://www.canarymedia.com/articles/heat-pumps/more-heat-pumps-good-for-grid
 132. [[RBN Energy]], [[Kinder Morgan]] Q3 2026 (lead only). https://rbnenergy.com/daily-posts/analyst-insight/q3-2026-earnings-calls-kinder-morgan-signs-data-centers-and-utilities
 133. ERCOT calendar, PUCT meeting, Nov. 5, 2026. https://www.ercot.com/calendar/11052026-PUCT-Meeting
 134. [[Energy Exchange Istanbul|EPİAŞ]], transparency platform technical documentation. https://seffaflik.epias.com.tr/electricity-service/technical/en/index.html

@@ -35,7 +35,7 @@ This is a sponsored episode paid for by [[Crux]], which runs a platform for buyi
 
 ## Why It Matters
 
-It explains how price forms in this market: fixed annual supply, demand that appears once companies know their tax bill, and, for manufacturing credits, direct payment as the seller's alternative. The figures come from the platform operator and this edited version gives no prices per dollar of credit. It was also recorded before Congress rewrote the credits in July 2025 (outside knowledge), so the policy comfort offered here is dated.
+It explains how price forms in this market: fixed annual supply, demand that appears once companies know their tax bill, and, for manufacturing credits, direct payment as the seller's alternative. The figures come from the platform operator and this edited version gives no prices per dollar of credit. It was also recorded before Congress rewrote the credits, so the policy comfort offered here is dated. Checked 2026-12-28 against [[IRS Notice 2025-42]]: [[One Big Beautiful Bill Act|Public Law 119-21]] of [[Wind and Solar Construction-Start Deadline|July 4]], 2025 ends the [[Clean Electricity Production Credit|45Y]] and [[Clean Electricity Investment Credit|48E]] credits for wind and solar [[Placed-in-Service Date|placed in service]] after 2027, unless construction begins by July 4, 2026.
 
 ## Episode Map
 

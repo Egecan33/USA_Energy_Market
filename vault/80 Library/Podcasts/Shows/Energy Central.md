@@ -19,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -48,7 +48,7 @@ Community for utility professionals, with sponsored content.
 - Catalogued episodes: 329
 - Episode notes: 5
 - Transcripts: 5
-- Mined episodes: 0
+- Mined episodes: 5
 
 ## Episodes
 

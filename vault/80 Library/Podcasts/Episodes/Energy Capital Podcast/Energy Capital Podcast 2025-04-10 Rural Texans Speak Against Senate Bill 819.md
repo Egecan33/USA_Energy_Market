@@ -34,7 +34,7 @@ updated: '2026-12-28'
 
 > Doug Lewin plays Texas Senate testimony against SB 819, in which rural landowners defend wind and solar leases as property rights and as income for counties where oil and gas are fading or absent.
 
-[[Energy Capital Podcast]] · 2025-04-10 · Guests: [[Sean Salas]] (Witness; Navy veteran who works in renewable energy), [[Mike Olinger]] (Witness; rancher, farmer and former county commissioner, Armstrong County), [[Brian Zbylot]] (Witness; landowner with a solar farm, Nacogdoches County), [[Conan Emmons]] (Witness; landowner and rancher, Schleicher County), [[Michael Looney]] (Witness; vice president of economic development, San Angelo Chamber of Commerce), [[Jerry Patterson]] (Witness; former Texas land commissioner and state senator) · [Listen](https://www.texasenergyandpower.com/p/rural-texans-speak-against-senate) · [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)|Transcript]]
+[[Energy Capital Podcast]] · 2025-04-10 · Guests: [[Sean Salas]] (Witness; Navy veteran who works in renewable energy), [[Mike Olinger]] (Witness; rancher, farmer and former county commissioner, Armstrong County; manages the Goodnight Ranch Wind Farm, according to Lewin), [[Brian Zbylot]] (Witness; landowner with a solar farm, Nacogdoches County), [[Conan Emmons]] (Witness; landowner and rancher, Schleicher County), [[Michael Looney]] (Witness; vice president of economic development, San Angelo Chamber of Commerce), [[Jerry Patterson]] (Witness; former Texas land commissioner and state senator) · [Listen](https://www.texasenergyandpower.com/p/rural-texans-speak-against-senate) · [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)|Transcript]]
 
 ## Summary
 
@@ -42,13 +42,13 @@ Doug Lewin plays clips from a Texas Senate Business and Commerce Committee heari
 
 ## Why It Matters
 
-It shows the political argument for renewables that works in conservative rural areas: landowner rights, school funding and a substitute for falling oil and gas income. It is advocacy, not a balanced account. Lewin picked the clips, some witnesses earn money from the projects or work in the industry, and the reasons given by the bill's supporters are not heard. The payment totals are quoted without a source. As outside knowledge, the bill did not become law in the 2025 session.
+It shows the political argument for renewables that works in conservative rural areas: landowner rights, school funding and a substitute for falling oil and gas income. It is advocacy, not a balanced account. Lewin picked the clips, some witnesses earn money from the projects or work in the industry, and the reasons given by the bill's supporters are not heard. The payment totals are quoted without a source. Checked 2026-12-28 against LegiScan: the Senate passed the bill on April 15, 2025, but it died in a House committee and did not become law.
 
 ## Episode Map
 
 - [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000000|0:00]] **A hearing with unusual opposition:** Lewin introduces SB 819 and the number of people who came to oppose it.
 - [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000001|0:01]] **The setback exchange:** Senator Menendez compares the 3,000 foot setback to a taking, and the bill's author calls it strident.
-- [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000219|2:19]] **A veteran on diversity of supply:** Sean Salas says new permits and fees would hurt rural jobs and energy security.
+- [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000219|2:19]] **A veteran on diversity of supply:** Sean Salas says new permits and fees would hurt rural jobs and [[Energy Security|energy security]].
 - [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000409|4:09]] **Armstrong County:** A county with fewer than 2,000 people relies on wind farm payments because it has no oil and gas.
 - [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000751|7:51]] **Nacogdoches County:** A landowner describes what a solar farm pays his family and the local schools.
 - [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t001021|10:21]] **Schleicher County:** Conan Emmons sets the decline of oil and gas income against the hope that wind brings.
@@ -67,7 +67,7 @@ It shows the political argument for renewables that works in conservative rural 
   > The additional permit requirements and fees will stifle economic growth, particularly in rural communities
 - Two wind farms in Armstrong County, Texas, are to pay over $50 million to landowners and local governments over their life, and another under development would bring the total to $120 million, in a county of fewer than 2,000 people. (Doug Lewin, [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000409|Energy Capital Podcast 4:09]]; number, medium confidence)
   > over the life of the projects of the two wind farms they have now, there will be over $50 million in payments
-- Armstrong County has no oil and gas, and a former county commissioner says clean energy is its only revenue source since the railroad came in 1900. (Mike Olinger, [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000553|Energy Capital Podcast 5:53]]; opinion, medium confidence)
+- Armstrong County has no oil and gas, and a former county commissioner, who manages the Goodnight Ranch Wind Farm according to Lewin, says clean energy is its only revenue source since the railroad came in 1900. (Mike Olinger, [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000553|Energy Capital Podcast 5:53]]; opinion, medium confidence)
   > This is the only revenue we've got since 1900, and that was the railroad track
 - A Nacogdoches County landowner says revenue from a solar farm on his family land pays for his children's college, and that the local school district receives $30 million. (Brian Zbylot, [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000751|Energy Capital Podcast 7:51]]; number, medium confidence)
   > We have $30 million worth of revenue coming into our school district now
@@ -91,6 +91,8 @@ It shows the political argument for renewables that works in conservative rural 
   > solar and storage in the summertime have kept us out of energy emergencies and conservation alerts
 - The Senate Business and Commerce Committee approved SB 819 by seven to three despite the testimony against it. (Doug Lewin, [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t001817|Energy Capital Podcast 18:17]]; fact, high confidence)
   > the committee passed it out anyway, seven to three
+- Two more Texas Senate bills, SB 715, carried by Senator Sparks, and SB 388, would also threaten renewable projects under development in Schleicher County, says Lewin, who calls SB 715 as damaging as SB 819. (Doug Lewin, [[Energy Capital Podcast 2025-04-10 Rural Texans Speak Against Senate Bill 819 (Transcript)#^t000907|Energy Capital Podcast 9:07]]; opinion, medium confidence)
+  > he is carrying Senate Bill 715, which would be equally damaging to Senate Bill 819 if passed
 
 ## Numbers
 

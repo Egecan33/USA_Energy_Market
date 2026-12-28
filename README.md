@@ -47,7 +47,7 @@ Point it at a podcast feed and you get a transcript, an extraction of every clai
   <img src="docs/assets/board-light.svg" alt="Pipeline status: progress towards each goal" width="100%">
 </picture>
 
-**45,196** episodes catalogued from **217** feeds, with **1,012** picked so far (**599** hours of audio). **1,222** papers, reports and books on the shelf, **133** datasets, **1,498** concepts and **1,422** named entities in the taxonomy.
+**45,196** episodes catalogued from **217** feeds, with **1,012** picked so far (**599** hours of audio). **1,222** papers, reports and books on the shelf, **133** datasets, **1,577** concepts and **1,425** named entities in the taxonomy.
 
 ```mermaid
 pie showData title Where the transcripts came from
@@ -65,22 +65,22 @@ pie showData title Where the transcripts came from
 | Grid Fundamentals | 17 | 73 | 97 |
 | Wholesale Market Design | 14 | 90 | 97 |
 | Capacity and Resource Adequacy | 7 | 76 | 98 |
-| Regional Markets | 19 | 85 | 90 |
-| Transmission and Interconnection | 20 | 77 | 97 |
-| Regulation and Institutions | 38 | 100 | 94 |
+| Regional Markets | 19 | 85 | 92 |
+| Transmission and Interconnection | 20 | 77 | 101 |
+| Regulation and Institutions | 38 | 100 | 99 |
 | Utilities and Finance | 17 | 75 | 94 |
-| Generation | 52 | 79 | 99 |
-| Storage and Flexibility | 24 | 74 | 96 |
-| Demand and Load Growth | 51 | 82 | 95 |
-| Natural Gas | 62 | 77 | 98 |
-| Oil and Refined Products | 66 | 73 | 89 |
-| Coal and Nuclear Fuel | 27 | 73 | 95 |
-| Environmental Markets | 24 | 81 | 100 |
-| Federal Policy and Tax | 31 | 73 | 89 |
+| Generation | 52 | 79 | 106 |
+| Storage and Flexibility | 24 | 74 | 105 |
+| Demand and Load Growth | 51 | 82 | 104 |
+| Natural Gas | 62 | 77 | 105 |
+| Oil and Refined Products | 66 | 73 | 103 |
+| Coal and Nuclear Fuel | 27 | 73 | 100 |
+| Environmental Markets | 24 | 81 | 103 |
+| Federal Policy and Tax | 31 | 73 | 92 |
 | Trading and Risk | 36 | 80 | 96 |
-| Project Finance and Development | 41 | 73 | 99 |
-| Retail and Affordability | 17 | 73 | 96 |
-| Reliability and Resilience | 16 | 98 | 98 |
+| Project Finance and Development | 41 | 73 | 102 |
+| Retail and Affordability | 17 | 73 | 101 |
+| Reliability and Resilience | 16 | 98 | 101 |
 | Data and Analytics | 8 | 77 | 98 |
 
 </details>

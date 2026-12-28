@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Sparkfund's Pier LaFarge argues Minnesota's 5-0 approval of [[Xcel Energy|Xcel]]-owned distributed batteries shows storage plus [[Computational Load|data center load]] can spread fixed wires costs and make power cheaper, and boring, by about 2030.
@@ -43,7 +43,7 @@ The episode gives a compact statement of the fixed-cost spreading argument behin
 
 ## Episode Map
 
-- [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0007|¶7]] **What Capacity*Connect is:** [[Xcel Energy|Xcel]] filed a 200 MW distributed capacity procurement in its [[Integrated Resource Plan|IRP]], approved 5-0 over [[Behind-the-Meter Solar|distributed solar]] opposition. The utility owns and operates batteries of one to three megawatts per site and pays hosts rent for a few thousand square feet.
+- [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0007|¶7]] **What Capacity*Connect is:** [[Xcel Energy|Xcel]] filed a 200 MW [[Distributed Capacity Procurement|distributed capacity procurement]] in its [[Integrated Resource Plan|IRP]], approved 5-0 over [[Behind-the-Meter Solar|distributed solar]] opposition. The utility owns and operates batteries of one to three megawatts per site and pays hosts rent for a few thousand square feet.
 - [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0026|¶26]] **Built to peak and the social compact:** The grid is sized for the tightest 50 to 100 hours because electricity is treated as an inelastic good with an obligation to serve. Roberts contrasts this with highways. The result is roughly 50 percent utilization, and batteries can shift energy from slack hours into peaks.
 - [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0041|¶41]] **Why more load can lower rates:** Rates are framed as wires cost divided by units sold. Added load lowers unit cost only if it does not require proportionate new infrastructure. [[System Headroom|Headroom]] is put at 200 to 400 GW on a 1,200 GW grid, so utilization and new build are presented as complements.
 - [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0066|¶66]] **Why distribute batteries at all:** Batteries of about 1 MW or more can carry telemetry that lets utilities dispatch and accredit them. Value rises with proximity to the constraint. LaFarge wants the seven or eight value streams listed so vendors stop claiming ones their equipment cannot deliver.
@@ -57,7 +57,7 @@ The episode gives a compact statement of the fixed-cost spreading argument behin
 
 ## Key Claims
 
-- [[Xcel Energy]]'s Capacity*Connect, a 200 MW distributed capacity procurement filed in its Minnesota [[Integrated Resource Plan]], was approved by the state commission on a 5-0 vote in spring 2026. (Pier LaFarge, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0008|Volts ¶8]]; fact, high confidence)
+- [[Xcel Energy]]'s Capacity*Connect, a 200 MW [[Distributed Capacity Procurement|distributed capacity procurement]] filed in its Minnesota [[Integrated Resource Plan]], was approved by the state commission on a 5-0 vote in spring 2026. (Pier LaFarge, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0008|Volts ¶8]]; fact, high confidence)
   > Minnesota Capacity*Connect was a 200 megawatt regulatory filing that was approved in a historic 5-0 vote several weeks ago at a commission hearing.
 - Under Capacity*Connect the utility owns, operates and maintains the batteries, while the site host only receives rent, for example for a few thousand square feet of a parking lot or field, with no exposure to energy prices or debt. (David Roberts, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0015|Volts ¶15]]; mechanism, high confidence)
   > The batteries are owned, operated, and maintained by the utility.
@@ -67,7 +67,7 @@ The episode gives a compact statement of the fixed-cost spreading argument behin
   > call it 191 megawatts in the entire country
 - The US grid was deliberately sized for its tightest 50 to 100 hours of demand a year, which LaFarge argues was a rational result of available technology and not an overbuild, and which leaves much capacity unused in most hours. (Pier LaFarge, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0026|Volts ¶26]]; mechanism, medium confidence)
   > we built the grid to be big enough to handle the tightest, highest demand, 50 to 100 hours of the year
-- Roberts puts US grid utilization at about 50 percent and attributes the idle half to the social compact of serving any demand at any time. (David Roberts, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0037|Volts ¶37]]; number, medium confidence)
+- Roberts puts US [[System Utilization|grid utilization]] at about 50 percent and attributes the idle half to the social compact of serving any demand at any time. (David Roberts, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0037|Volts ¶37]]; number, medium confidence)
   > We’re utilizing our grid at a rate of about 50%.
 - LaFarge's rate formula: average price is about total wires spending divided by units sold over those wires. He says wires are 60 to 80-plus percent of power cost in most places, so a technology that raises sales over the same wires lowers unit cost if a buyer exists. (Pier LaFarge, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0042|Volts ¶42]]; mechanism, medium confidence)
   > In most cases, that’s 60, 70, or even 80-plus percent of all the cost of power.
@@ -97,7 +97,7 @@ The episode gives a compact statement of the fixed-cost spreading argument behin
   > there are true grid assets that are 100% operated for system benefit
 - LaFarge says the Minnesota commission specifically held that the grid is legally owned by ratepayers, so an asset used only for grid benefit should be utility-owned; this is his reading of the order and would need checking against it. (Pier LaFarge, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0109|Volts ¶109]]; fact, low confidence)
   > the grid is owned by the ratepayers
-- Minnesota retains third-party routes alongside Capacity*Connect, including Xcel's Battery Connect program and almost a gigawatt of third-party owned community solar. (Pier LaFarge, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0113|Volts ¶113]]; fact, medium confidence)
+- Minnesota retains third-party routes alongside Capacity*Connect, including Xcel's Battery Connect program and almost a gigawatt of third-party owned [[Community Solar|community solar]]. (Pier LaFarge, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0113|Volts ¶113]]; fact, medium confidence)
   > almost a gigawatt of third-party owned community solar
 - Sparkfund's role is to build and manage a local vendor ecosystem for Xcel, and 80 percent of the procurement's value is to be bid competitively to Minnesota businesses, which LaFarge offers as the answer to weak spending discipline under a regulated return. (Pier LaFarge, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0122|Volts ¶122]]; fact, medium confidence)
   > Eighty percent of the value of this procurement will be bid competitively to local businesses in Minnesota.
@@ -130,7 +130,7 @@ The episode gives a compact statement of the fixed-cost spreading argument behin
 | Commercial and industrial battery installations | 191 | MW | 2025 | US | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0022\|Volts ¶22]] |
 | Host rent contract term, church example | 20 | years | 2026-05 | Minnesota | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0016\|Volts ¶16]] |
 | Peak hours the grid is sized for | 50 to 100 | hours per year | 2026-05 | US | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0026\|Volts ¶26]] |
-| Grid utilization | about 50 | percent | 2026-05 | US | David Roberts | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0037\|Volts ¶37]] |
+| [[System Utilization\|Grid utilization]] | about 50 | percent | 2026-05 | US | David Roberts | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0037\|Volts ¶37]] |
 | Wires share of the cost of power | 60 to 80-plus | percent | 2026-05 | US, most places | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0042\|Volts ¶42]] |
 | US grid [[Installed Capacity Rating\|nameplate capacity]] | about 1,200 | GW | 2026-05 | US | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0052\|Volts ¶52]] |
 | Capacity available from increased utilization | 200 to 400 | GW | 2026-05 | US | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0052\|Volts ¶52]] |
@@ -143,7 +143,7 @@ The episode gives a compact statement of the fixed-cost spreading argument behin
 | PG&E rates relative to counterfactual from signed data centers | 11 percent cheaper | percent | 2026-05 | California | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0092\|Volts ¶92]] |
 | Battery cost decline since 1999 | 99.5 | percent | 2026-05 | Global | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0098\|Volts ¶98]] |
 | Battery cost decline over the last five years | 85 | percent | 2026-05 | Global | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0098\|Volts ¶98]] |
-| Third-party owned community solar | almost 1 | GW | 2026-05 | Minnesota | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0113\|Volts ¶113]] |
+| Third-party owned [[Community Solar\|community solar]] | almost 1 | GW | 2026-05 | Minnesota | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0113\|Volts ¶113]] |
 | Share of procurement value bid competitively | 80 | percent | 2026-05 | Minnesota | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0122\|Volts ¶122]] |
 | Investor net dividend under the [[Regulatory Compact\|utility compact]] | about 3.5 | percent per year | 2026-05 | US | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0145\|Volts ¶145]] |
 | Best-case annual grid outage time | 80 to 100 | minutes per year | 2026-05 | US | Pier LaFarge | [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0147\|Volts ¶147]] |
@@ -248,7 +248,7 @@ The episode gives a compact statement of the fixed-cost spreading argument behin
 ## Referenced Sources
 
 - Earlier Volts conversation with Pier LaFarge on utility-led distributed energy, David Roberts (podcast, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0002|Volts ¶2]])
-- Utilize Coalition studies on grid utilization, Utilize Coalition (report, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0052|Volts ¶52]])
+- Utilize Coalition studies on [[System Utilization|grid utilization]], Utilize Coalition (report, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0052|Volts ¶52]])
 - Volts episode on a rating system for VPPs, David Roberts (podcast, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0081|Volts ¶81]])
 - Minnesota commission hearing transcript and Capacity*Connect order, [[Minnesota Public Utilities Commission]] (other, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0109|Volts ¶109]])
 - Volts episode arguing for price-responsive appliances, David Roberts (podcast, [[Volts 2026-05-20 Sooner than you think, electricity is going to be cheap, abundant, and boring (Transcript)#^p0133|Volts ¶133]])

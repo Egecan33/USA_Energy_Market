@@ -42,7 +42,7 @@ It adds a transport constraint to an oil and gas shock that is usually measured 
 - [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t000125|1:25]] **Paper and physical prices:** Bradley compares [[West Texas Intermediate|WTI]] and [[ICE Brent Futures|Brent futures]] with Oman cargoes above $180 and sees financial markets out of step.
 - [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t000654|6:54]] **Disruptions add up:** Konrad says port [[Transmission Congestion|congestion]], the Red Sea and now Hormuz leave lasting costs in the shipping system.
 - [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t001131|11:31]] **An expected closure, a hard reopening:** The Navy had planned for mines for decades, but he doubts that the difficulty was made clear.
-- [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t002028|20:28]] **War risk insurance:** Insurers cancelled cover because the strike surprised them, and ships cannot sail without it.
+- [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t002028|20:28]] **[[War Risk Premium|War risk insurance]]:** Insurers cancelled cover because the strike surprised them, and ships cannot sail without it.
 - [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t003445|34:45]] **Choke points as leverage:** Konrad sets out his hypothesis that delay in reopening strengthens the US hand.
 - [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t003645|36:45]] **One oil price breaks apart:** Scarce tankers separate regional prices and make stored reserves hard to use.
 - [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t003933|39:33]] **An aging tanker fleet:** Many tankers are 20 to 25 years old, and few replacements are on order.
@@ -58,7 +58,7 @@ It adds a transport constraint to an oil and gas shock that is usually measured 
   > WTI is an inland barrel
 - Successive shipping disruptions leave costs that last after each crisis ends: container ships were still sailing around Africa years after Houthi attacks began, which Konrad believes helps keep inflation high. (John Konrad, [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t000857|C.O.B. Tuesday 8:57]]; opinion, medium confidence)
   > these container ships are still routing around the Red Sea, going all around Africa years after
-- Commercial ships cannot sail without war risk insurance, so when insurers cancelled cover in the first week of the [[2026 Iran War|2026 Iran war]], Hormuz traffic was stopped by contract as well as by threat. (John Konrad, [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t002028|C.O.B. Tuesday 20:28]]; mechanism, high confidence)
+- Commercial ships cannot sail without [[War Risk Premium|war risk insurance]], so when insurers cancelled cover in the first week of the [[2026 Iran War|2026 Iran war]], Hormuz traffic was stopped by contract as well as by threat. (John Konrad, [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t002028|C.O.B. Tuesday 20:28]]; mechanism, high confidence)
   > no one can sail without that war risk insurance
 - London insurers cancelled war risk cover because the strike on Iran came with no warning and they had no time to assess the risk, not because they refused in principle to insure ships. (John Konrad, [[C.O.B. Tuesday 2026-03-25 Things Are Happening Now That Make Absolutely No Rational Sense - John (Transcript)#^t002458|C.O.B. Tuesday 24:58]]; opinion, medium confidence)
   > it was because they had no time to prepare
@@ -143,7 +143,7 @@ It adds a transport constraint to an oil and gas shock that is usually measured 
 - [[Crude Oil Benchmark]]
 - [[Crude Oil Differential]]
 - [[Export Arbitrage]]
-- War Risk Premium
+- [[War Risk Premium]]
 - Tanker Capacity Constraint
 - [[Very Large Crude Carrier]]
 - [[Strategic Petroleum Reserve Exchange]]

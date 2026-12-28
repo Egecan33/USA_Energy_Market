@@ -82,7 +82,7 @@ It is a clear statement of the export industry's case in mid-2025, with checkabl
   > is that subject to the 15% tariff in the EU US deal you know probably
 - LNG developers avoid changing equipment to dodge tariffs once they have a FERC order, because new specifications would send them back to FERC for more safety and environmental review. (Fred Hutchison, [[NGI's Hub & Flow 2025-08-19 You’re Gonna Need a Bigger Boat – What’s Ahead for U.S. LNG amid Rapid (Transcript)#^t002023|NGI's Hub & Flow 20:23]]; mechanism, high confidence)
   > once you submit a project proposal to to FERC and you get a FERC order yeah you don't want to fiddle around with that
-- The EU pledge to buy $750 billion of US energy in three years probably does not add up as strict trade flows, Hutchison concedes, but he argues that 20-year contracts and energy security are value the arithmetic leaves out. (Fred Hutchison, [[NGI's Hub & Flow 2025-08-19 You’re Gonna Need a Bigger Boat – What’s Ahead for U.S. LNG amid Rapid (Transcript)#^t002435|NGI's Hub & Flow 24:35]]; opinion, medium confidence)
+- The EU pledge to buy $750 billion of US energy in three years probably does not add up as strict trade flows, Hutchison concedes, but he argues that 20-year contracts and [[Energy Security|energy security]] are value the arithmetic leaves out. (Fred Hutchison, [[NGI's Hub & Flow 2025-08-19 You’re Gonna Need a Bigger Boat – What’s Ahead for U.S. LNG amid Rapid (Transcript)#^t002435|NGI's Hub & Flow 24:35]]; opinion, medium confidence)
   > No, probably it does not
 - Much US LNG is sold [[Free on Board|free on board]] with no fixed destination, so cargoes go to whichever region pays more. Hutchison presents this as the reason buyers are not tied to one market, and Europe takes more when it needs more. (Fred Hutchison, [[NGI's Hub & Flow 2025-08-19 You’re Gonna Need a Bigger Boat – What’s Ahead for U.S. LNG amid Rapid (Transcript)#^t002748|NGI's Hub & Flow 27:48]]; mechanism, high confidence)
   > if the Europeans need them they pay a little more and they get the cargoes if the Asians need them they pay a little more and they get the cargoes
@@ -132,7 +132,7 @@ It is a clear statement of the export industry's case in mid-2025, with checkabl
 - [[Engineering Procurement and Construction Contract]]
 - [[Associated Natural Gas]]
 - [[Feedgas]]
-- Energy Security
+- [[Energy Security]]
 
 ## Entities
 

@@ -717,7 +717,7 @@ International and survey sources
 83. IEA, Oil Market Report, June 2026. https://www.iea.org/reports/oil-market-report-june-2026
 84. IEA, Oil Market Report, May 2026. https://www.iea.org/reports/oil-market-report-may-2026
 85. IEA, Oil Market Report, March 2026. https://www.iea.org/reports/oil-market-report-march-2026
-86. IEA, Executive Director participates in G7 Leaders' meeting on energy security and markets, October 2026. https://www.iea.org/news/executive-director-participates-in-g7-leaders-meeting-on-energy-security-and-markets
+86. IEA, Executive Director participates in G7 Leaders' meeting on [[Energy Security|energy security]] and markets, October 2026. https://www.iea.org/news/executive-director-participates-in-g7-leaders-meeting-on-energy-security-and-markets
 87. Federal Reserve Bank of Dallas, Dallas Fed Energy Survey, Q3 2026. https://www.dallasfed.org/research/surveys/des/2026/2603
 88. Federal Reserve Bank of Dallas, Dallas Fed Energy Survey, Q1 2026. https://www.dallasfed.org/research/surveys/des/2026/2601
 

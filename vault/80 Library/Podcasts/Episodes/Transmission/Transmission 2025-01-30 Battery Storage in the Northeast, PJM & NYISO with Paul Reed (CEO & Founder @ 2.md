@@ -37,7 +37,7 @@ Quentin Scrimshire of [[Modo Energy]], which sells data to storage investors, in
 
 ## Why It Matters
 
-It records how a small developer read the Northeast in January 2025, before that year's federal tax law (outside knowledge): a buyer's market for queue positions, capacity prices as the draw and state programs as debt cover. The logic on queue behavior and debt coverage is reusable. The program figures are not reliable, since Reed says he must check the New Jersey ones and guesses at New York's targets.
+It records how a small developer read the Northeast in January 2025, before that year's federal tax law: a buyer's market for queue positions, capacity prices as the draw and state programs as debt cover. Checked 2026-12-28 against EY's summary of [[One Big Beautiful Bill Act|P.L. 119-21]]: the law was signed on [[Wind and Solar Construction-Start Deadline|July 4]], 2025. The logic on queue behavior and debt coverage is reusable. The program figures are not reliable, since Reed says he must check the New Jersey ones and guesses at New York's targets.
 
 ## Episode Map
 
@@ -70,7 +70,7 @@ It records how a small developer read the Northeast in January 2025, before that
   > it's about the boring stuff now insurance, warranties, guarantees, and finance
 - Illinois pays $250 per kilowatt-hour up front for batteries, as Reed recalls it. Scrimshire calls that pretty high next to a ballpark build cost of $500, which he states per kilowatt, so the two may not share a unit. (Paul Reed, [[Transmission 2025-01-30 Battery Storage in the Northeast, PJM & NYISO with Paul Reed (CEO & Founder @ 2 (Transcript)#^t001557|Transmission 15:57]]; number, low confidence)
   > Illinois, it's 250 per uh kilowatt-hour up front
-- Before the [[Inflation Reduction Act]], a battery needed to charge from solar to earn the 30% tax credit, lost value for each percent of other charging and lost all of it below a cutoff. Reed says 70%; the rule was 75% (outside knowledge). (Paul Reed, [[Transmission 2025-01-30 Battery Storage in the Northeast, PJM & NYISO with Paul Reed (CEO & Founder @ 2 (Transcript)#^t001759|Transmission 17:59]]; mechanism, medium confidence)
+- Before the [[Inflation Reduction Act]], a battery needed to charge from solar to earn the 30% tax credit, lost value for each percent of other charging and lost all of it below a cutoff. Reed says 70%; the cutoff was 75%. Checked 2026-12-28 against [[Norton Rose Fulbright]]'s [[Project Finance]] news (October 2016): at least 75% of the power stored in the first year had to come from solar. (Paul Reed, [[Transmission 2025-01-30 Battery Storage in the Northeast, PJM & NYISO with Paul Reed (CEO & Founder @ 2 (Transcript)#^t001759|Transmission 17:59]]; mechanism, medium confidence)
   > if you were charging less than 70% from PV, you would lose your full, you know, storage [[Investment Tax Credit|ITC]]
 - The Inflation Reduction Act let standalone batteries earn a tax credit of 30% to 50% of capital cost and widened the group of buyers through credit transfers, where a few large financial houses had dominated before. (Paul Reed, [[Transmission 2025-01-30 Battery Storage in the Northeast, PJM & NYISO with Paul Reed (CEO & Founder @ 2 (Transcript)#^t001759|Transmission 17:59]]; fact, high confidence)
   > fully able to earn 30, 40, 50% ITC

@@ -86,7 +86,7 @@ It gives a reason beyond scarcity for [[Behind-the-Meter Generation|on-site gene
   > they're the most aggressive uh in putting deposits to every single utility in the US
 - Hyperscalers were slow to see that generation would limit them, and this lifted third-party data center leasing, where the developer often solves gigawatt-scale power with on-site engines from makers such as Jenbacher, Wartsila or Bergen. (Jeremie Eliahou Ontiveros, [[Catalyst with Shayle Kann 2026-07-09 Inside the AI power wars (Transcript)#^t002834|Catalyst with Shayle Kann 28:34]]; mechanism, medium confidence)
   > now you're seeing the leasing markets really go up tremendously
-- Fuel cells such as [[Bloom Energy]]'s run very hot and take about two days to go from zero to full output, so they work as permanent on-site power but poorly as bridge power that later becomes backup. [[Aeroderivative Gas Turbine|Aeroderivative]] turbines and reciprocating engines can ramp fairly fast. (Jeremie Eliahou Ontiveros, [[Catalyst with Shayle Kann 2026-07-09 Inside the AI power wars (Transcript)#^t002936|Catalyst with Shayle Kann 29:36]]; mechanism, medium confidence)
+- Fuel cells such as [[Bloom Energy]]'s run very hot and take about two days to go from zero to full output, so they work as permanent on-site power but poorly as [[Bridge Power|bridge power]] that later becomes backup. [[Aeroderivative Gas Turbine|Aeroderivative]] turbines and reciprocating engines can ramp fairly fast. (Jeremie Eliahou Ontiveros, [[Catalyst with Shayle Kann 2026-07-09 Inside the AI power wars (Transcript)#^t002936|Catalyst with Shayle Kann 29:36]]; mechanism, medium confidence)
   > it basically takes two days, you know, to go from like zero to a hundred
 - Some bridge power projects transfer their generators to the utility once the grid connection arrives, so the machines serve the wider grid instead of being moved away or left as backup. (Shayle Kann, [[Catalyst with Shayle Kann 2026-07-09 Inside the AI power wars (Transcript)#^t003040|Catalyst with Shayle Kann 30:40]]; mechanism, medium confidence)
   > upon the grid connection coming, transfers to the utility
@@ -163,8 +163,8 @@ It gives a reason beyond scarcity for [[Behind-the-Meter Generation|on-site gene
 - [[Small Modular Reactor]]
 - [[Enhanced Geothermal System]]
 - [[Power Purchase Agreement]]
-- Bridge Power
-- Solid Oxide Fuel Cell
+- [[Bridge Power]]
+- [[Solid Oxide Fuel Cell]]
 - Data Center Credit Backstop
 
 ## Entities

@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Laurel Meeks, who leads storage development for [[Duke Energy]]'s regulated utilities, talks with Troutman Pepper lawyer Josh Combs, who has worked with her team. Her group develops standalone batteries, and she calls storage a Swiss Army knife because one asset can supply capacity, shift energy from cheap to expensive hours and postpone wires investment. The clearest example is the Hot Springs microgrid in rural North Carolina. It runs on inverters alone, dispatches daily for all Duke customers and islands the town when normal service fails, which deferred a new transmission line. It came out of a Western Carolinas plan that also deferred a planned line through South Carolina by using a reconfigured gas plant, batteries and solar. Duke had 13 MW of batteries in service there in mid-2024 and planned another 60 MW along with 9 MW of solar. In Indiana, three batteries of about 5 MW and one hour each dispatch into [[Midcontinent Independent System Operator|MISO]], and one can back up an Army National Guard base. Florida's ten-year site plan has selected several batteries. On siting, she names two aims: stack as many grid values as possible at one place, and lower cost by using sites Duke already owns. Retired coal sites offer land, may offer [[Interconnection|interconnection]], and qualify for an added federal tax credit worth about 10% of project cost. Near-term spending is on short-duration lithium-ion; she says net zero by 2050 will need [[Long-Duration Energy Storage|long-duration storage]] after the 2020s. The conversation is friendly throughout. No project costs, performance data or customer rate effects are given, and no one asks about safety or about Duke's new gas plants beyond the Asheville one.
+Laurel Meeks, who leads storage development for [[Duke Energy]]'s regulated utilities, talks with Troutman Pepper lawyer Josh Combs, who has worked with her team. Her group develops standalone batteries, and she calls storage a Swiss Army knife because one asset can supply capacity, shift energy from cheap to expensive hours and postpone wires investment. The clearest example is the Hot Springs [[Microgrid|microgrid]] in rural North Carolina. It runs on inverters alone, dispatches daily for all Duke customers and islands the town when normal service fails, which deferred a new transmission line. It came out of a Western Carolinas plan that also deferred a planned line through South Carolina by using a reconfigured gas plant, batteries and solar. Duke had 13 MW of batteries in service there in mid-2024 and planned another 60 MW along with 9 MW of solar. In Indiana, three batteries of about 5 MW and one hour each dispatch into [[Midcontinent Independent System Operator|MISO]], and one can back up an Army National Guard base. Florida's ten-year site plan has selected several batteries. On siting, she names two aims: stack as many grid values as possible at one place, and lower cost by using sites Duke already owns. Retired coal sites offer land, may offer [[Interconnection|interconnection]], and qualify for an added federal tax credit worth about 10% of project cost. Near-term spending is on short-duration lithium-ion; she says net zero by 2050 will need [[Long-Duration Energy Storage|long-duration storage]] after the 2020s. The conversation is friendly throughout. No project costs, performance data or customer rate effects are given, and no one asks about safety or about Duke's new gas plants beyond the Asheville one.
 
 ## Why It Matters
 
@@ -43,7 +43,7 @@ It shows how a regulated utility argues for storage: reliability, lower fleet ru
 
 - [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000106|1:06]] **The team and its role:** Meeks's developers originate [[Standalone Storage|standalone storage]] projects across [[Duke Energy|Duke]]'s regulated states.
 - [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000423|4:23]] **Carolinas: storage in place of a line:** A regional plan used a gas plant redesign, batteries and solar to avoid a transmission line.
-- [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000541|5:41]] **Hot Springs microgrid:** An inverter-only microgrid serves the whole system daily and backs up a remote town.
+- [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000541|5:41]] **Hot Springs [[Microgrid|microgrid]]:** An inverter-only microgrid serves the whole system daily and backs up a remote town.
 - [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000755|7:55]] **The Swiss Army knife:** Storage supplies capacity, arbitrage, wires deferral and support for nuclear and gas plants.
 - [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t001109|11:09]] **Florida and the Midwest:** Florida's site plan selected batteries; Indiana has three small units that dispatch into [[Midcontinent Independent System Operator|MISO]].
 - [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t001427|14:27]] **Chemistry and duration:** Lithium-ion now, longer-duration storage after the 2020s.
@@ -51,7 +51,7 @@ It shows how a regulated utility argues for storage: reliability, lower fleet ru
 
 ## Key Claims
 
-- [[Duke Energy]]'s Hot Springs microgrid in North Carolina runs only on inverters, dispatches daily for all customers in the [[Balancing Authority|balancing authority]] and can island the town when normal service is lost. (Laurel Meeks, [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000646|Battery + Storage Podcast 6:46]]; fact, high confidence)
+- [[Duke Energy]]'s Hot Springs [[Microgrid|microgrid]] in North Carolina runs only on inverters, dispatches daily for all customers in the [[Balancing Authority|balancing authority]] and can island the town when normal service is lost. (Laurel Meeks, [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000646|Battery + Storage Podcast 6:46]]; fact, high confidence)
   > the microgrid kicks in and islands that community and provides backup power
 - The Hot Springs microgrid deferred a new transmission line to a remote town that suffered frequent outages, so a battery took the place of wires. (Laurel Meeks, [[Battery + Storage Podcast 2024-06-21 Duke Develops Flexible Energy Storage Options to Enhance (Transcript)#^t000646|Battery + Storage Podcast 6:46]]; fact, high confidence)
   > actually defer needed investment in a new transmission line
@@ -96,8 +96,8 @@ It shows how a regulated utility argues for storage: reliability, lower fleet ru
 ## Concepts
 
 - [[Battery Energy Storage System]]
-- Microgrid
-- Non-Wires Alternative
+- [[Microgrid]]
+- [[Non-Wires Alternative]]
 - [[Revenue Stacking]]
 - [[Energy Arbitrage]]
 - [[Combined-Cycle Gas Turbine]]
@@ -120,7 +120,7 @@ It shows how a regulated utility argues for storage: reliability, lower fleet ru
 
 ## Open Questions
 
-- What did the Hot Springs microgrid cost compared with the transmission line it deferred?
+- What did the Hot Springs [[Microgrid|microgrid]] cost compared with the transmission line it deferred?
 - How often has Hot Springs islanded the town, and for how long can it carry the load?
 - How does [[Duke Energy|Duke]] decide between storage paired with solar and [[Standalone Storage|standalone storage]] in its resource plans?
 - Which long-duration technologies does Duke expect to use after the 2020s?

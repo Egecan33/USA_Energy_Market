@@ -28,11 +28,11 @@ updated: '2026-12-28'
 
 > Two former Biden energy officials argue that the 2025 law's foreign entity rules are so broad, vague and open to clawback that they may work as a shadow repeal of clean energy tax credits.
 
-[[Volts]] · 2025-08-06 · Guests: [[Jake Higdon]] (Former senior advisor on manufacturing, [[US Department of Energy]], California Forward), [[Isabel Munilla]] (Consultant; former Department of Energy official for critical minerals and international market development) · [Listen](https://www.volts.wtf/p/what-the-feoc) · [[Volts 2025-08-06 What the FEOC (Transcript)|Transcript]]
+[[Volts]] · 2025-08-06 · Guests: [[Jake Higdon]] (Former senior advisor on manufacturing, [[US Department of Energy]], California Forward), [[Isabel Munilla]] (Consultant; former Department of Energy official for [[Critical Mineral|critical minerals]] and international market development) · [Listen](https://www.volts.wtf/p/what-the-feoc) · [[Volts 2025-08-06 What the FEOC (Transcript)|Transcript]]
 
 ## Summary
 
-David Roberts talks with Jake Higdon and Isabel Munilla, who worked on [[Prohibited Foreign Entity|foreign entity of concern]] (FEOC) rules at the [[US Department of Energy|Department of Energy]] under Biden. Roberts first presses them on why dependence on China is a problem at all. Munilla points to the supply shocks of COVID and the Ukraine war, to the concentration of production and to export controls on rare earths, gallium and germanium, while accepting that several of these were retaliation. Higdon says the Biden approach aimed to turn off Chinese supply gradually while investing at home and with allies, and applied mainly to the $7,500 electric vehicle credit. Compliance meant hundreds or thousands of pages from suppliers, and worked only because the reward was large enough. The law passed in July 2025 extends restrictions to nearly all advanced manufacturing and generation credits and to every part of the supply chain, adds untested concepts such as foreign-influenced entities and material assistance, and allows a [[Foreign Entity Payment Recapture|10-year recapture]] for some violations. Higdon says the rules may amount to a bit of a shadow repeal: his best guess is that very few projects can claim credits with confidence. He names two ways through, starting construction before 2026 and, for stationary storage, using the diligence already done for vehicles. He also sees room in the text for a friendlier [[US Department of the Treasury|Treasury]] to focus on critical components, set bright lines and allow licensing from Chinese firms. Munilla's main criticism is incoherence, since the same law ends support for the industries it says it wants to bring home. All three speakers share this critique, and nobody defends the new rules.
+David Roberts talks with Jake Higdon and Isabel Munilla, who worked on [[Prohibited Foreign Entity|foreign entity of concern]] (FEOC) rules at the [[US Department of Energy|Department of Energy]] under Biden. Roberts first presses them on why dependence on China is a problem at all. Munilla points to the supply shocks of COVID and the Ukraine war, to the concentration of production and to export controls on [[Critical Mineral|rare earths]], gallium and germanium, while accepting that several of these were retaliation. Higdon says the Biden approach aimed to turn off Chinese supply gradually while investing at home and with allies, and applied mainly to the $7,500 electric vehicle credit. Compliance meant hundreds or thousands of pages from suppliers, and worked only because the reward was large enough. The law passed in July 2025 extends restrictions to nearly all advanced manufacturing and generation credits and to every part of the supply chain, adds untested concepts such as foreign-influenced entities and material assistance, and allows a [[Foreign Entity Payment Recapture|10-year recapture]] for some violations. Higdon says the rules may amount to a bit of a shadow repeal: his best guess is that very few projects can claim credits with confidence. He names two ways through, starting construction before 2026 and, for stationary storage, using the diligence already done for vehicles. He also sees room in the text for a friendlier [[US Department of the Treasury|Treasury]] to focus on critical components, set bright lines and allow licensing from Chinese firms. Munilla's main criticism is incoherence, since the same law ends support for the industries it says it wants to bring home. All three speakers share this critique, and nobody defends the new rules.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ It explains the design logic behind foreign entity rules from people who wrote t
 ## Episode Map
 
 - [[Volts 2025-08-06 What the FEOC (Transcript)#^p0006|¶6]] **Why worry about supply chains from China:** Roberts tests the security argument against free trade theory; the guests answer with shocks, concentration and export controls.
-- [[Volts 2025-08-06 What the FEOC (Transcript)#^p0025|¶25]] **What the Biden team wanted:** A gradual shift through domestic investment and allies, focused on vehicles, batteries and critical minerals.
+- [[Volts 2025-08-06 What the FEOC (Transcript)#^p0025|¶25]] **What the Biden team wanted:** A gradual shift through domestic investment and allies, focused on vehicles, batteries and [[Critical Mineral|critical minerals]].
 - [[Volts 2025-08-06 What the FEOC (Transcript)#^p0037|¶37]] **Writing the first [[Prohibited Foreign Entity|FEOC]] rules:** Defining control, phasing in rules and building a compliance program with automakers.
 - [[Volts 2025-08-06 What the FEOC (Transcript)#^p0051|¶51]] **The conservative critique and Ford-CATL:** Republicans saw the rules as too soft; the licensing deal became a flashpoint.
 - [[Volts 2025-08-06 What the FEOC (Transcript)#^p0057|¶57]] **What the 2025 law changed:** Wider scope, new tests, an executive order for strict reading and a [[Foreign Entity Payment Recapture|10-year recapture]] period.
@@ -55,7 +55,7 @@ It explains the design logic behind foreign entity rules from people who wrote t
   > we might be [[Reliant Energy|reliant]] on China over the long term in supplying the inputs
 - China cut rare earth exports to Japan in 2010 after a maritime dispute, when Japan relied on it for about 90% of supply; Japan answered by investing in the Australian producer Lynas and has stayed invested through price swings. (Isabel Munilla, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0016|Volts ¶16]]; fact, high confidence)
   > Japan was relying on China for about 90% of its rare earth supply
-- China restricted gallium and germanium exports in July 2023, banned them to the US in December 2024 and restricted rare earths and high-performance magnets in April 2025; Munilla accepts that the later steps were retaliation. (Isabel Munilla, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0018|Volts ¶18]]; fact, high confidence)
+- China restricted gallium and germanium exports in July 2023, banned them to the US in December 2024 and restricted [[Critical Mineral|rare earths]] and high-performance magnets in April 2025; Munilla accepts that the later steps were retaliation. (Isabel Munilla, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0018|Volts ¶18]]; fact, high confidence)
   > in December last year, they banned exports of gallium and germanium to the US outright
 - Clean energy accounted for 40% of China's GDP growth in 2023, according to Munilla, who presents it as evidence that the sector is a national economic strategy. (Isabel Munilla, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0010|Volts ¶10]]; number, medium confidence)
   > 40% of China's GDP growth in 2023 was clean energy
@@ -96,7 +96,7 @@ It explains the design logic behind foreign entity rules from people who wrote t
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Japan's reliance on China for rare earths before the export cut | about 90 | percent | 2010 | Japan | Isabel Munilla | [[Volts 2025-08-06 What the FEOC (Transcript)#^p0016\|Volts ¶16]] |
+| Japan's reliance on China for [[Critical Mineral\|rare earths]] before the export cut | about 90 | percent | 2010 | Japan | Isabel Munilla | [[Volts 2025-08-06 What the FEOC (Transcript)#^p0016\|Volts ¶16]] |
 | Share of China's GDP growth from clean energy | 40 | percent | 2023 | China | Isabel Munilla | [[Volts 2025-08-06 What the FEOC (Transcript)#^p0010\|Volts ¶10]] |
 | [[US Department of Energy\|DOE]] battery grants under the [[Infrastructure Investment and Jobs Act\|Bipartisan Infrastructure Law]] | about 7 | $ billion |  | United States | Jake Higdon | [[Volts 2025-08-06 What the FEOC (Transcript)#^p0045\|Volts ¶45]] |
 | Electric vehicle tax credit under Section 30D | 7,500 | $ per vehicle | 2025 | United States | Jake Higdon | [[Volts 2025-08-06 What the FEOC (Transcript)#^p0048\|Volts ¶48]] |
@@ -156,7 +156,7 @@ It explains the design logic behind foreign entity rules from people who wrote t
 ## Referenced Sources
 
 - Executive order of 2021 on supply chains, Biden administration (other, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0029|Volts ¶29]])
-- G7 five-point plan on critical mineral security (2023), G7 (other, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0094|Volts ¶94]])
+- G7 five-point plan on [[Critical Mineral|critical mineral]] security (2023), G7 (other, [[Volts 2025-08-06 What the FEOC (Transcript)#^p0094|Volts ¶94]])
 
 ## Open Questions
 

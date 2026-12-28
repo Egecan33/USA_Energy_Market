@@ -46,7 +46,7 @@ It gives a builder's account of where cost and schedule risk sits in [[Liquefied
 
 - [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t000525|5:25]] **What Bechtel builds:** A private, 128-year-old [[Engineering Procurement and Construction Contract|EPC]] company with [[Liquefied Natural Gas|LNG]], solar, nuclear, chip plant and copper projects under way.
 - [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t000937|9:37]] **Good intentions, slow process:** Everyone has a voice in US projects, but long permitting raises cost, defers revenue and hurts investability.
-- [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t001555|15:55]] **Sydney airport and permit reform:** Australia approved an airport in two and a half years; Albert wants less duplication and deadlines for US agencies.
+- [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t001555|15:55]] **Sydney airport and [[Permitting Reform|permit reform]]:** Australia approved an airport in two and a half years; Albert wants less duplication and deadlines for US agencies.
 - [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t002325|23:25]] **Lessons from Vogtle:** Bechtel arrived as fourth contractor on a job whose engineering, buying and construction were split among companies.
 - [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t003414|34:14]] **The next reactors:** Natrium is under construction, some utilities are evaluating AP1000s, and overrun risk on the next units is the hurdle.
 - [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t004709|47:09]] **LNG as the model:** Bechtel credits repetition, integrated EPC and debottlenecking for 32 trains it says were on schedule and within budget.
@@ -78,7 +78,7 @@ It gives a builder's account of where cost and schedule risk sits in [[Liquefied
   > poor integration is typically the cause of project blowouts, and good integration is usually the cause of a success
 - Vogtle poured its first nuclear concrete in 2013 once the minimum requirements were met, but Albert says that in hindsight engineering and the supply chain were not mature enough to justify it and the project should have waited. (Craig Albert, [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t003832|Energy Gang 38:32]]; opinion, medium confidence)
   > Hindsight would say we could should have waited.
-- Albert sees the main obstacle to the next couple of US AP1000 units as cost overrun risk while the design is early on its cost curve, not licensing: he says the [[Nuclear Regulatory Commission|NRC]] is ready and every party, including Bechtel, Westinghouse and utilities, must take a little more risk. (Craig Albert, [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t004255|Energy Gang 42:55]]; opinion, medium confidence)
+- Albert sees the main obstacle to the next couple of US [[AP1000]] units as cost overrun risk while the design is early on its cost curve, not licensing: he says the [[Nuclear Regulatory Commission|NRC]] is ready and every party, including Bechtel, Westinghouse and utilities, must take a little more risk. (Craig Albert, [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t004255|Energy Gang 42:55]]; opinion, medium confidence)
   > And so there's still cost overrun risk that has to be dealt with. That's the hurdle that we have to get past.
 - Federal financing support raises a nuclear project's return and so gives the parties more room to absorb overruns, but Albert says it does not settle who takes the last tranche of overrun risk. (Craig Albert, [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t004459|Energy Gang 44:59]]; mechanism, medium confidence)
   > there's still the issue of the last tranche of overrun risk
@@ -126,7 +126,7 @@ It gives a builder's account of where cost and schedule risk sits in [[Liquefied
 
 ## Predictions
 
-- [ ] Large US nuclear utilities that are now evaluating AP1000 deployments will go ahead with them. (Craig Albert, [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t003520|Energy Gang 35:20]])
+- [ ] Large US nuclear utilities that are now evaluating [[AP1000]] deployments will go ahead with them. (Craig Albert, [[Energy Gang 2026-07-07 Why is it so hard to build big energy projects The barriers that obstruct new (Transcript)#^t003520|Energy Gang 35:20]])
   > I do believe that um I do believe that it it'll happen
 
 ## Disagreements
@@ -136,12 +136,12 @@ It gives a builder's account of where cost and schedule risk sits in [[Liquefied
 
 ## Concepts
 
-- Permitting Reform
+- [[Permitting Reform]]
 - [[Project Certainty]]
 - [[Environmental Impact Statement]]
 - [[Engineering Procurement and Construction Contract]]
 - Vogtle Construction Experience
-- AP1000
+- [[AP1000]]
 - [[First-of-a-Kind Plant]]
 - [[Learning Rate]]
 - [[Energy Dominance Financing Program]]
@@ -152,7 +152,7 @@ It gives a builder's account of where cost and schedule risk sits in [[Liquefied
 - [[Liquefaction Train]]
 - [[Liquefied Natural Gas]]
 - [[Small Modular Reactor]]
-- Soft Costs
+- [[Soft Costs]]
 - [[Interconnection]]
 - Skilled Trades Shortage
 - [[Data Center]]
@@ -184,7 +184,7 @@ It gives a builder's account of where cost and schedule risk sits in [[Liquefied
 
 ## Open Questions
 
-- Who will hold the last tranche of overrun risk on the next AP1000 units, and at what price?
+- Who will hold the last tranche of overrun risk on the next [[AP1000]] units, and at what price?
 - How much of Vogtle Unit 4's 30% construction gain survives if several years pass before the next US unit starts?
 - Does the [[Liquefied Natural Gas|LNG]] record of on-schedule, within-budget delivery hold when measured against first estimates and not the contract terms?
 - Can the skilled workforce grow fast enough for LNG, nuclear, chip plants and data centers at the same time?

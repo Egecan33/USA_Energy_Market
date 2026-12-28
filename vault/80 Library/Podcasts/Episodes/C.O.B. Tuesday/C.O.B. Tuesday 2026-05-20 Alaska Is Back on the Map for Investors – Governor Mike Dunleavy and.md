@@ -64,7 +64,7 @@ It records the federal and state case for Alaska at a time when the Gulf crisis 
   > is now closing in on 1.2 million so up 50%
 - Energy dominance, as Burgum defines it, means supplying friends and allies so they do not buy from adversaries, while keeping enough at home to hold prices down; the method is more supply. (Doug Burgum, [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t001548|C.O.B. Tuesday 15:48]]; opinion, high confidence)
   > energy dominance is sell energy to our friends and allies so they don't have to buy from adversaries
-- Burgum says US [[Liquefied Natural Gas|LNG]] exports were banned 16 months before May 2026. The measure he seems to mean was a pause on some new export approvals, while existing exports continued; that correction is outside knowledge. (Doug Burgum, [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t001548|C.O.B. Tuesday 15:48]]; fact, low confidence)
+- Burgum says US [[Liquefied Natural Gas|LNG]] exports were banned 16 months before May 2026. The measure he seems to mean was a pause on some new export approvals, while existing exports continued. Checked 2026-12-28 against [[US Department of Energy|DOE]]: the pause covered applications to export to countries without a free trade agreement. It began on January 26, 2024 and ended on January 21, 2025. (Doug Burgum, [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t001548|C.O.B. Tuesday 15:48]]; fact, low confidence)
   > 16 months ago there was a ban on LG exports in this country
 - Burgum argues that replacing baseload plants with weather-dependent power was energy subtraction, which cut US electricity supply as demand began to surge and pushed rates up in the states that did it. (Doug Burgum, [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t002019|C.O.B. Tuesday 20:19]]; opinion, low confidence)
   > We were actually decreasing the amount of electricity we had in the country
@@ -76,7 +76,7 @@ It records the federal and state case for Alaska at a time when the Gulf crisis 
   > Virtually none of them have been repowered
 - Gas is the fastest way to add US power for AI in the short term, while geothermal, helped by precision drilling from the shale industry, is a longer-term option. (Doug Burgum, [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t003155|C.O.B. Tuesday 31:55]]; opinion, medium confidence)
   > we've got to get, uh, more gas online. That's the fastest way to power up
-- China controls 85% to 100% of supply for the 20 most critical minerals, Burgum says, and he blames slow US mine permits for moving production overseas. (Doug Burgum, [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t003317|C.O.B. Tuesday 33:17]]; number, medium confidence)
+- China controls 85% to 100% of supply for the 20 most [[Critical Mineral|critical minerals]], Burgum says, and he blames slow US mine permits for moving production overseas. (Doug Burgum, [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t003317|C.O.B. Tuesday 33:17]]; number, medium confidence)
   > China controls 85 to 100% of the top 20 most necessary critical and rarest minerals
 - The administration says it has cut environmental reviews that took one to two years to weeks by enforcing only what the original [[National Environmental Policy Act|NEPA]] statute requires, which Burgum puts at 20% of current practice. (Doug Burgum, [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t003317|C.O.B. Tuesday 33:17]]; fact, medium confidence)
   > 80% of what we discovered in NEPA wasn't in the original law
@@ -96,7 +96,7 @@ It records the federal and state case for Alaska at a time when the Gulf crisis 
 | New oil flow from the Pikka field into the Trans-Alaska Pipeline | 80,000 | barrels (per day implied) | 2026-05 | Alaska | Doug Burgum | [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t001548\|C.O.B. Tuesday 15:48]] |
 | Capital spending budgets of five hyperscalers, current year | 400 | billion dollars | 2026 |  | Doug Burgum | [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t002325\|C.O.B. Tuesday 23:25]] |
 | Possible added output from [[Wind Repowering\|repowering]] federal hydroelectric dams | 15 to 25 | percent | 2026-05 | United States | Doug Burgum | [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t003023\|C.O.B. Tuesday 30:23]] |
-| China's control of the 20 most critical minerals | 85 to 100 | percent | 2026-05 | China | Doug Burgum | [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t003317\|C.O.B. Tuesday 33:17]] |
+| China's control of the 20 most [[Critical Mineral\|critical minerals]] | 85 to 100 | percent | 2026-05 | China | Doug Burgum | [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t003317\|C.O.B. Tuesday 33:17]] |
 | Cost of the Alaska [[Liquefied Natural Gas\|LNG]] project | 50 | billion dollars | 2026-05 | Alaska | Doug Burgum | [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t004445\|C.O.B. Tuesday 44:45]] |
 | Shipping time from Alaska to Tokyo | 8 | days | 2026-05 | Alaska to Japan | Doug Burgum | [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t004339\|C.O.B. Tuesday 43:39]] |
 | Share of Japan's oil that came through the Strait of Hormuz | 92 | percent | 2026 | Japan | Doug Burgum | [[C.O.B. Tuesday 2026-05-20 Alaska Is Back on the Map for Investors – Governor Mike Dunleavy and (Transcript)#^t004339\|C.O.B. Tuesday 43:39]] |
@@ -124,9 +124,9 @@ It records the federal and state case for Alaska at a time when the Gulf crisis 
 ## Concepts
 
 - [[Project Certainty]]
-- Permitting Reform
+- [[Permitting Reform]]
 - [[Heavy Crude Oil]]
-- Energy Security
+- [[Energy Security]]
 - [[Liquefied Natural Gas]]
 - [[Energy Affordability]]
 - [[Large Load Rate Impact]]
@@ -134,7 +134,7 @@ It records the federal and state case for Alaska at a time when the Gulf crisis 
 - [[Conventional Hydropower]]
 - [[Speed to Power]]
 - [[Enhanced Geothermal System]]
-- Critical Mineral
+- [[Critical Mineral]]
 - [[Environmental Impact Statement]]
 
 ## Entities

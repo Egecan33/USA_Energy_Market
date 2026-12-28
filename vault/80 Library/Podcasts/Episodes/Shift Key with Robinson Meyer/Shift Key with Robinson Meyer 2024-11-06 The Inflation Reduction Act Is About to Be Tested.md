@@ -47,7 +47,7 @@ It is a dated record of what two close observers of US climate policy expected o
 - [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t000947|9:47]] **Grants and impoundment:** Awarded grants are not all under contract, and Trump claims the power to withhold funds.
 - [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t001508|15:08]] **Rules at the [[Environmental Protection Agency|EPA]]:** Final rules on power plants and vehicles must be replaced through a new procedure.
 - [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t001944|19:44]] **What continues anyway:** Projects that start construction keep their credits, but the 2030 goal moves out of reach.
-- [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002307|23:07]] **Permitting reform:** The Manchin and Barrasso compromise loses its logic once Republicans control the agenda.
+- [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002307|23:07]] **[[Permitting Reform|Permitting reform]]:** The Manchin and Barrasso compromise loses its logic once Republicans control the agenda.
 - [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002526|25:26]] **Who runs energy policy:** The new administration sends mixed signals, most of all on nuclear power.
 - [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t003039|30:39]] **State and local votes:** Washington keeps [[Cap-and-Invest|cap-and-invest]], and two Oregon counties reject [[Offshore Wind Power|offshore wind]] in advisory votes.
 - [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t003957|39:57]] **The longer view:** Jenkins expects global cost declines and demand to continue without the US in the lead.
@@ -62,7 +62,7 @@ It is a dated record of what two close observers of US climate policy expected o
   > 18 House Republicans, which I think seems like it will be around the size of the Republican margin, wrote a letter to Speaker Johnson
 - The fate of IRA tax credits is tied to the 2017 tax cuts, which expire in 2025: Republicans may repeal particular credits to help pay for extending them. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t000416|Shift Key with Robinson Meyer 4:16]]; mechanism, high confidence)
   > there will be real questions raised about where repeal of specific uh IRA tax credits could uh act as pay
-- Because the IRA passed by budget reconciliation, it can be changed the same way with a simple majority, so Republicans do not need 60 votes in the Senate to amend its tax credits. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t001406|Shift Key with Robinson Meyer 14:06]]; mechanism, high confidence)
+- Because the IRA passed by [[Budget Reconciliation|budget reconciliation]], it can be changed the same way with a simple majority, so Republicans do not need 60 votes in the Senate to amend its tax credits. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t001406|Shift Key with Robinson Meyer 14:06]]; mechanism, high confidence)
   > It is also subject to repeal under budget reconciliation with a simple majority
 - Jenkins says the survival of single IRA credits now depends largely on corporate lobbyists persuading a small number of Republicans to defend them. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t000521|Shift Key with Robinson Meyer 5:21]]; opinion, medium confidence)
   > to a large degree we are now dependent on corporate lobbyists
@@ -86,17 +86,17 @@ It is a dated record of what two close observers of US climate policy expected o
   > projects that commence construction before any changes in the tax code uh will qualify
 - The US was already well behind the pace needed to halve greenhouse gas emissions from their peak by 2030, and reaching that goal would have needed more policy even without a change of government. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002049|Shift Key with Robinson Meyer 20:49]]; fact, high confidence)
   > the US is already falling well behind the pace required to hit the 2030 emissions targets
-- The Energy Permitting Reform Act traded easier oil, gas and [[Liquefied Natural Gas|LNG]] permits for a stronger federal role in transmission. It lost its logic after the election, because Republicans can get most of their side from the executive branch or in 2025. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002422|Shift Key with Robinson Meyer 24:22]]; mechanism, high confidence)
+- The Energy [[Permitting Reform]] Act traded easier oil, gas and [[Liquefied Natural Gas|LNG]] permits for a stronger federal role in transmission. It lost its logic after the election, because Republicans can get most of their side from the executive branch or in 2025. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002422|Shift Key with Robinson Meyer 24:22]]; mechanism, high confidence)
   > there's no upside for uh for the Republicans to move forward in a lame duck session when they'll have a much stronger hand in 2025
 - The incoming administration was a mixed bag for nuclear power: J.D. Vance opposes closing reactors, Robert F. Kennedy Jr. helped to shut Indian Point, and Trump has said both things. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002727|Shift Key with Robinson Meyer 27:27]]; opinion, medium confidence)
   > it's actually a little bit more of a mixed bag for nuclear
-- A carbon border fee is unlikely under one-party Republican control, because Trump can use simpler tariffs that are not seen as climate policy. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002830|Shift Key with Robinson Meyer 28:30]]; opinion, medium confidence)
+- A [[Carbon Border Adjustment|carbon border fee]] is unlikely under one-party Republican control, because Trump can use simpler tariffs that are not seen as climate policy. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002830|Shift Key with Robinson Meyer 28:30]]; opinion, medium confidence)
   > I'm extremely skeptical of that in a trifecta environment
 - Washington State voters rejected Initiative 2117, which would have repealed the state's [[Cap-and-Invest|cap-and-trade]] law and barred similar measures. The result surprised the hosts, given the swing to the right. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t003039|Shift Key with Robinson Meyer 30:39]]; fact, high confidence)
   > So cap and trade intact in Washington state
 - Washington voters twice rejected a [[Carbon Price|carbon tax]] that would have returned the money to individuals. The cap-and-invest law spends its revenue on programs instead, on the theory that this builds organized groups that will defend it. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t003143|Shift Key with Robinson Meyer 31:43]]; mechanism, medium confidence)
   > create some more organized political constituencies to support the law
-- Jenkins sees little loss for clean energy in the votes of two Oregon counties against [[Offshore Wind Power|offshore wind]]. The votes were non-binding, Oregon has cheaper onshore resources, and any floating wind in the West would be built off California. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t003529|Shift Key with Robinson Meyer 35:29]]; fact, medium confidence)
+- Jenkins sees little loss for clean energy in the votes of two Oregon counties against [[Offshore Wind Power|offshore wind]]. The votes were non-binding, Oregon has cheaper onshore resources, and any [[Floating Offshore Wind|floating wind]] in the West would be built off California. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t003529|Shift Key with Robinson Meyer 35:29]]; fact, medium confidence)
   > it will be in California, not in Oregon
 - US policy can slow deployment and raise import costs, but it cannot undo the global cost declines in solar, wind and batteries, because other markets, above all China, keep scaling them. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t004208|Shift Key with Robinson Meyer 42:08]]; opinion, medium confidence)
   > we're not going to turn the clock back on the cost declines that we've seen in those industries
@@ -123,7 +123,7 @@ It is a dated record of what two close observers of US climate policy expected o
 
 - [ ] Some IRA tax policies are likely to be revised or rescinded in the 2025 debate on extending the Trump tax cuts. **Deadline:** 2025-12-31. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t000416|Shift Key with Robinson Meyer 4:16]])
   > it's likely that we will see some of the tax policies you know revised or even rescinded
-- [ ] The Energy Permitting Reform Act will not move forward in the lame-duck session after the 2024 election. **Deadline:** 2025-01. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002526|Shift Key with Robinson Meyer 25:26]])
+- [ ] The Energy [[Permitting Reform]] Act will not move forward in the lame-duck session after the 2024 election. **Deadline:** 2025-01. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002526|Shift Key with Robinson Meyer 25:26]])
   > it certainly will not move forward in the same context as the EPRA negotiations
 - [ ] Trump will withdraw the US from the Paris Agreement again. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002156|Shift Key with Robinson Meyer 21:56]])
   > [[Donald Trump]] will once again withdraw the U.S. from the Paris Agreement
@@ -138,28 +138,28 @@ It is a dated record of what two close observers of US climate policy expected o
 
 - **How fast Biden's climate rules can be removed:** The rules are final, so the agency must run a new procedure to replace or repeal them; it can only stop defending them in court. Against: Robinson Meyer's first assumption that the rules would be paused and withdrawn more or less immediately (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t001621|Shift Key with Robinson Meyer 16:21]])
 - **Whether electric vehicle policy hurts American carmakers:** The policy is meant to keep them globally competitive and protected from Chinese batteries and cars; removing it leaves them a shrinking home market. Against: Trump, Vance and their campaign, who present the shift to electric vehicles as bad for US carmakers and good for China (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t000521|Shift Key with Robinson Meyer 5:21]])
-- **Chances of a carbon border fee under Trump:** It is very unlikely, since ordinary tariffs do the same job without a climate label. Against: Some Republicans who, according to Meyer, say it is potentially on the table (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002830|Shift Key with Robinson Meyer 28:30]])
+- **Chances of a [[Carbon Border Adjustment|carbon border fee]] under Trump:** It is very unlikely, since ordinary tariffs do the same job without a climate label. Against: Some Republicans who, according to Meyer, say it is potentially on the table (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-11-06 The Inflation Reduction Act Is About to Be Tested (Transcript)#^t002830|Shift Key with Robinson Meyer 28:30]])
 
 ## Concepts
 
 - [[Investment Tax Credit]]
 - [[Production Tax Credit]]
 - [[Technology-Neutral Clean Electricity Credit]]
-- Budget Reconciliation
+- [[Budget Reconciliation]]
 - Impoundment
 - [[Backstop Siting Authority]]
 - [[Small Modular Reactor]]
-- Carbon Border Adjustment
+- [[Carbon Border Adjustment]]
 - [[Cap-and-Invest]]
 - [[Auction Revenue Recycling]]
 - [[Offshore Wind Power]]
-- Floating Offshore Wind
+- [[Floating Offshore Wind]]
 
 ## Entities
 
 - [[Inflation Reduction Act]] (law)
 - [[Infrastructure Investment and Jobs Act]] (law)
-- Energy Permitting Reform Act (law)
+- Energy [[Permitting Reform]] Act (law)
 - [[Climate Commitment Act]] (law)
 - [[National Environmental Policy Act]] (law)
 - Paris Agreement (law)

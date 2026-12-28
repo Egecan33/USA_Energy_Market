@@ -72,7 +72,7 @@ It gives a compact view from analysts who track energy investment on why capital
   > It's a little bit harder on the project financing. Maybe a lot harder on the project financing
 - Geothermal's best US potential is in the West while much of the large load growth is in eastern markets such as PJM, where Giuffre expects conventional technologies instead. (Doug Giuffre, [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t001747|The POWER Podcast 17:47]]; mechanism, high confidence)
   > the real geothermal potential tends to be in western markets
-- A five-year turbine backlog pushed buyers to gas reciprocating engines and then to fuel cells. Hyperscalers can pay for costly electricity because it is a small part of their costs and their margins are high. (Hill Vaden, [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t001858|The POWER Podcast 18:58]]; mechanism, medium confidence)
+- A five-year [[Gas Turbine Lead Time|turbine backlog]] pushed buyers to gas reciprocating engines and then to fuel cells. Hyperscalers can pay for costly electricity because it is a small part of their costs and their margins are high. (Hill Vaden, [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t001858|The POWER Podcast 18:58]]; mechanism, medium confidence)
   > part of that led to a 5-year backlog for turbines
 - Vaden says the 2025 tax law rushed [[Onshore Wind Power|onshore wind]] and solar projects to meet [[Beginning of Construction|construction start]] deadlines, while no new coal plants are being built as a result of federal policy. (Hill Vaden, [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t002023|The POWER Podcast 20:23]]; fact, medium confidence)
   > we're not seeing people build new coal plants as a result of anything that's happened with this administration
@@ -98,7 +98,7 @@ It gives a compact view from analysts who track energy investment on why capital
 | Potential US [[Nuclear Power Uprate\|nuclear uprate]] capacity, S&P estimate | over 5 | GW | 2026-03 | United States | Doug Giuffre | [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t001415\|The POWER Podcast 14:15]] |
 | Announced US nuclear uprates | at least 1 to 2 | GW | 2026-03 | United States | Doug Giuffre | [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t001415\|The POWER Podcast 14:15]] |
 | Federal loan for the Crane nuclear restart, as recalled by Vaden | about 1 | $ billion | 2026-03 | Pennsylvania | Hill Vaden | [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t001636\|The POWER Podcast 16:36]] |
-| Gas turbine backlog | 5 | years | 2026-03 | United States | Hill Vaden | [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t001858\|The POWER Podcast 18:58]] |
+| [[Gas Turbine Lead Time\|Gas turbine backlog]] | 5 | years | 2026-03 | United States | Hill Vaden | [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t001858\|The POWER Podcast 18:58]] |
 | Cost to buy an existing gas plant when the deal wave began | about 800 | $/kW | 2024 | United States | Hill Vaden | [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t002638\|The POWER Podcast 26:38]] |
 | Cost to build a gas plant when the deal wave began | about 1,500 | $/kW | 2024 | United States | Hill Vaden | [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t002638\|The POWER Podcast 26:38]] |
 | Cost to build a gas plant in early 2026 | about 2,400 | $/kW | 2026-03 | United States | Hill Vaden | [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t002638\|The POWER Podcast 26:38]] |
@@ -118,7 +118,7 @@ It gives a compact view from analysts who track energy investment on why capital
   > slow deployment of onshore wind probably for the at least the next two or three years
 - [ ] Some geothermal companies, and potentially [[Small Modular Reactor|small modular reactor]] and distributed generation companies, will seek public listings during 2026. **Deadline:** 2026-12-31. (Hill Vaden, [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t002915|The POWER Podcast 29:15]])
   > over the course of this year uh we're going to see some of these more innovative names
-- [ ] Fusion power will not arrive within about five years of March 2026, going by S&P's base case, which leaves it out. **Deadline:** 2031-03. (Hill Vaden, [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t003202|The POWER Podcast 32:02]])
+- [ ] [[Fusion Energy|Fusion power]] will not arrive within about five years of March 2026, going by S&P's base case, which leaves it out. **Deadline:** 2031-03. (Hill Vaden, [[The POWER Podcast 2026-03-12 205. S&P Global Energy - Hill Vaden and Doug Giuffre (Transcript)#^t003202|The POWER Podcast 32:02]])
   > it's not in our uh base case forecast for the next 5 years
 
 ## Disagreements

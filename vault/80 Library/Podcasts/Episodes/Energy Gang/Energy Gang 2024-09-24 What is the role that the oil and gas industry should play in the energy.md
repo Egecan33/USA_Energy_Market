@@ -32,7 +32,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Ed Crooks hosts a debate at New York Climate Week 2024 between Bjørn Otto Sverdrup, who chairs the executive committee of the Oil and Gas Climate Initiative, and Gernot Wagner, a climate economist at Columbia Business School. Sverdrup, whose group is backed by 12 large oil companies, says the industry's own operations cause close to 10% of world emissions, about five gigatons. He reports that member companies have cut methane by around 50% since 2017 and total operating emissions by some 25%, and have invested $65 billion in lower-carbon solutions. Wagner agrees that methane must fall fast, but his concern is the trade-off between small certain cuts and large later ones. A more efficient gas furnace cuts emissions tonight and then locks the home in for 40 years, while a heat pump saves less at first but can reach zero as the grid cleans up. Sverdrup calls this two philosophies and argues for making the problem smaller each day, since a perfect solution may be unavailable or too costly. They then dispute responsibility. Wagner says a company that promises net zero operations while its core business is selling oil and gas misses the point. Sverdrup answers that companies should start with what they control, that OGCI as a group stays away from product emissions, and that demand falls only when a new technology such as the electric car arrives. Wagner wants carbon priced in the broadest sense, together with support for technologies that get cheaper with use, unlike commodities. Sverdrup points out that national oil companies produce most oil and gas and must be brought in. Wagner ends on the harder question: how fast, and who pays.
+Ed Crooks hosts a debate at New York Climate Week 2024 between Bjørn Otto Sverdrup, who chairs the executive committee of the Oil and Gas Climate Initiative, and Gernot Wagner, a climate economist at Columbia Business School. Sverdrup, whose group is backed by 12 large oil companies, says the industry's own operations cause close to 10% of world emissions, about five gigatons. He reports that member companies have cut methane by around 50% since 2017 and total operating emissions by some 25%, and have invested $65 billion in lower-carbon solutions. Wagner agrees that methane must fall fast, but his concern is the trade-off between small certain cuts and large later ones. A more efficient gas furnace cuts emissions tonight and then locks the home in for 40 years, while a [[Heat Pump|heat pump]] saves less at first but can reach zero as the grid cleans up. Sverdrup calls this two philosophies and argues for making the problem smaller each day, since a perfect solution may be unavailable or too costly. They then dispute responsibility. Wagner says a company that promises net zero operations while its core business is selling oil and gas misses the point. Sverdrup answers that companies should start with what they control, that OGCI as a group stays away from product emissions, and that demand falls only when a new technology such as the electric car arrives. Wagner wants carbon priced in the broadest sense, together with support for technologies that get cheaper with use, unlike commodities. Sverdrup points out that national oil companies produce most oil and gas and must be brought in. Wagner ends on the harder question: how fast, and who pays.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ It sets out both sides of a question behind many gas and industrial projects: wh
 ## Episode Map
 
 - [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t000107|1:07]] **What OGCI does:** Twelve large companies set targets for their own emissions, recruit the rest of the industry and invest in new solutions.
-- [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t001036|10:36]] **The furnace and the heat pump:** Wagner explains why a quick 40% cut can block the path to 100%.
+- [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t001036|10:36]] **The furnace and the [[Heat Pump|heat pump]]:** Wagner explains why a quick 40% cut can block the path to 100%.
 - [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t001550|15:50]] **Methane as a near-term priority:** Both agree that methane leaks matter; they differ on how much credit that earns.
 - [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t002037|20:37]] **Step by step or all at once:** Sverdrup argues for steady improvement over waiting for a perfect solution.
 - [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t002247|22:47]] **What gets rewarded:** Wagner says annual reporting favors small visible cuts over investment that pays off later.
@@ -59,7 +59,7 @@ It sets out both sides of a question behind many gas and industrial projects: wh
   > still 65 billion US dollars into investing into lower carbon solutions
 - Replacing an old gas furnace with an efficient one cuts emissions at once, by 30 to 40% in Wagner's example, but commits the home to the remaining emissions for another 40 years. (Gernot Wagner, [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t001136|Energy Gang 11:36]]; mechanism, medium confidence)
   > You've just locked yourself into those minus 40% for another 40 years.
-- Switching a building to a heat pump saves less at first because most grids still burn fossil fuel, but Wagner says it is the only route to zero emissions from that building over the next 30 to 40 years. (Gernot Wagner, [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t001240|Energy Gang 12:40]]; opinion, medium confidence)
+- Switching a building to a [[Heat Pump|heat pump]] saves less at first because most grids still burn fossil fuel, but Wagner says it is the only route to zero emissions from that building over the next 30 to 40 years. (Gernot Wagner, [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t001240|Energy Gang 12:40]]; opinion, medium confidence)
   > the only way to get to minus 100 at any point the next 30, 40 years
 - Wagner argues that small emissions cuts of about 5% are worth questioning when they draw attention from the need for cuts of 80 to 100%, though he does not say that 5% has no value. (Gernot Wagner, [[Energy Gang 2024-09-24 What is the role that the oil and gas industry should play in the energy (Transcript)#^t001342|Energy Gang 13:42]]; opinion, medium confidence)
   > we may want to look at those 5% solutions again
@@ -118,11 +118,11 @@ It sets out both sides of a question behind many gas and industrial projects: wh
 - Oil and Gas Methane Abatement
 - Carbon Lock-In
 - [[Electrification]]
-- Heat Pump
+- [[Heat Pump]]
 - [[Carbon Capture and Storage]]
 - [[Sustainable Aviation Fuel]]
 - Scope 3 Emissions
-- Peak Oil Demand
+- [[Peak Oil Demand]]
 - [[Learning Rate]]
 - [[Carbon Price]]
 - [[Local Distribution Company]]
@@ -147,6 +147,6 @@ It sets out both sides of a question behind many gas and industrial projects: wh
 ## Open Questions
 
 - How were OGCI's reported 50% methane cuts measured, and do independent satellite data agree?
-- At what equipment life and grid emissions does an efficient gas appliance stop being better than a heat pump?
+- At what equipment life and grid emissions does an efficient gas appliance stop being better than a [[Heat Pump|heat pump]]?
 - Will national oil companies that joined the COP28 charter publish targets and progress?
 - Who pays for the transition: shareholders, consumers or taxpayers?

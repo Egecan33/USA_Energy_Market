@@ -31,7 +31,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Alejandro de Diego interviews Emma Wong, who leads nuclear innovation at the [[Electric Power Research Institute]], a research body that works with utilities. She came to [[Quantum Commodity Intelligence|quantum]] technology through computing, judged it too far off to use now, and turned to sensors. Conventional sensors measure indirectly and drift, so they need regular calibration. One kind of quantum sensor reads the photon an electron gives off when it falls back to its lowest energy state, and because that energy is fixed by the atom, the sensor itself does not drift, although its leads and electronics still can. The diamond version is not yet tuned to particular uses. She is more excited about quantum LiDAR, which sees through dark, murky water and which she expects to be demonstrated within a year to a year and a half. Her use cases are practical. Debris on a cooling water intake forces any thermal plant to cut output, and weld and tank inspections move at a snail's pace. She puts average downtime at about $1 million a day for a nuclear plant, and says US outages once lasted up to two months and are now sometimes a week. A fast first pass could send the slow, precise tool only where it is needed. EPRI is discussing with unnamed utilities whether more sensitive sensors could justify more capacity, which would cost far less than a new plant, but she promises no result. She also sees quantum algorithms picking the parameters that AI models should examine. On nuclear, she says grids need dependable baseload until storage is much larger, and that newer designs add passive safety. She ends on energy access: at a G20 nuclear meeting the questions were about public acceptance, and on a rural road in South Africa she was shown lampposts stripped and sold to buy food.
+Alejandro de Diego interviews Emma Wong, who leads nuclear innovation at the [[Electric Power Research Institute]], a research body that works with utilities. She came to [[Quantum Commodity Intelligence|quantum]] technology through computing, judged it too far off to use now, and turned to sensors. Conventional sensors measure indirectly and drift, so they need regular calibration. One kind of quantum sensor reads the photon an electron gives off when it falls back to its lowest energy state, and because that energy is fixed by the atom, the sensor itself does not drift, although its leads and electronics still can. The diamond version is not yet tuned to particular uses. She is more excited about quantum LiDAR, which sees through dark, murky water and which she expects to be demonstrated within a year to a year and a half. Her use cases are practical. Debris on a cooling water intake forces any thermal plant to cut output, and weld and tank inspections move at a snail's pace. She puts average downtime at about $1 million a day for a nuclear plant, and says US outages once lasted up to two months and are now sometimes a week. A fast first pass could send the slow, precise tool only where it is needed. EPRI is discussing with unnamed utilities whether more sensitive sensors could justify more capacity, which would cost far less than a new plant, but she promises no result. She also sees quantum algorithms picking the parameters that AI models should examine. On nuclear, she says grids need dependable baseload until storage is much larger, and that newer designs add [[Passive Safety|passive safety]]. She ends on energy access: at a G20 nuclear meeting the questions were about public acceptance, and on a rural road in South Africa she was shown lampposts stripped and sold to buy food.
 
 ## Why It Matters
 
@@ -45,7 +45,7 @@ It frames better inspection as a source of capacity: days of avoided outage and 
 - [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t001845|18:45]] **Intakes, welds and outage days:** Clogged intakes and slow inspections cost output; faster first passes could shorten outages worth about $1 million a day.
 - [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t002511|25:11]] **Pilots with utilities:** EPRI is in talks to use more sensitive sensors to raise plant capacity, with no promise of results.
 - [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t002614|26:14]] **Quantum and AI together:** Quantum algorithms could triage which parameters matter before AI models do the heavy work.
-- [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t003551|35:51]] **Nuclear's role and safety:** Wong wants baseload of some kind until storage is larger, and explains negative reactivity and passive safety.
+- [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t003551|35:51]] **Nuclear's role and safety:** Wong wants baseload of some kind until storage is larger, and explains negative reactivity and [[Passive Safety|passive safety]].
 - [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t004639|46:39]] **Energy access in Africa:** Public acceptance and basic needs, more than technology, decide whether new infrastructure survives.
 
 ## Key Claims
@@ -82,7 +82,7 @@ It frames better inspection as a source of capacity: days of avoided outage and 
   > I'm not sure you're I'm gonna say you need nuclear, but you definitely need a source of [[Base Power|base power]]
 - Reactors should be built with negative reactivity, so that the chain reaction dies down on its own if nothing is done, unlike a design where it can run away. (Emma Wong, [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t004229|Transmission 42:29]]; mechanism, high confidence)
   > You always want to build a power plant with negative reactivity
-- Passive safety systems let a plant look after itself for about 72 hours with no human action. Wong calls the current fleet already safe, so the gain is a margin of assurance plus lower staffing costs. (Emma Wong, [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t004330|Transmission 43:30]]; mechanism, medium confidence)
+- [[Passive Safety|Passive safety]] systems let a plant look after itself for about 72 hours with no human action. Wong calls the current fleet already safe, so the gain is a margin of assurance plus lower staffing costs. (Emma Wong, [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t004330|Transmission 43:30]]; mechanism, medium confidence)
   > You don't have to touch it for like 72 hours, you don't really have to worry about it
 - At a G20 nuclear energy ministerial, the questions put to Wong were about public and community acceptance more than the state of the technology, and much of the discussion was about Africa. (Emma Wong, [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t004753|Transmission 47:53]]; fact, high confidence)
   > it's more about public acceptance. Are people going to accept the technology?
@@ -97,7 +97,7 @@ It frames better inspection as a source of capacity: days of avoided outage and 
 | Length of US nuclear maintenance outages in the past, upper end | up to 2 | months |  | United States | Emma Wong | [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t002303\|Transmission 23:03]] |
 | Length of US nuclear maintenance outages now, best cases as stated | sometimes 1 | week | 2026 | United States | Emma Wong | [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t002303\|Transmission 23:03]] |
 | [[Nuclear Fuel Cycle\|Nuclear fuel cycle]] length between outages | about 18 to 24 | months | 2026 | United States | Emma Wong | [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t002303\|Transmission 23:03]] |
-| Time a plant with passive safety can go without human action | about 72 | hours | 2026 |  | Emma Wong | [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t004330\|Transmission 43:30]] |
+| Time a plant with [[Passive Safety\|passive safety]] can go without human action | about 72 | hours | 2026 |  | Emma Wong | [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t004330\|Transmission 43:30]] |
 
 ## Mental Models
 
@@ -111,7 +111,7 @@ It frames better inspection as a source of capacity: days of avoided outage and 
 
 ## Disagreements
 
-- **What blocks global energy security:** The industry asks the wrong questions about energy security for all. Power supply alone does not help communities that see no benefit from the infrastructure or cannot yet meet basic needs. Against: The energy industry's usual focus on supplying power and on its own backyard (Emma Wong, [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t005406|Transmission 54:06]])
+- **What blocks global [[Energy Security|energy security]]:** The industry asks the wrong questions about energy security for all. Power supply alone does not help communities that see no benefit from the infrastructure or cannot yet meet basic needs. Against: The energy industry's usual focus on supplying power and on its own backyard (Emma Wong, [[Transmission 2026-02-24 How Quantum Sensors Could Transform Nuclear Power - EPRI (Transcript)#^t005406|Transmission 54:06]])
 
 ## Concepts
 
@@ -123,7 +123,7 @@ It frames better inspection as a source of capacity: days of avoided outage and 
 - [[Nuclear Power Uprate]]
 - [[Clean Firm Power]]
 - [[Battery Energy Storage System]]
-- Passive Safety
+- [[Passive Safety]]
 
 ## Entities
 

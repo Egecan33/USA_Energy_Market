@@ -25,7 +25,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Emerald AI]]'s Varun Sivaram explains how pausing, slowing or moving AI jobs can cut a [[Data Center|data center]]'s load by 25% for a few hours, and says customer contracts and operator trust, more than hardware, decide how far it goes.
+> [[Emerald AI]]'s Varun Sivaram explains how pausing, slowing or moving AI jobs cut a test cluster's load by 25% for three hours, and says the open questions are a new customer contract and the trust of grid operators.
 
 [[Catalyst with Shayle Kann]] · 2025-08-28 · Guests: [[Varun Sivaram]] (Founder and CEO, Emerald AI) · [Listen](https://traffic.megaphone.fm/PSMI5144568079.mp3?updated=1756352242) · [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)|Transcript]]
 
@@ -35,7 +35,7 @@ Shayle Kann asks Varun Sivaram, founder of [[Emerald AI]], how a [[Data Center|d
 
 ## Why It Matters
 
-It turns the general claim that data centers can be flexible into parts that can be checked: which jobs move, by how much, for how long, and who accepts the interruption. Anyone judging a flexible [[Interconnection|interconnection]] offer can ask the same questions. Sivaram sells this software and [[NVIDIA]] is his largest investor, and the evidence is one cluster test, so the step from a cluster to a whole campus was still unproven at the time.
+It turns the general claim that data centers can be flexible into parts that can be checked: which jobs move, by how much, for how long, and who accepts the interruption. Sivaram sells this software, [[NVIDIA]] is his largest investor, and [[Tyler Norris]], whose [[System Headroom|headroom]] study he relies on, advises his company. The evidence is one cluster test that the partners published themselves, and whole-site operation was still a plan at the time.
 
 ## Episode Map
 
@@ -52,7 +52,7 @@ It turns the general claim that data centers can be flexible into parts that can
 
 - [[Interconnection]] studies assume a new [[Data Center|data center]] will draw its full requested load at the worst possible hour over a seven to ten year horizon, with a line out on a record hot day, and require upgrades if that case overloads a circuit. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t000634|Catalyst with Shayle Kann 6:34]]; mechanism, high confidence)
   > You're saying in the next seven or 10 years in an absolute worst case scenario
-- Data centers often use less than their rated capacity because they ramp up over years and keep a buffer; a data hall in an intensive training run may be only about 75% utilized. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t000756|Catalyst with Shayle Kann 7:56]]; number, medium confidence)
+- Data centers often use less than their rated capacity because they ramp up over years and keep a buffer; Sivaram offers 75% use of a data hall during an intensive training run as an illustration, not as a measured figure. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t000756|Catalyst with Shayle Kann 7:56]]; mechanism, medium confidence)
   > you may only be utilizing this data hall 75% let's say
 - Planning for a data center's full load is justified even when typical use is lower, because an uncontrolled site may reach its full entitlement at the worst time; only control of the load changes that. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t000756|Catalyst with Shayle Kann 7:56]]; opinion, high confidence)
   > I don't think it's incorrect for system operators to plan for a hyperscaler who comes to town
@@ -60,9 +60,9 @@ It turns the general claim that data centers can be flexible into parts that can
   > you'll have dips in the power as checkpoints happen
 - A data center's load shape is not fixed: a site built to train a model later switches to research, fine-tuning or inference, so Sivaram would not count on one profile lasting even a year. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t001356|Catalyst with Shayle Kann 13:56]]; mechanism, high confidence)
   > I wouldn't count on any given data center having the same load profile for its lifetime or even more than a year
-- The share of data center power lost to cooling and other non-computing uses has fallen from about a third to 10 to 20% in new AI sites, so any large cut in demand now has to come from the computers. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t000502|Catalyst with Shayle Kann 5:02]]; number, high confidence)
+- The share of data center power lost to cooling and other non-computing uses has fallen from about a third to 10 to 20% in newer AI sites, which is why [[Emerald AI]] targets the computing load itself. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t000502|Catalyst with Shayle Kann 5:02]]; number, high confidence)
   > you can get 80 or 90% of the power being turned directly into AI computations
-- Sivaram says AI power demand has more than doubled every year for several years, because computing demand grows about fourfold a year and outruns gains in chip efficiency. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t001054|Catalyst with Shayle Kann 10:54]]; number, medium confidence)
+- Sivaram says power demand from data centers has more than doubled every year for several years, which he presents as an AI trend, because computing demand grows more than fourfold a year and outruns gains in chip efficiency. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t001054|Catalyst with Shayle Kann 10:54]]; number, medium confidence)
   > the reason it's more than doubling is because compute demand is more than quadrupling every year
 - AI rack power went from about 5 kW a few years ago to 132 kW for [[NVIDIA]]'s GB200 in 2025, with 1 MW racks expected, which concentrates city-sized loads on very small sites. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t001154|Catalyst with Shayle Kann 11:54]]; number, high confidence)
   > The rack is 132 kW. It's liquid cooled and we're headed toward 1 megawatt rack
@@ -74,15 +74,21 @@ It turns the general claim that data centers can be flexible into parts that can
   > precisely what the grid needs which is not a megawatt more than this limit that we promised
 - Moving work between sites suits hyperscalers with many data centers in one region, while delaying work in time is in theory open to any operator. (Shayle Kann, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t001849|Catalyst with Shayle Kann 18:49]]; opinion, medium confidence)
   > it is more readily available to the hyperscalers who have lots and lots of data centers probably within one region
-- Sivaram cites [[Tyler Norris]]'s study as finding about 100 GW of spare US grid capacity if data centers cut load by around 25% for about two hours at a time, up to 200 hours a year. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002309|Catalyst with Shayle Kann 23:09]]; number, medium confidence)
+- In August 2025 [[Google]] announced agreements with two utilities, Michigan Power and the [[Tennessee Valley Authority]], to offer [[Demand Response|demand response]] from its data centers by making workloads flexible. (Shayle Kann, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t000247|Catalyst with Shayle Kann 2:47]]; fact, high confidence)
+  > they've partnered with two utilities, Michigan Power and TVA, to introduce demand response via workload flexibility
+- Sivaram cites a study by [[Tyler Norris]], an adviser to his company, as finding about 100 GW of spare US grid capacity if data centers cut load by around 25% for about two hours at a time, up to 200 hours a year. The show notes give 98 GW for a 0.5% cut in yearly load. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002309|Catalyst with Shayle Kann 23:09]]; number, medium confidence)
   > If we can just make data centers modestly flexible up to 200 hours a year
-- In a 2025 Phoenix test at an [[Oracle]] data center, with NVIDIA, [[Electric Power Research Institute|EPRI]] and [[Salt River Project]], a GPU cluster held a 25% power reduction for three hours on representative AI workloads, and one run reached 40% within the performance terms. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002848|Catalyst with Shayle Kann 28:48]]; number, high confidence)
+- Sivaram puts latent US demand from AI data centers at 50 to 100 GW and says it will not get built unless the sites can be flexible, which is why he expects customers to accept terms they refused before. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002309|Catalyst with Shayle Kann 23:09]]; opinion, low confidence)
+  > It's just not going to get built unless you have this capability of flexibility
+- In a 2025 Phoenix test at an [[Oracle]] data center, with NVIDIA, [[Electric Power Research Institute|EPRI]] and [[Salt River Project]], a GPU cluster held a 25% power reduction for three hours on representative AI workloads, and one run reached 40% within the performance terms. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002848|Catalyst with Shayle Kann 28:48]]; number, medium confidence)
   > one of our runs which showed a 40% reduction still met all of the performance requirements
 - Databricks' chief AI scientist expected only about 10% of the work on a representative cluster to be impossible to pause or delay, which leaves most of the load available for some adjustment. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002848|Catalyst with Shayle Kann 28:48]]; number, medium confidence)
   > just 10% of the workloads on a representative datab bricks cluster were non-premptable
+- Computing flexibility can be combined with a limited amount of batteries, so that much of a data center's consumption goes offline for a short time. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002848|Catalyst with Shayle Kann 28:48]]; mechanism, medium confidence)
+  > You can get [[Computational Load|computational load]] flexibility alongside let's say some limited deployment of batteries
 - Data center flexibility depends on a new service agreement in which customers accept a mild power cap less than 1% of the time, a product between fully guaranteed computing and spot computing. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t003017|Catalyst with Shayle Kann 30:17]]; mechanism, medium confidence)
   > less than 1% of the time the chance that your workloads might get power capped
-- Even latency-sensitive AI services can move some work within about 500 miles for less than 1% of the year, because the added delay is under 50 milliseconds. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t003017|Catalyst with Shayle Kann 30:17]]; number, medium confidence)
+- Sivaram says the head of one AI company with a very latency-sensitive product, an interactive world model, could accept moving some work within about 500 miles for less than 1% of the year, because the added delay is under 50 milliseconds. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t003017|Catalyst with Shayle Kann 30:17]]; number, medium confidence)
   > it's only going to incur less than a 50 millisecond latency penalty
 - Grid operators will rely on data center flexibility only after a series of larger demonstrations gives them performance data, with a simulator that predicts each response and a failsafe for the case where it fails. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t003322|Catalyst with Shayle Kann 33:22]]; opinion, high confidence)
   > that ground truth reliability information is what's needed for grid operators and utilities to believe
@@ -108,11 +114,11 @@ It turns the general claim that data centers can be flexible into parts that can
 
 ## Predictions
 
-- [ ] [[Emerald AI]] will reach commercial scale, with whole data centers able to flex their power, in early 2026. **Deadline:** 2026-06-30. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t003322|Catalyst with Shayle Kann 33:22]])
+- [ ] [[Emerald AI]] plans to reach commercial scale, with whole data centers able to flex their power, early in 2026. **Deadline:** 2026. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t003322|Catalyst with Shayle Kann 33:22]])
   > we at Emerald AI plan to hit commercial scale early next year
 - [ ] Data centers will grow from about 4% of US electricity use in 2025 to 12% by the end of the decade. **Deadline:** 2030-12-31. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002458|Catalyst with Shayle Kann 24:58]])
   > grow to 12% by the end of the decade
-- [ ] AI data centers could reach as much as 25% of US electricity load by 2035 and become the country's largest user. **Deadline:** 2035-12-31. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002700|Catalyst with Shayle Kann 27:00]])
+- [ ] AI data centers could reach 50 GW or more and as much as 25% of US electricity load by 2035 and beyond, becoming by far the country's largest user. **Deadline:** 2035-12-31. (Varun Sivaram, [[Catalyst with Shayle Kann 2025-08-28 The mechanics of data center flexibility (Transcript)#^t002700|Catalyst with Shayle Kann 27:00]])
   > to 25% of American load by 2035 and beyond
 
 ## Disagreements
@@ -169,3 +175,4 @@ It turns the general claim that data centers can be flexible into parts that can
 - What penalty applies when a [[Flexible Data Center|flexible data center]] misses its megawatt limit in a real emergency?
 - How many AI customers have signed contracts that allow power caps, and at what discount?
 - How much of a data center's load would need batteries or [[Behind-the-Meter Generation|on-site generation]] to cover the part that cannot be paused?
+- Which limit applies to the power caps? Sivaram speaks of less than 1% of the time and also of up to 200 hours a year, which is more than 2% of a year.

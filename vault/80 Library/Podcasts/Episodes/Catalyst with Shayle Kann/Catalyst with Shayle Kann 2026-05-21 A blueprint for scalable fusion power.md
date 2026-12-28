@@ -50,11 +50,11 @@ It gives a simple test for reading fusion announcements: ask whether a claimed g
 
 ## Key Claims
 
-- Von Muench says Livermore's ignition shot stored about 300 MJ in capacitors, put about 2 MJ of laser energy into the target and got 5 MJ out, later close to 8 MJ. [[US Department of Energy|DOE]] reported about 3.15 MJ for the December 2022 shot (outside knowledge), so 5 MJ does not match the first result. (Carrie von Muench, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000417|Catalyst with Shayle Kann 4:17]]; number, low confidence)
+- Von Muench says Livermore's ignition shot stored about 300 MJ in capacitors, put about 2 MJ of laser energy into the target and got 5 MJ out, later close to 8 MJ. Checked 2026-12-28 against Lawrence Livermore: the first ignition shot, on December 5, 2022, gave 3.15 MJ from 2.05 MJ of laser energy, so 5 MJ does not match the first result. The record is 8.6 MJ, from April 2025. (Carrie von Muench, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000417|Catalyst with Shayle Kann 4:17]]; number, low confidence)
   > They used a laser to drive about two of those megajoules into a target, and then they got five megajoules of energy out of the target
 - Measured across the whole machine, Livermore's fusion shots returned only about 1.5% of the energy stored in the system, so target gain is not a basis for a power plant. (Carrie von Muench, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000417|Catalyst with Shayle Kann 4:17]]; number, medium confidence)
   > percent and a half or so of the energy stored in the system
-- A practical fusion power plant needs roughly five times more energy out of the whole machine than was stored in it. Von Muench calls 5x a ballpark that depends on the efficiency of the supporting systems. (Carrie von Muench, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000522|Catalyst with Shayle Kann 5:22]]; number, medium confidence)
+- A practical [[Fusion Energy|fusion power]] plant needs roughly five times more energy out of the whole machine than was stored in it. Von Muench calls 5x a ballpark that depends on the efficiency of the supporting systems. (Carrie von Muench, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000522|Catalyst with Shayle Kann 5:22]]; number, medium confidence)
   > You need to get about five X more out of the machine than was stored in the system to have a practical basis for a power plant
 - The next big milestone for fusion is net facility gain: getting more energy out of the entire machine than everything required to run it, which Pacific Fusion defines as all the energy stored in the system. (Carrie von Muench, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000522|Catalyst with Shayle Kann 5:22]]; mechanism, high confidence)
   > getting more energy out of the entire machine than everything required to run the machine
@@ -66,7 +66,7 @@ It gives a simple test for reading fusion announcements: ask whether a claimed g
   > there are a number of other ways to do fusion that are factors of a thousand or more from the scientific finish line
 - Pacific Fusion plans power plants of 200 to 300 MW whose driver is 156 identical modules, each delivering more than a terawatt of peak power in about the footprint of a shipping container. (Carrie von Muench, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t001135|Catalyst with Shayle Kann 11:35]]; fact, medium confidence)
   > that driver consists of 156 identical modules. Each of those modules produces more than a terawatt of peak power
-- In solar and batteries, modular components fell in cost much faster than the balance of system and soft costs, which then came to dominate installed cost. Kann raises this as the test for modular fusion. (Shayle Kann, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t001606|Catalyst with Shayle Kann 16:06]]; mechanism, high confidence)
+- In solar and batteries, modular components fell in cost much faster than the balance of system and [[Soft Costs|soft costs]], which then came to dominate installed cost. Kann raises this as the test for modular fusion. (Shayle Kann, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t001606|Catalyst with Shayle Kann 16:06]]; mechanism, high confidence)
   > the cost curve there is way steeper than it is on the rest of the balance of the system and on all the soft costs
 - Von Muench says the modular driver is much more than 10% of a Pacific Fusion system's capital cost but declines to give a share, saying balance-of-plant prices are moving in a seller's market. (Carrie von Muench, [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t001606|Catalyst with Shayle Kann 16:06]]; fact, medium confidence)
   > it's much, much more than 10%
@@ -104,7 +104,7 @@ It gives a simple test for reading fusion announcements: ask whether a claimed g
 | Laser energy driven into the Livermore target | about 2 | MJ | 2022 | United States | Carrie von Muench | [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000417\|Catalyst with Shayle Kann 4:17]] |
 | Later best energy output from a Livermore target, as stated | closer to 8 | MJ | 2026 | United States | Carrie von Muench | [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000417\|Catalyst with Shayle Kann 4:17]] |
 | Share of stored energy recovered across the whole Livermore machine | about 1.5 | percent |  | United States | Carrie von Muench | [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000417\|Catalyst with Shayle Kann 4:17]] |
-| Net facility gain needed for a practical fusion power plant | about 5 | times energy stored |  |  | Carrie von Muench | [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000522\|Catalyst with Shayle Kann 5:22]] |
+| Net facility gain needed for a practical [[Fusion Energy\|fusion power]] plant | about 5 | times energy stored |  |  | Carrie von Muench | [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t000522\|Catalyst with Shayle Kann 5:22]] |
 | Planned size of a Pacific Fusion power plant | 200 to 300 | MW | 2026 |  | Carrie von Muench | [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t001135\|Catalyst with Shayle Kann 11:35]] |
 | Identical driver modules in a Pacific Fusion system | 156 | modules | 2026 |  | Carrie von Muench | [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t001135\|Catalyst with Shayle Kann 11:35]] |
 | Peak power per Pacific Fusion driver module | more than 1 | TW | 2026 |  | Carrie von Muench | [[Catalyst with Shayle Kann 2026-05-21 A blueprint for scalable fusion power (Transcript)#^t001135\|Catalyst with Shayle Kann 11:35]] |
@@ -135,7 +135,7 @@ It gives a simple test for reading fusion announcements: ask whether a claimed g
 - [[Levelized Cost of Energy]]
 - [[Overnight Capital Cost]]
 - [[First-of-a-Kind Plant]]
-- Fusion Energy
+- [[Fusion Energy]]
 - Inertial Fusion
 - Net Facility Gain
 - Tritium Breeding

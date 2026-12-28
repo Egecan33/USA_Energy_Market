@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Data centers are small next to [[Liquefied Natural Gas|LNG]] in gas volume, but as inflexible load dropped into regional, peak-constrained markets they will show up as winter volatility and regional price dislocation, not as high national prices.
@@ -230,7 +230,7 @@ It moves the gas question for [[Large Load|large loads]] from national price and
 ## Open Questions
 
 - Who gets the gas on a peak winter day when production drops and data centers, [[Liquefied Natural Gas|LNG]] and heating all call on it?
-- How will data centers on bridge power without diesel backup handle a few days a year of gas outage, and what will it do to the compute they sell?
+- How will data centers on [[Bridge Power|bridge power]] without diesel backup handle a few days a year of gas outage, and what will it do to the compute they sell?
 - Which of the many proposed pipeline expansions are realistic, and how soon can they reach market?
 - Will enough new storage be built in producing regions to serve [[Peak Demand|peak demand]] from basin data centers?
 - If data centers concentrate in the [[Permian Basin|Permian]] or western Pennsylvania, where do downstream LNG plants and Northeast winter markets source their gas?

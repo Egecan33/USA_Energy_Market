@@ -45,7 +45,7 @@ European lens, pro-renewables, from hosts who work on energy deals.
 - Catalogued episodes: 211
 - Episode notes: 13
 - Transcripts: 13
-- Mined episodes: 10
+- Mined episodes: 13
 
 ## Episodes
 

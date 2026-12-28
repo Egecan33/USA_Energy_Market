@@ -18,7 +18,7 @@ tags:
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 M. V. Ramana, Laura Berzak Hopkins, Alexander Glaser (2013). *Licensing small modular reactors*. Energy.
@@ -27,4 +27,4 @@ M. V. Ramana, Laura Berzak Hopkins, Alexander Glaser (2013). *Licensing small mo
 
 ## Why It Matters
 
-An early academic treatment of how SMRs fit a US licensing regime built around large reactors, useful background for reading [[NRC Part 53|Part 53]] and current [[Nuclear Regulatory Commission|NRC]] reform.
+An early academic treatment of how SMRs fit a US licensing regime built around large reactors, useful background for reading [[NRC Part 53|Part 53]] and current [[Nuclear Licensing Reform|NRC reform]].

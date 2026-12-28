@@ -83,6 +83,10 @@ It is a clear explanation of a reliability gap that comes from contracts, not on
   > most of this work has involved reversing flow directions and adding compressors rather than building new long-distance lines
 - Considerable US gas storage was added along the [[US Gulf Coast|Gulf Coast]] in the couple of years to late 2025, but much of it serves LNG export terminals rather than power plants and is far from Northeast markets. Storage expansion in other regions has been minimal. (Housley Carr, [[RBN Energy Blogcast 2025-12-22 Happy Together – A Renewed Push for Tighter Gas-Electric Coordination as (Transcript)#^t001107|RBN Energy Blogcast 11:07]]; fact, high confidence)
   > much of that is tied to the needs of LNG export terminals, not power generation
+- Tens of thousands of megawatts of gas-fired power for AI data centers are expected to be needed by the early 2030s, with several Bcf a day of extra gas supply, which would strain pipelines that are already stressed when demand is high. (Housley Carr, [[RBN Energy Blogcast 2025-12-22 Happy Together – A Renewed Push for Tighter Gas-Electric Coordination as (Transcript)#^t001002|RBN Energy Blogcast 10:02]]; forecast, medium confidence)
+  > are expected to be needed by the early 2030s, along with several BCF per day of incremental gas supply
+- [[RBN Energy|RBN]]'s Housley Carr judges that real action on gas-electric coordination is at hand after years of tinkering, because of a push by Energy Secretary [[Chris Wright]] and the National Petroleum Council. (Housley Carr, [[RBN Energy Blogcast 2025-12-22 Happy Together – A Renewed Push for Tighter Gas-Electric Coordination as (Transcript)#^t000002|RBN Energy Blogcast 0:02]]; opinion, medium confidence)
+  > real action on gas electric coordination looks to be at hand
 
 ## Numbers
 
@@ -118,6 +122,8 @@ It is a clear explanation of a reliability gap that comes from contracts, not on
 - [[Liquefied Natural Gas]]
 - [[Price Formation]]
 - [[Winter Storm Uri]]
+- [[Data Center]]
+- [[Load Growth]]
 
 ## Entities
 

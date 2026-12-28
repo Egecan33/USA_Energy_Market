@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Goldman's Daan Struyven argues the Hormuz shock lifted global EV share to 26% but dents oil demand by only 0.1 to 0.3 mb/d by late 2027, while stockpiling, refining tightness and China's price sensitivity keep oil from a simple glut.
@@ -103,7 +103,7 @@ It separates a real but small near-term EV hit from the larger forces on oil bal
   > the market uh in the second quarter, we think, was in a deficit of only 5 million barrels per day
 - Struyven estimates May 2026 supply from the Americas was up almost 3 mb/d year over year, led by the US, Brazil, Guyana and Argentina. (Daan Struyven, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t004030|C.O.B. Tuesday 40:30]]; number, medium confidence)
   > supply from the Americas as seen in May was up almost 3 million barrels per day year-over-year
-- Struyven sees no oil demand peak before 2040 because global energy demand keeps rising, helped by AI, and because petrochemical feedstock and [[Jet Fuel|jet fuel]] lack scalable, affordable substitutes. (Daan Struyven, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t004206|C.O.B. Tuesday 42:06]]; forecast, medium confidence)
+- Struyven sees no [[Peak Oil Demand|oil demand peak]] before 2040 because global energy demand keeps rising, helped by AI, and because petrochemical feedstock and [[Jet Fuel|jet fuel]] lack scalable, affordable substitutes. (Daan Struyven, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t004206|C.O.B. Tuesday 42:06]]; forecast, medium confidence)
   > it's very very difficult to have scalable and affordable alternatives
 - Struyven's stylized solar [[Learning Rate|learning curve]]: global cumulative panel production doubles about every two years, and each doubling typically cuts cost by 15% to 20%. (Daan Struyven, [[C.O.B. Tuesday 2026-06-24 EV Sales Acceleration Poses Downside Risk to Global Oil Demand – Daan (Transcript)#^t004505|C.O.B. Tuesday 45:05]]; mechanism, medium confidence)
   > every 2 years or so um global cumulative solar panel production doubles and that typically reduces cost by 15 to 20%

@@ -34,7 +34,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Jason Bordoff asks Ashley Finan of Columbia's energy center and Amy Roma, an Orrick partner who represents nuclear companies, whether US nuclear reform is fast and still safe. Roma lists three causes of the renewed interest: climate policy, energy security after Russia's invasion of Ukraine, and [[Computational Load|data center load]]. Both answer the objection that nuclear comes too late by pointing to uprates and restarts first, then gas as a bridge, although Roma notes turbine waits of up to six years. On cost, Finan traces Vogtle's overruns to an incomplete design, many license amendments, rule changes and management turnover. Roma says the West's deeper mistake is stopping after one unit, while China, Japan and Korea repeat designs. The core of the talk is the [[Nuclear Regulatory Commission|NRC]]. Executive orders set an 18-month limit for reviews. Finan says [[TerraPower]]'s review was cut by eight or nine months largely by running internal reviews in parallel. Roma feared political interference, especially after the NRC chair was fired, but says the rulemakings and the reviews she takes part in look rigorous. Both say the NRC is not the main bottleneck, and Roma says a license issued today would not yield a reactor in three years. Finan names two worries: White House budget office review has reduced transparency, and minimum comment periods may let rule conflicts slip through. Both also argue against insisting on [[Uranium Enrichment|enrichment]] limits in every nuclear cooperation agreement. Their shared advice for the next administration is not to swing the pendulum.
+Jason Bordoff asks Ashley Finan of Columbia's energy center and Amy Roma, an Orrick partner who represents nuclear companies, whether US nuclear reform is fast and still safe. Roma lists three causes of the renewed interest: climate policy, [[Energy Security|energy security]] after Russia's invasion of Ukraine, and [[Computational Load|data center load]]. Both answer the objection that nuclear comes too late by pointing to uprates and restarts first, then gas as a bridge, although Roma notes turbine waits of up to six years. On cost, Finan traces Vogtle's overruns to an incomplete design, many license amendments, rule changes and management turnover. Roma says the West's deeper mistake is stopping after one unit, while China, Japan and Korea repeat designs. The core of the talk is the [[Nuclear Regulatory Commission|NRC]]. Executive orders set an 18-month limit for reviews. Finan says [[TerraPower]]'s review was cut by eight or nine months largely by running internal reviews in parallel. Roma feared political interference, especially after the NRC chair was fired, but says the rulemakings and the reviews she takes part in look rigorous. Both say the NRC is not the main bottleneck, and Roma says a license issued today would not yield a reactor in three years. Finan names two worries: White House budget office review has reduced transparency, and minimum comment periods may let rule conflicts slip through. Both also argue against insisting on [[Uranium Enrichment|enrichment]] limits in every nuclear cooperation agreement. Their shared advice for the next administration is not to swing the pendulum.
 
 ## Why It Matters
 
@@ -42,7 +42,7 @@ It separates schedule gains that come from reordering work from those that would
 
 ## Episode Map
 
-- [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)#^t000419|4:19]] **Why nuclear is back in the conversation:** Energy security, climate policy and [[Computational Load|data center load]] have changed how policymakers see nuclear.
+- [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)#^t000419|4:19]] **Why nuclear is back in the conversation:** [[Energy Security|Energy security]], climate policy and [[Computational Load|data center load]] have changed how policymakers see nuclear.
 - [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)#^t000937|9:37]] **Is nuclear too slow to matter:** Uprates, restarts and gas bridges come first, while new reactors serve a longer horizon.
 - [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)#^t001248|12:48]] **What went wrong at Vogtle:** The speakers list design, supply chain, regulatory and management failures and argue for building repeat units.
 - [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)#^t001711|17:11]] **What the administration is changing:** Executive orders drive [[Nuclear Regulatory Commission|NRC]] rulemakings, an 18-month review limit, [[US Department of Energy|DOE]] authorizations and support for an order book.
@@ -122,7 +122,7 @@ It separates schedule gains that come from reordering work from those that would
 
 - [ ] The [[Nuclear Regulatory Commission|NRC]]'s next rule on environmental reviews, under White House budget office review at the time, may be published as soon as the week after the recording. (Ashley Finan, [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)#^t002145|Columbia Energy Exchange 21:45]])
   > we're expecting to see it perhaps as soon as next week
-- [ ] [[X-energy]] will soon receive its NRC construction permit for the project at a Dow chemical plant. (Amy Roma, [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)#^t003552|Columbia Energy Exchange 35:52]])
+- [ ] [[X-energy]] will soon receive its [[Nuclear Construction Permit|NRC construction permit]] for the project at a Dow chemical plant. (Amy Roma, [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)#^t003552|Columbia Energy Exchange 35:52]])
   > X Energy is about to get a license
 - [ ] The delays and overruns of the Vogtle project will not be repeated on future US nuclear projects. (Ashley Finan, [[Columbia Energy Exchange 2026-06-02 Ashley Finan and Amy Roma on Speed, Safety, and Reforming Nuclear (Transcript)#^t001451|Columbia Energy Exchange 14:51]])
   > I have confidence that it will not be repeated
@@ -144,7 +144,7 @@ It separates schedule gains that come from reordering work from those that would
 - [[Data Center]]
 - [[Uranium Enrichment]]
 - [[Nuclear Fuel Reprocessing]]
-- Nuclear Licensing Reform
+- [[Nuclear Licensing Reform]]
 - Combined Operating License
 - Gas-to-Nuclear Conversion
 - Section 123 Agreement

@@ -27,13 +27,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[Cameco]] president Grant Isaac, whose company co-owns [[Westinghouse Electric Company|Westinghouse]], says US utilities hold back on the AP1000 because the next builder pays costs that help everyone else, so government could order parts for ten reactors up front.
+> [[Cameco]] president Grant Isaac, whose company co-owns [[Westinghouse Electric Company|Westinghouse]], says US utilities hold back on the [[AP1000]] because the next builder pays costs that help everyone else, so government could order parts for ten reactors up front.
 
 [[Energy Evolution]] · 2026-06-23 · Guests: [[Grant Isaac]] (President and Chief Operating Officer, Cameco) · [Listen](https://batterymetals.libsyn.com/cameco-makes-the-case-for-large-nuclear-reactors) · [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)|Transcript]]
 
 ## Summary
 
-Dan Testa interviews Grant Isaac, president of the uranium company [[Cameco]], which co-owns [[Westinghouse Electric Company|Westinghouse]]. The talk was recorded in March 2026 at an energy conference, during a war in the Middle East. Isaac says such crises make governments value nuclear power, because a reactor holds up to 18 months of fuel and utilities keep at least one reload in stock, so it could run about three years without a delivery. He then makes the case for the large AP1000 reactor over small designs. A utility faces five risks: design, fuel, licensing, [[Frequency Regulation|regulation]] and project execution. The AP1000, he argues, removes the first four, because the design is finished, licensed and running at Vogtle in Georgia. For the fifth he relies on repetition. He puts the first Vogtle unit at $18 billion and the second at $12 billion, and says the real mistake was to stop building. The obstacle in the US is structural. In the countries now choosing reactors, an energy minister with a regulated utility can usually just decide. A listed US company that goes next would pay above the mature cost while others collect the benefit, so there is a race for the bronze medal. His suggestion is that the government could order long-lead components for perhaps ten reactors and place the first construction contract. Testa adds balance: Vogtle ran years late and billions over budget, Westinghouse went bankrupt in 2017, the industry has long made optimistic forecasts, and actual utility commitments remain few.
+Dan Testa interviews Grant Isaac, president of the uranium company [[Cameco]], which co-owns [[Westinghouse Electric Company|Westinghouse]]. The talk was recorded in March 2026 at an energy conference, during a war in the Middle East. Isaac says such crises make governments value nuclear power, because a reactor holds up to 18 months of fuel and utilities keep at least one reload in stock, so it could run about three years without a delivery. He then makes the case for the large [[AP1000]] reactor over small designs. A utility faces five risks: design, fuel, licensing, [[Frequency Regulation|regulation]] and project execution. The AP1000, he argues, removes the first four, because the design is finished, licensed and running at Vogtle in Georgia. For the fifth he relies on repetition. He puts the first Vogtle unit at $18 billion and the second at $12 billion, and says the real mistake was to stop building. The obstacle in the US is structural. In the countries now choosing reactors, an energy minister with a regulated utility can usually just decide. A listed US company that goes next would pay above the mature cost while others collect the benefit, so there is a race for the bronze medal. His suggestion is that the government could order long-lead components for perhaps ten reactors and place the first construction contract. Testa adds balance: Vogtle ran years late and billions over budget, Westinghouse went bankrupt in 2017, the industry has long made optimistic forecasts, and actual utility commitments remain few.
 
 ## Why It Matters
 
@@ -43,8 +43,8 @@ The bronze medal argument explains why strong demand and federal interest have n
 
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000108|1:08]] **Vogtle's record and new federal support:** Testa sets out the delays and overruns at Vogtle, then the federal plan to finance long-lead parts for up to ten reactors.
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000323|3:23]] **[[Cameco]] across the [[Nuclear Fuel Cycle|fuel cycle]]:** Isaac describes a business that runs from uranium mines to [[Nuclear Fuel Fabrication|fuel fabrication]] and, through [[Westinghouse Electric Company|Westinghouse]], reactors.
-- [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000524|5:24]] **Nuclear fuel and energy security:** Fuel can be stocked for years and the Middle East is not part of the supply chain, but uranium depends heavily on trade.
-- [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000947|9:47]] **Five risks of a new reactor:** He argues that the AP1000 removes four of the five main risks and that standard, repeated builds manage the last.
+- [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000524|5:24]] **Nuclear fuel and [[Energy Security|energy security]]:** Fuel can be stocked for years and the Middle East is not part of the supply chain, but uranium depends heavily on trade.
+- [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000947|9:47]] **Five risks of a new reactor:** He argues that the [[AP1000]] removes four of the five main risks and that standard, repeated builds manage the last.
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001354|13:54]] **What Vogtle taught:** The second unit cost a third less than the first by his figures; the mistake was stopping.
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001612|16:12]] **Why other countries move first:** Canada and several European states can decide through a minister and a regulated utility; the US cannot.
 - [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001823|18:23]] **The race for the bronze medal:** No US utility wants to be next, so government orders for parts and construction could carry the early cost.
@@ -52,7 +52,7 @@ The bronze medal argument explains why strong demand and federal interest have n
 
 ## Key Claims
 
-- US investor-owned utilities avoid ordering the next AP1000 because the next builder pays costs above the mature level while the benefits go to later builders, so companies race for third place instead of first. (Grant Isaac, [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001823|Energy Evolution 18:23]]; mechanism, medium confidence)
+- US investor-owned utilities avoid ordering the next [[AP1000]] because the next builder pays costs above the mature level while the benefits go to later builders, so companies race for third place instead of first. (Grant Isaac, [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001823|Energy Evolution 18:23]]; mechanism, medium confidence)
   > there's kind of a race for the bronze medal, not a race for the gold medal
 - Isaac suggests that the US government could order long-lead components for perhaps ten reactors at once and place the first construction contract, so that suppliers and a builder are ready before any single utility commits. (Grant Isaac, [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001823|Energy Evolution 18:23]]; mechanism, medium confidence)
   > not ordering just the kit for two reactors, but maybe the kit for 10 reactors all up front
@@ -89,7 +89,7 @@ The bronze medal argument explains why strong demand and federal interest have n
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Cost of the first AP1000 at Vogtle, vendor's figure | 18 billion | $ | 2023 | Georgia | Grant Isaac | [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001354\|Energy Evolution 13:54]] |
+| Cost of the first [[AP1000]] at Vogtle, vendor's figure | 18 billion | $ | 2023 | Georgia | Grant Isaac | [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001354\|Energy Evolution 13:54]] |
 | Cost of the second AP1000 at Vogtle, vendor's figure | 12 billion | $ | 2024 | Georgia | Grant Isaac | [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t001354\|Energy Evolution 13:54]] |
 | Capacity of each AP1000 reactor at Vogtle | roughly 1,100 | MW | 2024 | Georgia | Dan Testa | [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000108\|Energy Evolution 1:08]] |
 | US uranium demand | about 50 million | pounds/year | 2026-03 | United States | Grant Isaac | [[Energy Evolution 2026-06-23 Cameco makes the case for large nuclear reactors (Transcript)#^t000737\|Energy Evolution 7:37]] |
@@ -116,7 +116,7 @@ The bronze medal argument explains why strong demand and federal interest have n
 
 ## Concepts
 
-- AP1000
+- [[AP1000]]
 - [[First-of-a-Kind Plant]]
 - [[Learning Rate]]
 - [[Federal Loan Guarantee]]
@@ -146,7 +146,7 @@ The bronze medal argument explains why strong demand and federal interest have n
 
 ## Open Questions
 
-- Which US utility will commit first to a new AP1000, and on what terms for sharing overruns?
+- Which US utility will commit first to a new [[AP1000]], and on what terms for sharing overruns?
 - What would a third US unit cost after a pause of several years?
 - If the government buys parts for ten reactors and utilities do not follow, who carries the loss?
 - How much of the drop from $18 billion to $12 billion came from learning, and how much from shared site costs?

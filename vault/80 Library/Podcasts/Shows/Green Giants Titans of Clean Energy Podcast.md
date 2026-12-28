@@ -14,7 +14,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -41,7 +41,7 @@ Tied to an executive search firm, so guests may be prospects or clients.
 - Catalogued episodes: 127
 - Episode notes: 9
 - Transcripts: 9
-- Mined episodes: 0
+- Mined episodes: 9
 
 ## Episodes
 

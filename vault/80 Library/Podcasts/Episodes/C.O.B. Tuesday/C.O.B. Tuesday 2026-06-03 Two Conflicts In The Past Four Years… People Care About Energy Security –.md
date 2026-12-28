@@ -22,7 +22,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Excelerate's CEO argues supply shocks are turning [[Liquefied Natural Gas|LNG]] import from floating-terminal rental into bundled, index-matched delivery of molecule plus infrastructure on 5 to 10 year terms.
@@ -49,7 +49,7 @@ It shows the demand side of the US [[Liquefied Natural Gas|LNG]] buildout: who a
 - [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t002839|28:39]] **Argentina and Vaca Muerta:** The Parana River terminal serves winter demand and supplies pressure in summer, and Kobos expects Argentine LNG to load into it eventually as Vaca Muerta exports develop.
 - [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t003122|31:22]] **Market entry: decline curves and anchor tenants:** Declining gas economies already have pipelines and plants, while new gas markets need an anchor customer. Excelerate goes downstream only as far as needed to create demand in a market it believes in.
 - [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t003456|34:56]] **Pricing, security and buyer behavior:** Post-2022 buyers moved to long-term pricing, and US cabinet officials now actively promote US LNG. Provenance matters less than access, and Excelerate buys and sells on the same index to earn only an infrastructure [[Uplift|uplift]].
-- [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t004318|43:18]] **Competition, contract tenor and energy security:** Kobos welcomes more upstream spending because affordable LNG opens markets, reports [[Recontracting|recontracting]] at higher rates, places Excelerate between long liquefaction and shorter buyer terms, and cites Finland's Balticconnector episode.
+- [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t004318|43:18]] **Competition, contract tenor and [[Energy Security|energy security]]:** Kobos welcomes more upstream spending because affordable LNG opens markets, reports [[Recontracting|recontracting]] at higher rates, places Excelerate between long liquefaction and shorter buyer terms, and cites Finland's Balticconnector episode.
 - [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t005039|50:39]] **Hormuz outlook:** After visiting staff and customers in the Gulf, Kobos says the strait will reopen because economic incentives align, and he expects no long-term LNG shock given North Field and US additions.
 
 ## Key Claims
@@ -110,7 +110,7 @@ It shows the demand side of the US [[Liquefied Natural Gas|LNG]] buildout: who a
   > coming up on five of our existing contracts at significant uplift
 - Kobos says portfolio players will sell 5 to 10 year supply downstream even when liquefaction lenders required them to sign 20-year offtake, which creates a middle tenor where Excelerate can sit between upstream financing terms and downstream buyers. (Steven Kobos, [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t004550|C.O.B. Tuesday 45:50]]; mechanism, medium confidence)
   > these portfolio guys are going to be willing to supply you with 5 or 10 years
-- After the Balticconnector pipeline from Estonia was cut, Excelerate was Finland's only gas supply from October 2023 to May 2024. Kobos relays a Finnish government study estimating a 2.5 billion euro economic loss avoided in one polar-vortex event, as a way to value energy security. (Steven Kobos, [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t004658|C.O.B. Tuesday 46:58]]; number, medium confidence)
+- After the Balticconnector pipeline from Estonia was cut, Excelerate was Finland's only gas supply from October 2023 to May 2024. Kobos relays a Finnish government study estimating a 2.5 billion euro economic loss avoided in one polar-vortex event, as a way to value [[Energy Security|energy security]]. (Steven Kobos, [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t004658|C.O.B. Tuesday 46:58]]; number, medium confidence)
   > they calculated the economy would have suffered a 2.5 billion euro loss
 - Kobos expects Hormuz to reopen because a naval blockade and no oil flow align all parties' economic incentives, and he sees it as a matter of timing rather than outcome, with the formality of any arrangement still undecided as of June 2026. (Steven Kobos, [[C.O.B. Tuesday 2026-06-03 Two Conflicts In The Past Four Years… People Care About Energy Security – (Transcript)#^t005143|C.O.B. Tuesday 51:43]]; forecast, medium confidence)
   > it will reopen because everyone has aligned economic interests

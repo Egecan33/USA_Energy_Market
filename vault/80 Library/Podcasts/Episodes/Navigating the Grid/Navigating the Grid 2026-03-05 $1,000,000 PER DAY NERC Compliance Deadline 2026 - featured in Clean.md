@@ -37,7 +37,7 @@ Russ Bates interviews Kellie Macpherson, who runs compliance and security at Rad
 
 ## Why It Matters
 
-Owners of 20 to 75 MW solar, wind and storage sites face a compliance cost that their contracts may not have priced, and older inverters may not be able to meet it. The speaker sells compliance services and speaks for the solar industry, so her urgency has a commercial side, and her own account of 2007 shows a gentler start than the title suggests. From outside the episode: some history is misstated, since the Blue Cut fire was in 2016, not 2018, and the reliability provision is [[Federal Power Act Section 215|section 215]] of the [[Federal Power Act]], not 205.
+Owners of 20 to 75 MW solar, wind and storage sites face a compliance cost that their contracts may not have priced, and older inverters may not be able to meet it. The speaker sells compliance services and speaks for the solar industry, so her urgency has a commercial side, and her own account of 2007 shows a gentler start than the title suggests. Some history is misstated on air: the Blue Cut fire was in 2016, not 2018, and the reliability provision is [[Federal Power Act Section 215|section 215]] of the [[Federal Power Act]], not 205. Checked 2026-12-28 against [[North American Electric Reliability Corporation|NERC]]'s report on the Blue Cut fire (June 2017) and 16 U.S.C. 824o.
 
 ## Episode Map
 

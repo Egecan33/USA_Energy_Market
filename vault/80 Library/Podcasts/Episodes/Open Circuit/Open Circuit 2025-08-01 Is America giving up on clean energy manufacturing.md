@@ -87,7 +87,7 @@ It shows what counts of announced or cancelled projects can hide: on Shiao's acc
   > you can't get another permanent magnet deal done because they're saying what was this deal
 - Green metals projects in the US are being re-evaluated because AI data centers want the same electricity more and early power cost assumptions no longer hold. (Jigar Shah, [[Open Circuit 2025-08-01 Is America giving up on clean energy manufacturing (Transcript)#^t005051|Open Circuit 50:51]]; opinion, medium confidence)
   > desire for AI to get that access to electricity more than green metals
-- Foreign entity rules also reach nuclear: they disrupt the existing AP1000 supply chain, which would have to move before ten new units, the number in an executive order, could comply. (Jigar Shah, [[Open Circuit 2025-08-01 Is America giving up on clean energy manufacturing (Transcript)#^t005543|Open Circuit 55:43]]; mechanism, medium confidence)
+- Foreign entity rules also reach nuclear: they disrupt the existing [[AP1000]] supply chain, which would have to move before ten new units, the number in an executive order, could comply. (Jigar Shah, [[Open Circuit 2025-08-01 Is America giving up on clean energy manufacturing (Transcript)#^t005543|Open Circuit 55:43]]; mechanism, medium confidence)
   > you're going to have to shift those supply chains to be able to meet the fiat rules
 - Policy that slows clean energy deployment also undermines domestic factories, because it removes their home market and the affordable power that manufacturers and data centers need. (MJ Shiao, [[Open Circuit 2025-08-01 Is America giving up on clean energy manufacturing (Transcript)#^t005730|Open Circuit 57:30]]; opinion, medium confidence)
   > destroy the domestic end market for those products
@@ -137,10 +137,10 @@ It shows what counts of announced or cancelled projects can hide: on Shiao's acc
 - [[Zinc Battery]]
 - [[Iron-Air Battery]]
 - [[Advanced Conductor]]
-- Transformer Shortage
-- Critical Mineral Processing
+- [[Transformer Lead Time]]
+- [[Critical Mineral]] Processing
 - Aluminum Smelting
-- AP1000
+- [[AP1000]]
 - Bankability
 - [[Project Realization]]
 - [[Energy Affordability]]
@@ -175,5 +175,5 @@ It shows what counts of announced or cancelled projects can hide: on Shiao's acc
 
 - How will [[US Department of the Treasury|Treasury]] define the foreign entity rules for [[Advanced Manufacturing Production Credit|45X]], and will manufacturers be able to document compliance?
 - Will US cell, wafer and battery material plants restart planning in 2026, or will the pause become permanent?
-- Which federal office handles critical mineral loans after money moved from the energy loan office to the Defense Department?
+- Which federal office handles [[Critical Mineral|critical mineral]] loans after money moved from the energy loan office to the Defense Department?
 - Will utilities pay a premium for domestic grid equipment if regulators and customers focus on affordability?

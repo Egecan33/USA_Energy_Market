@@ -40,7 +40,7 @@ Trade media; some episodes are sponsored.
 - Catalogued episodes: 230
 - Episode notes: 8
 - Transcripts: 8
-- Mined episodes: 2
+- Mined episodes: 8
 
 ## Episodes
 

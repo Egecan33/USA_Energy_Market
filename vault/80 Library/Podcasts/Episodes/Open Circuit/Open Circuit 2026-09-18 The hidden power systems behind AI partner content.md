@@ -30,11 +30,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-This is partner content, produced with and for Shoals Technologies Group, which makes DC electrical equipment for solar farms and batteries and now sells to data centers. Stephen Lacey talks with Kishan Ponnadurai, its storage product manager, and Cayman Berg, who leads business development for storage and data centers. Both describe a market with no settled design: every customer is doing something different, and some change their architecture completely within three months. Ponnadurai says a [[Data Center|data center]] battery used to mean a UPS room that covered the gap until diesel generators started. For large AI campuses he calls that room a poor fit, because it takes space that could hold compute and is too small for the swings in power draw. So batteries are moving outdoors, closer to a utility-scale plant. Berg sees two separate teams, one planning grid or generation batteries and one planning the medium-voltage UPS, and thinks they should share an asset, since a two-hour battery does not cost twice as much as a one-hour one. Ponnadurai adds that gigawatt sites could serve the grid as well as themselves. On chemistry, he names iron-air, sodium and vanadium flow, which need different footprints but all put out DC. He then argues for fewer conversions: each inverter or converter loses roughly 1% to 3%, which matters at a gigawatt, and an 800-volt DC building could remove some of those steps. Berg expects 800-volt DC to be followed by 1,500-volt DC, already standard in renewables, and expects one-megawatt racks to shrink the space needed. Shoals sells a cable bus system that would replace open busway in such buildings, so the case for DC is also its sales case.
+This is partner content, produced with and for Shoals Technologies Group, which makes DC electrical equipment for solar farms and batteries and now sells to data centers. Stephen Lacey talks with Kishan Ponnadurai, its storage product manager, and Cayman Berg, who leads business development for storage and data centers. Both describe a market with no settled design: every customer is doing something different, and some change their architecture completely within three months. Ponnadurai says a [[Data Center|data center]] battery used to mean a UPS room that covered the gap until diesel generators started. For large AI campuses he calls that room a poor fit, because it takes space that could hold compute and is too small for the swings in power draw. So batteries are moving outdoors, closer to a utility-scale plant. Berg sees two separate teams, one planning grid or generation batteries and one planning the medium-voltage UPS, and thinks they should share an asset, since a two-hour battery does not cost twice as much as a one-hour one. Ponnadurai adds that gigawatt sites could serve the grid as well as themselves. On chemistry, he names iron-air, sodium and vanadium flow, which need different footprints but all put out DC. He then argues for fewer conversions: each inverter or converter loses roughly 1% to 3%, which matters at a gigawatt, and an [[High-Voltage DC Data Center Architecture|800-volt DC]] building could remove some of those steps. Berg expects 800-volt DC to be followed by 1,500-volt DC, already standard in renewables, and expects one-megawatt racks to shrink the space needed. Shoals sells a cable bus system that would replace open busway in such buildings, so the case for DC is also its sales case.
 
 ## Why It Matters
 
-It shows how a component supplier sees the [[Data Center|data center]] battery changing from short backup to load smoothing and grid buffering, and why the split between UPS teams and power developers may leave storage capacity idle. Treat it as vendor marketing: no customer, project or cost figure is named, and no one argues the case for staying with AC. Ponnadurai's walk through a traditional site also says a substation transformer turns DC into AC, which is not what a transformer does (outside knowledge), so do not use it as a technical reference.
+It shows how a component supplier sees the [[Data Center|data center]] battery changing from short backup to load smoothing and grid buffering, and why the split between UPS teams and power developers may leave storage capacity idle. Treat it as vendor marketing: no customer, project or cost figure is named, and no one argues the case for staying with AC. Ponnadurai's walk through a traditional site also says a substation transformer turns DC into AC, which is not what a transformer does, so do not use it as a technical reference. Checked 2026-12-28 against [[Energy Information Administration|EIA]]'s page on electricity delivery: substation transformers step voltage up or down.
 
 ## Episode Map
 
@@ -43,7 +43,7 @@ It shows how a component supplier sees the [[Data Center|data center]] battery c
 - [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t000738|7:38]] **Two battery teams that do not talk:** Berg says generation-side batteries and medium-voltage UPS batteries are typically separate applications today and argues for sharing them.
 - [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t001154|11:54]] **Who builds the site:** Hyperscalers finance, contractors build, and the work splits into 10 to 20 specialist subcontractors, which risks siloed decisions.
 - [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t001355|13:55]] **Chemistries beyond lithium-ion:** Iron-air, sodium and vanadium flow come up most in Shoals's talks; footprint is the main planning difference and all of them put out DC.
-- [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t001704|17:04]] **Conversion losses and 800-volt DC:** An AC data center converts power several times; a DC building could cut some of those steps and their losses.
+- [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t001704|17:04]] **Conversion losses and [[High-Voltage DC Data Center Architecture|800-volt DC]]:** An AC data center converts power several times; a DC building could cut some of those steps and their losses.
 - [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t001916|19:16]] **No standard power block:** Solar inverters settled around five megawatts, but DC blocks for newer batteries range widely, and Shoals pitches its cable bus for DC racks.
 - [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t002235|22:35]] **The market in 2030:** Berg expects megawatt racks and a later step to 1,500-volt DC; Ponnadurai expects data center demand to grow much faster than utility-scale energy.
 
@@ -79,7 +79,7 @@ It shows how a component supplier sees the [[Data Center|data center]] battery c
   > those DC blocks can range from you know 500 kilowatts to sometimes three megawatts
 - Data center designers have not agreed whether to bring AC all the way in and convert it near the servers, or to carry DC through the building directly to the rack. (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t002022|Open Circuit 20:22]]; fact, high confidence)
   > are we going AC all the way in and then converting to DC
-- Shoals pitches its own cable bus as a replacement for open busway in 800-volt DC data centers, citing arc flash as the main safety concern and busway makers that are at full capacity. (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t002128|Open Circuit 21:28]]; opinion, low confidence)
+- Shoals pitches its own cable bus as a replacement for open busway in [[High-Voltage DC Data Center Architecture|800-volt DC]] data centers, citing arc flash as the main safety concern and busway makers that are at full capacity. (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t002128|Open Circuit 21:28]]; opinion, low confidence)
   > open channel busway isn't going to make a lot of sense for people, especially when we talk about safety, the biggest concern being arc flash
 
 ## Numbers
@@ -100,14 +100,14 @@ It shows how a component supplier sees the [[Data Center|data center]] battery c
 
 ## Predictions
 
-- [ ] After 800-volt DC, data centers will probably step up to 1,500-volt DC, the voltage the renewables industry has used for years. (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t002438|Open Circuit 24:38]])
+- [ ] After [[High-Voltage DC Data Center Architecture|800-volt DC]], data centers will probably step up to 1,500-volt DC, the voltage the renewables industry has used for years. (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t002438|Open Circuit 24:38]])
   > What I think will be the next step will probably be 1500 volt
 - [ ] Asked about the market in 2030, Ponnadurai says [[Data Center|data center]] energy demand will grow far faster than utility-scale energy, though utility-scale capacity will still be very high. **Deadline:** 2030-12-31. (Kishan Ponnadurai, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t002539|Open Circuit 25:39]])
   > the pace at which data center demand, energy demand is growing, is is far gonna outpace the utility scale growth
 
 ## Disagreements
 
-- **Starting voltage for DC data centers:** The [[Data Center|data center]] industry should probably have started its DC discussion at 1,500 volts instead of 800 volts. Against: The current industry move to 800-volt DC (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t002438|Open Circuit 24:38]])
+- **Starting voltage for DC data centers:** The [[Data Center|data center]] industry should probably have started its DC discussion at 1,500 volts instead of 800 volts. Against: The current industry move to [[High-Voltage DC Data Center Architecture|800-volt DC]] (Cayman Berg, [[Open Circuit 2026-09-18 The hidden power systems behind AI partner content (Transcript)#^t002438|Open Circuit 24:38]])
 
 ## Concepts
 
@@ -125,7 +125,7 @@ It shows how a component supplier sees the [[Data Center|data center]] battery c
 - [[Iron-Air Battery]]
 - [[Sodium-Ion Battery]]
 - [[Long-Duration Energy Storage]]
-- High-Voltage DC Data Center Architecture
+- [[High-Voltage DC Data Center Architecture]]
 
 ## Entities
 
@@ -137,6 +137,6 @@ It shows how a component supplier sees the [[Data Center|data center]] battery c
 ## Open Questions
 
 - Which [[Data Center|data center]] projects, if any, already let a power developer use capacity in the UPS battery?
-- How much energy would an 800-volt DC building save at a gigawatt campus once the remaining conversion steps are counted?
+- How much energy would an [[High-Voltage DC Data Center Architecture|800-volt DC]] building save at a gigawatt campus once the remaining conversion steps are counted?
 - How would a battery that is held for backup and also sold to the grid be metered and dispatched?
 - Will one voltage become standard, or will 800-volt and 1,500-volt DC designs coexist?

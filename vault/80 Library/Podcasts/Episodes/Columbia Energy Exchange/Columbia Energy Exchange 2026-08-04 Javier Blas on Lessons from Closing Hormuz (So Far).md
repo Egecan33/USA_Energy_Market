@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > The largest oil supply loss ever has not become a full energy crisis, thanks to oversupply, China's import cuts and a changed economy, but the strain has moved into refined products.
@@ -49,7 +49,7 @@ Crude benchmarks understated this shock. Anyone tracking US fuel costs should wa
 - [[Columbia Energy Exchange 2026-08-04 Javier Blas on Lessons from Closing Hormuz (So Far) (Transcript)#^t000203|untimed]] **European climate policy after the shock:** Ambition remains but targets are being weakened, with a recognition that heavy industry losses are too high a price and little appetite to pay through personal taxes.
 - [[Columbia Energy Exchange 2026-08-04 Javier Blas on Lessons from Closing Hormuz (So Far) (Transcript)#^t000213|untimed]] **Bypass pipelines and who pays for resilience:** Blas expects more pipelines and calls this peak Hormuz, but most routes point to the wrong market, and idle insurance capacity needs consumer finance and offtake.
 - [[Columbia Energy Exchange 2026-08-04 Javier Blas on Lessons from Closing Hormuz (So Far) (Transcript)#^t000229|untimed]] **Refined products are the real pressure point:** About 10% of global refining is down, margins are near $70 a barrel, and flows through Hormuz are about 3 million b/d. A deal would lower crude faster than products.
-- [[Columbia Energy Exchange 2026-08-04 Javier Blas on Lessons from Closing Hormuz (So Far) (Transcript)#^t000259|untimed]] **Gas, [[Liquefied Natural Gas|LNG]] and the coming glut:** Energy security favors domestic solar, wind and coal over imported gas. [[Henry Hub]] stays under $3 while Europe pays $19, and LNG buildout outside the Gulf may produce very low prices.
+- [[Columbia Energy Exchange 2026-08-04 Javier Blas on Lessons from Closing Hormuz (So Far) (Transcript)#^t000259|untimed]] **Gas, [[Liquefied Natural Gas|LNG]] and the coming glut:** [[Energy Security|Energy security]] favors domestic solar, wind and coal over imported gas. [[Henry Hub]] stays under $3 while Europe pays $19, and LNG buildout outside the Gulf may produce very low prices.
 
 ## Key Claims
 
@@ -117,7 +117,7 @@ Crude benchmarks understated this shock. Anyone tracking US fuel costs should wa
   > three million barrels a day compared to 20 million barrels a day before the war
 - Blas says product prices had already risen enough to destroy some demand and need not go higher, but that neither Washington nor Tehran has time on its side given the economic strain of the blockade. (Javier Blas, [[Columbia Energy Exchange 2026-08-04 Javier Blas on Lessons from Closing Hormuz (So Far) (Transcript)#^t000253|Columbia Energy Exchange untimed]]; opinion, medium confidence)
   > the prices have risen already to the point of destroying some demand
-- Energy security favors capital-based energy: a solar panel, even imported, generates for 15 to 20 years once installed, unlike oil or gas that must be purchased every time. Blas calls domestic energy one of the best defenses against the energy weapon. (Javier Blas, [[Columbia Energy Exchange 2026-08-04 Javier Blas on Lessons from Closing Hormuz (So Far) (Transcript)#^t000259|Columbia Energy Exchange untimed]]; mechanism, medium confidence)
+- [[Energy Security|Energy security]] favors capital-based energy: a solar panel, even imported, generates for 15 to 20 years once installed, unlike oil or gas that must be purchased every time. Blas calls domestic energy one of the best defenses against the energy weapon. (Javier Blas, [[Columbia Energy Exchange 2026-08-04 Javier Blas on Lessons from Closing Hormuz (So Far) (Transcript)#^t000259|Columbia Energy Exchange untimed]]; mechanism, medium confidence)
   > one of the best defenses against an energy weapon is domestic energy
 - Blas sees Asia's main coal problem as plants staying open, not new builds: retirements countries might have accepted will not happen, so coal demand may stop growing yet stay very high. (Javier Blas, [[Columbia Energy Exchange 2026-08-04 Javier Blas on Lessons from Closing Hormuz (So Far) (Transcript)#^t000259|Columbia Energy Exchange untimed]]; forecast, medium confidence)
   > we are not going to be retiring in Asia a lot of the coal-fired power stations

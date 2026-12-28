@@ -35,7 +35,7 @@ Recorded in late 2023, before [[Federal Energy Regulatory Commission|FERC]] fina
 
 ## Why It Matters
 
-It gives a checklist for judging any regional transmission rule: does it require a forecast, all core benefits, all technologies, a portfolio and a deadline for cost allocation, or only permit them? Outside knowledge, not from the episode: [[Federal Energy Regulatory Commission|FERC]] issued this rule as [[FERC Order 1920|Order 1920]] in May 2024, so the final text can be compared with [[Rob Gramlich|Gramlich]]'s list. The interregional gap he describes was not covered by the proposal.
+It gives a checklist for judging any regional transmission rule: does it require a forecast, all core benefits, all technologies, a portfolio and a deadline for cost allocation, or only permit them? Checked 2026-12-28 against [[Federal Energy Regulatory Commission|FERC]]'s explainer: the rule was issued as [[FERC Order 1920|Order 1920]] on May 13, 2024, so the final text can be compared with [[Rob Gramlich|Gramlich]]'s list. The interregional gap he describes was not covered by the proposal.
 
 ## Episode Map
 

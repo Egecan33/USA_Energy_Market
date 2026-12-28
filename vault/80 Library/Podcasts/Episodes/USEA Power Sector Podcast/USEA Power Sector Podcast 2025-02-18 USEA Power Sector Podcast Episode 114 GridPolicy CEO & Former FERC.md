@@ -37,7 +37,7 @@ Herman Trabish asks former [[Federal Energy Regulatory Commission|FERC]] chair J
 
 ## Why It Matters
 
-It records how an experienced regulator read the politics of clean energy credits in early 2025: jobs in Republican districts were expected to protect them. Outside the episode, Congress cut many of these credits back in the [[One Big Beautiful Bill Act]] of July 2025, so the central forecast did not hold. That makes the interview more useful as a test of the red-state jobs argument than as guidance. His cost comparisons are illustrations without sources.
+It records how an experienced regulator read the politics of clean energy credits in early 2025: jobs in Republican districts were expected to protect them. Checked 2026-12-28 against EY's summary of the [[One Big Beautiful Bill Act]] (P.L. 119-21): the law signed on [[Wind and Solar Construction-Start Deadline|July 4]], 2025 cut many of these credits back, so the central forecast did not hold. That makes the interview more useful as a test of the red-state jobs argument than as guidance. His cost comparisons are illustrations without sources.
 
 ## Episode Map
 

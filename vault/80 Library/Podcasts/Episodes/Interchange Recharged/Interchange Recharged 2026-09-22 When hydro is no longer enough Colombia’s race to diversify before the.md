@@ -70,7 +70,7 @@ Colombia shows what happens when the backup to [[Conventional Hydropower|hydropo
   > those projects are supposed to be uh operating in 2030 maybe 2029 if they go so fast
 - Colombia has three tools for an El Niño arriving within months: manage reservoir water, bring LNG import capacity into operation quickly, and reduce demand through incentives and public information. (Álvaro Villasante, [[Interchange Recharged 2026-09-22 When hydro is no longer enough Colombia’s race to diversify before the (Transcript)#^t002112|Interchange Recharged 21:12]]; opinion, medium confidence)
   > First of all, take care of the water we have
-- Energy efficiency is largely missing from Colombia's El Niño debate, perhaps because asking people to use less is unpopular, though Villasante names it as one of three keys to avoiding rationing. (Álvaro Villasante, [[Interchange Recharged 2026-09-22 When hydro is no longer enough Colombia’s race to diversify before the (Transcript)#^t003837|Interchange Recharged 38:37]]; opinion, medium confidence)
+- [[Energy Efficiency|Energy efficiency]] is largely missing from Colombia's El Niño debate, perhaps because asking people to use less is unpopular, though Villasante names it as one of three keys to avoiding rationing. (Álvaro Villasante, [[Interchange Recharged 2026-09-22 When hydro is no longer enough Colombia’s race to diversify before the (Transcript)#^t003837|Interchange Recharged 38:37]]; opinion, medium confidence)
   > sometimes maybe it's not so popular to talk about okay, let's reduce your consume
 - Brazil handles weather swings better because it has gas, hydro, nuclear, wind and solar in different regions and invests heavily in transmission to move power between them; its solar capacity is 16 times Colombia's. (Álvaro Villasante, [[Interchange Recharged 2026-09-22 When hydro is no longer enough Colombia’s race to diversify before the (Transcript)#^t002423|Interchange Recharged 24:23]]; mechanism, medium confidence)
   > they are investing a lot in transmission in order to use the resources they they have in one area of the country when they need in another area
@@ -128,11 +128,11 @@ Colombia shows what happens when the backup to [[Conventional Hydropower|hydropo
 - El Nino-Southern Oscillation
 - [[Liquefied Natural Gas]]
 - LNG Regasification Capacity
-- Energy Security
+- [[Energy Security]]
 - [[Gas-Electric Coordination]]
 - [[Load Growth]]
 - [[Demand Response]]
-- Energy Efficiency
+- [[Energy Efficiency]]
 - [[Regional Transmission Planning]]
 - [[Onshore Wind Power]]
 - [[Battery Energy Storage System]]

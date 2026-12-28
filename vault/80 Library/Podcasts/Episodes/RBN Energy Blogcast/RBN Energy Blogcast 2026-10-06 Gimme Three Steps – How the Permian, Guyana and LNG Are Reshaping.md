@@ -20,7 +20,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[ExxonMobil]] is growing around a flat legacy base: the [[Permian Basin|Permian]], Guyana and [[Liquefied Natural Gas|LNG]] rise from about 59% of output in 2025 to roughly two-thirds of 5.5 MMboe/d by 2030.
@@ -66,7 +66,7 @@ The largest US-based producer is planning for about 2.5 MMboe/d from the [[Permi
   > absorbed nearly three-quarters of 2025 organic upstream investment
 - ExxonMobil targets about 2.5 MMboe/d of Permian production by 2030, nearly 0.9 MMboe/d above 2025 and 200 Mboe/d above its previous 2030 forecast. The company credits the increase to stronger-than-expected technology gains and better capital efficiency. (Unclear speaker, [[RBN Energy Blogcast 2026-10-06 Gimme Three Steps – How the Permian, Guyana and LNG Are Reshaping (Transcript)#^t000415|RBN Energy Blogcast 4:15]]; forecast, medium confidence)
   > That target is also 200,000 Boe per day above ExxonMobil's previous 2030 forecast
-- The 2024 [[Pioneer Natural Resources]] acquisition more than doubled ExxonMobil's Permian footprint. Exxon now estimates its recoverable Permian resource at about 18 billion BOE and says it holds roughly twice as many low-cost net drilling locations as its nearest competitor. (Unclear speaker, [[RBN Energy Blogcast 2026-10-06 Gimme Three Steps – How the Permian, Guyana and LNG Are Reshaping (Transcript)#^t000516|RBN Energy Blogcast 5:16]]; fact, medium confidence)
+- The 2024 [[Pioneer Natural Resources]] acquisition more than doubled ExxonMobil's Permian footprint. Exxon now estimates its recoverable Permian resource at about 18 billion BOE and says it holds roughly twice as many low-cost [[Drilling Inventory|net drilling locations]] as its nearest competitor. (Unclear speaker, [[RBN Energy Blogcast 2026-10-06 Gimme Three Steps – How the Permian, Guyana and LNG Are Reshaping (Transcript)#^t000516|RBN Energy Blogcast 5:16]]; fact, medium confidence)
   > ExxonMobil now estimates its recoverable Permian resource at about 18 billion BOE
 - ExxonMobil now expects the Pioneer acquisition to produce about $4 billion of annual synergies over the first decade of combined ownership, double its original estimate. (Unclear speaker, [[RBN Energy Blogcast 2026-10-06 Gimme Three Steps – How the Permian, Guyana and LNG Are Reshaping (Transcript)#^t000516|RBN Energy Blogcast 5:16]]; number, medium confidence)
   > approximately $4 billion of annual synergies over the first decade of combined ownership, double its original estimate
@@ -92,7 +92,7 @@ The largest US-based producer is planning for about 2.5 MMboe/d from the [[Permi
   > Papua LNG only now approaching a final investment decision
 - ExxonMobil expects its global LNG supply portfolio to exceed 40 Mtpa (5.3 Bcf/d) by 2030, roughly double its 2020 level, but has given no 2030 MMboe/d [[Required Production|production target]] for LNG. (Unclear speaker, [[RBN Energy Blogcast 2026-10-06 Gimme Three Steps – How the Permian, Guyana and LNG Are Reshaping (Transcript)#^t000937|RBN Energy Blogcast 9:37]]; forecast, medium confidence)
   > exceed 40 million tons per annum, 5.3 BCF per day, by 2030, roughly double its 2020 level
-- ExxonMobil's assets outside the Permian, Guyana and LNG produced about 1.95 MMboe/d in 2025, roughly 41% of company output. They include Canada (Imperial Oil, oil sands, offshore), Kazakhstan (Tengiz, Kashagan), Abu Dhabi's Upper Zakum, Australia and Africa. (Unclear speaker, [[RBN Energy Blogcast 2026-10-06 Gimme Three Steps – How the Permian, Guyana and LNG Are Reshaping (Transcript)#^t001053|RBN Energy Blogcast 10:53]]; number, high confidence)
+- ExxonMobil's assets outside the Permian, Guyana and LNG produced about 1.95 MMboe/d in 2025, roughly 41% of company output. They include Canada (Imperial Oil, [[Oil Sands|oil sands]], offshore), Kazakhstan (Tengiz, Kashagan), Abu Dhabi's Upper Zakum, Australia and Africa. (Unclear speaker, [[RBN Energy Blogcast 2026-10-06 Gimme Three Steps – How the Permian, Guyana and LNG Are Reshaping (Transcript)#^t001053|RBN Energy Blogcast 10:53]]; number, high confidence)
   > these other assets produced about 1.95 million BOE per day, or roughly 41% of total company production, in 2025
 - RBN estimates that ExxonMobil's other portfolio will still produce about 1.8 MMboe/d in 2030: about one-third of the 5.5 MMboe/d target (5.5 / 3 = 1.83). Its share would fall from about 41% to roughly 33%, so the decline is in share, not necessarily in volume. (Unclear speaker, [[RBN Energy Blogcast 2026-10-06 Gimme Three Steps – How the Permian, Guyana and LNG Are Reshaping (Transcript)#^t001202|RBN Energy Blogcast 12:02]]; forecast, medium confidence)
   > our estimate that the other portfolio represents about one-third of total output

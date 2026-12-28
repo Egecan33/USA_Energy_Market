@@ -37,7 +37,7 @@ Doug Lewin talks with Bill McKibben, climate writer and activist, a week before 
 
 ## Why It Matters
 
-It shows how a leading climate campaigner now frames the case: price, speed and local control first, with permitting reform on his own side's agenda. That matters for reading state fights over solar rules. Use the statistics with care. McKibben is promoting a book and organizing a day of action, most figures come without sources, and the show notes give 90% rather than 95% for the clean share of new capacity.
+It shows how a leading climate campaigner now frames the case: price, speed and local control first, with [[Permitting Reform|permitting reform]] on his own side's agenda. That matters for reading state fights over solar rules. Use the statistics with care. McKibben is promoting a book and organizing a day of action, most figures come without sources, and the show notes give 90% rather than 95% for the clean share of new capacity.
 
 ## Episode Map
 
@@ -48,7 +48,7 @@ It shows how a leading climate campaigner now frames the case: price, speed and 
 - [[Energy Capital Podcast 2025-08-19 Here Comes the Sun Bill McKibben on Solar’s Breakout Moment (Transcript)#^t002005|20:05]] **China and electric machines:** Half of cars sold in China in a month had plugs; McKibben says America is surrendering technologies it invented.
 - [[Energy Capital Podcast 2025-08-19 Here Comes the Sun Bill McKibben on Solar’s Breakout Moment (Transcript)#^t002233|22:33]] **Lead with benefits or with climate:** Lewin wants cheaper bills and comfort up front; McKibben says climate still matters because it sets a deadline.
 - [[Energy Capital Podcast 2025-08-19 Here Comes the Sun Bill McKibben on Solar’s Breakout Moment (Transcript)#^t002904|29:04]] **Land, ranches and [[Plug-In Solar|balcony solar]]:** Wind leases, shared use of farmland and a Utah law on plug-in panels show appeal across party lines.
-- [[Energy Capital Podcast 2025-08-19 Here Comes the Sun Bill McKibben on Solar’s Breakout Moment (Transcript)#^t003937|39:37]] **Permitting reform and where progress is possible:** McKibben backs local and state permitting reform, tells his own side to stop suing and expects little from Washington.
+- [[Energy Capital Podcast 2025-08-19 Here Comes the Sun Bill McKibben on Solar’s Breakout Moment (Transcript)#^t003937|39:37]] **[[Permitting Reform|Permitting reform]] and where progress is possible:** McKibben backs local and state permitting reform, tells his own side to stop suing and expects little from Washington.
 
 ## Key Claims
 

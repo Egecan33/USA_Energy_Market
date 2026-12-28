@@ -20,7 +20,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > [[RBN Energy|RBN]]'s model says the 8 [[Billion Cubic Feet per Day|Bcf/d]] of new Katy-to-state-line pipes will run highly utilized, so [[Enbridge]]'s 2 Bcf/d add would ease [[Transmission Congestion|congestion]] and lift [[Houston Ship Channel]] basis by the mid-2030s, unless more [[Liquefied Natural Gas|LNG]] reaches [[Final Investment Decision|FID]].
@@ -55,10 +55,10 @@ The Katy-to-Louisiana corridor sets how much [[Permian Basin|Permian]] gas can r
 - [[RBN Energy|RBN]] argues [[Haynesville Shale|Haynesville]] gas will meet a sizable share of Gulf LNG demand but is relatively high cost, while Permian gas is effectively a no-cost byproduct of oil drilling that must find a market regardless, which favors moving it east. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000207|RBN Energy Blogcast 2:07]]; opinion, medium confidence)
   > Haynesville gas is produced at a relatively high cost, gas from the Permian is produced as a no cost byproduct of crude oil focused drilling and needs to find a home
 - The Solitude project led by [[WhiteWater|WhiteWater Midstream]] is planned as a record 4.5 Bcf/d line of twin 48-inch pipes from the [[Waha Hub|Waha hub]] to the Katy area. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000107|RBN Energy Blogcast 1:07]]; fact, high confidence)
-  > the 4.5 BCF per day solitude pipeline, which will consist of twin 48 inch diameter pipes from the Waha hub
-- WhiteWater and [[Venture Global]] are building the 3.5 Bcf/d Blackfin pipeline from Colorado County to Jasper County, Texas, where it connects with the 2.2 Bcf/d CP Express line feeding [[CP2 LNG]], with startup slated for Q4 2026 or Q1 2027. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310|RBN Energy Blogcast 3:10]]; fact, high confidence)
+  > the 4.5 BCF per day [[Solitude Pipeline|solitude pipeline]], which will consist of twin 48 inch diameter pipes from the Waha hub
+- WhiteWater and [[Venture Global]] are building the 3.5 Bcf/d [[Blackfin Pipeline|Blackfin pipeline]] from Colorado County to Jasper County, Texas, where it connects with the 2.2 Bcf/d CP Express line feeding [[CP2 LNG]], with startup slated for Q4 2026 or Q1 2027. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310|RBN Energy Blogcast 3:10]]; fact, high confidence)
   > It will connect in Jasper County with CP Express, a 2.2 BCF per day interstate line
-- [[Kinder Morgan]]'s 2 Bcf/d Trident pipeline from Katy to the Port Arthur area comes in two phases: 1.5 Bcf/d in Q1 2027 and a 500 MMcf/d expansion in Q4 2028. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310|RBN Energy Blogcast 3:10]]; fact, high confidence)
+- [[Kinder Morgan]]'s 2 Bcf/d [[Trident Pipeline|Trident pipeline]] from Katy to the Port Arthur area comes in two phases: 1.5 Bcf/d in Q1 2027 and a 500 MMcf/d expansion in Q4 2028. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310|RBN Energy Blogcast 3:10]]; fact, high confidence)
   > It expects to finish phase 1, 1.5 BCF per day, in Q1 2027
 - [[Anticipated Reserve Margin|ARM]] Energy and PIMCO are jointly developing the 2.5 Bcf/d Mustang Express pipeline from just west of Katy to the Port Arthur area, due by late 2029 or early 2030. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310|RBN Energy Blogcast 3:10]]; fact, high confidence)
   > are jointly developing the 2.5 BCF per day Mustang Express pipeline
@@ -89,16 +89,16 @@ The Katy-to-Louisiana corridor sets how much [[Permian Basin|Permian]] gas can r
 | --- | --- | --- | --- | --- | --- | --- |
 | Combined capacity of Blackfin, Trident and Mustang Express | 8 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2026-10 | Katy to Texas/Louisiana border | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000002\|RBN Energy Blogcast 0:02]] |
 | [[Enbridge]] Katy to Gillis maximum incremental capacity | 2 | Bcf/d | 2026-10-13 | Katy to Gillis | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000411\|RBN Energy Blogcast 4:11]] |
-| Solitude pipeline capacity | 4.5 | Bcf/d | 2026-10 | [[Waha Hub\|Waha]] to Katy | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000107\|RBN Energy Blogcast 1:07]] |
+| [[Solitude Pipeline\|Solitude pipeline]] capacity | 4.5 | Bcf/d | 2026-10 | [[Waha Hub\|Waha]] to Katy | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000107\|RBN Energy Blogcast 1:07]] |
 | Solitude pipeline diameter, twin lines | 48 | inches | 2026-10 | Waha to Katy | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000107\|RBN Energy Blogcast 1:07]] |
 | Length of the [[Liquefied Natural Gas\|LNG]] cluster from Port Arthur to Cameron Parish | 40 | miles | 2026-10 | Texas/Louisiana [[US Gulf Coast\|Gulf Coast]] | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
 | LNG export capacity operating | 59 | MTPA | 2026-10 | Port Arthur to Cameron Parish | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
 | LNG export capacity operating, gas terms | 6.7 | Bcf/d | 2026-10 | Port Arthur to Cameron Parish | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
 | LNG export capacity past [[Final Investment Decision\|FID]] | 86 | MTPA | 2026-10 | Port Arthur to Cameron Parish | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
 | LNG export capacity past FID, gas terms | 9.4 | Bcf/d | 2026-10 | Port Arthur to Cameron Parish | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
-| Blackfin pipeline capacity | 3.5 | Bcf/d | 2026-10 | Colorado County to Jasper County, Texas | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
+| [[Blackfin Pipeline\|Blackfin pipeline]] capacity | 3.5 | Bcf/d | 2026-10 | Colorado County to Jasper County, Texas | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
 | CP Express capacity | 2.2 | Bcf/d | 2026-10 | Jasper County, Texas to Cameron Parish | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310\|RBN Energy Blogcast 3:10]] |
-| Trident pipeline capacity | 2 | Bcf/d | 2026-10 | Katy to Port Arthur | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310\|RBN Energy Blogcast 3:10]] |
+| [[Trident Pipeline\|Trident pipeline]] capacity | 2 | Bcf/d | 2026-10 | Katy to Port Arthur | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310\|RBN Energy Blogcast 3:10]] |
 | Trident phase 1 capacity, due Q1 2027 | 1.5 | Bcf/d | 2026-10 | Katy to Port Arthur | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310\|RBN Energy Blogcast 3:10]] |
 | Trident phase 2 expansion, due Q4 2028 | 500 | MMcf/d | 2026-10 | Katy to Port Arthur | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310\|RBN Energy Blogcast 3:10]] |
 | Mustang Express capacity | 2.5 | Bcf/d | 2026-10 | West of Katy to Port Arthur | Housley Carr | [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310\|RBN Energy Blogcast 3:10]] |
@@ -117,7 +117,7 @@ The Katy-to-Louisiana corridor sets how much [[Permian Basin|Permian]] gas can r
 
 ## Predictions
 
-- [ ] The Blackfin pipeline will start up by the end of Q1 2027. **Deadline:** 2027-03-31. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310|RBN Energy Blogcast 3:10]])
+- [ ] The [[Blackfin Pipeline|Blackfin pipeline]] will start up by the end of Q1 2027. **Deadline:** 2027-03-31. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310|RBN Energy Blogcast 3:10]])
   > Blackfin is slated to start up in Q4 2026 or Q1 2027
 - [ ] Trident phase 1, 1.5 [[Billion Cubic Feet per Day|Bcf/d]], will be finished in Q1 2027. **Deadline:** 2027-03-31. (Housley Carr, [[RBN Energy Blogcast 2026-10-16 Don’t Stop ’Til You Get Enough – Are We Building Enough Gas Pipeline (Transcript)#^t000310|RBN Energy Blogcast 3:10]])
   > It expects to finish phase 1, 1.5 BCF per day, in Q1 2027

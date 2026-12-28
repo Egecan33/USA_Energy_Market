@@ -27,7 +27,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > US bill increases are driven mainly by a capex-rewarding utility model and regulators' choices rather than data centers so far, and voter anger now gives state reformers an opening.
@@ -132,7 +132,7 @@ It gives a usable frame for separating bill drivers: wholesale pass-through, rat
 | State public utility commissioners | about 200 | commissioners | 2026 | United States | Charles Hua | [[Energy Gang 2026-06-23 The new politics of power What's really driving up American electricity bills (Transcript)#^t000247\|Energy Gang 2:47]] |
 | Annual spending overseen by commissioners; the transcript drops 'billion', the episode description gives $200 billion | 200 | $ billion per year | 2026 | United States | Charles Hua | [[Energy Gang 2026-06-23 The new politics of power What's really driving up American electricity bills (Transcript)#^t000247\|Energy Gang 2:47]] |
 | Distribution share of utility capital spending | almost half | share of capex | 2023 | United States | Charles Hua | [[Energy Gang 2026-06-23 The new politics of power What's really driving up American electricity bills (Transcript)#^t001548\|Energy Gang 15:48]] |
-| Grid utilization | roughly 50 | percent | 2026 | United States | Charles Hua | [[Energy Gang 2026-06-23 The new politics of power What's really driving up American electricity bills (Transcript)#^t002412\|Energy Gang 24:12]] |
+| [[System Utilization\|Grid utilization]] | roughly 50 | percent | 2026 | United States | Charles Hua | [[Energy Gang 2026-06-23 The new politics of power What's really driving up American electricity bills (Transcript)#^t002412\|Energy Gang 24:12]] |
 | Households spending over 5% of income on electricity | one third | share of households | 2025 | United States | Melissa Lott | [[Energy Gang 2026-06-23 The new politics of power What's really driving up American electricity bills (Transcript)#^t002534\|Energy Gang 25:34]] |
 | Transformer price change, 2021 to 2025 | doubled | multiple | 2025 | United States | Ed Crooks | [[Energy Gang 2026-06-23 The new politics of power What's really driving up American electricity bills (Transcript)#^t002021\|Energy Gang 20:21]] |
 | Americans who feel powerless about energy costs | four in five | share of respondents | 2026 | United States | Charles Hua | [[Energy Gang 2026-06-23 The new politics of power What's really driving up American electricity bills (Transcript)#^t001240\|Energy Gang 12:40]] |

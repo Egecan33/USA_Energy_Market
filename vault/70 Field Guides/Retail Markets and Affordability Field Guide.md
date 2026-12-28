@@ -668,7 +668,7 @@ Four questions test any bill claim: rate or bill, nominal or real, which state a
 
 | Date | Event | Why it matters |
 |---|---|---|
-| Nov. 1, 2026 | [[National Grid]] and [[Unitil]] heat pump rates fall | First state-mandated seasonal rate, year two ([Canary](https://www.canarymedia.com/articles/heat-pumps/massachusetts-increase-winter-heat-pump-rates)) |
+| Nov. 1, 2026 | [[National Grid]] and [[Unitil]] [[Heat Pump\|heat pump]] rates fall | First state-mandated seasonal rate, year two ([Canary](https://www.canarymedia.com/articles/heat-pumps/massachusetts-increase-winter-heat-pump-rates)) |
 | Nov. 3 | Midterms. Nine states pick regulators, and Georgia's [[Public Utility Commission\|PSC]] could flip | Direct test of affordability politics ([Canary](https://www.canarymedia.com/articles/politics/solar-industry-spends-to-flip-control-of-georgia-utility-commission)) |
 | Nov. 10 | [[Energy Information Administration\|EIA]] [[Short-Term Energy Outlook\|STEO]] | Next regional forecast ([EIA](https://www.eia.gov/outlooks/steo/)) |
 | Nov. 16 | [[PJM Interconnection\|PJM]] large-load show-cause [[Abeyance\|abeyance]] ends | Cost allocation at [[Federal Energy Regulatory Commission\|FERC]] ([196 FERC ¶ 61,214](https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260921-el26-67-001.pdf)) |

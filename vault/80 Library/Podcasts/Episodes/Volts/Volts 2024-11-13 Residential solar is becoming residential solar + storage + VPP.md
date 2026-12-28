@@ -42,7 +42,7 @@ It fixes a baseline for late 2024: how much home storage [[Sunrun]] had installe
 ## Episode Map
 
 - [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0004|¶4]] **From solar panels to a lifestyle company:** Storage attachment rose from about 12% to 56% of installed customers after a deliberate pivot.
-- [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0012|¶12]] **Cars and chargers:** EV chargers are a small line used to start [[Electrification|electrification]], with a vehicle-to-grid pilot in Maryland.
+- [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0012|¶12]] **Cars and chargers:** EV chargers are a small line used to start [[Electrification|electrification]], with a [[Vehicle-to-Grid|vehicle-to-grid]] pilot in Maryland.
 - [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0015|¶15]] **California's [[Net Energy Metering|net metering]] change:** Powell supports the move towards storage and condemns the abrupt way it was done.
 - [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0025|¶25]] **Scale of the distributed power plant:** More than 20,000 customers are in programs, with automatic enrollment in California.
 - [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0039|¶39]] **Is grid value enough to sell a battery:** Not yet, she says, but supply pressure should raise what grid programs pay within three to five years.
@@ -109,7 +109,7 @@ It fixes a baseline for late 2024: how much home storage [[Sunrun]] had installe
 ## Mental Models
 
 - **It is not what you do, it is how you do it:** A policy can point the right way and still do harm through speed. Separate the direction of a rule change from its transition, because an abrupt change rewards firms that already have the new skill and removes those that needed time. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0017|Volts ¶17]])
-- **Size for where the customer is going:** A system sized to last year's bill is too small once the home adds a car, a heat pump or simply uses more. When grid programs pay for [[Effective Spare Capacity|spare capacity]], the case for sizing above current load gets stronger. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0048|Volts ¶48]])
+- **Size for where the customer is going:** A system sized to last year's bill is too small once the home adds a car, a [[Heat Pump|heat pump]] or simply uses more. When grid programs pay for [[Effective Spare Capacity|spare capacity]], the case for sizing above current load gets stronger. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0048|Volts ¶48]])
 - **One payment beats many choices:** Customers who want to act can stall when each upgrade is a separate decision. Bundling the products into one offer with one monthly payment removes the decision cost that delays adoption. (Mary Powell, [[Volts 2024-11-13 Residential solar is becoming residential solar + storage + VPP (Transcript)#^p0079|Volts ¶79]])
 
 ## Predictions

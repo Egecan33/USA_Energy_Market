@@ -35,7 +35,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Robinson Meyer and Jesse Jenkins ask Mary Powell, chief executive of [[Sunrun]] and former head of the utility [[Green Mountain Energy|Green Mountain]] Power, why [[Behind-the-Meter Solar|rooftop solar]] costs about $4 a watt in the United States and about 90 cents in Australia. Powell's answer is bureaucracy. The US has 40,000 permitting jurisdictions against fewer than 600 in Australia, [[Interconnection|interconnection]] fees run from $100 to $10,000, and some utilities refuse connections outright. Jenkins adds that slow, uncertain permits lead many buyers to give up, so solar is sold more than bought. By national laboratory estimates, customer acquisition and profit margin alone exceed the whole price of an Australian system. Powell agrees the sale is labor intensive and points to automated permitting, faster installation and AI design. She does not say how much of the gap is Sunrun's own sales cost. On value, she argues that solar with storage and controllable home load can serve the grid as a [[Virtual Power Plant|virtual power plant]], citing her time in Vermont and a claim that Sunrun systems helped avert a blackout in Puerto Rico. Asked how incentives should work when rates are flat and utilities earn on capital, she offers no specific design. Her case is that utilities fear rate increases, that solar customers later buy electric cars and heat pumps, and that companies like hers can automate the response so households need not follow complex rates. In closing, Jenkins says [[Load Growth|demand growth]] could end the zero-sum fight between utilities and solar companies, but only if [[Rate Design|rate design]] and utility incentives change.
+Robinson Meyer and Jesse Jenkins ask Mary Powell, chief executive of [[Sunrun]] and former head of the utility [[Green Mountain Energy|Green Mountain]] Power, why [[Behind-the-Meter Solar|rooftop solar]] costs about $4 a watt in the United States and about 90 cents in Australia. Powell's answer is bureaucracy. The US has 40,000 permitting jurisdictions against fewer than 600 in Australia, [[Interconnection|interconnection]] fees run from $100 to $10,000, and some utilities refuse connections outright. Jenkins adds that slow, uncertain permits lead many buyers to give up, so solar is sold more than bought. By national laboratory estimates, customer acquisition and profit margin alone exceed the whole price of an Australian system. Powell agrees the sale is labor intensive and points to automated permitting, faster installation and AI design. She does not say how much of the gap is Sunrun's own sales cost. On value, she argues that solar with storage and controllable home load can serve the grid as a [[Virtual Power Plant|virtual power plant]], citing her time in Vermont and a claim that Sunrun systems helped avert a blackout in Puerto Rico. Asked how incentives should work when rates are flat and utilities earn on capital, she offers no specific design. Her case is that utilities fear rate increases, that solar customers later buy electric cars and [[Heat Pump|heat pumps]], and that companies like hers can automate the response so households need not follow complex rates. In closing, Jenkins says [[Load Growth|demand growth]] could end the zero-sum fight between utilities and solar companies, but only if [[Rate Design|rate design]] and utility incentives change.
 
 ## Why It Matters
 
@@ -121,13 +121,13 @@ The cost comparison isolates what the US can change without better hardware: per
 ## Concepts
 
 - [[Behind-the-Meter Solar]]
-- Soft Costs
+- [[Soft Costs]]
 - Automated Solar Permitting
 - [[Third-Party-Owned Solar]]
 - [[Behind-the-Meter Storage]]
 - [[Virtual Power Plant]]
 - [[Duck Curve]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Peak Demand]]
 - [[Peaking Power Plant]]
 - [[Rate Design]]

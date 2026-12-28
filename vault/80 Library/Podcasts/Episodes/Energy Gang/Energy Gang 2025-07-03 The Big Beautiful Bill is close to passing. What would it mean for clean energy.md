@@ -37,7 +37,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-The show was recorded on July 2, 2025. Ed Crooks and Amy Myers Jaffe first ask why oil fell back after US strikes on Iran. [[Brent Crude Oil|Brent]] peaked near $79 and returned to $67 or $68 because the Strait of Hormuz stayed open, traders unwound positions, and Iran needs the strait for its own exports. Jaffe warns that the risk is not over. The rest covers the Senate's budget bill. Robbie Orvis of [[Energy Innovation]] explains the final text: wind and solar projects that start construction within a year keep full credits, then the credits end without a step-down, while storage, nuclear, geothermal and hydro keep them into the 2030s. A tax on wind and solar projects using Chinese-linked supply appeared on a Friday and was gone within 48 hours, with nobody claiming it. Jeremy Horan of [[American Council on Renewable Energy|ACORE]] says the harder problem is the foreign entity rules, since a US company could count as foreign-influenced through its debt or a single payment. Orvis reports his group's modeling: over 300 GW fewer additions by 2035, and a gas fleet running at about 50% of capacity instead of the low 30s. He expects a rush to safe-harbor projects, which favors developers with large balance sheets. The guests part on one point. Orvis says the bill makes it far more expensive for data centers to bring their own clean power, while Jaffe replies that relying on intermittent renewables had already been ruled out, so little changes, and that batteries are what can be added soon. Crooks, Orvis and Horan agree that budget reconciliation is a poor way to make energy policy.
+The show was recorded on July 2, 2025. Ed Crooks and Amy Myers Jaffe first ask why oil fell back after US strikes on Iran. [[Brent Crude Oil|Brent]] peaked near $79 and returned to $67 or $68 because the Strait of Hormuz stayed open, traders unwound positions, and Iran needs the strait for its own exports. Jaffe warns that the risk is not over. The rest covers the Senate's budget bill. Robbie Orvis of [[Energy Innovation]] explains the final text: wind and solar projects that start construction within a year keep full credits, then the credits end without a step-down, while storage, nuclear, geothermal and hydro keep them into the 2030s. A tax on wind and solar projects using Chinese-linked supply appeared on a Friday and was gone within 48 hours, with nobody claiming it. Jeremy Horan of [[American Council on Renewable Energy|ACORE]] says the harder problem is the foreign entity rules, since a US company could count as foreign-influenced through its debt or a single payment. Orvis reports his group's modeling: over 300 GW fewer additions by 2035, and a gas fleet running at about 50% of capacity instead of the low 30s. He expects a rush to safe-harbor projects, which favors developers with large balance sheets. The guests part on one point. Orvis says the bill makes it far more expensive for data centers to bring their own clean power, while Jaffe replies that relying on intermittent renewables had already been ruled out, so little changes, and that batteries are what can be added soon. Crooks, Orvis and Horan agree that [[Budget Reconciliation|budget reconciliation]] is a poor way to make energy policy.
 
 ## Why It Matters
 
@@ -99,7 +99,7 @@ It captures how the market read the law in the last hours before passage, includ
   > Like in the end, it will have to be fixed
 - The bill delays the federal [[Waste Emissions Charge|methane fee]] by ten years, which Jaffe says would have cost oil companies only about five cents a barrel, much less than the fall in oil prices to $66. (Amy Myers Jaffe, [[Energy Gang 2025-07-03 The Big Beautiful Bill is close to passing. What would it mean for clean energy (Transcript)#^t003507|Energy Gang 35:07]]; number, medium confidence)
   > that was only gonna cost them five cents a barrel, whereas the drop in oil prices to $66 is costing them a lot more
-- Budget reconciliation produces flawed energy law: its rules limit how policy can be drafted, and it moves too fast for members to digest what they vote on. (Jeremy Horan, [[Energy Gang 2025-07-03 The Big Beautiful Bill is close to passing. What would it mean for clean energy (Transcript)#^t010243|Energy Gang 1:02:43]]; opinion, medium confidence)
+- [[Budget Reconciliation|Budget reconciliation]] produces flawed energy law: its rules limit how policy can be drafted, and it moves too fast for members to digest what they vote on. (Jeremy Horan, [[Energy Gang 2025-07-03 The Big Beautiful Bill is close to passing. What would it mean for clean energy (Transcript)#^t010243|Energy Gang 1:02:43]]; opinion, medium confidence)
   > they had to do a lot of extra work because you can't write the best policy using this process
 
 ## Numbers
@@ -160,12 +160,12 @@ It captures how the market read the law in the last hours before passage, includ
 - [[Waste Emissions Charge]]
 - [[Speed to Power]]
 - [[Load Growth]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Oil Supply Shock]]
-- Geopolitical Risk Premium
+- [[Geopolitical Risk Premium]]
 - [[Public Power Utility]]
 - [[Project Certainty]]
-- Permitting Reform
+- [[Permitting Reform]]
 
 ## Entities
 
@@ -185,7 +185,7 @@ It captures how the market read the law in the last hours before passage, includ
 
 ## Referenced Sources
 
-- [[Energy Innovation]] modeling of the Senate budget reconciliation bill, July 2025, Energy Innovation (report, [[Energy Gang 2025-07-03 The Big Beautiful Bill is close to passing. What would it mean for clean energy (Transcript)#^t003610|Energy Gang 36:10]])
+- [[Energy Innovation]] modeling of the Senate [[Budget Reconciliation|budget reconciliation]] bill, July 2025, Energy Innovation (report, [[Energy Gang 2025-07-03 The Big Beautiful Bill is close to passing. What would it mean for clean energy (Transcript)#^t003610|Energy Gang 36:10]])
 - Summary of the [[Prohibited Foreign Entity|prohibited foreign entity]] rules, Tax Law Center at NYU (report, [[Energy Gang 2025-07-03 The Big Beautiful Bill is close to passing. What would it mean for clean energy (Transcript)#^t004528|Energy Gang 45:28]])
 - [[Jefferies]] equity research estimate of solar cost without the [[Investment Tax Credit|investment tax credit]] and accelerated depreciation, Jefferies (report, [[Energy Gang 2025-07-03 The Big Beautiful Bill is close to passing. What would it mean for clean energy (Transcript)#^t005625|Energy Gang 56:25]])
 

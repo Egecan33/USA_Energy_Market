@@ -35,7 +35,7 @@ In a conversation recorded on stage at Latitude Media's Transition AI conference
 
 ## Why It Matters
 
-It turns social license into a cost comparison: a developer can weigh community measures against the daily revenue lost while a permit is stuck. The evidence is thin, though. It is one company's experience told by the person who ran the work, with no outside check that landscaping won the Amsterdam permit, and Belady consults for the industry and has a campus venture built on this approach. The faster-permit checklist is a proposal, not a rule in force.
+It turns [[Social License to Operate|social license]] into a cost comparison: a developer can weigh community measures against the daily revenue lost while a permit is stuck. The evidence is thin, though. It is one company's experience told by the person who ran the work, with no outside check that landscaping won the Amsterdam permit, and Belady consults for the industry and has a campus venture built on this approach. The faster-permit checklist is a proposal, not a rule in force.
 
 ## Episode Map
 
@@ -108,8 +108,8 @@ It turns social license into a cost comparison: a developer can weigh community 
 
 - [[Data Center]]
 - [[Hyperscale Data Center]]
-- Data Center Community Opposition
-- Social License to Operate
+- [[Data Center Community Opposition]]
+- [[Social License to Operate]]
 - [[Speed to Power]]
 - Data Center Water Consumption
 - [[Power Usage Effectiveness]]
@@ -117,7 +117,7 @@ It turns social license into a cost comparison: a developer can weigh community 
 - [[Flexible Data Center]]
 - [[Curtailment-Enabled Headroom]]
 - [[Energy Affordability]]
-- Permitting Reform
+- [[Permitting Reform]]
 - [[Large Load Interconnection]]
 
 ## Entities

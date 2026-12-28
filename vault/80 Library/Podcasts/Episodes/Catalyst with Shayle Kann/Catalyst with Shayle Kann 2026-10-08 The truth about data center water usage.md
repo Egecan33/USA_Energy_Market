@@ -20,7 +20,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > [[Data Center|Data center]] water use is mostly a design choice: liquid cooling collects heat hot enough to reject it without evaporation, so old per-site water figures say little about new builds.
@@ -44,7 +44,7 @@ Water has become one of the main arguments in siting fights over data centers, a
 - [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t001156|11:56]] **How direct liquid cooling works inside a server:** Water is plumbed through manifolds, quick connects and hoses to copper cold plates with skived fins, which can cool an 1,800 W processor with 45 C water.
 - [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t001604|16:04]] **Single-phase, two-phase and immersion:** Shedd sorts liquid cooling by architecture and explains why single-phase direct-to-chip leads: it works now and has a supply chain, while two-phase is not yet at scale and immersion has fluid and pressure limits.
 - [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t002156|21:56]] **Chip cooling is separate from site water use:** Heat moves from the technology cooling system across a plate heat exchanger to the facility water system and then to a climate-specific rejection device; the goal is to move heat downhill the whole way.
-- [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t002619|26:19]] **What actually sets water consumption:** Hyperscalers chose evaporation for energy efficiency in air-cooled halls. New sites are mostly closed loop or use evaporation only as trim, and hotter water widens the options.
+- [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t002619|26:19]] **What actually sets water consumption:** Hyperscalers chose evaporation for [[Energy Efficiency|energy efficiency]] in air-cooled halls. New sites are mostly closed loop or use evaporation only as trim, and hotter water widens the options.
 - [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t003040|30:40]] **Why direct liquid cooling drove the decline:** Shedd credits most of the fall to liquid cooling, since air cooling needs cold water and therefore chillers, often backed by cooling towers, while 55 C return water can be rejected almost anywhere.
 - [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t003301|33:01]] **Fill, flush and construction water:** Pipe filling and flushing uses water, increasingly reused and sometimes trucked in, so where water is drawn from may not match where the site is. Falling water tables may have many causes.
 - [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t003615|36:15]] **Community trust and messaging:** [[Microsoft]]'s Wisconsin outreach still met a backlash. Shedd calls transparency table stakes, criticizes NDAs and suggests the fight reflects broader unease about AI.
@@ -117,7 +117,7 @@ Water has become one of the main arguments in siting fights over data centers, a
   > there's a certain amount of water required to fill all those pipes
 - Fill water does not always come from the local supply and may be trucked in from another region, so where a data center's water is drawn from may not track where the site is. (Tim Shedd, [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t003405|Catalyst with Shayle Kann 34:05]]; fact, medium confidence)
   > that water may be trucked in from you know, Lexington, Kentucky
-- Kann says perceived water consumption is one of the two or three biggest issues in the data center backlash, and that its nuance makes it hard to counter with simple messaging. (Shayle Kann, [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t003505|Catalyst with Shayle Kann 35:05]]; opinion, medium confidence)
+- Kann says perceived water consumption is one of the two or three biggest issues in the [[Data Center Community Opposition|data center backlash]], and that its nuance makes it hard to counter with simple messaging. (Shayle Kann, [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t003505|Catalyst with Shayle Kann 35:05]]; opinion, medium confidence)
   > one of the two or three big issues
 - Microsoft's clear messaging on cooling and intended water use for its Wisconsin data center did not stop a backlash in which water was still raised, showing disclosure is necessary but not sufficient. (Tim Shedd, [[Catalyst with Shayle Kann 2026-10-08 The truth about data center water usage (Transcript)#^t003721|Catalyst with Shayle Kann 37:21]]; opinion, medium confidence)
   > I still see a backlash to that data center
@@ -185,7 +185,7 @@ Water has become one of the main arguments in siting fights over data centers, a
 - [[Data Center]]
 - [[Hyperscale Data Center]]
 - [[Combined-Cycle Gas Turbine]]
-- Closed-Loop Data Center Cooling
+- [[Closed-Loop Data Center Cooling]]
 - Direct Liquid Cooling
 - Data Center Water Consumption
 - Evaporative Data Center Cooling
@@ -197,7 +197,7 @@ Water has become one of the main arguments in siting fights over data centers, a
 - Immersion Cooling
 - Two-Phase Liquid Cooling
 - Rack Power Density
-- Data Center Community Opposition
+- [[Data Center Community Opposition]]
 
 ## Entities
 

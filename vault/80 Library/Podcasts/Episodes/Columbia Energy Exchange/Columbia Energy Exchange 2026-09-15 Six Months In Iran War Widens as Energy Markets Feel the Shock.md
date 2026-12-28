@@ -148,12 +148,12 @@ It explains why a crude stock release no longer calms prices: emergency systems 
 - [[Ship-to-Ship Transfer]]
 - [[Very Large Crude Carrier]]
 - Tanker Capacity Constraint
-- War Risk Premium
-- Teapot Refinery
+- [[War Risk Premium]]
+- [[Teapot Refinery]]
 - [[Liquefied Natural Gas]]
 - [[Working Gas]]
 - [[Withdrawal Season]]
-- Energy Security
+- [[Energy Security]]
 - Energy Weapon
 
 ## Entities

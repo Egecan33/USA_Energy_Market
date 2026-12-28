@@ -84,9 +84,9 @@ It sets out the federal lending chief's 2024 case for [[Virtual Power Plant|virt
   > our estimates is that this would cost roughly $35 million per utility to put all the software layers in place
 - Utilities and regulators doubt virtual power plants because customers may override thermostats on very hot days; Shah grants the point for now and says batteries are more reliable than thermostat programs. (Jigar Shah, [[Catalyst with Shayle Kann 2024-05-23 Could VPPs save rooftop solar (Transcript)#^t002417|Catalyst with Shayle Kann 24:17]]; mechanism, high confidence)
   > when it's super hot out, people don't want their thermostats to be messed with
-- A home battery that only cuts the home's own load to zero, and never exports, avoids most of the utility permissions that exports or vehicle-to-grid need, which makes it the simpler first form of virtual power plant. (Jigar Shah, [[Catalyst with Shayle Kann 2024-05-23 Could VPPs save rooftop solar (Transcript)#^t002834|Catalyst with Shayle Kann 28:34]]; mechanism, high confidence)
+- A home battery that only cuts the home's own load to zero, and never exports, avoids most of the utility permissions that exports or [[Vehicle-to-Grid|vehicle-to-grid]] need, which makes it the simpler first form of virtual power plant. (Jigar Shah, [[Catalyst with Shayle Kann 2024-05-23 Could VPPs save rooftop solar (Transcript)#^t002834|Catalyst with Shayle Kann 28:34]]; mechanism, high confidence)
   > if you want to backfeed power into the grid, then you will need a much more robust and expensive structure
-- Residential [[Load Growth|load growth]] from EVs and heat pumps could lower the cost per kilowatt-hour if it is scheduled into empty hours on wires already paid for; Shah calls it negligence when regulators and utilities do not require this. (Jigar Shah, [[Catalyst with Shayle Kann 2024-05-23 Could VPPs save rooftop solar (Transcript)#^t003310|Catalyst with Shayle Kann 33:10]]; mechanism, medium confidence)
+- Residential [[Load Growth|load growth]] from EVs and [[Heat Pump|heat pumps]] could lower the cost per kilowatt-hour if it is scheduled into empty hours on wires already paid for; Shah calls it negligence when regulators and utilities do not require this. (Jigar Shah, [[Catalyst with Shayle Kann 2024-05-23 Could VPPs save rooftop solar (Transcript)#^t003310|Catalyst with Shayle Kann 33:10]]; mechanism, medium confidence)
   > the cost of what we've already paid for gets amortized over more kilowatt-hours sold
 - Data centers will raise system peak and should be charged for their full impact, Shah argues; he says many utilities reply that they do not know how to charge them a different price from other loads. (Jigar Shah, [[Catalyst with Shayle Kann 2024-05-23 Could VPPs save rooftop solar (Transcript)#^t003520|Catalyst with Shayle Kann 35:20]]; opinion, medium confidence)
   > a lot of the electric utility companies are saying we don't know how to charge you a different price than we charge other loads
@@ -143,19 +143,19 @@ It sets out the federal lending chief's 2024 case for [[Virtual Power Plant|virt
 - [[Non-Coincident Peak]]
 - [[Third-Party-Owned Solar]]
 - [[Peaking Power Plant]]
-- System Utilization
+- [[System Utilization]]
 - [[Peak Demand]]
 - [[Interconnection Queue]]
 - [[Demand Response]]
-- Vehicle-to-Grid
-- Managed Charging
+- [[Vehicle-to-Grid]]
+- [[Managed Charging]]
 - [[Energy Affordability]]
 - [[Data Center]]
 - [[Large Load Tariff]]
 - [[Cost Causation]]
 - [[Load Growth]]
 - [[Battery Energy Storage System]]
-- Distribution System Operator
+- [[Distribution System Operator]]
 - [[Community Choice Aggregation]]
 - [[Enhanced Geothermal System]]
 

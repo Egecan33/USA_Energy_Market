@@ -37,7 +37,7 @@ Doug Lewin and Sabah Bayatli, president of the solar and storage developer OCI E
 
 ## Why It Matters
 
-It explains a link that is easy to miss in tax debates: a production credit for factories depends on a buyer, and the buyer's reason to choose US panels is the project credit with its [[Domestic Content Bonus|domestic content bonus]]. It also gives the logic of the foreign content test from a company that must apply it. Bayatli has a direct financial interest in the outcome. Outside the episode, the law signed in July 2025 differed from both versions discussed here, so treat the phase-out schedules as a snapshot of the negotiation.
+It explains a link that is easy to miss in tax debates: a production credit for factories depends on a buyer, and the buyer's reason to choose US panels is the project credit with its [[Domestic Content Bonus|domestic content bonus]]. It also gives the logic of the foreign content test from a company that must apply it. Bayatli has a direct financial interest in the outcome. Checked 2026-12-28 against [[IRS Notice 2025-42]]: the law of [[Wind and Solar Construction-Start Deadline|July 4]], 2025 differs from both versions discussed here. It ends the credits for wind and solar [[Placed-in-Service Date|placed in service]] after 2027, unless construction begins by July 4, 2026. Treat the phase-out schedules as a snapshot of the negotiation.
 
 ## Episode Map
 
@@ -77,7 +77,7 @@ It explains a link that is easy to miss in tax debates: a production credit for 
   > if you are a manufacturer for high voltage equipment, you actually think about the horizon as well
 - Only about 1 to 2 percent of US solar panels come directly from China, by Bayatli's rough estimate. Trade measures moved production to Vietnam, Malaysia, Thailand, Cambodia, Laos and Indonesia. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215|Energy Capital Podcast 32:15]]; number, medium confidence)
   > It's probably very small percentage is imported from China. I'm talking about one to 2% roughly
-- Bayatli dates US trade barriers on Chinese panels to [[Section 301 of the Trade Act|Section 301]] tariffs in 2011. Outside the episode, the first measures were [[Antidumping and Countervailing Duty|antidumping]] and countervailing duties in 2012, and Section 301 tariffs on Chinese goods came in 2018. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215|Energy Capital Podcast 32:15]]; fact, low confidence)
+- Bayatli dates US trade barriers on Chinese panels to [[Section 301 of the Trade Act|Section 301]] tariffs in 2011. Checked 2026-12-28 against the Federal Register: the [[Antidumping and Countervailing Duty|antidumping and countervailing duty]] orders on Chinese solar cells date from December 7, 2012 (77 FR 73018 and 73017), and the Section 301 tariffs from 2018 (83 FR 40823). (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215|Energy Capital Podcast 32:15]]; fact, low confidence)
   > they put 301 tariffs against solar panels at that time
 - Bayatli says factories choose Texas because power is cheap, credits that to high wind and solar output and light [[Frequency Regulation|regulation]], and calls [[Electric Reliability Council of Texas|ERCOT]] the lowest-priced power market in the US. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001948|Energy Capital Podcast 19:48]]; opinion, medium confidence)
   > We have a good penetration of solar and wind in the state of Texas
@@ -98,7 +98,7 @@ It explains a link that is easy to miss in tax debates: a production credit for 
 | Base project tax credit | 30 | percent | 2025 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001300\|Energy Capital Podcast 13:00]] |
 | [[Domestic Content Bonus\|Domestic content bonus]] on the project tax credit | 10 | percentage points | 2025 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001300\|Energy Capital Podcast 13:00]] |
 | Gas turbine delivery lead time | 5 to 6 | years | 2025-06 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243\|Energy Capital Podcast 22:43]] |
-| Main power transformer lead time | 3 to 4 | years | 2025-06 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243\|Energy Capital Podcast 22:43]] |
+| Main power [[Transformer Lead Time\|transformer lead time]] | 3 to 4 | years | 2025-06 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243\|Energy Capital Podcast 22:43]] |
 | Main power transformer lead time before COVID | 8 to 9 | months | 2019 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243\|Energy Capital Podcast 22:43]] |
 | Senate draft project credit for solar and wind construction starts in 2026 | 60 | percent of the full credit | 2025-06-16 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215\|Energy Capital Podcast 32:15]] |
 | Senate draft minimum share of equipment cost from outside [[Prohibited Foreign Entity\|foreign entities of concern]], 2026 starts | 40 | percent | 2025-06-16 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859\|Energy Capital Podcast 38:59]] |
@@ -142,7 +142,7 @@ It explains a link that is easy to miss in tax debates: a production credit for 
 - [[Battery Energy Storage System]]
 - [[Energy Affordability]]
 - [[Load Growth]]
-- Transformer Lead Time
+- [[Transformer Lead Time]]
 - Solar Cell Manufacturing
 
 ## Entities

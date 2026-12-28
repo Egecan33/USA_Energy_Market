@@ -117,5 +117,5 @@ The JERA purchase is the item to track: a large [[Liquefied Natural Gas|LNG]] bu
 ## Open Questions
 
 - Who bought Baytex's [[Eagle Ford Shale|Eagle Ford]] assets?
-- The text converts JERA's 5.5 million tons a year of [[Liquefied Natural Gas|LNG]] to 2.2 [[Billion Cubic Feet per Day|Bcf/d]], which looks too high (outside knowledge: one million tons a year is about 0.13 Bcf/d). Which figure is wrong?
+- The text converts JERA's 5.5 million tons a year of [[Liquefied Natural Gas|LNG]] to 2.2 [[Billion Cubic Feet per Day|Bcf/d]], which looks too high. Checked 2026-12-28 against [[US Department of Energy|DOE]] Order 3909-C (April 2022), which equates 8.8 million tons a year with 449 Bcf a year: 5.5 million tons is about 0.8 Bcf/d. Which figure is wrong?
 - Will other Asian LNG buyers follow JERA in owning US gas production?

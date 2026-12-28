@@ -131,7 +131,7 @@ The episode gives a usable filter for CCU proposals: how complex the incumbent p
 - [[Lifecycle Emissions Rate]]
 - [[Electrification]]
 - [[Sustainable Aviation Fuel]]
-- Green Premium
+- [[Green Premium]]
 - [[First-of-a-Kind Plant]]
 - Commercialization Valley of Death
 - [[Direct Air Capture]]

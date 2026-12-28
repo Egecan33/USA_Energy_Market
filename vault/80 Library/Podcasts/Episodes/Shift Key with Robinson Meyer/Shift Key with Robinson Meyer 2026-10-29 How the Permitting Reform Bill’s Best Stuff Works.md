@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Utility watchdog David Pomerantz argues regional transmission stalled mainly because incumbent utilities block it to protect their assets, and that the Senate permitting bill's [[Federal Energy Regulatory Commission|FERC]] powers target that obstruction.
@@ -164,7 +164,7 @@ The episode gives the utility-obstruction reading of US transmission failure and
 
 ## Predictions
 
-- [ ] Congress will take up the bipartisan permitting reform package in November 2026. **Deadline:** 2026-11-30. (Robinson Meyer, [[Shift Key with Robinson Meyer 2026-10-29 How the Permitting Reform Bill’s Best Stuff Works (Transcript)#^t000205|Shift Key with Robinson Meyer 2:05]])
+- [ ] Congress will take up the bipartisan [[Permitting Reform|permitting reform]] package in November 2026. **Deadline:** 2026-11-30. (Robinson Meyer, [[Shift Key with Robinson Meyer 2026-10-29 How the Permitting Reform Bill’s Best Stuff Works (Transcript)#^t000205|Shift Key with Robinson Meyer 2:05]])
   > Congress will take up bipartisan permitting reform next month
 - [ ] [[Southern Company]] and [[Duke Energy]] will lobby in the coming weeks to be exempted from the bill's planning provisions. **Deadline:** 2026-12-31. (David Pomerantz, [[Shift Key with Robinson Meyer 2026-10-29 How the Permitting Reform Bill’s Best Stuff Works (Transcript)#^t004522|Shift Key with Robinson Meyer 45:22]])
   > Southern Company and Duke Energy, I expect will try to get themselves exempted

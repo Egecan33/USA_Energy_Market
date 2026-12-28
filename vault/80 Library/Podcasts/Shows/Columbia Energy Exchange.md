@@ -52,7 +52,7 @@ University think tank with corporate partners, led by a former Obama White House
 - Catalogued episodes: 100
 - Episode notes: 38
 - Transcripts: 38
-- Mined episodes: 25
+- Mined episodes: 38
 
 ## Episodes
 

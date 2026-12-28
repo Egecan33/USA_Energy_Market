@@ -18,7 +18,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[RBN Energy|RBN]] argues that 4.6 [[Billion Cubic Feet per Day|Bcf/d]] of new [[Permian Basin|Permian]] takeaway in 2026 plus [[US Gulf Coast|Gulf Coast]] [[Liquefied Natural Gas|LNG]] demand will end [[Negative Gas Price|negative Waha]] prices for years and tilt drilling toward the gassier western Delaware.
@@ -124,13 +124,13 @@ This is a narrated [[RBN Energy|RBN]] blog credited to Housley Carr (the machine
 - [[Henry Hub]]
 - [[Feedgas]]
 - [[Pipeline Open Season]]
-- Drilling Inventory
+- [[Drilling Inventory]]
 - [[Gulf Coast Express Pipeline]]
 - [[Blackcomb Pipeline]]
 - [[Hugh Brinson Pipeline]]
 - [[Eiger Express Pipeline]]
 - [[Traverse Pipeline]]
-- Trident Pipeline
+- [[Trident Pipeline]]
 - Midstream Conundrum
 
 ## Entities

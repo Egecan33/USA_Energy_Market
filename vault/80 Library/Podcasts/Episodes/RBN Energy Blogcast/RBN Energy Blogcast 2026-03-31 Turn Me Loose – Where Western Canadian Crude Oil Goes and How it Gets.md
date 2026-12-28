@@ -27,7 +27,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-This audio version of an [[RBN Energy]] blog by Mike Dunn, the fourth in a series, maps where Western Canadian Sedimentary Basin crude went in 2025. Supply was 5.4 million barrels per day, about two-thirds heavy, and 4.8 million left the basin. [[Enbridge]]'s Mainline carried about 3 million, [[Trans Mountain Pipeline|Trans Mountain]] roughly 715,000, Keystone 585,000, three Montana systems an estimated 360,000 to 380,000 and rail about 80,000, down from nearly 300,000 in 2019. RBN then adjusts official import data, which do not separate western from eastern Canadian barrels, count barrels passing through Oklahoma as Midwest imports and miss re-exports from the Gulf. On that basis the Midwest took 2.3 million barrels per day, not the 2.8 million in [[Energy Information Administration|EIA]] data, and its share of the market fell from 51% in 2013 to 43%. The [[US Gulf Coast|Gulf Coast]] took just under 700,000, against EIA's figure of just over 400,000, but that was down more than 100,000 from 2024 because Trans Mountain pulled barrels west. Offshore exports rose by nearly 180,000 to about 430,000 barrels per day. China was the largest buyer at nearly 200,000, and its purchases of Gulf Coast re-exports fell to zero after the Trans Mountain expansion started. India and Spain buy through the Gulf. The blog also notes that the Midwest took nearly three times as much of this [[Heavy Crude Oil|heavy crude]] as the Gulf, although the Gulf has nearly three times the [[Delayed Coking|coking]] capacity. Later parts of the series will cover proposed pipelines and whether capacity runs short again.
+This audio version of an [[RBN Energy]] blog by Mike Dunn, the fourth in a series, maps where [[Western Canadian Sedimentary Basin]] crude went in 2025. Supply was 5.4 million barrels per day, about two-thirds heavy, and 4.8 million left the basin. [[Enbridge]]'s Mainline carried about 3 million, [[Trans Mountain Pipeline|Trans Mountain]] roughly 715,000, Keystone 585,000, three Montana systems an estimated 360,000 to 380,000 and rail about 80,000, down from nearly 300,000 in 2019. RBN then adjusts official import data, which do not separate western from eastern Canadian barrels, count barrels passing through Oklahoma as Midwest imports and miss re-exports from the Gulf. On that basis the Midwest took 2.3 million barrels per day, not the 2.8 million in [[Energy Information Administration|EIA]] data, and its share of the market fell from 51% in 2013 to 43%. The [[US Gulf Coast|Gulf Coast]] took just under 700,000, against EIA's figure of just over 400,000, but that was down more than 100,000 from 2024 because Trans Mountain pulled barrels west. Offshore exports rose by nearly 180,000 to about 430,000 barrels per day. China was the largest buyer at nearly 200,000, and its purchases of Gulf Coast re-exports fell to zero after the Trans Mountain expansion started. India and Spain buy through the Gulf. The blog also notes that the Midwest took nearly three times as much of this [[Heavy Crude Oil|heavy crude]] as the Gulf, although the Gulf has nearly three times the [[Delayed Coking|coking]] capacity. Later parts of the series will cover proposed pipelines and whether capacity runs short again.
 
 ## Why It Matters
 
@@ -45,7 +45,7 @@ Raw [[Energy Information Administration|EIA]] import data put Midwest use of Can
 ## Key Claims
 
 - The [[Enbridge]] Mainline moved about 3 million barrels per day of Western Canadian crude in 2025, 70% heavy, with about 2.4 million going to the US Midwest and [[US Gulf Coast|Gulf Coast]] markets. (Mike Dunn, [[RBN Energy Blogcast 2026-03-31 Turn Me Loose – Where Western Canadian Crude Oil Goes and How it Gets (Transcript)#^t000217|RBN Energy Blogcast 2:17]]; number, high confidence)
-  > moved about 3 million barrels per day of crude oil out of the WCSB in 2025, 70% heavy
+  > moved about 3 million barrels per day of crude oil out of the [[Western Canadian Sedimentary Basin|WCSB]] in 2025, 70% heavy
 - [[Trans Mountain Pipeline|Trans Mountain]] moved roughly 715,000 barrels per day of Western Canadian crude to the west coast in 2025, 56% heavy: 60,000 stayed in British Columbia, 210,000 went by pipe to Washington State and the rest left by tanker. (Mike Dunn, [[RBN Energy Blogcast 2026-03-31 Turn Me Loose – Where Western Canadian Crude Oil Goes and How it Gets (Transcript)#^t000217|RBN Energy Blogcast 2:17]]; number, high confidence)
   > moved roughly 715,000 barrels per day of WCSB crude to Canada's West Coast last year
 - Crude by rail from Western Canada to the US averaged about 80,000 barrels per day in 2025, all heavy, down from nearly 300,000 in 2019, when the basin was short of pipeline capacity. (Mike Dunn, [[RBN Energy Blogcast 2026-03-31 Turn Me Loose – Where Western Canadian Crude Oil Goes and How it Gets (Transcript)#^t000432|RBN Energy Blogcast 4:32]]; number, high confidence)
@@ -96,7 +96,7 @@ Raw [[Energy Information Administration|EIA]] import data put Midwest use of Can
 ## Predictions
 
 - [ ] More Western Canadian crude will move into Montana and through the Rockies corridor in the coming years as production grows and underused pipelines are optimized to reach the [[US Gulf Coast|Gulf Coast]]. (Mike Dunn, [[RBN Energy Blogcast 2026-03-31 Turn Me Loose – Where Western Canadian Crude Oil Goes and How it Gets (Transcript)#^t000432|RBN Energy Blogcast 4:32]])
-  > you should expect more WCSB barrels to be moving into Montana and through the Pad 4 corridor in the coming years
+  > you should expect more [[Western Canadian Sedimentary Basin|WCSB]] barrels to be moving into Montana and through the Pad 4 corridor in the coming years
 
 ## Disagreements
 
@@ -120,7 +120,7 @@ Raw [[Energy Information Administration|EIA]] import data put Midwest use of Can
 - South Bow (company)
 - [[Energy Information Administration]] (agency)
 - [[Cushing Hub]] (market)
-- Western Canadian Sedimentary Basin (market)
+- [[Western Canadian Sedimentary Basin]] (market)
 
 ## Referenced Sources
 

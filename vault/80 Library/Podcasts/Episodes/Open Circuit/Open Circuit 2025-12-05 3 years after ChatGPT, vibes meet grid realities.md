@@ -37,7 +37,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Stephen Lacey hosts alone, three years after ChatGPT, and introduces two panels recorded at a Latitude Media conference in June 2025. His opening argument is a mismatch: AI changes in months, while utilities are using speculative [[Data Center|data center]] requests as the basis for 20- or 30-year investments. He is bullish on compute but cites Ilya Sutskever's doubt that ever more scale will transform language models. In the first panel, Peter Nulsen of Generate Capital explains what is new for an energy lender or owner. The data center must actually arrive, and on time, so Generate wants a signed tenant agreement before construction starts. Contracts are also short: a 20-year asset behind a five-year contract needs three renewals. Former [[Federal Energy Regulatory Commission|FERC]] commissioner Allison Clements says will-serve letters no longer mean anything, and that the rush for power boxes out new technologies because buyers avoid any first-of-a-kind risk, which often means fossil fuel. Nulsen agrees. Constrained sites often end up with off-grid gas, while flexible loads can go to solar and storage parks. The second panel is more hopeful, and its speakers all sell [[Clean Firm Power|clean firm power]]. Mike Kramer says the Three Mile Island restart is on or ahead of its 2028 schedule. Dawn Owens of [[Fervo Energy|Fervo]] describes the clean transition tariff with [[Google]] and [[NV Energy]], meant to let a large customer buy from a new plant without harming other ratepayers. Sam Simmons of [[Form Energy]] says AI has not changed the kind of customers it serves but has made firm capacity a familiar idea. Owens says buyers now put the value of firm, clean output at $15 to $20/MWh. Kramer asks for policy certainty and complains that spam in the [[Interconnection Queue|interconnection queue]] distorts planning.
+Stephen Lacey hosts alone, three years after ChatGPT, and introduces two panels recorded at a Latitude Media conference in June 2025. His opening argument is a mismatch: AI changes in months, while utilities are using speculative [[Data Center|data center]] requests as the basis for 20- or 30-year investments. He is bullish on compute but cites Ilya Sutskever's doubt that ever more scale will transform language models. In the first panel, Peter Nulsen of Generate Capital explains what is new for an energy lender or owner. The data center must actually arrive, and on time, so Generate wants a signed tenant agreement before construction starts. Contracts are also short: a 20-year asset behind a five-year contract needs three renewals. Former [[Federal Energy Regulatory Commission|FERC]] commissioner Allison Clements says will-serve letters no longer mean anything, and that the rush for power boxes out new technologies because buyers avoid any first-of-a-kind risk, which often means fossil fuel. Nulsen agrees. Constrained sites often end up with off-grid gas, while flexible loads can go to solar and storage parks. The second panel is more hopeful, and its speakers all sell [[Clean Firm Power|clean firm power]]. Mike Kramer says the Three Mile Island restart is on or ahead of its 2028 schedule. Dawn Owens of [[Fervo Energy|Fervo]] describes the [[Clean Transition Tariff|clean transition tariff]] with [[Google]] and [[NV Energy]], meant to let a large customer buy from a new plant without harming other ratepayers. Sam Simmons of [[Form Energy]] says AI has not changed the kind of customers it serves but has made firm capacity a familiar idea. Owens says buyers now put the value of firm, clean output at $15 to $20/MWh. Kramer asks for policy certainty and complains that spam in the [[Interconnection Queue|interconnection queue]] distorts planning.
 
 ## Why It Matters
 
@@ -51,7 +51,7 @@ The first panel gives a practical list of what an energy investor must check whe
 - [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t001712|17:12]] **Ranking the risks:** Load arrival, tenant contract terms, renewals, workload type and AI company credit are new to energy investors.
 - [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t002025|20:25]] **Does [[Speed to Power|speed to power]] help new technology:** Clements says it boxes out novel options; Nulsen separates fixed sites from flexible ones.
 - [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t002827|28:27]] **Three Mile Island restart:** Kramer reports hiring, equipment and [[Interconnection|interconnection]] progress toward a 2028 return.
-- [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003117|31:17]] **The clean transition tariff:** Owens explains a rate structure that links a large customer, a new plant and the utility.
+- [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003117|31:17]] **The [[Clean Transition Tariff|clean transition tariff]]:** Owens explains a rate structure that links a large customer, a new plant and the utility.
 - [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003516|35:16]] **Demand for [[Multi-Day Storage|multi-day storage]]:** Simmons says the need for firm capacity predates AI, but orders and investor interest have accelerated.
 - [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t004306|43:06]] **What firm power is worth:** Panelists say buyers now accept longer contracts and a price for firm, clean attributes.
 - [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t004902|49:02]] **One thing to fix:** Kramer names policy certainty and speculative interconnection requests.
@@ -62,7 +62,7 @@ The first panel gives a practical list of what an energy investor must check whe
   > those projections become the foundation for 20 or 30-year investments in the grid, in generation, and in rates
 - Top tech companies have lined up more than $1 trillion of capital spending on computing, and US utilities plan about another $1 trillion of grid upgrades over three years, much of it for AI data centers, according to Lacey in December 2025. (Stephen Lacey, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t000111|Open Circuit 1:11]]; number, medium confidence)
   > Utilities are planning another trillion dollars to upgrade the grid over the next three years
-- Generate Capital's reason for investing in data center energy changed from cost savings and [[Demand Response|load management]] in 2017 to [[Speed to Power|speed to power]] in 2022 and 2023, through off-grid and bridge power projects. (Peter Nulsen, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t001050|Open Circuit 10:50]]; fact, high confidence)
+- Generate Capital's reason for investing in data center energy changed from cost savings and [[Demand Response|load management]] in 2017 to [[Speed to Power|speed to power]] in 2022 and 2023, through off-grid and [[Bridge Power|bridge power]] projects. (Peter Nulsen, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t001050|Open Circuit 10:50]]; fact, high confidence)
   > it became speed to power and it became connecting data centers to the grid
 - Building a large data center and its power plant at the same time can involve seven or more separate companies, including contractors, developers, sponsors, investors and the tenant, who usually calls the shots. (Peter Nulsen, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t001050|Open Circuit 10:50]]; mechanism, high confidence)
   > if those are separate entities you're upwards of seven plus entities
@@ -86,11 +86,11 @@ The first panel gives a practical list of what an energy investor must check whe
   > the answer what we are seeing is is the type of off-grid and often natural gas input type resource
 - In June 2025 [[Constellation Energy|Constellation]] said its Three Mile Island restart was on or ahead of schedule for 2028, with more than 300 of about 600 staff hired and main transformers on the way. (Mike Kramer, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t002940|Open Circuit 29:40]]; fact, medium confidence)
   > We've hired over 300 people, uh, out of a total that's closer to 600 at the site
-- A clean transition tariff lets a large customer contract with a specific generator through its utility, with the aim that other ratepayers are not harmed. Transmission cost was the part that had long held [[NV Energy]]'s draft back. (Dawn Owens, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320|Open Circuit 33:20]]; mechanism, medium confidence)
+- A [[Clean Transition Tariff|clean transition tariff]] lets a large customer contract with a specific generator through its utility, with the aim that other ratepayers are not harmed. Transmission cost was the part that had long held [[NV Energy]]'s draft back. (Dawn Owens, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320|Open Circuit 33:20]]; mechanism, medium confidence)
   > how do we make sure that the transmission part of this doesn't adversely impact rateayers
 - Owens says the clean transition tariff was recently approved by the California [[Public Utility Commission|PUC]]. The tariff is NV Energy's, a Nevada utility, so the state she names looks like a slip; that correction is ours. (Dawn Owens, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320|Open Circuit 33:20]]; fact, low confidence)
   > recently approved by the California PUC
-- AI has made demand for firm capacity bigger and faster, but Simmons says it has not changed the nature of [[Form Energy]]'s pipeline, much of which is utilities; the need for firm power existed before AI because of vehicles, heat pumps and general use. (Sam Simmons, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003622|Open Circuit 36:22]]; fact, medium confidence)
+- AI has made demand for firm capacity bigger and faster, but Simmons says it has not changed the nature of [[Form Energy]]'s pipeline, much of which is utilities; the need for firm power existed before AI because of vehicles, [[Heat Pump|heat pumps]] and general use. (Sam Simmons, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003622|Open Circuit 36:22]]; fact, medium confidence)
   > the last 12 months hasn't changed the nature of the pipeline that much
 - The restart, license extension and 20-year contracts now possible for nuclear plants follow from urgency about data center power; Kramer says buyers two years earlier would commit to two years of output, not 20. (Mike Kramer, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t004614|Open Circuit 46:14]]; mechanism, medium confidence)
   > now you have 20-year PPAs being signed that keep these units around for a long time
@@ -110,7 +110,7 @@ The first panel gives a practical list of what an energy investor must check whe
 | Efficiency of a [[Reciprocating Internal Combustion Engine\|reciprocating engine]] without heat use, against 80 to 90 with integrated cooling | 40 | percent | 2025-06 |  | Peter Nulsen | [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t002607\|Open Circuit 26:07]] |
 | Capacity of the Three Mile Island unit to be restarted | 835 | MW | 2025-06 | [[PJM Interconnection\|PJM]] | Mike Kramer | [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003117\|Open Circuit 31:17]] |
 | [[Capacity Factor\|Capacity factor]] of the Three Mile Island unit before it closed in 2019 | 94 or more | percent | 2019 | PJM | Mike Kramer | [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t002940\|Open Circuit 29:40]] |
-| [[Fervo Energy\|Fervo]] project for [[Google]] under the clean transition tariff, due by 2030 | 115 | MW | 2030 | [[NV Energy]] territory | Dawn Owens | [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320\|Open Circuit 33:20]] |
+| [[Fervo Energy\|Fervo]] project for [[Google]] under the [[Clean Transition Tariff\|clean transition tariff]], due by 2030 | 115 | MW | 2030 | [[NV Energy]] territory | Dawn Owens | [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320\|Open Circuit 33:20]] |
 | [[Form Energy]]'s first project | 1.5 | MW | 2025 | United States | Sam Simmons | [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t004130\|Open Circuit 41:30]] |
 | Contract price of a recent nuclear deal, which a panelist called an analyst estimate | 80 | $/MWh | 2025-06 | United States | Unclear speaker | [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t004614\|Open Circuit 46:14]] |
 | Value that buyers place on clean firm output, as Fervo sees it | 15 to 20 | $/MWh | 2025-06 | United States | Dawn Owens | [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t004756\|Open Circuit 47:56]] |
@@ -126,14 +126,14 @@ The first panel gives a practical list of what an energy investor must check whe
 
 - [ ] The Three Mile Island reactor that [[Constellation Energy|Constellation]] is restarting will return to service by 2028. **Deadline:** 2028-12-31. (Mike Kramer, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003117|Open Circuit 31:17]])
   > by 2028 and I'd say we're on or ahead of that schedule
-- [ ] [[Fervo Energy|Fervo]]'s 115 MW geothermal project for [[Google]] under the clean transition tariff will be online by 2030. **Deadline:** 2030. (Dawn Owens, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320|Open Circuit 33:20]])
+- [ ] [[Fervo Energy|Fervo]]'s 115 MW geothermal project for [[Google]] under the [[Clean Transition Tariff|clean transition tariff]] will be online by 2030. **Deadline:** 2030. (Dawn Owens, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t003320|Open Circuit 33:20]])
   > 115 megawatts that will be online by 2030
 - [ ] [[Form Energy]]'s first multi-day battery, 1.5 MW, will come online in 2025. **Deadline:** 2025-12-31. (Sam Simmons, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t004130|Open Circuit 41:30]])
   > we have a one and a half megawatt project coming on online native later this year
 
 ## Disagreements
 
-- **Whether [[Speed to Power|speed to power]] helps new clean technologies:** It boxes them out in early-stage deals, because developers avoid any new risk and fall back on familiar, often fossil, options. Against: The moderator's suggestion that a price premium for speed opens the door to geothermal, microgrids and fuel cells (Allison Clements, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t002135|Open Circuit 21:35]])
+- **Whether [[Speed to Power|speed to power]] helps new clean technologies:** It boxes them out in early-stage deals, because developers avoid any new risk and fall back on familiar, often fossil, options. Against: The moderator's suggestion that a price premium for speed opens the door to geothermal, [[Microgrid|microgrids]] and fuel cells (Allison Clements, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t002135|Open Circuit 21:35]])
 - **Whether scaling language models leads to general intelligence:** The scaling story is showing cracks, so energy plans built on it are at risk, even if demand for computing stays strong. Against: The belief, associated with Sam Altman, that scale is the only bottleneck (Stephen Lacey, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t000111|Open Circuit 1:11]])
 - **Whether [[Clean Firm Power|clean firm power]] sells at a premium:** Buyers are paying for attributes such as firmness and low emissions that the market had not priced, a correction he calls minor. Against: Another panelist's description of a willingness to pay a premium (Mike Kramer, [[Open Circuit 2025-12-05 3 years after ChatGPT, vibes meet grid realities (Transcript)#^t004614|Open Circuit 46:14]])
 
@@ -144,7 +144,7 @@ The first panel gives a practical list of what an energy investor must check whe
 - [[Data Center]]
 - [[Load Growth]]
 - [[Speed to Power]]
-- Bridge Power
+- [[Bridge Power]]
 - [[Project Finance]]
 - [[Liquidated Damages]]
 - [[Tax Equity]]
@@ -160,7 +160,7 @@ The first panel gives a practical list of what an energy investor must check whe
 - [[Co-Location]]
 - [[Spatial Flexibility]]
 - [[Nuclear Plant Restart]]
-- Clean Transition Tariff
+- [[Clean Transition Tariff]]
 - [[Clean Firm Power]]
 - [[Cost Shifting]]
 - [[Multi-Day Storage]]
@@ -197,6 +197,6 @@ The first panel gives a practical list of what an energy investor must check whe
 
 - How much of the planned $1 trillion of utility spending depends on [[Data Center|data center]] requests that are not under contract?
 - How will lenders judge the 20-year credit of AI companies such as OpenAI and [[Anthropic]]?
-- Will other investor-owned utilities copy the clean transition tariff, and will it keep transmission costs away from other customers?
+- Will other investor-owned utilities copy the [[Clean Transition Tariff|clean transition tariff]], and will it keep transmission costs away from other customers?
 - How large is the market for loads that can move to the power compared with loads tied to a site?
 - What rule would clear speculative requests from [[Interconnection|interconnection]] queues without blocking real projects?

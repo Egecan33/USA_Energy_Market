@@ -48,7 +48,7 @@ It separates the parts of the distributed energy problem that technology has sol
 - [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t001709|17:09]] **Barriers in data and grid rules:** Late meter data, paper consent and worst-hour [[Interconnection|interconnection]] studies limit participation.
 - [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t002402|24:02]] **[[FERC Order 2222]] status:** Two plans approved and four pending, with disputes over delay and single-node aggregation.
 - [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t003020|30:20]] **What takes part today:** Load dominates; devices are about a sixth of [[CPower Energy|CPower]]'s portfolio and growing fast.
-- [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t003352|33:52]] **Electric vehicles:** Managed charging works now, especially with school buses; feeding the grid faces warranty and interconnection limits.
+- [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t003352|33:52]] **Electric vehicles:** [[Managed Charging|Managed charging]] works now, especially with school buses; feeding the grid faces warranty and interconnection limits.
 - [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t004140|41:40]] **Whack-a-mole pricing:** Markets designed for central plants make it hard to predict where value will appear.
 
 ## Key Claims
@@ -73,7 +73,7 @@ It separates the parts of the distributed energy problem that technology has sol
   > for many utilities, you still need a wet signature
 - Utilities decide whether a battery or solar system may inject power by looking at the most loaded hour of the year on that line, so as few as one to three hours out of 8,760 can block it. (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t002030|Catalyst with Shayle Kann 20:30]]; mechanism, medium confidence)
   > they're gonna look at the worst hour or when the most demand was on that line of the entire year
-- Demand response is the easiest entry for distributed resources because it only changes load and injects nothing, so it avoids the [[Interconnection|interconnection]] limits that hold back batteries and microgrids. (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t002030|Catalyst with Shayle Kann 20:30]]; mechanism, high confidence)
+- Demand response is the easiest entry for distributed resources because it only changes load and injects nothing, so it avoids the [[Interconnection|interconnection]] limits that hold back batteries and [[Microgrid|microgrids]]. (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t002030|Catalyst with Shayle Kann 20:30]]; mechanism, high confidence)
   > demand response is modulating load there is no injection for that
 - As of January 2023 all six market operators had filed plans under [[FERC Order 2222]]; those of the New York and California operators were approved and four were pending. (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t002706|Catalyst with Shayle Kann 27:06]]; fact, high confidence)
   > All six [[Independent System Operator|ISOs]] and [[Regional Transmission Organization|RTO]] proposals have been filed with [[Federal Energy Regulatory Commission|FERC]]
@@ -85,7 +85,7 @@ It separates the parts of the distributed energy problem that technology has sol
   > just around a sixth of our portfolio is these assets
 - Shutting down an industrial process suits one to three dispatches a year, while some CPower programs dispatched about 60 times a year, so frequent grid services need automated load. (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t003144|Catalyst with Shayle Kann 31:44]]; number, high confidence)
   > good for one, two, maybe three dispatches a year, where where we have some programs that are dispatching 60 times a year
-- Managed charging lets more electric vehicles share the same local wires, by taking turns or charging at half rate, and CPower was already doing it in 2023, mainly with school bus fleets. (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t003454|Catalyst with Shayle Kann 34:54]]; fact, high confidence)
+- [[Managed Charging|Managed charging]] lets more electric vehicles share the same local wires, by taking turns or charging at half rate, and CPower was already doing it in 2023, mainly with school bus fleets. (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t003454|Catalyst with Shayle Kann 34:54]]; fact, high confidence)
   > we could take turns or we could both charge at 50%
 - Vehicles feeding power back to the grid face manufacturer warranties that could be voided and the same worst-hour interconnection limits that stationary batteries face. (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t003600|Catalyst with Shayle Kann 36:00]]; fact, medium confidence)
   > from manufacturer warranties that could be voided to to the same dynamic versus static grid
@@ -126,7 +126,7 @@ It separates the parts of the distributed energy problem that technology has sol
 
 - **Whether home devices earn enough to support aggregation:** Lower installation cost and more controllable devices per home are making residential programs competitive with commercial ones. Against: Shayle Kann, who says the economics are too thin for several intermediaries (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t001258|Catalyst with Shayle Kann 12:58]])
 - **How narrow an aggregation may be:** Aggregations should be as broad as possible, as [[FERC Order 2222|Order 2222]] intended. Against: Market operators that asked [[Federal Energy Regulatory Commission|FERC]] to limit aggregations to a single node (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t002809|Catalyst with Shayle Kann 28:09]])
-- **Value of simple managed charging:** One-way managed charging already solves much of the local problem that electric vehicles create. Against: People who dismiss it as old compared with vehicles feeding the grid (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t003600|Catalyst with Shayle Kann 36:00]])
+- **Value of simple [[Managed Charging|managed charging]]:** One-way managed charging already solves much of the local problem that electric vehicles create. Against: People who dismiss it as old compared with vehicles feeding the grid (Mathew Sachs, [[Catalyst with Shayle Kann 2023-01-26 The journey to monetizing DERs (Transcript)#^t003600|Catalyst with Shayle Kann 36:00]])
 
 ## Concepts
 

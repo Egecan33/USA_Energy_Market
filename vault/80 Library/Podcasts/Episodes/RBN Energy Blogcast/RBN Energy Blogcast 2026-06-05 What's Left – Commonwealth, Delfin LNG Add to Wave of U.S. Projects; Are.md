@@ -72,7 +72,7 @@ It gives a dated count of US [[Liquefied Natural Gas|LNG]] capacity that is comm
   > Although the assets are not directly connected via pipeline to the LNG export terminal
 - Because LNG plants use and lose some gas, 33 Bcf/d of export capacity may draw close to 36 Bcf/d of US supply. RBN says finding that supply may put upward pressure on US gas prices. (Lindsay Schneider, [[RBN Energy Blogcast 2026-06-05 What's Left – Commonwealth, Delfin LNG Add to Wave of U.S. Projects; Are (Transcript)#^t000850|RBN Energy Blogcast 8:50]]; forecast, medium confidence)
   > the call on U.S. gas supplies for terminal [[Feedgas|feed gas]] may well approach 36 BCF per day
-- New US LNG plants cannot offset the global supply lost to the war in Iran in the short term, because building takes years, but the conflict is likely to push more buyers toward US LNG for energy security. (Lindsay Schneider, [[RBN Energy Blogcast 2026-06-05 What's Left – Commonwealth, Delfin LNG Add to Wave of U.S. Projects; Are (Transcript)#^t000850|RBN Energy Blogcast 8:50]]; opinion, medium confidence)
+- New US LNG plants cannot offset the global supply lost to the war in Iran in the short term, because building takes years, but the conflict is likely to push more buyers toward US LNG for [[Energy Security|energy security]]. (Lindsay Schneider, [[RBN Energy Blogcast 2026-06-05 What's Left – Commonwealth, Delfin LNG Add to Wave of U.S. Projects; Are (Transcript)#^t000850|RBN Energy Blogcast 8:50]]; opinion, medium confidence)
   > is likely to push more customers to US LNG for energy security
 
 ## Numbers

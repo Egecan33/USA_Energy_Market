@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Shayle Kann opens by splitting the [[Data Center|data center]] backlash in two. Some grievances are specific and negotiable, such as rates, water and secrecy. The other is a dislike of AI and the companies building it, which no site design can answer. Brian Janous, co-founder of the developer Cloverleaf Infrastructure, says communities went from red carpet to pitchforks quickly. One reason is scale: Quincy, Washington took almost 20 years to approach a gigawatt, and developers now propose that in about 18 months. He thinks the industry argued with facts and missed the emotion, and he points to monthly surveys that he says fell off a cliff from September 2025 with no obvious trigger. On power prices, Kann relays a colleague's point that a data center may lower local rates while the national build-out raises the cost of transformers, turbines and gas. Janous agrees, but argues that growth lowers rates in the long run and that the industry has money to shield people meanwhile. Both are wary of state pushes for [[Bring Your Own New Capacity|bring your own capacity]] if that means behind the meter. Reliable onsite supply must be overbuilt, one gigawatt campus reportedly needs 2.6 GW of equipment, and it takes load away from the shared grid. They differ on what comes next. Kann thinks remote off-grid sites are the more plausible fallback than the sea or space; Janous answers that off-grid does not solve community acceptance. Janous still expects the vast majority of data centers to be large and on land, but scarcity has made him more open to underwater, foreign and edge options, because a marginal megawatt is now worth much more.
+Shayle Kann opens by splitting the [[Data Center Community Opposition|data center backlash]] in two. Some grievances are specific and negotiable, such as rates, water and secrecy. The other is a dislike of AI and the companies building it, which no site design can answer. Brian Janous, co-founder of the developer Cloverleaf Infrastructure, says communities went from red carpet to pitchforks quickly. One reason is scale: Quincy, Washington took almost 20 years to approach a gigawatt, and developers now propose that in about 18 months. He thinks the industry argued with facts and missed the emotion, and he points to monthly surveys that he says fell off a cliff from September 2025 with no obvious trigger. On power prices, Kann relays a colleague's point that a [[Data Center|data center]] may lower local rates while the national build-out raises the cost of transformers, turbines and gas. Janous agrees, but argues that growth lowers rates in the long run and that the industry has money to shield people meanwhile. Both are wary of state pushes for [[Bring Your Own New Capacity|bring your own capacity]] if that means behind the meter. Reliable onsite supply must be overbuilt, one gigawatt campus reportedly needs 2.6 GW of equipment, and it takes load away from the shared grid. They differ on what comes next. Kann thinks remote off-grid sites are the more plausible fallback than the sea or space; Janous answers that off-grid does not solve community acceptance. Janous still expects the vast majority of data centers to be large and on land, but scarcity has made him more open to underwater, foreign and edge options, because a marginal megawatt is now worth much more.
 
 ## Why It Matters
 
@@ -53,11 +53,11 @@ It gives a clean test for bring-your-own-capacity rules: does the policy make th
 
 ## Key Claims
 
-- The [[Data Center|data center]] backlash is two issues: negotiable local grievances such as substation costs, water draw and [[Cost Shifting|cross-subsidy]], which siting and tariffs can fix, and a fight over AI itself that would exist even if a facility lowered rates and used no water. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)#^t000002|Catalyst with Shayle Kann 0:02]]; opinion, medium confidence)
+- The [[Data Center Community Opposition|data center backlash]] is two issues: negotiable local grievances such as substation costs, water draw and [[Cost Shifting|cross-subsidy]], which siting and tariffs can fix, and a fight over AI itself that would exist even if a facility lowered rates and used no water. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)#^t000002|Catalyst with Shayle Kann 0:02]]; opinion, medium confidence)
   > there are two separate issues, kind of wearing the same jacket
 - Part of the opposition comes from pace: Quincy, Washington grew to roughly a gigawatt of data centers over almost 20 years, while developers now propose to build that much in about 18 months, which makes water and power use a bigger target. (Brian Janous, [[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)#^t000410|Catalyst with Shayle Kann 4:10]]; mechanism, medium confidence)
   > what they did in 20 years in uh in 18 months
-- Janous argues that public estimates of data center water use are inflated because people multiply the use of old facilities by today's scale, ignoring that newer ones largely use closed-loop cooling. He is a data center developer and gives no usage figures. (Brian Janous, [[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)#^t000410|Catalyst with Shayle Kann 4:10]]; opinion, medium confidence)
+- Janous argues that public estimates of [[Data Center|data center]] water use are inflated because people multiply the use of old facilities by today's scale, ignoring that newer ones largely use closed-loop cooling. He is a data center developer and gives no usage figures. (Brian Janous, [[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)#^t000410|Catalyst with Shayle Kann 4:10]]; opinion, medium confidence)
   > it doesn't take into account the fact that the technology's changed substantially
 - Data centers face a double objection that a car factory does not: residents see harm in the building and also dislike the product, AI, so they have no reason to support the project. (Brian Janous, [[Catalyst with Shayle Kann 2026-09-03 What comes after the data center backlash (Transcript)#^t000623|Catalyst with Shayle Kann 6:23]]; opinion, medium confidence)
   > I don't like the building and I don't like what they're doing in the building
@@ -133,12 +133,12 @@ It gives a clean test for bring-your-own-capacity rules: does the policy make th
 ## Concepts
 
 - [[Data Center]]
-- Data Center Community Opposition
+- [[Data Center Community Opposition]]
 - [[Bring Your Own New Capacity]]
 - [[Behind-the-Meter Generation]]
 - [[Behind-the-Meter Gas Generation]]
 - [[Off-Grid Data Center]]
-- Edge Data Center
+- [[Edge Data Center]]
 - [[Large Load Rate Impact]]
 - [[Large Load Tariff]]
 - [[Energy Affordability]]
@@ -148,7 +148,7 @@ It gives a clean test for bring-your-own-capacity rules: does the policy make th
 - [[Public Power Utility]]
 - [[Powered Land]]
 - [[System Headroom]]
-- Closed-Loop Data Center Cooling
+- [[Closed-Loop Data Center Cooling]]
 - [[AI Inference Workload]]
 
 ## Entities

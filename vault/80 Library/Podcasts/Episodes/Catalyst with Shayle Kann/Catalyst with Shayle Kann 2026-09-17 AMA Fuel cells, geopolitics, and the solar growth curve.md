@@ -31,7 +31,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Producer Max Savage Levenson puts questions to Catalyst host Shayle Kann, an early-stage investor at Energy Impact Partners. Kann says the surprise of 2026 is how fast the [[Data Center|data center]] backlash took hold and how bipartisan it is; he would have expected it mainly from the left. He sees no great evidence that the [[2026 Iran War|Iran war]] has had a huge direct effect on electric vehicle sales: oil has hovered around $100 a barrel, and in the US the loss of the tax credit swamped whatever effect there was. He thinks the longer-term effect may be Europe's push for energy sovereignty. His story of the year is [[Bloom Energy]], whose fuel cells have long operating data and somewhat easier air permitting while gas turbines are being bought up. Looking ahead, he has run numbers suggesting that a gigawatt-scale data center in a small utility territory could pay enough to cut everyone's rates by a large share, though he calls the needed conditions a unicorn. The backlash will delay some building, in Texas perhaps by six months or a year, but he does not think it will slow frontier AI. He rejects a new [[Solar Energy Industries Association|SEIA]] and [[Wood Mackenzie]] forecast of flat US solar for the rest of the decade and expects probably record years for the next five. Commercial and industrial solar, by contrast, needs both better economics and a radical cut in soft costs, perhaps through AI. His hot take is that people undercount the grid: utility planning cycles are slow, but once they turn, he expects more grid capacity to be built two years from now than in any year since before 2000.
+Producer Max Savage Levenson puts questions to Catalyst host Shayle Kann, an early-stage investor at Energy Impact Partners. Kann says the surprise of 2026 is how fast the [[Data Center Community Opposition|data center backlash]] took hold and how bipartisan it is; he would have expected it mainly from the left. He sees no great evidence that the [[2026 Iran War|Iran war]] has had a huge direct effect on electric vehicle sales: oil has hovered around $100 a barrel, and in the US the loss of the tax credit swamped whatever effect there was. He thinks the longer-term effect may be Europe's push for energy sovereignty. His story of the year is [[Bloom Energy]], whose fuel cells have long operating data and somewhat easier air permitting while gas turbines are being bought up. Looking ahead, he has run numbers suggesting that a gigawatt-scale [[Data Center|data center]] in a small utility territory could pay enough to cut everyone's rates by a large share, though he calls the needed conditions a unicorn. The backlash will delay some building, in Texas perhaps by six months or a year, but he does not think it will slow frontier AI. He rejects a new [[Solar Energy Industries Association|SEIA]] and [[Wood Mackenzie]] forecast of flat US solar for the rest of the decade and expects probably record years for the next five. Commercial and industrial solar, by contrast, needs both better economics and a radical cut in [[Soft Costs|soft costs]], perhaps through AI. His hot take is that people undercount the grid: utility planning cycles are slow, but once they turn, he expects more grid capacity to be built two years from now than in any year since before 2000.
 
 ## Why It Matters
 
@@ -39,14 +39,14 @@ It gives a dated set of positions from an active energy investor that can be che
 
 ## Episode Map
 
-- [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t000107|1:07]] **The [[Data Center|data center]] backlash:** Opposition arrived faster and is more bipartisan than Kann expected; he reads it as local politics plus general anxiety about AI.
+- [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t000107|1:07]] **The [[Data Center Community Opposition|data center backlash]]:** Opposition arrived faster and is more bipartisan than Kann expected; he reads it as local politics plus general anxiety about AI.
 - [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t000325|3:25]] **The [[2026 Iran War|Iran war]] and electric vehicles:** Kann finds no strong evidence of a direct effect and says the end of the US tax credit outweighed any war effect.
 - [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t000546|5:46]] **European energy sovereignty:** The wars in Iran and Ukraine push Europe toward domestic and regional energy resources.
 - [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t000651|6:51]] **[[Bloom Energy]] and fuel cells:** Long operating data and somewhat easier air permitting put fuel cells next in line after gas turbines for [[Behind-the-Meter Generation|onsite power]].
-- [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t000921|9:21]] **Can a data center subsidize everyone's rates:** Kann says the math works where a very [[Large Load|large load]] lands in a small utility territory, but the circumstances are rare.
+- [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t000921|9:21]] **Can a [[Data Center|data center]] subsidize everyone's rates:** Kann says the math works where a very [[Large Load|large load]] lands in a small utility territory, but the circumstances are rare.
 - [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001237|12:37]] **Will the backlash slow the build-out:** Relative to no guardrails, less will be built, with Texas projects delayed by months and not five years.
 - [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001340|13:40]] **Betting the over on solar:** Kann rejects a flat forecast for US solar to the end of the decade.
-- [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001551|15:51]] **What commercial and industrial solar needs:** Better relative economics are necessary but not sufficient; soft costs must fall radically.
+- [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001551|15:51]] **What commercial and industrial solar needs:** Better relative economics are necessary but not sufficient; [[Soft Costs|soft costs]] must fall radically.
 - [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001802|18:02]] **Give the grid more credit:** Slow utility cycles are now turning, so grid capacity additions should surprise people who expect everything to go behind the meter.
 
 ## Key Claims
@@ -83,7 +83,7 @@ It gives a dated set of positions from an active energy investor that can be che
   > we are not in the same gummed up supply chain situation that we are with gas
 - Commercial and industrial solar is stuck between two models: it cannot be standardized and automated like residential, and its high transaction costs are not spread over a large project as in utility-scale. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001659|Catalyst with Shayle Kann 16:59]]; mechanism, high confidence)
   > your transaction costs are high, but you don't amortize them over a large project as you do with utility scale
-- For commercial and industrial solar to take off, better economics from rising commercial power prices are necessary but not sufficient; soft costs also have to fall radically, which AI automation might allow. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001802|Catalyst with Shayle Kann 18:02]]; opinion, medium confidence)
+- For commercial and industrial solar to take off, better economics from rising commercial power prices are necessary but not sufficient; [[Soft Costs|soft costs]] also have to fall radically, which AI automation might allow. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001802|Catalyst with Shayle Kann 18:02]]; opinion, medium confidence)
   > economics look great, plus you can radically reduce the cost stack via AI and derivative stuff
 - Utility build-out lags demand because integrated resource plans and regulatory approval run on multi-year cycles, but once started those cycles can add a large amount of capacity. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001903|Catalyst with Shayle Kann 19:03]]; mechanism, medium confidence)
   > those are multi-year cycles. So it takes a while. But once that all ramps up
@@ -104,7 +104,7 @@ It gives a dated set of positions from an active energy investor that can be che
 
 - **Big load, small utility:** How much a new customer can lower everyone else's rates depends on its size relative to the utility. A gigawatt on a three-gigawatt system can move every bill; the same payment spread over a large utility barely shows. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t000921|Catalyst with Shayle Kann 9:21]])
 - **Bet the over on solar:** When a forecast has missed in the same direction for 20 years, take the main published view and lean the way it has always been wrong. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001340|Catalyst with Shayle Kann 13:40]])
-- **The stuck middle of project size:** Small standard projects win through automation and large ones through scale. Mid-sized projects have custom transaction costs with no volume to absorb them, so they need a drop in soft costs, not only better prices. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001659|Catalyst with Shayle Kann 16:59]])
+- **The stuck middle of project size:** Small standard projects win through automation and large ones through scale. Mid-sized projects have custom transaction costs with no volume to absorb them, so they need a drop in [[Soft Costs|soft costs]], not only better prices. (Shayle Kann, [[Catalyst with Shayle Kann 2026-09-17 AMA Fuel cells, geopolitics, and the solar growth curve (Transcript)#^t001659|Catalyst with Shayle Kann 16:59]])
 
 ## Predictions
 
@@ -121,14 +121,14 @@ It gives a dated set of positions from an active energy investor that can be che
 ## Concepts
 
 - [[Data Center]]
-- Data Center Community Opposition
+- [[Data Center Community Opposition]]
 - [[Data Center Moratorium]]
 - [[Electrification]]
 - [[Oil Supply Shock]]
-- Energy Security
+- [[Energy Security]]
 - [[Behind-the-Meter Generation]]
 - [[Reciprocating Internal Combustion Engine]]
-- Solid Oxide Fuel Cell
+- [[Solid Oxide Fuel Cell]]
 - [[Speed to Power]]
 - [[Large Load Tariff]]
 - [[Large Load Rate Impact]]
@@ -137,9 +137,9 @@ It gives a dated set of positions from an active energy investor that can be che
 - [[Load Growth]]
 - [[Wind and Solar Credit Termination]]
 - [[Hybrid Power Plant]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Distributed Energy Resource]]
-- Soft Costs
+- [[Soft Costs]]
 - [[Integrated Resource Plan]]
 
 ## Entities

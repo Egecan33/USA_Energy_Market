@@ -215,7 +215,7 @@ It gives dated, public forecasts that can be checked in January 2029, and a clea
 
 ## Open Questions
 
-- Will data centers accept being turned down at peak in enough volume to raise grid utilization above 50%?
+- Will data centers accept being turned down at peak in enough volume to raise [[System Utilization|grid utilization]] above 50%?
 - How far will [[Associated Natural Gas|associated gas]] output in West Texas fall if oil drilling stays down, and what would that do to Texas power prices?
 - Can efficiency gains keep total US energy use falling if [[Data Center|data center]] growth is faster than Webber assumed in April 2025?
 - Who pays for the grid in the painful years before higher utilization lowers cost per kilowatt-hour?

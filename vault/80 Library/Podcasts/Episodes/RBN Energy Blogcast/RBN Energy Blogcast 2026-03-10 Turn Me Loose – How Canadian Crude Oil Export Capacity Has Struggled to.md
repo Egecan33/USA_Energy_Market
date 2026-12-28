@@ -16,25 +16,25 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
-> [[RBN Energy|RBN]] argues permitting delays let WCSB crude supply repeatedly outrun export pipeline capacity after Keystone's 2010 start, deepening discounts.
+> [[RBN Energy|RBN]] argues permitting delays let [[Western Canadian Sedimentary Basin|WCSB]] crude supply repeatedly outrun export pipeline capacity after Keystone's 2010 start, deepening discounts.
 
 [[RBN Energy Blogcast]] · 2026-03-10 · [Listen](https://rbn-polly.s3.amazonaws.com/entity-10788/combined.mp3) · [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)|Transcript]]
 
 ## Summary
 
-This is a narrated [[RBN Energy|RBN]] blog, part two of a series on Western Canadian Sedimentary Basin (WCSB) crude. The machine transcript credits it to Mike Dunn; the byline cannot be verified from the audio, so passages are attributed to Unclear speaker. It recaps that Canadian production recently hit 5.6 MMb/d, all but 4% from the WCSB, and nearly doubled since 2010, mostly from oil sands build-outs in the late 2000s to mid-2010s; growth this decade has come more from better utilization and conventional heavy oil and condensate. It then lists the six export systems and their H1 2025 flows: the 3.2 MMb/d [[Enbridge]] Mainline (nearly 3.1 MMb/d, about two-thirds of exports), the expanded 890,000 b/d [[Trans Mountain Pipeline|Trans Mountain]] (730,000 b/d), South Bow's 610,000 b/d Keystone (576,000 b/d), and Express, Rangeland and Milk River, which together moved about 340,000 b/d into Montana. The blog reviews capacity additions since 2010: Keystone in June 2010 and its 2011 [[Basis Step-Up|step-up]], Mainline growth of 630,000 b/d from Alberta Clipper work through 2015, the Line 3 replacement in October 2021 (370,000 b/d), TMX in May 2024 (300,000 to 890,000 b/d) and a small Express increase. All but Keystone came years late because of permitting. US projects such as Flanagan South, Seaway, MarketLink and the Capline reversal moved barrels south from [[Petroleum Administration for Defense District|PADD]] 2. Keystone XL, Energy East and Northern Gateway were never completed. RBN estimates supply available for export as production plus imports less consumption and inventory change, and says this tracks CER-reported pipeline plus rail exports from 2015 to mid-2025. Supply neared or exceeded pipeline capacity in late 2014 to early 2015, in 2018-2019 and repeatedly from 2020 to early 2024 before TMX, and neared it again in December 2025, while heavy discounts to [[West Texas Intermediate|WTI]] have widened moderately. The last segments are song trivia.
+This is a narrated [[RBN Energy|RBN]] blog, part two of a series on [[Western Canadian Sedimentary Basin]] (WCSB) crude. The machine transcript credits it to Mike Dunn; the byline cannot be verified from the audio, so passages are attributed to Unclear speaker. It recaps that Canadian production recently hit 5.6 MMb/d, all but 4% from the WCSB, and nearly doubled since 2010, mostly from [[Oil Sands|oil sands]] build-outs in the late 2000s to mid-2010s; growth this decade has come more from better utilization and conventional heavy oil and condensate. It then lists the six export systems and their H1 2025 flows: the 3.2 MMb/d [[Enbridge]] Mainline (nearly 3.1 MMb/d, about two-thirds of exports), the expanded 890,000 b/d [[Trans Mountain Pipeline|Trans Mountain]] (730,000 b/d), South Bow's 610,000 b/d Keystone (576,000 b/d), and Express, Rangeland and Milk River, which together moved about 340,000 b/d into Montana. The blog reviews capacity additions since 2010: Keystone in June 2010 and its 2011 [[Basis Step-Up|step-up]], Mainline growth of 630,000 b/d from Alberta Clipper work through 2015, the Line 3 replacement in October 2021 (370,000 b/d), TMX in May 2024 (300,000 to 890,000 b/d) and a small Express increase. All but Keystone came years late because of permitting. US projects such as Flanagan South, Seaway, MarketLink and the Capline reversal moved barrels south from [[Petroleum Administration for Defense District|PADD]] 2. Keystone XL, Energy East and Northern Gateway were never completed. RBN estimates supply available for export as production plus imports less consumption and inventory change, and says this tracks CER-reported pipeline plus rail exports from 2015 to mid-2025. Supply neared or exceeded pipeline capacity in late 2014 to early 2015, in 2018-2019 and repeatedly from 2020 to early 2024 before TMX, and neared it again in December 2025, while heavy discounts to [[West Texas Intermediate|WTI]] have widened moderately. The last segments are song trivia.
 
 ## Why It Matters
 
-For anyone pricing Canadian [[Heavy Crude Oil|heavy crude]] into [[Petroleum Administration for Defense District|PADD]] 2, PADD 4 or the [[US Gulf Coast|Gulf Coast]], the blog gives a dated capacity ledger for every WCSB export line and an explicit supply-for-export formula to compare against it. Its point that only Keystone arrived on time frames new pipeline proposals: the [[Transmission Congestion|binding constraint]] has been permitting time, not demand. Supply nearing capacity again in December 2025 signals that the post-TMX cushion is already thin. The figures are [[RBN Energy|RBN]]'s own and are described, not shown, in the audio.
+For anyone pricing Canadian [[Heavy Crude Oil|heavy crude]] into [[Petroleum Administration for Defense District|PADD]] 2, PADD 4 or the [[US Gulf Coast|Gulf Coast]], the blog gives a dated capacity ledger for every [[Western Canadian Sedimentary Basin|WCSB]] export line and an explicit supply-for-export formula to compare against it. Its point that only Keystone arrived on time frames new pipeline proposals: the [[Transmission Congestion|binding constraint]] has been permitting time, not demand. Supply nearing capacity again in December 2025 signals that the post-TMX cushion is already thin. The figures are [[RBN Energy|RBN]]'s own and are described, not shown, in the audio.
 
 ## Episode Map
 
-- [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000002|0:02]] **Series context:** Part two of [[RBN Energy|RBN]]'s WCSB series: production nearly doubled in a decade and industry and politicians are weighing new export capacity.
-- [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|1:03]] **Sources of production growth:** 5.6 MMb/d production, 96% from the WCSB; oil sands build-outs drove the 2010s, utilization and conventional heavy and condensate drive the 2020s.
+- [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000002|0:02]] **Series context:** Part two of [[RBN Energy|RBN]]'s [[Western Canadian Sedimentary Basin|WCSB]] series: production nearly doubled in a decade and industry and politicians are weighing new export capacity.
+- [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|1:03]] **Sources of production growth:** 5.6 MMb/d production, 96% from the WCSB; [[Oil Sands|oil sands]] build-outs drove the 2010s, utilization and conventional heavy and condensate drive the 2020s.
 - [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|1:03]] **Current export pipeline systems:** Capacities and H1 2025 flows of [[Enbridge]] Mainline, [[Trans Mountain Pipeline|Trans Mountain]], Keystone, Express, Rangeland and Milk River.
 - [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000317|3:17]] **Capacity additions since 2010:** Keystone 2010-2011, Mainline expansions 2010-2015, Line 3 replacement 2021, TMX 2024 and Express 2020; all but Keystone delayed by permitting.
 - [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000519|5:19]] **Downstream US projects:** Southern Access, Flanagan South, Seaway, Keystone's [[Cushing Hub|Cushing]] extension, MarketLink, Capline reversal and Line 9 reversal moved WCSB barrels beyond [[Petroleum Administration for Defense District|PADD]] 2.
@@ -45,9 +45,9 @@ For anyone pricing Canadian [[Heavy Crude Oil|heavy crude]] into [[Petroleum Adm
 
 ## Key Claims
 
-- [[RBN Energy|RBN]] puts recent Canadian crude production at 5.6 MMb/d, with all but 4% of it (about 5.4 MMb/d) from the WCSB. (Unclear speaker, [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|RBN Energy Blogcast 1:03]]; number, high confidence)
+- [[RBN Energy|RBN]] puts recent Canadian crude production at 5.6 MMb/d, with all but 4% of it (about 5.4 MMb/d) from the [[Western Canadian Sedimentary Basin|WCSB]]. (Unclear speaker, [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|RBN Energy Blogcast 1:03]]; number, high confidence)
   > Canadian production recently hit 5.6 million barrels per day, and all but 4% of that output comes from the WCSB
-- Canada's near doubling of crude output since 2010 came mostly from oil sands new builds and expansions in the late 2000s to mid-2010s; growth this decade comes more from higher oil sands utilization and conventional heavy oil and condensate. (Unclear speaker, [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|RBN Energy Blogcast 1:03]]; fact, medium confidence)
+- Canada's near doubling of crude output since 2010 came mostly from [[Oil Sands|oil sands]] new builds and expansions in the late 2000s to mid-2010s; growth this decade comes more from higher oil sands utilization and conventional heavy oil and condensate. (Unclear speaker, [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|RBN Energy Blogcast 1:03]]; fact, medium confidence)
   > driven more by improved capacity utilization at oil sands projects and growing conventional heavy oil and condensate production
 - The 3.2 MMb/d [[Enbridge]] Mainline carries roughly two-thirds of WCSB export volumes, averaging nearly 3.1 MMb/d across the North Dakota border in H1 2025, about 97% of [[Installed Capacity Rating|nameplate]]. (Unclear speaker, [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|RBN Energy Blogcast 1:03]]; number, high confidence)
   > moves roughly two-thirds of all WCSB export volumes, transporting an average of nearly 3.1 million barrels per day
@@ -87,7 +87,7 @@ For anyone pricing Canadian [[Heavy Crude Oil|heavy crude]] into [[Petroleum Adm
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | Canadian crude oil production | 5.6 million | b/d | 2026-03 | Canada | Unclear speaker | [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
-| Share of Canadian crude production from outside the WCSB | 4 | % | 2026-03 | Canada | Unclear speaker | [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
+| Share of Canadian crude production from outside the [[Western Canadian Sedimentary Basin\|WCSB]] | 4 | % | 2026-03 | Canada | Unclear speaker | [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
 | [[Enbridge]] Mainline [[Installed Capacity Rating\|nameplate capacity]] | 3.2 million | b/d | 2026-03 | Western Canada to US Midwest | Unclear speaker | [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
 | Enbridge Mainline average flow across the North Dakota border | nearly 3.1 million | b/d | 2025-H1 | Western Canada to US Midwest | Unclear speaker | [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103\|RBN Energy Blogcast 1:03]] |
 | [[Trans Mountain Pipeline\|Trans Mountain]] system capacity | 890,000 | b/d | 2026-03 | Alberta to British Columbia coast | Unclear speaker | [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000208\|RBN Energy Blogcast 2:08]] |
@@ -113,8 +113,8 @@ For anyone pricing Canadian [[Heavy Crude Oil|heavy crude]] into [[Petroleum Adm
 
 ## Concepts
 
-- Western Canadian Sedimentary Basin
-- Oil Sands
+- [[Western Canadian Sedimentary Basin]]
+- [[Oil Sands]]
 - [[Takeaway Capacity]]
 - [[Crude Oil Differential]]
 - [[Western Canadian Select]]
@@ -138,11 +138,11 @@ For anyone pricing Canadian [[Heavy Crude Oil|heavy crude]] into [[Petroleum Adm
 
 ## Referenced Sources
 
-- [[RBN Energy]] WCSB crude oil series, part 1 (2026), RBN Energy (other, [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|RBN Energy Blogcast 1:03]])
+- [[RBN Energy]] [[Western Canadian Sedimentary Basin|WCSB]] crude oil series, part 1 (2026), RBN Energy (other, [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000103|RBN Energy Blogcast 1:03]])
 - Canadian Energy Regulator 2025 report on WCSB crude pipeline and rail exports, Canada Energy Regulator (report, [[RBN Energy Blogcast 2026-03-10 Turn Me Loose – How Canadian Crude Oil Export Capacity Has Struggled to (Transcript)#^t000729|RBN Energy Blogcast 7:29]])
 
 ## Open Questions
 
-- How much spare WCSB export capacity remains after TMX once December 2025's near-full month is repeated, and how much rail can absorb?
+- How much spare [[Western Canadian Sedimentary Basin|WCSB]] export capacity remains after TMX once December 2025's near-full month is repeated, and how much rail can absorb?
 - The audio describes Figures 1, 4 and 5 without their values; what were the monthly supply and capacity gaps in each tight period?
 - This blog gives the Line 3 replacement as 370,000 b/d while part three of the series gives 327,000 b/d; which is [[Installed Capacity Rating|nameplate]] and which is available capacity?

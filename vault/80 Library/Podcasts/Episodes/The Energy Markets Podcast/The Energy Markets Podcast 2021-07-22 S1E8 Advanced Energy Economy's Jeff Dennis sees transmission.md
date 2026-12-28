@@ -132,7 +132,7 @@ It is a clear statement of the pro-market case for regional expansion as it stoo
 - [[Balancing Authority]]
 - [[Retail Choice]]
 - [[Electricity Restructuring]]
-- Generator Weatherization
+- [[Generator Weatherization]]
 - [[Winter Storm Uri]]
 - [[Correlated Failure]]
 - [[Gas-Electric Coordination]]

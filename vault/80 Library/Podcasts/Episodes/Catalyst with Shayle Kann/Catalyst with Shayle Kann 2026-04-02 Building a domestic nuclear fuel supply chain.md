@@ -70,7 +70,7 @@ It sets a date to watch, the end of Russian import waivers on January 1, 2028, a
   > it can be as high as 19.75% for HALU, high assay LEU for advanced reactors
 - Smaller reactors need higher enrichment because a smaller core holds less fuel, so designers raise U-235 content to reach criticality and get workable [[Fuel Burnup|burnup]] and refueling cycles; most choose 19.75% to stay just under the 20% threshold. (Scott Nolan, [[Catalyst with Shayle Kann 2026-04-02 Building a domestic nuclear fuel supply chain (Transcript)#^t001758|Catalyst with Shayle Kann 17:58]]; mechanism, high confidence)
   > as we look to uh factory build reactors and make them smaller, the core has to get smaller
-- Nolan calls anything above 20% enrichment weapons grade. Outside knowledge: 20% is the threshold for highly enriched uranium, and weapons-grade material is normally put near 90%. (Scott Nolan, [[Catalyst with Shayle Kann 2026-04-02 Building a domestic nuclear fuel supply chain (Transcript)#^t001031|Catalyst with Shayle Kann 10:31]]; fact, low confidence)
+- Nolan calls anything above 20% enrichment weapons grade. Checked 2026-12-28 against 10 CFR 110.2 and the Union of Concerned Scientists: 20% is the threshold for highly enriched uranium, and weapons-grade material is typically 90% or more. (Scott Nolan, [[Catalyst with Shayle Kann 2026-04-02 Building a domestic nuclear fuel supply chain (Transcript)#^t001031|Catalyst with Shayle Kann 10:31]]; fact, low confidence)
   > weapons grade is anything above 20%
 - A buyer who wanted HALEU commercially would have to get it from Russia. [[US Department of Energy|DOE]] has released some to advanced reactor developers, but Nolan says that covers only first demonstrations and deployments. (Scott Nolan, [[Catalyst with Shayle Kann 2026-04-02 Building a domestic nuclear fuel supply chain (Transcript)#^t001859|Catalyst with Shayle Kann 18:59]]; fact, high confidence)
   > that's that's really only gonna take them through first demonstrations, first deployments to really scale up, we'll need a new supply
@@ -96,6 +96,8 @@ It sets a date to watch, the end of Russian import waivers on January 1, 2028, a
   > It's not the long-term state of any other market in power generation
 - US uranium deposits are not as good as those of some other countries, and Nolan says mine permitting time is a main complaint of US miners. He argues rules should reflect [[In Situ Recovery|in situ recovery]], which he calls lower impact. (Scott Nolan, [[Catalyst with Shayle Kann 2026-04-02 Building a domestic nuclear fuel supply chain (Transcript)#^t003304|Catalyst with Shayle Kann 33:04]]; opinion, medium confidence)
   > a lot of the challenges are just around things like mining permits and uh how long that takes
+- General Matter is not alone in planning high-assay enriched uranium: by Nolan's account Europe says it will have capability in the early 2030s, and [[Centrus Energy|Centrus]], the US incumbent and his competitor, is also working on capacity and planning to scale it up. (Scott Nolan, [[Catalyst with Shayle Kann 2026-04-02 Building a domestic nuclear fuel supply chain (Transcript)#^t002007|Catalyst with Shayle Kann 20:07]]; fact, medium confidence)
+  > has also been working on HALU capacity
 
 ## Numbers
 

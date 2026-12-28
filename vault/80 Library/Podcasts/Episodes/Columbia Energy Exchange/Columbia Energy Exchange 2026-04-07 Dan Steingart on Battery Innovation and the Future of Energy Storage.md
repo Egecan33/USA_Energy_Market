@@ -137,7 +137,7 @@ It gives a simple filter for battery headlines: ask what [[Lithium Iron Phosphat
 - [[Lithium Iron Phosphate Battery]]
 - [[Battery Energy Storage System]]
 - [[Sodium-Ion Battery]]
-- Plug-In Battery
+- [[Plug-In Battery]]
 - [[Demand Response]]
 - [[Behind-the-Meter Storage]]
 - [[Learning Rate]]

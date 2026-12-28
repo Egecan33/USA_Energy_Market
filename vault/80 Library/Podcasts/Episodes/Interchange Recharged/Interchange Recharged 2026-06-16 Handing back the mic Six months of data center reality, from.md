@@ -32,7 +32,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[Computational Load|Data center load]] announcements outrun what utilities, regulators and physics can deliver: most requested load evaporates under commitment tests, and [[Behind-the-Meter Generation|onsite power]] is still an operational science project.
@@ -41,11 +41,11 @@ updated: '2026-11-04'
 
 ## Summary
 
-Interim host Bridget van Dorsten hands the show back to host Sylvia Leyva Martinez, both of [[Wood Mackenzie]], and they recap six months of [[Data Center|data center]] coverage through archival clips. Chris Seiple notes US utilities had roughly zero [[Load Growth|load growth]] for 15 years, with the closest precedent being 1939 wartime demand; Bridget cites about 435 MW a month of announced data center capacity. Sylvia compares this to solar 'Bragawatts': announcements are not projects. Tom Falcone (Large [[Public Power Utility|Public Power]] Council) says about two-thirds of requested load disappears once utilities ask for commitments, and a hyperscaler admitted an Ohio data center's actual load was about half its request. Bridget adds that in [[PJM Interconnection|PJM]] roughly 78 GW of committed or under-construction load faces about 26 GW of accredited capacity in the generation queue. Because data centers build in two years and generation takes five to ten, developers are turning to behind- or around-the-meter power; Akhil Batheja ([[Bloom Energy]]) cites developer willingness to consider fully [[Behind-the-Meter Generation|onsite power]] rising from 1% to 33%, and Wood Mackenzie finds 35% of 2025 US data center capacity announced with around-the-meter generation, though both hosts stress that 'consider' and 'announced' are not built. Sylvia and Kay Aikin (Dynamic Grid) describe operational risks: 30% demand drops in five minutes, oscillations from power electronics and [[Inverter-Based Resource|inverter-based resources]], the 2017 [[Dominion Energy|Dominion]] subsynchronous oscillation and a 2024 Virginia mass failover to backup power. ABB's Christian Payerl explains synchronous condensers supply [[Inertia|inertia]] by physics alone. Shannon Miller (Mainspring) and Akhil frame modular, fuel-flexible bridging power as a hedge against tenant and demand risk. Nick Chaset (Octopus US) argues flexibility from existing devices is the fastest answer to affordability. The episode closes on Falcone's optimism, that 3% load growth needs no rulebook rewrite, against Aikin's warning of a grid-defection death spiral; Sylvia leans toward Falcone but takes the cost question seriously. Her agenda: curtailment risk for bring-your-own generation, renewable, transformer and labour constraints, energy security after a Middle East conflict pushed Asian spot [[Liquefied Natural Gas|LNG]] up 94%, and community opposition.
+Interim host Bridget van Dorsten hands the show back to host Sylvia Leyva Martinez, both of [[Wood Mackenzie]], and they recap six months of [[Data Center|data center]] coverage through archival clips. Chris Seiple notes US utilities had roughly zero [[Load Growth|load growth]] for 15 years, with the closest precedent being 1939 wartime demand; Bridget cites about 435 MW a month of announced data center capacity. Sylvia compares this to solar 'Bragawatts': announcements are not projects. Tom Falcone (Large [[Public Power Utility|Public Power]] Council) says about two-thirds of requested load disappears once utilities ask for commitments, and a hyperscaler admitted an Ohio data center's actual load was about half its request. Bridget adds that in [[PJM Interconnection|PJM]] roughly 78 GW of committed or under-construction load faces about 26 GW of accredited capacity in the generation queue. Because data centers build in two years and generation takes five to ten, developers are turning to behind- or around-the-meter power; Akhil Batheja ([[Bloom Energy]]) cites developer willingness to consider fully [[Behind-the-Meter Generation|onsite power]] rising from 1% to 33%, and Wood Mackenzie finds 35% of 2025 US data center capacity announced with around-the-meter generation, though both hosts stress that 'consider' and 'announced' are not built. Sylvia and Kay Aikin (Dynamic Grid) describe operational risks: 30% demand drops in five minutes, oscillations from power electronics and [[Inverter-Based Resource|inverter-based resources]], the 2017 [[Dominion Energy|Dominion]] subsynchronous oscillation and a 2024 Virginia mass failover to backup power. ABB's Christian Payerl explains synchronous condensers supply [[Inertia|inertia]] by physics alone. Shannon Miller (Mainspring) and Akhil frame modular, fuel-flexible [[Bridge Power|bridging power]] as a hedge against tenant and demand risk. Nick Chaset (Octopus US) argues flexibility from existing devices is the fastest answer to affordability. The episode closes on Falcone's optimism, that 3% load growth needs no rulebook rewrite, against Aikin's warning of a grid-defection death spiral; Sylvia leans toward Falcone but takes the cost question seriously. Her agenda: curtailment risk for bring-your-own generation, renewable, transformer and labour constraints, [[Energy Security|energy security]] after a Middle East conflict pushed Asian spot [[Liquefied Natural Gas|LNG]] up 94%, and community opposition.
 
 ## Why It Matters
 
-It collects, in one place, the evidence that announced [[Computational Load|data center load]] overstates real demand (two-thirds attrition, actual load near half of request, [[PJM Interconnection|PJM]] committed load about three times accredited queue capacity) alongside the operational reasons [[Behind-the-Meter Generation|onsite power]] is hard. Anyone forecasting load, setting [[Large Load|large load]] tariffs or financing bridge power should weigh both the attrition and the stability problems before accepting headline growth numbers.
+It collects, in one place, the evidence that announced [[Computational Load|data center load]] overstates real demand (two-thirds attrition, actual load near half of request, [[PJM Interconnection|PJM]] committed load about three times accredited queue capacity) alongside the operational reasons [[Behind-the-Meter Generation|onsite power]] is hard. Anyone forecasting load, setting [[Large Load|large load]] tariffs or financing [[Bridge Power|bridge power]] should weigh both the attrition and the stability problems before accepting headline growth numbers.
 
 ## Episode Map
 
@@ -55,10 +55,10 @@ It collects, in one place, the evidence that announced [[Computational Load|data
 - [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t001116|11:16]] **Speed mismatch and around-the-meter power:** Two-year data center builds against five-to-ten-year generation drive developers to onsite or near-site generation; Bloom's 1% to 33% survey and Wood Mackenzie's 35% figure, with caveats.
 - [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t001552|15:52]] **Load swings, oscillations and grid stability:** Rapid data center ramps, Aikin on [[Inverter-Based Resource|inverter-based resources]] and Spain, the 2017 [[Dominion Energy|Dominion]] oscillation and the 2024 Virginia failover event.
 - [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t002022|20:22]] **[[Inertia]] and the coordinated hardware portfolio:** Retiring rotating plant removes inertia; ABB explains synchronous condensers; supercapacitors, UPS and condensers form a portfolio.
-- [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t002236|22:36]] **Modularity, fuel flexibility and demand risk:** Mainspring linear generators and Bloom fuel cells as modular bridging power; developers building before tenants are signed.
+- [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t002236|22:36]] **Modularity, fuel flexibility and demand risk:** Mainspring [[Linear Generator|linear generators]] and Bloom fuel cells as modular [[Bridge Power|bridging power]]; developers building before tenants are signed.
 - [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t002648|26:48]] **Flexibility from existing load:** Chaset frames flexibility as the answer to affordability; the UK's residential [[Virtual Power Plant|VPP]]; the missing coordination layer for distributed devices; [[Frequency Regulation|regulation]] as the barrier.
 - [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t003024|30:24]] **Optimism versus death spiral:** Falcone says 3% growth is manageable if hyperscaler capex holds; Aikin warns affluent and industrial customers will defect; Sylvia leans optimistic but flags who pays.
-- [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t003554|35:54]] **Sylvia's agenda:** [[Large Load|Large load]] regulation and curtailment risk for bring-your-own generation, renewable and equipment and labour constraints, energy security after [[Liquefied Natural Gas|LNG]] price shocks, and community opposition to data centers.
+- [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t003554|35:54]] **Sylvia's agenda:** [[Large Load|Large load]] regulation and curtailment risk for bring-your-own generation, renewable and equipment and labour constraints, [[Energy Security|energy security]] after [[Liquefied Natural Gas|LNG]] price shocks, and community opposition to data centers.
 
 ## Key Claims
 
@@ -100,7 +100,7 @@ It collects, in one place, the evidence that announced [[Computational Load|data
   > No control functionality, purely physics.
 - Sylvia argues data center volatility needs a coordinated portfolio: supercapacitors and UPS for millisecond swings, other devices for voltage and harmonics, and synchronous condensers for inertia; it is neither purely a hardware nor a software problem. (Sylvia Leyva Martinez, [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t002128|Interchange Recharged 21:28]]; mechanism, medium confidence)
   > you really need these coordinated portfolio of different solutions
-- Shannon Miller of Mainspring Energy says modular linear generators let utilities size installations for today's need and expand later instead of anticipating demand 15 years ahead. (Shannon Miller, [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t002337|Interchange Recharged 23:37]]; opinion, low confidence)
+- Shannon Miller of Mainspring Energy says modular [[Linear Generator|linear generators]] let utilities size installations for today's need and expand later instead of anticipating demand 15 years ahead. (Shannon Miller, [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t002337|Interchange Recharged 23:37]]; opinion, low confidence)
   > solve for today's needs and not necessarily have to anticipate what's gonna happen 15 years from now
 - Data center power developers increasingly build before a tenant is secured, so modular and fuel-flexible generation is used to hedge demand risk and technology shifts. (Sylvia Leyva Martinez, [[Interchange Recharged 2026-06-16 Handing back the mic Six months of data center reality, from (Transcript)#^t002544|Interchange Recharged 25:44]]; mechanism, medium confidence)
   > developers right now, they are starting to build without necessarily having like a tenant
@@ -192,9 +192,9 @@ It collects, in one place, the evidence that announced [[Computational Load|data
 - [[Uninterruptible Power Supply Transfer]]
 - [[Inertia]]
 - [[Critical Inertia]]
-- Essential Reliability Services
-- Linear Generator
-- Bridge Power
+- [[Essential Reliability Services]]
+- [[Linear Generator]]
+- [[Bridge Power]]
 - [[Load Flexibility]]
 - [[Virtual Power Plant]]
 - [[Distributed Energy Resource]]
@@ -203,8 +203,8 @@ It collects, in one place, the evidence that announced [[Computational Load|data
 - [[Bring Your Own New Capacity]]
 - [[Liquefied Natural Gas]]
 - [[Japan Korea Marker]]
-- Energy Security
-- Data Center Community Opposition
+- [[Energy Security]]
+- [[Data Center Community Opposition]]
 
 ## Entities
 

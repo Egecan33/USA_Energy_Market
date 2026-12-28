@@ -39,7 +39,7 @@ Bryan Lee interviews Joy Ditto, president and CEO of the [[American Public Power
 
 ## Why It Matters
 
-It records [[Public Power Utility|public power]]'s position before [[Elective Pay|direct pay]] became law later in 2022, which is outside knowledge and not in the episode. The regional split on wholesale markets is the lasting point: a large buyer group praises [[Regional Transmission Organization|RTOs]] where utilities kept their plants and faults those with more market rules layered on. Ditto speaks as an advocate, and her claims on reliability and cost are stated without figures.
+It records [[Public Power Utility|public power]]'s position before [[Elective Pay|direct pay]] became law. Checked 2026-12-28 against [[US Department of the Treasury|Treasury]]'s elective pay rule (Federal Register, March 11, 2024): the [[Inflation Reduction Act]] of August 2022 created direct pay as section 6417. The regional split on wholesale markets is the lasting point: a large buyer group praises [[Regional Transmission Organization|RTOs]] where utilities kept their plants and faults those with more market rules layered on. Ditto speaks as an advocate, and her claims on reliability and cost are stated without figures.
 
 ## Episode Map
 

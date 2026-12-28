@@ -10,4 +10,4 @@ updated: '2026-12-28'
 sources: []
 ---
 
-> Founder and co-owner, Caprock Renewables and Fortress Microgrid.
+> Founder and co-owner, Caprock Renewables and Fortress [[Microgrid]].

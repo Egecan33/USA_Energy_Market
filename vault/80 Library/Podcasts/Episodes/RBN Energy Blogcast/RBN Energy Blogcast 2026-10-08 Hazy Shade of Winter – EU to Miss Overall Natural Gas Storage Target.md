@@ -20,7 +20,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Europe's 2026 gas storage shortfall is mainly a German problem: 59% full against 80% elsewhere, because lost Russian pipeline gas, Asian bids for [[Liquefied Natural Gas|LNG]] and a flat [[Forward Curve|forward curve]] removed both supply and the incentive to inject.
@@ -43,7 +43,7 @@ For anyone following US gas and [[Liquefied Natural Gas|LNG]], this explains how
 - [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000208|2:08]] **Persian Gulf conflict and cargo diversion:** US cargoes replaced Qatari LNG in Asia because Asian buyers outbid Europe. SEFE and RWE resold Atlantic LNG east of Suez, Germany then ordered SEFE to store 8 TWh, and [[QatarEnergy]] bought cargoes to keep customers whole.
 - [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000418|4:18]] **No economic incentive to store:** [[Title Transfer Facility|TTF]] forwards near [[Japan Korea Marker|JKM]] and well above [[Henry Hub]] do not justify injection, possibly because traders price an end to hostilities and a return of Qatari and Abu Dhabi LNG. [[RBN Energy|RBN]] says those events cannot fix German storage alone.
 - [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000418|4:18]] **How Germany will manage the winter:** Utilities are expected to hold back early withdrawals, using [[Coal-Gas Switching|fuel switching]] and interruptible contracts in Q4 2026. Depressed industrial demand acts as a buffer rather than a deliberate conservation policy.
-- [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000523|5:23]] **Weather, Dunkelflauten and heat pumps:** A strong El Nino points to a warmer, wetter winter, but low-wind, low-sun periods raise gas-fired power needs. Batteries and nearly 1.1 million heat pumps added in 2023-2025 help in the longer term.
+- [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000523|5:23]] **Weather, Dunkelflauten and [[Heat Pump|heat pumps]]:** A strong El Nino points to a warmer, wetter winter, but low-wind, low-sun periods raise gas-fired power needs. Batteries and nearly 1.1 million heat pumps added in 2023-2025 help in the longer term.
 - [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624|6:24]] **Structural fix: LNG terminals and the Russian question:** Shortage concerns will recur until land-based LNG capacity at Brunsbuettel (2027) and Stade (2029) arrives. The bigger question is whether Russian pipeline gas, including repaired Nord Stream lines, returns.
 
 ## Key Claims
@@ -86,7 +86,7 @@ For anyone following US gas and [[Liquefied Natural Gas|LNG]], this explains how
   > That industrial weakness is effectively providing a demand side buffer
 - Dunkelflauten, periods of low sun and reduced wind, increasingly shape the German power market, reinforcing the need for firm capacity. RBN says they occur more often than every three days and last over 12 hours on average, raising price volatility and unplanned gas-fired generation. (Richard Pratt, [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624|RBN Energy Blogcast 6:24]]; mechanism, medium confidence)
   > occur on average more frequently than every three days, last on average for over 12 hours
-- Germany added nearly 1.1 million domestic heat pumps between 2023 and 2025, which, with [[Battery Energy Storage System|battery storage]], should reduce the extreme effects of weather on gas demand over the longer term. (Richard Pratt, [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624|RBN Energy Blogcast 6:24]]; number, high confidence)
+- Germany added nearly 1.1 million domestic [[Heat Pump|heat pumps]] between 2023 and 2025, which, with [[Battery Energy Storage System|battery storage]], should reduce the extreme effects of weather on gas demand over the longer term. (Richard Pratt, [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624|RBN Energy Blogcast 6:24]]; number, high confidence)
   > nearly 1.1 million added between 2023 to 2025
 - RBN sees Germany's gas shortfall as structural, so shortage concerns will recur until further LNG import infrastructure is added. (Richard Pratt, [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624|RBN Energy Blogcast 6:24]]; opinion, medium confidence)
   > concerns over gas shortages will be a recurring phenomenon
@@ -106,9 +106,9 @@ For anyone following US gas and [[Liquefied Natural Gas|LNG]], this explains how
 | FSRUs on the German coast | 4 | units | 2026-10 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000208\|RBN Energy Blogcast 2:08]] |
 | German state stake in Uniper | 99 | % | 2026-05 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000208\|RBN Energy Blogcast 2:08]] |
 | Gas SEFE is ordered to procure and store by December 15 | 8 | TWh | 2026-12-15 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000316\|RBN Energy Blogcast 3:16]] |
-| Average Dunkelflaute duration | over 12 | hours | 2026 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624\|RBN Energy Blogcast 6:24]] |
+| Average [[Dunkelflaute]] duration | over 12 | hours | 2026 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624\|RBN Energy Blogcast 6:24]] |
 | Average interval between Dunkelflaute events | under 3 | days | 2026 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624\|RBN Energy Blogcast 6:24]] |
-| Domestic heat pumps added 2023 to 2025 | nearly 1.1 million | units | 2025 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624\|RBN Energy Blogcast 6:24]] |
+| Domestic [[Heat Pump\|heat pumps]] added 2023 to 2025 | nearly 1.1 million | units | 2025 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624\|RBN Energy Blogcast 6:24]] |
 | Planned Stade land-based [[Liquefied Natural Gas\|LNG]] import capacity, due 2029 | 1.29 | [[Billion Cubic Feet per Day\|Bcf/d]] | 2026-10 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624\|RBN Energy Blogcast 6:24]] |
 | Planned Brunsbuettel LNG import capacity, due 2027 | up to 0.9 | Bcf/d | 2026-10 | Germany | Richard Pratt | [[RBN Energy Blogcast 2026-10-08 Hazy Shade of Winter – EU to Miss Overall Natural Gas Storage Target (Transcript)#^t000624\|RBN Energy Blogcast 6:24]] |
 
@@ -192,4 +192,4 @@ For anyone following US gas and [[Liquefied Natural Gas|LNG]], this explains how
 - Will the 8 TWh SEFE mandate be enough to change Germany's position, and will it be repeated next year?
 - Would German industrial demand recover if gas prices fell, removing the demand-side buffer?
 - To what extent will Russian pipeline gas, including repaired Nord Stream lines, return to Europe?
-- Can Dunkelflaute-driven [[Power Burn|gas burn]] offset the demand relief from a mild El Nino winter?
+- Can [[Dunkelflaute]]-driven [[Power Burn|gas burn]] offset the demand relief from a mild El Nino winter?

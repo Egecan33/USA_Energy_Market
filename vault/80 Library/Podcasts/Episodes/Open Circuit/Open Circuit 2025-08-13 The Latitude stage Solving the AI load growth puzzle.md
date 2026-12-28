@@ -96,7 +96,7 @@ It gives planners two usable tools: a way to discount a [[Load Interconnection Q
   > the potential [[Stranded Cost|stranded asset]] risk is the single biggest systemic risk in my head
 - Past load growth came from a mass market whose uses offset each other. Growth led by one industry removes that load diversity, and some local planners may face a peak that is up to 60% a single industry. (Anuja Ratnayake, [[Open Circuit 2025-08-13 The Latitude stage Solving the AI load growth puzzle (Transcript)#^t003741|Open Circuit 37:41]]; mechanism, high confidence)
   > local planners who have to plan a system that can have 60% of their [[Peak Demand|peak load]] coming from a single industry
-- Lacey opens by saying AI capital spending passed US consumer spending in the prior two quarters. As worded this is almost certainly wrong; from outside knowledge, the usual comparison is their contribution to GDP growth, not their size. (Stephen Lacey, [[Open Circuit 2025-08-13 The Latitude stage Solving the AI load growth puzzle (Transcript)#^t000002|Open Circuit 0:02]]; fact, low confidence)
+- Lacey opens by saying AI capital spending passed US consumer spending in the prior two quarters. As worded this is almost certainly wrong; the usual comparison is their contribution to GDP growth, not their size. Checked 2026-12-28 against Fortune (August 6, 2025), which cites a Renaissance Macro Research estimate of that contribution. (Stephen Lacey, [[Open Circuit 2025-08-13 The Latitude stage Solving the AI load growth puzzle (Transcript)#^t000002|Open Circuit 0:02]]; fact, low confidence)
   > In the last two quarters, capital spending on AI has blown past consumer spending
 
 ## Numbers

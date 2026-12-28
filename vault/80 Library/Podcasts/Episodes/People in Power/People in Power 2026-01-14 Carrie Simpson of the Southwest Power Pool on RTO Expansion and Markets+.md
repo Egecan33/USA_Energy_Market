@@ -29,7 +29,7 @@ updated: '2026-12-28'
 
 > [[Southwest Power Pool|SPP]] markets chief Carrie Simpson explains two separate western offers: an [[Regional Transmission Organization|RTO]] that spans both interconnections from April 2026, and [[Markets+]], a contract [[Day-Ahead Market|day-ahead market]] due in October 2027.
 
-[[People in Power]] · 2026-01-14 · Guests: [[Carrie Simpson]] (Vice president of markets, Southwest Power Pool) · [Listen](https://share.transistor.fm/s/c054f4f8) · [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)|Transcript]]
+[[People in Power]] · 2026-01-14 · Guests: [[Carrie Simpson]] (Vice president of markets; formerly at Enron, [[Invenergy]] and [[Xcel Energy]] Colorado, Southwest Power Pool) · [Listen](https://share.transistor.fm/s/c054f4f8) · [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)|Transcript]]
 
 ## Summary
 
@@ -37,7 +37,7 @@ Abigail Sawyer interviews Carrie Simpson, vice president of markets at the [[Sou
 
 ## Why It Matters
 
-It is a clear, first-hand map of what [[Southwest Power Pool|SPP]] is selling in the West, which matters for anyone tracking the choice between [[Markets+]] and [[California Independent System Operator|CAISO]]'s [[Extended Day-Ahead Market]]. The funding model, the bundled design and the gap for [[Xcel Energy|Xcel]]'s Colorado utility between April 2026 and October 2027 are concrete commercial details. Simpson runs the product she describes, so her view that the hurdles are mostly gone and that seams are manageable is a seller's view.
+It is a clear, first-hand map of what [[Southwest Power Pool|SPP]] is selling in the West, which matters for anyone tracking the choice between [[Markets+]] and [[California Independent System Operator|CAISO]]'s [[Extended Day-Ahead Market]]. The funding model, the bundled design and the gap for [[Xcel Energy|Xcel]]'s Colorado utility between April 2026 and October 2027 are concrete commercial details. Simpson runs the product she describes and once worked for Xcel Energy Colorado, a Markets+ funder, so her view that the hurdles are mostly gone and that seams are manageable is a seller's view.
 
 ## Episode Map
 
@@ -73,7 +73,7 @@ It is a clear, first-hand map of what [[Southwest Power Pool|SPP]] is selling in
   > There are 38 plus balancing authorities across the Western interconnection
 - SPP needed $150 million of collateral to start building Markets+. About 11 funding parties, several of them balancing authorities, posted it so that SPP could borrow for staff, software and hardware. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t001629|People in Power 16:29]]; number, high confidence)
   > we needed 150 million dollars of collateral to start building this
-- Once Markets+ goes live in October 2027, everyone taking part repays its development cost through the market's administrative charge, so early funders carry the credit risk and later users share the bill. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t001629|People in Power 16:29]]; mechanism, medium confidence)
+- Once Markets+ goes live in October 2027, everyone taking part in the market helps pay off its development cost through the market's administrative charge, not only the parties that posted collateral. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t001629|People in Power 16:29]]; mechanism, medium confidence)
   > that will be paid for through the administrative costs of the market
 - More than 40 parties, including non-profit groups that sign a stakeholder agreement, had votes or working group seats in Markets+ governance in January 2026. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t001734|People in Power 17:34]]; number, high confidence)
   > we have over 40 parties participating in the governance
@@ -91,10 +91,14 @@ It is a clear, first-hand map of what [[Southwest Power Pool|SPP]] is selling in
   > we will have taken over the BA process and the generation interconnection process and the transmission service process
 - Markets+ participants voted for one [[Resource Adequacy|resource adequacy requirement]] so that every member counts and accredits resources the same way, and chose the existing [[Western Resource Adequacy Program]] instead of creating a new one. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t003124|People in Power 31:24]]; fact, high confidence)
   > the parties voted to have wrap be the uniform RA program for everybody in markets plus
-- SPP's Western Energy Imbalance Service market ends in April 2026 because almost all its members join the RTO. [[Xcel Energy]]'s Colorado utility is the exception and has signed on to fund and join Markets+ in 2027. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t003334|People in Power 33:34]]; fact, high confidence)
+- SPP's Western Energy Imbalance Service market ends in April 2026 because nearly all its members join the RTO. [[Xcel Energy]]'s Colorado utility is the exception; it has filed to join Markets+, signed the phase two funding and is due to enter in the first wave. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t003334|People in Power 33:34]]; fact, high confidence)
   > recently filed to join the Markets Plus and signed the phase two funding process
 - To bridge the gap until Markets+ opens, SPP filed at [[Federal Energy Regulatory Commission|FERC]] for real-time dispatchable transactions, which would let an outside entity such as Xcel Energy Colorado offer a dynamic, price-based schedule into the RTO. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t003334|People in Power 33:34]]; mechanism, high confidence)
   > something called real-time dispatchable transactions, which is a market design to enable an entity like Excel Energy Colorado
+- Simpson says most of the hurdles to western regional markets, such as fear of working with a broader market, have gone, because of experience with imbalance markets and because changing portfolios make diversity more valuable. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t003622|People in Power 36:22]]; opinion, low confidence)
+  > a lot of those hurdles that may have existed
+- CAISO's [[Extended Day-Ahead Market]] is described by those involved as a la carte: a utility can stay in the imbalance market without the [[Day-Ahead Market|day-ahead market]] and bring its own form of resource adequacy. Markets+ is more all in. (Abigail Sawyer, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t002811|People in Power 28:11]]; fact, medium confidence)
+  > you can be in the energy and balance market and not join the day ahead
 
 ## Numbers
 
@@ -112,9 +116,9 @@ It is a clear, first-hand map of what [[Southwest Power Pool|SPP]] is selling in
 
 ## Mental Models
 
-- **Two swimming pools joined by hoses:** The Eastern and Western Interconnections are separate pools of synchronized power, and the DC ties are hoses between them. One market can price both, but the hoses limit how much can move. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t000608|People in Power 6:08]])
+- **Two swimming pools joined by hoses:** The Eastern and Western Interconnections are electrically separate, like two swimming pools side by side, and the DC ties are hoses that can move power between them. [[Southwest Power Pool|SPP]] will clear one market across both. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t000608|People in Power 6:08]])
 - **Building a market like a house:** Settle who decides, then draw the design and get the regulator's approval, then finance and build, then move in and repay the loan through use. Each phase needs a different level of commitment from participants. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t001524|People in Power 15:24]])
-- **Count the seams that already exist:** The right baseline for a new market boundary is the number of boundaries in place today, not a single perfect market. Two large markets can still mean fewer seams than dozens of balancing authorities. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t002442|People in Power 24:42]])
+- **Count the seams that already exist:** Judge a new market boundary against the boundaries in place today. The West already has at least 38 between balancing authorities, and what matters is more efficiency between neighbors, whatever the number of markets. (Carrie Simpson, [[People in Power 2026-01-14 Carrie Simpson of the Southwest Power Pool on RTO Expansion and Markets+ (Transcript)#^t002442|People in Power 24:42]])
 
 ## Predictions
 

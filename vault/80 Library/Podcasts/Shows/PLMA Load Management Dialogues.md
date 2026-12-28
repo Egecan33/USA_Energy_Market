@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -38,7 +38,7 @@ Industry group that promotes [[Load Flexibility|load flexibility]].
 - Catalogued episodes: 30
 - Episode notes: 2
 - Transcripts: 2
-- Mined episodes: 0
+- Mined episodes: 2
 
 ## Episodes
 

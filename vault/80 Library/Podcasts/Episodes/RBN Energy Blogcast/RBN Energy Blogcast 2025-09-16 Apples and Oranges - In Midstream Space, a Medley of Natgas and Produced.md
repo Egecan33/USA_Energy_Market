@@ -21,17 +21,17 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[RBN Energy|RBN]]'s review of third-quarter 2025 midstream deals finds buyers seeking scale and core areas, led by Western Midstream's $2 billion purchase of Aris Water and WaterBridge's planned IPO in produced water.
+> [[RBN Energy|RBN]]'s review of third-quarter 2025 midstream deals finds buyers seeking scale and core areas, led by Western Midstream's $2 billion purchase of Aris Water and WaterBridge's planned IPO in [[Produced Water|produced water]].
 
 [[RBN Energy Blogcast]] · 2025-09-16 · [Listen](https://rbn-polly.s3.amazonaws.com/a5d285be-9653-49d2-82a4-5a3a8bf9d330_compiled.mp3) · [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)|Transcript]]
 
 ## Summary
 
-This is an audio reading of an [[RBN Energy]] blog by Housley Carr that lists the main midstream deals of the third quarter of 2025. Its thesis is that a mixed set of transactions shares two themes: bigger is better, and companies are concentrating on core areas. Produced water, the salty water that comes up with oil and gas, takes the lead. Western Midstream agreed in August to buy Aris Water Solutions for about $2 billion including debt, in what may be the most valuable purchase of a produced water specialist to date. The two [[Delaware Basin]] systems complement each other, since Western Midstream's network is mostly in Texas and Aris's is mostly in southeastern New Mexico. The buyer says the combination covers gathering, disposal, recycling, reuse and long-haul transport through its Pathfinder pipeline, due in January 2027, and adds underground pore space at a New Mexico ranch. WaterBridge, described as the largest US produced water network, set terms for an IPO that would raise about $500 million at a market value near $2.1 billion. On the hydrocarbon side, Harvest Midstream is paying $1 billion for [[MPLX]]'s gas gathering and processing assets in the [[Uinta Basin|Uinta]] and Green River basins, while MPLX is buying Northwind Midstream, a sour gas system in New Mexico, for $2.375 billion. Two deals have only loose midstream links: Spire is acquiring Piedmont's Tennessee [[Local Distribution Company|gas utility]] from [[Duke Energy]] for $2.48 billion, and [[Baker Hughes]] is acquiring Chart Industries for $13.8 billion. The blog reports announced terms and company statements and offers little analysis of price or risk.
+This is an audio reading of an [[RBN Energy]] blog by Housley Carr that lists the main midstream deals of the third quarter of 2025. Its thesis is that a mixed set of transactions shares two themes: bigger is better, and companies are concentrating on core areas. [[Produced Water|Produced water]], the salty water that comes up with oil and gas, takes the lead. Western Midstream agreed in August to buy Aris Water Solutions for about $2 billion including debt, in what may be the most valuable purchase of a produced water specialist to date. The two [[Delaware Basin]] systems complement each other, since Western Midstream's network is mostly in Texas and Aris's is mostly in southeastern New Mexico. The buyer says the combination covers gathering, disposal, recycling, reuse and long-haul transport through its Pathfinder pipeline, due in January 2027, and adds underground pore space at Aris's McNeil Ranch. WaterBridge, described as the largest US produced water network, set terms for an IPO that would raise about $500 million at a market value near $2.1 billion. On the hydrocarbon side, Harvest Midstream is paying $1 billion for [[MPLX]]'s gas gathering and processing assets in the [[Uinta Basin|Uinta]] and Green River basins, while MPLX is buying Northwind Midstream, a sour gas system in New Mexico, for $2.375 billion. Two deals have only loose midstream links: Spire is acquiring Piedmont's Tennessee [[Local Distribution Company|gas utility]] from [[Duke Energy]] for $2.48 billion, and [[Baker Hughes]] is acquiring Chart Industries for $13.8 billion. The blog reports announced terms and company statements and offers little analysis of price or risk.
 
 ## Why It Matters
 
-It puts size and price markers on produced water as a business of its own, with pipelines and pore space for disposal treated as valuable assets in the [[Delaware Basin]]. The [[MPLX]] pair is a clean example of a portfolio swap, selling Rockies gas assets while buying sour gas capacity in New Mexico. The figures come from company announcements and most deals had not closed at the time.
+It puts size and price markers on [[Produced Water|produced water]] as a business of its own, with pipelines and pore space for disposal treated as valuable assets in the [[Delaware Basin]]. The [[MPLX]] pair is a clean example of a portfolio swap, selling Rockies gas assets while buying sour gas capacity in New Mexico. The figures come from company announcements and most deals had not closed at the time.
 
 ## Episode Map
 
@@ -45,7 +45,7 @@ It puts size and price markers on produced water as a business of its own, with 
 
 - Midstream deals in the third quarter of 2025 varied widely but shared two themes: companies want scale, and they are concentrating on core areas. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000002|RBN Energy Blogcast 0:02]]; opinion, medium confidence)
   > zeroing in on core areas is key
-- Western Midstream agreed on August 6, 2025 to buy Aris Water Solutions for about $2 billion, made up of $1.5 billion in equity and cash and about $500 million of assumed debt; it may be the most valuable purchase of a produced water specialist to date. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000106|RBN Energy Blogcast 1:06]]; fact, high confidence)
+- Western Midstream agreed on August 6, 2025 to buy Aris Water Solutions for about $2 billion, made up of $1.5 billion in equity and cash and about $500 million of assumed debt; it may be the most valuable purchase of a [[Produced Water|produced water]] specialist to date. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000106|RBN Energy Blogcast 1:06]]; fact, high confidence)
   > it will buy Aris Water Solutions in a deal valued at about $2 billion
 - Western Midstream runs about 830 miles of produced water pipeline and just over 2 million barrels a day of disposal capacity, mostly on the Texas side of the [[Delaware Basin]]. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000212|RBN Energy Blogcast 2:12]]; number, high confidence)
   > a combined capacity of just over 2 million barrels per day
@@ -57,7 +57,7 @@ It puts size and price markers on produced water as a business of its own, with 
   > a combination of crude oil, gas and produced water gathering services
 - WaterBridge, described as the largest US produced water network, set IPO terms in September 2025 to raise $500 million at $17 to $20 a share, for a market value of about $2.1 billion at the midpoint. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000440|RBN Energy Blogcast 4:40]]; fact, high confidence)
   > would command a market value of $2.1 billion
-- WaterBridge's proposed Speedway project would send produced water through twin 30-inch lines to about 4 million barrels a day of pore space outside the Delaware Basin, partly under land owned by its affiliate LandBridge. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000552|RBN Energy Blogcast 5:52]]; fact, medium confidence)
+- WaterBridge's proposed Speedway project would send produced water through twin 30-inch lines to about 4 million barrels a day of pore space outside the Delaware Basin, partly under land owned by its affiliate LandBridge. It could come online as soon as the fourth quarter of 2025. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000552|RBN Energy Blogcast 5:52]]; fact, medium confidence)
   > dual 30-inch diameter produced water pipelines
 - Harvest Midstream agreed in August 2025 to buy [[MPLX]]'s gas gathering and processing network in the [[Uinta Basin|Uinta]] and Green River basins for $1 billion, including 345 and 500 million cubic feet a day of processing capacity. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000703|RBN Energy Blogcast 7:03]]; fact, high confidence)
   > 345 million cubic feet per day of gas processing capacity
@@ -73,7 +73,7 @@ It puts size and price markers on produced water as a business of its own, with 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
 | Value of Western Midstream's purchase of Aris Water Solutions, including debt | about 2 | billion dollars | 2025-08-06 | [[Delaware Basin]] | Housley Carr | [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000106\|RBN Energy Blogcast 1:06]] |
-| Initial capacity of the Pathfinder produced water pipeline | 800,000 | barrels per day | 2027-01 | Texas | Housley Carr | [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000212\|RBN Energy Blogcast 2:12]] |
+| Initial capacity of the Pathfinder [[Produced Water\|produced water]] pipeline | 800,000 | barrels per day | 2027-01 | Texas | Housley Carr | [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000212\|RBN Energy Blogcast 2:12]] |
 | WaterBridge produced water handling capacity | over 4.5 | million barrels per day | 2025-09 | United States | Housley Carr | [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000552\|RBN Energy Blogcast 5:52]] |
 | WaterBridge produced water pipelines | about 2,500 | miles | 2025-09 | United States | Housley Carr | [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000552\|RBN Energy Blogcast 5:52]] |
 | WaterBridge market value at the midpoint of its IPO price range | 2.1 | billion dollars | 2025-09-08 | United States | Housley Carr | [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000440\|RBN Energy Blogcast 4:40]] |
@@ -85,7 +85,7 @@ It puts size and price markers on produced water as a business of its own, with 
 
 ## Predictions
 
-- [ ] Western Midstream's Pathfinder produced water pipeline will come online in January 2027 with initial capacity of 800,000 barrels a day, by the company's plan. **Deadline:** 2027-01. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000212|RBN Energy Blogcast 2:12]])
+- [ ] Western Midstream's Pathfinder [[Produced Water|produced water]] pipeline will come online in January 2027 with initial capacity of 800,000 barrels a day, by the company's plan. **Deadline:** 2027-01. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000212|RBN Energy Blogcast 2:12]])
   > will come online in January 2027 and have an initial capacity of 800,000 barrels per day
 - [ ] Western Midstream's purchase of Aris Water Solutions is expected to close in the fourth quarter of 2025. **Deadline:** 2025-12-31. (Housley Carr, [[RBN Energy Blogcast 2025-09-16 Apples and Oranges - In Midstream Space, a Medley of Natgas and Produced (Transcript)#^t000212|RBN Energy Blogcast 2:12]])
   > The transaction is expected to close in Q4 2025
@@ -93,7 +93,7 @@ It puts size and price markers on produced water as a business of its own, with 
 ## Concepts
 
 - [[Gathering System]]
-- Produced Water
+- [[Produced Water]]
 - Saltwater Disposal Well
 - Pore Space
 - [[Pipeline Open Season]]
@@ -127,6 +127,6 @@ It puts size and price markers on produced water as a business of its own, with 
 
 ## Open Questions
 
-- What multiples of earnings did produced water networks fetch compared with gas gathering systems?
+- What multiples of earnings did [[Produced Water|produced water]] networks fetch compared with gas gathering systems?
 - How much of the pore space outside the [[Delaware Basin]] can be permitted for disposal, and at what cost?
 - Why did [[MPLX]] sell Rockies gas assets while buying sour gas treatment in New Mexico?

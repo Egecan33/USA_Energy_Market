@@ -133,7 +133,7 @@ Robb states the change in method behind much of [[North American Electric Reliab
 - [[Offshore Wind Power]]
 - [[Inverter-Based Resource]]
 - [[Inertia]]
-- Essential Reliability Services
+- [[Essential Reliability Services]]
 - [[Battery Energy Storage System]]
 - [[Net Load Ramp]]
 - [[Duck Curve]]
@@ -141,7 +141,7 @@ Robb states the change in method behind much of [[North American Electric Reliab
 - [[Common-Mode Tripping]]
 - [[Mandatory Reliability Standard]]
 - [[Category 2 Generator Owner]]
-- Generator Weatherization
+- [[Generator Weatherization]]
 - [[Missing Money]]
 - [[Firm Fuel]]
 - [[Interruptible Transportation]]

@@ -46,7 +46,7 @@ Hosted by [[BloombergNEF]]'s founder; pro-[[Electrification|electrification]] an
 - Catalogued episodes: 314
 - Episode notes: 1
 - Transcripts: 1
-- Mined episodes: 0
+- Mined episodes: 1
 
 ## Episodes
 

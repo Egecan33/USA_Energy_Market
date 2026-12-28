@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Rich Dovere, who built C2 Energy Capital and sold it to EDPR in 2021, now runs Dispatch Energy, which invests in power projects under $100 million each. He says power at the point of consumption is a better answer than new transmission in many places, and that the sector's fundamentals do not depend on tax credits. He calls the [[Inflation Reduction Act]] badly written and the 2025 reconciliation bill an overreaction, and doubts that the credits are gone for good. [[Interconnection]] that once took 45 to 60 days now takes two to four years, partly because small projects wait in the same line as gigawatt requests. Tariffs and foreign-entity rules cannot be squared with cheap power. For capital, the easiest target is buying platforms with operating assets and good people, because the sector overheated and many owners are leaving. He warns that financial investors who write a [[Preferred Equity|preferred equity]] check and leave the same managers in place will fail again. Distributed projects looked better than utility-scale ones at project level, yet the premium was lost at platform level. Storage is a huge technical fit, but at his earlier firm it took about 90% of customer talks for 10% to 20% of the value, so he stopped selling it. Fuel cells interest him more: Dispatch has just switched on a 4 MW unit in Bridgeport, Connecticut, and he points to a 30% credit for them in the reconciliation bill. He closes by calling the IRA a transfer from taxpayers to a small group of developers, himself included, and by arguing that property tax is the community benefit the sector fails to explain.
+Rich Dovere, who built C2 Energy Capital and sold it to EDPR in 2021, now runs Dispatch Energy, which invests in power projects under $100 million each. He says power at the point of consumption is a better answer than new transmission in many places, and that the sector's fundamentals do not depend on tax credits. He calls the [[Inflation Reduction Act]] badly written and the 2025 [[Budget Reconciliation|reconciliation bill]] an overreaction, and doubts that the credits are gone for good. [[Interconnection]] that once took 45 to 60 days now takes two to four years, partly because small projects wait in the same line as gigawatt requests. Tariffs and foreign-entity rules cannot be squared with cheap power. For capital, the easiest target is buying platforms with operating assets and good people, because the sector overheated and many owners are leaving. He warns that financial investors who write a [[Preferred Equity|preferred equity]] check and leave the same managers in place will fail again. Distributed projects looked better than utility-scale ones at project level, yet the premium was lost at platform level. Storage is a huge technical fit, but at his earlier firm it took about 90% of customer talks for 10% to 20% of the value, so he stopped selling it. Fuel cells interest him more: Dispatch has just switched on a 4 MW unit in Bridgeport, Connecticut, and he points to a 30% credit for them in the reconciliation bill. He closes by calling the IRA a transfer from taxpayers to a small group of developers, himself included, and by arguing that property tax is the community benefit the sector fails to explain.
 
 ## Why It Matters
 
@@ -42,8 +42,8 @@ It is a rare admission from a beneficiary that IRA value went into development f
 ## Episode Map
 
 - [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000004|0:04]] **From C2 to Dispatch:** Dovere built the C2 distributed platform, sold it to EDPR in 2021 and later started Dispatch.
-- [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000329|3:29]] **Where to invest:** Commercial solar under 20 MW, fuel cells and combined heat and power, in projects below $100 million.
-- [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000635|6:35]] **Life after the tax credits:** The firm kept its strategy through the reconciliation bill because demand for power, not credits, drives the thesis.
+- [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000329|3:29]] **Where to invest:** Commercial solar under 20 MW, fuel cells and [[Combined Heat and Power|combined heat and power]], in projects below $100 million.
+- [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000635|6:35]] **Life after the tax credits:** The firm kept its strategy through the [[Budget Reconciliation|reconciliation bill]] because demand for power, not credits, drives the thesis.
 - [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000838|8:38]] **Data centers and power at the load:** Dispatch does not chase data centers, which it finds crowded, but sees policy moving toward generation at the point of use.
 - [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t001211|12:11]] **[[Interconnection]] delays:** Timelines went from weeks to years; Dovere blames complexity more than bad faith and expects slow progress.
 - [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t001527|15:27]] **Tariffs, foreign-entity rules and cost:** Trade limits and low-cost power are incompatible goals.
@@ -56,9 +56,9 @@ It is a rare admission from a beneficiary that IRA value went into development f
 
 - Dispatch Energy targets what it calls middle-market power infrastructure: transactions with individual project sizes below $100 million. (Rich Dovere, [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000329|Currents 3:29]]; fact, high confidence)
   > we're focused on transactions that are sub 100 million individual project sizes
-- Gas-powered distributed equipment such as fuel cells and combined heat and power was disregarded in the ESG era and is now a growth area for distributed generation investors. (Rich Dovere, [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000329|Currents 3:29]]; opinion, medium confidence)
+- Gas-powered distributed equipment such as fuel cells and [[Combined Heat and Power|combined heat and power]] was disregarded in the ESG era and is now a growth area for distributed generation investors. (Rich Dovere, [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000329|Currents 3:29]]; opinion, medium confidence)
   > sort of disregarded in the the I'll call it the ESG era is our work at fuel cells
-- Dovere thinks the [[Inflation Reduction Act]] was not well written, that the 2025 reconciliation bill overreacted to it, and that the end of solar and wind tax credits may not be permanent. (Rich Dovere, [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000635|Currents 6:35]]; opinion, medium confidence)
+- Dovere thinks the [[Inflation Reduction Act]] was not well written, that the 2025 [[Budget Reconciliation|reconciliation bill]] overreacted to it, and that the end of solar and wind tax credits may not be permanent. (Rich Dovere, [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t000635|Currents 6:35]]; opinion, medium confidence)
   > I think that the IRA was not particularly well written. And I think that the reconciliation bill is an overreaction
 - Where building transmission is hard, a [[Distributed Energy Resource|distributed resource]] can serve the same need at much lower cost, so utilities, state commissions and the federal government will design more incentives around that substitution. (Rich Dovere, [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t001110|Currents 11:10]]; forecast, medium confidence)
   > if you could put a distributed solution in place, it's probably going to be a lot less expensive
@@ -106,7 +106,7 @@ It is a rare admission from a beneficiary that IRA value went into development f
 | Share of commercial customer talks taken up by storage | about 90 | percent |  | United States | Rich Dovere | [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t002537\|Currents 25:37]] |
 | Storage share of deal value in those talks | 10 to 20 | percent |  | United States | Rich Dovere | [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t002537\|Currents 25:37]] |
 | Size of Dispatch Energy's first fuel cell project | 4 | MW | 2026-03 | Bridgeport, Connecticut | Rich Dovere | [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t002638\|Currents 26:38]] |
-| Tax credit for fuel cells in the reconciliation bill | 30 | percent | 2026-03 | United States | Rich Dovere | [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t002638\|Currents 26:38]] |
+| Tax credit for fuel cells in the [[Budget Reconciliation\|reconciliation bill]] | 30 | percent | 2026-03 | United States | Rich Dovere | [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t002638\|Currents 26:38]] |
 | Customer savings on older [[Behind-the-Meter Solar\|distributed solar]] contracts | 40 to 50 | percent | 2026-03 | United States | Rich Dovere | [[Currents 2026-03-19 Ep340 Distributed Generation in a Constrained Grid (Transcript)#^t003312\|Currents 33:12]] |
 
 ## Mental Models
@@ -138,7 +138,7 @@ It is a rare admission from a beneficiary that IRA value went into development f
 - [[Behind-the-Meter Solar]]
 - [[Behind-the-Meter Storage]]
 - [[Investment Tax Credit]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Power Purchase Agreement]]
 - [[Interconnection Queue]]
 - [[Generator Interconnection]]

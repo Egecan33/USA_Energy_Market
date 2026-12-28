@@ -48,7 +48,7 @@ It gives a usable cost and [[Revenue Stacking|revenue stack]] for mid-size custo
 - [[Catalyst with Shayle Kann 2026-07-30 The commercial battery comeback (Transcript)#^t001619|16:19]] **The saturation counterargument:** [[Electric Reliability Council of Texas|ERCOT]] batteries have held prices down, so owners help the grid without being paid much for it.
 - [[Catalyst with Shayle Kann 2026-07-30 The commercial battery comeback (Transcript)#^t001933|19:33]] **Tax credits and hardware costs:** The storage tax credit survived the 2025 law and hardware fell 30% to 40%, but products between 100 kW and 1 MW are scarce.
 - [[Catalyst with Shayle Kann 2026-07-30 The commercial battery comeback (Transcript)#^t002448|24:48]] **Why C&I could grow fastest:** Queue waits of four to nine years block new utility-scale batteries; Kann replies that the queue is long because many projects are already in it.
-- [[Catalyst with Shayle Kann 2026-07-30 The commercial battery comeback (Transcript)#^t002651|26:51]] **Soft costs, AI and customer acquisition:** Hade splits an $800/kWh project into its parts and explains how agents, repetition and a clearer offer shrink the soft half.
+- [[Catalyst with Shayle Kann 2026-07-30 The commercial battery comeback (Transcript)#^t002651|26:51]] **[[Soft Costs|Soft costs]], AI and customer acquisition:** Hade splits an $800/kWh project into its parts and explains how agents, repetition and a clearer offer shrink the soft half.
 - [[Catalyst with Shayle Kann 2026-07-30 The commercial battery comeback (Transcript)#^t003416|34:16]] **[[Bring Your Own New Capacity|Bring your own capacity]] and scale:** Hyperscalers think in gigawatts, so single-site batteries matter to them only when an aggregator bundles and accredits them.
 
 ## Key Claims
@@ -154,7 +154,7 @@ It gives a usable cost and [[Revenue Stacking|revenue stack]] for mid-size custo
 - [[Investment Tax Credit]]
 - [[Domestic Content Bonus]]
 - [[Energy Community Bonus]]
-- Soft Costs
+- [[Soft Costs]]
 - [[Interconnection Queue]]
 - [[Virtual Power Plant]]
 - [[DER Aggregation]]

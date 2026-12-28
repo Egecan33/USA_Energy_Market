@@ -9,7 +9,7 @@ transcript: '[[Transmission 2025-06-18 Unlocking capital for battery projects in
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 [[Transmission]] · 2025-06-18 · [Listen](https://modoenergy.com/public-podcast?wchannelid=vtx0dp52da&wmediaid=axyz97ff55) · [[Transmission 2025-06-18 Unlocking capital for battery projects in the NEM with Niall Brady (Head of 2 (Transcript)|Transcript]]
@@ -34,7 +34,7 @@ In this episode you’ll learn:
 
 Lessons from Australia’s earliest solar-storage hybrids and how their financing models have evolved with falling capex and sharper price spreads
 
-• The next frontiers for green finance, from [[Long-Duration Energy Storage|long-duration storage]] to regional microgrids and community energy hubs
+• The next frontiers for green finance, from [[Long-Duration Energy Storage|long-duration storage]] to regional [[Microgrid|microgrids]] and community energy hubs
 
 About our guest
 

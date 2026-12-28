@@ -38,7 +38,7 @@ Recorded live at [[Wood Mackenzie]]'s solar and storage summit in April 2025, th
 
 ## Why It Matters
 
-It records what the solar trade group's chief expected from Congress in April 2025, which makes it useful for scoring industry judgment. Outside knowledge, not in the episode: the tax law signed in July 2025 ended wind and solar credits much sooner than she expected. Both guests have a stake, since [[Solar Energy Industries Association|SEIA]] lobbies for the credits and Zitara sells battery software and is advertised in the episode.
+It records what the solar trade group's chief expected from Congress in April 2025, which makes it useful for scoring industry judgment. Checked 2026-12-28 against [[IRS Notice 2025-42]]: the tax law of [[Wind and Solar Construction-Start Deadline|July 4]], 2025 ends the credits for wind and solar [[Placed-in-Service Date|placed in service]] after 2027, unless construction begins by July 4, 2026. That is a harder cut than she expected. Both guests have a stake, since [[Solar Energy Industries Association|SEIA]] lobbies for the credits and Zitara sells battery software and is advertised in the episode.
 
 ## Episode Map
 
@@ -47,7 +47,7 @@ It records what the solar trade group's chief expected from Congress in April 20
 - [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t000938|9:38]] **Why batteries got so cheap:** Chinese overcapacity built for electric cars spilled into grid storage and drove costs down.
 - [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t001141|11:41]] **Solar trade cases and US factories:** Hopper separates dumping from injury and describes modules returning first, then cells and wafers.
 - [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t001447|14:47]] **Can the US make battery cells:** Volume, infrastructure and dependence on CATL's know-how make domestic [[Lithium Iron Phosphate Battery|LFP]] production hard.
-- [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t002118|21:18]] **What Congress will do to the tax credits:** Hopper expects survival with shorter terms and foreign entity limits, most likely by August.
+- [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t002118|21:18]] **What Congress will do to the tax credits:** Hopper expects survival with changes, possibly to the length of the term, plus foreign entity limits, most likely by August.
 - [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t002540|25:40]] **Life without the credits:** Srinivasan is sure storage thrives; Hopper expects a material drop, uneven across companies.
 - [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t002641|26:41]] **Five years out:** Hopper expects [[Interconnection|interconnection]], transmission and labor to be the limits, not demand.
 
@@ -83,6 +83,8 @@ It records what the solar trade group's chief expected from Congress in April 20
   > I can turn something around in a week and not a month
 - Tariffs do more to bring back production of residential and commercial batteries than grid-scale ones, because cells are a smaller part of those systems' cost and inverters and labor a larger part. (Shyam Srinivasan, [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t001447|Energy Gang 14:47]]; mechanism, medium confidence)
   > the cells themselves are a less significant portion of that project cost
+- The US government funded the invention of LFP battery chemistry and the work that made it usable in vehicles and on the grid, Srinivasan says, but the country lacked the persistence to bring it to scale, and China did so. (Shyam Srinivasan, [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t002016|Energy Gang 20:16]]; opinion, medium confidence)
+  > the American government funded the production invention of LFP
 - In April 2025 Hopper expected Congress to keep the investment and production tax credits but change them, possibly with a shorter term and with foreign entity limits, and thought the manufacturing credit was the safest. (Abigail Ross Hopper, [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t002118|Energy Gang 21:18]]; forecast, medium confidence)
   > at the end of the day have those tax credits intact, which I think will be the case, there will be changes
 - Few members of Congress understood in 2025 what tax credit [[Tax Credit Transfer|transferability]] does, so SEIA was teaching that it brings new money into many markets. (Abigail Ross Hopper, [[Energy Gang 2025-04-25 What do the tariff wars mean for low-carbon energy Recorded live at Wood (Transcript)#^t002225|Energy Gang 22:25]]; fact, medium confidence)

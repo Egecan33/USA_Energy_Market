@@ -29,7 +29,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[Wood Mackenzie]] sees about 220 GW of committed and near-committed US [[Computational Load|data center load]], thermal supply covers only a fraction, and [[American Council on Renewable Energy|ACORE]] argues policy, not capital or buyers, is the [[Transmission Congestion|binding constraint]].
@@ -52,7 +52,7 @@ It gives a dated, sourced sizing of US [[Computational Load|data center load]] (
 - [[Energy Gang 2026-02-27 Data centers are adding an extra 220 gigawatts of electricity demand in the US (Transcript)#^t001041|10:41]] **What a [[Co-Location|colocation]] data center needs:** Haubenstock explains Equinix's reliance on a reliable, low-cost grid, latency-driven siting near load, and why emergency backup cannot routinely provide grid flexibility.
 - [[Energy Gang 2026-02-27 Data centers are adding an extra 220 gigawatts of electricity demand in the US (Transcript)#^t001556|15:56]] **Federalism and quick fixes:** Haubenstock calls for [[Cooperative Federalism|cooperative federalism]], distributed storage bidding into capacity auctions and [[Grid-Enhancing Technology|advanced transmission technology]] to use existing capacity better.
 - [[Energy Gang 2026-02-27 Data centers are adding an extra 220 gigawatts of electricity demand in the US (Transcript)#^t001920|19:20]] **[[American Council on Renewable Energy|ACORE]] takeaways: demand and the three obstacles:** Ray Long cites 166 GW needed in four years, says capital and buyers are ready, and names permitting, trade policy and agency bottlenecks as the barriers, with 2025 rate increases as the affordability [[Signal Energy|signal]].
-- [[Energy Gang 2026-02-27 Data centers are adding an extra 220 gigawatts of electricity demand in the US (Transcript)#^t002532|25:32]] **Policy volatility and bipartisan consensus:** Crooks reports forum talk that AI's priority could anchor bipartisan energy policy; Long discusses permitting reform in the Senate, legislation versus [[Frequency Regulation|regulation]], and the end of zero-sum competition between resources.
+- [[Energy Gang 2026-02-27 Data centers are adding an extra 220 gigawatts of electricity demand in the US (Transcript)#^t002532|25:32]] **Policy volatility and bipartisan consensus:** Crooks reports forum talk that AI's priority could anchor bipartisan energy policy; Long discusses [[Permitting Reform|permitting reform]] in the Senate, legislation versus [[Frequency Regulation|regulation]], and the end of zero-sum competition between resources.
 - [[Energy Gang 2026-02-27 Data centers are adding an extra 220 gigawatts of electricity demand in the US (Transcript)#^t003538|35:38]] **China comparison and the message to Washington:** Long contrasts China's build-everything approach and transmission spending with the US and says policy is the only thing in the way.
 - [[Energy Gang 2026-02-27 Data centers are adding an extra 220 gigawatts of electricity demand in the US (Transcript)#^t004153|41:53]] **Startup founders:** Kimberly Johnston on [[Behind-the-Meter Solar|distributed solar]] and storage for critical facilities, Saxon Metzger on tribal and rural energy development, and Ebony Seymour on talent shortages and private equity's reluctance to fund upskilling.
 
@@ -177,7 +177,7 @@ It gives a dated, sourced sizing of US [[Computational Load|data center load]] (
 - [[National Environmental Policy Act]]
 - [[Energy Affordability]]
 - [[One Big Beautiful Bill Act]]
-- Permitting Reform
+- [[Permitting Reform]]
 
 ## Entities
 
@@ -209,4 +209,4 @@ It gives a dated, sourced sizing of US [[Computational Load|data center load]] (
 - How much of [[PJM Interconnection|PJM]]'s signed-up [[Large Load|large load]] survives accreditation and queue attrition, and does the [[PJM Capacity Price Collar|capacity price collar]] suppress the new entry needed to close the gap?
 - Which [[Data Center|data center]] types can offer real flexibility without compromising backup reserved for emergencies, and how should tariffs distinguish them?
 - Does Long's 166 GW in four years reconcile with [[Wood Mackenzie]]'s 220 GW pipeline and Shpitsberg's more than 100 GW over five years?
-- Will permitting reform legislation pass the Senate in 2026, and would it deliver the [[Project Certainty|permitting certainty]] for already-permitted projects that Long describes?
+- Will [[Permitting Reform|permitting reform]] legislation pass the Senate in 2026, and would it deliver the [[Project Certainty|permitting certainty]] for already-permitted projects that Long describes?

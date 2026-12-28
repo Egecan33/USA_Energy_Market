@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Esentia's CEO argues US-Mexico gas trade is mutually indispensable: Mexico needs cheap [[Waha Hub|Waha]] gas, and [[Permian Basin|Permian]] oil output needs Mexican pipelines to move [[Associated Natural Gas|associated gas]].
@@ -37,7 +37,7 @@ Daniel Bustos, CEO of Esentia, whose 1,200-mile system carries [[Waha Hub|Waha]]
 
 ## Why It Matters
 
-It frames Mexican pipeline exports as a [[Permian Basin|Permian]] oil-production dependency, not only a gas demand line. Anyone tracking [[Waha Hub|Waha]] basis, Permian takeaway, Pacific [[Liquefied Natural Gas|LNG]] or USMCA risk gets a concrete demand map and a testable claim about how quickly oil output would suffer if the outlet closed. The numbers come from an interested pipeline owner and need independent checking.
+It frames [[US-Mexico Pipeline Gas Exports|Mexican pipeline exports]] as a [[Permian Basin|Permian]] oil-production dependency, not only a gas demand line. Anyone tracking [[Waha Hub|Waha]] basis, Permian takeaway, Pacific [[Liquefied Natural Gas|LNG]] or USMCA risk gets a concrete demand map and a testable claim about how quickly oil output would suffer if the outlet closed. The numbers come from an interested pipeline owner and need independent checking.
 
 ## Episode Map
 
@@ -193,7 +193,7 @@ It frames Mexican pipeline exports as a [[Permian Basin|Permian]] oil-production
 ## Open Questions
 
 - What inputs and method sit behind Esentia's estimate that a 2 [[Billion Cubic Feet per Day|Bcf/d]] [[Permian Basin|Permian]]-to-Pacific pipeline supports about $90 billion of oil investment?
-- How quickly would Permian wells really shut in if Mexican pipeline exports stopped, and how much could flows be redirected to other outlets?
+- How quickly would Permian wells really shut in if [[US-Mexico Pipeline Gas Exports|Mexican pipeline exports]] stopped, and how much could flows be redirected to other outlets?
 - Can Mexico agree a [[Hydraulic Fracturing|fracking]] structure, particularly on water and community relations, that enables domestic shale production?
 - Will Pacific [[Liquefied Natural Gas|LNG]] terminals in Mexico reach a [[Final Investment Decision|final investment decision]], and can [[Waha Hub|Waha]] gas be delivered competitively enough to justify them?
 - How much will renewables and transmission constraints offset Mexico's forecast gas growth?

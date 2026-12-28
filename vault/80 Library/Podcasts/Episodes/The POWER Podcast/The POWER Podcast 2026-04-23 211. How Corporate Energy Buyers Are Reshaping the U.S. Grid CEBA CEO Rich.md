@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[Corporate Energy Buyers Association|CEBA]]'s Rich Powell argues large buyers now need one deal that brings firm capacity and clean attributes together, because utilities increasingly make [[Large Load Interconnection|load interconnection]] depend on what a buyer brings to the grid.
@@ -102,7 +102,7 @@ It shows how the largest US electricity buyers are changing what they contract f
   > up something like 9% for solar year-on-year between '24 and '25 and 16% for wind
 - Powell says new combined-cycle gas plant capex is at least four times what it was and gas fuel about 50% more than $2/[[Million British Thermal Units|MMBtu]], so new gas is generally still more expensive than solar and wind PPAs; the transcript's original capex figure is garbled. (Rich Powell, [[The POWER Podcast 2026-04-23 211. How Corporate Energy Buyers Are Reshaping the U.S. Grid CEBA CEO Rich (Transcript)#^t003049|The POWER Podcast 30:49]]; opinion, low confidence)
   > gas is at least four times that expensive on a CapEx basis now
-- Powell's top policy ask is federal legislation codifying permitting reform, including [[National Environmental Policy Act|NEPA]] streamlining, judicial review changes, mandatory transmission planning and [[Project Certainty|permit certainty]], because administrative changes are not durable. (Rich Powell, [[The POWER Podcast 2026-04-23 211. How Corporate Energy Buyers Are Reshaping the U.S. Grid CEBA CEO Rich (Transcript)#^t003332|The POWER Podcast 33:32]]; opinion, high confidence)
+- Powell's top policy ask is federal legislation codifying [[Permitting Reform|permitting reform]], including [[National Environmental Policy Act|NEPA]] streamlining, judicial review changes, mandatory transmission planning and [[Project Certainty|permit certainty]], because administrative changes are not durable. (Rich Powell, [[The POWER Podcast 2026-04-23 211. How Corporate Energy Buyers Are Reshaping the U.S. Grid CEBA CEO Rich (Transcript)#^t003332|The POWER Podcast 33:32]]; opinion, high confidence)
   > those things won't be sticky unless they're codified in legislation going forward
 
 ## Numbers
@@ -143,7 +143,7 @@ It shows how the largest US electricity buyers are changing what they contract f
 - **Whether data centers raise residential bills:** [[Large Load|Large loads]] that pay their full cost to serve and add to the cost-recovery denominator can lower overall rates, as [[Dominion Energy|Dominion]]'s Virginia territory shows. Against: Concerns that data centers push grid costs onto residential customers, which the [[Ratepayer Protection Pledge]] responds to. (Rich Powell, [[The POWER Podcast 2026-04-23 211. How Corporate Energy Buyers Are Reshaping the U.S. Grid CEBA CEO Rich (Transcript)#^t001721|The POWER Podcast 17:21]])
 - **Whether current [[Load Growth|load growth]] is unprecedented:** Growth rates are within historical US experience; what is new is concentration in a few multi-GW pockets. Against: The common framing that demand growth is outstripping the ability to build generation and transmission. (Rich Powell, [[The POWER Podcast 2026-04-23 211. How Corporate Energy Buyers Are Reshaping the U.S. Grid CEBA CEO Rich (Transcript)#^t001400|The POWER Podcast 14:00]])
 - **How to design large-[[Load Flexibility|load flexibility]] requirements:** Requirements should be performance-based rather than prescribing a technology or approach. Against: Technology-specific flexibility or [[Interconnection|interconnection]] requirements. (Rich Powell, [[The POWER Podcast 2026-04-23 211. How Corporate Energy Buyers Are Reshaping the U.S. Grid CEBA CEO Rich (Transcript)#^t002759|The POWER Podcast 27:59]])
-- **Durability of administrative permitting reform:** [[National Environmental Policy Act|NEPA]] and permitting changes must be codified in legislation to stick. Against: Reliance on the current administration's administrative streamlining. (Rich Powell, [[The POWER Podcast 2026-04-23 211. How Corporate Energy Buyers Are Reshaping the U.S. Grid CEBA CEO Rich (Transcript)#^t003332|The POWER Podcast 33:32]])
+- **Durability of administrative [[Permitting Reform|permitting reform]]:** [[National Environmental Policy Act|NEPA]] and permitting changes must be codified in legislation to stick. Against: Reliance on the current administration's administrative streamlining. (Rich Powell, [[The POWER Podcast 2026-04-23 211. How Corporate Energy Buyers Are Reshaping the U.S. Grid CEBA CEO Rich (Transcript)#^t003332|The POWER Podcast 33:32]])
 
 ## Concepts
 

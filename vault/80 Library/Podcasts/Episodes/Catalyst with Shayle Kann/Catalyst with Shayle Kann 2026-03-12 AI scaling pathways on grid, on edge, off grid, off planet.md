@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Shayle Kann and his Energy Impact Partners colleague Jake Elder assume demand for compute keeps growing and ask how it could be powered. Large grid-connected sites remain the default. Their constraints are the time to build transmission and supply, power quality and a weakening social license, with some projects pulled years after announcement. Kann separates two problems that are often merged: turbines and transformers take three to seven years, while a new interregional line takes, in recent US history, forever. Edge sites look attractive because of spare [[Interconnection|interconnection]] capacity, but both speakers think latency is a red herring for most uses, small sites are likely to cost more, and nobody has shown them that a hundred small sites is faster than one big one. Off-grid sites remove the grid and most siting conflicts, and a study they cite found over a terawatt of potential in the Southwest. Almost none is truly off-grid today, because an island must supply its own [[Inertia|inertia]], fault response and [[Black Start Service|black start]], and being the first mover with a $10 billion asset is a big risk. Orbital data centers offer free power and strong sun, yet energy is only 5 to 15% of an AI [[Data Center|data center]]'s cost, while maintenance, debris and launch cadence are hard. Both reject Elon Musk's claim that space will be cheapest in three to four years. Kann asks why the world would scale rocket launches before scaling turbines, solar, storage, geothermal or nuclear for off-grid sites. Elder adds that chip supply may bind first. In ten years he guesses 50 to 60% of compute is grid-connected hyperscale, 10 to 15% off-grid, about 15% edge and 5 to 10% orbital. Kann is a little more bullish on off-grid and less on edge.
+Shayle Kann and his Energy Impact Partners colleague Jake Elder assume demand for compute keeps growing and ask how it could be powered. Large grid-connected sites remain the default. Their constraints are the time to build transmission and supply, power quality and a weakening [[Social License to Operate|social license]], with some projects pulled years after announcement. Kann separates two problems that are often merged: turbines and transformers take three to seven years, while a new interregional line takes, in recent US history, forever. Edge sites look attractive because of spare [[Interconnection|interconnection]] capacity, but both speakers think latency is a red herring for most uses, small sites are likely to cost more, and nobody has shown them that a hundred small sites is faster than one big one. Off-grid sites remove the grid and most siting conflicts, and a study they cite found over a terawatt of potential in the Southwest. Almost none is truly off-grid today, because an island must supply its own [[Inertia|inertia]], fault response and [[Black Start Service|black start]], and being the first mover with a $10 billion asset is a big risk. Orbital data centers offer free power and strong sun, yet energy is only 5 to 15% of an AI [[Data Center|data center]]'s cost, while maintenance, debris and launch cadence are hard. Both reject Elon Musk's claim that space will be cheapest in three to four years. Kann asks why the world would scale rocket launches before scaling turbines, solar, storage, geothermal or nuclear for off-grid sites. Elder adds that chip supply may bind first. In ten years he guesses 50 to 60% of compute is grid-connected hyperscale, 10 to 15% off-grid, about 15% edge and 5 to 10% orbital. Kann is a little more bullish on off-grid and less on edge.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ It gives a way to test any [[Data Center|data center]] power story: name the con
 
 ## Episode Map
 
-- [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t000522|5:22]] **Limits of the grid-connected model:** Transmission time, power quality and social license constrain large hyperscale sites.
+- [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t000522|5:22]] **Limits of the grid-connected model:** Transmission time, power quality and [[Social License to Operate|social license]] constrain large hyperscale sites.
 - [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t000957|9:57]] **Hybrids are not off-grid:** Roughly 50 GW of [[Behind-the-Meter Generation|behind-the-meter generation]] is planned at data centers, but almost all of it is paired with a grid connection.
 - [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001109|11:09]] **Edge compute:** On-device, tiny and 20 MW versions differ; latency and cost do not make the case, and speed is unproven.
 - [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001813|18:13]] **Off-grid data centers:** Land and siting get easier, but the site must build its own shock absorber and learn to run an island.
@@ -62,17 +62,17 @@ It gives a way to test any [[Data Center|data center]] power story: name the con
   > It's actually close to zero of those that are true off-grid data centers.
 - A grid-connected [[Data Center|data center]] that brings its own power for a few hours a day can get around a transmission bottleneck without leaving the grid, a middle path Elder says is lost when the debate is all or nothing. (Jake Elder, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t000838|Catalyst with Shayle Kann 8:38]]; mechanism, medium confidence)
   > the data center brings some of its own power for a few hours in the day specifically to overcome that transmission bottleneck
-- Low latency is a weak reason to build edge data centers: Kann says very few applications need it, and autonomous vehicles, the classic example, do most of their computing inside the car. (Shayle Kann, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001412|Catalyst with Shayle Kann 14:12]]; opinion, medium confidence)
+- Low latency is a weak reason to build [[Edge Data Center|edge data centers]]: Kann says very few applications need it, and autonomous vehicles, the classic example, do most of their computing inside the car. (Shayle Kann, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001412|Catalyst with Shayle Kann 14:12]]; opinion, medium confidence)
   > Not for zero applications, but for very few does it seem that you need such low latency
 - Free or cheap land does not make edge data centers cheaper, because land is a very small share of total cost and most spending is on GPUs, the building and labor, where small sites lose economies of scale. (Shayle Kann, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001412|Catalyst with Shayle Kann 14:12]]; mechanism, medium confidence)
   > But if you look at the fully loaded cost of a data center, land is not a big portion of it.
 - The speed case for edge data centers is unproven: using 3 MW of [[Effective Spare Capacity|spare capacity]] at one site should be fast, but matching a 300 MW data center means finding and developing a hundred such sites. (Shayle Kann, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001704|Catalyst with Shayle Kann 17:04]]; mechanism, medium confidence)
   > you then need to go find a hundred of those sites and develop a hundred of them
-- Elder cites a study by Stripe, Paces and Scale Microgrids, about two years old, that found over a terawatt of [[Off-Grid Data Center|off-grid data center]] potential in the US Southwest, with about 50% solar plus batteries at cost parity with all gas. (Jake Elder, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001813|Catalyst with Shayle Kann 18:13]]; number, medium confidence)
+- Elder cites a study by Stripe, Paces and Scale [[Microgrid|Microgrids]], about two years old, that found over a terawatt of [[Off-Grid Data Center|off-grid data center]] potential in the US Southwest, with about 50% solar plus batteries at cost parity with all gas. (Jake Elder, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001813|Catalyst with Shayle Kann 18:13]]; number, medium confidence)
   > they found over a terowatt of opportunity in the American Southwest alone
 - An off-grid data center must build for itself what the grid normally supplies as a shared shock absorber: [[Inertia|inertia]], fault response and [[Black Start Service|black start]]. Elder calls that expensive and complicated, with few people who can run a gigawatt-scale island. (Jake Elder, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001813|Catalyst with Shayle Kann 18:13]]; mechanism, high confidence)
   > you have to build the whole shock absorber yourself
-- Kann says data he and Elder have seen shows that bridge power projects now running off-grid do not reach the usual five nines of reliability, though some AI workloads may not need it. (Shayle Kann, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t002015|Catalyst with Shayle Kann 20:15]]; fact, medium confidence)
+- Kann says data he and Elder have seen shows that [[Bridge Power|bridge power]] projects now running off-grid do not reach the usual five nines of reliability, though some AI workloads may not need it. (Shayle Kann, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t002015|Catalyst with Shayle Kann 20:15]]; fact, medium confidence)
   > as they are operating off-rid they are not operating at the normal 59s of reliability
 - Lower uptime is tolerable for [[AI Training Workload|AI training]] only if outages are predictable: Elder thinks 90% could work if the operator knows when the 90% is, while random outages in long model runs could wreck the economics. (Jake Elder, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t002216|Catalyst with Shayle Kann 22:16]]; opinion, medium confidence)
   > you could make it work at 90% uptime if you know when that 90% is
@@ -109,7 +109,7 @@ It gives a way to test any [[Data Center|data center]] power story: name the con
 
 ## Mental Models
 
-- **Compare options by the constraint they swap:** Each way to power compute removes one [[Transmission Congestion|binding constraint]] and accepts another. Grid sites face transmission and social license, edge faces scale, off-grid faces equipment and reliability, orbit faces launches and maintenance. The useful question is which new constraint is easier to scale. (Shayle Kann, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t003551|Catalyst with Shayle Kann 35:51]])
+- **Compare options by the constraint they swap:** Each way to power compute removes one [[Transmission Congestion|binding constraint]] and accepts another. Grid sites face transmission and [[Social License to Operate|social license]], edge faces scale, off-grid faces equipment and reliability, orbit faces launches and maintenance. The useful question is which new constraint is easier to scale. (Shayle Kann, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t003551|Catalyst with Shayle Kann 35:51]])
 - **The grid as a shock absorber:** A large grid spreads any one site's faults, swings and restarts across everything connected to it. Leaving the grid means buying that whole service for a single load. (Jake Elder, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001813|Catalyst with Shayle Kann 18:13]])
 
 ## Predictions
@@ -131,24 +131,24 @@ It gives a way to test any [[Data Center|data center]] power story: name the con
 - [[Hyperscale Data Center]]
 - [[Data Center]]
 - [[Off-Grid Data Center]]
-- Edge Data Center
+- [[Edge Data Center]]
 - Orbital Data Center
 - [[Speed to Power]]
 - [[Interconnection]]
-- Gas Turbine Lead Time
-- Transformer Lead Time
+- [[Gas Turbine Lead Time]]
+- [[Transformer Lead Time]]
 - [[Interregional Transmission Planning]]
 - [[Data Center Moratorium]]
-- Data Center Community Opposition
+- [[Data Center Community Opposition]]
 - [[Behind-the-Meter Generation]]
-- Bridge Power
+- [[Bridge Power]]
 - [[Flexible Data Center]]
 - [[AI Inference Workload]]
 - [[AI Training Workload]]
 - [[Hybrid Power Plant]]
 - [[Inertia]]
 - [[Black Start Service]]
-- Islanded Microgrid
+- Islanded [[Microgrid]]
 - [[Battery Energy Storage System]]
 - [[Reciprocating Internal Combustion Engine]]
 - [[Aeroderivative Gas Turbine]]
@@ -161,19 +161,19 @@ It gives a way to test any [[Data Center|data center]] power story: name the con
 - [[Google]] (company)
 - [[NVIDIA]] (company)
 - [[Tesla]] (company)
-- Scale Microgrids (company)
+- Scale [[Microgrid|Microgrids]] (company)
 - Jake Elder (person)
 - Shayle Kann (person)
 - Elon Musk (person)
 
 ## Referenced Sources
 
-- Off-grid solar microgrid study for data centers in the US Southwest (title not given on air), Stripe, Paces and Scale Microgrids (report, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001813|Catalyst with Shayle Kann 18:13]])
+- Off-grid solar [[Microgrid|microgrid]] study for data centers in the US Southwest (title not given on air), Stripe, Paces and Scale Microgrids (report, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t001813|Catalyst with Shayle Kann 18:13]])
 - Analysis of space debris risk for orbital data centers (title not given on air), Thunder Said Energy (other, [[Catalyst with Shayle Kann 2026-03-12 AI scaling pathways on grid, on edge, off grid, off planet (Transcript)#^t003024|Catalyst with Shayle Kann 30:24]])
 
 ## Open Questions
 
-- What uptime have the first bridge power data centers achieved, and what caused their outages?
+- What uptime have the first [[Bridge Power|bridge power]] data centers achieved, and what caused their outages?
 - Which lenders will finance the first gigawatt-scale [[Data Center|data center]] that never plans to connect to the grid?
 - Can anyone show that a hundred 3 MW edge sites reach service sooner than one 300 MW site?
 - Would the public accept 200 GW a year of new gas capacity for data centers, or would off-grid growth have to come from solar, storage, geothermal and nuclear?

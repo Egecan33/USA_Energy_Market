@@ -33,11 +33,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-[[Federal Energy Regulatory Commission|FERC]] opened a proceeding on [[PJM Interconnection|PJM]]'s governance in 2026, held a technical conference on July 23 and asked for reforms by the end of September, with confidential mediation running alongside. Seth Blumsack of Penn State explains the problem to host Andy Stone. PJM is a voluntary membership organization that must be both independent of its market participants and responsive to them. About 20 years ago it answered that puzzle by splitting authority. The board holds [[Section 205 Filing Right|Section 205 filing rights]] over the tariff, which includes the [[Capacity Market|capacity market]]. The members hold them over the operating agreement, which includes the energy and [[Ancillary Service|ancillary service]] markets, and planning also sits with members. A member decision needs two thirds, so a coalition that dislikes a proposal can kill it, which Blumsack calls a culture of no. States and consumer advocates sit at the edge without votes, although states control siting and generation policy. Other grid operators give the board the filing rights and let members, or in [[Midcontinent Independent System Operator|MISO]] and [[Southwest Power Pool|SPP]] state regulators, send FERC a competing proposal, known as the jump ball. PJM's opening term sheet would move the rights to the board, make member votes advisory, give the state committee a limited jump ball, lengthen board terms from three to nine years and give states a say in nominations. Blumsack adds two questions the term sheet leaves out: whether PJM's charter should require it to act in the public interest, and whether PJM has been asked to do too much. If talks fail, FERC's main lever is a trial-like [[Federal Power Act Section 206|Section 206]] hearing, because courts have barred it from simply taking away filing rights or remaking a board. He favors a jump ball, a somewhat lower voting threshold and a stronger board, and warns against abandoning regional grids.
+[[Federal Energy Regulatory Commission|FERC]] opened a proceeding on [[PJM Interconnection|PJM]]'s governance in 2026, held a technical conference on July 23 and asked for reforms by the end of September, with confidential mediation running alongside. Seth Blumsack of Penn State explains the problem to host Andy Stone. PJM is a voluntary membership organization that must be both independent of its market participants and responsive to them. About 20 years ago it answered that puzzle by splitting authority. The board holds [[Section 205 Filing Right|Section 205 filing rights]] over the tariff, which includes the [[Capacity Market|capacity market]]. The members hold them over the operating agreement, which includes the energy and [[Ancillary Service|ancillary service]] markets, and planning also sits with members. A member decision needs two thirds, so a coalition that dislikes a proposal can kill it, which Blumsack calls a culture of no. States and consumer advocates sit at the edge without votes, although states control siting and generation policy. Many other grid operators give the board all the filing rights, and a few let members, or in [[Midcontinent Independent System Operator|MISO]] and [[Southwest Power Pool|SPP]] state regulators, send FERC a competing proposal, known as the jump ball. PJM's opening term sheet would move the rights to the board, make member votes advisory, give the state committee a limited jump ball, lengthen board terms from three to nine years and give states a say in nominations. Blumsack adds two questions the term sheet leaves out: whether PJM's charter should require it to act in the public interest, and whether PJM has been asked to do too much. If talks fail, FERC's main lever is a trial-like [[Federal Power Act Section 206|Section 206]] hearing, because courts have barred it from simply taking away filing rights or remaking a board. As steps worth considering he names a jump ball, a slightly lower voting threshold and a more independent board, and he warns against abandoning regional grids.
 
 ## Why It Matters
 
-Who may file market rules at [[Federal Energy Regulatory Commission|FERC]] decides how fast [[PJM Interconnection|PJM]] can act on data centers, capacity and planning, so a shift of [[Section 205 Filing Right|filing rights]] would change the odds for every later rule change. The episode also sets out the legal limits on what FERC can impose, which is the main thing to know when judging whether a deadline or a threat is credible. It was recorded before the September 24, 2026 members' meeting, so it describes the options and not the outcome.
+Who may file market rules at [[Federal Energy Regulatory Commission|FERC]] decides how fast [[PJM Interconnection|PJM]] can act on issues such as data centers and generation supply. The episode sets out who holds those rights now, what PJM has proposed to change, and the legal limits on what FERC can impose if there is no deal. It was recorded before the September 24, 2026 members' meeting, so it describes the options and not the outcome.
 
 ## Episode Map
 
@@ -76,8 +76,10 @@ Who may file market rules at [[Federal Energy Regulatory Commission|FERC]] decid
   > there have been threats from transmission owners, there have been threats from states
 - A [[Federal Power Act Section 206|Section 206]] filing carries a heavier burden than a [[Federal Power Act Section 205|Section 205]] filing: the filer must prove that the existing rule is [[Just and Reasonable Standard|unjust and unreasonable]] as well as show that the replacement is just and reasonable. (Andy Stone, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t004114|Energy Policy Now 41:14]]; mechanism, high confidence)
   > you also have to prove that what is in place right now is not just and reasonable
-- FERC must decide a Section 205 filing within a set time, but a Section 206 complaint has no deadline and can drag on, which makes filing rights valuable in themselves. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t004114|Energy Policy Now 41:14]]; mechanism, high confidence)
+- FERC must decide a Section 205 filing within a set time, but a Section 206 complaint has no deadline and can drag on. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t004114|Energy Policy Now 41:14]]; mechanism, high confidence)
   > With a 206 complaint, you know, there's no there's no time limit, right?
+- FERC opened the 2026 [[RTO Governance|PJM governance]] case itself under Section 206, and PJM's board could in concept also file a Section 206 complaint against PJM if it disliked the outcome of the mediation. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t004003|Energy Policy Now 40:03]]; mechanism, high confidence)
+  > its board uh essentially could also file a 206 complaint against itself
 - PJM's late August 2026 term sheet would move Section 205 rights over the energy and ancillary service markets, and over transmission planning, from the members to the PJM board. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t004316|Energy Policy Now 43:16]]; fact, high confidence)
   > it would also move uh filing rights over PJM's transmission planning from the members to the board
 - Under PJM's 2026 term sheet member voting would continue but only as advice to the board, ending the rule that a two-thirds member vote compels PJM to take a proposal to FERC. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t004425|Energy Policy Now 44:25]]; fact, high confidence)
@@ -86,16 +88,18 @@ Who may file market rules at [[Federal Energy Regulatory Commission|FERC]] decid
   > if you do something to irritate the membership then they may vote you out
 - Some US grid operators describe themselves in their charters as acting in the public interest, while PJM, to Blumsack's knowledge, has no equivalent duty, and its term sheet did not propose one. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t005027|Energy Policy Now 50:27]]; fact, medium confidence)
   > PJM doesn't does not, to my knowledge, have sort of have exactly the same thing
-- PJM has moved from dispatch, reliability and some planning into something close to procuring capacity as a middleman, and Blumsack traces many of its conflicts over state policy and data centers to that wider role rather than to its size. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t005551|Energy Policy Now 55:51]]; opinion, medium confidence)
+- PJM has moved from dispatch, reliability and some planning into something close to procuring capacity as a middleman, and Blumsack traces part of the difficulty of its conflicts over state policy and data centers to that wider role. He asks whether PJM does too much, without endorsing a return to the old model. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t005551|Energy Policy Now 55:51]]; opinion, medium confidence)
   > is not is PJM too big but do they do too much
 - New England's states are also mostly restructured but have seen less governance conflict than PJM, partly because the New England States Committee on Electricity brings states into [[ISO New England]]'s decisions more directly, though without a vote. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t010002|Energy Policy Now 1:00:02]]; mechanism, medium confidence)
   > there has been kind of a very deliberate attempt to bring the states, right, as as actors
-- Power suppliers are the PJM members with the most to lose from moving energy market filing rights to the board, and at FERC's July 2026 conference they did not welcome the idea. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t010646|Energy Policy Now 1:06:46]]; fact, medium confidence)
+- Moving energy market filing rights from PJM's members to its board could create clear winners and losers; at FERC's July 2026 conference the parties least enthusiastic about it seemed to Blumsack to be mainly power suppliers. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t010646|Energy Policy Now 1:06:46]]; fact, medium confidence)
   > principally this this would be suppliers, right? Who, as you might imagine, would want the the rights to be able to craft rules for the market
 - Court precedent prevents FERC from simply taking away an entity's Section 205 filing rights, so FERC could not reassign PJM's energy market rights from the members to the board even if it wanted to. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t010956|Energy Policy Now 1:09:56]]; mechanism, high confidence)
   > FERC cannot simply take away somebody's some some or some entity's 205 rights
 - Whether FERC could order PJM to add a jump ball is legally untested; it would give filing rights to new parties without taking anyone's rights away. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t011201|Energy Policy Now 1:12:01]]; opinion, medium confidence)
   > could FERC order essentially the the creation of this jump ball right which wouldn't be taking anybody's rights away
+- As priorities for PJM reform Blumsack points to a jump ball that makes FERC choose between competing filings within a set period, a slightly lower voting threshold than two thirds, and a board independent enough to counterbalance the members. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t011543|Energy Policy Now 1:15:43]]; opinion, medium confidence)
+  > even if you sort of change like the two-thirds threshold by a little bit
 
 ## Numbers
 
@@ -110,9 +114,9 @@ Who may file market rules at [[Federal Energy Regulatory Commission|FERC]] decid
 
 ## Mental Models
 
-- **The independence and responsiveness paradox:** A grid operator has to be free of its market participants and answer to them at the same time. Splitting authority by subject satisfies both on paper but leaves nobody able to act when an issue crosses the line between them. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t001212|Energy Policy Now 12:12]])
+- **The independence and responsiveness paradox:** A grid operator has to be free of its market participants and answer to them at the same time. [[PJM Interconnection|PJM]]'s way through is to divide authority by subject between board and members, which leaves the organization stuck when members cannot agree on an issue that is theirs to decide. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t001212|Energy Policy Now 12:12]])
 - **The culture of no:** Like local opposition to building, a high vote threshold gives many actors a way to stop a decision and nobody a way to force one. No single group has to be hostile for the system to stall. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t011315|Energy Policy Now 1:13:15]])
-- **Too big or doing too much:** When an institution is failing, separate its size from its scope. [[PJM Interconnection|PJM]]'s conflicts may come from the jobs added over time, such as procuring capacity, so the remedy could be to reassign jobs instead of redesigning votes. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t005551|Energy Policy Now 55:51]])
+- **Too big or doing too much:** When an institution struggles, ask about its scope as well as its size. Part of PJM's difficulty may come from jobs added over time, such as procuring capacity, which raises the question of how those responsibilities could be divided differently. (Seth Blumsack, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t005551|Energy Policy Now 55:51]])
 
 ## Predictions
 
@@ -139,7 +143,6 @@ Who may file market rules at [[Federal Energy Regulatory Commission|FERC]] decid
 - [[Ancillary Service]]
 - [[Resource Adequacy]]
 - [[Renewable Portfolio Standard]]
-- [[Minimum Offer Price Rule]]
 - [[Electricity Restructuring]]
 - [[Data Center]]
 
@@ -162,11 +165,11 @@ Who may file market rules at [[Federal Energy Regulatory Commission|FERC]] decid
 - [[Josh Shapiro]] (person)
 - [[Federal Power Act Section 205]] (law)
 - [[Federal Power Act Section 206]] (law)
-- July 2026 FERC PJM Governance Technical Conference (event)
+- July 2026 FERC [[RTO Governance|PJM Governance]] Technical Conference (event)
 
 ## Referenced Sources
 
-- [[PJM Interconnection|PJM]] governance reform term sheet, August 2026, PJM Interconnection (other, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t004216|Energy Policy Now 42:16]])
+- [[RTO Governance|PJM governance]] reform term sheet, August 2026, [[PJM Interconnection]] (other, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t004216|Energy Policy Now 42:16]])
 - Recording of [[Federal Energy Regulatory Commission|FERC]]'s July 23, 2026 technical conference on PJM governance, Federal Energy Regulatory Commission (other, [[Energy Policy Now 2026-09-22 Can PJM Reform Its Own Governance (Transcript)#^t010539|Energy Policy Now 1:05:39]])
 
 ## Open Questions

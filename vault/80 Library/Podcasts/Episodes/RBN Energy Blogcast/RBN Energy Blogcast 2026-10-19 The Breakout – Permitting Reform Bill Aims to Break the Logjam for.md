@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > [[Bipartisan American Affordability and Jobs Act|BAAJA]] would most help expansions of existing interstate gas pipelines by exempting them from [[National Environmental Policy Act|NEPA]] and curbing lawsuits, but a faster permit can still be a no and commercial and land hurdles remain.
@@ -37,7 +37,7 @@ updated: '2026-11-02'
 
 ## Why It Matters
 
-This is a pipeline-side reading of [[Bipartisan American Affordability and Jobs Act|BAAJA]], the permitting bill awaiting a Senate procedural vote after the [[2026 Midterm Elections|2026 midterms]]. It shows where the bill changes project economics: a [[National Environmental Policy Act|NEPA]] exemption inside existing corridors favors brownfield gas expansions over greenfield routes, and remand without vacatur lowers the risk of court-ordered construction stops of the kind [[Mountain Valley Pipeline|MVP]] suffered. It also sets out what the bill leaves untouched, which matters when judging how much new capacity it could really unlock. The piece comes from a trade publisher rather than the bill text, so section-level details should be checked against the primary document. All status statements are as of October 19, 2026.
+This is a pipeline-side reading of [[Bipartisan American Affordability and Jobs Act|BAAJA]], the permitting bill awaiting a Senate procedural vote after the [[2026 Midterm Elections|2026 midterms]]. It shows where the bill changes project economics: a [[National Environmental Policy Act|NEPA]] exemption inside existing corridors favors brownfield gas expansions over greenfield routes, and remand without [[Vacatur|vacatur]] lowers the risk of court-ordered construction stops of the kind [[Mountain Valley Pipeline|MVP]] suffered. It also sets out what the bill leaves untouched, which matters when judging how much new capacity it could really unlock. The piece comes from a trade publisher rather than the bill text, so section-level details should be checked against the primary document. All status statements are as of October 19, 2026.
 
 ## Episode Map
 
@@ -113,9 +113,9 @@ This is a pipeline-side reading of [[Bipartisan American Affordability and Jobs 
 ## Mental Models
 
 - **Brownfield tilt from a corridor exemption:** If work inside an existing corridor stops counting as a major federal action, the permitting gap between expanding a system and building a new route widens. Developers then have a reason to add compression or loops instead of pursuing a greenfield line, even though the capacity need is the same. (Jason Lindquist, [[RBN Energy Blogcast 2026-10-19 The Breakout – Permitting Reform Bill Aims to Break the Logjam for (Transcript)#^t000530|RBN Energy Blogcast 5:30]])
-- **Remedy design matters as much as filing rules:** Litigation risk to a project comes less from being sued than from a court stopping work. Remand without vacatur or injunction, plus a fixed 180-day cure, keeps the authorization alive during the fix and turns a [[National Environmental Policy Act|NEPA]] defect from a construction stop into a paperwork deadline. (Jason Lindquist, [[RBN Energy Blogcast 2026-10-19 The Breakout – Permitting Reform Bill Aims to Break the Logjam for (Transcript)#^t000421|RBN Energy Blogcast 4:21]])
+- **Remedy design matters as much as filing rules:** Litigation risk to a project comes less from being sued than from a court stopping work. Remand without [[Vacatur|vacatur]] or injunction, plus a fixed 180-day cure, keeps the authorization alive during the fix and turns a [[National Environmental Policy Act|NEPA]] defect from a construction stop into a paperwork deadline. (Jason Lindquist, [[RBN Energy Blogcast 2026-10-19 The Breakout – Permitting Reform Bill Aims to Break the Logjam for (Transcript)#^t000421|RBN Energy Blogcast 4:21]])
 - **Speed of decision versus direction of decision:** Deadlines reduce schedule uncertainty, not outcome uncertainty. A developer should value the two separately, because a faster process can deliver a faster denial. (Jason Lindquist, [[RBN Energy Blogcast 2026-10-19 The Breakout – Permitting Reform Bill Aims to Break the Logjam for (Transcript)#^t000841|RBN Energy Blogcast 8:41]])
-- **Federal hook test for pipeline benefit:** Federal permitting reform helps a project only to the extent it touches a federal decision. Interstate gas lines always do through [[Federal Energy Regulatory Commission|FERC]], while oil lines do only if they need federal permits or land approvals, so the same bill has very different value across the two. (Jason Lindquist, [[RBN Energy Blogcast 2026-10-19 The Breakout – Permitting Reform Bill Aims to Break the Logjam for (Transcript)#^t000636|RBN Energy Blogcast 6:36]])
+- **Federal hook test for pipeline benefit:** [[Permitting Reform|Federal permitting reform]] helps a project only to the extent it touches a federal decision. Interstate gas lines always do through [[Federal Energy Regulatory Commission|FERC]], while oil lines do only if they need federal permits or land approvals, so the same bill has very different value across the two. (Jason Lindquist, [[RBN Energy Blogcast 2026-10-19 The Breakout – Permitting Reform Bill Aims to Break the Logjam for (Transcript)#^t000636|RBN Energy Blogcast 6:36]])
 
 ## Predictions
 
@@ -126,7 +126,7 @@ This is a pipeline-side reading of [[Bipartisan American Affordability and Jobs 
 
 ## Disagreements
 
-- **How much permitting reform can unlock pipelines:** Permitting is only one part of building a project, and customers, financing, land rights and construction economics remain essential. Against: The view, implied in the push for the bill, that fixing federal permitting alone would clear the path for new pipelines. (Jason Lindquist, [[RBN Energy Blogcast 2026-10-19 The Breakout – Permitting Reform Bill Aims to Break the Logjam for (Transcript)#^t000841|RBN Energy Blogcast 8:41]])
+- **How much [[Permitting Reform|permitting reform]] can unlock pipelines:** Permitting is only one part of building a project, and customers, financing, land rights and construction economics remain essential. Against: The view, implied in the push for the bill, that fixing federal permitting alone would clear the path for new pipelines. (Jason Lindquist, [[RBN Energy Blogcast 2026-10-19 The Breakout – Permitting Reform Bill Aims to Break the Logjam for (Transcript)#^t000841|RBN Energy Blogcast 8:41]])
 
 ## Concepts
 

@@ -141,7 +141,7 @@ Two ideas last beyond the bill. Cutting support for new supply raises power pric
 
 - **Whether wind, solar and batteries still need subsidies:** They compete without support only in parts of the country, and the credits pay for clean air, supply and lower costs elsewhere; a taper could be reasonable, but not a sudden stop. Against: IRA skeptics, as relayed by Robinson Meyer, who say technologies that already win should not be subsidized (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)#^t002045|Shift Key with Robinson Meyer 20:45]])
 - **Repealing credits to cut the deficit:** Repeal saves about $500 billion over ten years, about a ninth of the cost of making the tax cuts permanent, while it raises energy costs. Against: House budget hawks such as Representative Chip Roy, who wanted deeper cuts to clean electricity subsidies (Jesse Jenkins, [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)#^t005448|Shift Key with Robinson Meyer 54:48]])
-- **Critical minerals policy:** Promoting domestic critical minerals while weakening EVs and wind, two of their main uses, leaves no economic reason to produce them. Against: The Trump administration and House Republicans (Robinson Meyer, [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)#^t003650|Shift Key with Robinson Meyer 36:50]])
+- **[[Critical Mineral|Critical minerals]] policy:** Promoting domestic critical minerals while weakening EVs and wind, two of their main uses, leaves no economic reason to produce them. Against: The Trump administration and House Republicans (Robinson Meyer, [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)#^t003650|Shift Key with Robinson Meyer 36:50]])
 
 ## Concepts
 
@@ -183,7 +183,7 @@ Two ideas last beyond the bill. Cutting support for new supply raises power pric
 
 ## Referenced Sources
 
-- REPEAT Project report on the House reconciliation bill, May 2025, Jesse Jenkins and the REPEAT Project (report, [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)#^t000214|Shift Key with Robinson Meyer 2:14]])
+- REPEAT Project report on the House [[Budget Reconciliation|reconciliation bill]], May 2025, Jesse Jenkins and the REPEAT Project (report, [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)#^t000214|Shift Key with Robinson Meyer 2:14]])
 - [[Rhodium Group]] analysis of IRA repeal using [[National Energy Modeling System|NEMS]], Rhodium Group (report, [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)#^t002926|Shift Key with Robinson Meyer 29:26]])
 - Shift Key episode with Ellen Hughes-Cromwick on tariffs and the automotive sector, [[Heatmap]] (podcast, [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)#^t003240|Shift Key with Robinson Meyer 32:40]])
 - Shift Key episode with Lauri Myllyvirta on China's emissions peak, Heatmap (podcast, [[Shift Key with Robinson Meyer 2025-05-21 How the GOP Megabill Would Reshape the U.S. Energy Economy (Transcript)#^t005551|Shift Key with Robinson Meyer 55:51]])

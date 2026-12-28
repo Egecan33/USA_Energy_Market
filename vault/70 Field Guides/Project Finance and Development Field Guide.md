@@ -363,7 +363,7 @@ The comparison is mine. Turkish rules come from this repo's calculation notes an
 | Tax credit buyers | Lower cash tax at low risk | Financials and energy lead. Yearly liability across the buyer universe is about $280B, absorption about $45-60B ([Crux](https://www.crux.com/blog/tax-credit-investors-need-to-know-in-h2-2026)) |
 | Platforms and data vendors: Crux, Reunion, [[LevelTen Energy\|LevelTen]] | Transaction flow | They sell products in the markets they measure, so read their forecasts as vendor views |
 | EPCs and contractors | Utilization, low risk | Choosing among clients. See the construction section above |
-| [[US Department of Energy\|DOE]] [[Office of Energy Dominance Financing]] | Nuclear and grid | $5B to Constellation and $4.2B to Vistra (both conditional), up to $1.9B for [[Duane Arnold Restart\|Duane Arnold]] (closed), and $17.5B for AP1000 long-lead items (committed) ([POWER](https://www.powermag.com/doe-offers-constellation-up-to-5b-loan-for-1-1-gw-of-nuclear-uprates-at-eight-plants/); [NextEra](https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/reports-and-fillings/quarterly-earnings/2026/Q3%202026/2026-1021%20NEEQ32026News%20Release%20vFinal.pdf); [BEP](https://bep.brookfield.com/sites/brookfield-bep-v2/files/Brookfield-BEP-IR-V2/2026/Q2/q2-2026-press-release-7-30-26.pdf)) |
+| [[US Department of Energy\|DOE]] [[Office of Energy Dominance Financing]] | Nuclear and grid | $5B to Constellation and $4.2B to Vistra (both conditional), up to $1.9B for [[Duane Arnold Restart\|Duane Arnold]] (closed), and $17.5B for [[AP1000]] long-lead items (committed) ([POWER](https://www.powermag.com/doe-offers-constellation-up-to-5b-loan-for-1-1-gw-of-nuclear-uprates-at-eight-plants/); [NextEra](https://www.investor.nexteraenergy.com/~/media/Files/N/NEE-IR/reports-and-fillings/quarterly-earnings/2026/Q3%202026/2026-1021%20NEEQ32026News%20Release%20vFinal.pdf); [BEP](https://bep.brookfield.com/sites/brookfield-bep-v2/files/Brookfield-BEP-IR-V2/2026/Q2/q2-2026-press-release-7-30-26.pdf)) |
 | State regulators | Ratepayer protection | Treat holding-company leverage as a ratepayer issue. New Mexico undid a fund-level step. California's [[CPUC Interim Rule 30\|Interim Rule 30]] lets [[Large Load\|large loads]] prepay [[Pacific Gas and Electric\|PG&E]] with no guarantee of refund [panelist] ([NRF](https://www.projectfinance.law/publications/data-center-blowback)) |
 
 ### Who pays whom
@@ -718,7 +718,7 @@ Statutes, rules and rates
 13. [[Federal Reserve]], open market operations. https://www.federalreserve.gov/monetarypolicy/openmarket.htm
 14. FOMC statement, Oct. 28, 2026. https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
 15. FOMC calendar. https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
-16. Clifford Chance, The vacatur of [[IRS Notice 2025-42|Notice 2025-42]], Sept. 4, 2026. https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/09/IRS%20Notice%202025-42%20Appeal%20Deadline%20Nears.pdf
+16. Clifford Chance, The [[Vacatur|vacatur]] of [[IRS Notice 2025-42|Notice 2025-42]], Sept. 4, 2026. https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/09/IRS%20Notice%202025-42%20Appeal%20Deadline%20Nears.pdf
 
 Reports and data
 

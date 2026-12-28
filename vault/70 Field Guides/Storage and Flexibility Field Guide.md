@@ -417,7 +417,7 @@ The 2028/29 auction cleared at the $325 cap, 6.8 GW short. Battery/hybrid capaci
 
 [[Surplus Interconnection Service|Surplus interconnection]] remains unfinished. PJM fixed its study barrier in early 2025 but still does not differentiate old and new resources at one [[Point of Interconnection|point of interconnection]] in its markets. Canary reports 37 requests since mid-2023 with 18 (about 2.3 GW) cleared for further study ([Canary, 2026-10-29](https://www.canarymedia.com/articles/transmission/pjm-desperately-needs-grid-batteries-is-it-finally-about-to-act)), while Utility Dive reported eight applications and two approvals in August.
 
-PJM called DR on nine days in 2026, and on 15 days across 2025 and 2026 against eight days in all of 2015-24 ([PJM, 2026-10-15](https://insidelines.pjm.com/providing-reliable-electricity-in-a-new-reality/)). Energy efficiency payments ended 2026-06-01 ([§6](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec6.pdf)).
+PJM called DR on nine days in 2026, and on 15 days across 2025 and 2026 against eight days in all of 2015-24 ([PJM, 2026-10-15](https://insidelines.pjm.com/providing-reliable-electricity-in-a-new-reality/)). [[Energy Efficiency|Energy efficiency]] payments ended 2026-06-01 ([§6](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec6.pdf)).
 
 ### Other RTOs
 

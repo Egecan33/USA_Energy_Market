@@ -20,7 +20,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Esentia's $400 million Guadalajara-Manzanillo pipeline deal creates a single-owner gas path from [[Waha Hub|Waha]] to Mexico's Pacific coast, strengthening the case for the pre-[[Final Investment Decision|FID]] Gato Negro [[Liquefied Natural Gas|LNG]] project.
@@ -33,7 +33,7 @@ Housley Carr's [[RBN Energy|RBN]] blog (read as audio, October 2, 2026) uses a p
 
 ## Why It Matters
 
-Mexico's Pacific coast is becoming a separate outlet for [[Permian Basin|Permian]] gas that skips the Panama Canal and the [[US Gulf Coast|Gulf Coast]] queue. If a single owner can carry gas from [[Waha Hub|Waha]] to Manzanillo, a project like Gato Negro becomes another source of Permian demand to track alongside Gulf Coast [[Liquefied Natural Gas|LNG]] and pipeline exports to Mexico. The ECA Phase 1 outage and the line of pre-[[Final Investment Decision|FID]] projects are a reminder to discount the dates.
+Mexico's Pacific coast is becoming a separate outlet for [[Permian Basin|Permian]] gas that skips the Panama Canal and the [[US Gulf Coast|Gulf Coast]] queue. If a single owner can carry gas from [[Waha Hub|Waha]] to Manzanillo, a project like Gato Negro becomes another source of Permian demand to track alongside Gulf Coast [[Liquefied Natural Gas|LNG]] and [[US-Mexico Pipeline Gas Exports|pipeline exports to Mexico]]. The ECA Phase 1 outage and the line of pre-[[Final Investment Decision|FID]] projects are a reminder to discount the dates.
 
 ## Episode Map
 

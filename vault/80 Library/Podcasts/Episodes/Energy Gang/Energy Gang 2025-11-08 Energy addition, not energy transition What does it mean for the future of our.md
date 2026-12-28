@@ -37,11 +37,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-Ed Crooks of [[Wood Mackenzie]] records at ADIPEC in Abu Dhabi, an oil and gas event that also sponsors the episode, and asks five guests about energy addition as opposed to transition. Carole Nakhle of Crystol Energy says the shift mirrors world politics. She sees a slower pace, not an abandoned net zero goal, and calls it too early for substitution. She doubts that AI will disrupt energy the way shale did, and notes that hydrogen has lost its hype. John Gilley, who runs the engineering firm Kent, calls climate change the greatest challenge of our time but wants an exit from hydrocarbons over decades, since a rush causes price spikes. He argues that economics, not policy, decides: wind and solar grow where they are cheap, and electric cars could remove 10 to 15 million barrels a day of oil demand. Sascha Sissiou of the equipment maker Aerzen says customer demand for flare gas recovery and compressors is stronger than ever, and that oil and gas orders are rising too. Clay Seigle of CSIS compares addition to a software migration, where the old system runs until the new one is proven. He expects high oil demand for at least a decade, sees US [[Liquefied Natural Gas|LNG]] as geoeconomic leverage even if a glut is possible, and says Washington has ceded clean technology leadership to China. He would watch permitting reform. Bjorn Otto Sverdrup of the Oil and Gas Decarbonization Charter says 35 chief executives backed the methane and flaring goals for 2030, because the business case holds. No guest argued for a fast exit from fossil fuels; Crooks raised that case himself.
+Ed Crooks of [[Wood Mackenzie]] records at ADIPEC in Abu Dhabi, an oil and gas event that also sponsors the episode, and asks five guests about [[Energy Addition|energy addition]] as opposed to transition. Carole Nakhle of Crystol Energy says the shift mirrors world politics. She sees a slower pace, not an abandoned net zero goal, and calls it too early for substitution. She doubts that AI will disrupt energy the way shale did, and notes that hydrogen has lost its hype. John Gilley, who runs the engineering firm Kent, calls climate change the greatest challenge of our time but wants an exit from hydrocarbons over decades, since a rush causes price spikes. He argues that economics, not policy, decides: wind and solar grow where they are cheap, and electric cars could remove 10 to 15 million barrels a day of oil demand. Sascha Sissiou of the equipment maker Aerzen says customer demand for flare gas recovery and compressors is stronger than ever, and that oil and gas orders are rising too. Clay Seigle of CSIS compares addition to a software migration, where the old system runs until the new one is proven. He expects high oil demand for at least a decade, sees US [[Liquefied Natural Gas|LNG]] as geoeconomic leverage even if a glut is possible, and says Washington has ceded clean technology leadership to China. He would watch [[Permitting Reform|permitting reform]]. Bjorn Otto Sverdrup of the Oil and Gas Decarbonization Charter says 35 chief executives backed the methane and flaring goals for 2030, because the business case holds. No guest argued for a fast exit from fossil fuels; Crooks raised that case himself.
 
 ## Why It Matters
 
-It records how the oil and gas industry framed the transition just before COP30. The addition story rests on expected demand and does not answer the climate objection: when Crooks asked if that means accepting more warming, Seigle said some of it was always going to happen. The guests advise, supply or represent oil and gas companies, or work on energy security, and the event itself paid for the episode, so read it as industry sentiment and not as evidence on demand.
+It records how the oil and gas industry framed the transition just before COP30. The addition story rests on expected demand and does not answer the climate objection: when Crooks asked if that means accepting more warming, Seigle said some of it was always going to happen. The guests advise, supply or represent oil and gas companies, or work on [[Energy Security|energy security]], and the event itself paid for the episode, so read it as industry sentiment and not as evidence on demand.
 
 ## Episode Map
 
@@ -49,8 +49,8 @@ It records how the oil and gas industry framed the transition just before COP30.
 - [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t000626|6:26]] **Slower, not abandoned:** She describes a deceleration of decarbonization policy and argues for complementarity over substitution.
 - [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t001040|10:40]] **An engineering firm's view:** Gilley defends a managed exit over decades and says economics drives wind, solar and electric cars.
 - [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t002502|25:02]] **What equipment orders show:** Sissiou reports rising demand both for emissions equipment and from oil and gas customers.
-- [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t002955|29:55]] **Addition and energy security:** Seigle expects durable oil and gas demand and sees [[Liquefied Natural Gas|LNG]] as leverage and China as a rival model.
-- [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t003834|38:34]] **No trilemma in Washington:** He says the Trump administration cares about affordability first and points to permitting reform.
+- [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t002955|29:55]] **Addition and [[Energy Security|energy security]]:** Seigle expects durable oil and gas demand and sees [[Liquefied Natural Gas|LNG]] as leverage and China as a rival model.
+- [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t003834|38:34]] **No trilemma in Washington:** He says the Trump administration cares about affordability first and points to [[Permitting Reform|permitting reform]].
 - [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t004036|40:36]] **Methane and flaring pledges:** Sverdrup reports that oil company CEOs are holding to their 2030 goals ahead of COP30.
 
 ## Key Claims
@@ -81,7 +81,7 @@ It records how the oil and gas industry framed the transition just before COP30.
   > that's going to magnify that geoeconomic leverage that any administration in Washington brings to the table
 - China has built its own form of leverage by exporting solar, batteries and electric vehicles, and the United States has in effect walked away from that contest. (Clay Seigle, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t003520|Energy Gang 35:20]]; opinion, medium confidence)
   > the United States in a way has kind of walked away from the challenge
-- The Trump administration does not weigh sustainability, affordability and security against each other. It focuses on affordability, with energy security as a means to it, according to Seigle's conversations with officials. (Clay Seigle, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t003834|Energy Gang 38:34]]; opinion, medium confidence)
+- The Trump administration does not weigh sustainability, affordability and security against each other. It focuses on affordability, with [[Energy Security|energy security]] as a means to it, according to Seigle's conversations with officials. (Clay Seigle, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t003834|Energy Gang 38:34]]; opinion, medium confidence)
   > there is no trillemma. There is no dilemma
 - At ADIPEC 2025, 35 chief executives from the 55 companies in the Oil and Gas Decarbonization Charter met and backed progress on methane and flaring toward 2030. The figures come from the head of the charter's own secretariat. (Bjorn Otto Sverdrup, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t004036|Energy Gang 40:36]]; fact, high confidence)
   > we brought together 35 out of the 55 companies who have joined the oil and gas decarbonization charter
@@ -107,26 +107,26 @@ It records how the oil and gas industry framed the transition just before COP30.
 
 - [ ] Hydrogen will not return as a leading theme at ADIPEC in 2026. **Deadline:** 2026-11. (Carole Nakhle, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t000929|Energy Gang 9:29]])
   > I don't think it's going to come back anytime soon next year
-- [ ] A legislative push for permitting reform with bipartisan support may come together in the US Congress in the coming year or so. Seigle says he would not be surprised to see it. **Deadline:** 2026-12. (Clay Seigle, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t003834|Energy Gang 38:34]])
+- [ ] A legislative push for [[Permitting Reform|permitting reform]] with bipartisan support may come together in the US Congress in the coming year or so. Seigle says he would not be surprised to see it. **Deadline:** 2026-12. (Clay Seigle, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t003834|Energy Gang 38:34]])
   > I would not be surprised to see a real legislative initiative on Capitol Hill come together
 
 ## Disagreements
 
 - **Whether decarbonization has lost momentum:** Customer demand for emissions-cutting equipment is stronger than ever, driven by companies' own mandates. Against: The view put by Ed Crooks that climate was deemphasized at ADIPEC 2025 (Sascha Sissiou, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t002502|Energy Gang 25:02]])
-- **Calling the United States a petrostate:** The word implies national control of the industry, while US oil and gas growth came from private companies in free markets. Against: Ed Crooks's description of the United States as the largest petrostate, set against China as the electrostate (Clay Seigle, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t003520|Energy Gang 35:20]])
+- **Calling the United States a petrostate:** The word implies national control of the industry, while US oil and gas growth came from private companies in free markets. Against: Ed Crooks's description of the United States as the largest petrostate, set against China as the [[Electrostate|electrostate]] (Clay Seigle, [[Energy Gang 2025-11-08 Energy addition, not energy transition What does it mean for the future of our (Transcript)#^t003520|Energy Gang 35:20]])
 
 ## Concepts
 
-- Energy Addition
-- Energy Security
+- [[Energy Addition]]
+- [[Energy Security]]
 - [[Energy Affordability]]
 - Energy Trilemma
-- Electrostate
+- [[Electrostate]]
 - [[Liquefied Natural Gas]]
 - [[Carbon Intensity]]
-- Methane Intensity
+- [[Methane Intensity]]
 - S-Curve Adoption
-- Permitting Reform
+- [[Permitting Reform]]
 - [[Carbon Capture and Storage]]
 - [[Sustainable Aviation Fuel]]
 - [[Small Modular Reactor]]

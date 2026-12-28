@@ -18,7 +18,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[Anticipated Reserve Margin|ARM]]'s 2.5 [[Billion Cubic Feet per Day|Bcf/d]] Mustang Express, anchored by [[Sempra]]'s [[Port Arthur LNG]] Phase 2, is built as a Katy-to-Sabine header that skirts central Houston and ties into storage and many interstates, not as a single-customer line.
@@ -71,11 +71,11 @@ Sabine-area [[Liquefied Natural Gas|LNG]] demand is growing faster than the pipe
   > shipper interest following the open season will determine which interconnects will be built
 - A three-mile lateral near Port Arthur ties Mustang Express into Caliche Storage's 14 Bcf Golden Triangle and the nearby Spindletop salt dome storage, giving the line storage access at both ends. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000533|RBN Energy Blogcast 5:33]]; fact, high confidence)
   > Caliche Storage's 14 BCF Golden Triangle and nearby Spindletop Salt Dome Storage facilities
-- [[Kinder Morgan]]'s 216-mile Trident pipeline from Katy to [[Golden Pass LNG]] is due to deliver 1.5 Bcf/d from early 2027 and expand to 2 Bcf/d the following year, but construction had not begun as of October 2025 despite its earlier FID. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000533|RBN Energy Blogcast 5:33]]; fact, high confidence)
+- [[Kinder Morgan]]'s 216-mile [[Trident Pipeline|Trident pipeline]] from Katy to [[Golden Pass LNG]] is due to deliver 1.5 Bcf/d from early 2027 and expand to 2 Bcf/d the following year, but construction had not begun as of October 2025 despite its earlier FID. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000533|RBN Energy Blogcast 5:33]]; fact, high confidence)
   > It will deliver 1.5 BCF per day when it starts operations in early 2027
 - Golden Pass LNG, owned by [[QatarEnergy]] and [[ExxonMobil]], requires 2.4 Bcf/d of feedgas and was planned to begin commissioning as early as the end of 2025. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000642|RBN Energy Blogcast 6:42]]; fact, high confidence)
   > Golden Pass LNG is already under construction and will require 2.4 BCF per day of feed gas
-- The 193-mile, 3.5 Bcf/d Blackfin pipeline from Colorado County to Jasper County faced a temporary injunction on a Conroe compressor station, and its owners [[Venture Global]] and [[WhiteWater]] agreed to relocate the site to keep the project on schedule. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000642|RBN Energy Blogcast 6:42]]; fact, high confidence)
+- The 193-mile, 3.5 Bcf/d [[Blackfin Pipeline|Blackfin pipeline]] from Colorado County to Jasper County faced a temporary injunction on a Conroe compressor station, and its owners [[Venture Global]] and [[WhiteWater]] agreed to relocate the site to keep the project on schedule. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000642|RBN Energy Blogcast 6:42]]; fact, high confidence)
   > including a temporary injunction on a compressor station in Conroe, have introduced potential delays
 - Venture Global's 85-mile, 48-inch CP Express is to deliver up to 2.2 Bcf/d per phase from Jasper County, Texas, to CP2 LNG in Cameron Parish, Louisiana, built in two phases matched to the terminal; only Phase 1 of the terminal and the pipeline has taken FID. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000748|RBN Energy Blogcast 7:48]]; fact, high confidence)
   > So far, only Phase 1 of the CP2 LNG terminal and the pipeline have taken FID
@@ -104,9 +104,9 @@ Sabine-area [[Liquefied Natural Gas|LNG]] demand is growing faster than the pipe
 | [[Katy Hub]] storage | 23.5 | Bcf | 2025-10-15 | Katy, Texas | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000429\|RBN Energy Blogcast 4:29]] |
 | Mustang Express segments: Cougar Lateral, Main Line, storage lateral | 55, 178, 3 | miles | 2025-10-15 | Texas Gulf Coast | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000429\|RBN Energy Blogcast 4:29]] |
 | Golden Triangle storage capacity (Caliche Storage) | 14 | Bcf | 2025-10-15 | Port Arthur area, Texas | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000533\|RBN Energy Blogcast 5:33]] |
-| Trident pipeline capacity, early 2027 then 2028 | 1.5 then 2 | Bcf/d | 2025-10-15 | Katy to [[Golden Pass LNG]], Texas | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000533\|RBN Energy Blogcast 5:33]] |
+| [[Trident Pipeline\|Trident pipeline]] capacity, early 2027 then 2028 | 1.5 then 2 | Bcf/d | 2025-10-15 | Katy to [[Golden Pass LNG]], Texas | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000533\|RBN Energy Blogcast 5:33]] |
 | Golden Pass LNG feedgas requirement | 2.4 | Bcf/d | 2025-10-15 | [[Sabine Pass LNG\|Sabine Pass]], Texas | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000642\|RBN Energy Blogcast 6:42]] |
-| Blackfin pipeline capacity | up to 3.5 | Bcf/d | 2025-10-15 | Colorado County to Jasper County, Texas | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000642\|RBN Energy Blogcast 6:42]] |
+| [[Blackfin Pipeline\|Blackfin pipeline]] capacity | up to 3.5 | Bcf/d | 2025-10-15 | Colorado County to Jasper County, Texas | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000642\|RBN Energy Blogcast 6:42]] |
 | CP Express capacity per phase | up to 2.2 | Bcf/d | 2025-10-15 | Jasper County, Texas to Cameron Parish, Louisiana | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000748\|RBN Energy Blogcast 7:48]] |
 | [[CP2 LNG]] capacity | 20 MTPA (about 2.6 Bcf/d) | MTPA | 2025-10-15 | Cameron Parish, Louisiana | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000748\|RBN Energy Blogcast 7:48]] |
 | Mustang Express compression across three stations | 300,000 | hp | 2025-10-15 | Texas Gulf Coast | Unclear speaker | [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000853\|RBN Energy Blogcast 8:53]] |
@@ -124,7 +124,7 @@ Sabine-area [[Liquefied Natural Gas|LNG]] demand is growing faster than the pipe
   > Those volumes will roughly double over the next 6-7 years
 - [ ] Port Arthur LNG Phase 2 will start up its first train in 2030 and its second in 2031. **Deadline:** 2031-12. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000212|RBN Energy Blogcast 2:12]])
   > the first train in 2030 and the second in 2031
-- [ ] [[Kinder Morgan]]'s Trident pipeline will start delivering 1.5 Bcf/d in early 2027 and expand to 2 Bcf/d the following year. **Deadline:** 2028-12. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000533|RBN Energy Blogcast 5:33]])
+- [ ] [[Kinder Morgan]]'s [[Trident Pipeline|Trident pipeline]] will start delivering 1.5 Bcf/d in early 2027 and expand to 2 Bcf/d the following year. **Deadline:** 2028-12. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000533|RBN Energy Blogcast 5:33]])
   > will expand to 2 BCF per day the following year
 - [ ] NextDecade will take a [[Final Investment Decision|final investment decision]] on [[Rio Grande LNG]] Train 5 (0.9 Bcf/d) before the end of 2025. **Deadline:** 2025-12. (Unclear speaker, [[RBN Energy Blogcast 2025-10-15 Mustang Sally – Mustang Express Gas Pipeline to Help Feed Massive LNG (Transcript)#^t000317|RBN Energy Blogcast 3:17]])
   > a decision on train 5, also 0.9 BCF per day, would come before the end of the year
@@ -165,8 +165,8 @@ Sabine-area [[Liquefied Natural Gas|LNG]] demand is growing faster than the pipe
 - [[Boardwalk Pipelines]]
 - [[Energy Transfer]]
 - Mustang Express Pipeline
-- Trident Pipeline
-- Blackfin Pipeline
+- [[Trident Pipeline]]
+- [[Blackfin Pipeline]]
 - CP Express Pipeline
 - Backbone Shipper
 

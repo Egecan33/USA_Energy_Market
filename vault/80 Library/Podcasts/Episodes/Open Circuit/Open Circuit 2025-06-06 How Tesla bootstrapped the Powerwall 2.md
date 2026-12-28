@@ -55,7 +55,7 @@ It shows how a storage business can depend on a larger parent for cells, staff a
 - Before the first Powerwall, Tesla and SolarCity put roughly a thousand improvised systems based on Model S battery modules into homes, in a trial tied to California's self-generation incentive. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000612|Open Circuit 6:12]]; fact, medium confidence)
   > I think we did a thousand of these early systems with with Solar City
 - Planned wildfire shutoffs in California turned the [[Behind-the-Meter Storage|home battery]] into a backup power product as well as a way to use [[Behind-the-Meter Solar|rooftop solar]]. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t000914|Open Circuit 9:14]]; mechanism, medium confidence)
-  > but also about providing you some amount of energy resiliency, energy security
+  > but also about providing you some amount of energy resiliency, [[Energy Security|energy security]]
 - Tesla's early Powerwall and Powerpack products were engineered by a couple dozen people, at a time (2014 to 2019) when its car business was not sustainably profitable. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t001039|Open Circuit 10:39]]; fact, high confidence)
   > this was like a couple dozen group of people that made that all happen on the engineering side
 - Restructuring in the solar industry around 2016 let Tesla's energy group hire proven engineers from utility-scale solar and power electronics. (Drew Baglino, [[Open Circuit 2025-06-06 How Tesla bootstrapped the Powerwall 2 (Transcript)#^t001158|Open Circuit 11:58]]; mechanism, medium confidence)

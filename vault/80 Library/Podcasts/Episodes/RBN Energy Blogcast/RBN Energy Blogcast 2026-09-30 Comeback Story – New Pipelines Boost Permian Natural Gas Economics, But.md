@@ -18,7 +18,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > Up to 11 [[Billion Cubic Feet per Day|Bcf/d]] of new [[Permian Basin|Permian]] gas takeaway through 2029 should lift gas realizations, but the basin's top producers say it will remove a constraint on oil drilling, not make gas the target.
@@ -63,7 +63,7 @@ This is a narrated [[RBN Energy|RBN]] blog, the third in a series on major US pr
   > with 2.5 BCF per day at first, followed by the remaining 1.2 BCF per day in mid-2029
 - [[Energy Transfer]]'s Desert Southwest project, an expansion of the Transwestern system due in Q4 2029, would raise the Permian's westbound gas takeaway to as much as 5.5 Bcf/d from 3.2 Bcf/d, an increase of 2.3 Bcf/d (about 72%). (Unclear speaker, [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000207|RBN Energy Blogcast 2:07]]; fact, high confidence)
   > raise the Permian's westbound takeaway capacity to as much as 5.5 BCF per day from 3.2 BCF per day today
-- A [[WhiteWater]]-led consortium took a [[Final Investment Decision|final investment decision]] in August 2026 on the Solitude Pipeline System: two 48-inch pipelines of 2.25 Bcf/d each (4.5 Bcf/d total) from the Permian to Katy by the early 2030s. (Unclear speaker, [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000320|RBN Energy Blogcast 3:20]]; fact, high confidence)
+- A [[WhiteWater]]-led consortium took a [[Final Investment Decision|final investment decision]] in August 2026 on the [[Solitude Pipeline]] System: two 48-inch pipelines of 2.25 Bcf/d each (4.5 Bcf/d total) from the Permian to Katy by the early 2030s. (Unclear speaker, [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000320|RBN Energy Blogcast 3:20]]; fact, high confidence)
   > Solitude will consist of two 48-inch pipelines, each capable of transporting 2.25 BCF per day
 - Downstream projects under construction extend Permian gas past the inland hubs: Blackfin gives a route to Jasper County, Texas, connecting with CP Express to the coast, and Trident adds an outlet from Katy toward the [[Port Arthur LNG]] corridor. (Unclear speaker, [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000320|RBN Energy Blogcast 3:20]]; fact, high confidence)
   > moving gas toward the Port Arthur LNG corridor
@@ -109,7 +109,7 @@ This is a narrated [[RBN Energy|RBN]] blog, the third in a series on major US pr
 | [[Eiger Express Pipeline\|Eiger Express]] total capacity (2.5 mid-2028 plus 1.2 mid-2029) | 3.7 | Bcf/d | 2026-09-30 | Texas | Unclear speaker | [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
 | Permian westbound gas takeaway capacity today | 3.2 | Bcf/d | 2026-09-30 | Permian Basin | Unclear speaker | [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
 | Permian westbound takeaway after [[Desert Southwest Pipeline\|Desert Southwest]] (Q4 2029) | as much as 5.5 | Bcf/d | 2026-09-30 | Permian Basin | Unclear speaker | [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000207\|RBN Energy Blogcast 2:07]] |
-| Solitude Pipeline System capacity (two 2.25 Bcf/d lines) | 4.5 | Bcf/d | 2026-08 | Texas | Unclear speaker | [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000320\|RBN Energy Blogcast 3:20]] |
+| [[Solitude Pipeline]] System capacity (two 2.25 Bcf/d lines) | 4.5 | Bcf/d | 2026-08 | Texas | Unclear speaker | [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000320\|RBN Energy Blogcast 3:20]] |
 | [[ExxonMobil]] gross operated Permian wellhead gas (Novi Insights) | 4.4 | Bcf/d | 2026 | Permian Basin | Unclear speaker | [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000423\|RBN Energy Blogcast 4:23]] |
 | Devon gross operated Permian wellhead gas (Novi Insights) | about 3.2 | Bcf/d | 2026 | Permian Basin | Unclear speaker | [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000529\|RBN Energy Blogcast 5:29]] |
 | Share of Devon production hedged or backed by [[Firm Transportation\|firm transport]] to the [[US Gulf Coast\|Gulf Coast]] | more than 70 | % | 2026-06 | Permian Basin | Unclear speaker | [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000529\|RBN Energy Blogcast 5:29]] |
@@ -140,7 +140,7 @@ This is a narrated [[RBN Energy|RBN]] blog, the third in a series on major US pr
   > followed by the remaining 1.2 BCF per day in mid-2029
 - [ ] [[Energy Transfer]]'s [[Desert Southwest Pipeline|Desert Southwest]] project will enter service in Q4 2029, raising Permian westbound takeaway to as much as 5.5 Bcf/d. **Deadline:** 2029-12-31. (Unclear speaker, [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000207|RBN Energy Blogcast 2:07]])
   > expected to enter service in Q4 2029
-- [ ] The 4.5 Bcf/d Solitude Pipeline System will be moving Permian gas to Katy by the early 2030s. **Deadline:** 2033. (Unclear speaker, [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000320|RBN Energy Blogcast 3:20]])
+- [ ] The 4.5 Bcf/d [[Solitude Pipeline]] System will be moving Permian gas to Katy by the early 2030s. **Deadline:** 2033. (Unclear speaker, [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000320|RBN Energy Blogcast 3:20]])
   > an astonishing 4.5 BCF per day of gas from the Permian to Cady by the early 2030s
 - [ ] Occidental's upstream gas realizations will improve as new Permian takeaway narrows the [[Waha Hub|Waha]]-to-[[US Gulf Coast|Gulf Coast]] spread. **Deadline:** 2027. (Unclear speaker, [[RBN Energy Blogcast 2026-09-30 Comeback Story – New Pipelines Boost Permian Natural Gas Economics, But (Transcript)#^t000637|RBN Energy Blogcast 6:37]])
   > Oxy expects its upstream gas realizations to improve

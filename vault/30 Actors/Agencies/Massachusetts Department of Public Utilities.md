@@ -15,4 +15,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> Approved [[National Grid]]'s and [[Unitil]]'s lower heat pump rates from Nov. 1, 2026.
+> Approved [[National Grid]]'s and [[Unitil]]'s lower [[Heat Pump|heat pump]] rates from Nov. 1, 2026.

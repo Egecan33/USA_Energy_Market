@@ -117,7 +117,7 @@ US adequacy forecasts tend to treat the existing gas fleet as given, yet a large
 ## Concepts
 
 - Rotor Life Extension
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Independent Power Producer]]
 - [[Combined-Cycle Gas Turbine]]
 - [[Combustion Turbine]]

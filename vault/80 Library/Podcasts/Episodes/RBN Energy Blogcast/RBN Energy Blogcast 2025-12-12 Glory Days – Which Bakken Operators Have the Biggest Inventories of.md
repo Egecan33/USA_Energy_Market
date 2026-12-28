@@ -123,7 +123,7 @@ It shows how uneven a mature shale basin can be beneath a flat production line, 
 
 ## Referenced Sources
 
-- Novi Labs analysis of remaining [[Bakken Formation|Bakken]] drilling inventory, Novi Labs (report, [[RBN Energy Blogcast 2025-12-12 Glory Days – Which Bakken Operators Have the Biggest Inventories of (Transcript)#^t000002|RBN Energy Blogcast 0:02]])
+- Novi Labs analysis of remaining [[Bakken Formation|Bakken]] [[Drilling Inventory|drilling inventory]], Novi Labs (report, [[RBN Energy Blogcast 2025-12-12 Glory Days – Which Bakken Operators Have the Biggest Inventories of (Transcript)#^t000002|RBN Energy Blogcast 0:02]])
 
 ## Open Questions
 

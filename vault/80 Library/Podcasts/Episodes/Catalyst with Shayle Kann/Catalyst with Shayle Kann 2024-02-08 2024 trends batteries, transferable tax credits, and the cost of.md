@@ -139,7 +139,7 @@ It gives early price points for the [[Tax Credit Transfer|tax credit transfer]] 
 - [[Learning Rate]]
 - [[Levelized Cost of Energy]]
 - [[Power Purchase Agreement]]
-- Energy Efficiency
+- [[Energy Efficiency]]
 - [[Battery Energy Storage System]]
 - [[Tax Credit Transfer]]
 - [[Tax Credit Transfer Price]]

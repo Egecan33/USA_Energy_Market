@@ -118,7 +118,7 @@ Robb gives the regulator's own timetable for the first mandatory reliability dut
 | Level 3 alerts issued in [[North American Electric Reliability Corporation\|NERC]]'s history | 3 | alerts | 2026-07 | North America | Jim Robb | [[Public Power Now 2026-07-27 NERC President and CEO Jim Robb Details NERC Large Loads Action Plan (Transcript)#^t002555\|Public Power Now 25:55]] |
 | New load in NERC's aggregated outlook over the next five to ten years | about 225 | GW | 2026 | North America | Jim Robb | [[Public Power Now 2026-07-27 NERC President and CEO Jim Robb Details NERC Large Loads Action Plan (Transcript)#^t003544\|Public Power Now 35:44]] |
 | Projects identified in [[Midcontinent Independent System Operator\|MISO]]'s expedited process ([[Expedited Resource Addition Study\|ERAS]]) | about 30 | GW | 2025 | MISO | Jim Robb | [[Public Power Now 2026-07-27 NERC President and CEO Jim Robb Details NERC Large Loads Action Plan (Transcript)#^t004002\|Public Power Now 40:02]] |
-| Voltage at and above which NERC's vegetation management standard applies | 200 | kV | 2026 | North America | Jim Robb | [[Public Power Now 2026-07-27 NERC President and CEO Jim Robb Details NERC Large Loads Action Plan (Transcript)#^t004318\|Public Power Now 43:18]] |
+| Voltage at and above which NERC's [[Vegetation Management\|vegetation management]] standard applies | 200 | kV | 2026 | North America | Jim Robb | [[Public Power Now 2026-07-27 NERC President and CEO Jim Robb Details NERC Large Loads Action Plan (Transcript)#^t004318\|Public Power Now 43:18]] |
 | Utilities using public safety power shutoffs | about 79 | utilities | 2026 | Mostly the western United States | Jim Robb | [[Public Power Now 2026-07-27 NERC President and CEO Jim Robb Details NERC Large Loads Action Plan (Transcript)#^t004430\|Public Power Now 44:30]] |
 
 ## Mental Models
@@ -160,7 +160,7 @@ Robb gives the regulator's own timetable for the first mandatory reliability dut
 - [[Expedited Resource Addition Study]]
 - [[Interconnection Queue]]
 - [[Public Safety Power Shutoff]]
-- Vegetation Management
+- [[Vegetation Management]]
 - [[Low-Impact BES Cyber System]]
 - [[Critical Infrastructure Protection Standard]]
 

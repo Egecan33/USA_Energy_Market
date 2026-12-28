@@ -98,7 +98,7 @@ Debates about whether data centers, renewables or wires raise bills usually rest
   > There's not a whole lot of built-in incentive for the utility to manage that
 - Customers of [[Atlantic City Electric]] and [[Rockland Electric]] in New Jersey have seen electricity prices swing by more than 200% within a year. Deese suspects extreme weather plays a part but calls that speculative. (Brian Deese, [[Shift Key with Robinson Meyer 2026-04-01 A New Look at Why Electricity Prices Have Gone Up in Your ZIP (Transcript)#^t004125|Shift Key with Robinson Meyer 41:25]]; number, low confidence)
   > you see 200% plus swings in electricity prices intra year within the year
-- If household electricity becomes as volatile as gasoline but with less visible prices, people will have less reason to switch to heat pumps and electric vehicles, which would hurt [[Electrification|electrification]] and decarbonization. (Robinson Meyer, [[Shift Key with Robinson Meyer 2026-04-01 A New Look at Why Electricity Prices Have Gone Up in Your ZIP (Transcript)#^t004232|Shift Key with Robinson Meyer 42:32]]; opinion, medium confidence)
+- If household electricity becomes as volatile as gasoline but with less visible prices, people will have less reason to switch to [[Heat Pump|heat pumps]] and electric vehicles, which would hurt [[Electrification|electrification]] and decarbonization. (Robinson Meyer, [[Shift Key with Robinson Meyer 2026-04-01 A New Look at Why Electricity Prices Have Gone Up in Your ZIP (Transcript)#^t004232|Shift Key with Robinson Meyer 42:32]]; opinion, medium confidence)
   > if they have the sense that electricity prices are as volatile as gas prices, that is really, really bad for the whole project
 
 ## Numbers

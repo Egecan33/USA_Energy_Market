@@ -31,7 +31,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Michael Bradley opens with markets in the third week of January 2026: US crude steady near $60, natural gas up about 25% in a day to around $4 on an Arctic forecast, and power producer shares hit by a White House and governors' plan for an emergency [[PJM Interconnection|PJM]] auction with 15-year contracts. David MacNaughton, who was Canada's ambassador in Washington during the first Trump term and has just joined CIBC as an adviser, then talks with Maynard Holt. He describes a time of deep uncertainty in which the institutions built after 1945 are crumbling and nothing clear replaces them, so politics has become as important a business risk as markets. Governments have a role, he says, but as facilitators: streamlining rules and filling gaps with tools such as loan guarantees. His example is critical minerals. He once proposed that the US repeat what it did for Canadian aluminum in the war, with [[Minimum Billing Demand|take-or-pay]] contracts, and was told the material was needed before 2050, so slow is permitting. On energy he contrasts a minister who stayed away from an [[Liquefied Natural Gas|LNG]] conference in his own city with today's government, which says it wants Canada to be an energy superpower again. He expects more oil and gas sales, a wider set of customers and, in time, a repaired but different relationship with the US. His largest worries are AI's effect on white-collar jobs and leaders who misread each other. The talk is broad and personal, with little detail on energy projects or policy.
+Michael Bradley opens with markets in the third week of January 2026: US crude steady near $60, natural gas up about 25% in a day to around $4 on an Arctic forecast, and power producer shares hit by a White House and governors' plan for an emergency [[PJM Interconnection|PJM]] auction with 15-year contracts. David MacNaughton, who was Canada's ambassador in Washington during the first Trump term and has just joined CIBC as an adviser, then talks with Maynard Holt. He describes a time of deep uncertainty in which the institutions built after 1945 are crumbling and nothing clear replaces them, so politics has become as important a business risk as markets. Governments have a role, he says, but as facilitators: streamlining rules and filling gaps with tools such as loan guarantees. His example is [[Critical Mineral|critical minerals]]. He once proposed that the US repeat what it did for Canadian aluminum in the war, with [[Minimum Billing Demand|take-or-pay]] contracts, and was told the material was needed before 2050, so slow is permitting. On energy he contrasts a minister who stayed away from an [[Liquefied Natural Gas|LNG]] conference in his own city with today's government, which says it wants Canada to be an energy superpower again. He expects more oil and gas sales, a wider set of customers and, in time, a repaired but different relationship with the US. His largest worries are AI's effect on white-collar jobs and leaders who misread each other. The talk is broad and personal, with little detail on energy projects or policy.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ For energy readers the point is the change in Canadian politics that MacNaughton
 
 - [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t000203|2:03]] **Market review:** Bradley covers bond yields, steady oil, a gas price jump, the Aethon sale and a proposed [[PJM Interconnection|PJM]] emergency auction.
 - [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t000614|6:14]] **What governments should do:** MacNaughton wants governments to facilitate and streamline, not to manage with a heavy hand.
-- [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t000935|9:35]] **The aluminum precedent for critical minerals:** Wartime [[Minimum Billing Demand|take-or-pay]] contracts built an industry; today permitting makes the same offer unattractive.
+- [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t000935|9:35]] **The aluminum precedent for [[Critical Mineral|critical minerals]]:** Wartime [[Minimum Billing Demand|take-or-pay]] contracts built an industry; today permitting makes the same offer unattractive.
 - [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t001219|12:19]] **Why politics turned inward:** Lost factory work fed protectionism, and AI may bring the same pressure from office workers.
 - [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t001956|19:56]] **Politics as a business risk:** Companies that expanded into China and Russia show why policy can be the unexpected shock.
 - [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t002835|28:35]] **Canada returns to resources:** The federal government has moved from avoiding [[Liquefied Natural Gas|LNG]] to promising more oil and gas exports.
@@ -59,7 +59,7 @@ For energy readers the point is the change in Canadian politics that MacNaughton
   > Last week we had Mitsubishi Corp buying Athon Energy for 5.2 billion
 - Governments should act as facilitators in energy and resources, streamlining [[Frequency Regulation|regulation]] and filling gaps with tools such as loan guarantees, but most have become absorbed in process and forgotten how to get things done. (David MacNaughton, [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t000817|C.O.B. Tuesday 8:17]]; opinion, medium confidence)
   > it's not a heavyhanded or heavy-footed role. It's a facilitation role
-- Canada's aluminum industry grew out of US wartime demand for aircraft metal, backed by [[Minimum Billing Demand|take-or-pay]] contracts and Canada's low-cost electricity, which MacNaughton offers as a model for critical minerals. (David MacNaughton, [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t000935|C.O.B. Tuesday 9:35]]; mechanism, medium confidence)
+- Canada's aluminum industry grew out of US wartime demand for aircraft metal, backed by [[Minimum Billing Demand|take-or-pay]] contracts and Canada's low-cost electricity, which MacNaughton offers as a model for [[Critical Mineral|critical minerals]]. (David MacNaughton, [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t000935|C.O.B. Tuesday 9:35]]; mechanism, medium confidence)
   > you did take or pay contracts and that that we had lowcost electricity
 - When MacNaughton proposed long-term US purchase contracts for Canadian critical minerals as ambassador, a senior official answered that the material was needed before 2050, since permitting and approvals made supply so slow. (David MacNaughton, [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t001100|C.O.B. Tuesday 11:00]]; fact, high confidence)
   > we'd love to, but we actually need the material before 2050 when you get them out of the ground
@@ -101,21 +101,21 @@ For energy readers the point is the change in Canadian politics that MacNaughton
 
 ## Disagreements
 
-- **Whether the US needs Canada:** The US needs non-Chinese critical minerals and gains from working with Canada, whatever is said in public. Against: [[Donald Trump|President Trump]]'s repeated line that the US needs nothing from Canada (David MacNaughton, [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t003851|C.O.B. Tuesday 38:51]])
+- **Whether the US needs Canada:** The US needs non-Chinese [[Critical Mineral|critical minerals]] and gains from working with Canada, whatever is said in public. Against: [[Donald Trump|President Trump]]'s repeated line that the US needs nothing from Canada (David MacNaughton, [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t003851|C.O.B. Tuesday 38:51]])
 - **Canada's earlier stance on [[Liquefied Natural Gas|LNG]]:** Exporting LNG to Asia could cut coal use there, so treating all oil and gas as bad was a mistake. Against: Canada's natural resources minister at the time and the policy of emission caps (David MacNaughton, [[C.O.B. Tuesday 2026-01-21 We Want To Return To Being An Energy Superpower Featuring David MacNaughton (Transcript)#^t002835|C.O.B. Tuesday 28:35]])
 
 ## Concepts
 
 - [[Liquefied Natural Gas]]
-- Critical Mineral
-- Energy Security
-- Permitting Reform
+- [[Critical Mineral]]
+- [[Energy Security]]
+- [[Permitting Reform]]
 - [[Independent Power Producer]]
 - [[Capacity Market]]
 - [[Federal Loan Guarantee]]
 - Aluminum Smelting
-- Energy Addition
-- Geopolitical Risk Premium
+- [[Energy Addition]]
+- [[Geopolitical Risk Premium]]
 - [[Front-Month Contract]]
 
 ## Entities
@@ -133,5 +133,5 @@ For energy readers the point is the change in Canadian politics that MacNaughton
 ## Open Questions
 
 - Which [[Liquefied Natural Gas|LNG]], oil pipeline or mineral projects will turn Canada's energy superpower goal into volumes, and by when?
-- Would US buyers now sign [[Minimum Billing Demand|take-or-pay]] contracts for Canadian critical minerals, and can permits keep pace?
+- Would US buyers now sign [[Minimum Billing Demand|take-or-pay]] contracts for Canadian [[Critical Mineral|critical minerals]], and can permits keep pace?
 - How would a 15-year [[PJM Interconnection|PJM]] contract auction affect prices for existing independent power producers?

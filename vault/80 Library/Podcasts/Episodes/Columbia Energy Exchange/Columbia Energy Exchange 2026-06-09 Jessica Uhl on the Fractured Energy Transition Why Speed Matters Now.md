@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Former Shell CFO Jessica Uhl argues policy whiplash stalls energy investment, so the fastest climate gains now come from buyer-led, [[Frequency Regulation|regulation]]-independent moves such as low-methane gas procurement and system-level [[Data Center|data center]] design.
@@ -49,7 +49,7 @@ This is a senior ex-oil and ex-OEM view of how capital reacts to US policy rever
 - [[Columbia Energy Exchange 2026-06-09 Jessica Uhl on the Fractured Energy Transition Why Speed Matters Now (Transcript)#^t001443|14:43]] **[[Liquefied Natural Gas|LNG]], [[Carbon Capture and Storage|CCS]] and what a recalibration means:** She defends LNG as a switch from coal and diesel, conditional on methane control, says some climate-era spending was uneconomic, uses ASML to argue that transitions need vision through troughs, and says oil companies are only one part of a system. She admits she may sound defensive.
 - [[Columbia Energy Exchange 2026-06-09 Jessica Uhl on the Fractured Energy Transition Why Speed Matters Now (Transcript)#^t002435|24:35]] **From Shell to [[GE Vernova]]: peak climate to peak power:** She contrasts European stakeholder orientation with US business, describes the turnaround at GE Vernova and the swing from doubts about gas to scarcity of turbines, and says the next U-turn is unknown, so business should shape it rather than respond desperately.
 - [[Columbia Energy Exchange 2026-06-09 Jessica Uhl on the Fractured Energy Transition Why Speed Matters Now (Transcript)#^t002754|27:54]] **Investing through policy reversals:** LNG Canada is her example of a 20 to 40 year bet on an unknowable regime. The IRA reversal and revoked [[Offshore Wind Power|offshore wind]] permits leave regulation needed for pace but unreliable, which she calls a hard triangle. Uncertainty sends people back to what they know, and revoked agreements damage the trust US capitalism rests on.
-- [[Columbia Energy Exchange 2026-06-09 Jessica Uhl on the Fractured Energy Transition Why Speed Matters Now (Transcript)#^t003313|33:13]] **Regulation-independent pathways: low-methane gas procurement:** Her CFO advice is to find non-regulatory pathways. Buyers of gas could set a methane intensity requirement as a procurement norm, at about $5 to $15 per tonne CO2e, aligning producers, midstream, utilities and hyperscalers. Loveless raises EU, California and Australia rules, the federal retreat and measurement doubts; she replies that the model is green electron procurement.
+- [[Columbia Energy Exchange 2026-06-09 Jessica Uhl on the Fractured Energy Transition Why Speed Matters Now (Transcript)#^t003313|33:13]] **Regulation-independent pathways: low-methane gas procurement:** Her CFO advice is to find non-regulatory pathways. Buyers of gas could set a [[Methane Intensity|methane intensity]] requirement as a procurement norm, at about $5 to $15 per tonne CO2e, aligning producers, midstream, utilities and hyperscalers. Loveless raises EU, California and Australia rules, the federal retreat and measurement doubts; she replies that the model is green electron procurement.
 - [[Columbia Energy Exchange 2026-06-09 Jessica Uhl on the Fractured Energy Transition Why Speed Matters Now (Transcript)#^t003702|37:02]] **AI load and system design:** She says everyone was surprised by the demand surge and calls it frothy yet material. Efficiency will raise use, in her Jevons framing. The [[Google]] deal in Minnesota with [[Xcel Energy|Xcel]], Sparkfund and [[Form Energy]] treats the data center as part of a system, and she expects better design to cut gross capacity needs.
 - [[Columbia Energy Exchange 2026-06-09 Jessica Uhl on the Fractured Energy Transition Why Speed Matters Now (Transcript)#^t004308|43:08]] **Ten-year markers and optimism:** Her markers are declining CO2e emissions, breakthroughs in removal and protected natural sinks. She argues that markets will deliver energy on their own, so the planet needs a stronger stakeholder voice, and cites younger colleagues and low-hanging fruit in methane and [[Metallurgical Coal|met coal]] emissions as reasons for hope.
 
@@ -186,7 +186,7 @@ This is a senior ex-oil and ex-OEM view of how capital reacts to US policy rever
 
 ## Open Questions
 
-- What methane intensity threshold and measurement method would make low-methane gas credible to buyers and civil society, given uncertainty over where emissions occur?
+- What [[Methane Intensity|methane intensity]] threshold and measurement method would make low-methane gas credible to buyers and civil society, given uncertainty over where emissions occur?
 - Would utilities and hyperscalers pay a premium for low-methane gas with no [[Frequency Regulation|regulation]] behind it, and does the $5 to $15 per tonne CO2e estimate hold across basins?
 - How much gross capacity can strategically placed storage actually avoid, and can the Minnesota [[Google]], [[Xcel Energy|Xcel]], Sparkfund and [[Form Energy]] structure be replicated?
 - What rate and market design changes would make [[Computational Load|data center load]] lower rather than raise power prices?

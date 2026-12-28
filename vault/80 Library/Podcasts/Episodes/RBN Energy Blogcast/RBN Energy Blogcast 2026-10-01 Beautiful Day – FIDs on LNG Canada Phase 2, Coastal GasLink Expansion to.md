@@ -23,17 +23,17 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> [[RBN Energy|RBN]]'s Housley Carr traces the effects of the go-ahead for [[Liquefied Natural Gas|LNG]] Canada Phase 2: a near doubling of the Coastal GasLink pipeline, more Montney drilling, and more condensate for the oil sands.
+> [[RBN Energy|RBN]]'s Housley Carr traces the effects of the go-ahead for [[Liquefied Natural Gas|LNG]] Canada Phase 2: a near doubling of the Coastal GasLink pipeline, more Montney drilling, and more condensate for the [[Oil Sands|oil sands]].
 
 [[RBN Energy Blogcast]] · 2026-10-01 · [Listen](https://rbn-polly.s3.amazonaws.com/entity-11154/combined.mp3) · [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)|Transcript]]
 
 ## Summary
 
-This [[RBN Energy|RBN]] blog follows the [[Final Investment Decision|final investment decision]] on [[Liquefied Natural Gas|LNG]] Canada's second phase, announced on September 28, 2026. Phase 2 repeats Phase 1 at Kitimat, British Columbia: two liquefaction trains with 14 million tons a year of capacity, about 1.8 [[Billion Cubic Feet per Day|Bcf/d]], expected online in 2031 to 2032. The five owners, led by Shell with 40%, take the LNG in proportion to their stakes and must bring their own share of Montney [[Feedgas|feedgas]]. A partnership of five First Nations may invest up to C$1 billion for a majority interest in the entity that will buy the new LNG tank and lease it back. Carr presents a new Canadian tax rule, a full write-off of eligible capital spending in the first year, as a possible final push. The first effect is on pipes. [[TC Energy]] and its partners will go ahead with a project to nearly double Coastal GasLink from 2.5 Bcf/d by adding five compressor stations, with LNG Canada leading construction so that the pipeline's exposure to cost overruns is limited. The second is on drilling. Several owners are also large Montney producers, and Shell has just bought ARC Resources, so they can now plan years of growth. The third is on liquids: Montney gas comes with condensate, which oil sands producers need to dilute bitumen and now import heavily from the United States. The piece is positive throughout. It gives no project cost, no price at which the LNG is profitable, and no account of risks such as delays, labor or competing supply.
+This [[RBN Energy|RBN]] blog follows the [[Final Investment Decision|final investment decision]] on [[Liquefied Natural Gas|LNG]] Canada's second phase, announced on September 28, 2026. Phase 2 repeats Phase 1 at Kitimat, British Columbia: two liquefaction trains with 14 million tons a year of capacity, about 1.8 [[Billion Cubic Feet per Day|Bcf/d]], expected online in 2031 to 2032. The five owners, led by Shell with 40%, take the LNG in proportion to their stakes and must bring their own share of Montney [[Feedgas|feedgas]]. A partnership of five First Nations may invest up to C$1 billion for a majority interest in the entity that will buy the new LNG tank and lease it back. Carr presents a new Canadian tax rule, a full write-off of eligible capital spending in the first year, as a possible final push. The first effect is on pipes. [[TC Energy]] and its partners will go ahead with a project to nearly double Coastal GasLink from 2.5 Bcf/d by adding five compressor stations, with LNG Canada leading construction so that the pipeline's exposure to cost overruns is limited. The second is on drilling. Several owners are also large Montney producers, and Shell has just bought ARC Resources, so they can now plan years of growth. The third is on liquids: Montney gas comes with condensate, which [[Oil Sands|oil sands]] producers need to dilute bitumen and now import heavily from the United States. The piece is positive throughout. It gives no project cost, no price at which the LNG is profitable, and no account of risks such as delays, labor or competing supply.
 
 ## Why It Matters
 
-For the US market the liquids point matters most: oil sands producers rely heavily on US natural gasoline, so more Montney condensate could cost US producers sales, a step the blog leaves unsaid. The project also adds a large block of Pacific [[Liquefied Natural Gas|LNG]] supply in the early 2030s, a period when other new capacity is expected. That point is also outside context, not something the blog discusses.
+For the US market the liquids point matters most: [[Oil Sands|oil sands]] producers rely heavily on US natural gasoline, so more Montney condensate could cost US producers sales, a step the blog leaves unsaid. The project also adds a large block of Pacific [[Liquefied Natural Gas|LNG]] supply in the early 2030s, a period when other new capacity is expected. That point is also outside context, not something the blog discusses.
 
 ## Episode Map
 
@@ -41,7 +41,7 @@ For the US market the liquids point matters most: oil sands producers rely heavi
 - [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000210|2:10]] **First Nations stake and offtake:** Owners share the output and the [[Feedgas|feedgas]] duty; five First Nations may fund the new [[Liquefied Natural Gas|LNG]] tank.
 - [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000321|3:21]] **Tax change and Coastal GasLink:** A first-year write-off may have helped; the pipeline will add five compressor stations.
 - [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000531|5:31]] **Montney producers:** Shell, PetroChina, Petronas and [[Mitsubishi Heavy Industries|Mitsubishi]] hold production positions that can feed the plant.
-- [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000736|7:36]] **Condensate for the oil sands:** More gas drilling brings more diluent, which now comes largely from the United States.
+- [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000736|7:36]] **Condensate for the [[Oil Sands|oil sands]]:** More gas drilling brings more [[Diluent|diluent]], which now comes largely from the United States.
 
 ## Key Claims
 
@@ -65,7 +65,7 @@ For the US market the liquids point matters most: oil sands producers rely heavi
   > supplying the incremental gas that LNG Canada will need starting in five or six years
 - Shell strengthened its Montney supply for LNG Canada by closing its purchase of ARC Resources on September 2, 2026, which added 1.5 million acres producing about 1.5 Bcf/d of gas and 170,000 barrels a day of liquids. (Housley Carr, [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000635|RBN Energy Blogcast 6:35]]; fact, high confidence)
   > That deal gave Shell another 1.5 million acres
-- More Montney gas for LNG will sharply raise condensate output, which helps Alberta oil sands producers, who must dilute bitumen to move it and now rely heavily on natural gasoline piped from the United States. (Housley Carr, [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000736|RBN Energy Blogcast 7:36]]; mechanism, medium confidence)
+- More Montney gas for LNG will sharply raise condensate output, which helps [[Oil Sands|Alberta oil sands]] producers, who must dilute bitumen to move it and now rely heavily on natural gasoline piped from the United States. (Housley Carr, [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000736|RBN Energy Blogcast 7:36]]; mechanism, medium confidence)
   > a boon to oil sands producers that now rely heavily on piped-in natural gasoline from the US
 
 ## Numbers
@@ -90,7 +90,7 @@ For the US market the liquids point matters most: oil sands producers rely heavi
 
 - [ ] [[Liquefied Natural Gas|LNG]] Canada Phase 2 will come online in 2031 to 2032. **Deadline:** 2032-12-31. (Housley Carr, [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000109|RBN Energy Blogcast 1:09]])
   > Phase 2, which is expected to come online in 2031 to 2032
-- [ ] Western Canadian crude oil production will keep growing into the 2030s, with almost all of the growth from the Alberta oil sands. (Housley Carr, [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000736|RBN Energy Blogcast 7:36]])
+- [ ] Western Canadian crude oil production will keep growing into the 2030s, with almost all of the growth from the [[Oil Sands|Alberta oil sands]]. (Housley Carr, [[RBN Energy Blogcast 2026-10-01 Beautiful Day – FIDs on LNG Canada Phase 2, Coastal GasLink Expansion to (Transcript)#^t000736|RBN Energy Blogcast 7:36]])
   > continues to hit all-time highs and is expected to continue growing into the 2030s
 
 ## Concepts
@@ -103,7 +103,7 @@ For the US market the liquids point matters most: oil sands producers rely heavi
 - [[Project Finance]]
 - [[Dry Natural Gas Production]]
 - [[Heavy Crude Oil]]
-- Diluent
+- [[Diluent]]
 
 ## Entities
 

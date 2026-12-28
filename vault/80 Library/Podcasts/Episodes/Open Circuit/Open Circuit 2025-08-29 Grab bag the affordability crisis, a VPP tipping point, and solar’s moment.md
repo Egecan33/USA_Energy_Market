@@ -62,7 +62,7 @@ The episode collects one investor's practical list of what could hold bills down
   > they are basically creating a self-inflicted crisis
 - Coal plants kept open by federal [[Federal Power Act Section 202(c)|202(c)]] orders run uneconomically, at about 9 cents per kWh by Shah's figure, which adds to customer costs. (Jigar Shah, [[Open Circuit 2025-08-29 Grab bag the affordability crisis, a VPP tipping point, and solar’s moment (Transcript)#^t001327|Open Circuit 13:27]]; number, medium confidence)
   > They're running at 9 cents a kilowatt hour
-- Shah's main explanation for rising rates is distribution catch-up: utilities spent about 1% of their installed base a year against a recommended 2.5%, and are now investing heavily as EVs, heat pumps and new manufacturing arrive. He attributes the 2.5% to [[Federal Energy Regulatory Commission|FERC]] without a source. (Jigar Shah, [[Open Circuit 2025-08-29 Grab bag the affordability crisis, a VPP tipping point, and solar’s moment (Transcript)#^t001505|Open Circuit 15:05]]; mechanism, low confidence)
+- Shah's main explanation for rising rates is distribution catch-up: utilities spent about 1% of their installed base a year against a recommended 2.5%, and are now investing heavily as EVs, [[Heat Pump|heat pumps]] and new manufacturing arrive. He attributes the 2.5% to [[Federal Energy Regulatory Commission|FERC]] without a source. (Jigar Shah, [[Open Circuit 2025-08-29 Grab bag the affordability crisis, a VPP tipping point, and solar’s moment (Transcript)#^t001505|Open Circuit 15:05]]; mechanism, low confidence)
   > they just underinvested in distribution grids forever, right?
 - Utility investment raised rates when sales were flat from 2003 to 2023, but with load growing about 2.5% a year in 2025 the same investment is spread over more kilowatt-hours and could lower rates if spent well. (Jigar Shah, [[Open Circuit 2025-08-29 Grab bag the affordability crisis, a VPP tipping point, and solar’s moment (Transcript)#^t001805|Open Circuit 18:05]]; mechanism, medium confidence)
   > the denominator of kilowatt hours that we're selling is going up
@@ -123,7 +123,7 @@ The episode collects one investor's practical list of what could hold bills down
 
 ## Mental Models
 
-- **Vitamins versus pain medication:** Buyers delay products that promise a small gain and move fast on products that end an urgent problem. Flexibility and microgrids sold slowly as savings and quickly once they answered [[Interconnection|interconnection]] delays and capacity cost spikes. ([[Jigar Shah]], [[Open Circuit 2025-08-29 Grab bag the affordability crisis, a VPP tipping point, and solar’s moment (Transcript)#^t002038|Open Circuit 20:38]])
+- **Vitamins versus pain medication:** Buyers delay products that promise a small gain and move fast on products that end an urgent problem. Flexibility and [[Microgrid|microgrids]] sold slowly as savings and quickly once they answered [[Interconnection|interconnection]] delays and capacity cost spikes. ([[Jigar Shah]], [[Open Circuit 2025-08-29 Grab bag the affordability crisis, a VPP tipping point, and solar’s moment (Transcript)#^t002038|Open Circuit 20:38]])
 - **Watch the denominator:** A rate is cost divided by kilowatt-hours sold. With flat sales every new investment raises it; with growing sales the same investment can lower it, provided each dollar adds more usable capacity than a like-for-like replacement. (Jigar Shah, [[Open Circuit 2025-08-29 Grab bag the affordability crisis, a VPP tipping point, and solar’s moment (Transcript)#^t001805|Open Circuit 18:05]])
 - **Borrow the risk model from another market:** When a lender says a risk is unknown, look for an industry that already prices it. Vacancy risk under warehouse solar is the risk commercial mortgage-backed securities analysts measure across building portfolios. (Jigar Shah, [[Open Circuit 2025-08-29 Grab bag the affordability crisis, a VPP tipping point, and solar’s moment (Transcript)#^t003233|Open Circuit 32:33]])
 
@@ -155,7 +155,7 @@ The episode collects one investor's practical list of what could hold bills down
 - [[Dynamic Line Rating]]
 - [[Grid-Enhancing Technology]]
 - [[Virtual Power Plant]]
-- Distributed Capacity Procurement
+- [[Distributed Capacity Procurement]]
 - [[Load Flexibility]]
 - [[Demand Response]]
 - [[Public Utility Commission]]

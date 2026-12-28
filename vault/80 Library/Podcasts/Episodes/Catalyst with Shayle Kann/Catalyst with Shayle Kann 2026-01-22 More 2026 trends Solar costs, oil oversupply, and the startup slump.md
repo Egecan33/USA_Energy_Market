@@ -80,7 +80,7 @@ The solar segment is the most useful for US power: it explains why falling modul
   > If anything, they're still ticking slightly upward
 - Transformer makers hold back from new factories for the same reason gas turbine makers do: without a clear view of future demand they do not want to add inflexible manufacturing capacity, and tariffs do not help. (Nat Bullard, [[Catalyst with Shayle Kann 2026-01-22 More 2026 trends Solar costs, oil oversupply, and the startup slump (Transcript)#^t001503|Catalyst with Shayle Kann 15:03]]; mechanism, medium confidence)
   > I don't want to build a bunch of inflexible manufacturing capability
-- The transformer shortage has less excuse than the gas turbine shortage, because turbine making is more capital intensive and more of an oligopoly. (Shayle Kann, [[Catalyst with Shayle Kann 2026-01-22 More 2026 trends Solar costs, oil oversupply, and the startup slump (Transcript)#^t001648|Catalyst with Shayle Kann 16:48]]; opinion, medium confidence)
+- The [[Transformer Lead Time|transformer shortage]] has less excuse than the [[Gas Turbine Lead Time|gas turbine shortage]], because turbine making is more capital intensive and more of an oligopoly. (Shayle Kann, [[Catalyst with Shayle Kann 2026-01-22 More 2026 trends Solar costs, oil oversupply, and the startup slump (Transcript)#^t001648|Catalyst with Shayle Kann 16:48]]; opinion, medium confidence)
   > Gas turbine manufacturing is even more capital intensive
 - About 42% of the world's passenger vehicles were made in China in the first three quarters of 2025, a higher share than Japan ever held. (Nat Bullard, [[Catalyst with Shayle Kann 2026-01-22 More 2026 trends Solar costs, oil oversupply, and the startup slump (Transcript)#^t001648|Catalyst with Shayle Kann 16:48]]; number, high confidence)
   > about 42% of all passenger vehicle manufacturing
@@ -121,7 +121,7 @@ The solar segment is the most useful for US power: it explains why falling modul
 ## Disagreements
 
 - **The state of clean energy markets:** Market data for 2025 is neither as grim nor as cheerful as people on each side say. Against: Political rhetoric and commentators who call the sector either collapsed or booming (Nat Bullard, [[Catalyst with Shayle Kann 2026-01-22 More 2026 trends Solar costs, oil oversupply, and the startup slump (Transcript)#^t000403|Catalyst with Shayle Kann 4:03]])
-- **Whether transformers and turbines are the same supply problem:** There is less excuse for the transformer shortage, since turbine making needs more capital and is more of an oligopoly. Against: Bullard's view that transformer supply is part and parcel of the gas turbine manufacturing problem (Shayle Kann, [[Catalyst with Shayle Kann 2026-01-22 More 2026 trends Solar costs, oil oversupply, and the startup slump (Transcript)#^t001648|Catalyst with Shayle Kann 16:48]])
+- **Whether transformers and turbines are the same supply problem:** There is less excuse for the [[Transformer Lead Time|transformer shortage]], since turbine making needs more capital and is more of an oligopoly. Against: Bullard's view that transformer supply is part and parcel of the gas turbine manufacturing problem (Shayle Kann, [[Catalyst with Shayle Kann 2026-01-22 More 2026 trends Solar costs, oil oversupply, and the startup slump (Transcript)#^t001648|Catalyst with Shayle Kann 16:48]])
 
 ## Concepts
 

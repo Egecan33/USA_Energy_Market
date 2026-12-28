@@ -40,7 +40,7 @@ Former US energy official on a policy podcast network; leans toward climate poli
 - Catalogued episodes: 36
 - Episode notes: 3
 - Transcripts: 3
-- Mined episodes: 1
+- Mined episodes: 3
 
 ## Episodes
 

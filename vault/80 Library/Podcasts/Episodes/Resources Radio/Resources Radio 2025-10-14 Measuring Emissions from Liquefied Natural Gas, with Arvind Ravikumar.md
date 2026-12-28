@@ -125,7 +125,7 @@ It changes the unit of analysis for [[Liquefied Natural Gas|LNG]] and gas procur
 - [[Waste Emissions Charge]]
 - [[Oil and Gas Methane Standards]]
 - [[Sale and Purchase Agreement]]
-- Methane Intensity
+- [[Methane Intensity]]
 - EU Methane [[Frequency Regulation|Regulation]]
 - [[Liquefied Natural Gas]]
 - Measurement-Informed Emissions Inventory

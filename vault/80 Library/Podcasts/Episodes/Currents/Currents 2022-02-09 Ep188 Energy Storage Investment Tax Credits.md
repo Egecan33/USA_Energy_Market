@@ -35,7 +35,7 @@ Todd Alexander interviews his [[Norton Rose Fulbright]] partner [[Keith Martin]]
 
 ## Why It Matters
 
-This is a snapshot of the rules that storage projects were financed under before the 2022 law changed them, and it is useful for judging batteries [[Placed-in-Service Date|placed in service]] in that period. It also shows which fixes developers wanted and why. From outside the episode: the [[Inflation Reduction Act]] of August 2022 created a [[Standalone Storage|standalone storage]] credit and [[Elective Pay|direct pay]], so the eligibility rules here should not be applied to newer projects. Martin's firm obtained the private rulings he cites and advises on such deals.
+This is a snapshot of the rules that storage projects were financed under before the 2022 law changed them, and it is useful for judging batteries [[Placed-in-Service Date|placed in service]] in that period. It also shows which fixes developers wanted and why. Checked 2026-12-28 against [[US Department of the Treasury|Treasury]]'s [[Elective Pay|elective pay]] explainer and a Morgan Lewis note on section 48: the [[Inflation Reduction Act]] of August 2022 created a [[Standalone Storage|standalone storage]] credit, and direct pay for tax-exempt and government owners, so the eligibility rules here should not be applied to newer projects. Martin's firm obtained the private rulings he cites and advises on such deals.
 
 ## Episode Map
 

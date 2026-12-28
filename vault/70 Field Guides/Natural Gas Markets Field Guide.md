@@ -326,7 +326,7 @@ All figures are the latest I could read on 2026-11-01.
 | [[Dry Natural Gas Production\|Dry production]] forecast | 112.20 (2026), 116.13 (2027) [[Billion Cubic Feet per Day\|Bcf/d]] | Oct. 6, 2026 | [EIA STEO](https://www.eia.gov/outlooks/steo/report/natgas.php) |
 | [[Gross Withdrawal\|Gross withdrawals]] | Record 137 Bcf/d | July 2026 | [EIA](https://www.eia.gov/todayinenergy/detail.php?id=68225) |
 | [[Liquefied Natural Gas\|LNG]] exports | 514.6 Bcf (16.6 Bcf/d) | Aug. 2026 | [DOE](https://www.energy.gov/sites/default/files/2026-10/Natural%20Gas%20Imports%20and%20Exports%20Monthly%20August%202026.pdf) |
-| Pipeline exports to Mexico | 239.0 Bcf (7.7 Bcf/d) | Aug. 2026 | [DOE](https://www.energy.gov/sites/default/files/2026-10/Natural%20Gas%20Imports%20and%20Exports%20Monthly%20August%202026.pdf) |
+| [[US-Mexico Pipeline Gas Exports\|Pipeline exports to Mexico]] | 239.0 Bcf (7.7 Bcf/d) | Aug. 2026 | [DOE](https://www.energy.gov/sites/default/files/2026-10/Natural%20Gas%20Imports%20and%20Exports%20Monthly%20August%202026.pdf) |
 | Net imports from Canada | 151.8 Bcf, -7.0% year on year | Aug. 2026 | [DOE](https://www.energy.gov/sites/default/files/2026-10/Natural%20Gas%20Imports%20and%20Exports%20Monthly%20August%202026.pdf) |
 | [[Managed Money Position\|Managed money]], NYMEX | Net short 206,317 contracts | Oct. 27, 2026 | [CFTC](https://www.cftc.gov/dea/futures/nat_gas_lf.htm) |
 | LNG under construction | About 15.0 Bcf/d nominal, 17.7 peak (my sum) | File dated Oct. 1, 2026 | [EIA](https://www.eia.gov/naturalgas/importsexports/liquefactioncapacity/U.S.liquefactioncapacity_2026_Q3.xlsx) |

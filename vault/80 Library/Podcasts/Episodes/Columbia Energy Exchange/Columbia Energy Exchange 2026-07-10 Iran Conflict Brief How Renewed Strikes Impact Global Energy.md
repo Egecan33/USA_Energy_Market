@@ -23,7 +23,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > Oil has absorbed the Hormuz crisis through bypass routes, cut refinery runs and a dumped inventory, but [[Liquefied Natural Gas|LNG]] has no bypass or strategic stock, and depleted diesel leaves both markets exposed if flows stop again.
@@ -152,7 +152,7 @@ For a US market reader, this episode separates flat crude from the tight spots t
 - [ ] Refined product inventories will take many months, possibly into the first part of 2027, to return to normal. **Deadline:** 2027-06. (Daniel Sternoff, [[Columbia Energy Exchange 2026-07-10 Iran Conflict Brief How Renewed Strikes Impact Global Energy (Transcript)#^t002756|Columbia Energy Exchange 27:56]])
   > many, many months or even into the first part of 2027
 - [ ] After the waivers ended, floating Iranian oil will clear at discounts, with Chinese teapot refiners again the main buyers. **Deadline:** 2026-12. (Daniel Sternoff, [[Columbia Energy Exchange 2026-07-10 Iran Conflict Brief How Renewed Strikes Impact Global Energy (Transcript)#^t002344|Columbia Energy Exchange 23:44]])
-  > their buyers will again be mainly Chinese teapots
+  > their buyers will again be mainly [[Teapot Refinery|Chinese teapots]]
 - [ ] Over the next six to twelve months Iran and the region will see continued volatility, recurring violence and reprisals, and leadership uncertainty. **Deadline:** 2027-07. (Karen Young, [[Columbia Energy Exchange 2026-07-10 Iran Conflict Brief How Renewed Strikes Impact Global Energy (Transcript)#^t003506|Columbia Energy Exchange 35:06]])
   > I would say continued volatility, upswings in violence and reprisals
 - [ ] Long-run [[Liquefied Natural Gas|LNG]] demand will land slightly below what forecasters usually expect because Asian buyers will favor coal and renewables after the crisis. (Anne-Sophie Corbeau, [[Columbia Energy Exchange 2026-07-10 Iran Conflict Brief How Renewed Strikes Impact Global Energy (Transcript)#^t004122|Columbia Energy Exchange 41:22]])

@@ -80,7 +80,7 @@ It gives two checks for 2026. Venezuelan supply depends on power, fuel, equipmen
 - If world LNG prices fall too low to cover liquefaction and shipping, US exports would be shut in and the unsold gas would push US domestic prices down instead of up. (Amy Myers Jaffe, [[Energy Gang 2026-01-08 Venezuela and what to expect from energy in 2026 (Transcript)#^t002156|Energy Gang 21:56]]; mechanism, medium confidence)
   > they can't sell all their LNG because the price internationally is too low
 - Volatile, expensive LNG pushed many countries toward solar, so cheap LNG could make solar and gas compete on price again and might slow China's strategy of selling electric technology. (Amy Myers Jaffe, [[Energy Gang 2026-01-08 Venezuela and what to expect from energy in 2026 (Transcript)#^t002053|Energy Gang 20:53]]; opinion, low confidence)
-  > If LNG becomes inexpensive, does that slow down China's electrostate uh strategy or not
+  > If LNG becomes inexpensive, does that slow down China's [[Electrostate|electrostate]] uh strategy or not
 - Energy Secretary [[Chris Wright]]'s proposal to give [[Federal Energy Regulatory Commission|FERC]] more control over interconnecting [[Large Load|large loads]] such as data centers would be a radical change, because states have mostly handled that process. (Ed Crooks, [[Energy Gang 2026-01-08 Venezuela and what to expect from energy in 2026 (Transcript)#^t002635|Energy Gang 26:35]]; fact, high confidence)
   > this initiative to give FERC more control of the [[Interconnection|interconnection]] process for large loads such as data centers
 - Former FERC chair Mark Christie warned that federally mandated interconnection of large loads could threaten reliable service if the grid operator lacks enough generation, because states still handle generation planning. (Ed Crooks, [[Energy Gang 2026-01-08 Venezuela and what to expect from energy in 2026 (Transcript)#^t002748|Energy Gang 27:48]]; mechanism, high confidence)
@@ -138,7 +138,7 @@ It gives two checks for 2026. Venezuelan supply depends on power, fuel, equipmen
 - [[Long-Duration Energy Storage]]
 - [[Storage Duration]]
 - [[First-of-a-Kind Plant]]
-- Dunkelflaute
+- [[Dunkelflaute]]
 - US LNG Export Shut-In
 
 ## Entities

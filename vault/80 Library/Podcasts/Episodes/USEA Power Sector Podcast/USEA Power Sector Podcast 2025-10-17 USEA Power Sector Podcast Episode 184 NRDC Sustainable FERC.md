@@ -99,7 +99,7 @@ It explains in plain terms what AB 825 does and does not do: it moves rulemaking
 - [[Energy Imbalance Market]]
 - [[Extended Day-Ahead Market]]
 - [[Day-Ahead Market]]
-- RTO Governance
+- [[RTO Governance]]
 - [[Regional Transmission Organization]]
 - [[Regional Transmission Planning]]
 - [[Resource Adequacy]]

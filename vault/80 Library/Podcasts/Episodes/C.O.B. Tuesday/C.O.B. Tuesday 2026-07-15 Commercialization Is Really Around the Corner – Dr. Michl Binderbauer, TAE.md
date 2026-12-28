@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > TAE's CEO argues fusion has moved from science risk to execution risk, with a boron-fueled demonstration plant due around 2031 and hyperscalers, defense and industry buying before utilities do.
@@ -66,7 +66,7 @@ This is a clear statement of what the leading non-tritium fusion developer now p
 
 - TAE's experimental fusion machine draws up to about a gigawatt at peak while the grid supplies it only a few megawatts, so the company had to build its own power storage and delivery system. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t001023|C.O.B. Tuesday 10:23]]; number, high confidence)
   > the consumption is up to a gawatt at peak rate and the grid feeds us a few megawatts
-- TAE's fusion power system handles gigawatt-level load swings on millionth-of-a-second time scales, while Binderbauer puts [[Data Center|data center]] swings at about a thousandth of a second, so he says the same technology covers both time scales. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t001153|C.O.B. Tuesday 11:53]]; mechanism, medium confidence)
+- TAE's [[Fusion Energy|fusion power]] system handles gigawatt-level load swings on millionth-of-a-second time scales, while Binderbauer puts [[Data Center|data center]] swings at about a thousandth of a second, so he says the same technology covers both time scales. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t001153|C.O.B. Tuesday 11:53]]; mechanism, medium confidence)
   > So we're about a thousand times faster
 - According to TAE's CEO, gigawatt-level load swings during large language model training send reflections back to the grid that can destabilize grid equipment or, on an islanded site, damage a turbine shaft; a fast power supply acts as a shock absorber on both sides. (Michl Binderbauer, [[C.O.B. Tuesday 2026-07-15 Commercialization Is Really Around the Corner – Dr. Michl Binderbauer, TAE (Transcript)#^t001153|C.O.B. Tuesday 11:53]]; mechanism, medium confidence)
   > there are reflections back that create echoes that can either destabilize grid equipment

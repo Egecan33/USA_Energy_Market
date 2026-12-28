@@ -75,7 +75,7 @@ It moves the debate on [[Virtual Power Plant|virtual power plants]] from whether
   > instead of taking 12 or 18 months to get approval on moving forward with the program
 - Sunrun usually leaves about 20% of each [[Behind-the-Meter Storage|home battery]] for backup during grid events but 70% in Puerto Rico, where outages are more common and customers want more protection. (Bart Jackson, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t002101|Factor This 21:01]]; number, high confidence)
   > uh we leave a 70% reserve. And so because the grid is so much less reliable there
-- One failure can lose a customer for good: if a driver wakes to an uncharged car, a managed charging program loses that vehicle permanently, so EnergyHub makes the target charge at departure a hard limit and lets drivers override at any time. (Maxwell Burke-Scoll, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t002418|Factor This 24:18]]; mechanism, high confidence)
+- One failure can lose a customer for good: if a driver wakes to an uncharged car, a [[Managed Charging|managed charging]] program loses that vehicle permanently, so EnergyHub makes the target charge at departure a hard limit and lets drivers override at any time. (Maxwell Burke-Scoll, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t002418|Factor This 24:18]]; mechanism, high confidence)
   > The program loses that capacity of that customer forever
 - In a 2025 EnergyHub survey of a 20-year-old, heavily advertised statewide program in the Northeast, 60% of respondents did not recall any marketing for it, which is why enrollment works best when a device is bought or set up. (Maxwell Burke-Scoll, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t002916|Factor This 29:16]]; number, medium confidence)
   > 60% had never recalled seeing or receiving any marketing from that program
@@ -117,7 +117,7 @@ It moves the debate on [[Virtual Power Plant|virtual power plants]] from whether
 ## Predictions
 
 - [ ] By about 2031 more utility events will be dispatched from grid control software than from stand-alone platforms for customer devices. **Deadline:** 2031. (Maxwell Burke-Scoll, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t004206|Factor This 42:06]])
-  > in five years, there's gonna be more grid DERMS dispatching these types of events
+  > in five years, there's gonna be more [[Distributed Energy Resource Management System|grid DERMS]] dispatching these types of events
 - [ ] Data centers and other large customers will double the size of [[Alliant Energy|Alliant]]'s Iowa utility within about five years. **Deadline:** 2031. (Kahri Gerke, [[Factor This 2026-09-24 Scaling DERs for reliability and resilience Factor This Policycast (Transcript)#^t004535|Factor This 45:35]])
   > large customer [[Load Growth|load growth]] is you know doubling the size of the utility in the next five years
 
@@ -132,7 +132,7 @@ It moves the debate on [[Virtual Power Plant|virtual power plants]] from whether
 - [[Virtual Power Plant]]
 - [[DER Aggregation]]
 - [[Distributed Energy Resource]]
-- Distributed Energy Resource Management System
+- [[Distributed Energy Resource Management System]]
 - [[Demand Response]]
 - [[Behind-the-Meter Storage]]
 - [[Capacity Accreditation]]
@@ -141,12 +141,12 @@ It moves the debate on [[Virtual Power Plant|virtual power plants]] from whether
 - [[Public Utility Commission]]
 - [[Speed to Power]]
 - [[Grid Resilience]]
-- Managed EV Charging
+- [[Managed Charging]]
 - [[Electric Vehicle Charging Load]]
 - [[Load Flexibility]]
 - [[Peak Time Rebate]]
 - [[Energy Affordability]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Integrated Resource Plan]]
 - [[Load Growth]]
 - [[Data Center]]

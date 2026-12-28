@@ -73,7 +73,7 @@ It reframes the utilization debate around time: cheap grid measures compete with
   > what you make money on is load growth long term
 - If a utility's answer to each new customer is a [[Combined-Cycle Gas Turbine|combined-cycle plant]] and a 500 kV upgrade, service is always five, seven or ten years away, while tech companies plan 18 to 24 months out. (Brian Janous, [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t002151|Open Circuit 21:51]]; mechanism, medium confidence)
   > your answer is always gonna be five years out or seven years out or 10 years out
-- [[Standalone Storage|Standalone storage]], behind-the-meter assets at homes and businesses, [[Dynamic Line Rating|dynamic line rating]], [[Grid-Enhancing Technology|grid-enhancing technologies]] and non-wires alternatives can supply bridge power and leave the grid better off, while new plants are built for the longer term. (Caroline Golin, [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t002626|Open Circuit 26:26]]; opinion, medium confidence)
+- [[Standalone Storage|Standalone storage]], behind-the-meter assets at homes and businesses, [[Dynamic Line Rating|dynamic line rating]], [[Grid-Enhancing Technology|grid-enhancing technologies]] and [[Non-Wires Alternative|non-wires alternatives]] can supply [[Bridge Power|bridge power]] and leave the grid better off, while new plants are built for the longer term. (Caroline Golin, [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t002626|Open Circuit 26:26]]; opinion, medium confidence)
   > how do we get the most capacity and the most savings out of the existing system
 - Announced US energy mega projects quickly add up to 60 to 80 GW, but Janous doubts they are financeable because none shows a customer signed to a 20-year offtake. (Brian Janous, [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t002731|Open Circuit 27:31]]; opinion, medium confidence)
   > the one missing piece is the actual customer signing up for a 20-year off take
@@ -108,7 +108,7 @@ It reframes the utilization debate around time: cheap grid measures compete with
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Capacity that better grid utilization could unlock ([[The Brattle Group\|Brattle]] modeling) | 100 | GW | 2026-03 | United States | Stephen Lacey | [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t001500\|Open Circuit 15:00]] |
+| Capacity that better [[System Utilization\|grid utilization]] could unlock ([[The Brattle Group\|Brattle]] modeling) | 100 | GW | 2026-03 | United States | Stephen Lacey | [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t001500\|Open Circuit 15:00]] |
 | Potential savings over a decade from better utilization (Brattle modeling) | 100 | billion dollars | 2026-03 | United States | Stephen Lacey | [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t001500\|Open Circuit 15:00]] |
 | Share of time the grid is used, as Lacey describes Brattle's finding | about half |  | 2026-03 | United States | Stephen Lacey | [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t000202\|Open Circuit 2:02]] |
 | Announced energy and [[Data Center\|data center]] mega projects, Janous's rough tally | 60 to 80 | GW | 2026-03 | United States | Brian Janous | [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t002731\|Open Circuit 27:31]] |
@@ -142,7 +142,7 @@ It reframes the utilization debate around time: cheap grid measures compete with
 
 ## Concepts
 
-- System Utilization
+- [[System Utilization]]
 - [[System Headroom]]
 - [[Curtailment-Enabled Headroom]]
 - [[Load Flexibility]]
@@ -150,9 +150,9 @@ It reframes the utilization debate around time: cheap grid measures compete with
 - [[DER Aggregation]]
 - [[Dynamic Line Rating]]
 - [[Grid-Enhancing Technology]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Standalone Storage]]
-- Bridge Power
+- [[Bridge Power]]
 - [[Behind-the-Meter Gas Generation]]
 - [[Speed to Power]]
 - [[Powered Land]]
@@ -201,7 +201,7 @@ It reframes the utilization debate around time: cheap grid measures compete with
 
 ## Referenced Sources
 
-- [[The Brattle Group|Brattle]] report on grid utilization and 100 GW of unlocked capacity, The Brattle Group (report, [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t001500|Open Circuit 15:00]])
+- [[The Brattle Group|Brattle]] report on [[System Utilization|grid utilization]] and 100 GW of unlocked capacity, The Brattle Group (report, [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t001500|Open Circuit 15:00]])
 - Latitude Intelligence white paper on [[Data Center|data center]] tariffs, Latitude Intelligence (report, [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t000000|Open Circuit 0:00]])
 - Work by [[Tyler Norris]] and team on [[Load Flexibility|load flexibility]] and [[System Headroom|system headroom]], Tyler Norris (paper, [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t001600|Open Circuit 16:00]])
 - New York Times article on Brian Janous as a modern day landman, The New York Times (other, [[Open Circuit 2026-03-27 Grid utilization vs expansion The 100 GW debate (Transcript)#^t000100|Open Circuit 1:00]])

@@ -128,7 +128,7 @@ It separates a headline reserve figure from the things that decide oil output: l
 ## Disagreements
 
 - **Whether a US stake makes Venezuela safer for investors:** It protects one company, may slow reform and cannot replace rule of law, a working power system and a legitimate government. Against: The Trump administration's case that the deal will unlock investment in Venezuelan oil (Luisa Palacios, [[Columbia Energy Exchange 2026-09-08 Luisa Palacios and Bob McNally on Why the US-Venezuela Oil Deal (Transcript)#^t000121|Columbia Energy Exchange untimed]])
-- **Peak oil demand:** The idea of a demand peak by 2030 is losing support, which exposes a gap in oil and gas investment. Against: Forecasters, including the [[International Energy Agency|IEA]] for about five years, who expected demand to peak by 2030 (Bob McNally, [[Columbia Energy Exchange 2026-09-08 Luisa Palacios and Bob McNally on Why the US-Venezuela Oil Deal (Transcript)#^t000227|Columbia Energy Exchange untimed]])
+- **[[Peak Oil Demand|Peak oil demand]]:** The idea of a demand peak by 2030 is losing support, which exposes a gap in oil and gas investment. Against: Forecasters, including the [[International Energy Agency|IEA]] for about five years, who expected demand to peak by 2030 (Bob McNally, [[Columbia Energy Exchange 2026-09-08 Luisa Palacios and Bob McNally on Why the US-Venezuela Oil Deal (Transcript)#^t000227|Columbia Energy Exchange untimed]])
 
 ## Concepts
 

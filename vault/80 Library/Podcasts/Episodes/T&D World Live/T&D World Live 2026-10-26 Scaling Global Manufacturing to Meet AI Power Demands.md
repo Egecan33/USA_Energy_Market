@@ -31,7 +31,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-Nikki Chandler interviews Phil Vyhanek, chief executive of GameChange Energy, in an episode the company sponsors. Vyhanek describes a [[Single-Axis Tracking|solar tracker]] maker, founded in 2012, that has moved into wiring, combiner boxes and now transformers because its developer, contractor and utility customers asked for more transformer supply. He says [[Data Center|data center]] builders face two sets of constraints at once: equipment, with domestic steel tight and transformer lead times of 30 to 40 months, and policy, with an [[Federal Communications Commission|FCC]] ban on some inverters and new bulk power restrictions on inverters, transformers and power conversion systems. His answer is a wide supply base with many levers. For trackers the company can offer a fully domestic product or the cheapest global mix from India, Thailand, Vietnam or China. For transformers the flexibility covers only steel and aluminum, because manufacturing is in India alone. He adds that solar projects may plan for years but then compress final design and supply into a short window, and late module changes cascade into structure, steel and wiring. On why a tracker company would enter transformers, he argues that every electron passes through them, that aging grids and new generation both need them, and that long lead times show incumbents who have not adapted. The first plant took about 16 months from groundbreaking to pad-mount units and reaches 138 kV; a second plant for up to 500 kV is due in about 12 to 14 months, with high-voltage shipments possible within 24. His advice to utilities is to consider new entrants, which is also his sales pitch.
+Nikki Chandler interviews Phil Vyhanek, chief executive of GameChange Energy, in an episode the company sponsors. Vyhanek describes a [[Single-Axis Tracking|solar tracker]] maker, founded in 2012 and by his account the world's second largest, that has moved into wiring, combiner boxes and now transformers because its developer, contractor and utility customers asked for more transformer supply. He says [[Data Center|data center]] builders face two sets of constraints at once: equipment, with domestic steel tight and transformer lead times of 30 to 40 months, and policy, with an [[Federal Communications Commission|FCC]] ban affecting inverters and new bulk power restrictions on inverters, transformers and power conversion systems. His answer is a wide supply base with many levers. For trackers the company can offer a fully domestic product or the cheapest global mix from India, Thailand, Vietnam or China. For transformers the flexibility covers only steel and aluminum, because manufacturing is in India alone. He adds that solar projects may plan for years but then compress final design and supply into a short window, and late module changes cascade into structure, steel and wiring. On why a tracker company would enter transformers, he argues that every electron passes through them, that aging grids and new generation both need them, and that long lead times show incumbents who have not adapted. The first plant took about 16 months from groundbreaking to pad-mount units and reaches 138 kV; a second plant for up to 500 kV is due in about 12 to 14 months, with high-voltage shipments possible within 24. His advice to utilities is to consider new entrants, which is also his sales pitch.
 
 ## Why It Matters
 
@@ -55,7 +55,7 @@ It gives dated, supplier-side figures for transformer lead times and for how fas
   > a 36 to 48 month lead time for transformers does not scream a market that has been adapting to the demand and customer requirements
 - Domestic steel supply had become a constraint for [[Data Center|data center]] construction by late 2026 for developers that specify US steel. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t000541|T&D World Live 5:41]]; fact, medium confidence)
   > if you're using domestic steel, that becomes a constraint that you're having to deal with today
-- An [[Federal Communications Commission|FCC]] ban affecting inverters and bulk power restrictions on inverters, transformers and power conversion systems made US equipment sourcing tighter in 2026 than it had been a few months earlier. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t000747|T&D World Live 7:47]]; fact, medium confidence)
+- An [[Federal Communications Commission|FCC]] ban affecting inverters and bulk power restrictions on inverters, transformers and power conversion systems made US equipment sourcing tighter in 2026 than it had been a couple of months earlier. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t000747|T&D World Live 7:47]]; fact, medium confidence)
   > that creates even more constraints than what you were dealing with just a couple months ago
 - Solar and [[Interconnection|interconnection]] projects often spend years in planning while waiting for interconnection, then compress the time from final design to equipment supply, so suppliers must respond on short notice. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t000906|T&D World Live 9:06]]; mechanism, medium confidence)
   > you're seeing people from final design to supply be incredibly condensed
@@ -63,8 +63,12 @@ It gives dated, supplier-side figures for transformer lead times and for how fas
   > they have a cascading effect of of impacting the structural design, the steel requirements that you have
 - GameChange can shift tracker sourcing between countries as trade policy changes, but its transformers can only be made in India, so for that product only materials such as steel and aluminum can be re-sourced. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001218|T&D World Live 12:18]]; fact, high confidence)
   > from a manufacturing location, we are we are focused on India
-- The United States had more variability in trade policy in 2026 than any other market that tracker maker GameChange serves, while its other global markets were more stable to plan for. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001446|T&D World Live 14:46]]; opinion, medium confidence)
+- The United States probably had more variability in trade policy in 2026 than any other market that tracker maker GameChange serves, while its other global markets were more stable to plan for. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001446|T&D World Live 14:46]]; opinion, medium confidence)
   > we probably have more variability in the US today than we do in any of the other global markets
+- Vyhanek finds it hard to picture a scenario in which transmission and distribution equipment is not a healthy market over the next 20 years, given rising demand, aging infrastructure and new generation of every type. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001701|T&D World Live 17:01]]; opinion, low confidence)
+  > where that market over the next 20 years isn't isn't a good healthy market to participate in
+- GameChange looked at buying a transformer maker but found some of the plants on offer old and run-down, and decided that building its own factory was the better way in. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001802|T&D World Live 18:02]]; fact, medium confidence)
+  > really standing up our own facility was a better solution
 - GameChange's first transformer plant took about 16 months from groundbreaking to production of medium-voltage pad-mount units, and it can build units up to 138 kV. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001905|T&D World Live 19:05]]; number, medium confidence)
   > it probably took us around um 16 months in total to from breaking ground to having our medium voltage um pad mount transformers rolling off the line
 - Utilities told GameChange that they were open to buying transformers from a new and more flexible supplier. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001802|T&D World Live 18:02]]; fact, low confidence)
@@ -84,7 +88,7 @@ It gives dated, supplier-side figures for transformer lead times and for how fas
 
 ## Mental Models
 
-- **Lead time as a sign of market power:** A long, persistent equipment lead time says that sellers do not need to compete for orders. That is a cost for buyers and an invitation for a new entrant that can build a factory faster than the incumbents' backlog clears. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001802|T&D World Live 18:02]])
+- **Lead time as a sign of market power:** A long equipment lead time says that sellers are in the driver's seat and have not adapted to demand and customer requirements, which leaves room for new entrants to succeed. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001802|T&D World Live 18:02]])
 
 ## Predictions
 
@@ -92,16 +96,14 @@ It gives dated, supplier-side figures for transformer lead times and for how fas
   > that'll come online in in probably about 12 to 14 months, the facility be up and running
 - [ ] GameChange will be able to start shipping high-voltage transformers within 24 months of October 2026. **Deadline:** 2028-10. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t002018|T&D World Live 20:18]])
   > within 24 months, we can have the ability to start shipping high voltage transformers
-- [ ] Mexico will be a robust [[Single-Axis Tracking|solar tracker]] market over the next couple of years. **Deadline:** 2028. (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t001555|T&D World Live 15:55]])
-  > we think Mexico is going to have a really robust market um over the next couple of years
 
 ## Disagreements
 
-- **Whether utilities should stay with established transformer makers:** A new entrant with a new factory and an experienced team can offer better lead times than incumbents with aging facilities. Against: Utility buyers' preference for established transformer suppliers (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t002127|T&D World Live 21:27]])
+- **Whether utilities should stay with established transformer makers:** A new entrant with a new factory and an experienced team can offer better lead times than incumbents with aging facilities. Against: The habit of buyers who do not think of a newcomer such as GameChange when they need transformers (Phil Vyhanek, [[T&D World Live 2026-10-26 Scaling Global Manufacturing to Meet AI Power Demands (Transcript)#^t002127|T&D World Live 21:27]])
 
 ## Concepts
 
-- Transformer Lead Time
+- [[Transformer Lead Time]]
 - [[Data Center]]
 - [[Load Growth]]
 - [[Covered List]]

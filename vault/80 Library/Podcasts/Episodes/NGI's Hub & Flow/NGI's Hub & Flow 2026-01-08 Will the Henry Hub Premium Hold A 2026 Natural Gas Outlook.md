@@ -22,7 +22,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > NGI's Patrick Rau treats the 2026 [[Henry Hub]] strip's premium to its real ten-year average as a call option that a storage surplus, normal weather and fast [[Haynesville Shale|Haynesville]] supply response could erase.
@@ -44,7 +44,7 @@ It gives a reusable way to judge whether a forward gas strip is rich: compare it
 - [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t000319|3:19]] **Storage and weather risk to the premium:** [[Henry Hub]] moves inversely with storage; a surplus to the five-year average and warmer weather over 12 remaining winter weeks could push the curve back toward $3.50.
 - [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t000532|5:32]] **[[Power Burn|Power burn]] and data centers:** Power burn fell 1 [[Billion Cubic Feet per Day|Bcf/d]] in 2025; consensus has small growth in 2026 and 7 Bcf/d by 2030, mostly data centers, with 2026 a year for setting regulatory ground rules.
 - [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t000849|8:49]] **[[Liquefied Natural Gas|LNG]] growth and the 2027 surplus risk:** New capacity supports 2.5 Bcf/d of export growth in 2026 with US LNG in the money, but Qatar and new US trains could bring oversupply and cargo cancellations from 2027.
-- [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001207|12:07]] **Pipeline exports to Mexico:** Exports averaged 6.7 Bcf/d in 2025 and consensus sees more than 8 Bcf/d by 2030; Lenton credits Mexican power demand, [[Energia Costa Azul]] and lagging Pemex output.
+- [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001207|12:07]] **[[US-Mexico Pipeline Gas Exports|Pipeline exports to Mexico]]:** Exports averaged 6.7 Bcf/d in 2025 and consensus sees more than 8 Bcf/d by 2030; Lenton credits Mexican power demand, [[Energia Costa Azul]] and lagging Pemex output.
 - [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001514|15:14]] **Can production keep pace:** Rau normalizes consensus [[Load Growth|demand growth]] to about 4 Bcf/d, compares the required 110.5 Bcf/d with current output, and walks through [[Appalachian Basin|Appalachia]], [[Permian Basin|Permian]] and [[Haynesville Shale|Haynesville]] takeaway.
 - [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001935|19:35]] **The premium as a call option:** Rau closes that the strip premium is a call option on weather and producer response, with producers able to add rigs in the second half and push prices back down.
 
@@ -78,7 +78,7 @@ It gives a reusable way to judge whether a forward gas strip is rich: compare it
   > excess global supply, LNG supply, really starting in 2027
 - Rau reports that [[EQT Corporation|EQT]] deliberately timed new LNG-linked capacity commitments for 2030-2031 to avoid a potential late-decade LNG surplus. (Patrick Rau, [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001106|NGI's Hub & Flow 11:06]]; fact, medium confidence)
   > they're purposely doing that in 2030-31 to avoid what they think is going to be a potential surplus
-- US pipeline exports to Mexico averaged 6.7 Bcf/d in 2025, about 6% of total US demand and up about 200 MMcf/d year over year; consensus adds another 200 MMcf/d in 2026 and has exports above 8 Bcf/d by 2030. (Patrick Rau, [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001207|NGI's Hub & Flow 12:07]]; number, high confidence)
+- US [[US-Mexico Pipeline Gas Exports|pipeline exports to Mexico]] averaged 6.7 Bcf/d in 2025, about 6% of total US demand and up about 200 MMcf/d year over year; consensus adds another 200 MMcf/d in 2026 and has exports above 8 Bcf/d by 2030. (Patrick Rau, [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001207|NGI's Hub & Flow 12:07]]; number, high confidence)
   > US exports to Mexico, they averaged 6.7 BCF a day in 2025
 - Chris Lenton says Mexican power sector demand is the main driver of US pipeline exports to Mexico, with [[Energia Costa Azul]] starting up in 2026, possible central Mexico [[Computational Load|data center load]], and Pemex production not keeping pace. (Chris Lenton, [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001309|NGI's Hub & Flow 13:09]]; opinion, medium confidence)
   > it's the power sector that's going to to drive US pipeline exports to to Mexico
@@ -121,7 +121,7 @@ It gives a reusable way to judge whether a forward gas strip is rich: compare it
 | New 2026 LNG capacity from [[Golden Pass LNG\|Golden Pass]] and Corpus Christi Stage 3 | about 3 | Bcf/d | 2026-01 | [[US Gulf Coast]] | Patrick Rau | [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001004\|NGI's Hub & Flow 10:04]] |
 | Consensus LNG export growth, 2026 | 2.5 | Bcf/d | 2026-01 | United States | Patrick Rau | [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001004\|NGI's Hub & Flow 10:04]] |
 | Qatar LNG expansion when fully running | about 4 | Bcf/d | 2026-01 | Qatar | Patrick Rau | [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001106\|NGI's Hub & Flow 11:06]] |
-| US pipeline exports to Mexico | 6.7 | Bcf/d | 2025 | US-Mexico | Patrick Rau | [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001207\|NGI's Hub & Flow 12:07]] |
+| US [[US-Mexico Pipeline Gas Exports\|pipeline exports to Mexico]] | 6.7 | Bcf/d | 2025 | US-Mexico | Patrick Rau | [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001207\|NGI's Hub & Flow 12:07]] |
 | Mexico exports share of total US demand | 6 | % | 2025 | United States | Patrick Rau | [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001207\|NGI's Hub & Flow 12:07]] |
 | Consensus US pipeline exports to Mexico, 2030 | more than 8 | Bcf/d | 2026-01 | US-Mexico | Patrick Rau | [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001309\|NGI's Hub & Flow 13:09]] |
 | Net imports from Canada share of US gas supply | about 5 | % | 2026-01 | United States | Patrick Rau | [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001514\|NGI's Hub & Flow 15:14]] |
@@ -152,7 +152,7 @@ It gives a reusable way to judge whether a forward gas strip is rich: compare it
   > we could start talking about some cargo cancellations as soon as 2027 in the US
 - [ ] A return to normal or warmer weather would erode the roughly 6% premium in the 2026 [[Henry Hub]] strip and could push it back toward $3.50/[[Million British Thermal Units|MMBtu]]. **Deadline:** 2026-12-31. (Patrick Rau, [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t000426|NGI's Hub & Flow 4:26]])
   > perhaps knock the curve back down towards that lower $3.50 average
-- [ ] US pipeline exports to Mexico will rise to more than 8 Bcf/d by 2030, according to the consensus Rau cites. **Deadline:** 2030-12-31. (Patrick Rau, [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001309|NGI's Hub & Flow 13:09]])
+- [ ] US [[US-Mexico Pipeline Gas Exports|pipeline exports to Mexico]] will rise to more than 8 Bcf/d by 2030, according to the consensus Rau cites. **Deadline:** 2030-12-31. (Patrick Rau, [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t001309|NGI's Hub & Flow 13:09]])
   > more than eight Bs in 2030
 - [ ] Producers will need to add rigs in the second half of 2026 to meet demand. **Deadline:** 2026-12-31. (Patrick Rau, [[NGI's Hub & Flow 2026-01-08 Will the Henry Hub Premium Hold A 2026 Natural Gas Outlook (Transcript)#^t002037|NGI's Hub & Flow 20:37]])
   > it is going to require adding some rigs in the second half of the year

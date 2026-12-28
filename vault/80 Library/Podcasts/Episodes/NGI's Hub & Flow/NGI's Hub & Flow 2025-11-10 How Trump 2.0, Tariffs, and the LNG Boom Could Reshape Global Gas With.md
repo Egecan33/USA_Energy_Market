@@ -27,17 +27,17 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Rapidan's Alex Munton says the US must add about 20 [[Billion Cubic Feet per Day|Bcf/d]] of gas for [[Liquefied Natural Gas|LNG]] and power by the early 2030s, and that the growth has to come from costlier rock, which points to higher [[Henry Hub]] prices.
+> Rapidan's Alex Munton says the US must add about 20 [[Billion Cubic Feet per Day|Bcf/d]] of gas for [[Liquefied Natural Gas|LNG]] and power by the early 2030s, and that much of it has to come from costlier plays such as the [[Haynesville Shale|Haynesville]], which points to higher US gas prices.
 
 [[NGI's Hub & Flow]] · 2025-11-10 · Guests: [[Alex Munton]] (Global gas and LNG research lead, Rapidan Energy Group) · [Listen](https://hubflow.podbean.com/e/how-trump-20-tariffs-and-the-lng-boom-could-reshape-global-gas-with-rapidan-s-alex-munton/) · [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)|Transcript]]
 
 ## Summary
 
-NGI's Christopher Lenton interviews Alex Munton, who leads global gas and [[Liquefied Natural Gas|LNG]] research at Rapidan Energy Group. Munton says producers welcome the Trump administration's stance, but tariffs on steel and other inputs raise costs while crude sits close to breakeven across much of the [[Permian Basin|Permian]]. This matters for gas because so much US supply is [[Associated Natural Gas|associated gas]]: when oil drilling slows, gas growth slows too, just as LNG demand climbs. He then describes an LNG build-out at two extremes. US projects past a [[Final Investment Decision|final investment decision]] total 230 million tonnes a year against about 120 produced today, in a global market of just over 400. Construction capacity is also stretched, with Bechtel busy on four mega projects and labor shared with industrial plants and data centers, so further projects will struggle. On prices, Munton's research says US output must rise by about 20 [[Billion Cubic Feet per Day|Bcf/d]], roughly 17 for LNG and 3 for power, a deliberately cautious view of AI load. He goes through where that gas could come from. The [[Appalachian Basin|Marcellus]] lacks pipelines, Permian growth depends on oil, and the [[Haynesville Shale|Haynesville]] is deeper, hotter and more expensive. That leaves rising supply costs and higher prices. He is doubtful about large LNG projects on Mexico's west coast because of security, legal and financing risk, and about Alaska LNG, which he expects to cost well above the old estimate of $40 to 45 billion and to need public money. He ends on affordability: household energy costs come second only to gasoline in US elections, and a sustained rise would become a major political issue.
+NGI's Christopher Lenton interviews Alex Munton, who leads global gas and [[Liquefied Natural Gas|LNG]] research at Rapidan Energy Group. Munton says producers welcome the Trump administration's stance, but tariffs on steel and other inputs raise costs while crude sits close to breakeven across much of the [[Permian Basin|Permian]]. This matters for gas because so much US supply is [[Associated Natural Gas|associated gas]]: when oil drilling slows, gas growth slows too, just as LNG demand climbs. He then describes an LNG build-out at two extremes. US projects past a [[Final Investment Decision|final investment decision]] total 230 million tonnes a year against about 120 produced today, in a global market of just over 400. Construction capacity is also stretched, with Bechtel busy on four mega projects and labor shared with industrial plants and data centers, so further projects will find it difficult to move forward. On prices, Munton's research says US output must rise by about 20 [[Billion Cubic Feet per Day|Bcf/d]], roughly 17 for LNG and 3 for power, a deliberately cautious view of AI load. He goes through where that gas could come from. The [[Appalachian Basin|Marcellus]] is short of infrastructure, which could change, Permian growth depends on oil, and the [[Haynesville Shale|Haynesville]] is deeper, hotter and more expensive. That leaves rising supply costs and higher prices. He is doubtful about large LNG projects on Mexico's west coast because of security, legal and financing risk, and about Alaska LNG, which he expects to cost well above the old estimate of $40 to 45 billion and to need public money. He ends on affordability: household energy costs come second only to gasoline in US elections, and a sustained rise would become a major political issue.
 
 ## Why It Matters
 
-It gives a compact supply-and-demand sum for US gas into the early 2030s and explains why forward curves that show no spike may be too calm. The link between weak oil prices and slower gas growth is useful for anyone modelling [[Henry Hub]], since the cheapest gas depends on a different commodity.
+It gives a compact supply-and-demand sum for US gas into the early 2030s, set against forward curves that, as host Christopher Lenton notes, show no spike. The link between weak oil prices and slower gas growth is useful for anyone modelling [[Henry Hub]]. The figures are Rapidan's own research, and the firm sells it.
 
 ## Episode Map
 
@@ -53,7 +53,7 @@ It gives a compact supply-and-demand sum for US gas into the early 2030s and exp
 
 - US crude prices in late 2025 were close to breakeven across large parts of the [[Permian Basin|Permian]], which slowed drilling even though producers approved of the administration's policy. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000219|NGI's Hub & Flow 2:19]]; fact, high confidence)
   > at a level that is pretty close to break-even across large parts of the Permian
-- Low oil prices slow US natural gas supply growth because a large share of US gas is [[Associated Natural Gas|associated gas]] from Permian oil wells, so weak crude tightens gas even when gas demand is strong. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000325|NGI's Hub & Flow 3:25]]; mechanism, high confidence)
+- Low oil prices slow US natural gas supply growth because a large share of US gas is [[Associated Natural Gas|associated gas]] from Permian oil wells, so weak crude holds back gas growth even when gas demand is getting stronger. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000325|NGI's Hub & Flow 3:25]]; mechanism, high confidence)
   > there is an inverse relationship to an extent between US oil and US gas
 - US [[Liquefied Natural Gas|LNG]] capacity past a [[Final Investment Decision|final investment decision]] reached 230 million tonnes a year in November 2025, against about 120 million tonnes, or 17 [[Billion Cubic Feet per Day|Bcf/d]], being produced, with the full amount due around 2030 to 2031. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000627|NGI's Hub & Flow 6:27]]; number, high confidence)
   > is now at 230 million tons per annum of of post-FID
@@ -67,20 +67,28 @@ It gives a compact supply-and-demand sum for US gas into the early 2030s and exp
   > LNG feed gas will get to you know circa 35 billion cubic feet per day
 - Rapidan assumes only about 3 Bcf/d of extra US gas demand from the power sector, near the low end of published forecasts, because it is cautious about the AI electricity story. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001041|NGI's Hub & Flow 10:41]]; forecast, medium confidence)
   > we're probably towards the lower end of the range in in terms of the forecasts that are out there
-- No low-cost US basin can supply the needed growth alone: the [[Appalachian Basin|Marcellus]] is short of pipelines, Permian gas depends on oil economics, and that leaves the [[Haynesville Shale|Haynesville]] as the swing source. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001149|NGI's Hub & Flow 11:49]]; mechanism, high confidence)
+- The lower-cost US basins do not look able to supply the growth needed: the [[Appalachian Basin|Marcellus]] is held back by infrastructure, which could change, and Permian gas depends on oil economics, so Munton turns to the more expensive [[Haynesville Shale|Haynesville]]. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001149|NGI's Hub & Flow 11:49]]; mechanism, medium confidence)
   > the Marcellus is constrained from an infrastructure standpoint
 - Rising gas-to-oil ratios will keep Permian associated gas growing even with less oil drilling, but how much it grows is unclear. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001149|NGI's Hub & Flow 11:49]]; forecast, medium confidence)
   > rising gas oil ratios will see Permian associated gas grow
 - Haynesville output swings because the rock is deeper, hotter, more complex and more expensive, so it loses out whenever cheaper gas grows elsewhere. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001256|NGI's Hub & Flow 12:56]]; mechanism, high confidence)
   > it's been displaced when other sources of lower cost gas have grown
-- US natural gas prices will rise because meeting LNG and power demand means producing from more expensive areas, a cost-of-supply argument rather than one about short-term scarcity. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001149|NGI's Hub & Flow 11:49]]; forecast, medium confidence)
+- US natural gas prices will rise because meeting LNG and power demand means producing from more expensive areas, Munton argues from the cost of supply. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001149|NGI's Hub & Flow 11:49]]; forecast, medium confidence)
   > it's very hard not to see how this will drive um higher natural gas prices
-- A large west coast Mexico LNG project would cost about $20 billion and is hard to finance because of security, rule of law and commercial risks along the supply route. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001518|NGI's Hub & Flow 15:18]]; opinion, medium confidence)
+- A large west coast Mexico LNG project such as Saguaro is a roughly $20 billion investment and is hard to finance because of infrastructure, security, rule of law and commercial risks. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001518|NGI's Hub & Flow 15:18]]; opinion, medium confidence)
   > whether it's actual security, uh rule of law, um commercial risks
 - [[Sempra]]'s sale of most of its infrastructure portfolio, including Costa Azul, to [[KKR]] leaves it unclear who has the incentive to push a second phase or another large project on Mexico's west coast. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001649|NGI's Hub & Flow 16:49]]; opinion, medium confidence)
   > has divested most of its portfolio to KKR
 - Alaska LNG would cost well above the $40 to 45 billion estimated around 2015 and can only move forward with significant government funding, since ordinary commercial [[Project Finance|project finance]] will not cover it. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001928|NGI's Hub & Flow 19:28]]; opinion, medium confidence)
   > the only likelihood for it to move forward is with uh you know significant injection of government funding
+- If US household energy costs keep rising, they will become a huge political issue, Munton says, because energy costs come right after gasoline prices in what matters in US elections. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t002301|NGI's Hub & Flow 23:01]]; opinion, medium confidence)
+  > the next most important is is their energy costs
+- Lenton cites [[US Census Bureau|Census]] Bureau data that 24% of US households could not pay their energy bills in full in 2024. (Christopher Lenton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t002041|NGI's Hub & Flow 20:41]]; number, medium confidence)
+  > twenty-four percent of households in the United States were unable to pay their energy bills in full
+- The window for new US LNG investment decisions was closing by November 2025: after Rio Grande trains 4 and 5 and Port Arthur phase 2, Munton doubts that it is still open for [[Commonwealth LNG]] or Delphin. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000627|NGI's Hub & Flow 6:27]]; opinion, medium confidence)
+  > we wonder whether uh the the the window is still open
+- US oil and gas producers are pleased with the administration's support, but tariffs add to their steel and supply chain costs. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000118|NGI's Hub & Flow 1:18]]; fact, medium confidence)
+  > tariffs are adding to cost, uh steel costs
 
 ## Numbers
 
@@ -100,11 +108,11 @@ It gives a compact supply-and-demand sum for US gas into the early 2030s and exp
 ## Mental Models
 
 - **Go basin by basin before trusting a flat curve:** Add up the [[Load Growth|demand growth]] that is already committed, then ask what limits each supply basin. If every cheap source has a constraint, the marginal cost, and so the price, is set by the expensive one. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001149|NGI's Hub & Flow 11:49]])
-- **Gas supply hostage to oil:** When a large share of a commodity is a by-product of another, its supply follows the other product's price. Low oil prices can tighten gas without any change in the gas market itself. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000325|NGI's Hub & Flow 3:25]])
+- **Gas supply hostage to oil:** When a large share of a commodity is a by-product of another, its supply follows the other product's price. Low oil prices can slow gas supply growth without any change in the gas market itself. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000325|NGI's Hub & Flow 3:25]])
 
 ## Predictions
 
-- [ ] US [[Liquefied Natural Gas|LNG]] production will reach about 230 million tonnes a year around 2030 to 2031, up from about 120 in November 2025. **Deadline:** 2031-12-31. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000627|NGI's Hub & Flow 6:27]])
+- [ ] US [[Liquefied Natural Gas|LNG]] capacity will reach about 230 million tonnes a year around 2030 to 2031, up from about 120 being produced in November 2025. **Deadline:** 2031-12-31. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t000627|NGI's Hub & Flow 6:27]])
   > that grows to 230 by the end of this decade, early next decade
 - [ ] [[Sempra]]'s [[Energia Costa Azul|Energia Costa Azul LNG]] plant in Mexico will start up in 2026. **Deadline:** 2026-12-31. (Alex Munton, [[NGI's Hub & Flow 2025-11-10 How Trump 2.0, Tariffs, and the LNG Boom Could Reshape Global Gas With (Transcript)#^t001410|NGI's Hub & Flow 14:10]])
   > construction is reported to be very close to complete um startup expected uh sometime next year
@@ -132,6 +140,7 @@ It gives a compact supply-and-demand sum for US gas into the early 2030s and exp
 - [[Load Growth]]
 - [[Data Center]]
 - [[Energy Affordability]]
+- [[Section 232 Tariff]]
 
 ## Entities
 

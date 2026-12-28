@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > The [[Strait of Hormuz Closure|Hormuz closure]] lifts the crude mid-cycle price toward $70, and the [[Associated Natural Gas|associated gas]] that brings should outweigh limited near-term US [[Liquefied Natural Gas|LNG]] export gains, leaving [[Henry Hub]] weaker in 2026 even as [[Data Center|data center]] demand grows.
@@ -155,7 +155,7 @@ It links an [[Oil Supply Shock|oil shock]] to a bearish US gas outcome through [
 
 - [[Strait of Hormuz Closure]]
 - [[2026 Iran War]]
-- Geopolitical Risk Premium
+- [[Geopolitical Risk Premium]]
 - [[Associated Natural Gas]]
 - [[Henry Hub]]
 - [[Backwardation]]

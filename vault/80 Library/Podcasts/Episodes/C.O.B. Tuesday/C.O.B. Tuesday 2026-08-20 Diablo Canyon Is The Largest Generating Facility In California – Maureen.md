@@ -27,7 +27,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[Pacific Gas and Electric|PG&E]]'s risk chief argues Diablo Canyon should get a full 20-year state extension, because five-year stopgaps add retention and uranium costs while California's load is set to grow by gigawatts.
@@ -205,7 +205,7 @@ Diablo Canyon's post-2030 future is now a state decision for California's next g
 - [[Winter Storm Uri]]
 - Civil Nuclear Credit Program
 - State Nuclear Moratorium
-- Social License to Operate
+- [[Social License to Operate]]
 - Once-Through Cooling
 - Nuclear License Renewal
 - Probabilistic Risk Assessment

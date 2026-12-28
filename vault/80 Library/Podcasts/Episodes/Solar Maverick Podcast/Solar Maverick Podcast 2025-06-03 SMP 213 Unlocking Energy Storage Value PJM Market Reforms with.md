@@ -6,114 +6,120 @@ date: '2025-06-03'
 duration_min: 16
 episode_url: https://solarmaverick.podbean.com/e/smp-213-improving-market-efficiency-for-energy-storage-in-pjm-with-the-brattle-group/
 transcript: '[[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)]]'
-status: seed
+guests:
+- Serena Patel
+pillars:
+- storage-flexibility
+- wholesale-design
+- regional-markets
+tags:
+- pillar/storage-flexibility
+- pillar/wholesale-design
+- pillar/regional-markets
+signal: 3
+sources:
+- '[[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
-[[Solar Maverick Podcast]] · 2025-06-03 · [Listen](https://solarmaverick.podbean.com/e/smp-213-improving-market-efficiency-for-energy-storage-in-pjm-with-the-brattle-group/) · [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)|Transcript]]
+> [[The Brattle Group|Brattle]]'s Serena Patel names two [[PJM Interconnection|PJM]] market changes that would help batteries most: let them bid the opportunity cost of discharging early, and pay for ramping and uncertainty reserves instead of out-of-market fixes.
 
-Unlocking Energy Storage Value: [[PJM Interconnection|PJM]] Market Reforms with [[The Brattle Group|Brattle Group]]’s Serena Patel
+[[Solar Maverick Podcast]] · 2025-06-03 · Guests: [[Serena Patel]] (Energy Research Associate, The Brattle Group) · [Listen](https://solarmaverick.podbean.com/e/smp-213-improving-market-efficiency-for-energy-storage-in-pjm-with-the-brattle-group/) · [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)|Transcript]]
 
-Episode Overview:
+## Summary
 
-In this special live episode of the Solar Maverick Podcast, recorded at the 2025 Mid-Atlantic Solar & Storage Industries Association (“MSSIA”) Solar & Storage Insight Conference in New Brunswick, NJ, host Benoy Thanjan sits down with Serena Patel, Energy Research Associate at The Brattle Group, to unpack critical energy storage market reforms in the PJM interconnection.
+In a live interview at a mid-Atlantic solar and storage conference in May 2025, Benoy Thanjan asks Serena Patel about a [[The Brattle Group|Brattle]] report on energy storage market design, written for the [[American Clean Power Association]]. Patel says the authors picked reforms that can be acted on now and give storage developers the most value for the least effort. For [[PJM Interconnection|PJM]] two stand out. The first is opportunity cost bidding. A battery has limited duration, so energy sold in a low-price hour cannot be sold in a later high-price hour. That lost sale is a real cost, but PJM's market power rules, written for conventional generators, do not let batteries put it in their offers. Other grid operators have found ways to control market power and still allow it. The second is new reserve products for uncertainty and for ramps. Today operators often handle uncertainty by paying generators outside the market to stay online, which is costly and suppresses the price signals that would reward flexible resources. Patel adds a third idea that is not strictly market design: when a large plant retires and leaves a local reliability gap, PJM could run an all-source competition instead of paying the plant to stay under an expensive contract while transmission is built. She does not know how long the changes would take, but says PJM has shown interest in the reserves, has a task force on them and can copy lessons from other operators. She urges developers to join the stakeholder process.
 
-The conversation focuses on a groundbreaking report from Brattle, commissioned by the [[American Clean Power Association]], that lays out a roadmap for unlocking the full value of energy storage across U.S. energy markets.
+## Why It Matters
 
-Key Topics Covered:
+It gives a compact explanation of why a battery's true cost in an hour is the later sale it gives up, and why offer rules built on fuel cost miss that. The report was paid for by a clean power trade association, no dollar value is given for either reform, and the market power concern behind [[PJM Interconnection|PJM]]'s rule is mentioned but not argued.
 
-Why PJM’s current market design undervalues flexible storage resources
+## Episode Map
 
-The two most urgent market reforms:
+- [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000305|3:05]] **How the reforms were chosen:** Changes that can be acted on now and give storage the most value for the least effort.
+- [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000413|4:13]] **Opportunity cost bidding:** Batteries should be able to reflect the later high-price sale they give up, which [[PJM Interconnection|PJM]] rules prevent.
+- [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000621|6:21]] **Reserves for ramps and uncertainty:** Market products would replace costly out-of-market payments that suppress prices.
+- [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000927|9:27]] **Timeline and how to take part:** No firm timeline, but PJM has a task force and can learn from other operators.
+- [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t001130|11:30]] **All-source procurement for local reliability:** A competition could replace expensive contracts that keep retiring plants running.
+- [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t001340|13:40]] **Audience question on battery size:** Distribution-level and transmission-level batteries relieve [[Transmission Congestion|congestion]] in different places.
 
-▪ Opportunity cost bidding for energy storage
+## Key Claims
 
-▪ Creation of new [[Ancillary Service|ancillary service]] and ramping reserve products
+- A battery's cost of selling in a given hour includes the later high-price sale it gives up, because its duration is limited and energy discharged early is no longer available at the peak. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]]; mechanism, high confidence)
+  > discharging their entire battery in this low price periods, then you forego the opportunity to sell at the high price periods
+- As of May 2025, [[PJM Interconnection|PJM]]'s [[Market Power Mitigation|market power mitigation]] rules did not let batteries include their opportunity cost in energy offers, according to [[The Brattle Group|Brattle]]'s report for the [[American Clean Power Association]]. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]]; fact, high confidence)
+  > because of market mitigation rules in PJM, they aren't allowed to do that
+- PJM's offer rules disadvantage storage by origin rather than intent: they were written to control the market power of traditional generators, whose costs work differently. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]]; mechanism, medium confidence)
+  > these market rules are built off of mitigating market power for traditional generators
+- Other US grid operators have found ways to address market power and still let storage reflect its opportunity cost, which Brattle offers to PJM as models. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]]; fact, medium confidence)
+  > how other [[Regional Transmission Organization|RTOs]] had also dealt with market power, but allowed storage resources to reflect their opportunity costs today
+- Two new PJM reserve products, one for forecast uncertainty and one for expected ramps, would give storage an additional revenue stream for flexibility that Patel says is undervalued today. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000621|Solar Maverick Podcast 6:21]]; opinion, medium confidence)
+  > storage be able to get paid and compensated for the flexibilities that they provide to the system
+- Paying generators outside the market to stay online for reliability is costly and suppresses price signals, which weakens the reward for flexible resources such as batteries. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000725|Solar Maverick Podcast 7:25]]; mechanism, high confidence)
+  > it's very costly to just pay these generators out of market
+- Solar, wind and storage make up, by Patel's rough recollection, 90% of new connections in PJM, so variability will grow in predictable ways, such as sunset, and in uncertain ones. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000621|Solar Maverick Podcast 6:21]]; number, low confidence)
+  > essentially with solar and storage and wind, you know, being, I don't know, 90% of their connections
+- When a large PJM plant retires, the local reliability gap is filled with new transmission, and the old plant gets an expensive [[Reliability Must-Run|reliability must-run]] contract in the meantime, at consumers' cost. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t001237|Solar Maverick Podcast 12:37]]; mechanism, high confidence)
+  > they give a quite expensive contract to the generator that was there
+- Brattle suggests that PJM consider all-source competitive procurement and a longer notice period, now about three months as Patel recalls, so that storage and other options can compete to meet local reliability needs. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t001130|Solar Maverick Podcast 11:30]]; opinion, medium confidence)
+  > maybe PJM should consider all source procurement thing, like competitive processes for dealing with the reliability solutions
+- Patel does not know how long the PJM reforms would take, but says they were chosen as implementable this decade and that PJM has a task force and has shown interest in new reserves. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t001028|Solar Maverick Podcast 10:28]]; opinion, medium confidence)
+  > we thought these are the ones that are implementable at least this decade
+- Grid operators understand that current markets undervalue flexibility, Patel says, but the result also depends on storage developers taking part in the stakeholder process. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000825|Solar Maverick Podcast 8:25]]; opinion, medium confidence)
+  > it's systematically undervaluing flexible resources
+- Batteries on the distribution grid can relieve local [[Transmission Congestion|congestion]] and join [[Virtual Power Plant|virtual power plants]], while utility-scale ones can relieve transmission congestion and may sit next to large new loads. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t001340|Solar Maverick Podcast 13:40]]; opinion, medium confidence)
+  > alleviating some kind of distribution level congestions, also participating in virtual power plans
 
-How suppressed price signals hinder storage operators’ revenue
+## Numbers
 
-Lessons from other [[Regional Transmission Organization|RTOs]] like [[California Independent System Operator|CAISO]] and NYISO that PJM can implement now
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Share of solar, wind and storage in new [[PJM Interconnection\|PJM]] connections, rough recollection | 90 | percent | 2025-05 | PJM | Serena Patel | [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000621\|Solar Maverick Podcast 6:21]] |
 
-The case for all-source procurement in local reliability planning
+## Mental Models
 
-The critical role of stakeholder engagement and policy advocacy to push reforms forward
+- **A battery's fuel is the sale it gives up:** A conventional plant's offer is built on fuel. A battery's real cost in any hour is the best later price it can no longer reach once it is empty, so rules that only accept physical costs misprice it. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000516|Solar Maverick Podcast 5:16]])
+- **Buy the service, not the exception:** If an operator keeps paying plants outside the market for the same need, that need should become a product. Then the price shows its value and any resource that can provide it can compete. (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000725|Solar Maverick Podcast 7:25]])
 
-Featured Report:
+## Disagreements
 
-Energy Storage Market Design Reforms: A Roadmap to Unlock the Potential of Energy Storage
+- **Keeping retiring plants for local reliability:** An open competition with a longer notice period could find lower-cost solutions than a must-run contract plus new transmission. Against: [[PJM Interconnection|PJM]]'s current process for local reliability needs after a retirement (Serena Patel, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t001237|Solar Maverick Podcast 12:37]])
 
-By: Brattle Group for the American Clean Power Association
+## Concepts
 
-Released: April 2025
+- [[Energy Arbitrage]]
+- [[Value of Stored Energy]]
+- [[Storage Duration]]
+- [[Market Power Mitigation]]
+- [[Revenue Stacking]]
+- [[Reliability Must-Run]]
+- [[Scarcity Pricing]]
+- [[Virtual Power Plant]]
+- [[Battery Energy Storage System]]
+- [[Uplift]]
+- [[Ramp Capability Product]]
 
-https://www.brattle.com/insights-events/publications/brattle-experts-prepared-an-energy-storage-market-reform-roadmap-for-several-us-electricity-markets/
+## Entities
 
-Notable Quotes:
+- [[PJM Interconnection]] (market)
+- [[New York Independent System Operator]] (market)
+- [[The Brattle Group]] (company)
+- [[American Clean Power Association]] (organization)
+- Serena Patel (person)
+- Benoy Thanjan (person)
+- Mid-Atlantic Solar and Storage Industries Association (organization)
+- [[Reserve Certainty Senior Task Force]] (organization)
 
-“Our current systems were built for legacy fossil fuel generators. If we don’t reform the markets now, we risk undervaluing the flexibility that storage offers.” – Serena Patel
+## Referenced Sources
 
-“Opportunity cost bidding would help storage developers maximize revenue by bidding strategically, rather than being constrained by outdated market rules.” – Serena Patel
+- Energy Storage Market Design Reforms: A Roadmap to Unlock the Potential of Energy Storage, [[The Brattle Group]] for the [[American Clean Power Association]] (report, [[Solar Maverick Podcast 2025-06-03 SMP 213 Unlocking Energy Storage Value PJM Market Reforms with (Transcript)#^t000725|Solar Maverick Podcast 7:25]])
 
-Takeaway for Developers & Policymakers:
+## Open Questions
 
-To accelerate storage deployment, developers must actively engage in PJM stakeholder processes and advocate for reforms that enable [[Revenue Stacking|revenue stacking]] and flexibility compensation. The Brattle report offers actionable insights to guide that involvement.
-
-Thanks to MSSIA:
-
-Special thanks to the MiSSIA for hosting the Solar Maverick Podcast at their first annual conference and for their continued solar and storage advocacy in NJ, PA, and DE.
-
-Benoy Thanjan
-
-Benoy Thanjan is the Founder and CEO of Reneu Energy and he is also an advisor for several solar startup companies.  He has extensive project origination, development, and financial experience in the renewable energy industry and in the environmental commodities market.
-
-This includes initial site evaluation, permitting, financing, sourcing equipment, and negotiating the long-term energy and environmental commodities off-take agreements. He manages due diligence processes on land, permitting, and utility [[Interconnection|interconnection]] and is in charge of financing
-
-and structuring through Note to Proceed (“[[Notice to Proceed|NTP]]”) to [[Commercial Operation Date]] (“COD”). Benoy composes teams suitable for all project development and construction tasks. He is also involved in project planning and pipeline financial modeling. He has been part of all sides of the
-
-transaction and this allows him to provide unique perspectives and value.
-
-Benoy has extensive experience in financial engineering to make solar projects profitable.
-
-Before founding Reneu Energy, he was the [[Solar Renewable Energy Certificate|SREC]] Trader in the [[Project Finance]] Group for SolarCity which merged with [[Tesla]] in 2016.  He originated SREC trades with buyers and co-developed their SREC monetization and hedging strategy with the senior management of SolarCity to move into the east coast markets.
-
-Benoy was the Vice President at Vanguard Energy Partners which is a national solar installer where he focused on project finance solutions for commercial scale solar projects.  He also worked for Ridgewood Renewable Power, a private equity fund, where he analyzed potential investments in renewable energy projects and worked on maximizing the financial return of the projects in the portfolio.  Benoy also worked on the sale of all of the renewable energy projects in Ridgewood’s portfolio.
-
-He was in the Energy Structured Finance practice for Deloitte & Touche and in Financial Advisory Services practice at Ernst & Young.  Benoy received his first experience in Finance as an intern at D.E. Shaw & Co., which is a global investment firm with 37 billion dollars in investment capital. He has a MBA in Finance from Rutgers University and a BS in Finance and Economics from the Stern School of Business at New York University.  Benoy was an Alumni Scholar at the Stern School of Business.
-
-Serena Patel
-
-Serena Patel is an Energy Research Associate at The Brattle Group, where she focuses on electricity market design and energy storage economics. She was a lead author on the ACP-sponsored market reform report and is deeply involved in clean energy policy development.
-
-Stay Connected:
-
-Benoy Thanjan
-
-Email: info@reneuenergy.com
-
-LinkedIn: Benoy Thanjan
-
-Website: https://www.reneuenergy.com
-
-Serena Patel
-
-Website:  https://www.brattle.com/
-
-Linkedin:  https://www.linkedin.com/in/serena-naresh-patel/
-
-Summer Solstice Fundraiser
-
-Join Reneu Energy, Rosemawr Management, Polar Racking, Positive Deviancy, and the Solar Maverick Podcast for the 2025 Summer Solstice Fundraiser!
-
-This special evening will take place on Thursday, June 5th, from 6 PM to 10 PM at Hudson Hall in Jersey City, NJ. We'll also be raising funds for the Let's Share the Sun Foundation, which aids impoverished communities in harnessing solar energy.
-
-Event Highlights:
-
--Venue: Hudson Hall, a Czech biergarten and smokehouse co-owned by Benoy, CEO of Reneu Energy.
-
--Time: 6 PM to 10 PM, with delicious food throughout the evening.
-
--Tickets: $50
-
-https://www.tickettailor.com/events/reneuenergy/1653652
+- How much would opportunity cost bidding add to a [[PJM Interconnection|PJM]] battery's revenue, and how much would it cost consumers?
+- How would PJM tell a genuine opportunity cost from an attempt to withhold supply?
+- How large would the new ramping and uncertainty reserves be, and how soon would batteries saturate them?
+- How long a notice period would let storage compete to replace a retiring plant?

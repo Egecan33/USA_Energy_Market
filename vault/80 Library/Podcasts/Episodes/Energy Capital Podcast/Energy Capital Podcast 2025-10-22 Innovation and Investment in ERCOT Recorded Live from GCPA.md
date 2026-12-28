@@ -54,7 +54,7 @@ It shows how companies active in the [[Electric Reliability Council of Texas|ERC
 - [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t002006|20:06]] **Home batteries at scale:** Base describes its battery sizes, growth rate, planned factory and utility partnerships.
 - [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t002517|25:17]] **Building after the IRA repeal:** Stanley favors small distributed sites, low build cost and assets that pay in years without scarcity.
 - [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t002957|29:57]] **Large load data and contracts:** Some large loads lack interval data, so early settlements can miss their curtailment; contracts must survive a changing market.
-- [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t003410|34:10]] **Audience questions:** Water, resistance heating, expansion to California and whether the panel is bearish.
+- [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t003410|34:10]] **Audience questions:** Water, [[Electric Resistance Heating|resistance heating]], expansion to California and whether the panel is bearish.
 
 ## Key Claims
 
@@ -92,7 +92,7 @@ It shows how companies active in the [[Electric Reliability Council of Texas|ERC
   > Not all these loads have an EPS meter or the right metering infrastructure for us to see that data
 - When a large ERCOT load without interval data curtails during a price spike, the initial settlement can use a load profile and show no curtailment; the true reading comes about 30 days later, and the retailer has to fund the gap. (Maura Yates, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t003327|Energy Capital Podcast 33:27]]; mechanism, high confidence)
   > Sometimes it shows in our large loads that that load never curtailed in our initial settles
-- Inefficient electric heating in Texas homes is a serious problem for retailers' risk management and load forecasting; Lewin's top policy would be to replace resistance heat with efficient heat pumps through competitive incentives. (Tom McGinn, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t003713|Energy Capital Podcast 37:13]]; opinion, medium confidence)
+- Inefficient electric heating in Texas homes is a serious problem for retailers' risk management and load forecasting; Lewin's top policy would be to replace resistance heat with efficient [[Heat Pump|heat pumps]] through competitive incentives. (Tom McGinn, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t003713|Energy Capital Podcast 37:13]]; opinion, medium confidence)
   > inefficient heating in general in the mass market space is a serious issue that we see in risk management and load forecasting
 - Many data centers are moving to closed-loop cooling to save water, but reusing the water takes more electricity to keep it cool, and some behind-the-meter thermal plants also need water. (Hayden Stanley, [[Energy Capital Podcast 2025-10-22 Innovation and Investment in ERCOT Recorded Live from GCPA (Transcript)#^t003553|Energy Capital Podcast 35:53]]; mechanism, medium confidence)
   > A lot of the data centers are moving to closed-loop designs to alleviate that
@@ -162,8 +162,8 @@ It shows how companies active in the [[Electric Reliability Council of Texas|ERC
 - [[Behind-the-Meter Generation]]
 - [[Co-Location]]
 - [[Price Responsive Demand]]
-- Electric Resistance Heating
-- Closed-Loop Data Center Cooling
+- [[Electric Resistance Heating]]
+- [[Closed-Loop Data Center Cooling]]
 - [[Retail Electric Provider]]
 
 ## Entities

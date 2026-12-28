@@ -78,7 +78,7 @@ It offers a way to test any [[Data Center|data center]] forecast: ask what it as
   > ultimately I think that will probably constrain the demand
 - Large efficiency gains remain open to AI beyond shrinking transistors: chip architecture, software, algorithms and special-purpose devices together could improve efficiency by orders of magnitude. (Jonathan Koomey, [[Catalyst with Shayle Kann 2025-03-06 A skeptic’s take on AI electricity load growth (Transcript)#^t003621|Catalyst with Shayle Kann 36:21]]; mechanism, medium confidence)
   > there's orders of magnitude possibility for improving efficiency
-- The computing industry improves energy efficiency when a constraint becomes visible, as after the 2000 to 2005 doubling, because operators save money by using less power [[Per-Unit Voltage|per unit]] of computing. (Jonathan Koomey, [[Catalyst with Shayle Kann 2025-03-06 A skeptic’s take on AI electricity load growth (Transcript)#^t004023|Catalyst with Shayle Kann 40:23]]; mechanism, medium confidence)
+- The computing industry improves [[Energy Efficiency|energy efficiency]] when a constraint becomes visible, as after the 2000 to 2005 doubling, because operators save money by using less power [[Per-Unit Voltage|per unit]] of computing. (Jonathan Koomey, [[Catalyst with Shayle Kann 2025-03-06 A skeptic’s take on AI electricity load growth (Transcript)#^t004023|Catalyst with Shayle Kann 40:23]]; mechanism, medium confidence)
   > it sees a problem and it fixes it
 - Computing demand can be foreseen for two or three years from announced projects and no further, so any claim about data center electricity use in 2035 is made up. (Jonathan Koomey, [[Catalyst with Shayle Kann 2025-03-06 A skeptic’s take on AI electricity load growth (Transcript)#^t004426|Catalyst with Shayle Kann 44:26]]; opinion, medium confidence)
   > anyone who claims to know what's going to happen in 2035 to Data Center electricity use I think is just making it up
@@ -124,7 +124,7 @@ It offers a way to test any [[Data Center|data center]] forecast: ask what it as
 
 - **Whether AI power demand grows without limit:** Growth is likely to follow the [[Pattern Energy|pattern]] of 2000 to 2020, a fast rise and then a long slow period, as efficiency improves and demand finds a ceiling. Against: The conventional view that [[Computational Load|data center load]] rises as fast as the grid allows for the foreseeable future (Jonathan Koomey, [[Catalyst with Shayle Kann 2025-03-06 A skeptic’s take on AI electricity load growth (Transcript)#^t004223|Catalyst with Shayle Kann 42:23]])
 - **What limits [[Data Center|data center]] growth in the near term:** Infrastructure such as power, chips and transformers, since demand is already high enough to exceed what can be built. Against: Koomey's view that demand itself is an open question because of errors, liability and weak revenue (Shayle Kann, [[Catalyst with Shayle Kann 2025-03-06 A skeptic’s take on AI electricity load growth (Transcript)#^t003017|Catalyst with Shayle Kann 30:17]])
-- **Use of the Jevons paradox:** Rebound effects tend to be small, and unlimited demand for AI is an assumption and not a law. Against: [[Microsoft]] chief executive Satya Nadella and others who say cheaper AI will simply be used more (Jonathan Koomey, [[Catalyst with Shayle Kann 2025-03-06 A skeptic’s take on AI electricity load growth (Transcript)#^t002011|Catalyst with Shayle Kann 20:11]])
+- **Use of the [[Jevons Paradox|Jevons paradox]]:** Rebound effects tend to be small, and unlimited demand for AI is an assumption and not a law. Against: [[Microsoft]] chief executive Satya Nadella and others who say cheaper AI will simply be used more (Jonathan Koomey, [[Catalyst with Shayle Kann 2025-03-06 A skeptic’s take on AI electricity load growth (Transcript)#^t002011|Catalyst with Shayle Kann 20:11]])
 
 ## Concepts
 
@@ -134,13 +134,13 @@ It offers a way to test any [[Data Center|data center]] forecast: ask what it as
 - [[Forecast Bias]]
 - [[Long-Term Load Forecast]]
 - [[Bottom-Up Load Forecast]]
-- Energy Efficiency
-- Jevons Paradox
+- [[Energy Efficiency]]
+- [[Jevons Paradox]]
 - [[Data Center Utilization]]
 - [[Power Usage Effectiveness]]
 - [[Computational Load]]
 - [[AI Inference Workload]]
-- Transformer Lead Time
+- [[Transformer Lead Time]]
 - [[Speed to Power]]
 - [[Large Load Tariff]]
 - [[Minimum Billing Demand]]

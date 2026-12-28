@@ -646,7 +646,7 @@ The session's web search budget was exhausted, so checks used direct fetches and
 | 60 days | ERCOT [[Security-Constrained Economic Dispatch\|SCED]] and [[Day-Ahead Market\|DAM]] disclosures |
 | About two months | EIA-923 monthly, [[Electric Power Monthly]] |
 | 90 days to four months | [[Masked Offer Data\|Masked offers]] outside ERCOT |
-| Quarterly | EQR, [[Continuous Emissions Monitoring System\|CEMS]], EIA energy security data ([EIA](https://www.eia.gov/pressroom/releases/press588.php)) |
+| Quarterly | EQR, [[Continuous Emissions Monitoring System\|CEMS]], EIA [[Energy Security\|energy security]] data ([EIA](https://www.eia.gov/pressroom/releases/press588.php)) |
 | 9 to 10 months after year end | Final EIA-860, 923 and 861 |
 
 ### Indicators with current readings
@@ -778,7 +778,7 @@ Statutes, rules and orders
 39. EIA, press release list. https://www.eia.gov/pressroom/releases.php
 40. EIA, [[Data Center|data center]] pilots, Mar. 25, 2026. https://www.eia.gov/pressroom/releases/press585.php
 41. EIA, [[Annual Energy Outlook|AEO2026]] release, Apr. 8, 2026. https://www.eia.gov/pressroom/releases/press587.php
-42. EIA, energy security datasets, May 2026. https://www.eia.gov/pressroom/releases/press588.php
+42. EIA, [[Energy Security|energy security]] datasets, May 2026. https://www.eia.gov/pressroom/releases/press588.php
 43. EIA, AEO2026 narrative. https://www.eia.gov/outlooks/aeo/narrative/index.php
 44. EIA, [[Short-Term Energy Outlook|STEO]]. https://www.eia.gov/outlooks/steo/
 45. EIA, STEO Table 7a. https://www.eia.gov/outlooks/steo/tables/pdf/7atab.pdf

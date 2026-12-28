@@ -33,7 +33,7 @@ updated: '2026-12-28'
 
 ## Summary
 
-This is a re-release of a September 2025 conversation between Shayle Kann and Andy Lubershane, both partners at Energy Impact Partners, which invests in this sector. Lubershane first splits distributed energy resources (DERs) in two. Efficiency and [[Behind-the-Meter Solar|rooftop solar]] help planners but give operators no on-off button. Distributed generators, flexible loads and batteries do, each with limits: customers tolerate few interruptions, and batteries run out of energy. He then explains why the enthusiasm of the early to mid-2010s failed. The power system had little [[Load Growth|load growth]] and [[Effective Spare Capacity|spare capacity]], so utility engineers he met in 2017 could barely find any non-wires alternatives. Hardware costs fell as optimists expected, but customer acquisition and installation costs did not. Kann calls the early products vitamins, not painkillers. Lubershane says the first obstacle has flipped, because every part of the system now has bottlenecks, while the second remains open. Kann disagrees on emphasis. He worries less about cost, since every alternative is getting dearer, and more about slow state [[Frequency Regulation|regulation]] and small utility programs, noting that [[Virtual Power Plant|virtual power plants]] of hundreds of megawatts are tiny next to the problem. Lubershane answers that need may finally overcome friction, and points to a [[Voltus]] chart showing its [[Demand Response|demand response]] being dispatched far more often in 2025. He thinks several-hundred-megawatt programs at every major utility within five years are reasonable, and doubling US demand response from 20 to 25 GW is doable. In the good case, utilities put DERs inside their integrated resource plans. In the bad case, battery systems stay expensive, supply chain and foreign entity rules bite, and planners keep preferring solutions that work every hour.
+This is a re-release of a September 2025 conversation between Shayle Kann and Andy Lubershane, both partners at Energy Impact Partners, which invests in this sector. Lubershane first splits distributed energy resources (DERs) in two. Efficiency and [[Behind-the-Meter Solar|rooftop solar]] help planners but give operators no on-off button. Distributed generators, flexible loads and batteries do, each with limits: customers tolerate few interruptions, and batteries run out of energy. He then explains why the enthusiasm of the early to mid-2010s failed. The power system had little [[Load Growth|load growth]] and [[Effective Spare Capacity|spare capacity]], so utility engineers he met in 2017 could barely find any [[Non-Wires Alternative|non-wires alternatives]]. Hardware costs fell as optimists expected, but customer acquisition and installation costs did not. Kann calls the early products vitamins, not painkillers. Lubershane says the first obstacle has flipped, because every part of the system now has bottlenecks, while the second remains open. Kann disagrees on emphasis. He worries less about cost, since every alternative is getting dearer, and more about slow state [[Frequency Regulation|regulation]] and small utility programs, noting that [[Virtual Power Plant|virtual power plants]] of hundreds of megawatts are tiny next to the problem. Lubershane answers that need may finally overcome friction, and points to a [[Voltus]] chart showing its [[Demand Response|demand response]] being dispatched far more often in 2025. He thinks several-hundred-megawatt programs at every major utility within five years are reasonable, and doubling US demand response from 20 to 25 GW is doable. In the good case, utilities put DERs inside their integrated resource plans. In the bad case, battery systems stay expensive, supply chain and foreign entity rules bite, and planners keep preferring solutions that work every hour.
 
 ## Why It Matters
 
@@ -41,9 +41,9 @@ It gives a clear test for distributed energy claims: does the resource give an o
 
 ## Episode Map
 
-- [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000201|2:01]] **The hype that did not arrive:** Kann recalls 2014 headlines about microgrids and the utility death spiral, and says decentralization happened only a little.
+- [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000201|2:01]] **The hype that did not arrive:** Kann recalls 2014 headlines about [[Microgrid|microgrids]] and the utility death spiral, and says decentralization happened only a little.
 - [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000413|4:13]] **Which distributed resources give an on-off button:** Lubershane separates efficiency and solar from dispatchable generators, flexible loads and batteries, and gives the limits of each.
-- [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t001003|10:03]] **Why the 2010s were too early:** Little [[Load Growth|load growth]] meant few non-wires alternatives, and soft costs stayed high while hardware prices fell.
+- [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t001003|10:03]] **Why the 2010s were too early:** Little [[Load Growth|load growth]] meant few [[Non-Wires Alternative|non-wires alternatives]], and [[Soft Costs|soft costs]] stayed high while hardware prices fell.
 - [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t002045|20:45]] **What has changed:** Bottlenecks across the grid create real need, while the cost of deploying distributed resources is only starting to fall.
 - [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t002319|23:19]] **Kann's counterargument:** Need alone does not deliver scale, because regulated markets move slowly and present [[Virtual Power Plant|virtual power plants]] are small.
 - [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t002648|26:48]] **Evidence from dispatch and a five-year view:** Rising dispatch of [[Voltus]] [[Demand Response|demand response]] suggests need and operator comfort; Lubershane sketches what utilities could reach in five years.
@@ -52,7 +52,7 @@ It gives a clear test for distributed energy claims: does the resource give an o
 
 ## Key Claims
 
-- Energy efficiency and [[Behind-the-Meter Solar|distributed solar]] are useful to grid planners, who can count on a typical profile, but they do not give grid operators an on-off button they can use in real time. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000535|Catalyst with Shayle Kann 5:35]]; mechanism, high confidence)
+- [[Energy Efficiency|Energy efficiency]] and [[Behind-the-Meter Solar|distributed solar]] are useful to grid planners, who can count on a typical profile, but they do not give grid operators an on-off button they can use in real time. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000535|Catalyst with Shayle Kann 5:35]]; mechanism, high confidence)
   > they don't give you an on-off button that operators can use in a real-time basis
 - Lubershane calls a flexible natural gas generator set tied to a gas line the closest thing to a perfect [[Distributed Energy Resource|distributed resource]] for a grid operator, because it can run as long as needed. His firm is invested in Enchanted Rock, which deploys them. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000535|Catalyst with Shayle Kann 5:35]]; opinion, medium confidence)
   > the closest thing to a perfect resource from the perspective of a grid operator is
@@ -60,11 +60,11 @@ It gives a clear test for distributed energy claims: does the resource give an o
   > typically customers don't want you to be turning on and off their stuff all the time or for very long periods of time
 - Customer batteries can be used by grid operators very frequently through the year, because owners often do not notice, but each dispatch is limited by the energy stored in the battery. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000901|Catalyst with Shayle Kann 9:01]]; mechanism, high confidence)
   > you can't dispatch a battery forever because it has a limited amount of energy in it
-- In 2017, utility engineers working on distribution problems told Energy Impact Partners that they were looking for non-wires alternatives and finding only one or two outliers. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t001250|Catalyst with Shayle Kann 12:50]]; fact, medium confidence)
+- In 2017, utility engineers working on distribution problems told Energy Impact Partners that they were looking for [[Non-Wires Alternative|non-wires alternatives]] and finding only one or two outliers. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t001250|Catalyst with Shayle Kann 12:50]]; fact, medium confidence)
   > which was basically we're not finding them. Like maybe one or two here and there, but they're outliers
 - Distributed resources failed to scale in the 2010s partly because there was little [[Load Growth|load growth]], so few places on the grid were under pressure to upgrade quickly and capacity markets had plenty of supply. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t001350|Catalyst with Shayle Kann 13:50]]; mechanism, medium confidence)
   > generation capacity markets, supply side capacity markets, had plenty of supply
-- Hardware costs for distributed energy fell steeply over the past decade, but soft costs did not, above all the cost of signing up homes and businesses. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t001829|Catalyst with Shayle Kann 18:29]]; fact, medium confidence)
+- Hardware costs for distributed energy fell steeply over the past decade, but [[Soft Costs|soft costs]] did not, above all the cost of signing up homes and businesses. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t001829|Catalyst with Shayle Kann 18:29]]; fact, medium confidence)
   > What we didn't get right was that the soft costs of deploying DERs would not fall
 - Battery prices plummeted without the cost of a fully installed residential battery system doing the same, because each small system needs [[Interconnection|interconnection]], safety switches and skilled labor on site. Lubershane sees some evidence of that budging in the past two to three years. (Andy Lubershane, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t001939|Catalyst with Shayle Kann 19:39]]; mechanism, medium confidence)
   > we didn't really see the same thing happen with like the cost of a fully installed residential battery system
@@ -128,7 +128,7 @@ It gives a clear test for distributed energy claims: does the resource give an o
 - [[Behind-the-Meter Solar]]
 - [[Behind-the-Meter Gas Generation]]
 - [[Storage Duration]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Integrated Resource Plan]]
 - [[Load Growth]]
 - [[Curtailment Service Provider]]
@@ -136,7 +136,7 @@ It gives a clear test for distributed energy claims: does the resource give an o
 - [[Investment Tax Credit]]
 - [[Capacity Market]]
 - [[Speed to Power]]
-- Soft Costs
+- [[Soft Costs]]
 
 ## Entities
 
@@ -151,7 +151,7 @@ It gives a clear test for distributed energy claims: does the resource give an o
 ## Referenced Sources
 
 - Finally the Time is Right for DERs, Andy Lubershane (other, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000310|Catalyst with Shayle Kann 3:10]])
-- Will the microgrid put major power companies out of business? (The Guardian, July 2014) (other, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000201|Catalyst with Shayle Kann 2:01]])
+- Will the [[Microgrid|microgrid]] put major power companies out of business? (The Guardian, July 2014) (other, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t000201|Catalyst with Shayle Kann 2:01]])
 - LinkedIn chart of yearly dispatches of [[Voltus]] [[Demand Response|demand response]] resources, Dana Guernsey (other, [[Catalyst with Shayle Kann 2026-08-13 Is now the time for DERs to scale re-published (Transcript)#^t002648|Catalyst with Shayle Kann 26:48]])
 
 ## Open Questions

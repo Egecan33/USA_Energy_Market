@@ -37,7 +37,7 @@ Alex Melvin interviews Rishi Sahay, a vice president in the strategy group at Mo
 
 ## Why It Matters
 
-It ties three trends to one question, what pays for capacity that is needed only sometimes. A high auction price may not finance a plant, ancillary income fades as batteries fill the market, and no market yet rewards long [[Storage Duration|storage duration]]. The speakers work for Mobius, whose interest is in helping producers and consumers manage price risk. Outside knowledge: [[PJM Interconnection|PJM]] price caps and changes to the federal power plant rules came after this recording.
+It ties three trends to one question, what pays for capacity that is needed only sometimes. A high auction price may not finance a plant, ancillary income fades as batteries fill the market, and no market yet rewards long [[Storage Duration|storage duration]]. The speakers work for Mobius, whose interest is in helping producers and consumers manage price risk. Checked 2026-12-28 against [[PJM Interconnection|PJM]] and [[Environmental Protection Agency|EPA]] releases: two changes came after this recording. [[Federal Energy Regulatory Commission|FERC]] approved a PJM price cap and floor in April 2025, and EPA repealed most of the [[Carbon Pollution Standards|power plant carbon rule]] in September 2026.
 
 ## Episode Map
 
@@ -152,7 +152,7 @@ It ties three trends to one question, what pays for capacity that is needed only
 - [[Carbon Capture and Storage]]
 - [[Chevron Deference]]
 - [[Energy Affordability]]
-- Dunkelflaute
+- [[Dunkelflaute]]
 
 ## Entities
 

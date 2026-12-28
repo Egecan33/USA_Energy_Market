@@ -130,7 +130,7 @@ Two mechanisms are worth keeping: margin costs that shrink liquidity as prices r
 - [[Electricity Price Forecasting]]
 - [[Electricity Restructuring]]
 - [[Liquefied Natural Gas]]
-- Dunkelflaute
+- [[Dunkelflaute]]
 
 ## Entities
 

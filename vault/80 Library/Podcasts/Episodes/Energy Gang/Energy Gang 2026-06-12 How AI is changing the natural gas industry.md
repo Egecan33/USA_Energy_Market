@@ -29,7 +29,7 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> An NTT [[Data Center|data center]] power buyer calls on-site gas more than a bridge to the grid, an [[Liquefied Natural Gas|LNG]] developer pitches [[Carbon Capture and Storage|carbon capture]] without a green premium, and [[Wood Mackenzie]]'s LNG head sees emissions ranked behind speed and supply security.
+> An NTT [[Data Center|data center]] power buyer calls on-site gas more than a bridge to the grid, an [[Liquefied Natural Gas|LNG]] developer pitches [[Carbon Capture and Storage|carbon capture]] without a [[Green Premium|green premium]], and [[Wood Mackenzie]]'s LNG head sees emissions ranked behind speed and supply security.
 
 [[Energy Gang]] · 2026-06-12 · Guests: [[Neal Kalita]] (Senior director of global power and energy, NTT Global Data Centers), [[Keith Shoemaker]] (Chief commercial officer, Coastal Bend LNG), [[Kristy Kramer]] (Head of LNG strategy and market development, Wood Mackenzie) · [Listen](https://dts.podtrac.com/redirect.mp3/rss.art19.com/episodes/bbe2104b-dc2a-44a7-a7bb-879f1fca3f31.mp3?rss_browser=BAhJIg5lbmVyZ3kta2IGOgZFVA%3D%3D--3b6eb9eca69acda43689d2ce62b6f316646f7c3b) · [[Energy Gang 2026-06-12 How AI is changing the natural gas industry (Transcript)|Transcript]]
 

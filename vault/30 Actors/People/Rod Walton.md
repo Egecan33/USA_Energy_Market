@@ -10,4 +10,4 @@ updated: '2026-12-28'
 sources: []
 ---
 
-> Managing editor, Microgrid Knowledge and Energy Tech, Endeavor B2B.
+> Managing editor, [[Microgrid]] Knowledge and Energy Tech, Endeavor B2B.

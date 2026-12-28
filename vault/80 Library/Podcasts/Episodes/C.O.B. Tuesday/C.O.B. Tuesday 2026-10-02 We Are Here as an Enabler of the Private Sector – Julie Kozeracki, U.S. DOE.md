@@ -27,7 +27,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[US Department of Energy|DOE]]'s nuclear lender argues new AP1000s survive even a Vogtle-cost stress test because [[Investment Tax Credit|ITCs]], 80% bullet loans, hyperscaler PPAs and shared [[Engineering Procurement and Construction Contract|EPC]] risk make the 'double it' analyst reflex obsolete.
@@ -40,7 +40,7 @@ Julie Kozeracki, Acting Chief Investment Officer at [[US Department of Energy|DO
 
 ## Why It Matters
 
-This is the clearest statement of how the federal government is underwriting new US large nuclear: which risks it believes it has removed, what the stress case is, and why utility equity holders remain the [[Transmission Congestion|binding constraint]] rather than the [[Nuclear Regulatory Commission|NRC]]. Anyone tracking AP1000 announcements, utility stock reactions, uprate pipelines or hyperscaler tariff structures can score these claims against the first named projects.
+This is the clearest statement of how the federal government is underwriting new US large nuclear: which risks it believes it has removed, what the stress case is, and why utility equity holders remain the [[Transmission Congestion|binding constraint]] rather than the [[Nuclear Regulatory Commission|NRC]]. Anyone tracking [[AP1000]] announcements, utility stock reactions, uprate pipelines or hyperscaler tariff structures can score these claims against the first named projects.
 
 ## Episode Map
 
@@ -64,7 +64,7 @@ This is the clearest statement of how the federal government is underwriting new
   > to have 10 large reactors with complete designs under construction by 2030 and to have 5 gawatts of power up rates to the existing fleet
 - The [[One Big Beautiful Bill Act]] kept the $250 billion [[Energy Dominance Financing Program|Section 1706]] lending authority and removed its limits, so projects may now be brownfield or greenfield and need not reduce greenhouse gases. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t000929|C.O.B. Tuesday 9:29]]; fact, high confidence)
   > had its eligibilities expanded where it previously had to be um only brownfield and only greenhouse gas reducing
-- [[Environmental Defense Fund|EDF]] replaced its functional structure with six [[Vertically Integrated Utility|vertically integrated]] teams: nuclear, critical minerals, utilities, other generation and transmission, manufacturing, and hydrocarbons. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t000825|C.O.B. Tuesday 8:25]]; fact, high confidence)
+- [[Environmental Defense Fund|EDF]] replaced its functional structure with six [[Vertically Integrated Utility|vertically integrated]] teams: nuclear, [[Critical Mineral|critical minerals]], utilities, other generation and transmission, manufacturing, and hydrocarbons. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t000825|C.O.B. Tuesday 8:25]]; fact, high confidence)
   > reorganization of our office into six technology verticals
 - Kozeracki says the United States is the only country that attempts private sector nuclear, so the federal role is to pull companies forward rather than build reactors itself. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001117|C.O.B. Tuesday 11:17]]; opinion, medium confidence)
   > the United States is the only country in the world that tries to do private sector nuclear
@@ -78,7 +78,7 @@ This is the clearest statement of how the federal government is underwriting new
   > utility 2 can just move up in the queue and take their items
 - Items were selected mainly for their effect on the critical path, with some carrying 36 or 48 month lead times from order placement. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001503|C.O.B. Tuesday 15:03]]; mechanism, high confidence)
   > 36 or 48month lead time from the time the order is placed
-- The AP1000 program is built for five two-unit projects, and 11 utilities and [[Independent Power Producer|IPPs]] have signed letters of interest or held mature talks, more than there are slots. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001647|C.O.B. Tuesday 16:47]]; fact, medium confidence)
+- The [[AP1000]] program is built for five two-unit projects, and 11 utilities and [[Independent Power Producer|IPPs]] have signed letters of interest or held mature talks, more than there are slots. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001647|C.O.B. Tuesday 16:47]]; fact, medium confidence)
   > signed letters of interest or have had other very mature conversations with 11 uh utilities and IPs
 - EDF held back the names of interested utilities because of equity market reaction: analysts are said to double any stated nuclear budget and sell the utility in favor of a peer. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001647|C.O.B. Tuesday 16:47]]; opinion, medium confidence)
   > whatever number they say double it
@@ -150,7 +150,7 @@ This is the clearest statement of how the federal government is underwriting new
 | Items in long-lead program, big-ticket | about 14 | items | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001317\|C.O.B. Tuesday 13:17]] |
 | Items in long-lead program, smaller | about 140 | items | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001317\|C.O.B. Tuesday 13:17]] |
 | Critical-path item lead time | 36 or 48 | months from order | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001503\|C.O.B. Tuesday 15:03]] |
-| AP1000 unit size | 1,100 | MW | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001503\|C.O.B. Tuesday 15:03]] |
+| [[AP1000]] unit size | 1,100 | MW | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001503\|C.O.B. Tuesday 15:03]] |
 | Program slots | 5 two-unit packs | projects | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001647\|C.O.B. Tuesday 16:47]] |
 | Interested utilities and [[Independent Power Producer\|IPPs]] | 11 | companies | 2026-10 | US | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001647\|C.O.B. Tuesday 16:47]] |
 | Vogtle license amendment requests | 188 | requests |  | Georgia | Julie Kozeracki | [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001847\|C.O.B. Tuesday 18:47]] |
@@ -190,7 +190,7 @@ This is the clearest statement of how the federal government is underwriting new
 
 - [ ] New uprate financing announcements will arrive within the next few weeks of early October 2026. **Deadline:** 2026-12. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t002636|C.O.B. Tuesday 26:36]])
   > stay tuned in the next few weeks
-- [ ] When [[Environmental Defense Fund|EDF]] names AP1000 program participants, at least two utilities or [[Independent Power Producer|IPPs]] will be announced together. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t004225|C.O.B. Tuesday 42:25]])
+- [ ] When [[Environmental Defense Fund|EDF]] names [[AP1000]] program participants, at least two utilities or [[Independent Power Producer|IPPs]] will be announced together. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t004225|C.O.B. Tuesday 42:25]])
   > there will be at least two who are named together
 - [ ] The executive order goal will be met: 10 large reactors with complete designs under construction in the US by 2030. **Deadline:** 2030-12-31. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t000535|C.O.B. Tuesday 5:35]])
   > 10 large reactors with complete designs under construction by 2030
@@ -201,7 +201,7 @@ This is the clearest statement of how the federal government is underwriting new
 
 ## Disagreements
 
-- **Analyst treatment of AP1000 budgets:** New AP1000 risk is bounded by Vogtle data and federal tools, so doubling budgets and selling the utility is emotional rather than analytical. Against: Equity analysts who double any stated nuclear cost and sell utilities that mention new nuclear. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003605|C.O.B. Tuesday 36:05]])
+- **Analyst treatment of [[AP1000]] budgets:** New AP1000 risk is bounded by Vogtle data and federal tools, so doubling budgets and selling the utility is emotional rather than analytical. Against: Equity analysts who double any stated nuclear cost and sell utilities that mention new nuclear. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003605|C.O.B. Tuesday 36:05]])
 - **Large reactor tail risk:** Tail risk is a confusing concept for the AP1000 because a completed Vogtle offers evidence of the cost boundary, and bankruptcy is almost impossible to construct. Against: The common investor view that large reactors carry unbounded tail risk. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t001647|C.O.B. Tuesday 16:47]])
 - **Whether math will move investors:** Better numbers will not prevent a selloff of the first announcer, so education has to come first and analysts should front the case. Against: Kozeracki's emphasis that doing the financial math is what will persuade the market. (Michael Bradley, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t003706|C.O.B. Tuesday 37:06]])
 - **What firms solar:** Solar is firmed by gas, imported hydro and nuclear at night, not by batteries. Against: The view that batteries are what firm solar in [[Electric Reliability Council of Texas|ERCOT]] and California. (Julie Kozeracki, [[C.O.B. Tuesday 2026-10-02 We Are Here as an Enabler of the Private Sector – Julie Kozeracki, U.S. DOE (Transcript)#^t004618|C.O.B. Tuesday 46:18]])

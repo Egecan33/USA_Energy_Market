@@ -20,7 +20,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[RBN Energy|RBN]] says about 5.3 [[Billion Cubic Feet per Day|Bcf/d]] of new 2026-27 [[Permian Basin|Permian]] egress ends the extreme [[Waha Hub|Waha]] discounts of early 2026, so the gas constraint moves downstream to Katy, the [[US Gulf Coast|Gulf Coast]] and [[Liquefied Natural Gas|LNG]] links.
@@ -50,7 +50,7 @@ For anyone pricing [[Waha Hub|Waha]] basis or [[Permian Basin|Permian]] gas grow
 
 - Pipeline projects entering service in 2026 and 2027, led by the [[Gulf Coast Express Pipeline|Gulf Coast Express]] expansion, [[Hugh Brinson Pipeline|Hugh Brinson]] and [[Blackcomb Pipeline|Blackcomb]], add roughly 5.3 [[Billion Cubic Feet per Day|Bcf/d]] of egress from the [[Waha Hub|Waha]] area (0.57 + 2.2 + 2.5 = 5.27 Bcf/d, counting Hugh Brinson at its post-compression 2.2 Bcf/d). (Unclear speaker, [[RBN Energy Blogcast 2026-08-14 Fly Like An Eagle – With New Permian Takeaway Capacity Coming Online (Transcript)#^t000002|RBN Energy Blogcast 0:02]]; number, high confidence)
   > will add roughly 5.3 BCF per day of new [[Takeaway Capacity|egress capacity]] from the Waha area
-- [[RBN Energy|RBN]] said it would cover the Solitude Pipeline System, twin pipelines from the [[Permian Basin|Permian]] to Katy, in a later blog, and that it was announced on August 17 by [[WhiteWater]] with Devon, [[Diamondback Energy|Diamondback]] and Western Midstream. That date is after this blog's August 14, 2026 catalogue date. (Unclear speaker, [[RBN Energy Blogcast 2026-08-14 Fly Like An Eagle – With New Permian Takeaway Capacity Coming Online (Transcript)#^t000102|RBN Energy Blogcast 1:02]]; fact, medium confidence)
+- [[RBN Energy|RBN]] said it would cover the [[Solitude Pipeline]] System, twin pipelines from the [[Permian Basin|Permian]] to Katy, in a later blog, and that it was announced on August 17 by [[WhiteWater]] with Devon, [[Diamondback Energy|Diamondback]] and Western Midstream. That date is after this blog's August 14, 2026 catalogue date. (Unclear speaker, [[RBN Energy Blogcast 2026-08-14 Fly Like An Eagle – With New Permian Takeaway Capacity Coming Online (Transcript)#^t000102|RBN Energy Blogcast 1:02]]; fact, medium confidence)
   > which were announced August 17th by Whitewater
 - Because Permian crude-focused wells produce large and growing volumes of [[Associated Natural Gas|associated gas]], getting that gas out of West Texas has become a major constraint on Permian oil production. (Unclear speaker, [[RBN Energy Blogcast 2026-08-14 Fly Like An Eagle – With New Permian Takeaway Capacity Coming Online (Transcript)#^t000102|RBN Energy Blogcast 1:02]]; mechanism, high confidence)
   > a major constraint on oil production
@@ -163,9 +163,9 @@ For anyone pricing [[Waha Hub|Waha]] basis or [[Permian Basin|Permian]] gas grow
 - [[Traverse Pipeline]]
 - [[Eiger Express Pipeline]]
 - [[Matterhorn Express Pipeline]]
-- Solitude Pipeline
-- Trident Pipeline
-- Blackfin Pipeline
+- [[Solitude Pipeline]]
+- [[Trident Pipeline]]
+- [[Blackfin Pipeline]]
 - Mustang Express Pipeline
 
 ## Entities

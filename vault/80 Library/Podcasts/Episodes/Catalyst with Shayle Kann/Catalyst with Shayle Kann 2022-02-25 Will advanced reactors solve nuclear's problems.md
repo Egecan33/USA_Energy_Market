@@ -60,7 +60,7 @@ It is a clear guide to what separates advanced reactor types and to the theory t
   > nuclear by far requires the least of all energy sources available to us today
 - Large water-cooled reactors in Western countries run late and over budget partly because high pressure requires big, heavy components and redundant safety systems, which turns each plant into an infrastructure project built on site. (Jake DeWitte, [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)#^t001352|Catalyst with Shayle Kann 13:52]]; mechanism, high confidence)
   > a big high-pressure system that that needs you know big heavy components and it turns into big infrastructure projects
-- Passive safety means a reactor is stabilized and cooled by natural forces such as air flow, with no pumps or motors that must start in an emergency, so the same design choice can improve safety and cut cost. (Jake DeWitte, [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)#^t001501|Catalyst with Shayle Kann 15:01]]; mechanism, medium confidence)
+- [[Passive Safety|Passive safety]] means a reactor is stabilized and cooled by natural forces such as air flow, with no pumps or motors that must start in an emergency, so the same design choice can improve safety and cut cost. (Jake DeWitte, [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)#^t001501|Catalyst with Shayle Kann 15:01]]; mechanism, medium confidence)
   > these plants be take advantage of characteristics that make them self-stabilizing, self-cooling
 - Earlier reactors were designed to get maximum power from the fuel and then add safety systems; newer designs first fix what natural air flow can cool and maximize power within that limit, which leads to smaller, simpler plants. (Jake DeWitte, [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)#^t001715|Catalyst with Shayle Kann 17:15]]; mechanism, medium confidence)
   > let's take sort of the boundaries at which you can have all of the safety aspects you need of a plant
@@ -89,7 +89,7 @@ It is a clear guide to what separates advanced reactor types and to the theory t
 - Oklo chose a harder licensing path on purpose, DeWitte says: a very conservative filing would have been easier for one [[Microreactor|microreactor]], but that approach cannot scale to many plants. (Jake DeWitte, [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)#^t005214|Catalyst with Shayle Kann 52:14]]; opinion, medium confidence)
   > It's not a hard thing to do that and ensure safety and have a pathway there. But that doesn't scale
 - Advanced reactors can complement wind and solar by storing heat and releasing it for hours at a time, for example in the 5 to 8 pm window, instead of running flat all day. (Jake DeWitte, [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)#^t005523|Catalyst with Shayle Kann 55:23]]; mechanism, medium confidence)
-  > thermal energy storage, heat storage that can allow you to peak uh for hours at a time
+  > [[Thermal Energy Storage|thermal energy storage]], heat storage that can allow you to peak uh for hours at a time
 - Recycling fuel in fast reactors could cut the time waste must be isolated from perhaps hundreds of thousands or millions of years to maybe hundreds or thousands, according to DeWitte, who develops advanced reactors. (Jake DeWitte, [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)#^t005755|Catalyst with Shayle Kann 57:55]]; opinion, medium confidence)
   > from perhaps hundreds of thousands or millions of years to maybe hundreds or thousands of years
 
@@ -132,9 +132,9 @@ It is a clear guide to what separates advanced reactor types and to the theory t
 - [[Small Modular Reactor]]
 - [[Microreactor]]
 - Fast Reactor
-- Passive Safety
+- [[Passive Safety]]
 - Liquid Metal-Cooled Reactor
-- Molten Salt Reactor
+- [[Molten Salt Reactor]]
 - [[High-Temperature Gas-Cooled Reactor]]
 - [[Pressurized Water Reactor]]
 - [[Learning Rate]]
@@ -159,7 +159,7 @@ It is a clear guide to what separates advanced reactor types and to the theory t
 
 ## Referenced Sources
 
-- Catalyst episode on nuclear fusion with Scott Hsu of ARPA-E, Shayle Kann (podcast, [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)#^t000110|Catalyst with Shayle Kann 1:10]])
+- Catalyst episode on [[Fusion Energy|nuclear fusion]] with Scott Hsu of ARPA-E, Shayle Kann (podcast, [[Catalyst with Shayle Kann 2022-02-25 Will advanced reactors solve nuclear's problems (Transcript)#^t000110|Catalyst with Shayle Kann 1:10]])
 
 ## Open Questions
 

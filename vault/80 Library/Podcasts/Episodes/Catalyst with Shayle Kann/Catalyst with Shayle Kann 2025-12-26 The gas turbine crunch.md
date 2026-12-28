@@ -97,7 +97,7 @@ It shows that power buyers share alloys, castings and shops with oil and gas and
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Average gas turbine lead time | around 48 | months | 2025 |  | [[Tony Brough]] | [[Catalyst with Shayle Kann 2025-12-26 The gas turbine crunch (Transcript)#^t002001\|Catalyst with Shayle Kann 20:01]] |
+| Average [[Gas Turbine Lead Time\|gas turbine lead time]] | around 48 | months | 2025 |  | [[Tony Brough]] | [[Catalyst with Shayle Kann 2025-12-26 The gas turbine crunch (Transcript)#^t002001\|Catalyst with Shayle Kann 20:01]] |
 | Longest lead time claimed by some manufacturers | up to 60 | months | 2025 |  | Tony Brough | [[Catalyst with Shayle Kann 2025-12-26 The gas turbine crunch (Transcript)#^t002001\|Catalyst with Shayle Kann 20:01]] |
 | Non-refundable deposit on turbine orders | 15 to 25 | percent | 2025 |  | Tony Brough | [[Catalyst with Shayle Kann 2025-12-26 The gas turbine crunch (Transcript)#^t002001\|Catalyst with Shayle Kann 20:01]] |
 | Increase in [[Combined-Cycle Gas Turbine\|combined-cycle plant]] cost over five years | around 30 to 35 | percent | 2025 |  | Tony Brough | [[Catalyst with Shayle Kann 2025-12-26 The gas turbine crunch (Transcript)#^t001654\|Catalyst with Shayle Kann 16:54]] |

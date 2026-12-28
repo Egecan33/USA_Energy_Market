@@ -69,7 +69,7 @@ It is a usable map of where state utility policy can be moved: appointments, leg
   > That's South Carolina and Virginia, where the legislature appoints the PUC
 - Most Americans live in a state with a 100% clean energy target, but only about a dozen states let their commission weigh decarbonization and roughly half as many environmental justice, so commissions can rule against state goals. (Charles Hua, [[Volts 2024-09-11 This new organization wants to remake PUCs for the energy transition (Transcript)#^p0057|Volts ¶57]]; number, medium confidence)
   > only about a dozen states have actually given their PUC that authority around decarbonization
-- Investor-owned utilities earn a return on capital they invest and only recover operating costs, so work such as vegetation management, energy efficiency or anything that avoids building is a cost to them, whatever its value to customers. (David Roberts, [[Volts 2024-09-11 This new organization wants to remake PUCs for the energy transition (Transcript)#^p0101|Volts ¶101]]; mechanism, high confidence)
+- Investor-owned utilities earn a return on capital they invest and only recover operating costs, so work such as [[Vegetation Management|vegetation management]], [[Energy Efficiency|energy efficiency]] or anything that avoids building is a cost to them, whatever its value to customers. (David Roberts, [[Volts 2024-09-11 This new organization wants to remake PUCs for the energy transition (Transcript)#^p0101|Volts ¶101]]; mechanism, high confidence)
   > They only get a rate of return on their big investments in infrastructure
 - All utility regulation is incentive regulation, Hua argues: whatever framework a commission uses pushes utilities toward something, and a commission can order an action directly without designing a performance metric for it. (Charles Hua, [[Volts 2024-09-11 This new organization wants to remake PUCs for the energy transition (Transcript)#^p0068|Volts ¶68]]; opinion, high confidence)
   > it's important to call out that all regulation is incentive regulation
@@ -145,7 +145,7 @@ It is a usable map of where state utility policy can be moved: appointments, leg
 - [[Energy Burden]]
 - [[Virtual Power Plant]]
 - [[Grid-Enhancing Technology]]
-- Vegetation Management
+- [[Vegetation Management]]
 
 ## Entities
 

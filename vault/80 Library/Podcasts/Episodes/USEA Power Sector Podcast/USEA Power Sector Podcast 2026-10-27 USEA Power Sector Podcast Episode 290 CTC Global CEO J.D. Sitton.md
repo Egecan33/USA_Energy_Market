@@ -24,7 +24,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 > CTC Global's CEO, on a podcast his company sponsored, argues that swapping conductors on existing towers doubles capacity faster than new lines, and that fiber-sensing conductors let operators use the margin they now hold back.
@@ -33,7 +33,7 @@ updated: '2026-11-02'
 
 ## Summary
 
-Herman Trabish, in a CTC Global sponsored episode, asks CEO J.D. Sitton why transmission is the bottleneck for new load. Sitton says the US grid was planned for basically flat demand for over 20 years, so it has little room left. Every new generator or load therefore gets a 'maybe' while the utility studies whether the system can take it and who pays. Demand projections jumped within 12 to 24 months, and he calls utility planning tools overmatched. The queue topped 2,000 GW at the end of last year, and he says the constraint is the ability to say yes with confidence, not capital. Large off-grid systems are being built because utilities cannot respond quickly enough, not because sponsors prefer them, which costs uptime and removes load that could dilute system costs. He rejects the idea that off-grid power in itself shows utility failure. He then splits advanced transmission technologies in two: sensors strung on existing lines, which can free 10 to 15% on a good day but can also tighten operations, and replacement conductors on existing towers, which he says double capacity in 12 to 18 months against 5 to 7 years for a rebuild or 10 to 15 years for a new line. Grid Vista combines the two by running data-grade fiber through the conductor, so the whole line acts as a sensor for temperature, sag, weather, strikes and gunshots. He reports three utility motivations: wildfire awareness, using perhaps 20% of capability held back as margin, and cutting inspection cost. Finally he welcomes the Senate permitting reform bill, seen on the 30 September recording day, for bipartisan support, for pushing use of the existing system first, and for siting changes and advantages for advanced transmission technologies. Every performance figure comes from the vendor.
+Herman Trabish, in a CTC Global sponsored episode, asks CEO J.D. Sitton why transmission is the bottleneck for new load. Sitton says the US grid was planned for basically flat demand for over 20 years, so it has little room left. Every new generator or load therefore gets a 'maybe' while the utility studies whether the system can take it and who pays. Demand projections jumped within 12 to 24 months, and he calls utility planning tools overmatched. The queue topped 2,000 GW at the end of last year, and he says the constraint is the ability to say yes with confidence, not capital. Large off-grid systems are being built because utilities cannot respond quickly enough, not because sponsors prefer them, which costs uptime and removes load that could dilute system costs. He rejects the idea that off-grid power in itself shows utility failure. He then splits advanced transmission technologies in two: sensors strung on existing lines, which can free 10 to 15% on a good day but can also tighten operations, and replacement conductors on existing towers, which he says double capacity in 12 to 18 months against 5 to 7 years for a rebuild or 10 to 15 years for a new line. Grid Vista combines the two by running data-grade fiber through the conductor, so the whole line acts as a sensor for temperature, sag, weather, strikes and gunshots. He reports three utility motivations: wildfire awareness, using perhaps 20% of capability held back as margin, and cutting inspection cost. Finally he welcomes the Senate [[Permitting Reform|permitting reform]] bill, seen on the 30 September recording day, for bipartisan support, for pushing use of the existing system first, and for siting changes and advantages for advanced transmission technologies. Every performance figure comes from the vendor.
 
 ## Why It Matters
 
@@ -48,7 +48,7 @@ It sets out the conductor-vendor case for [[Reconductoring|reconductoring]] as t
 - [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t001231|12:31]] **Two categories of [[Grid-Enhancing Technology|advanced transmission technology]]:** Sensors on existing lines give 10 to 15% on a good day and can cut output when weather is adverse. Replacement conductors give 100%, by Sitton's account.
 - [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t001447|14:47]] **Grid Vista and fiber sensing:** Sitton describes advanced conductors carrying data-grade fiber that is interrogated to report temperature, sag, weather and external events anywhere on the line.
 - [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t001903|19:03]] **Why utilities want line visibility:** Sitton lists three motivations: wildfire awareness, using capability held back as a safety margin, and replacing helicopter, drone and foot inspections.
-- [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t002140|21:40]] **The Senate permitting reform bill:** Recorded 30 September, the conversation turns to the Senate bill. Sitton praises its bipartisan backing, existing-system-first provisions, siting changes and advantages for advanced transmission technologies.
+- [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t002140|21:40]] **The Senate [[Permitting Reform|permitting reform]] bill:** Recorded 30 September, the conversation turns to the Senate bill. Sitton praises its bipartisan backing, existing-system-first provisions, siting changes and advantages for advanced transmission technologies.
 
 ## Key Claims
 
@@ -88,7 +88,7 @@ It sets out the conductor-vendor case for [[Reconductoring|reconductoring]] as t
   > it'll see the elevated temperature
 - J.D. Sitton says an intelligent conductor reduces the need for helicopter, drone and foot inspections by spotting hot spots that lead to line failure before a person could see them. (J.D. Sitton, [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t002014|USEA Power Sector Podcast 20:14]]; opinion, low confidence)
   > We can see it before any human being can see it
-- The Senate permitting reform bill, whose details appeared around 30 September, has provisions that require and encourage operators to make the most of the existing system before adding to it, according to J.D. Sitton. (J.D. Sitton, [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t002140|USEA Power Sector Podcast 21:40]]; fact, medium confidence)
+- The Senate [[Permitting Reform|permitting reform]] bill, whose details appeared around 30 September, has provisions that require and encourage operators to make the most of the existing system before adding to it, according to J.D. Sitton. (J.D. Sitton, [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t002140|USEA Power Sector Podcast 21:40]]; fact, medium confidence)
   > make the most use out of their existing system
 - J.D. Sitton says the Senate permitting bill changes how siting is done and gives advantages to projects that use advanced transmission technologies, including his company's product. (J.D. Sitton, [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t002140|USEA Power Sector Podcast 21:40]]; fact, medium confidence)
   > There are advantages to projects that are being proposed that use advanced transmission technologies
@@ -150,7 +150,7 @@ It sets out the conductor-vendor case for [[Reconductoring|reconductoring]] as t
 
 ## Referenced Sources
 
-- Senate permitting reform bill, details released around 30 September 2026 (other, [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t002014|USEA Power Sector Podcast 20:14]])
+- Senate [[Permitting Reform|permitting reform]] bill, details released around 30 September 2026 (other, [[USEA Power Sector Podcast 2026-10-27 USEA Power Sector Podcast Episode 290 CTC Global CEO J.D. Sitton (Transcript)#^t002014|USEA Power Sector Podcast 20:14]])
 
 ## Open Questions
 

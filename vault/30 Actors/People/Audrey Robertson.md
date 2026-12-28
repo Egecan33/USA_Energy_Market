@@ -10,4 +10,4 @@ updated: '2026-11-02'
 sources: []
 ---
 
-> Assistant Secretary of Energy; head of the Office of Critical Minerals and [[Energy Innovation]], [[US Department of Energy]].
+> Assistant Secretary of Energy; head of the Office of [[Critical Mineral|Critical Minerals]] and [[Energy Innovation]], [[US Department of Energy]].

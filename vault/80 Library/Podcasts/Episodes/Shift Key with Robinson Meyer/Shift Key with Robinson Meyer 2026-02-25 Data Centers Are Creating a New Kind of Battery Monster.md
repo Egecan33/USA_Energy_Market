@@ -64,7 +64,7 @@ Anyone who tracks [[Computational Load|data center load]] through grid data alon
   > Adding the additional layer of renewables to that is mostly seen as a complicating factor right now
 - UPS batteries inside data centers usually hold 1.5 to 5 minutes of backup for brief power disturbances. The batteries now added to on-site gas designs are a different class: off-the-shelf lithium-ion of two or four hours. (Peter Freed, [[Shift Key with Robinson Meyer 2026-02-25 Data Centers Are Creating a New Kind of Battery Monster (Transcript)#^t001307|Shift Key with Robinson Meyer 13:07]]; number, high confidence)
   > They usually have a minute and a half to five minutes of backup capacity
-- Jevons paradox holds for AI so far: chips and algorithms have become far more efficient, and AI consumption has kept climbing and, if anything, accelerated. (Peter Freed, [[Shift Key with Robinson Meyer 2026-02-25 Data Centers Are Creating a New Kind of Battery Monster (Transcript)#^t001620|Shift Key with Robinson Meyer 16:20]]; opinion, medium confidence)
+- [[Jevons Paradox|Jevons paradox]] holds for AI so far: chips and algorithms have become far more efficient, and AI consumption has kept climbing and, if anything, accelerated. (Peter Freed, [[Shift Key with Robinson Meyer 2026-02-25 Data Centers Are Creating a New Kind of Battery Monster (Transcript)#^t001620|Shift Key with Robinson Meyer 16:20]]; opinion, medium confidence)
   > we are seeing efficiency gains in all of the places that people thought we would see efficiency gains, and AI consumption only continues to climb
 - [[Behind-the-Meter Gas Generation|Behind-the-meter gas]] for data centers moved from talk in early 2024 to many deals done or in progress by early 2026, and almost all of it is meant as a bridge until the site is connected to the grid. (Peter Freed, [[Shift Key with Robinson Meyer 2026-02-25 Data Centers Are Creating a New Kind of Battery Monster (Transcript)#^t001830|Shift Key with Robinson Meyer 18:30]]; fact, high confidence)
   > almost all of them are what we would call bridge to grid
@@ -131,9 +131,9 @@ Anyone who tracks [[Computational Load|data center load]] through grid data alon
 - [[Speculative Load]]
 - [[Data Center]]
 - [[Hyperscale Data Center]]
-- Data Center Community Opposition
+- [[Data Center Community Opposition]]
 - [[Behind-the-Meter Gas Generation]]
-- Bridge Power
+- [[Bridge Power]]
 - [[Behind-the-Meter Storage]]
 - [[Off-Grid Data Center]]
 - [[Reciprocating Internal Combustion Engine]]
@@ -142,7 +142,7 @@ Anyone who tracks [[Computational Load|data center load]] through grid data alon
 - [[Combined-Cycle Gas Turbine]]
 - [[AI UPS]]
 - [[Storage Duration]]
-- Jevons Paradox
+- [[Jevons Paradox]]
 - [[Load Growth]]
 - [[Load Ramp]]
 - [[Speed to Power]]

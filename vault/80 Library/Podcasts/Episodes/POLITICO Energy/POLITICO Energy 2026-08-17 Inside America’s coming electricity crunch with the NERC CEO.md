@@ -26,7 +26,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [[North American Electric Reliability Corporation|NERC]]'s CEO says data centers threaten reliability through how they behave on the grid, not just their size, and NERC is rushing mandatory large-load rules while infrastructure lags.
@@ -171,7 +171,7 @@ It gives the reliability regulator's own framing of large-load risk: correlated 
 - [[Battery Energy Storage System]]
 - [[Combustion Turbine]]
 - [[Firm Fuel]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Energy Affordability]]
 - [[Speed to Power]]
 - [[Distributed Energy Resource]]

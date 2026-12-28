@@ -16,7 +16,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -43,7 +43,7 @@ Independent analyst's show; guests are mainly market participants talking their 
 - Catalogued episodes: 72
 - Episode notes: 21
 - Transcripts: 21
-- Mined episodes: 2
+- Mined episodes: 21
 
 ## Episodes
 

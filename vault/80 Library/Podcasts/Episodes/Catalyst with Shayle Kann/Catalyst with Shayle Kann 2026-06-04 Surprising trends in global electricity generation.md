@@ -102,6 +102,8 @@ For the US market the useful points are the comparison and the metric. The US co
   > between 30 and 40 terawatt-hours. Again, solar was 636
 - The US differs from Europe, Japan and Korea on gas because its supply is domestic and cheap, in part almost a byproduct of oil production, while importers depend on world [[Liquefied Natural Gas|LNG]] prices. (Nic Fulghum, [[Catalyst with Shayle Kann 2026-06-04 Surprising trends in global electricity generation (Transcript)#^t003852|Catalyst with Shayle Kann 38:52]]; mechanism, high confidence)
   > gas in some respects in the US is almost a byproduct
+- After the crisis in the Strait of Hormuz, Japan and Korea have committed to building renewables much faster to get away from imported gas, and Europe's confidence in Qatari LNG is shaken, so Fulghum sees gas importers unwilling to expand gas power for now. (Nic Fulghum, [[Catalyst with Shayle Kann 2026-06-04 Surprising trends in global electricity generation (Transcript)#^t003952|Catalyst with Shayle Kann 39:52]]; fact, medium confidence)
+  > Japan and Korea in a slight panic have already committed to a much faster builder of renewables
 
 ## Numbers
 

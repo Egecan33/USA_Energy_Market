@@ -66,7 +66,7 @@ It frames [[Data Center|data center]] demand as bargaining power for public grid
   > payment into an insurance pool by the hyperscalers
 - Flegal's experience at Frontier, an advance market commitment for [[Carbon Removal|carbon removal]], was that bringing tech companies together taught them the main barriers were policy barriers, which moved them into advocacy such as the Carbon Removal Alliance. (Jane Flegal, [[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)#^t000939|Open Circuit 9:39]]; mechanism, high confidence)
   > they started to quickly understand that the primary barriers to scaling carbon removal are policy barriers
-- Utilities in the states have repeatedly blocked transmission planning and permitting reform, and hyperscalers now form a political counterweight to them that did not exist before. (Jane Flegal, [[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)#^t001044|Open Circuit 10:44]]; opinion, medium confidence)
+- Utilities in the states have repeatedly blocked transmission planning and [[Permitting Reform|permitting reform]], and hyperscalers now form a political counterweight to them that did not exist before. (Jane Flegal, [[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)#^t001044|Open Circuit 10:44]]; opinion, medium confidence)
   > what's different is we have a counterweight in the form of the hyperscalers and related interests
 - Shah recalls that [[Southwest Power Pool|SPP]] had about $30 billion of transmission upgrades that would have paid for themselves, but announced about $11.6 billion, because consumer advocates and others wanted a smaller number before costs went to the states for [[Rate Base|rate base]]. ([[Jigar Shah]], [[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)#^t001502|Open Circuit 15:02]]; number, low confidence)
   > the announcement was like 11.6 billion dollars for their projects
@@ -76,7 +76,7 @@ It frames [[Data Center|data center]] demand as bargaining power for public grid
   > I don't think this administration wants to use eminent domain powers
 - Climate advocates did not take their own [[Electrification|electrification]] load forecasts seriously, so [[Data Center|data center]] growth is exposing a missing plan for a grid buildout that electrifying the economy would have needed anyway. (Jane Flegal, [[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)#^t001815|Open Circuit 18:15]]; opinion, medium confidence)
   > we didn't totally take our own [[Long-Term Load Forecast|load forecast]] projections seriously for electrification
-- Flegal opposes data center moratoriums, but says the threat of losing state tax abatements and social license is part of what gives the public leverage over hyperscalers. (Jane Flegal, [[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)#^t002158|Open Circuit 21:58]]; opinion, medium confidence)
+- Flegal opposes data center moratoriums, but says the threat of losing state tax abatements and [[Social License to Operate|social license]] is part of what gives the public leverage over hyperscalers. (Jane Flegal, [[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)#^t002158|Open Circuit 21:58]]; opinion, medium confidence)
   > social pushback to build out is part of what creates the leverage
 - A narrow focus on near-term affordability biases policy toward demand-side measures, which are cheaper and faster in theory but face sticky non-technical barriers and would not remove the need to build a lot of infrastructure for electrification. (Jane Flegal, [[Open Circuit 2026-04-03 Have we run out of big ideas to fix the grid (Transcript)#^t002317|Open Circuit 23:17]]; opinion, medium confidence)
   > a narrow focus on near-term affordability alone is gonna bias us toward demand-side interventions
@@ -207,4 +207,4 @@ It frames [[Data Center|data center]] demand as bargaining power for public grid
 - Who would run the grid infrastructure fund, and what authority would make its terms binding on hyperscalers?
 - Would a state that ties tax abatements to grid behavior lose data centers to states that do not?
 - How large would an insurance pool have to be to cover grid assets built for data centers that never arrive?
-- Can hyperscalers be brought to lobby for transmission and permitting reform when behind-the-meter power solves their own problem?
+- Can hyperscalers be brought to lobby for transmission and [[Permitting Reform|permitting reform]] when behind-the-meter power solves their own problem?

@@ -18,7 +18,7 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > CFE's 5,800 MW of planned gas plants and [[Energia Costa Azul|ECA LNG]] will need pipeline expansions, laterals and gap-fillers in Mexico, but [[RBN Energy|RBN]] argues the bulk of the cross-border buildout is already done.
@@ -109,7 +109,7 @@ Mexico is a main outlet for [[Permian Basin|Permian]] and South Texas gas, and [
 
 ## Concepts
 
-- US-Mexico Pipeline Gas Exports
+- [[US-Mexico Pipeline Gas Exports]]
 - Mexico Pacific Coast LNG
 - [[Combined-Cycle Gas Turbine]]
 - [[Firm Transportation]]

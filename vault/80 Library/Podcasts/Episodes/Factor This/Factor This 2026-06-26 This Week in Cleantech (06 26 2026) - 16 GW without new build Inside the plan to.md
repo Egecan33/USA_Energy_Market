@@ -35,11 +35,11 @@ updated: '2026-12-28'
 
 ## Summary
 
-Paul Gerke and Mike Casey run through five stories from late June 2026. The [[US Department of Energy|Department of Energy]] announced $17.5 billion in conditional loans to help utilities buy long-lead parts for up to ten [[Westinghouse Electric Company|Westinghouse]] reactors of 1.1 GW, with each partner putting in $500 million first; Gerke objects to the energy secretary's claim that this is not risky, given Vogtle's seven-year delay. A report from Ember finds that Spanish homes save about 10 euros a month because gas now sets the power price 9% of the time, down from 52% in 2021, while Italy stands at 75%. Germany added as much wind and solar but gained less, since it replaced coal and nuclear and not gas. California draws few data centers: industrial power costs more than twice the national average, connections are slow, and backup generation above 100 MW is certified as a power plant. Local resistance is rising across the country. A Works in Progress essay says the US is short of connections, not electricity; 72% of requests since 2000 were withdrawn, and Gerke says newer data shows over 75% and a wait of 60 months. Guest Emily Pontecorvo of [[Heatmap]] then explains that [[Sunrun]], [[Tesla]] and [[Renew Home]] say they can offer 16 GW from home batteries, solar and thermostats. She calls it a strategic announcement. [[Virtual Power Plant|Virtual power plants]] have been used only in rare events, one customer she knows was paid $50 to $100 for an event, and rules and data sharing must change before data centers can rely on them.
+Paul Gerke and Mike Casey run through five stories from late June 2026. The [[US Department of Energy|Department of Energy]] announced $17.5 billion in conditional loans to help utilities buy long-lead parts for up to ten [[Westinghouse Electric Company|Westinghouse]] reactors of 1.1 GW, with each partner putting in $500 million first; Gerke objects to the energy secretary's claim that this is not risky, given Vogtle's seven-year delay. A report from Ember finds that Spanish homes save about 10 euros a month because gas now sets the power price 9% of the time, down from 52% in 2021, while Italy stands at 75%. Germany raised its wind and solar share even more, from 28% to 45%, but gained less, since it mostly replaced coal and nuclear and not gas. Spain is not immune either: gas still sets the price in key peak hours, and storage is slow to arrive. California draws few data centers: industrial power costs more than twice the national average, connections are slow, and backup generation above 100 MW is certified as a power plant. Local resistance is rising across the country. A Works in Progress essay says the US is short of connections, not electricity; 72% of requests since 2000 were withdrawn, and Gerke says newer data shows over 75% and a wait of 60 months. Guest Emily Pontecorvo of [[Heatmap]] then explains that [[Sunrun]], [[Tesla]] and [[Renew Home]] say they can offer 16 GW from home batteries, solar and thermostats. She calls it a strategic announcement. [[Virtual Power Plant|Virtual power plants]] have been used only in rare events, one customer she knows was promised $50 to $100 for an event, and rules and data sharing probably have to change before utilities and data centers take up the offer at scale.
 
 ## Why It Matters
 
-The Spain and Germany comparison is a compact lesson for US states: renewables lower bills when they push gas off the margin, not simply when they grow. The 16 GW figure should be read as enrolled or reachable devices, not accredited capacity.
+The Spain and Germany comparison shows that renewables lower bills most when they push gas off the margin, not simply when they grow. The 16 GW figure is the companies' own; nobody on the show says how it was counted or how much of it a grid operator would credit.
 
 ## Episode Map
 
@@ -70,18 +70,22 @@ The Spain and Germany comparison is a compact lesson for US states: renewables l
   > Monterey Park, California became the first US city to permanently ban data centers by popular vote
 - [[PJM Interconnection|PJM]] expects data centers to add about 40% to its total demand by 2035, while California regulators expect only 2 GW by 2030, about 4% of [[Peak Demand|peak load]]. (Mike Casey, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t000959|Factor This 9:59]]; number, medium confidence)
   > PJM expects data centers to add roughly 40% to total demand by 2035
-- US data centers are held back more by the grid connection process than by lack of generation: in a first-come line, projects that later withdraw force costly restudies of all those behind them. (Mike Casey, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001110|Factor This 11:10]]; mechanism, high confidence)
+- A Works in Progress essay, as Casey sums it up, argues that US data centers are held back by the grid connection process and not by a lack of electricity: in a first-come line, projects that later withdraw force costly restudies of all those behind them. (Mike Casey, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001110|Factor This 11:10]]; mechanism, medium confidence)
   > which clogs the queue and forces costly restudies of everyone behind them
 - US power plants spent about 60 months in the [[Interconnection Queue|interconnection queue]] as of 2025, up from 55 months in 2023, and more than 75% of requests are withdrawn. (Paul Gerke, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001110|Factor This 11:10]]; number, medium confidence)
   > that's up to 60 months in 2025 and the number of [[Interconnection|interconnection]] request withdrawals is up even higher north of 75% now
 - The June 2026 announcement by [[Sunrun]], [[Tesla]] and [[Renew Home]] of 16 GW of [[Virtual Power Plant|virtual power plant]] capacity offers devices already in homes for sale to the grid; it does not add new equipment. (Emily Pontecorvo, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001235|Factor This 12:35]]; fact, high confidence)
   > is more of a strategic announcement than like a new thing that's happening
-- Virtual power plants have so far played a small role, called on during heat waves, and their owners now want them used every day and sold to serve [[Data Center|data center]] demand. (Emily Pontecorvo, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001438|Factor This 14:38]]; fact, high confidence)
+- Virtual power plants have so far played a small role, called on during heat waves, and Sunrun, Tesla and Renew Home now say they can run every day and help meet [[Data Center|data center]] demand. (Emily Pontecorvo, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001438|Factor This 14:38]]; fact, high confidence)
   > these devices can be called on every day, not just during a heat wave
 - A San Diego homeowner with Sunrun solar and a Tesla battery expected $50 to $100 for one virtual power plant event and would have liked to be called more often. (Emily Pontecorvo, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001438|Factor This 14:38]]; number, medium confidence)
   > between $50 and $100 for this event
-- Large use of virtual power plants by utilities and data centers still needs rule changes and data sharing between devices and utilities, so the 2026 offer will take time to find buyers. (Emily Pontecorvo, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001658|Factor This 16:58]]; opinion, high confidence)
+- Large use of virtual power plants by utilities and data centers probably still needs rule changes and better data sharing between devices and utilities, so Pontecorvo expects the 2026 offer to take a while to find buyers. (Emily Pontecorvo, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001658|Factor This 16:58]]; opinion, medium confidence)
   > There's probably some regulatory changes that need to happen
+- Spain is less exposed to gas shocks but far from immune: gas plants still set the price in key peak hours, and slow storage deployment keeps the grid from absorbing excess renewable power. (Paul Gerke, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t000639|Factor This 6:39]]; fact, medium confidence)
+  > Slow storage deployment means the grid can't fully soak up excess renewables yet
+- Sunrun's solar leases often require customers to let the company call on their devices for virtual power plant events, Pontecorvo thinks; she does not know the terms for customers who buy. (Emily Pontecorvo, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001557|Factor This 15:57]]; fact, low confidence)
+  > often in the lease terms that is one of their requirements
 
 ## Numbers
 
@@ -96,7 +100,7 @@ The Spain and Germany comparison is a compact lesson for US states: renewables l
 | [[Data Center\|Data center]] addition to [[PJM Interconnection\|PJM]] demand | roughly 40 | percent | 2035 | PJM | Mike Casey | [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t000959\|Factor This 9:59]] |
 | Expected [[Computational Load\|data center load]] in California | 2 | GW | 2030 | California | Mike Casey | [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t000959\|Factor This 9:59]] |
 | Expected demand of an average US data center | about 600 | MW | 2030 | United States | Paul Gerke | [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t000844\|Factor This 8:44]] |
-| Connection requests since 2000 that were withdrawn | 72 | percent | 2023 | United States | Mike Casey | [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001110\|Factor This 11:10]] |
+| Connection requests since 2000 that were withdrawn | 72 | percent |  | United States | Mike Casey | [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001110\|Factor This 11:10]] |
 | Average time in the [[Interconnection Queue\|interconnection queue]] | 60 | months | 2025 | United States | Paul Gerke | [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001110\|Factor This 11:10]] |
 | Americans who do not want a data center built near them | 70 | percent | 2026-06 | United States | Mike Casey | [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t000844\|Factor This 8:44]] |
 
@@ -108,7 +112,7 @@ The Spain and Germany comparison is a compact lesson for US states: renewables l
 
 - [ ] The first deals that use the 16 GW [[Virtual Power Plant|virtual power plant]] offer will take some time to appear. (Emily Pontecorvo, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t001658|Factor This 16:58]])
   > I think there will be a little bit of time before
-- [ ] The federal loans could help put ten large US reactors under construction by 2030 and possibly three years earlier. **Deadline:** 2030-12-31. (Mike Casey, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t000301|Factor This 3:01]])
+- [ ] With the federal loans the administration could reach its goal of ten new large US reactors under construction by 2030, potentially three years ahead of schedule. **Deadline:** 2030-12-31. (Mike Casey, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t000301|Factor This 3:01]])
   > 10 new large scale reactors under construction by 2030, potentially three years ahead of schedule
 - [ ] California's share of US [[Data Center|data center]] power demand will fall from 5% to 1% as building speeds up elsewhere. (Mike Casey, [[Factor This 2026-06-26 This Week in Cleantech (06 26 2026) - 16 GW without new build Inside the plan to (Transcript)#^t000959|Factor This 9:59]])
   > the share is projected to fall to 1% as building accelerates
@@ -121,14 +125,15 @@ The Spain and Germany comparison is a compact lesson for US states: renewables l
 ## Concepts
 
 - [[Conditional Commitment]]
-- AP1000
+- [[AP1000]]
 - [[First-of-a-Kind Plant]]
 - [[Energy Affordability]]
 - [[Merit Order]]
+- [[Battery Energy Storage System]]
 - [[Data Center]]
 - [[Load Interconnection Queue]]
 - [[Data Center Moratorium]]
-- Data Center Community Opposition
+- [[Data Center Community Opposition]]
 - [[Load Growth]]
 - [[Interconnection Queue]]
 - [[Serial Interconnection Study]]

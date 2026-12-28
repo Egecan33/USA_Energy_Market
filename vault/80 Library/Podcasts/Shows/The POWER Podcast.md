@@ -46,7 +46,7 @@ Trade magazine with vendor and utility guests; engineering-led and generally pro
 - Catalogued episodes: 219
 - Episode notes: 63
 - Transcripts: 63
-- Mined episodes: 18
+- Mined episodes: 63
 
 ## Episodes
 

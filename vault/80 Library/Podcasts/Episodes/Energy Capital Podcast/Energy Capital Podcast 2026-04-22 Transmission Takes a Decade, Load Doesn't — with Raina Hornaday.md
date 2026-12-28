@@ -29,11 +29,11 @@ updated: '2026-12-28'
 
 > Small Texas developer Raina Hornaday explains why she moved to batteries under 10 MW: they skip [[Electric Reliability Council of Texas|ERCOT]]'s full [[Interconnection|interconnection]] studies while transmission and an overloaded queue hold larger projects back.
 
-[[Energy Capital Podcast]] · 2026-04-22 · Guests: [[Raina Hornaday]] (Founder and co-owner, Caprock Renewables and Fortress Microgrid) · [Listen](https://www.texasenergyandpower.com/p/transmission-takes-a-decade-load) · [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)|Transcript]]
+[[Energy Capital Podcast]] · 2026-04-22 · Guests: [[Raina Hornaday]] (Founder and co-owner, Caprock Renewables and Fortress [[Microgrid]]) · [Listen](https://www.texasenergyandpower.com/p/transmission-takes-a-decade-load) · [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)|Transcript]]
 
 ## Summary
 
-Micalah Spenrath interviews Raina Hornaday, founder of Caprock Renewables and Fortress Microgrid, who has developed wind and solar in Texas and New Mexico for more than 20 years. Hornaday began with utility-scale solar of 150, 200 and 300 MW, choosing sites from nodal price data and available land, and one 300 MW project needed a new substation that took two years to build. She now concentrates on projects under 10 MW because they avoid [[Electric Reliability Council of Texas|ERCOT]]'s full [[Interconnection|interconnection]] study process. The queue, she says, held 432 GW of generation requests at the end of 2025 and has outgrown the process. Small projects have their own delays. Many municipal utilities and co-ops have never hosted a battery, have no standard procedure, and wait for state rulemaking, while experienced utility engineers are being hired away by private companies. On policy, she expects bills like SB 819, which would have added siting rules for renewables and failed in 2025, to return, and she names tariffs as a direct shock to equipment prices. The end of Chapter 313 school tax agreements removed a large part of project economics. She sees the December 2025 launch of [[Real-Time Co-Optimization|real-time co-optimization plus batteries]] as a tailwind for storage, and says batteries added since [[Winter Storm Uri]] have calmed price volatility while transmission catches up. Battery projects are still canceled over local permits, fire safety concerns, financing and supply chains. Her outlook is for more localized generation, solar paired with storage, and microgrids in the [[Permian Basin]] and at data centers. Much of the conversation is about landowner relations, sheep grazing under panels and education.
+Micalah Spenrath interviews Raina Hornaday, founder of Caprock Renewables and Fortress [[Microgrid]], who has developed wind and solar in Texas and New Mexico for more than 20 years. Hornaday began with utility-scale solar of 150, 200 and 300 MW, choosing sites from nodal price data and available land, and one 300 MW project needed a new substation that took two years to build. She now concentrates on projects under 10 MW because they avoid [[Electric Reliability Council of Texas|ERCOT]]'s full [[Interconnection|interconnection]] study process. The queue, she says, held 432 GW of generation requests at the end of 2025 and has outgrown the process. Small projects have their own delays. Many municipal utilities and co-ops have never hosted a battery, have no standard procedure, and wait for state rulemaking, while experienced utility engineers are being hired away by private companies. On policy, she expects bills like SB 819, which would have added siting rules for renewables and failed in 2025, to return, and she names tariffs as a direct shock to equipment prices. The end of Chapter 313 school tax agreements removed a large part of project economics. She sees the December 2025 launch of [[Real-Time Co-Optimization|real-time co-optimization plus batteries]] as a tailwind for storage, and says batteries added since [[Winter Storm Uri]] have calmed price volatility while transmission catches up. Battery projects are still canceled over local permits, fire safety concerns, financing and supply chains. Her outlook is for more localized generation, solar paired with storage, and microgrids in the [[Permian Basin]] and at data centers. Much of the conversation is about landowner relations, sheep grazing under panels and education.
 
 ## Why It Matters
 
@@ -49,7 +49,7 @@ It is a developer's account of why distributed storage under 10 MW is growing in
 - [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0028|¶28]] **Bills, tariffs and storage tailwinds:** Failed siting bills may return and tariffs disrupt orders, while [[Co-Optimization|co-optimization]] helps batteries.
 - [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0034|¶34]] **Schools and the end of Chapter 313:** School tax agreements once carried project economics; their end weakened a local link.
 - [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0041|¶41]] **Battery economics and cancellations:** Batteries fill the gap before transmission arrives but fall to permits, financing and late technical findings.
-- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0048|¶48]] **What Texas needs next:** More distributed generation, co-located solar and storage, and microgrids near load.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0048|¶48]] **What Texas needs next:** More distributed generation, co-located solar and storage, and [[Microgrid|microgrids]] near load.
 
 ## Key Claims
 
@@ -137,7 +137,7 @@ It is a developer's account of why distributed storage under 10 MW is growing in
 - [[Electric Reliability Council of Texas]] (market)
 - [[Permian Basin]] (market)
 - Caprock Renewables (company)
-- Fortress Microgrid (company)
+- Fortress [[Microgrid]] (company)
 - American Farmland Trust (organization)
 - Raina Hornaday (person)
 - Micalah Spenrath (person)

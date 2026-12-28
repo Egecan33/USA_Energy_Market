@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -42,7 +42,7 @@ Investor hosts, bullish on uranium.
 - Catalogued episodes: 39
 - Episode notes: 6
 - Transcripts: 6
-- Mined episodes: 0
+- Mined episodes: 6
 
 ## Episodes
 

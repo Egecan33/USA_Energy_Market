@@ -75,7 +75,7 @@ It is a sharp statement of the case that nuclear's problem is delivery and incen
   > then they added 1200 pages of new regulations
 - The NRC was set up with safety as its single mandate, unlike the FDA, which may weigh a drug's benefits against its harm, so Kugelmass argues it can only say no and that Congress telling it to hurry will not help without a change of mandate. (Bret Kugelmass, [[Catalyst with Shayle Kann 2023-02-16 Strong opinions on SMRs (Transcript)#^t002555|Catalyst with Shayle Kann 25:55]]; mechanism, medium confidence)
   > The NRC, the way it's set up was a single mandate organization
-- Support for nuclear reached a tipping point around 2021, which Kugelmass credits more to energy security than to climate, and to slower progress than promised in other technologies. (Bret Kugelmass, [[Catalyst with Shayle Kann 2023-02-16 Strong opinions on SMRs (Transcript)#^t002906|Catalyst with Shayle Kann 29:06]]; opinion, medium confidence)
+- Support for nuclear reached a tipping point around 2021, which Kugelmass credits more to [[Energy Security|energy security]] than to climate, and to slower progress than promised in other technologies. (Bret Kugelmass, [[Catalyst with Shayle Kann 2023-02-16 Strong opinions on SMRs (Transcript)#^t002906|Catalyst with Shayle Kann 29:06]]; opinion, medium confidence)
   > social and political support for nuclear has never been stronger
 - Poland is where Kugelmass sees the most new nuclear activity: it burns mostly coal, pays for that under EU rules, borders Ukraine and is industrializing. [[Westinghouse Electric Company|Westinghouse]], NuScale, GE and his own company, Last Energy, all have projects there. (Bret Kugelmass, [[Catalyst with Shayle Kann 2023-02-16 Strong opinions on SMRs (Transcript)#^t003112|Catalyst with Shayle Kann 31:12]]; opinion, medium confidence)
   > I think the most activity that we've seen anywhere, like once again, including with our own company, is in Poland
@@ -133,11 +133,11 @@ It is a sharp statement of the case that nuclear's problem is delivery and incen
 - [[Overnight Capital Cost]]
 - Reactor Design Certification
 - Combined Operating License
-- Nuclear Licensing Reform
+- [[Nuclear Licensing Reform]]
 - [[Independent Regulatory Agency]]
 - [[Averch-Johnson Effect]]
 - [[Cost-of-Service Regulation]]
-- Energy Security
+- [[Energy Security]]
 
 ## Entities
 

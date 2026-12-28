@@ -25,13 +25,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> In early 2018 [[Norton Rose Fulbright]]'s Ana Vucetic says states are moving off full retail [[Net Energy Metering|net metering]] while community solar spreads, with new block-priced programs in Massachusetts and Illinois.
+> In early 2018 [[Norton Rose Fulbright]]'s Ana Vucetic says states are moving off full retail [[Net Energy Metering|net metering]] while [[Community Solar|community solar]] spreads, with new block-priced programs in Massachusetts and Illinois.
 
 [[Currents]] · 2018-03-07 · Guests: [[Ana Vucetic]] (Associate, New York office, Norton Rose Fulbright) · [Listen](https://www.spreaker.com/episode/ep24-net-metering-and-community-solar-update--51742959) · [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)|Transcript]]
 
 ## Summary
 
-Todd Alexander interviews his colleague Ana Vucetic about state rules for [[Behind-the-Meter Solar|distributed solar]]. She defines the terms first. Traditional [[Net Energy Metering|net metering]] credits exported energy at the retail rate, virtual net metering extends this to customers who share an array, and community solar sells subscriptions in a larger array sited elsewhere. Community solar depends on net metering or some similar credit because subscribers join mainly to save on bills. The national trend is away from retail-rate credit, on the argument that it ignores a customer's use of the grid and moves the cost to customers without solar. Hawaii and Nevada changed their rules at the end of 2015. Community solar policy is growing all the same: 21 states acted on it in 2017, against seven and the District of Columbia in 2015. Two new programs stand out. Massachusetts plans SMART to replace a renewable certificate scheme with volatile prices. It starts from a bid base price, then steps the incentive down in blocks, with adders for features such as storage and location, and aims for 1,600 MW. Illinois, under its Future Energy Jobs Act, plans a similar block program with certificate prices falling about 4% a block and expects 600 to 700 MW. Both add consumer protection rules. She also names New York as a state to watch. Nevada is the cautionary case: it ended net metering in 2015 without protecting existing customers, several solar companies left, and lawmakers restored it in 2017. The timing is mixed, since parts refer to December 2017 dates as still ahead although the episode came out in March 2018.
+Todd Alexander interviews his colleague Ana Vucetic about state rules for [[Behind-the-Meter Solar|distributed solar]]. She defines the terms first. Traditional [[Net Energy Metering|net metering]] credits exported energy at the retail rate, virtual net metering extends this to customers who share an array, and [[Community Solar|community solar]] sells subscriptions in a larger array sited elsewhere. Community solar depends on net metering or some similar credit because subscribers join mainly to save on bills. The national trend is away from retail-rate credit, on the argument that it ignores a customer's use of the grid and moves the cost to customers without solar. Hawaii and Nevada changed their rules at the end of 2015. Community solar policy is growing all the same: 21 states acted on it in 2017, against seven and the District of Columbia in 2015. Two new programs stand out. Massachusetts plans SMART to replace a renewable certificate scheme with volatile prices. It starts from a bid base price, then steps the incentive down in blocks, with adders for features such as storage and location, and aims for 1,600 MW. Illinois, under its Future Energy Jobs Act, plans a similar block program with certificate prices falling about 4% a block and expects 600 to 700 MW. Both add consumer protection rules. She also names New York as a state to watch. Nevada is the cautionary case: it ended net metering in 2015 without protecting existing customers, several solar companies left, and lawmakers restored it in 2017. The timing is mixed, since parts refer to December 2017 dates as still ahead although the episode came out in March 2018.
 
 ## Why It Matters
 
@@ -39,7 +39,7 @@ This is a clear snapshot of how two block-priced solar programs were designed be
 
 ## Episode Map
 
-- [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000005|0:05]] **[[Net Energy Metering|Net metering]], virtual net metering and community solar:** Definitions, and why community solar depends on bill credits.
+- [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000005|0:05]] **[[Net Energy Metering|Net metering]], virtual net metering and [[Community Solar|community solar]]:** Definitions, and why community solar depends on bill credits.
 - [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000319|3:19]] **The move away from retail-rate credit:** The cost-shift argument and early changes in Hawaii and Nevada.
 - [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000422|4:22]] **Where community solar can be built:** State activity by the end of 2017 and the leading markets.
 - [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000524|5:24]] **Massachusetts SMART:** A declining block incentive with adders replaces a volatile certificate market.
@@ -50,7 +50,7 @@ This is a clear snapshot of how two block-priced solar programs were designed be
 
 - Traditional [[Net Energy Metering|net metering]] credits customers at the retail rate for energy their behind-the-meter systems send to the grid, so the utility bills only net use. (Ana Vucetic, [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000005|Currents 0:05]]; mechanism, high confidence)
   > credits utility customers at retail rates for energy that behind the meter systems give into the grid
-- Community solar depends on net metering or a similar credit, because subscribers join largely for bill savings and a project needs to win and keep subscribers. (Ana Vucetic, [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000210|Currents 2:10]]; mechanism, high confidence)
+- [[Community Solar|Community solar]] depends on net metering or a similar credit, because subscribers join largely for bill savings and a project needs to win and keep subscribers. (Ana Vucetic, [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000210|Currents 2:10]]; mechanism, high confidence)
   > The key in a community solar project is whether it has and can maintain subscribers
 - The main argument against retail-rate net metering is that it ignores solar customers' use of the grid and moves maintenance costs to customers without such systems. (Ana Vucetic, [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000319|Currents 3:19]]; mechanism, high confidence)
   > doesn't account for their use of the grid and the associated maintenance cost
@@ -79,7 +79,7 @@ This is a clear snapshot of how two block-priced solar programs were designed be
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| States that took action on community solar policy | 21 | states | 2017 | United States | Ana Vucetic | [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000422\|Currents 4:22]] |
+| States that took action on [[Community Solar\|community solar]] policy | 21 | states | 2017 | United States | Ana Vucetic | [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000422\|Currents 4:22]] |
 | States with a community solar project in development or online | at least 26 | states | 2017 | United States | Ana Vucetic | [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000422\|Currents 4:22]] |
 | Planned capacity of the SMART program | 1,600 | MW | 2018-01 | Massachusetts | Ana Vucetic | [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000630\|Currents 6:30]] |
 | SMART floor price from the first tender | 14 to 17 | cents/kWh | 2018-01 | Massachusetts | Ana Vucetic | [[Currents 2018-03-07 Ep24 Net Metering and Community Solar Update (Transcript)#^t000730\|Currents 7:30]] |
@@ -104,7 +104,7 @@ This is a clear snapshot of how two block-priced solar programs were designed be
 
 - [[Net Energy Metering]]
 - [[Net Billing]]
-- Community Solar
+- [[Community Solar]]
 - [[Cost Causation]]
 - [[Solar Renewable Energy Certificate]]
 - [[Renewable Energy Certificate]]
@@ -132,5 +132,5 @@ This is a clear snapshot of how two block-priced solar programs were designed be
 ## Open Questions
 
 - How closely did SMART and the Illinois block program match their planned capacity and prices?
-- Can community solar succeed in states where export credits fall well below the retail rate?
+- Can [[Community Solar|community solar]] succeed in states where export credits fall well below the retail rate?
 - How large is the [[Cost Shifting|cost shift]] from net-metered customers to others in the states that changed their rules?

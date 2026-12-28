@@ -104,7 +104,7 @@ It is a short and clear statement of the federal case for [[Virtual Power Plant|
 - [[Export Compensation Rate]]
 - [[DER Aggregation]]
 - [[Peaking Power Plant]]
-- Non-Wires Alternative
+- [[Non-Wires Alternative]]
 - [[Averch-Johnson Effect]]
 - [[Investor-Owned Utility]]
 - [[Performance-Based Regulation]]

@@ -37,7 +37,7 @@ David Roberts interviews Nicole Grohoski, a Democratic state senator and a leadi
 
 ## Why It Matters
 
-It sets out the full argument for statewide public ownership of wires utilities, including its weak point: the savings depend on a purchase price that a court might set, and detailed operating plans did not yet exist. Outside knowledge, not from the episode: Maine voters rejected the measure in November 2023, so read it as the case made before the vote.
+It sets out the full argument for statewide public ownership of wires utilities, including its weak point: the savings depend on a purchase price that a court might set, and detailed operating plans did not yet exist. Checked 2026-12-28 against the Bangor Daily News: Maine voters rejected the measure on November 7, 2023, so read it as the case made before the vote.
 
 ## Episode Map
 
@@ -77,7 +77,7 @@ It sets out the full argument for statewide public ownership of wires utilities,
   > this group of 13 people, they serve six-year terms each of them
 - Unlike many consumer-owned utilities, Pine Tree Power would be regulated by the [[Maine Public Utilities Commission]] as if it were investor-owned, and it could not own generation. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0071|Volts ¶71]]; fact, high confidence)
   > is regulated by the Public Utilities Commission as if it were an [[Investor-Owned Utility|investor owned utility]]
-- Grohoski says Maine's utilities favor large, distant generation over [[Behind-the-Meter Solar|rooftop solar]], microgrids or batteries because transmission lines earn them a higher rate of return than upgrades to the distribution system. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0041|Volts ¶41]]; mechanism, medium confidence)
+- Grohoski says Maine's utilities favor large, distant generation over [[Behind-the-Meter Solar|rooftop solar]], [[Microgrid|microgrids]] or batteries because transmission lines earn them a higher rate of return than upgrades to the distribution system. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0041|Volts ¶41]]; mechanism, medium confidence)
   > these utilities make more money when they build transmission lines than when they upgrade the distribution system
 - A study by the Interstate Renewable Energy Council, hired by Maine's utilities commission, found that Versant imposed [[Interconnection|interconnection]] requirements without engineering justification; Grohoski says connecting rooftop solar costs Versant customers $10,000 on average. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0049|Volts ¶49]]; fact, medium confidence)
   > the average cost of interconnecting your rooftop solar to the grid is $10,000
@@ -89,7 +89,7 @@ It sets out the full argument for statewide public ownership of wires utilities,
   > There's usually a multiplier. We expect it to be like 1.5 times
 - By the end of June 2023 the utilities had put $27 million into the campaign against Pine Tree Power, all from their parent companies [[Avangrid]] and Enmax, while supporters had raised around $1 million from over 1,000 donors. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0079|Volts ¶79]]; number, high confidence)
   > They've put $27 million toward the campaign, both utilities, as of the end of June
-- [[Electrification]] depends on trust in the utility: people who lose power for days will hesitate to switch to heat pumps or electric vehicles, so poor service also slows emission cuts. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0097|Volts ¶97]]; mechanism, medium confidence)
+- [[Electrification]] depends on trust in the utility: people who lose power for days will hesitate to switch to [[Heat Pump|heat pumps]] or electric vehicles, so poor service also slows emission cuts. (Nicole Grohoski, [[Volts 2023-09-26 The campaign for public power in Maine (Transcript)#^p0097|Volts ¶97]]; mechanism, medium confidence)
   > in order to make this transition work, we have to have utilities that people trust
 
 ## Numbers

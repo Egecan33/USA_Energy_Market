@@ -29,13 +29,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> In a November 2023 mailbag, Shayle Kann separates slow [[Load Growth|load growth]] from regional [[Data Center|data center]] crunches, treats higher interest rates as a painful but passing repricing, and defends the large grid over microgrids.
+> In a November 2023 mailbag, Shayle Kann separates slow [[Load Growth|load growth]] from regional [[Data Center|data center]] crunches, treats higher interest rates as a painful but passing repricing, and defends the large grid over [[Microgrid|microgrids]].
 
 [[Catalyst with Shayle Kann]] · 2023-11-09 · Guests: [[Sarah Golden]] (Vice president of energy, guest host for this episode, GreenBiz) · [Listen](https://traffic.megaphone.fm/PSMI4079205824.mp3?updated=1703212686) · [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)|Transcript]]
 
 ## Summary
 
-Sarah Golden of GreenBiz puts listener questions to the show's usual host, Shayle Kann, a partner at Energy Impact Partners. On [[Load Growth|load growth]] he separates two shapes. Electric vehicles and heat pumps build slowly along adoption curves, while factories, green hydrogen and above all data centers arrive fast and cluster in a few regions such as Northern Virginia and Atlanta. He thinks data centers are good on balance, because technology companies led renewable purchasing and signed the first [[Enhanced Geothermal System|enhanced geothermal]] contract. He agrees solar module prices have crashed, in line with past cycles, which helps deployment and could dampen US manufacturing if it lasts, though he worries more about interest rates. Those, he says, force assets and contracts to be repriced over perhaps a couple of years and hit [[Offshore Wind Power|offshore wind]] and residential solar hardest, but will probably not decide the climate outcome. He notes that [[Jigar Shah]] thinks he overstates this. The [[Carbon Capture and Storage|carbon capture]] credit made capture more attractive, yet two Midwest carbon dioxide pipelines have struggled for permits. Asked about microgrids, he says a connected community should strengthen the main grid and add local backup, not leave the grid, while distributed resources can relieve part of the delivery bottleneck. He argues that planners do not model multi-day extreme weather well enough. On [[Carbon Removal|carbon removal]] he sets four tests, cheap, scalable, durable and measurable, and says nearly every method struggles with at least one. He closes with why European energy firms buy American clean energy companies and what climate technology investors can expect in developing countries.
+Sarah Golden of GreenBiz puts listener questions to the show's usual host, Shayle Kann, a partner at Energy Impact Partners. On [[Load Growth|load growth]] he separates two shapes. Electric vehicles and [[Heat Pump|heat pumps]] build slowly along adoption curves, while factories, green hydrogen and above all data centers arrive fast and cluster in a few regions such as Northern Virginia and Atlanta. He thinks data centers are good on balance, because technology companies led renewable purchasing and signed the first [[Enhanced Geothermal System|enhanced geothermal]] contract. He agrees solar module prices have crashed, in line with past cycles, which helps deployment and could dampen US manufacturing if it lasts, though he worries more about interest rates. Those, he says, force assets and contracts to be repriced over perhaps a couple of years and hit [[Offshore Wind Power|offshore wind]] and residential solar hardest, but will probably not decide the climate outcome. He notes that [[Jigar Shah]] thinks he overstates this. The [[Carbon Capture and Storage|carbon capture]] credit made capture more attractive, yet two Midwest carbon dioxide pipelines have struggled for permits. Asked about [[Microgrid|microgrids]], he says a connected community should strengthen the main grid and add local backup, not leave the grid, while distributed resources can relieve part of the delivery bottleneck. He argues that planners do not model multi-day extreme weather well enough. On [[Carbon Removal|carbon removal]] he sets four tests, cheap, scalable, durable and measurable, and says nearly every method struggles with at least one. He closes with why European energy firms buy American clean energy companies and what climate technology investors can expect in developing countries.
 
 ## Why It Matters
 
@@ -48,14 +48,14 @@ Several ideas outlast the 2023 news: the split between gradual and clustered [[L
 - [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t000927|9:27]] **Falling solar module prices:** Cheap modules help deployment and offset inflation, and could make new US factories harder to justify if the slump lasts.
 - [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t001335|13:35]] **The [[Inflation Reduction Act]] after a year:** [[US Department of the Treasury|Treasury]] guidance has been slow, and carbon dioxide pipelines have proved hard to permit.
 - [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t001640|16:40]] **Interest rates:** Kann expects a painful repricing for perhaps a couple of years, with [[Offshore Wind Power|offshore wind]] and residential solar hit hardest.
-- [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t001943|19:43]] **Main grid, microgrids and distributed resources:** He favors upgrading the main grid with local backup, and sees distributed resources as partial relief.
+- [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t001943|19:43]] **Main grid, [[Microgrid|microgrids]] and distributed resources:** He favors upgrading the main grid with local backup, and sees distributed resources as partial relief.
 - [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t003043|30:43]] **Weather and reserve modeling:** Multi-day extreme events come more often than planning assumes, while the grid grows more dependent on weather.
 - [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t003249|32:49]] **Why [[Carbon Removal|carbon removal]] has no winner:** Four tests explain the variety of methods; cheap natural methods tend to be hard to measure and engineered ones expensive.
 - [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t003914|39:14]] **European buyers and the global south:** Kann gives three reasons for European purchases in the US and says some technologies will spread globally and others will not.
 
 ## Key Claims
 
-- [[Load Growth|Load growth]] takes two shapes: electric vehicles and heat pumps rise steadily along adoption curves over five to ten years, while factories, green hydrogen and data centers create fast crunches in a few regions. (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t000519|Catalyst with Shayle Kann 5:19]]; mechanism, medium confidence)
+- [[Load Growth|Load growth]] takes two shapes: electric vehicles and [[Heat Pump|heat pumps]] rise steadily along adoption curves over five to ten years, while factories, green hydrogen and data centers create fast crunches in a few regions. (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t000519|Catalyst with Shayle Kann 5:19]]; mechanism, medium confidence)
   > there's some load growth that is going to be consistent and sort of a building wave
 - Data centers cluster because once one hyperscale company enters a market, others and then [[Co-Location|colocation]] developers follow. Kann thinks the [[Data Center|data center]] queue in Northern Virginia in 2023 exceeded the region's existing system capacity. (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t000619|Catalyst with Shayle Kann 6:19]]; mechanism, medium confidence)
   > once hyperscalers enter those markets, then more hyperscalers enter, then the colos and developers enter
@@ -79,7 +79,7 @@ Several ideas outlast the 2023 news: the split between gradual and clustered [[L
   > Offshore wind is an obvious one residential solar is another one
 - A community at the edge of the grid does best on cost and reliability by upgrading its main connection and adding a local backup system that can island, not by going off grid. (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t002044|Catalyst with Shayle Kann 20:44]]; opinion, medium confidence)
   > upgrade the big grid and try to install basically a resiliency driven system at the local level
-- A microgrid does not remove the need for [[Interconnection|interconnection]], because a customer that keeps a grid link must still be served at peak. Agreeing to cut load for limited periods is a possible middle course for large customers. (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t002250|Catalyst with Shayle Kann 22:50]]; mechanism, medium confidence)
+- A [[Microgrid|microgrid]] does not remove the need for [[Interconnection|interconnection]], because a customer that keeps a grid link must still be served at peak. Agreeing to cut load for limited periods is a possible middle course for large customers. (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t002250|Catalyst with Shayle Kann 22:50]]; mechanism, medium confidence)
   > I'm willing to participate in [[Demand Response|demand response]] events that look like X, Y, and Z
 - California's net metering changes made residential solar harder to sell but value it appropriately in Kann's view, since they reward solar with batteries that delivers in the evening peak and not at midday when power is curtailed. (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t002602|Catalyst with Shayle Kann 26:02]]; opinion, medium confidence)
   > to really incentivize adding batteries if you're gonna do residential solar in California
@@ -117,7 +117,7 @@ Several ideas outlast the 2023 news: the split between gradual and clustered [[L
 ## Disagreements
 
 - **How much interest rates matter to clean energy:** The repricing of assets and contracts will be challenging and is worth stressing, even if it does not change the long-run path. Against: [[Jigar Shah]], who, as Kann reports it, thinks the effect is less of a big deal and that Kann overhypes it (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t001640|Catalyst with Shayle Kann 16:40]])
-- **Whether the future grid is a set of microgrids:** The main grid remains the best source of cost and reliability; microgrids are for resilience. Against: The belief that the system will or should become many small separate microgrids (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t001943|Catalyst with Shayle Kann 19:43]])
+- **Whether the future grid is a set of [[Microgrid|microgrids]]:** The main grid remains the best source of cost and reliability; microgrids are for resilience. Against: The belief that the system will or should become many small separate microgrids (Shayle Kann, [[Catalyst with Shayle Kann 2023-11-09 Mailbag episode! Interest rates, carbon dioxide removal, load (Transcript)#^t001943|Catalyst with Shayle Kann 19:43]])
 
 ## Concepts
 
@@ -141,7 +141,7 @@ Several ideas outlast the 2023 news: the split between gradual and clustered [[L
 - [[Net Energy Metering]]
 - [[Net Billing]]
 - [[Duck Curve]]
-- Microgrid
+- [[Microgrid]]
 - [[Grid Resilience]]
 - [[Load Flexibility]]
 - [[Demand Response]]
@@ -149,7 +149,7 @@ Several ideas outlast the 2023 news: the split between gradual and clustered [[L
 - [[Loss of Load Expectation]]
 - [[Carbon Removal]]
 - [[Direct Air Capture]]
-- Green Premium
+- [[Green Premium]]
 
 ## Entities
 

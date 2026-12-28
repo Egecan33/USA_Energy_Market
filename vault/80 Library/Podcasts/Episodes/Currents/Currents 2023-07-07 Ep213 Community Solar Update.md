@@ -27,13 +27,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Developer Aaron Halimi argues that community solar carries less offtake risk than utility-scale solar because subscribers can be replaced, and that higher rates and margins per watt pay for its extra work.
+> Developer Aaron Halimi argues that [[Community Solar|community solar]] carries less offtake risk than utility-scale solar because subscribers can be replaced, and that higher rates and margins per watt pay for its extra work.
 
 [[Currents]] · 2023-07-07 · Guests: [[Aaron Halimi]] (Founder and president, Renewable Properties) · [Listen](https://www.spreaker.com/episode/ep213-community-solar-update--56026720) · [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)|Transcript]]
 
 ## Summary
 
-Todd Alexander of [[Norton Rose Fulbright]] interviews Aaron Halimi, founder of Renewable Properties, which develops 1 to 20 MW solar projects. Halimi defines community solar as remote, distribution-connected projects whose output is sold by subscription to renters, small businesses and others who cannot put panels on a roof, usually at a discount of about 10%. His main argument is about offtake. A 5 MW project may have a thousand subscribers, and one who leaves can be replaced, while a utility-scale project often depends on one utility. Alexander presses him on the cost of finding and keeping subscribers. Halimi says rates tied to retail prices leave room for it, that specialist firms now carry the work, and that people leave early or not at all, much like customers opting out of community choice programs. On California, he expects a decision from the utilities commission by the third quarter of 2023 and wants consolidated billing, no small cap and fair pricing of solar and storage. He describes the [[Inflation Reduction Act]] bonuses for energy communities and for low-income subscribers. Permitting is somewhat easier for a 35-acre project than for hundreds of acres, but the same land use fights apply, often with fellow environmentalists, and California is the hardest of the 15 or so states where he works. [[Interconnection]] is usually faster at distribution level, though Massachusetts, Minnesota and New York are congested. Alexander notes that transaction costs do not shrink with project size. Halimi's answer is that not all megawatts are equal: a small project with a high margin can earn as much as a large one, if deals are standardized.
+Todd Alexander of [[Norton Rose Fulbright]] interviews Aaron Halimi, founder of Renewable Properties, which develops 1 to 20 MW solar projects. Halimi defines [[Community Solar|community solar]] as remote, distribution-connected projects whose output is sold by subscription to renters, small businesses and others who cannot put panels on a roof, usually at a discount of about 10%. His main argument is about offtake. A 5 MW project may have a thousand subscribers, and one who leaves can be replaced, while a utility-scale project often depends on one utility. Alexander presses him on the cost of finding and keeping subscribers. Halimi says rates tied to retail prices leave room for it, that specialist firms now carry the work, and that people leave early or not at all, much like customers opting out of community choice programs. On California, he expects a decision from the utilities commission by the third quarter of 2023 and wants consolidated billing, no small cap and fair pricing of solar and storage. He describes the [[Inflation Reduction Act]] bonuses for energy communities and for low-income subscribers. Permitting is somewhat easier for a 35-acre project than for hundreds of acres, but the same land use fights apply, often with fellow environmentalists, and California is the hardest of the 15 or so states where he works. [[Interconnection]] is usually faster at distribution level, though Massachusetts, Minnesota and New York are congested. Alexander notes that transaction costs do not shrink with project size. Halimi's answer is that not all megawatts are equal: a small project with a high margin can earn as much as a large one, if deals are standardized.
 
 ## Why It Matters
 
@@ -41,7 +41,7 @@ It shows how a small-project developer thinks about risk: many replaceable custo
 
 ## Episode Map
 
-- [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000120|1:20]] **What community solar is:** Remote projects on the distribution grid sold by subscription at a discount to people without a suitable roof.
+- [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000120|1:20]] **What [[Community Solar|community solar]] is:** Remote projects on the distribution grid sold by subscription at a discount to people without a suitable roof.
 - [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000325|3:25]] **The offtake argument:** Replaceable subscribers and faster development are set against reliance on one utility buyer.
 - [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000631|6:31]] **Subscribers and churn:** Third-party firms now find and manage customers, and most departures come early.
 - [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000840|8:40]] **California's second attempt:** Hopes for consolidated billing, no small cap and a tariff based on [[Avoided Cost|avoided cost]] plus adders.
@@ -51,7 +51,7 @@ It shows how a small-project developer thinks about risk: many replaceable custo
 
 ## Key Claims
 
-- Community solar lets people without a suitable roof, such as renters and small businesses in rented buildings, subscribe to a remote project on the distribution grid, usually saving about 10% on the solar they buy. (Aaron Halimi, [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000325|Currents 3:25]]; mechanism, high confidence)
+- [[Community Solar|Community solar]] lets people without a suitable roof, such as renters and small businesses in rented buildings, subscribe to a remote project on the distribution grid, usually saving about 10% on the solar they buy. (Aaron Halimi, [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000325|Currents 3:25]]; mechanism, high confidence)
   > on average it's about 10% of savings to those that subscribe with community solar projects
 - Halimi argues that community solar has lower offtake risk than utility-scale solar: a 5 MW project might have a thousand subscribers who can be replaced one by one, while a utility-scale project in a regulated market often has a single utility buyer. (Aaron Halimi, [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000427|Currents 4:27]]; opinion, medium confidence)
   > You can just refill them with another subscriber very quickly and easily
@@ -88,7 +88,7 @@ It shows how a small-project developer thinks about risk: many replaceable custo
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Usual community solar subscriber discount | 5 to 15, about 10 on average | percent | 2023 | United States | Aaron Halimi | [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000220\|Currents 2:20]] |
+| Usual [[Community Solar\|community solar]] subscriber discount | 5 to 15, about 10 on average | percent | 2023 | United States | Aaron Halimi | [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000220\|Currents 2:20]] |
 | Subscriber discount requested or required in California's program | closer to 20 | percent | 2023 | California | Aaron Halimi | [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000220\|Currents 2:20]] |
 | Size range of projects developed by Renewable Properties | 1 to 20 | MW | 2023 | United States | Aaron Halimi | [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000004\|Currents 0:04]] |
 | Land for a 5 MW solar project | 35 | acres | 2023 | United States | Aaron Halimi | [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t001434\|Currents 14:34]] |
@@ -104,7 +104,7 @@ It shows how a small-project developer thinks about risk: many replaceable custo
 
 ## Predictions
 
-- [ ] Halimi expects the [[California Public Utilities Commission]] to decide on a community solar program by the third quarter of 2023, with implementation hoped for before the end of the year. **Deadline:** 2023-09-30. (Aaron Halimi, [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000942|Currents 9:42]])
+- [ ] Halimi expects the [[California Public Utilities Commission]] to decide on a [[Community Solar|community solar]] program by the third quarter of 2023, with implementation hoped for before the end of the year. **Deadline:** 2023-09-30. (Aaron Halimi, [[Currents 2023-07-07 Ep213 Community Solar Update (Transcript)#^t000942|Currents 9:42]])
   > by Q3 of this year with hopeful program implementation before end of the year
 
 ## Disagreements
@@ -131,7 +131,7 @@ It shows how a small-project developer thinks about risk: many replaceable custo
 - Renewable Properties (company)
 - [[Norton Rose Fulbright]] (company)
 - [[California Public Utilities Commission]] (agency)
-- Coalition for Community Solar Access (organization)
+- Coalition for [[Community Solar]] Access (organization)
 - [[Inflation Reduction Act]] (law)
 - California Environmental Quality Act (law)
 - Aaron Halimi (person)
@@ -143,7 +143,7 @@ It shows how a small-project developer thinks about risk: many replaceable custo
 
 ## Open Questions
 
-- What are actual churn rates in community solar portfolios, by state and by year of operation?
+- What are actual churn rates in [[Community Solar|community solar]] portfolios, by state and by year of operation?
 - What did California regulators decide on the net value billing tariff, and did it allow projects to be financed?
 - How much do subscriber acquisition and management cost per watt compared with the higher rates that pay for them?
 - How will developers respond as distribution lines in New York, Massachusetts and Minnesota fill up?

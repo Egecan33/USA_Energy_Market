@@ -35,7 +35,7 @@ Andy Stone asks Bill Hederman of the Kleinman Center, who founded [[Federal Ener
 
 ## Why It Matters
 
-It separates three risks: physical failure, missing firm contracts and cyber attack. Hederman's view that New England's trouble was unbought firm capacity points to contracts, not pipe failures. The statement that no pipeline had suffered a successful cyber attack dates from October 2018; as outside context, not from the episode, the [[Colonial Pipeline]] ransomware attack came in May 2021.
+It separates three risks: physical failure, missing firm contracts and cyber attack. Hederman's view that New England's trouble was unbought firm capacity points to contracts, not pipe failures. The statement that no pipeline had suffered a successful cyber attack dates from October 2018. Checked 2026-12-28 against [[US Department of Energy|DOE]]: the [[Colonial Pipeline]] shut down after a ransomware attack on May 7, 2021.
 
 ## Episode Map
 

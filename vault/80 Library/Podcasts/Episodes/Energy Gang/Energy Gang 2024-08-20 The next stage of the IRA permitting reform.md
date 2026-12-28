@@ -64,7 +64,7 @@ It lays out the main objections to pairing clean and fossil permitting in one bi
   > we are locking the fate of renewables to the fate of fossil fuels
 - Lott describes the Manchin-Barrasso bill as a good next step that raises real roadblocks, but well short of the number and size of projects needed for net zero, by her own rough estimate. (Melissa Lott, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t002716|Energy Gang 27:16]]; opinion, medium confidence)
   > so much more massive than what I think, based on my rough numbers and estimates, this would enable
-- Reaching net zero means an electricity system something like five to eight times its present size, by Grubert's estimate, so permitting reform is needed even though she opposes this bill. (Emily Grubert, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t000958|Energy Gang 9:58]]; number, low confidence)
+- Reaching net zero means an electricity system something like five to eight times its present size, by Grubert's estimate, so [[Permitting Reform|permitting reform]] is needed even though she opposes this bill. (Emily Grubert, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t000958|Energy Gang 9:58]]; number, low confidence)
   > something like five to eight times the size it currently is
 - The bill sets a 150-day limit for court challenges to energy and mineral project approvals, and a 90-day deadline for [[Liquefied Natural Gas|LNG]] export projects that runs from publication of the final environmental review, as the guests read it. (Melissa Lott, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t001307|Energy Gang 13:07]]; fact, medium confidence)
   > you've had [[Federal Energy Regulatory Commission|FERC]] or the US [[Maritime Administration]] publishing the final environmental review documents
@@ -80,7 +80,7 @@ It lays out the main objections to pairing clean and fossil permitting in one bi
   > two new pathways for transmission development with clear standards for cost allocation
 - Grubert calls transmission the most clearly needed part of the bill but fears that, without a national strategy, new lines could end up serving loads such as AI rather than decarbonization. (Emily Grubert, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t001712|Energy Gang 17:12]]; opinion, medium confidence)
   > the transmission part is the part that is the most clearly needed
-- Crooks argues that while demand for fossil fuels lasts, halting investment in their infrastructure raises prices and weakens energy security, so both kinds of infrastructure can be built as demand shifts. (Ed Crooks, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t001818|Energy Gang 18:18]]; opinion, medium confidence)
+- Crooks argues that while demand for fossil fuels lasts, halting investment in their infrastructure raises prices and weakens [[Energy Security|energy security]], so both kinds of infrastructure can be built as demand shifts. (Ed Crooks, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t001818|Energy Gang 18:18]]; opinion, medium confidence)
   > as long as there is demand for fossil fuels, we actually do need fossil fuel infrastructure of all kinds
 - Grubert separates upkeep of existing gas systems, which is needed for safety and supply, from expansion such as new LNG terminals and lease sales, which she says is what the bill mostly supports. (Emily Grubert, [[Energy Gang 2024-08-20 The next stage of the IRA permitting reform (Transcript)#^t001818|Energy Gang 18:18]]; opinion, medium confidence)
   > is a very different kind of investment than brand new LNG terminals
@@ -140,7 +140,7 @@ It lays out the main objections to pairing clean and fossil permitting in one bi
 
 ## Entities
 
-- Energy Permitting Reform Act of 2024 (law)
+- Energy [[Permitting Reform]] Act of 2024 (law)
 - [[Inflation Reduction Act]] (law)
 - [[2024 LNG Permit Pause]] (event)
 - Joe Manchin (person)

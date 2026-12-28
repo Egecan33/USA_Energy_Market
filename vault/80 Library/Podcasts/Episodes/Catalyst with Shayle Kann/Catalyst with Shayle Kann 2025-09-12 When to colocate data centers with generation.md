@@ -37,7 +37,7 @@ Shayle Kann and Brian Janous, co-founder of Cloverleaf Infrastructure and former
 
 ## Why It Matters
 
-It gives a compact way to test on-site power claims: count overbuild, utilization and the local grid price, then ask what peak hours the project must cover. It also states the planning logic behind flexible [[Interconnection|interconnection]], that a new load is judged at [[Peak Demand|system peak]]. Janous develops grid-connected sites and works with utilities, so he has a stake in the grid answer, and his cost range is not fully supported by the inputs he gives.
+It gives a compact way to test on-site power claims: count overbuild, utilization and the local grid price, then ask what peak hours the project must cover. It also states the planning logic behind [[Flexible Interconnection|flexible interconnection]], that a new load is judged at [[Peak Demand|system peak]]. Janous develops grid-connected sites and works with utilities, so he has a stake in the grid answer, and his cost range is not fully supported by the inputs he gives.
 
 ## Episode Map
 

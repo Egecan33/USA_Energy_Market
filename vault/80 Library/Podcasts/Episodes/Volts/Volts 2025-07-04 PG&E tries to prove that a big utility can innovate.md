@@ -39,7 +39,7 @@ David Roberts asks Quinn Nakayama, who leads [[Pacific Gas and Electric|PG&E]]'s
 
 ## Why It Matters
 
-It shows a large utility treating flexibility as a faster way to collect revenue from new load, not only as an emergency tool, which matters to charger, fleet and [[Data Center|data center]] developers waiting for capacity. It also states the utility case against distributed capacity procurement in dollars per feeder, a comparison others can check. The evidence comes from [[Pacific Gas and Electric|PG&E]] itself, and curtailment results were not yet in.
+It shows a large utility treating flexibility as a faster way to collect revenue from new load, not only as an emergency tool, which matters to charger, fleet and [[Data Center|data center]] developers waiting for capacity. It also states the utility case against [[Distributed Capacity Procurement|distributed capacity procurement]] in dollars per feeder, a comparison others can check. The evidence comes from [[Pacific Gas and Electric|PG&E]] itself, and curtailment results were not yet in.
 
 ## Episode Map
 

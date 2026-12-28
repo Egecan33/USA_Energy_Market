@@ -16,24 +16,24 @@ sources:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
-> [[RBN Energy|RBN]] tallies about 1.4 MMb/d of proposed Alberta oil sands growth, roughly 1.1 MMb/d net of Suncor base-mine depletion, against far smaller WCSB pipeline additions now underway.
+> [[RBN Energy|RBN]] tallies about 1.4 MMb/d of proposed [[Oil Sands|Alberta oil sands]] growth, roughly 1.1 MMb/d net of Suncor base-mine depletion, against far smaller [[Western Canadian Sedimentary Basin|WCSB]] pipeline additions now underway.
 
 [[RBN Energy Blogcast]] · 2026-06-16 · [Listen](https://rbn-polly.s3.amazonaws.com/entity-10952/combined.mp3) · [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)|Transcript]]
 
 ## Summary
 
-This is a narrated [[RBN Energy|RBN]] blog, part six of a series on Western Canadian Sedimentary Basin (WCSB) crude supply. It is credited to an author the machine transcript renders as Mike Dunn; the spelling is unverified, so passages are attributed to Unclear speaker. With 180,000 b/d of new WCSB export pipeline capacity expected by late 2027 and about 1.7 MMb/d more proposed, the blog surveys every announced Alberta oil sands growth project, operator by operator. [[Athabasca Basin|Athabasca]] Oil is expanding Leismer from 28,000 to 40,000 b/d by end-2027 and plans Corner in 15,000 b/d phases. Baytex targets an [[Final Investment Decision|FID]] in early 2027 on a 5,000 b/d SAGD pilot. CNRL proposes Jackfish and Pike 2 SAGD projects and 150,000 and 90,000 b/d mining expansions at Jackpine and Horizon, but deferred Jackpine engineering, blaming unsettled carbon-pricing and methane policy. Cenovus grows Christina Lake North to 150,000 b/d and Sunrise to 65,000-70,000 b/d by 2028. Several operators ([[ConocoPhillips]] at Surmont, Greenfire, CNRL at Primrose) have approved or built capacity they do not fill, so some growth comes from drilling into idle capacity rather than new plants. Imperial adds Leming and a solvent-assisted SAGD project at Cold Lake and expects Kearl above 300,000 b/d through longer turnaround intervals. IPC's Blackrod starts in Q3 2026; Strathcona plans a Lindbergh phase 2 for 2030. Suncor, from its March 31 investor day, guides about 75,000 b/d of growth from 2025 to 2028 and large Firebag and Lewis in situ additions in the 2030s that mostly replace its base mine, which has about nine years of reserves. Projects with timing guidance total at least 632,000 b/d; projects without timing add 730,000 b/d, for just under 1.4 MMb/d gross. The blog closes by asking whether pipeline capacity will keep pace, leaving the answer to later posts. The final segment is song trivia.
+This is a narrated [[RBN Energy|RBN]] blog, part six of a series on [[Western Canadian Sedimentary Basin]] (WCSB) crude supply. It is credited to an author the machine transcript renders as Mike Dunn; the spelling is unverified, so passages are attributed to Unclear speaker. With 180,000 b/d of new WCSB export pipeline capacity expected by late 2027 and about 1.7 MMb/d more proposed, the blog surveys every announced [[Oil Sands|Alberta oil sands]] growth project, operator by operator. [[Athabasca Basin|Athabasca]] Oil is expanding Leismer from 28,000 to 40,000 b/d by end-2027 and plans Corner in 15,000 b/d phases. Baytex targets an [[Final Investment Decision|FID]] in early 2027 on a 5,000 b/d SAGD pilot. CNRL proposes Jackfish and Pike 2 SAGD projects and 150,000 and 90,000 b/d mining expansions at Jackpine and Horizon, but deferred Jackpine engineering, blaming unsettled carbon-pricing and methane policy. Cenovus grows Christina Lake North to 150,000 b/d and Sunrise to 65,000-70,000 b/d by 2028. Several operators ([[ConocoPhillips]] at Surmont, Greenfire, CNRL at Primrose) have approved or built capacity they do not fill, so some growth comes from drilling into idle capacity rather than new plants. Imperial adds Leming and a solvent-assisted SAGD project at Cold Lake and expects Kearl above 300,000 b/d through longer turnaround intervals. IPC's Blackrod starts in Q3 2026; Strathcona plans a Lindbergh phase 2 for 2030. Suncor, from its March 31 investor day, guides about 75,000 b/d of growth from 2025 to 2028 and large Firebag and Lewis in situ additions in the 2030s that mostly replace its base mine, which has about nine years of reserves. Projects with timing guidance total at least 632,000 b/d; projects without timing add 730,000 b/d, for just under 1.4 MMb/d gross. The blog closes by asking whether pipeline capacity will keep pace, leaving the answer to later posts. The final segment is song trivia.
 
 ## Why It Matters
 
-Oil sands growth sets how much Canadian [[Heavy Crude Oil|heavy crude]] reaches [[Petroleum Administration for Defense District|PADD]] 2, the [[US Gulf Coast]] and the West Coast, and whether WCSB takeaway turns scarce again, which widens heavy crude differentials. The project-by-project list gives dated, checkable capacity and start-up figures, shows how much of the headline growth only offsets depletion, and records an operator citing Canadian carbon and methane policy as a reason to defer a mine expansion.
+[[Oil Sands|Oil sands]] growth sets how much Canadian [[Heavy Crude Oil|heavy crude]] reaches [[Petroleum Administration for Defense District|PADD]] 2, the [[US Gulf Coast]] and the West Coast, and whether [[Western Canadian Sedimentary Basin|WCSB]] takeaway turns scarce again, which widens heavy crude differentials. The project-by-project list gives dated, checkable capacity and start-up figures, shows how much of the headline growth only offsets depletion, and records an operator citing Canadian carbon and methane policy as a reason to defer a mine expansion.
 
 ## Episode Map
 
-- [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000002|0:02]] **Pipeline line of sight and series context:** 180,000 b/d of WCSB pipeline capacity due by late next year and about 1.7 MMb/d proposed prompt a survey of oil sands growth; recap of parts one to five of the series.
+- [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000002|0:02]] **Pipeline line of sight and series context:** 180,000 b/d of [[Western Canadian Sedimentary Basin|WCSB]] pipeline capacity due by late next year and about 1.7 MMb/d proposed prompt a survey of [[Oil Sands|oil sands]] growth; recap of parts one to five of the series.
 - [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000209|2:09]] **[[Athabasca Basin|Athabasca]] Oil and Baytex:** Leismer expansion to 40,000 b/d, Corner phasing at 15,000 b/d, flat Hangingstone, and Baytex's small Gemini SAGD project heading to [[Final Investment Decision|FID]].
 - [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000312|3:12]] **CNRL thermal and mining proposals:** Jackfish brownfield, Pike 2, Primrose fill-up, Jackpine and Horizon mining expansions, and the deferral of Jackpine FEED over carbon and methane policy.
 - [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000518|5:18]] **Cenovus, [[ConocoPhillips]] and Greenfire:** Foster Creek optimization, Christina Lake North and Sunrise growth, unused approved capacity at Surmont, and Greenfire's shift from expansion to filling existing capacity.
@@ -45,7 +45,7 @@ Oil sands growth sets how much Canadian [[Heavy Crude Oil|heavy crude]] reaches 
 
 ## Key Claims
 
-- [[RBN Energy|RBN]] expects another 180,000 b/d of WCSB export pipeline capacity online by late 2027, with potentially another 1.7 MMb/d proposed over several years, excluding a new pipeline to Canada's West Coast. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000002|RBN Energy Blogcast 0:02]]; forecast, medium confidence)
+- [[RBN Energy|RBN]] expects another 180,000 b/d of [[Western Canadian Sedimentary Basin|WCSB]] export pipeline capacity online by late 2027, with potentially another 1.7 MMb/d proposed over several years, excluding a new pipeline to Canada's West Coast. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000002|RBN Energy Blogcast 0:02]]; forecast, medium confidence)
   > potentially another 1.7 million barrels per day of capacity being proposed
 - WCSB crude oil production nearly doubled from 2010 to 2025, according to earlier parts of RBN's series. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000104|RBN Energy Blogcast 1:04]]; fact, high confidence)
   > WCSB crude oil production nearly doubling from 2010 to 2025
@@ -75,7 +75,7 @@ Oil sands growth sets how much Canadian [[Heavy Crude Oil|heavy crude]] reaches 
   > expand approved capacity from 368,000 barrels per day to 700,000 barrels per day
 - Suncor's 2030s Firebag and Lewis additions, 320,000 b/d, mainly replace upgrader feedstock from its base mine, which produced 262,000 b/d of bitumen in 2025 and has about nine years of reserves left at that rate. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001044|RBN Energy Blogcast 10:44]]; mechanism, high confidence)
   > only has approximately 9 years of reserves remaining at that rate
-- RBN tallies at least 632,000 b/d of oil sands growth with operator timing guidance and another 730,000 b/d without timing, just under 1.4 MMb/d gross or about 1.1 MMb/d net of Suncor base-mine reductions. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001147|RBN Energy Blogcast 11:47]]; number, medium confidence)
+- RBN tallies at least 632,000 b/d of [[Oil Sands|oil sands]] growth with operator timing guidance and another 730,000 b/d without timing, just under 1.4 MMb/d gross or about 1.1 MMb/d net of Suncor base-mine reductions. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001147|RBN Energy Blogcast 11:47]]; number, medium confidence)
   > add up to just under 1.4 million barrels per day, or roughly 1.1 million barrels per day net
 - Against that growth, RBN counts 180,000 b/d of WCSB export pipeline additions underway, 1 to 1.1 MMb/d actively proposed and up to 760,000 b/d more under discussion, excluding a possible 1 MMb/d West Coast pipeline. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001147|RBN Energy Blogcast 11:47]]; number, medium confidence)
   > up to another 760,000 barrels per day of capacity was being discussed
@@ -84,7 +84,7 @@ Oil sands growth sets how much Canadian [[Heavy Crude Oil|heavy crude]] reaches 
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| WCSB export pipeline capacity under construction | 180,000 | b/d | 2026-06-16 | Western Canada | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000002\|RBN Energy Blogcast 0:02]] |
+| [[Western Canadian Sedimentary Basin\|WCSB]] export pipeline capacity under construction | 180,000 | b/d | 2026-06-16 | Western Canada | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000002\|RBN Energy Blogcast 0:02]] |
 | Proposed WCSB pipeline capacity over next several years, excluding West Coast line | 1.7 million | b/d | 2026-06-16 | Western Canada | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000002\|RBN Energy Blogcast 0:02]] |
 | [[Athabasca Basin\|Athabasca]] Oil Leismer target capacity, end-2027 | 40,000 | b/d | 2026-06-16 | Alberta | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000209\|RBN Energy Blogcast 2:09]] |
 | CNRL Primrose-Wolf Lake facility capacity | 140,000 | b/d | 2026-06-16 | Alberta | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000312\|RBN Energy Blogcast 3:12]] |
@@ -99,14 +99,14 @@ Oil sands growth sets how much Canadian [[Heavy Crude Oil|heavy crude]] reaches 
 | Suncor Firebag approved capacity, current and applied for | 368,000 to 700,000 | b/d | 2026-06-16 | Alberta | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000933\|RBN Energy Blogcast 9:33]] |
 | Suncor base mine bitumen production, 2025 | 262,000 | b/d | 2025 | Alberta | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001044\|RBN Energy Blogcast 10:44]] |
 | Suncor base mine remaining reserve life at 2025 rate | 9 | years | 2026-06-16 | Alberta | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001044\|RBN Energy Blogcast 10:44]] |
-| Oil sands growth with timing guidance | 632,000 | b/d | 2026-06-16 | Alberta | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001044\|RBN Energy Blogcast 10:44]] |
+| [[Oil Sands\|Oil sands]] growth with timing guidance | 632,000 | b/d | 2026-06-16 | Alberta | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001044\|RBN Energy Blogcast 10:44]] |
 | Oil sands growth without timing guidance | 730,000 | b/d | 2026-06-16 | Alberta | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001147\|RBN Energy Blogcast 11:47]] |
 | Total proposed oil sands growth, net of Suncor base mine reductions | 1.1 million | b/d | 2026-06-16 | Alberta | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001147\|RBN Energy Blogcast 11:47]] |
 | Additional WCSB pipeline capacity under discussion | 760,000 | b/d | 2026-06-16 | Western Canada | Unclear speaker | [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001147\|RBN Energy Blogcast 11:47]] |
 
 ## Mental Models
 
-- **Gross growth versus growth net of depletion:** A list of announced projects overstates net supply growth when some projects exist to replace a depleting asset. [[RBN Energy|RBN]]'s oil sands tally is 632,000 b/d with timing plus 730,000 b/d without, or 1,362,000 b/d gross. Suncor's base mine produced 262,000 b/d in 2025 with about nine years of reserves (roughly 0.86 billion barrels at that rate), so subtracting it gives 1,362,000 - 262,000 = 1,100,000 b/d net, the 1.1 MMb/d RBN quotes. Suncor's 2030s Firebag (4 x 60,000 = 240,000 b/d) and Lewis (2 x 40,000 = 80,000 b/d) additions are 320,000 b/d, mostly replacement barrels. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001147|RBN Energy Blogcast 11:47]])
+- **Gross growth versus growth net of depletion:** A list of announced projects overstates net supply growth when some projects exist to replace a depleting asset. [[RBN Energy|RBN]]'s [[Oil Sands|oil sands]] tally is 632,000 b/d with timing plus 730,000 b/d without, or 1,362,000 b/d gross. Suncor's base mine produced 262,000 b/d in 2025 with about nine years of reserves (roughly 0.86 billion barrels at that rate), so subtracting it gives 1,362,000 - 262,000 = 1,100,000 b/d net, the 1.1 MMb/d RBN quotes. Suncor's 2030s Firebag (4 x 60,000 = 240,000 b/d) and Lewis (2 x 40,000 = 80,000 b/d) additions are 320,000 b/d, mostly replacement barrels. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t001147|RBN Energy Blogcast 11:47]])
 - **Idle capacity before new plants:** Thermal oil sands growth often comes from drilling into plant capacity that already exists or is already approved, which is cheaper and faster than greenfield projects. Examples in the blog: Primrose-Wolf Lake has 140,000 b/d of facilities but never averaged over 100,000 b/d (at least 40,000 b/d idle); Surmont produced 146,000 b/d against 188,000 b/d approved (42,000 b/d [[System Headroom|headroom]]); Greenfire produced 20,000 b/d from 37,500 b/d of capacity (about 53% use); Kearl produced 280,000 b/d against 345,000 b/d approved. Approved capacity is a ceiling, not a production forecast. (Unclear speaker, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000518|RBN Energy Blogcast 5:18]])
 
 ## Predictions
@@ -124,9 +124,9 @@ Oil sands growth sets how much Canadian [[Heavy Crude Oil|heavy crude]] reaches 
 
 ## Concepts
 
-- Oil Sands
+- [[Oil Sands]]
 - Steam-Assisted Gravity Drainage
-- Western Canadian Sedimentary Basin
+- [[Western Canadian Sedimentary Basin]]
 - [[Takeaway Capacity]]
 - [[Heavy Crude Oil]]
 - [[Final Investment Decision]]
@@ -150,7 +150,7 @@ Oil sands growth sets how much Canadian [[Heavy Crude Oil|heavy crude]] reaches 
 
 ## Referenced Sources
 
-- [[RBN Energy]] WCSB crude oil series, parts 1-5 (2026), RBN Energy (other, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000104|RBN Energy Blogcast 1:04]])
+- [[RBN Energy]] [[Western Canadian Sedimentary Basin|WCSB]] crude oil series, parts 1-5 (2026), RBN Energy (other, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000104|RBN Energy Blogcast 1:04]])
 - Suncor Energy investor day, March 31, 2026, Suncor Energy (other, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000933|RBN Energy Blogcast 9:33]])
 - Canadian Natural Resources Q4 2025 earnings call, Canadian Natural Resources (other, [[RBN Energy Blogcast 2026-06-16 Turn Me Loose – Alberta’s Oil Sands Producers Poised to Significantly (Transcript)#^t000415|RBN Energy Blogcast 4:15]])
 
@@ -159,4 +159,4 @@ Oil sands growth sets how much Canadian [[Heavy Crude Oil|heavy crude]] reaches 
 - The blog gives Suncor's early and mid-2030s additions as 320,000 b/d (Firebag 240,000 plus Lewis 80,000) and later as 360,000 b/d; which figure does [[RBN Energy|RBN]]'s Figure 2 use?
 - Which projects make up the 632,000 b/d with timing guidance? The individually listed timed additions, including Meadow Creek's 128,000 b/d in 2038, appear to sum to more, so the figure's inclusion rules are unclear.
 - Will Canadian carbon-pricing and methane rules be finalized in a form that lets CNRL resume Jackpine FEED, and do other mining expansions face the same deferral?
-- Will WCSB pipeline additions keep pace with about 1.1 MMb/d of net proposed oil sands growth, or will takeaway scarcity widen [[Heavy Crude Oil|heavy crude]] differentials again?
+- Will [[Western Canadian Sedimentary Basin|WCSB]] pipeline additions keep pace with about 1.1 MMb/d of net proposed [[Oil Sands|oil sands]] growth, or will takeaway scarcity widen [[Heavy Crude Oil|heavy crude]] differentials again?

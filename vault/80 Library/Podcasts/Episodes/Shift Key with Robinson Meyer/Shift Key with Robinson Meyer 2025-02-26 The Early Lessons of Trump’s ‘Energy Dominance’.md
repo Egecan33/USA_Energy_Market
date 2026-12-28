@@ -46,7 +46,7 @@ It is a dated baseline for how two close observers read federal energy risk in F
 - [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t001938|19:38]] **Is there an energy emergency?:** Record oil and gas output and low prices against the real difficulty of building power supply.
 - [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t002145|21:45]] **The firm power thesis:** Meyer sets out the administration's possible reasoning and Jenkins disputes it.
 - [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t002454|24:54]] **[[Liquefied Natural Gas|LNG]] and an incoherent agenda:** Why doubling exports may raise domestic prices and conflicts with cheap power for data centers.
-- [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t003112|31:12]] **Upshift: vehicle-to-grid standard:** A NEMA standard sets the technical terms for cars to export power.
+- [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t003112|31:12]] **Upshift: [[Vehicle-to-Grid|vehicle-to-grid]] standard:** A NEMA standard sets the technical terms for cars to export power.
 - [[Shift Key with Robinson Meyer 2025-02-26 The Early Lessons of Trump’s ‘Energy Dominance’ (Transcript)#^t003642|36:42]] **Upshift: Rivian's gross profit:** How compliance credits support electric carmakers and what policy could remove.
 
 ## Key Claims
@@ -125,7 +125,7 @@ It is a dated baseline for how two close observers read federal energy risk in F
 - [[Capital Discipline]]
 - [[New-Well Breakeven]]
 - [[Resource Adequacy]]
-- Gas Turbine Lead Time
+- [[Gas Turbine Lead Time]]
 - [[Combined-Cycle Gas Turbine]]
 - [[Battery Energy Storage System]]
 - [[Peak Demand]]
@@ -133,7 +133,7 @@ It is a dated baseline for how two close observers read federal energy risk in F
 - [[Feedgas]]
 - [[LNG Netback]]
 - [[Data Center]]
-- Vehicle-to-Grid
+- [[Vehicle-to-Grid]]
 - Vehicle Compliance Credit
 
 ## Entities

@@ -13,7 +13,7 @@ tags:
 status: seed
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 U.S. [[Nuclear Regulatory Commission]] (2026). *Risk-Informed, Technology-Inclusive Regulatory Framework for Advanced Reactors*.
@@ -22,4 +22,4 @@ U.S. [[Nuclear Regulatory Commission]] (2026). *Risk-Informed, Technology-Inclus
 
 ## Why It Matters
 
-The [[NRC Part 53|Part 53]] final rule (91 FR 15696), effective April 29, 2026, adds a technology-inclusive licensing framework and is the central text of [[Nuclear Regulatory Commission|NRC]] reform; later corrections appear at 91 FR 18772 and 91 FR 47128.
+The [[NRC Part 53|Part 53]] final rule (91 FR 15696), effective April 29, 2026, adds a technology-inclusive licensing framework and is the central text of [[Nuclear Licensing Reform|NRC reform]]; later corrections appear at 91 FR 18772 and 91 FR 47128.

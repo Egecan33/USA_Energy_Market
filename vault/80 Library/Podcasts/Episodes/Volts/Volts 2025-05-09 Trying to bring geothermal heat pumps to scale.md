@@ -25,13 +25,13 @@ created: '2026-11-02'
 updated: '2026-12-28'
 ---
 
-> Dandelion Energy's Kathy Hannun says a 1,500-home deal in Colorado shows ground-source heat pumps can compete in new housing, helped by state and utility incentives and by drilling many holes in one area.
+> Dandelion Energy's Kathy Hannun says a 1,500-home deal in Colorado shows ground-source [[Heat Pump|heat pumps]] can compete in new housing, helped by state and utility incentives and by drilling many holes in one area.
 
 [[Volts]] · 2025-05-09 · Guests: [[Kathy Hannun]] (President and co-founder, Dandelion Energy) · [Listen](https://www.volts.wtf/p/trying-to-bring-geothermal-heat-pumps) · [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)|Transcript]]
 
 ## Summary
 
-David Roberts interviews Kathy Hannun, president and co-founder of Dandelion Energy, about ground-source heat pumps, which use about half the electricity of air-source units but cost more to install. Dandelion will put them in 1,500 Lennar homes across 14 communities near Denver. Volume lowers cost, she says, because much of the price of drilling is moving and setting up the rig, and suppliers are already investing on the strength of the order. Colorado matters too: [[Xcel Energy]] incentives, a state tax credit, building codes and a rule that developers pay for gas extensions mean Lennar pays no upfront premium there, which is not true in every state. She explains how the firm copied small Swedish drilling rigs, after big water-well rigs forced it to turn away about half of interested homeowners, and designed its own heat pump to need less ground loop, less panel capacity and less ductwork. Dandelion has moved its focus from retrofits to new construction and intends to return to existing homes once costs fall. On the grid, she cites a [[US Department of Energy|DOE]] report that ground-source systems could avoid some 24,500 miles of transmission lines, but says there is no established way for a utility to pay for that benefit, which she wants turned into upfront incentives. She rejects Roberts's idea of sharing one loop among similar homes, since they all heat and cool at the same time and pumping would cost more. She would prefer to keep federal tax credits but expects the builder business to survive without them, because the credit goes to the home buyer and not the builder.
+David Roberts interviews Kathy Hannun, president and co-founder of Dandelion Energy, about ground-source [[Heat Pump|heat pumps]], which use about half the electricity of air-source units but cost more to install. Dandelion will put them in 1,500 Lennar homes across 14 communities near Denver. Volume lowers cost, she says, because much of the price of drilling is moving and setting up the rig, and suppliers are already investing on the strength of the order. Colorado matters too: [[Xcel Energy]] incentives, a state tax credit, building codes and a rule that developers pay for gas extensions mean Lennar pays no upfront premium there, which is not true in every state. She explains how the firm copied small Swedish drilling rigs, after big water-well rigs forced it to turn away about half of interested homeowners, and designed its own heat pump to need less ground loop, less panel capacity and less ductwork. Dandelion has moved its focus from retrofits to new construction and intends to return to existing homes once costs fall. On the grid, she cites a [[US Department of Energy|DOE]] report that ground-source systems could avoid some 24,500 miles of transmission lines, but says there is no established way for a utility to pay for that benefit, which she wants turned into upfront incentives. She rejects Roberts's idea of sharing one loop among similar homes, since they all heat and cool at the same time and pumping would cost more. She would prefer to keep federal tax credits but expects the builder business to survive without them, because the credit goes to the home buyer and not the builder.
 
 ## Why It Matters
 
@@ -42,7 +42,7 @@ Cold-climate [[Electrification|electrification]] could create winter peaks that 
 - [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0010|¶10]] **The 1,500-home Lennar deal:** Volume drilling and supplier investment bring down cost; Colorado incentives remove the upfront premium for the builder.
 - [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0028|¶28]] **Drilling in suburbs, the Swedish way:** Small tracked rigs replaced water-well rigs that did not fit in many yards.
 - [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0046|¶46]] **Efficiency against air-source units:** Ground-source systems use about half the electricity, and the advantage grows with extreme weather.
-- [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0062|¶62]] **Why Dandelion designed its own heat pump:** A heating-focused unit tolerates colder water, draws less panel capacity and works with existing ducts.
+- [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0062|¶62]] **Why Dandelion designed its own [[Heat Pump|heat pump]]:** A heating-focused unit tolerates colder water, draws less panel capacity and works with existing ducts.
 - [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0085|¶85]] **From retrofits to new homes:** New construction offers standardization and scale, with retrofits to follow once costs fall.
 - [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0088|¶88]] **Grid value that nobody pays for:** Lower winter peaks could avoid transmission and generation, but few mechanisms reward it; remote control adds little.
 - [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0102|¶102]] **Shared loops or one loop per home:** Hannun argues that shared loops suit mixed-use areas and not subdivisions.
@@ -51,7 +51,7 @@ Cold-climate [[Electrification|electrification]] could create winter peaks that 
 
 ## Key Claims
 
-- Dandelion Energy will install ground-source heat pumps in 1,500 Lennar homes across 14 communities in the Denver suburbs; its president knows of no other US residential project on a similar scale. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0014|Volts ¶14]]; fact, high confidence)
+- Dandelion Energy will install ground-source [[Heat Pump|heat pumps]] in 1,500 Lennar homes across 14 communities in the Denver suburbs; its president knows of no other US residential project on a similar scale. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0014|Volts ¶14]]; fact, high confidence)
   > the 1,500 homes will be across 14 different communities in the suburbs of Denver
 - Much of the cost of residential geothermal drilling is transporting, setting up and taking down the rig, so drilling many homes in one area spreads that cost and makes each borehole far cheaper than a one-off job. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0014|Volts ¶14]]; mechanism, high confidence)
   > a lot of the cost of drilling is getting the rig there, setting it up, figuring out what you're drilling into, taking it down
@@ -90,7 +90,7 @@ Cold-climate [[Electrification|electrification]] could create winter peaks that 
 
 | Metric | Value | Unit | As of | Region | Speaker | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| Lennar homes in Colorado to receive ground-source heat pumps | 1,500 | homes | 2025-05 | Colorado | Kathy Hannun | [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0014\|Volts ¶14]] |
+| Lennar homes in Colorado to receive ground-source [[Heat Pump\|heat pumps]] | 1,500 | homes | 2025-05 | Colorado | Kathy Hannun | [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0014\|Volts ¶14]] |
 | Homes built by Lennar each year, as she recalls | north of 70,000 | homes/year | 2025 | United States | Kathy Hannun | [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0020\|Volts ¶20]] |
 | Colorado state tax incentive for a ground-source system | 3,000 | $ | 2025 | Colorado | Kathy Hannun | [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0022\|Volts ¶22]] |
 | Borehole depth for a typical house | 300 to 500 | feet | 2025 | United States | Kathy Hannun | [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0034\|Volts ¶34]] |
@@ -112,7 +112,7 @@ Cold-climate [[Electrification|electrification]] could create winter peaks that 
 
 - [ ] Dandelion's single-family builder business would survive the loss of the federal residential tax credit, though the industry would be worse off. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0117|Volts ¶117]])
   > if that tax credit goes away, that part of our business should be resilient
-- [ ] Adoption of ground-source heat pumps will stay somewhat regional, strongest where winters are harsh. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0132|Volts ¶132]])
+- [ ] Adoption of ground-source [[Heat Pump|heat pumps]] will stay somewhat regional, strongest where winters are harsh. (Kathy Hannun, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0132|Volts ¶132]])
   > I do think it will be regional because the relative benefits of geo are regionally different
 
 ## Disagreements
@@ -122,7 +122,7 @@ Cold-climate [[Electrification|electrification]] could create winter peaks that 
 
 ## Concepts
 
-- Ground-Source Heat Pump
+- Ground-Source [[Heat Pump]]
 - Thermal Energy Network
 - [[Electrification]]
 - [[Winter Peaking]]
@@ -142,11 +142,11 @@ Cold-climate [[Electrification|electrification]] could create winter peaks that 
 
 ## Referenced Sources
 
-- [[US Department of Energy|DOE]] report comparing air-source [[Electrification|electrification]] with a mix of air-source and geothermal heat pumps (title not given on air), US Department of Energy (report, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0089|Volts ¶89]])
+- [[US Department of Energy|DOE]] report comparing air-source [[Electrification|electrification]] with a mix of air-source and geothermal [[Heat Pump|heat pumps]] (title not given on air), US Department of Energy (report, [[Volts 2025-05-09 Trying to bring geothermal heat pumps to scale (Transcript)#^p0089|Volts ¶89]])
 
 ## Open Questions
 
 - Would builders choose ground-source systems in states without Colorado's incentives and gas extension rule?
-- How should a utility calculate and pay for the winter peak capacity that a ground-source heat pump avoids?
+- How should a utility calculate and pay for the winter peak capacity that a ground-source [[Heat Pump|heat pump]] avoids?
 - How far do costs fall between 1,500 and 15,000 homes?
 - Can the cost reductions from new construction carry over to retrofits of existing homes?
