@@ -1,0 +1,337 @@
+{
+  "episode_id": "solar-maverick-2026-06-11-smp-286-how-ai-is-making",
+  "one_liner": "Tax credit broker Iñigo Rengifo Melia argues that the number of projects, not deal size, drives the work of financing small clean energy assets, and pitches Folio, his AI diligence software, as the fix.",
+  "summary": "Benoy Thanjan interviews Iñigo Rengifo Melia, co-founder and CEO of Concentro, a broker of transferable tax credits, and of Folio, the diligence software that grew out of it. This is a friendly product interview: Folio and Concentro sponsored the host's June 2026 fundraiser, and listeners are offered a two-month trial. The useful part is the description of the work. A tax credit transfer means reviewing about 30 to 50 documents per project, or 15 to 20 for a small commercial one, and Rengifo says most of the time in a financing goes into reading files, checking that they agree and pulling out data. Distributed generation suffers most. With scale there are too many projects, and without it the deal cannot carry a law firm or hold an investor's attention. Concentro first built an internal tool that sorted a data room and extracted fields from five or six painful document types. Clients asked to use it, one main client helped develop it, and it launched as a separate product earlier in 2026 with about 195 document types, checklists, memo drafting and a CRM. He says extraction is close to ten times faster and that precision matters as much as speed. He also explains how policy shaped the firm: limits on which buyers can use credits made more diligence necessary, he says, and a year passed before final guidance let it transact fully. On competition he is candid that AI makes a company easy to start and hard to defend. Every performance figure is the vendor's own.",
+  "why_it_matters": "For anyone who finances small solar and storage, the episode puts rough numbers on a real friction: review work rises with the number of projects, not with their dollar value. It also shows one route by which AI is entering project finance, as document extraction and cross-checking by a broker that uses the tool on its own deals. Treat the speed claims as a sales pitch until a client or lender confirms them.",
+  "signal": 2,
+  "pillars": [
+    "project-finance-development",
+    "federal-policy-tax",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Iñigo Rengifo Melia",
+      "role": "Co-founder and CEO",
+      "org": "Concentro and Folio"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:12",
+      "title": "What Concentro and Folio do",
+      "summary": "Concentro transfers tax credits from project owners to corporate buyers, mostly for distributed generation; Folio is its software spin-off."
+    },
+    {
+      "at": "00:09:39",
+      "title": "The founder's path",
+      "summary": "A startup studio, McKinsey work on a Spanish utility's distributed generation business, Harvard, then the Inflation Reduction Act."
+    },
+    {
+      "at": "00:12:56",
+      "title": "From internal tool to product",
+      "summary": "A classifier for five or six documents grew to about 195 document types, checklists, a CRM and memos."
+    },
+    {
+      "at": "00:16:06",
+      "title": "Why data rooms hurt",
+      "summary": "Each project needs 30 to 50 documents, so review work grows with project count and hits small assets hardest."
+    },
+    {
+      "at": "00:22:29",
+      "title": "Pricing and trials",
+      "summary": "Folio charges by seat rather than by usage and offers a free two-month trial."
+    },
+    {
+      "at": "00:27:34",
+      "title": "Claimed benefits and uses",
+      "summary": "Speed, precision, standard checklists, and later lookup of contract terms during asset management."
+    },
+    {
+      "at": "00:31:48",
+      "title": "Where Folio is meant to go",
+      "summary": "A single system from early development to asset management, with Concentro finding buyers and lenders on top."
+    },
+    {
+      "at": "00:42:51",
+      "title": "Starting a company in the AI era",
+      "summary": "AI lowers the cost of starting and makes a defensible position harder to build."
+    },
+    {
+      "at": "00:48:07",
+      "title": "How tax rules shaped the business",
+      "summary": "Passive activity rules and slow guidance made Concentro a hands-on broker; nearly all its activity is transferability."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A tax credit transfer usually means reviewing about 30 to 50 documents per project, more for large projects and perhaps 15 to 20 for a small commercial and industrial one.",
+      "kind": "number",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:17:13",
+      "quote": "for a tax credit transfer, you may review somewhere between 30 to 50 documents per project",
+      "concepts": [
+        "Tax Credit Transfer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Small distributed projects are squeezed from both sides in financing: a large portfolio multiplies the documents to review, while one or two assets are too small to justify a law firm or an investor's time.",
+      "kind": "mechanism",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:18:13",
+      "quote": "you either have too many projects or it's too small, and in both situations, spending too much time reviewing documents is a pinpoint",
+      "concepts": [
+        "Tax Credit Transfer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In project finance the work of diligence grows with the number of projects and not with their dollar value. Rengifo calls this slightly oversimplified; Thanjan adds that a 200 to 250 kW project takes the same work as a portfolio of 20 to 100 MW.",
+      "kind": "mechanism",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:18:13",
+      "quote": "complexity scales with projects, not with dollar amount",
+      "concepts": [
+        "Tax Credit Transfer",
+        "Tax Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rengifo estimates that 80% of the time in preparing a project for financing goes into processing documentation and checking that the data in it is right. It is his impression, not a measurement.",
+      "kind": "number",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:16:06",
+      "quote": "80% of the time is spent going through documentation and processing it",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Folio's maker says the software organizes and extracts data from project documents about ten times faster, so that his own team produces a diligence memorandum in a couple of days rather than two to three weeks.",
+      "kind": "number",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:27:34",
+      "quote": "getting a diligence memorandum in a couple of days versus in two, three weeks",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Checking one variable, such as capacity, across every document in a data room shows a developer which contract carries the wrong figure before a lender finds it. Rengifo rates this precision as highly as the time saved.",
+      "kind": "mechanism",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:28:41",
+      "quote": "you can track which documents have the wrong capacity",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Files prepared for a financing keep their value after closing, because asset managers must go back to leases and other agreements for single data points. A searchable, indexed record saves that time, according to one Folio client the vendor cites.",
+      "kind": "mechanism",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:30:46",
+      "quote": "six months afterwards, you need to the lease agreement, look for X data point",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rengifo wants Folio to become the operating system of project finance teams, from early development to asset management, with Concentro finding buyers and lenders for the same clients. In mid-2026 Concentro's core work was still finding buyers for tax credits.",
+      "kind": "opinion",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:32:52",
+      "quote": "the core of what we do in in Concentro is tax credit buyer sourcing",
+      "concepts": [
+        "Tax Credit Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Limits on who can use purchased tax credits shaped the transfer market. Without the passive activity rule, which keeps individuals from using credits against active income, Rengifo thinks credits would have traded near 90 cents on the dollar with far less compliance work.",
+      "kind": "mechanism",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:48:07",
+      "quote": "credits would have traded at like 90 cents on the dollar, and then you don't need all this compliance",
+      "concepts": [
+        "Tax Credit Transfer",
+        "Tax Credit Transfer Price"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Concentro started in late 2022 and spent about a year building relationships before tax credit transfer guidance let it transact fully. Rengifo dates the final guidance to late 2023.",
+      "kind": "fact",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:48:07",
+      "quote": "we started the company in late 2022 investigating, and we didn't get final guidance until late 2023",
+      "concepts": [
+        "Tax Credit Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 80% of Concentro's activity is distributed generation, and almost all of it is credit transferability rather than traditional tax equity.",
+      "kind": "fact",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:05:17",
+      "quote": "I would say DG lists roughly 80% of our activity",
+      "concepts": [
+        "Tax Credit Transfer",
+        "Tax Equity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI makes it cheaper to start a software company and harder to protect one, since the tools change so fast that a product may be obsolete within a week. Folio's answer is to build around the models and swap them as better ones arrive.",
+      "kind": "opinion",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:43:52",
+      "quote": "we're building the chassis or the car and we can always switch the engine",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rengifo expects clean energy projects to be needed and financed with or without the investment tax credit, paid for by subsidies, higher PPA prices or something else, though he calls capital markets more uncertain.",
+      "kind": "opinion",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:44:57",
+      "quote": "the projects will be needed, it will be paid for with subsidies with higher PPAs",
+      "concepts": [
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Documents reviewed per project in a tax credit transfer",
+      "value": "30 to 50",
+      "unit": "documents",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:17:13"
+    },
+    {
+      "metric": "Documents reviewed for a small commercial and industrial project",
+      "value": "15 to 20",
+      "unit": "documents",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:17:13"
+    },
+    {
+      "metric": "Document types Folio can track (vendor figure)",
+      "value": "about 195",
+      "unit": "document types",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:13:59"
+    },
+    {
+      "metric": "Share of Concentro activity in distributed generation",
+      "value": "roughly 80",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:05:17"
+    },
+    {
+      "metric": "Deals in progress with a deal team of three (vendor figure)",
+      "value": "about 13",
+      "unit": "deals",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:21:28"
+    },
+    {
+      "metric": "Staff running both Concentro and Folio, three of them engineers",
+      "value": "7",
+      "unit": "people",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:37:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Complexity scales with projects, not dollars",
+      "explanation": "Fixed review work per asset sets a floor on deal cost. To judge whether small assets can be financed, count the projects and documents before looking at the dollar value.",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:18:13"
+    },
+    {
+      "name": "Build the chassis, swap the engine",
+      "explanation": "When the core AI models improve quickly, put the effort into the workflow and data around them, and keep the model itself replaceable.",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:43:52"
+    },
+    {
+      "name": "Rule changes favor small, fast firms",
+      "explanation": "A large policy shift, such as Spain's distributed generation reform or US credit transferability, opens work that nimble newcomers can take up faster than established firms.",
+      "speaker": "Iñigo Rengifo Melia",
+      "at": "00:47:06"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Tax Credit Transfer",
+    "Tax Equity",
+    "Investment Tax Credit",
+    "Tax Credit Transfer Price"
+  ],
+  "new_concepts": [
+    {
+      "name": "Project Finance Data Room",
+      "definition": "The organized set of contracts, permits, studies and models a developer gives to lenders, investors or tax credit buyers for diligence on an energy project.",
+      "aliases": [
+        "virtual data room",
+        "diligence data room"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Concentro",
+      "kind": "company"
+    },
+    {
+      "name": "Folio",
+      "kind": "company"
+    },
+    {
+      "name": "Reneu Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Iñigo Rengifo Melia",
+      "kind": "person"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "kind": "person"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Solar Maverick Podcast: earlier episode with Iñigo Rengifo Melia and his co-founder Tao of Concentro",
+      "author": "Benoy Thanjan",
+      "at": "00:03:06"
+    }
+  ],
+  "open_questions": [
+    "How often does the software extract a wrong value, and who is liable when a lender relies on it? The interview does not ask.",
+    "Would tax credit buyers and their insurers accept an AI-assisted diligence memo without a full manual review?",
+    "Does faster diligence lower the minimum project size that investors will consider?"
+  ]
+}

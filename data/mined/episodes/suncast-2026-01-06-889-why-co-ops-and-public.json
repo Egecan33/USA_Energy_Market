@@ -1,0 +1,481 @@
+{
+  "episode_id": "suncast-2026-01-06-889-why-co-ops-and-public",
+  "one_liner": "Leaders of Rappahannock Electric Cooperative and SMUD describe taking on large new loads: standard intake, separate teams and tariffs that keep data center risk off existing members, and customer flexibility for peaks.",
+  "summary": "Sheri Givens of the Smart Electric Power Alliance interviews two members of her organization on a stage at the RE+ show in Las Vegas. Paul Lau, CEO of the public utility SMUD in Sacramento, says load has been nearly flat since its 2006 peak, so his first step is to ask developers, the city and counties who is coming, how many megawatts they need and when. Peter Muhoro, strategy chief at Rappahannock Electric Cooperative in Virginia, faces something far larger: a co-op with an all-time peak of nearly 1.2 gigawatts has contracted 4.2 gigawatts of data centers and has over 20 gigawatts in its queue. He says early requests cost a lot of time in back-and-forth, so the co-op standardized its agreements and process, set up a growth division apart from its native load, and wrote power supply terms and a new large-power tariff so that the failure of one data center does not land on 185,000 metered consumers. Margins from these loads go back into the system. On reliability, Lau tells how SMUD shifted about 174 megawatts, some 5% of load, by phone calls during the 2022 heat wave, and now pays customers for battery access. Muhoro answers that behavioral response has limits, so he wants storage, smart panels and microgrids. On affordability, Lau describes a rate change that raised rates in general but cut them for the lowest incomes, based on the share of income spent on power. Neither guest says how much of the queue will be built, and the talk raises few doubts about these programs.",
+  "why_it_matters": "It shows how a small utility can organize for load many times its own size: separate the new business from native load, make the customer pay for its own substation and supply risk, and standardize the contract before the queue fills. The figures come from the utilities themselves, in a friendly interview by the head of an association they belong to, and a queue is not a forecast.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "utilities-finance",
+    "retail-affordability",
+    "reliability-resilience",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Sheri Givens",
+      "role": "President and CEO; interviewer",
+      "org": "Smart Electric Power Alliance"
+    },
+    {
+      "name": "Paul Lau",
+      "role": "CEO",
+      "org": "Sacramento Municipal Utility District"
+    },
+    {
+      "name": "Peter Muhoro",
+      "role": "Chief Strategy, Technology and Innovation Officer",
+      "org": "Rappahannock Electric Cooperative"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:15",
+      "title": "SMUD plans for growth after two flat decades",
+      "summary": "Lau asks developers and local governments early for megawatts and schedules, because equipment supply is slow."
+    },
+    {
+      "at": "00:04:20",
+      "title": "Rappahannock's data center queue",
+      "summary": "4.2 gigawatts contracted and over 20 in the queue at a co-op that peaked near 1.2 gigawatts."
+    },
+    {
+      "at": "00:06:23",
+      "title": "Standard process, separate division, protected members",
+      "summary": "One intake process, a growth division and supply agreements that leave the risk with the data center."
+    },
+    {
+      "at": "00:12:50",
+      "title": "SMUD on reliability and load flexibility",
+      "summary": "Reserves for extreme heat, customer load shifting in 2022 and payments for home batteries."
+    },
+    {
+      "at": "00:17:12",
+      "title": "Rappahannock on storage, panels and microgrids",
+      "summary": "Behavioral response has limits, so the co-op looks to storage, rooftop resources and controllable circuits."
+    },
+    {
+      "at": "00:20:18",
+      "title": "Affordability and equity",
+      "summary": "SMUD targets under-resourced communities; Rappahannock uses a large-power tariff and returns margins to the system."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Rappahannock Electric Cooperative in Virginia had 4.2 GW of data center load under contract and more than 20 GW in its queue in 2025, against an all-time system peak of nearly 1.2 GW.",
+      "kind": "number",
+      "speaker": "Peter Muhoro",
+      "at": "00:05:22",
+      "quote": "we currently are contracted for 4.2 gigawatts. That is, they're paying and we're building the substations and everything else",
+      "concepts": [
+        "Large Load",
+        "Load Interconnection Queue",
+        "Electric Cooperative",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers have moved south from Northern Virginia into Rappahannock's territory because it became expensive and hard to site another one in the original hub.",
+      "kind": "mechanism",
+      "speaker": "Peter Muhoro",
+      "at": "00:05:22",
+      "quote": "as that has become extremely expensive and hard to get in another data center, they started moving south",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center's headline request can overstate what it needs at the start: a customer asking for 500 MW may need it only by year ten, so a utility should plan around the ramp schedule.",
+      "kind": "mechanism",
+      "speaker": "Peter Muhoro",
+      "at": "00:06:23",
+      "quote": "Do they actually need 500 megawatts day one? Or is it by year 10 that they need 500 megawatts?",
+      "concepts": [
+        "Large Load",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Standard energy services agreements and one process from intake to energization saved Rappahannock from the slow back-and-forth of its first data center requests, where each developer pushed for the fastest route to market.",
+      "kind": "mechanism",
+      "speaker": "Peter Muhoro",
+      "at": "00:06:23",
+      "quote": "We created a whole new process from intake all the way to energizing this data centers",
+      "concepts": [
+        "Large Load Interconnection",
+        "Electric Service Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rappahannock set up a separate growth division, including engineering, for data centers, since campuses of 300 to 400 MW or more would otherwise pull attention away from the system that serves existing members.",
+      "kind": "mechanism",
+      "speaker": "Peter Muhoro",
+      "at": "00:07:25",
+      "quote": "we had to create a growth department that can now address this all the way to the engineering side of it",
+      "concepts": [
+        "Large Load",
+        "Electric Cooperative"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rappahannock writes power supply agreements that leave the risk with the data center, whether it buys through the co-op or directly from the market, so that a failed project does not raise costs for 185,000 consumers.",
+      "kind": "mechanism",
+      "speaker": "Peter Muhoro",
+      "at": "00:07:25",
+      "quote": "if one data center fails, we don't need 185,000 of of uh consumers having to pay for that",
+      "concepts": [
+        "Large Load Tariff",
+        "Stranded Cost",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rappahannock created a tariff for large power users, beyond its usual industrial rate, that makes them cover their own substation, and it puts the margins back into the system to reduce the capital it must raise elsewhere.",
+      "kind": "mechanism",
+      "speaker": "Peter Muhoro",
+      "at": "00:23:34",
+      "quote": "what we've done is actually created a new tariff specifically for large power",
+      "concepts": [
+        "Large Load Tariff",
+        "Electric Cooperative",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two or three data center developers a week were paying Rappahannock for a transmission study in 2025, which Muhoro offers as a sign of real interest because the studies are not cheap.",
+      "kind": "fact",
+      "speaker": "Peter Muhoro",
+      "at": "00:08:34",
+      "quote": "every week we're getting two or three data centers who are paying for you know a transmission study already",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "SMUD's peak load was set in 2006 and demand was nearly flat for the following two decades, so data centers and electrification are a welcome change for the Sacramento utility.",
+      "kind": "fact",
+      "speaker": "Paul Lau",
+      "at": "00:02:15",
+      "quote": "uh our peak load was actually happened back in 2006",
+      "concepts": [
+        "Load Growth",
+        "Public Power Utility",
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "SMUD asks developers, the city and counties early for the megawatts and dates they need, since global supply chain delays mean equipment must be ordered ahead and some customers need only temporary power at first.",
+      "kind": "mechanism",
+      "speaker": "Paul Lau",
+      "at": "00:03:17",
+      "quote": "Work with us early so we can get all the pre-ordering of the equipments",
+      "concepts": [
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During the 2022 California heat wave SMUD shifted about 174 MW, around 5% of its load, by phoning customers and state agencies; Lau credits years of customer trust.",
+      "kind": "number",
+      "speaker": "Paul Lau",
+      "at": "00:15:01",
+      "quote": "we shift it about 174 megawatts, about 5% of our load, just by phone calls",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Muhoro argues that asking residential customers to cut use only goes so far, so a mostly residential co-op needs controllable load through smart panels, batteries and microgrids.",
+      "kind": "opinion",
+      "speaker": "Peter Muhoro",
+      "at": "00:18:15",
+      "quote": "Behavioral demand response can only go but so far, right?",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "SMUD pays $5,000 per home battery, up to $10,000, and in return can call on the battery when the grid is stressed while the customer uses it for bill savings the rest of the time.",
+      "kind": "fact",
+      "speaker": "Paul Lau",
+      "at": "00:15:01",
+      "quote": "right now we're giving five thousand dollars per battery installation that you have in your house",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rappahannock is looking at storage at chosen substations and circuits to add reliability, hold down capacity costs it expects to be high, and possibly defer transmission and distribution spending.",
+      "kind": "mechanism",
+      "speaker": "Peter Muhoro",
+      "at": "00:17:12",
+      "quote": "maybe we could do some TND deferral on that one",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "SMUD found that its lowest-income customers spend a much larger share of income on electricity, and its board approved a rate change that was a general increase but a decrease for that group.",
+      "kind": "fact",
+      "speaker": "Paul Lau",
+      "at": "00:25:43",
+      "quote": "even though it was a it was a general rate increase for the general you know public, but specifically for those on the super low income, it was actually a rate decrease",
+      "concepts": [
+        "Energy Burden",
+        "Low-Income Discount Rate",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "SMUD is working on how to finance grid upgrades for fast-growing customers, with most of the cost carried by the customer who asks and possibly paid back over time; Lau said the model was not finished.",
+      "kind": "fact",
+      "speaker": "Paul Lau",
+      "at": "00:20:18",
+      "quote": "So we're actually working through that data model right now",
+      "concepts": [
+        "Cost Causation",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data center load under contract at Rappahannock",
+      "value": "4.2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Peter Muhoro",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Data center queue at Rappahannock",
+      "value": "over 20",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Peter Muhoro",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Rappahannock all-time peak, set in winter",
+      "value": "close to 1.2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Peter Muhoro",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Meters served by Rappahannock",
+      "value": "about 185,000",
+      "unit": "meters",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Peter Muhoro",
+      "at": "00:04:20"
+    },
+    {
+      "metric": "Highest single load at Rappahannock before data centers (stated as \"our all-time load highest peak\")",
+      "value": "about 40",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Peter Muhoro",
+      "at": "00:07:25"
+    },
+    {
+      "metric": "PJM reserves that Muhoro compares with his co-op's expected growth",
+      "value": "about 16,000",
+      "unit": "MW",
+      "as_of": "2024-12",
+      "region": "PJM",
+      "speaker": "Peter Muhoro",
+      "at": "00:17:12"
+    },
+    {
+      "metric": "SMUD peak load",
+      "value": "about 3,300",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Sacramento",
+      "speaker": "Paul Lau",
+      "at": "00:12:50"
+    },
+    {
+      "metric": "People served by SMUD (stated as customers)",
+      "value": "about 1.5 million",
+      "unit": "people",
+      "as_of": "2025",
+      "region": "Sacramento",
+      "speaker": "Paul Lau",
+      "at": "00:12:50"
+    },
+    {
+      "metric": "Load SMUD shifted by phone calls in the heat wave",
+      "value": "about 174",
+      "unit": "MW",
+      "as_of": "2022",
+      "region": "Sacramento",
+      "speaker": "Paul Lau",
+      "at": "00:15:01"
+    },
+    {
+      "metric": "SMUD payment per home battery, with a $10,000 limit",
+      "value": "5,000",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "Sacramento",
+      "speaker": "Paul Lau",
+      "at": "00:15:01"
+    },
+    {
+      "metric": "SMUD's yearly spending on customer programs for under-resourced communities",
+      "value": "almost 20 million",
+      "unit": "$/year",
+      "as_of": "2025",
+      "region": "Sacramento",
+      "speaker": "Paul Lau",
+      "at": "00:22:25"
+    },
+    {
+      "metric": "Homes to be electrified with $3 million of federal money and $3 million from SMUD, about half done",
+      "value": "300",
+      "unit": "homes",
+      "as_of": "2025",
+      "region": "Sacramento",
+      "speaker": "Paul Lau",
+      "at": "00:21:21"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fence the new load off from the old system",
+      "explanation": "When incoming load is many times the native system, run it as a separate business with its own staff, contracts and tariff. The old system keeps its attention, and failure of a new customer stays with that customer.",
+      "speaker": "Peter Muhoro",
+      "at": "00:07:25"
+    },
+    {
+      "name": "Judge rates by share of income",
+      "explanation": "Customers pay bills, not rates. Measuring the bill against household income shows who carries the burden and lets a general increase be designed with a cut for the lowest incomes.",
+      "speaker": "Paul Lau",
+      "at": "00:25:43"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Rappahannock Electric Cooperative alone will take up about a quarter of PJM's end-2024 reserves, roughly 16,000 MW, within a couple of years. He introduces it as a joke he often makes, so treat it as an order of magnitude.",
+      "speaker": "Peter Muhoro",
+      "at": "00:17:12",
+      "quote": "just as one co-op will take up, you know, 25% of that in the next couple of years",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How far voluntary customer response can go",
+      "position": "Behavioral demand response only goes so far, and a mostly residential system needs direct control through panels, batteries and microgrids.",
+      "against": "Reliance on asking customers to cut use; Lau's phone-call example shows it working, though Lau also uses battery programs",
+      "speaker": "Peter Muhoro",
+      "at": "00:18:15"
+    }
+  ],
+  "concepts": [
+    "Large Load",
+    "Load Interconnection Queue",
+    "Electric Cooperative",
+    "Data Center",
+    "Load Growth",
+    "Large Load Interconnection",
+    "Electric Service Agreement",
+    "Large Load Tariff",
+    "Stranded Cost",
+    "Cost Shifting",
+    "Large Load Rate Impact",
+    "Public Power Utility",
+    "Electrification",
+    "Demand Response",
+    "Load Flexibility",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Storage",
+    "Virtual Power Plant",
+    "Resource Adequacy",
+    "Energy Burden",
+    "Low-Income Discount Rate",
+    "Rate Design",
+    "Cost Causation"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Rappahannock Electric Cooperative",
+      "kind": "company"
+    },
+    {
+      "name": "Sacramento Municipal Utility District",
+      "kind": "company"
+    },
+    {
+      "name": "Smart Electric Power Alliance",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Paul Lau",
+      "kind": "person"
+    },
+    {
+      "name": "Peter Muhoro",
+      "kind": "person"
+    },
+    {
+      "name": "Sheri Givens",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Database of emerging large load tariffs",
+      "author": "Smart Electric Power Alliance",
+      "at": "00:11:48"
+    },
+    {
+      "kind": "paper",
+      "title": "White paper on decoding DERMS, with APS, Xcel and EnergyHub",
+      "author": "Smart Electric Power Alliance",
+      "at": "00:19:16"
+    }
+  ],
+  "open_questions": [
+    "How much of Rappahannock's 20 GW queue is duplicated in other utilities' queues or will never be built?",
+    "What collateral, minimum payment and term does Rappahannock's large-power tariff require? The episode gives the aim, not the terms.",
+    "Where will the power for 4.2 GW of contracted load come from if PJM reserves are already shrinking?",
+    "Will SMUD's customer-funded upgrade model pay large customers back, and over what period?"
+  ]
+}

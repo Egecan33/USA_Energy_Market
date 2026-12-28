@@ -1,0 +1,78 @@
+{
+  "episode_id": "oil-markets-2023-05-18-dangote-refinery-is-africa-s-largest",
+  "one_liner": "Days before its formal opening, S&P Global reporters say Nigeria's 650,000 b/d Dangote refinery could reshape Atlantic Basin crude and gasoline flows, but crude supply, subsidy terms and the start date are unsettled.",
+  "summary": "Joel Hanley talks to two S&P Global Commodity Insights colleagues, news reporter Charlie Mitchell and gasoline editor Matthew Tracey-Cook, about the Dangote refinery near Lagos in May 2023. Mitchell sets out the stakes. Nigeria is a large crude producer that imports nearly all its fuel, which drains foreign currency. The project was priced at $9 billion in 2014 and now stands at $20 billion. It is to be commissioned on May 22, start in June at 500,000 b/d and reach 650,000 b/d within 8 to 12 months. He doubts the schedule and says the date owes much to President Buhari's wish to open it before he leaves office. The larger problem is crude. The state company NNPC says it will supply 300,000 b/d and holds 20%, but Nigeria has struggled to produce much above 1.2 million b/d, so feeding the plant from home would cut exports sharply. Tracey-Cook covers products. Northwest European gasoline exports to West Africa have already fallen since a Dutch sulfur limit took effect in April, and Russia has filled much of the gap. Whether Dangote makes Nigeria self-sufficient depends on money. Nigeria subsidizes fuel, so the state would have to compensate the refinery for selling at home, perhaps with crude paid for in naira, while Dangote himself stresses the foreign currency that exports would earn. That choice also decides the fuel's quality: 10 ppm sulfur for export, or Nigeria's looser standard. Mitchell adds that the refinery may simply buy the best grades at the lowest price, including US light sweet crude.",
+  "why_it_matters": "For US readers the link is trade: the refinery could take US light sweet crude and close a West African gasoline market that US Gulf suppliers had been eyeing. The episode also separates two questions that headlines merge, whether the plant runs and whom it serves, and shows that the second depends on subsidy and currency terms. It is a view from May 2023 by reporters at a price reporting agency, so later operating data should replace the schedule given here.",
+  "signal": 3,
+  "pillars": ["oil-refined-products"],
+  "guests": [
+    {"name": "Charlie Mitchell", "role": "Oil news reporter", "org": "S&P Global Commodity Insights"},
+    {"name": "Matthew Tracey-Cook", "role": "Gasoline editor", "org": "S&P Global Commodity Insights"}
+  ],
+  "sections": [
+    {"at": "00:00:00", "title": "A decade of waiting", "summary": "West Africa exports almost all its crude because its refining is weak; Dangote has been promised since 2013."},
+    {"at": "00:02:08", "title": "Cost and schedule", "summary": "From $9 billion to $20 billion, with a May 22 commissioning and a June start that reporters doubt."},
+    {"at": "00:04:20", "title": "Where the crude comes from", "summary": "NNPC's 300,000 b/d and Nigeria's low output imply a sharp fall in exports."},
+    {"at": "00:06:45", "title": "Gasoline flows into West Africa", "summary": "A Dutch sulfur cap cut European supply and Russia stepped in."},
+    {"at": "00:08:53", "title": "Self-sufficiency or export", "summary": "Fuel subsidy, naira crude and foreign currency goals pull in different directions and set the product quality."},
+    {"at": "00:11:00", "title": "A president's legacy", "summary": "Commissioning is rushed ahead of Buhari's departure."},
+    {"at": "00:13:17", "title": "Crude grades and freight", "summary": "The refinery may take regional or US light sweet crude; African sellers face high freight and Russian competition."}
+  ],
+  "claims": [
+    {"text": "The Dangote refinery in Nigeria went from a planned cost of $9 billion in 2014 to $20 billion by May 2023.", "kind": "number", "speaker": "Charlie Mitchell", "at": "00:02:08", "quote": "At that point it was supposed to cost nine billion dollars. Now that's ballooned to 20 billion dollars", "concepts": [], "confidence": "high"},
+    {"text": "In May 2023 the plan was to commission the Dangote refinery on May 22, start in June at 500,000 b/d and reach 650,000 b/d within 8 to 12 months. Mitchell doubts it, and an analyst he asked laughed at the schedule.", "kind": "forecast", "speaker": "Charlie Mitchell", "at": "00:03:15", "quote": "going up within eight to twelve months to six hundred and fifty thousand barrels a day", "concepts": ["Refinery Utilization", "Atmospheric Distillation"], "confidence": "low"},
+    {"text": "Nigeria's state oil company NNPC, which owns 20% of the Dangote refinery, says it will supply 300,000 b/d of crude, leaving the source of the rest open.", "kind": "fact", "speaker": "Charlie Mitchell", "at": "00:04:20", "quote": "is supposed to be supplying 300,000 barrels a day, it says, um, and has a 20% stake in the project", "concepts": ["Crude Slate"], "confidence": "medium"},
+    {"text": "Nigeria could produce about 2.5 million b/d but has struggled to exceed about 1.2 million in the years before 2023 because of theft, sabotage, insecurity and ageing fields; an S&P Global analysis sees 1.3 to 1.4 million b/d for the next decade or two.", "kind": "number", "speaker": "Charlie Mitchell", "at": "00:05:29", "quote": "Nigeria is capable of producing about two point five million barrels a day", "concepts": ["Required Production"], "confidence": "medium"},
+    {"text": "Because Nigeria pumps only about 1.2 million b/d, sending some 600,000 b/d to one domestic refinery would sharply reduce its crude exports and alter West African crude flows and its foreign currency income.", "kind": "mechanism", "speaker": "Charlie Mitchell", "at": "00:14:21", "quote": "when you're producing one point two million barrels a day, sending six hundred thousand barrels to the refinery is an enormous deal", "concepts": ["Crude Slate", "Export Arbitrage"], "confidence": "high"},
+    {"text": "Gasoline exports from Northwest Europe to West Africa have fallen gradually since April 1, 2023, when a 50 ppm sulfur limit on Dutch gasoline exports took effect; Russia became the main supplier filling the gap.", "kind": "fact", "speaker": "Matthew Tracey-Cook", "at": "00:07:46", "quote": "Significant increase in Russian gasoline flows to West Africa", "concepts": ["Export Arbitrage"], "confidence": "high"},
+    {"text": "Nigeria imports over 90% of its refined products, and one estimate puts its four largest refineries at only about 40% of capacity on average over several years.", "kind": "number", "speaker": "Matthew Tracey-Cook", "at": "00:07:46", "quote": "Nigeria imports over 90% of its refined products", "concepts": ["Refinery Utilization"], "confidence": "medium"},
+    {"text": "Traders think Dangote gasoline could most affect Latin America and South Africa, and at 500,000 to 650,000 b/d it could have a significant impact on almost any market in the Atlantic Basin.", "kind": "opinion", "speaker": "Matthew Tracey-Cook", "at": "00:08:53", "quote": "the Latin American market could be particularly impacted", "concepts": ["Export Arbitrage", "Gasoline Crack Spread"], "confidence": "medium"},
+    {"text": "Whether Dangote's fuel stays in Nigeria depends on terms not yet agreed: traders expect the state to compensate the refinery for forgone export value and Dangote to buy crude in naira, which would continue the costly fuel subsidy in another form.", "kind": "mechanism", "speaker": "Matthew Tracey-Cook", "at": "00:09:56", "quote": "the government would subsidize Dengote versus the potentially greater value for the products they can get on the international market", "concepts": ["Export Netback"], "confidence": "medium"},
+    {"text": "The market Dangote serves will decide its gasoline quality: exports would call for 10 ppm sulfur, while Nigeria's own market uses up to 500 ppm with a high share of cheap petrochemicals.", "kind": "mechanism", "speaker": "Matthew Tracey-Cook", "at": "00:11:00", "quote": "if Dangote is oriented externally, they're going to be more likely to produce this, you know, higher quality 10 ppm sulfur type gasoline", "concepts": ["Refinery Yield", "Refinery Complexity"], "confidence": "medium"},
+    {"text": "The refinery's opening date is driven partly by politics: outgoing President Buhari wants to put his name on the project before he leaves office, so it is being rushed with agreements unfinished.", "kind": "opinion", "speaker": "Charlie Mitchell", "at": "00:12:07", "quote": "he wants it to be his refinery and his kind of achievement", "concepts": ["Commercial Operation Date"], "confidence": "medium"},
+    {"text": "Dangote is likely to choose the best crude grades at the cheapest prices, Nigerian or not, with regional producers such as Angola and Gabon and also US light sweet crude as options.", "kind": "opinion", "speaker": "Charlie Mitchell", "at": "00:13:17", "quote": "the refinery will be driven by the best grades at the cheapest prices, whether they're Nigerian or not", "concepts": ["Crude Slate", "Sweet Crude Oil", "Light Crude Oil"], "confidence": "medium"},
+    {"text": "After the war in Ukraine began, Russian oil undercut African crude in India and China, so sellers such as Angola and Chad lost easy sales to Chinese refiners; host Joel Hanley adds that high freight rates forced lower differentials.", "kind": "mechanism", "speaker": "Charlie Mitchell", "at": "00:15:23", "quote": "a lot of African producers have been undercut by Russian oil going to uh India and China", "concepts": ["Crude Oil Differential", "Oil Supply Shock"], "confidence": "high"}
+  ],
+  "numbers": [
+    {"metric": "Dangote refinery cost, original plan", "value": "9", "unit": "billion $", "as_of": "2014", "region": "Nigeria", "speaker": "Charlie Mitchell", "at": "00:02:08"},
+    {"metric": "Dangote refinery cost, May 2023", "value": "20", "unit": "billion $", "as_of": "2023-05", "region": "Nigeria", "speaker": "Charlie Mitchell", "at": "00:02:08"},
+    {"metric": "Planned initial throughput", "value": "500,000", "unit": "b/d", "as_of": "2023-06", "region": "Nigeria", "speaker": "Charlie Mitchell", "at": "00:03:15"},
+    {"metric": "Planned full capacity", "value": "650,000", "unit": "b/d", "as_of": "2024", "region": "Nigeria", "speaker": "Charlie Mitchell", "at": "00:03:15"},
+    {"metric": "Crude NNPC says it will supply to the refinery", "value": "300,000", "unit": "b/d", "as_of": "2023-05", "region": "Nigeria", "speaker": "Charlie Mitchell", "at": "00:04:20"},
+    {"metric": "NNPC stake in the refinery", "value": "20", "unit": "percent", "as_of": "2023-05", "region": "Nigeria", "speaker": "Charlie Mitchell", "at": "00:04:20"},
+    {"metric": "Nigerian crude output in recent years", "value": "about 1.2", "unit": "million b/d", "as_of": "2023", "region": "Nigeria", "speaker": "Charlie Mitchell", "at": "00:05:29"},
+    {"metric": "Sulfur limit on Dutch gasoline exports", "value": "50", "unit": "ppm", "as_of": "2023-04", "region": "Netherlands", "speaker": "Matthew Tracey-Cook", "at": "00:06:45"},
+    {"metric": "Share of refined products Nigeria imports", "value": "over 90", "unit": "percent", "as_of": "2023", "region": "Nigeria", "speaker": "Matthew Tracey-Cook", "at": "00:07:46"},
+    {"metric": "Average utilization of Nigeria's four largest refineries, one estimate", "value": "around 40", "unit": "percent", "as_of": "2023", "region": "Nigeria", "speaker": "Matthew Tracey-Cook", "at": "00:07:46"}
+  ],
+  "mental_models": [
+    {"name": "Subsidy and currency decide the trade flow", "explanation": "A new refinery in a subsidized market does not serve that market by default. If exports pay more, someone must cover the difference to keep fuel at home, so follow the payment terms before assuming that imports will end.", "speaker": "Matthew Tracey-Cook", "at": "00:09:56"},
+    {"name": "Measure a refinery against national output", "explanation": "The effect of a new domestic refinery on crude exports depends on how much the country really pumps. The same intake is minor at 2.5 million b/d and drastic at 1.2 million.", "speaker": "Charlie Mitchell", "at": "00:14:21"}
+  ],
+  "predictions": [
+    {"text": "Nigeria's crude production will stay around 1.3 to 1.4 million b/d for the next decade or two, according to an S&P Global Commodity Insights analysis.", "speaker": "Charlie Mitchell", "at": "00:05:29", "quote": "production's gonna stay around 1.3, 1.4 million barrels a day", "deadline": "2033"}
+  ],
+  "disagreements": [
+    {"topic": "The refinery's start-up schedule", "position": "May 22 may be only the start of another series of delays, and an analyst laughed at the June target.", "against": "The Nigerian government and the project's owners, who plan 500,000 b/d in June 2023", "speaker": "Charlie Mitchell", "at": "00:03:15"}
+  ],
+  "concepts": ["Refinery Utilization", "Crude Slate", "Export Arbitrage", "Export Netback", "Crude Oil Differential", "Sweet Crude Oil", "Light Crude Oil", "Required Production", "Refinery Yield", "Refinery Complexity"],
+  "new_concepts": [],
+  "entities": [
+    {"name": "Dangote Refinery", "kind": "company"},
+    {"name": "Aliko Dangote", "kind": "person"},
+    {"name": "Nigerian National Petroleum Corporation", "kind": "company"},
+    {"name": "Muhammadu Buhari", "kind": "person"},
+    {"name": "Organization of the Petroleum Exporting Countries", "kind": "organization"},
+    {"name": "S&P Global Commodity Insights", "kind": "company"},
+    {"name": "US Gulf Coast", "kind": "market"}
+  ],
+  "references": [
+    {"kind": "other", "title": "Long-awaited Dangote refinery set to shake up WAF crude, products flows", "author": "Charlie Mitchell", "at": "00:00:00"}
+  ],
+  "open_questions": [
+    "When did the refinery reach 500,000 and 650,000 b/d, and what share of its crude came from Nigeria and from the United States?",
+    "What terms did NNPC and Dangote agree on crude payment in naira and on compensation for domestic sales?",
+    "How far did the refinery reduce European, Russian and US gasoline sales into West Africa and Latin America?",
+    "Did it add to Nigeria's foreign currency reserves, or did lost crude exports offset the gain?"
+  ]
+}

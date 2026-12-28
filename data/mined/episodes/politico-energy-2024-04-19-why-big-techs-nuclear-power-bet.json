@@ -1,0 +1,259 @@
+{
+  "episode_id": "politico-energy-2024-04-19-why-big-techs-nuclear-power-bet",
+  "one_liner": "POLITICO's Catherine Morehouse reports in April 2024 that data centers taking power directly from existing nuclear plants could shift grid costs to other customers and add to reliability risk when supply is already tight.",
+  "summary": "In this short news interview from April 2024, POLITICO reporter Catherine Morehouse describes a trend at an early stage: technology companies are looking at existing nuclear plants for power that is carbon-free and runs all day. She gives two cases, Amazon Web Services buying a data center beside a Talen Energy nuclear plant in Pennsylvania, and a data center in Connecticut that wants 300 MW from Dominion Energy's Millstone plant. The background is a grid where demand forecasts are climbing, older fossil plants close and new projects wait in a full interconnection queue. She sets out three concerns. If the nuclear plant goes down, even for planned maintenance, a load of hundreds of megawatts may suddenly move to the grid and cause cost and congestion. A large customer that sits behind the plant's fence may stop paying for the wider system while transmission costs rise, so others would pay more. And the grid loses a large plant at a time of tight supply. Requests to move about 5 GW in PJM behind the fence show how large this could become. In Connecticut lawmakers, consumer advocates and regulators have asked to study the effects first. She also gives the technology companies' side: they say they are looking at ways to reduce these effects, and that the trend could later help new advanced reactors to be built beside data centers. For now she sees a conflict over electrons. The episode ends with a news item: an Energy Department official expects the pause on new LNG export permits to end around March 2025.",
+  "why_it_matters": "It is an early, plain account of the arguments about co-located load: backup supply, unpaid network charges and lost capacity. The concerns are reported as risks raised by consumer advocates, regulators and experts who are mostly not named, with no estimate of the bill effect, so it works better as a map of the dispute than as evidence of its size. The episode is sponsored by Chevron.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "retail-affordability",
+    "natural-gas"
+  ],
+  "guests": [
+    {
+      "name": "Catherine Morehouse",
+      "role": "Energy reporter",
+      "org": "POLITICO"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:00",
+      "title": "A new trend with two examples",
+      "summary": "Amazon in Pennsylvania and a data center at Millstone in Connecticut look to existing nuclear plants."
+    },
+    {
+      "at": "00:02:07",
+      "title": "Why nuclear, why now",
+      "summary": "Demand is rising while old plants close and new ones wait for connection."
+    },
+    {
+      "at": "00:03:07",
+      "title": "Cost and reliability risks",
+      "summary": "Outages, unpaid transmission costs and lost supply could fall on other customers."
+    },
+    {
+      "at": "00:05:11",
+      "title": "Scale and pushback",
+      "summary": "About 5 GW of requests in PJM and concern in Connecticut over 300 MW."
+    },
+    {
+      "at": "00:06:29",
+      "title": "The companies' answer",
+      "summary": "Technology companies say they look at mitigation and want advanced reactors in the long run."
+    },
+    {
+      "at": "00:07:30",
+      "title": "News: LNG permit pause",
+      "summary": "An Energy Department official expects the pause to end around March 2025."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Technology companies began in early 2024 to seek power from existing nuclear plants because it is carbon-free and available at all hours while grid supply becomes tighter; Amazon Web Services and Talen Energy in Pennsylvania are the first example given.",
+      "kind": "fact",
+      "speaker": "Catherine Morehouse",
+      "at": "00:01:00",
+      "quote": "here is a resource that is 24-7, it's carbon-free, and it can service my energy needs",
+      "concepts": [
+        "Co-Location",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center in Connecticut was seeking direct access to 300 MW of Dominion Energy's Millstone nuclear plant in April 2024, and lawmakers, consumer advocates and regulators suggested waiting until the effects are studied; Morehouse also mentions legislation to look at the impacts.",
+      "kind": "fact",
+      "speaker": "Catherine Morehouse",
+      "at": "00:05:11",
+      "quote": "maybe we should hold off before we take 300 megawatts of carbon free power off the electricity grid",
+      "concepts": [
+        "Co-Location"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center that normally takes power directly from a nuclear plant can put hundreds of megawatts, maybe a gigawatt, onto the grid at once when the plant goes down, which causes cost and congestion that other customers might pay for.",
+      "kind": "mechanism",
+      "speaker": "Catherine Morehouse",
+      "at": "00:04:10",
+      "quote": "maybe even a gigawatt large data center, all of a sudden just onto the grid",
+      "concepts": [
+        "Co-Location",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large customers behind a plant's fence may no longer pay for the wider grid just as transmission costs rise, so those costs could potentially move to other consumers.",
+      "kind": "mechanism",
+      "speaker": "Catherine Morehouse",
+      "at": "00:04:10",
+      "quote": "it's no longer paying those costs. So then again, those costs get passed on to consumers potentially",
+      "concepts": [
+        "Cost Shifting",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dedicating an existing nuclear plant to a data center takes a large source of power away from a grid that already faces tight supply and demand.",
+      "kind": "mechanism",
+      "speaker": "Catherine Morehouse",
+      "at": "00:05:11",
+      "quote": "this massive power plant is no longer feeding the wider system",
+      "concepts": [
+        "Resource Adequacy",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Requests to move about 5 GW of generation in PJM behind the fence, away from the wider grid, had been made by April 2024, according to Morehouse. Requests are not completed projects.",
+      "kind": "number",
+      "speaker": "Catherine Morehouse",
+      "at": "00:05:11",
+      "quote": "There have also been five gigawatts requested in the PGM interconnection",
+      "concepts": [
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Technology companies say that deals with existing nuclear plants are a short-term answer and could in the long run help to build advanced reactors beside data centers, which have been hard to bring to scale.",
+      "kind": "opinion",
+      "speaker": "Catherine Morehouse",
+      "at": "00:06:29",
+      "quote": "this could long term actually help drive nuclear expansion",
+      "concepts": [
+        "Small Modular Reactor",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US grid faces rising demand from manufacturing, electrification and data centers while older fossil plants close quickly and new clean projects are held up by permitting and a backlogged interconnection queue.",
+      "kind": "mechanism",
+      "speaker": "Catherine Morehouse",
+      "at": "00:03:07",
+      "quote": "There is an interconnection queue that is super backlogged with all these new clean energy resources",
+      "concepts": [
+        "Interconnection Queue",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An Energy Department official told lawmakers in April 2024 that the pause on new LNG export permits was expected to end around March 2025, the most specific date given until then.",
+      "kind": "fact",
+      "speaker": "Nirmal Mulaikal",
+      "at": "00:07:30",
+      "quote": "controversial pause on new permits for liquefied natural gas exports is expected to end around March 2025",
+      "concepts": [
+        "LNG Export Public Interest Test"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Power sought from the Millstone nuclear plant by a data center",
+      "value": "300",
+      "unit": "MW",
+      "as_of": "2024-04",
+      "region": "Connecticut",
+      "speaker": "Catherine Morehouse",
+      "at": "00:01:00"
+    },
+    {
+      "metric": "Generation requested to operate behind the fence",
+      "value": "5",
+      "unit": "GW",
+      "as_of": "2024-04",
+      "region": "PJM",
+      "speaker": "Catherine Morehouse",
+      "at": "00:05:11"
+    }
+  ],
+  "mental_models": [],
+  "predictions": [
+    {
+      "text": "The Biden administration's pause on new LNG export permits will end around March 2025, as expected by an Energy Department official.",
+      "speaker": "Nirmal Mulaikal",
+      "at": "00:07:30",
+      "quote": "is expected to end around March 2025",
+      "deadline": "2025-03-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Effect of data centers at existing nuclear plants",
+      "position": "Consumer advocates, regulators and lawmakers in Connecticut worry about cost, reliability and state climate goals and want a study first.",
+      "against": "Technology companies, which say they are considering ways to limit the effects and that the trend could help nuclear expansion",
+      "speaker": "Catherine Morehouse",
+      "at": "00:05:11"
+    }
+  ],
+  "concepts": [
+    "Co-Location",
+    "Data Center",
+    "Cost Shifting",
+    "Transmission Congestion",
+    "Resource Adequacy",
+    "Interconnection Queue",
+    "Load Growth",
+    "Small Modular Reactor",
+    "LNG Export Public Interest Test"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Millstone Nuclear Power Station",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "2024 LNG Permit Pause",
+      "kind": "event"
+    },
+    {
+      "name": "CHIPS Act",
+      "kind": "law"
+    },
+    {
+      "name": "Catherine Morehouse",
+      "kind": "person"
+    },
+    {
+      "name": "Nirmal Mulaikal",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much would other PJM customers pay in transmission charges if 5 GW of load sat behind the fence?",
+    "Must a co-located data center pay for backup from the grid, and how is that service priced?",
+    "Would data center contracts keep nuclear plants open that would otherwise close, and how would that change the case?",
+    "Has any technology company funded a new reactor beside a data center, as the companies said they wanted?"
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "episode_id": "cob-tuesday-2022-12-14-the-bacon-of-the-grid-making",
+  "one_liner": "Malcolm Woolf of the National Hydropower Association argues that hydropower and pumped storage can firm wind and solar, but that half the non-federal fleet faces a relicensing process with no support in the Inflation Reduction Act.",
+  "summary": "The show opens with a market review for mid December 2022: cooler inflation, crude in contango, weak US gasoline demand and signs of recession. Brett Rampal then puts that week's fusion energy gain in context. The main guest is Malcolm Woolf, who runs the National Hydropower Association, a trade group for owners and suppliers, so his case is an advocate's case. He says the policy question has moved from replacing fossil fuels to running a clean grid around the clock, and that wind, solar and batteries cannot do that alone. Only 3% of US dams generate power, and he cites a Department of Energy study that found 50 GW of potential without new dams, most of it pumped storage. Pumped storage once absorbed nuclear output at night and now absorbs midday solar. Ninety-five projects are somewhere in the regulatory process, three are fully permitted, yet none has been built in the US for 20 years. The larger worry is the existing fleet. About half of non-federal capacity, 22 GW, must be relicensed by 2035, in a process that takes about eight years and millions of dollars, with one FERC license that must carry the conditions of many other agencies. The Inflation Reduction Act gave new hydropower equal credits but nothing to existing plants, unlike nuclear. Woolf backs a compromise with river, tribal and dam safety groups: a two-year license for adding turbines to existing dams and three years for closed-loop pumped storage. He concedes that upfront costs near a billion dollars are hard to finance, that he has no current cost data to share, and that marine energy is about where offshore wind was ten years ago.",
+  "why_it_matters": "It sets out why hydropower policy is about keeping capacity as well as adding it: the relicensing wave to 2035 covers about half of the non-federal fleet, by the industry's own figures. It also names the specific reforms the industry and river groups agreed on in 2022, which can be checked against what Congress did later.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "storage-flexibility",
+    "federal-policy-tax",
+    "regulation-institutions",
+    "oil-refined-products"
+  ],
+  "guests": [
+    {
+      "name": "Malcolm Woolf",
+      "role": "President and CEO",
+      "org": "National Hydropower Association"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:13",
+      "title": "Market review: inflation and weak crude",
+      "summary": "Bradley covers the November CPI print, crude near $76 with time spreads in contango, California gas near $50 and Denbury's carbon capture guidance."
+    },
+    {
+      "at": "00:04:23",
+      "title": "The fusion energy gain",
+      "summary": "Rampal explains that the National Ignition Facility result is a gain in energy, not power, and leaves commercial fusion 10 to 20 years away."
+    },
+    {
+      "at": "00:07:39",
+      "title": "Recession signals and gasoline demand",
+      "summary": "Fenton reads jobless claims, the Chicago survey and gasoline consumption as signs that recession has begun."
+    },
+    {
+      "at": "00:16:31",
+      "title": "What hydropower includes",
+      "summary": "Woolf separates reservoirs, run-of-river, pumped storage and marine energy, and notes that 97% of US dams make no power."
+    },
+    {
+      "at": "00:20:40",
+      "title": "Pumped storage and the solar evening",
+      "summary": "He uses the 2022 California heat wave to show the need for storage that lasts beyond four hours."
+    },
+    {
+      "at": "00:23:51",
+      "title": "Permitting pumped storage",
+      "summary": "Water use brings federal, state and local reviews; three projects have finished and several utilities have started."
+    },
+    {
+      "at": "00:28:10",
+      "title": "What the IRA did and did not do",
+      "summary": "New hydropower gets full credits, but the existing fleet gets no support for safety or environmental work."
+    },
+    {
+      "at": "00:33:49",
+      "title": "Relicensing and the compromise package",
+      "summary": "Woolf explains the FERC process and the two-year and three-year licensing proposals backed by river and tribal groups."
+    },
+    {
+      "at": "00:37:02",
+      "title": "Long-lived assets and industrial buyers",
+      "summary": "Refurbishment, data centers, Bitcoin miners and hydrogen producers show demand, but financing treats dams like short-lived energy assets."
+    },
+    {
+      "at": "00:46:44",
+      "title": "Dam safety, marine energy and small projects",
+      "summary": "He covers failures at unpowered dams, tidal and wave pilots, conduit power and small closed-loop storage."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Only about 3% of existing US dams generate electricity; most were built for flood control, irrigation, water storage or recreation, according to Malcolm Woolf of the National Hydropower Association.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "00:18:36",
+      "quote": "only 3% of you of existing US dams are used to generate power",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A Department of Energy study found about 50 GW of US hydropower potential without building new dams, most of it new pumped storage, which Woolf says would raise existing capacity by 50%.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "00:20:40",
+      "quote": "there were 50 gigawatts of potential of new potential for water power, hydropower without building new dams",
+      "concepts": [
+        "Conventional Hydropower",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In December 2022 there were 95 US pumped storage projects somewhere in the regulatory process, but no new facility had been built in the country for 20 years.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "00:20:40",
+      "quote": "we haven't actually built any new facilities in 20 years",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The operating pattern of pumped storage has reversed in many places: it was built to pump at night with nuclear output that could not cycle, and now pumps at midday on excess solar and generates after sunset.",
+      "kind": "mechanism",
+      "speaker": "Malcolm Woolf",
+      "at": "00:23:51",
+      "quote": "So you can pump up the water during the day when there's excess solar and then release it at night",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Duck Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pumped storage, at about 20 GW, provided 95% of US grid energy storage in 2022 by Woolf's figure.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "00:22:43",
+      "quote": "Pump storage provides 95% of US energy storage on the grid today",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During the 2022 California heat wave the grid curtailed about 3,000 MW of midday solar while officials prepared for an evening shortfall. Pumped storage held water for the evening, but the state still sent an emergency text asking people to cut use.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "00:21:40",
+      "quote": "they actually had to curtail about 3,000 megawatts of solar",
+      "concepts": [
+        "Renewable Curtailment",
+        "Duck Curve",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Woolf argues that batteries are cost effective below about four hours, while the grid often needs more than eight hours of storage, which pumped storage can provide.",
+      "kind": "opinion",
+      "speaker": "Malcolm Woolf",
+      "at": "00:27:09",
+      "quote": "they're really cost effective now under four hours, and often you need over eight hours of storage",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three US pumped storage projects were fully permitted and seeking financing in late 2022, and Xcel, PacifiCorp, Southern, Duke and TVA had begun permitting in the previous two years. Woolf sees better odds there because utilities can fund projects on their balance sheets.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "00:24:56",
+      "quote": "three facilities have actually gotten gone through the gauntlet and are fully permitted",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Closed-loop pumped storage sits off-river, so its reservoirs do not change water levels in a river or lake ecosystem, which removes much of the environmental objection.",
+      "kind": "mechanism",
+      "speaker": "Malcolm Woolf",
+      "at": "00:25:58",
+      "quote": "by closed loop, I mean that the water is off-river, it's not part of uh an ecosystem",
+      "concepts": [
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Inflation Reduction Act gave new hydropower full tax credit parity, where it had received half the wind credit, but offered nothing for dam safety or environmental work at existing plants.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "00:29:16",
+      "quote": "We used to get half the credit that Wynn got, now we get full credit",
+      "concepts": [
+        "Production Tax Credit",
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About half of the non-federal US hydropower fleet, 22 GW, is up for relicensing by 2035, and Woolf says owners may decide that the cost and uncertainty are not worth it.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "00:29:16",
+      "quote": "22 gigawatts is up for relicensing by 2035",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hydropower licensing is slow because FERC issues one license but must include every requirement from other federal and state resource agencies, while nuclear plants deal with a single regulator.",
+      "kind": "mechanism",
+      "speaker": "Malcolm Woolf",
+      "at": "00:34:55",
+      "quote": "FERC has to include every requirement from other federal resource agencies, state resource agencies",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Relicensing a hydropower plant takes eight years on average and costs millions of dollars in paperwork alone, so it may not pay for small plants. Earlier in the episode Woolf says it is often ten years or more. Operating costs are otherwise minimal, because there is no fuel to buy.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "00:42:19",
+      "quote": "on average an eight-year process. It takes millions of dollars just for the paperwork",
+      "concepts": [
+        "Hydropower Relicensing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydropower owners, American Rivers, World Wildlife Fund, tribal and dam safety groups backed one licensing package in 2022: a two-year process for adding power to existing unpowered dams and three years for closed-loop pumped storage. Congress had not passed it.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "00:34:55",
+      "quote": "it would establish a two-year licensing process for adding generation to existing non-power dams",
+      "concepts": [
+        "Hydropower Relicensing",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Woolf says hydropower is infrastructure financed as if it were an energy project: a plant can cost a billion dollars upfront and run for 100 years, but it competes for capital with solar arrays he gives a 12 to 15 year life.",
+      "kind": "mechanism",
+      "speaker": "Malcolm Woolf",
+      "at": "00:38:02",
+      "quote": "it's more like infrastructure than energy, but we finance them like energy",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Southern Company planned to refurbish its whole hydropower fleet over a decade for about $3 billion, by Woolf's recollection, which he uses to show the scale of spending the 100 GW national fleet will need.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "00:37:02",
+      "quote": "I think they estimated that as about a $3 billion investment over the decade",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Existing hydropower sites were attracting Bitcoin miners, data center purchase agreements and proposed green hydrogen plants in 2022 because of their low-cost energy.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "00:41:13",
+      "quote": "Bitcoin mining operations are co-locating at a hydropower facility because that's a source of cheap low-cost energy",
+      "concepts": [
+        "Co-Location",
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Woolf cites a Department of Energy study that put US marine energy potential at 57% of electricity load, and says a tenth of that would be more than double what solar supplied in 2022. It is a resource estimate, not a build forecast.",
+      "kind": "number",
+      "speaker": "Malcolm Woolf",
+      "at": "00:49:52",
+      "quote": "the potential for marine energy was 57% of US electricity load",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Marine energy in 2022 was about where offshore wind stood ten years earlier. A few offshore wind developers told Woolf they were interested in adding wave devices but did not want more technology risk for now.",
+      "kind": "opinion",
+      "speaker": "Malcolm Woolf",
+      "at": "00:50:52",
+      "quote": "right now they don't want to take any additional technology risk",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dam failures still happen too often, particularly at unpowered dams, Woolf concedes, and modern FERC safety rules raise costs for existing hydropower plants that receive no federal support.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "00:46:44",
+      "quote": "there are dam failures um too often, um, particularly in non-powered dams",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The December 2022 National Ignition Facility result was a gain in energy, not power, so it proves the physics and leaves many steps before a power demonstration. Brett Rampal kept his 10 to 20 year horizon for a commercial product.",
+      "kind": "opinion",
+      "speaker": "Brett Rampal",
+      "at": "00:05:29",
+      "quote": "it's still many steps away from an actual power generation demonstration",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "US gasoline consumption in early December 2022 ran about 503,000 b/d below normal for the season, which Colin Fenton read, with a Chicago survey reading of 37.2, as evidence that recession had already begun.",
+      "kind": "number",
+      "speaker": "Colin Fenton",
+      "at": "00:12:04",
+      "quote": "gasoline consumption is running about 503,000 barrels per day below its normal for this time of year",
+      "concepts": [
+        "Demand Destruction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Denbury guided in December 2022 to $650 to $900 million of yearly EBITDA from carbon capture by 2030, against about $700 million expected from its existing business in 2023.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:03:23",
+      "quote": "they're talking somewhere between 650 to 900 million dollars on a yearly basis",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Senators Cantwell, Murkowski, Stabenow and Sullivan introduced a bipartisan bill in December 2022 with incentives for dam safety and environmental work at existing hydropower plants, which Woolf hoped would pass before the session ended.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "00:29:16",
+      "quote": "there's a bipartisan bill that was introduced just earlier this week by senators",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Woolf calls workforce one of the biggest challenges for US hydropower, because many experienced engineers will retire within the next decade.",
+      "kind": "opinion",
+      "speaker": "Malcolm Woolf",
+      "at": "00:55:33",
+      "quote": "We've got lots of talented engineers who are going to be retiring in the next decade",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Beyond the recession he expected in 2023, Colin Fenton saw much higher commodity prices later in the decade, a view he ties to the capital spending story widely believed in commodity markets.",
+      "kind": "forecast",
+      "speaker": "Colin Fenton",
+      "at": "00:14:19",
+      "quote": "we do get much higher prices in commodities after we get through this very necessary demand side adjustment",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of US dams that generate power",
+      "value": "3",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:18:36"
+    },
+    {
+      "metric": "Hydropower potential without new dams, DOE study",
+      "value": "50",
+      "unit": "GW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:20:40"
+    },
+    {
+      "metric": "Pumped storage projects in the regulatory process",
+      "value": "95",
+      "unit": "projects",
+      "as_of": "2022-12",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:20:40"
+    },
+    {
+      "metric": "Existing pumped storage capacity",
+      "value": "about 20",
+      "unit": "GW",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:22:43"
+    },
+    {
+      "metric": "Pumped storage share of grid energy storage",
+      "value": "95",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:22:43"
+    },
+    {
+      "metric": "Existing hydropower and pumped storage fleet",
+      "value": "about 100",
+      "unit": "GW",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:29:16"
+    },
+    {
+      "metric": "Non-federal hydropower up for relicensing by 2035",
+      "value": "22",
+      "unit": "GW",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:29:16"
+    },
+    {
+      "metric": "Hydropower share of renewable power",
+      "value": "35 or 40",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:30:31"
+    },
+    {
+      "metric": "Average relicensing time",
+      "value": "8",
+      "unit": "years",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:42:19"
+    },
+    {
+      "metric": "IRA support for existing nuclear, as recalled",
+      "value": "30",
+      "unit": "billion $",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:33:49"
+    },
+    {
+      "metric": "Marine energy potential as a share of electricity load, DOE study",
+      "value": "57",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Malcolm Woolf",
+      "at": "00:49:52"
+    },
+    {
+      "metric": "California gas price during cold weather",
+      "value": "almost 50",
+      "unit": "$/MMBtu",
+      "as_of": "2022-12",
+      "region": "California",
+      "speaker": "Michael Bradley",
+      "at": "00:03:23"
+    },
+    {
+      "metric": "WTI crude price",
+      "value": "around 76",
+      "unit": "$/bbl",
+      "as_of": "2022-12-13",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:02:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The bacon of the grid",
+      "explanation": "A resource can matter without being the largest. Hydropower's niche is to make wind and solar more reliable, so judge it by what it does for the rest of the system and not by its share of energy.",
+      "speaker": "Malcolm Woolf",
+      "at": "00:31:32"
+    },
+    {
+      "name": "Forever assets with energy financing",
+      "explanation": "A dam behaves like a road or bridge: large cost at the start, then decades of low-cost service. Financing it on the terms of a shorter-lived energy project makes it look worse than its life justifies.",
+      "speaker": "Malcolm Woolf",
+      "at": "00:38:02"
+    },
+    {
+      "name": "The three Rs for dams",
+      "explanation": "Sort existing dams into three outcomes: rehabilitate those with safety issues, retrofit those that can carry more power, and remove those that no longer serve a purpose. The sorting let river groups and dam owners work on one agenda.",
+      "speaker": "Malcolm Woolf",
+      "at": "00:45:43"
+    },
+    {
+      "name": "Time spreads do not lie",
+      "explanation": "When the outright crude price is volatile, look at the spread between near and later contracts. A move into contango shows a weak physical market even if the headline price bounces.",
+      "speaker": "Michael Bradley",
+      "at": "00:02:19"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Federal Reserve will raise rates by only 50 basis points at its December 14, 2022 meeting.",
+      "speaker": "Michael Bradley",
+      "at": "00:01:13",
+      "quote": "the Fed is probably guaranteed to raise rakes by only 50 basis points tomorrow",
+      "deadline": "2022-12-14"
+    },
+    {
+      "text": "Global liquids demand could fall by about 2.5 million b/d in a 2023 recession.",
+      "speaker": "Colin Fenton",
+      "at": "00:13:06",
+      "quote": "That number could be somewhere in the vicinity of two and a half million barrels per day",
+      "deadline": "2023-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether US hydropower is finished growing",
+      "position": "Closed-loop storage, unpowered dams and fish-friendly turbines leave plenty of room for new hydropower.",
+      "against": "The common view, put by host Maynard Holt, that all the major dams have been built and dams are controversial",
+      "speaker": "Malcolm Woolf",
+      "at": "00:43:34"
+    },
+    {
+      "topic": "Clean energy policy that counts only new megawatts",
+      "position": "Existing carbon-free hydropower should be part of the policy debate too, because it is critical to reliable clean power around the clock.",
+      "against": "The Inflation Reduction Act and most state renewable portfolio standards, which leave out existing hydropower",
+      "speaker": "Malcolm Woolf",
+      "at": "00:56:38"
+    }
+  ],
+  "concepts": [
+    "Conventional Hydropower",
+    "Pumped Storage Hydropower",
+    "Hydropower Relicensing",
+    "Long-Duration Energy Storage",
+    "Storage Duration",
+    "Duck Curve",
+    "Renewable Curtailment",
+    "Clean Firm Power",
+    "Production Tax Credit",
+    "Renewable Portfolio Standard",
+    "Co-Location",
+    "Contango",
+    "Demand Destruction",
+    "Levelized Cost of Energy"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Powered Dam",
+      "definition": "An existing dam built for flood control, irrigation, water supply or recreation that has no generating equipment and could be retrofitted with turbines.",
+      "aliases": [
+        "unpowered dam",
+        "non-power dam",
+        "NPD"
+      ]
+    },
+    {
+      "name": "Closed-Loop Pumped Storage",
+      "definition": "Pumped storage whose upper and lower reservoirs are not connected to a natural river or lake, which limits effects on water levels and wildlife.",
+      "aliases": [
+        "off-river pumped storage"
+      ]
+    },
+    {
+      "name": "Marine Energy",
+      "definition": "Electricity from waves, tides and currents, using devices that are mostly still at the demonstration stage.",
+      "aliases": [
+        "wave energy",
+        "tidal energy",
+        "marine hydrokinetic"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "National Hydropower Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Malcolm Woolf",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "American Rivers",
+      "kind": "organization"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "PacifiCorp",
+      "kind": "company"
+    },
+    {
+      "name": "Tennessee Valley Authority",
+      "kind": "agency"
+    },
+    {
+      "name": "Lazard",
+      "kind": "company"
+    },
+    {
+      "name": "Denbury",
+      "kind": "company"
+    },
+    {
+      "name": "Brett Rampal",
+      "kind": "person"
+    },
+    {
+      "name": "Colin Fenton",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Department of Energy study that found 50 GW of new hydropower potential without new dams",
+      "author": "US Department of Energy",
+      "at": "00:20:40"
+    },
+    {
+      "kind": "report",
+      "title": "Department of Energy study of marine energy potential, 57% of US load",
+      "author": "US Department of Energy",
+      "at": "00:49:52"
+    },
+    {
+      "kind": "report",
+      "title": "Lazard levelized cost of energy report",
+      "author": "Lazard",
+      "at": "00:41:13"
+    }
+  ],
+  "open_questions": [
+    "Did Congress ever pass the two-year and three-year licensing timelines, or incentives for existing hydropower?",
+    "How many of the 95 pumped storage projects reached construction, and did the three permitted ones find financing?",
+    "How much of the 22 GW up for relicensing by 2035 will be surrendered and not renewed?",
+    "What does new pumped storage cost per MWh against eight-hour batteries, given that Woolf had no data to share?"
+  ]
+}

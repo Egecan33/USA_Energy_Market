@@ -1,0 +1,471 @@
+{
+  "episode_id": "pipeliners-podcast-2025-11-11-episode-414-growing-electricity-demand-is",
+  "one_liner": "API's Rob Jennings argues that the end of two decades of flat US power demand, driven by data centers and returning factories, will be a gas story for at least five to ten years, and so a pipeline story.",
+  "summary": "Russel Treat interviews Rob Jennings, who works on gas demand policy at the American Petroleum Institute, the oil and gas trade association. Jennings starts with the shift since 2005, when coal made about 45% of US electricity and gas less than 20%; gas now makes about 43%. Over the same period demand stayed almost flat because the economy moved to services and appliances and buildings became more efficient, which he says lulled the country into a false sense of security. Two drivers now end that: reshored manufacturing, pushed first by tax credits and then by tariffs, and data centers, some of which use as much power as a nuclear plant makes. Electrified vehicles and heating add less energy but awkward timing, at sunset and in winter. A data center takes one to three years to build and a gas plant three to six, and PJM's forecast shows 60% growth in ten years. Both men expect every source to grow but conclude that round-the-clock load needs gas in the near term, since nuclear is slow and coal's mines and rail links have shrunk. Treat guesses at a doubling of gas burned for power in five years; Jennings calls that possible but says API makes no forecasts. The obstacles he names are federal permitting, rising bills, an issue in the New Jersey governor's race, and state renewable targets that were set when demand was flat. Both say they speak personally, not for API. Views that gas could lose share, or that data center forecasts may be inflated, are barely tested.",
+  "why_it_matters": "The useful idea is that renewable standards, permitting habits and rate expectations were all formed in a no-growth era and behave differently once load grows. The gas and pipeline conclusion comes from an industry advocate and a host who serves pipeline operators, and its largest number, a doubling of gas burn in five years, is the host's rule of thumb.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "natural-gas",
+    "generation",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Rob Jennings",
+      "role": "Vice President, Natural Gas Markets",
+      "org": "American Petroleum Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:16",
+      "title": "Gas and the power mix",
+      "summary": "Gas rose from under 20% to about 43% of US generation after 2005 while coal shrank."
+    },
+    {
+      "at": "00:03:23",
+      "title": "Two decades of flat demand",
+      "summary": "A service economy and efficiency standards offset growth in population and devices."
+    },
+    {
+      "at": "00:07:34",
+      "title": "Reshoring and data centers",
+      "summary": "Tax credits, then tariffs, brought factory announcements, and data centers may be an even bigger driver of load."
+    },
+    {
+      "at": "00:13:04",
+      "title": "On-site generation or the grid",
+      "summary": "Regulators differ on data centers bringing their own supply, and the Department of Energy has asked FERC to act."
+    },
+    {
+      "at": "00:16:07",
+      "title": "Electric vehicles, heating and storage",
+      "summary": "Smaller loads with difficult timing, and batteries that mostly last four hours."
+    },
+    {
+      "at": "00:20:23",
+      "title": "How much growth, and which fuel",
+      "summary": "PJM expects 60% growth in ten years; the two men narrow the choice to gas for the next several years."
+    },
+    {
+      "at": "00:25:47",
+      "title": "Permitting, bills and renewable standards",
+      "summary": "Permitting reform is API's priority, customer bills are the political risk, and state targets become harder to meet."
+    },
+    {
+      "at": "00:31:22",
+      "title": "An aging grid and local generation",
+      "summary": "Treat expects more small generators near load because of old wires, which would need more pipelines."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Natural gas supplied about 43% of US electricity in 2024, up from below 20% in 2005, when coal was the largest source at about 45%.",
+      "kind": "number",
+      "speaker": "Rob Jennings",
+      "at": "00:02:16",
+      "quote": "natural gas is the largest source of US electricity generation. Um it's about 43%",
+      "concepts": [
+        "Net Generation",
+        "Coal-Gas Switching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US electricity demand in 2024 was only slightly higher than in the mid-2000s, because the economy moved from manufacturing to services and efficiency standards cut use by buildings and appliances.",
+      "kind": "mechanism",
+      "speaker": "Rob Jennings",
+      "at": "00:03:23",
+      "quote": "demand for electricity in the US, um, interestingly enough, has been almost perfectly flat",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two decades of flat demand and cheap gas lulled US power markets and policymakers into a false sense of security about how fast plants and pipelines must be built.",
+      "kind": "opinion",
+      "speaker": "Rob Jennings",
+      "at": "00:04:25",
+      "quote": "that's lulled us into a false sense of security um in terms of of the way power markets work",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US industrial policy moved from tax credits under President Biden, with close to $1 trillion of announced factories, to tariffs under President Trump, with announcements described as multiple trillions; how much gets built is not yet known.",
+      "kind": "fact",
+      "speaker": "Rob Jennings",
+      "at": "00:09:46",
+      "quote": "they announced close to a trillion dollars in new manufacturing um facilities",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers may be an even bigger driver of US load growth than reshored factories, and some now use as much electricity as a nuclear plant produces.",
+      "kind": "fact",
+      "speaker": "Rob Jennings",
+      "at": "00:11:55",
+      "quote": "we've got data centers now that use as much electricity as a nuclear plant produces",
+      "concepts": [
+        "Data Center",
+        "Load Growth",
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center can be built in one to three years, while a gas plant takes roughly three to six years and a nuclear plant longer, so load can arrive before the supply meant to serve it.",
+      "kind": "mechanism",
+      "speaker": "Rob Jennings",
+      "at": "00:11:55",
+      "quote": "there's a bit of a mismatch between how quickly you can build a data center, which could take anywhere from one to three years versus a large new power generation facility",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In autumn 2025 the Department of Energy wrote to FERC with principles for large loads: limit the impact on ratepayers and speed the connection of data centers and generation.",
+      "kind": "fact",
+      "speaker": "Rob Jennings",
+      "at": "00:13:04",
+      "quote": "the Department of Energy sent a letter to FERC, the Federal Energy Regulatory Commission",
+      "concepts": [
+        "Section 403 Proposal",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electric vehicles and electric heating add less demand than data centers or factories, but at hard times: evening charging rises as solar output falls, and heating peaks in winter when solar is weak, so flexible generation is needed.",
+      "kind": "mechanism",
+      "speaker": "Rob Jennings",
+      "at": "00:16:07",
+      "quote": "you've got a surge of demand hitting the grid just as the sun is going down",
+      "concepts": [
+        "Electrification",
+        "Electric Vehicle Charging Load",
+        "Winter Peaking",
+        "Net Load Ramp"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most grid batteries on the US market discharge for four hours, and Jennings says at least eight and more likely ten to twelve hours are needed to make wind and solar close to round-the-clock.",
+      "kind": "opinion",
+      "speaker": "Rob Jennings",
+      "at": "00:19:22",
+      "quote": "You really need to get at least to eight and more likely up to 10 and 12",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's latest forecast in late 2025 had total electricity demand in its footprint growing 60% over ten years, as Jennings cites it.",
+      "kind": "number",
+      "speaker": "Rob Jennings",
+      "at": "00:20:23",
+      "quote": "they expect total electricity demand in this grid and it in this footprint to grow 60% in the next 10 years",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas will be a critical part of serving data centers and factories for at least five to ten years, according to API's gas markets head, because these loads run around the clock and new combined-cycle plants can run about 90% of the time.",
+      "kind": "forecast",
+      "speaker": "Rob Jennings",
+      "at": "00:22:38",
+      "quote": "gas is going to be a critical part of the solution to meeting this demand",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Capacity Factor",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coal is badly placed to meet new US load: production is about half of the former billion tons a year, much of the workforce has gone and some rail spurs to power plants have been removed.",
+      "kind": "opinion",
+      "speaker": "Rob Jennings",
+      "at": "00:23:41",
+      "quote": "we used to produce a billion tons a year of coal. We're we produce about half of that now",
+      "concepts": [
+        "Coal Productive Capacity",
+        "Coal Transportation Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The host's rule of thumb is that gas demand in the US power sector could double in five years; Jennings answers that it could be, and that API does not make forecasts.",
+      "kind": "forecast",
+      "speaker": "Russel Treat",
+      "at": "00:24:41",
+      "quote": "just kind of rule of thumb windage elevation next five years we could see a doubling in gas demand",
+      "concepts": [
+        "Power Burn"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Rising electric bills are the main political risk in serving new load, and had become the top issue in the New Jersey governor's race in autumn 2025.",
+      "kind": "opinion",
+      "speaker": "Rob Jennings",
+      "at": "00:26:53",
+      "quote": "it's basically become the top issue in the New Jersey gubernatorial election",
+      "concepts": [
+        "Energy Affordability",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State renewable portfolio standards were mostly set while demand was flat, when one megawatt of wind or solar replaced one retired megawatt of coal; with growth, each state must also add supply for new load, which makes compliance harder and more costly.",
+      "kind": "mechanism",
+      "speaker": "Rob Jennings",
+      "at": "00:31:22",
+      "quote": "not only do you have to replace the retiring megawatt of coal, but you've got to bring on a new megawatt as well",
+      "concepts": [
+        "Renewable Portfolio Standard",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility regulators are reluctant to let data centers build dedicated generation because they want it on the grid, yet the grid cannot absorb the load and switchgear and transformers have multi-year lead times, the host reports from private equity meetings in Houston.",
+      "kind": "opinion",
+      "speaker": "Russel Treat",
+      "at": "00:13:04",
+      "quote": "They're not inclined to let a data center build dedicated generation because they want that generation on the grid",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Co-Location",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Gas share of US electricity generation",
+      "value": "about 43",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Rob Jennings",
+      "at": "00:02:16"
+    },
+    {
+      "metric": "Coal share of US electricity generation in 2005",
+      "value": "about 45",
+      "unit": "percent",
+      "as_of": "2005",
+      "region": "United States",
+      "speaker": "Rob Jennings",
+      "at": "00:02:16"
+    },
+    {
+      "metric": "Gas share of US electricity generation in 2005",
+      "value": "below 20",
+      "unit": "percent",
+      "as_of": "2005",
+      "region": "United States",
+      "speaker": "Rob Jennings",
+      "at": "00:02:16"
+    },
+    {
+      "metric": "New manufacturing announced under Biden-era industrial policy",
+      "value": "close to 1",
+      "unit": "trillion $",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Rob Jennings",
+      "at": "00:09:46"
+    },
+    {
+      "metric": "Time to build a data center",
+      "value": "1 to 3",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rob Jennings",
+      "at": "00:11:55"
+    },
+    {
+      "metric": "Time to build a gas plant",
+      "value": "3 to 6",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rob Jennings",
+      "at": "00:11:55"
+    },
+    {
+      "metric": "Ten-year growth in PJM electricity demand, PJM forecast as cited",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Rob Jennings",
+      "at": "00:20:23"
+    },
+    {
+      "metric": "Share of time a new combined-cycle plant can run",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rob Jennings",
+      "at": "00:22:38"
+    },
+    {
+      "metric": "Typical discharge duration of grid batteries on the market",
+      "value": "4",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rob Jennings",
+      "at": "00:19:22"
+    },
+    {
+      "metric": "US coal production at its former level",
+      "value": "1",
+      "unit": "billion tons per year",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Rob Jennings",
+      "at": "00:23:41"
+    },
+    {
+      "metric": "Rise in manufacturing electricity demand over five years, host's guess",
+      "value": "probably 30",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Russel Treat",
+      "at": "00:10:53"
+    },
+    {
+      "metric": "Hydropower dam approved by China in 2025",
+      "value": "70000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Rob Jennings",
+      "at": "00:33:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Rules written for flat demand",
+      "explanation": "Renewable targets, permitting pace and rate expectations set in a no-growth period worked because each new megawatt replaced an old one. When load grows, the same rule needs two megawatts instead of one, so check when a policy was written before assuming it still works.",
+      "speaker": "Rob Jennings",
+      "at": "00:31:22"
+    },
+    {
+      "name": "Shape can matter more than size",
+      "explanation": "A new load that is small in annual energy can still be hard to serve if it peaks at sunset or in winter. Ask when the load arrives as well as how large it is.",
+      "speaker": "Rob Jennings",
+      "at": "00:17:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Gas demand in the US power sector could double within five years, by the host's rule of thumb.",
+      "speaker": "Russel Treat",
+      "at": "00:24:41",
+      "quote": "next five years we could see a doubling in gas demand",
+      "deadline": "2030"
+    },
+    {
+      "text": "Smaller generators sited near load will spread faster than large central plants.",
+      "speaker": "Russel Treat",
+      "at": "00:14:06",
+      "quote": "what I think we're going to see is a proliferation of smaller generation",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether wind and solar will displace pipelines",
+      "position": "More pipelines will need to be built, and wind and solar will not replace the business in his lifetime.",
+      "against": "Ten years of claims heard in the pipeline industry that wind and solar would replace it",
+      "speaker": "Russel Treat",
+      "at": "00:34:31"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Data Center",
+    "Reshoring",
+    "Combined-Cycle Gas Turbine",
+    "Capacity Factor",
+    "Electrification",
+    "Electric Vehicle Charging Load",
+    "Winter Peaking",
+    "Storage Duration",
+    "Renewable Portfolio Standard",
+    "Section 403 Proposal",
+    "Large Load Interconnection",
+    "Energy Affordability",
+    "Power Burn",
+    "Long-Term Load Forecast",
+    "Coal-Gas Switching",
+    "Behind-the-Meter Gas Generation",
+    "Takeaway Capacity"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "American Petroleum Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Rob Jennings",
+      "kind": "person"
+    },
+    {
+      "name": "Russel Treat",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "California Burning",
+      "author": null,
+      "at": "00:31:22"
+    }
+  ],
+  "open_questions": [
+    "How much of the 60% growth in PJM's forecast is data center load that may never connect?",
+    "What gas burn follows from that growth if part of it is met by solar, storage, uprates or imports? The host's doubling assumes gas meets it.",
+    "Will Congress change the statutes that govern pipelines and transmission lines, which API names as its priority?",
+    "Can states keep renewable targets set in a no-growth period without raising compliance costs?"
+  ]
+}

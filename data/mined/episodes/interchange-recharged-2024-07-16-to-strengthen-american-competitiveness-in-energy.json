@@ -1,0 +1,595 @@
+{
+  "episode_id": "interchange-recharged-2024-07-16-to-strengthen-american-competitiveness-in-energy",
+  "one_liner": "ARPA-E's Jenifer Shafer argues that which advanced reactor wins depends less on the design or the regulator than on supply chains, workforce, construction management and buyers willing to share early risk.",
+  "summary": "Jenifer Shafer of ARPA-E explains to David Banmiller how the agency works on nuclear cost, and David Brown of Wood Mackenzie joins for the second half. ARPA-E was created after a National Academies report on US competitiveness; in 2020 Congress added nuclear waste and grid resilience to its mission. Its programs aim at construction cost, operating cost and waste. Only about 5% of the energy in nuclear fuel is used on the first pass, but recycled fuel has cost six to eight times as much as fresh uranium fuel, partly because early technologies ignored cost and needed much concrete. Shafer reviews sodium, molten salt, gas-cooled and micro reactors, and says she looks first at whether a design can be built and supplied. She does not see the NRC as the selector; company strategy decides. Tech and chemical companies can take more risk than utilities, which changes who may buy first. With Brown she covers the $900 million federal offer for small light water reactors, a $2.7 billion request for enriched uranium, and the problem of building HALEU supply before reactors exist to use it. On reliability she admits that advanced reactors lack the record of light water plants, and offers two examples: a sodium reactor in Idaho that reached 80% and Colorado's Fort St. Vrain, which struggled. Cost cuts should come from checking parts at the factory, better project management and predictive maintenance. She says a utility buyers' group would help and sees states starting to organize. On China she concedes that it is deploying advanced reactors well, but believes US regulation, fuel supply and operating know-how count with buyers.",
+  "why_it_matters": "The discussion moves the reactor debate from physics to execution: who secures parts, welders, fuel and a first group of buyers. It also gives a fair test of the technology risk, with one good and one poor operating precedent. Shafer runs programs that fund these technologies and Wood Mackenzie sells research on them, so neither is a neutral judge of nuclear momentum.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "coal-nuclear-fuel",
+    "federal-policy-tax",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Jenifer Shafer",
+      "role": "Associate Director for Technology",
+      "org": "ARPA-E, US Department of Energy"
+    },
+    {
+      "name": "David Brown",
+      "role": "Director, Energy Transition Practice",
+      "org": "Wood Mackenzie"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:08",
+      "title": "What ARPA-E is for",
+      "summary": "The agency's origin in a competitiveness report and its mission on imports, emissions, efficiency, nuclear waste and grid resilience."
+    },
+    {
+      "at": "00:04:11",
+      "title": "Nuclear programs and fuel recycling",
+      "summary": "Work on construction cost, operating cost and waste, with recycling still six to eight times as costly as fresh fuel."
+    },
+    {
+      "at": "00:07:18",
+      "title": "Reactor types and what decides cost",
+      "summary": "Shafer compares designs but weighs constructability and supply chain access above the technology."
+    },
+    {
+      "at": "00:11:32",
+      "title": "Licensing, money and who wins",
+      "summary": "The NRC can license any design; strategy, supply chain and hiring will separate the winners."
+    },
+    {
+      "at": "00:14:45",
+      "title": "New buyers: tech and chemicals",
+      "summary": "Data center and chemical companies may accept more risk or pay more than utilities."
+    },
+    {
+      "at": "00:17:57",
+      "title": "Federal money and fuel supply",
+      "summary": "The $900 million offer for light water SMRs, enrichment support and the HALEU chicken-and-egg problem."
+    },
+    {
+      "at": "00:22:19",
+      "title": "Technology risk of advanced reactors",
+      "summary": "Two operating precedents, one good and one poor, and simulation as a way down the learning curve."
+    },
+    {
+      "at": "00:26:37",
+      "title": "Cutting capital and operating cost",
+      "summary": "Factory scans of parts, better project management and predictive maintenance borrowed from oil and gas."
+    },
+    {
+      "at": "00:29:50",
+      "title": "Buyers, states and workforce",
+      "summary": "No clear first mover among buyers; a buyers' group, state strategies and skilled trades are the missing pieces."
+    },
+    {
+      "at": "00:36:09",
+      "title": "China and rising interest",
+      "summary": "Competition with China on exports, and why interest in nuclear has grown over five years."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Only about 5% of the energy in nuclear fuel is consumed on its first pass through a reactor, so setting the fuel aside leaves about 95% unused.",
+      "kind": "number",
+      "speaker": "Jenifer Shafer",
+      "at": "00:05:15",
+      "quote": "only 5% of the energy is consumed in a nuclear reactor on the first go in that fuel",
+      "concepts": [
+        "Nuclear Fuel Reprocessing",
+        "Spent Nuclear Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some advanced reactor fuels are not stable enough to go into a repository as they are and would probably need conditioning first.",
+      "kind": "fact",
+      "speaker": "Jenifer Shafer",
+      "at": "00:05:15",
+      "quote": "some of those fuel forms are not ready to go in a repository as they are",
+      "concepts": [
+        "Spent Nuclear Fuel",
+        "Deep Geological Repository"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Recycled nuclear fuel has generally cost six to eight times as much as fresh uranium fuel, though the comparison leaves out the benefit of needing fewer waste repositories.",
+      "kind": "number",
+      "speaker": "Jenifer Shafer",
+      "at": "00:06:17",
+      "quote": "the cost premium on that has been six to eight times the cost of fresh uranium fuel",
+      "concepts": [
+        "Nuclear Fuel Reprocessing",
+        "Deep Geological Repository"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Construction, concrete and steel drive the cost of any nuclear facility, including recycling plants, and the original recycling methods were developed without much attention to cost; producing less waste would shrink the buildings needed.",
+      "kind": "mechanism",
+      "speaker": "Jenifer Shafer",
+      "at": "00:07:18",
+      "quote": "when we were developing our original recycling technologies, we didn't care too much about cost",
+      "concepts": [
+        "Nuclear Fuel Reprocessing",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shafer judges a reactor design first by how easily it can be built and supplied, not by the technology, because supply chain, fabrication and program management decide so much of the cost.",
+      "kind": "opinion",
+      "speaker": "Jenifer Shafer",
+      "at": "00:09:28",
+      "quote": "it's not so much the technology that I'm thinking about as far as its constructability as far as access to supply chains",
+      "concepts": [
+        "Small Modular Reactor",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microreactors, of 1 to 60 MW and mostly 5 to 10 MW, may reach the market sooner because their smaller parts make the supply chain easier to secure.",
+      "kind": "mechanism",
+      "speaker": "Jenifer Shafer",
+      "at": "00:09:28",
+      "quote": "The supply chain is potentially easier to secure on these because they're just not quite as big",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The NRC will not pick the winning reactor type, since it can regulate any of them; supply chain, hiring and the quality of a company's engagement with the regulator matter more.",
+      "kind": "opinion",
+      "speaker": "Jenifer Shafer",
+      "at": "00:13:42",
+      "quote": "it's much more their business strategy is securing their supply chain",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Growth capital for small reactors waits on the sidelines because many designs compete and investors want to see which one emerges before they commit.",
+      "kind": "mechanism",
+      "speaker": "David Banmiller",
+      "at": "00:13:42",
+      "quote": "the growth capital is kind of sitting on the sidelines because there's so many out there, they're trying to pick the winner",
+      "concepts": [
+        "Small Modular Reactor",
+        "Development Capital"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center and chemical companies may be better placed than utilities to buy early reactors, because their business lets them absorb more risk or pay a premium; Dow and X-energy plan a plant that supplies both power and heat.",
+      "kind": "mechanism",
+      "speaker": "Jenifer Shafer",
+      "at": "00:15:46",
+      "quote": "They're perhaps in a position where they're able to absorb a little bit more risk or pay a different premium",
+      "concepts": [
+        "Data Center",
+        "Power Purchase Agreement",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The $900 million federal offer for small modular reactors in 2024 was aimed at Gen III+ light water designs, not advanced reactors; Shafer thinks, without knowing, that the aim was to move the most mature technology over the line.",
+      "kind": "fact",
+      "speaker": "Jenifer Shafer",
+      "at": "00:17:57",
+      "quote": "is focusing sort of the Gen 3 Plus light water reactor type technologies",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Enrichment, not mining, is probably the most fragile step in uranium supply after the May 2024 ban on Russian imports, because mined uranium is available from Kazakhstan, Canada and others.",
+      "kind": "opinion",
+      "speaker": "Jenifer Shafer",
+      "at": "00:20:11",
+      "quote": "That seems like that's probably the supply chain that is most fragile right now",
+      "concepts": [
+        "Uranium Enrichment",
+        "Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "HALEU supply is a chicken-and-egg problem: enrichers need a signal of demand while reactors arrive one by one, so the government has committed about $500 million but wants private partners who also have a stake.",
+      "kind": "mechanism",
+      "speaker": "Jenifer Shafer",
+      "at": "00:21:13",
+      "quote": "the government has at least already committed about $500 million to shore up the HALU supply chain",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Uranium Enrichment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US light water reactors rose from capacity factors of about 50% towards the 95% that Shafer expects before long. Advanced designs lack that knowledge base; she says all US commercial reactors were light water, yet later cites Fort St. Vrain as an exception.",
+      "kind": "number",
+      "speaker": "Jenifer Shafer",
+      "at": "00:23:21",
+      "quote": "when it comes to advanced reactors, the knowledge basis is not the same",
+      "concepts": [
+        "Capacity Factor",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Idaho's EBR-2 sodium fast reactor ran at about an 80% capacity factor near the end of its life in the 1980s, which Shafer offers as evidence that advanced designs can become reliable with operating experience.",
+      "kind": "fact",
+      "speaker": "Jenifer Shafer",
+      "at": "00:23:21",
+      "quote": "it was operating with an 80% capacity factor",
+      "concepts": [
+        "Capacity Factor",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fort St. Vrain, a commercial high-temperature gas reactor in Colorado, ran for about a decade with poor uptime and was turned into a combined-cycle gas plant; later reviews traced some failures to piping design and temperature differences.",
+      "kind": "fact",
+      "speaker": "Jenifer Shafer",
+      "at": "00:24:35",
+      "quote": "it was one that struggled to have some of the uptime",
+      "concepts": [
+        "High-Temperature Gas-Cooled Reactor",
+        "Capacity Factor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nuclear construction delays often come from parts that do not fit on site; scanning a part at the factory and shipping it only once it matches the plant design can avoid delays of months.",
+      "kind": "mechanism",
+      "speaker": "Jenifer Shafer",
+      "at": "00:27:39",
+      "quote": "there is precedent for this causing significant delays in construction",
+      "concepts": [
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cost overruns at large projects are a national weakness, not only a nuclear one: the US struggles with infrastructure projects above a billion dollars, in scheduling, coordination and skilled labor.",
+      "kind": "opinion",
+      "speaker": "Jenifer Shafer",
+      "at": "00:27:39",
+      "quote": "We struggle with large capital infrastructure projects, right? The billion plus dollar project",
+      "concepts": [
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Predictive maintenance already used in oil and gas can lower nuclear operating cost, since much of a reactor plant, such as its pumps, is ordinary equipment that sensors and models can monitor.",
+      "kind": "mechanism",
+      "speaker": "Jenifer Shafer",
+      "at": "00:28:46",
+      "quote": "there are also components like pumps that are not particularly unique",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A utilities buyers' group would spread the risk of the first new US reactors, but Shafer had not seen one form by July 2024; utilities stayed siloed while data center companies seemed to talk to each other.",
+      "kind": "opinion",
+      "speaker": "Jenifer Shafer",
+      "at": "00:30:54",
+      "quote": "If you had a utilities buyers group, like everybody's hoping that you can get a buyer's group going",
+      "concepts": [
+        "Reactor Order Book",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US states are starting to organize around nuclear power to attract employers, and Shafer sees them as key stakeholders because a state strategy gives utilities direction even though the state does not buy the reactor.",
+      "kind": "opinion",
+      "speaker": "Jenifer Shafer",
+      "at": "00:31:55",
+      "quote": "these states are starting to organize to a certain level",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The ADVANCE Act helps small reactor developers in part by changing who pays for NRC engagement, a cost Shafer calls a real barrier for small companies.",
+      "kind": "mechanism",
+      "speaker": "Jenifer Shafer",
+      "at": "00:32:59",
+      "quote": "that is basically something that a small business owns that is a barrier to engagement and a non-trivial one",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The workforce gap in nuclear is not mainly about nuclear engineers: welders and other construction trades are needed too, and Shafer suggests government could map the jobs required to triple world nuclear capacity by 2050.",
+      "kind": "opinion",
+      "speaker": "Jenifer Shafer",
+      "at": "00:33:59",
+      "quote": "it's not just nuclear engineers or just actinite radio chemists like myself",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "A country that buys a reactor also buys a long-term relationship on fuel, regulation and operating knowledge, so US suppliers can compete with China even though China is deploying advanced reactors well.",
+      "kind": "opinion",
+      "speaker": "Jenifer Shafer",
+      "at": "00:37:18",
+      "quote": "you're not just thinking about getting the reactor from them, you're also thinking about the fuel supply chain",
+      "concepts": [
+        "Nuclear Fuel Cycle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shafer links rising interest in nuclear to deeper use of wind and solar, which shows the value of clean firm power because renewables are now largely backed up by gas plants, and to more ambitious climate goals.",
+      "kind": "opinion",
+      "speaker": "Jenifer Shafer",
+      "at": "00:39:26",
+      "quote": "as we start getting further and further into deeper penetration of renewables",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of fuel energy used on the first pass",
+      "value": "5",
+      "unit": "percent",
+      "as_of": "2024-07",
+      "region": null,
+      "speaker": "Jenifer Shafer",
+      "at": "00:05:15"
+    },
+    {
+      "metric": "Cost of recycled fuel relative to fresh uranium fuel",
+      "value": "6 to 8",
+      "unit": "times",
+      "as_of": "2024-07",
+      "region": null,
+      "speaker": "Jenifer Shafer",
+      "at": "00:06:17"
+    },
+    {
+      "metric": "Usual size of planned microreactors",
+      "value": "5 to 10",
+      "unit": "MW",
+      "as_of": "2024-07",
+      "region": "United States",
+      "speaker": "Jenifer Shafer",
+      "at": "00:09:28"
+    },
+    {
+      "metric": "Federal support offered for US small modular reactors",
+      "value": "about 900",
+      "unit": "$ million",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "David Brown",
+      "at": "00:17:57"
+    },
+    {
+      "metric": "Federal request for proposals to rebuild enriched uranium supply",
+      "value": "2.7",
+      "unit": "$ billion",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jenifer Shafer",
+      "at": "00:20:11"
+    },
+    {
+      "metric": "Government commitment to HALEU supply, as recalled by Shafer",
+      "value": "about 500",
+      "unit": "$ million",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jenifer Shafer",
+      "at": "00:21:13"
+    },
+    {
+      "metric": "EBR-2 capacity factor near the end of its operation",
+      "value": "80",
+      "unit": "percent",
+      "as_of": null,
+      "region": "Idaho",
+      "speaker": "Jenifer Shafer",
+      "at": "00:23:21"
+    },
+    {
+      "metric": "ARPA-E funding since 2009",
+      "value": "nearly 4",
+      "unit": "$ billion",
+      "as_of": "2024-07",
+      "region": "United States",
+      "speaker": "David Banmiller",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Votes for and against a nuclear bill in Congress, as recalled by Shafer",
+      "value": "88 to 2",
+      "unit": "votes",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jenifer Shafer",
+      "at": "00:40:28"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Judge a reactor by constructability",
+      "explanation": "At this stage, ask whether a design can be built, supplied and staffed before asking whether its physics is better, because execution decides which company reaches mass deployment.",
+      "speaker": "Jenifer Shafer",
+      "at": "00:09:28"
+    },
+    {
+      "name": "Government as enabler, not prop",
+      "explanation": "Public money for a supply chain with no customers yet should be large enough to bring suppliers in, but conditional on private partners who also have a stake.",
+      "speaker": "Jenifer Shafer",
+      "at": "00:22:19"
+    },
+    {
+      "name": "Capacity factor as a learning curve",
+      "explanation": "Reliability is learned by operating: light water reactors rose from about 50% towards an expected 95%. Past prototypes and simulation can shorten the same path for new designs.",
+      "speaker": "Jenifer Shafer",
+      "at": "00:23:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US light water reactors will reach a capacity factor of 95%.",
+      "speaker": "Jenifer Shafer",
+      "at": "00:23:21",
+      "quote": "we'll probably hit 95% capacity factor before too long",
+      "deadline": null
+    },
+    {
+      "text": "Microreactors will be deployed earlier than larger advanced reactors, because their supply chains are easier to secure.",
+      "speaker": "Jenifer Shafer",
+      "at": "00:10:31",
+      "quote": "that is one of the reasons why these are going to start getting out the door sooner",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the NRC will narrow the field of designs",
+      "position": "The NRC can license any advanced type; company strategy, supply chain and workforce do the selecting.",
+      "against": "David Banmiller's suggestion that the licensing process may leave only one or two main technologies",
+      "speaker": "Jenifer Shafer",
+      "at": "00:13:42"
+    },
+    {
+      "topic": "Technology risk of Gen IV reactors",
+      "position": "The knowledge base is thinner but not absent, since national laboratories and foreign operators ran such reactors and their failures can be modeled.",
+      "against": "Buyers' concern, raised by David Brown, that molten salt and gas-cooled designs may not work reliably",
+      "speaker": "Jenifer Shafer",
+      "at": "00:23:21"
+    }
+  ],
+  "concepts": [
+    "Small Modular Reactor",
+    "Microreactor",
+    "High-Temperature Gas-Cooled Reactor",
+    "Tristructural Isotropic Fuel",
+    "Nuclear Fuel Reprocessing",
+    "Spent Nuclear Fuel",
+    "Deep Geological Repository",
+    "Nuclear Fuel Cycle",
+    "Uranium Enrichment",
+    "Low-Enriched Uranium",
+    "High-Assay Low-Enriched Uranium",
+    "Overnight Capital Cost",
+    "Capacity Factor",
+    "Learning Rate",
+    "First-of-a-Kind Plant",
+    "Reactor Order Book",
+    "Clean Firm Power",
+    "Power Purchase Agreement",
+    "Data Center",
+    "Development Capital"
+  ],
+  "new_concepts": [
+    {
+      "name": "Reactor Order Book",
+      "definition": "The set of firm orders for one reactor design, often gathered through a buyers' group, that gives suppliers reason to invest and spreads first-unit risk across several customers.",
+      "aliases": [
+        "nuclear order book",
+        "nuclear buyers' group"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ARPA-E",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Jenifer Shafer",
+      "kind": "person"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "TerraPower",
+      "kind": "company"
+    },
+    {
+      "name": "X-energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dow",
+      "kind": "company"
+    },
+    {
+      "name": "Kairos Power",
+      "kind": "company"
+    },
+    {
+      "name": "Oklo",
+      "kind": "company"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Northwest",
+      "kind": "company"
+    },
+    {
+      "name": "ADVANCE Act",
+      "kind": "law"
+    },
+    {
+      "name": "Prohibiting Russian Uranium Imports Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Rising Above the Gathering Storm",
+      "author": "National Academies",
+      "at": "00:02:08"
+    }
+  ],
+  "open_questions": [
+    "Can fuel recycling come down from six to eight times the cost of fresh fuel, and does the saving on repositories close the gap?",
+    "Who will be the first committed buyer group for new US reactors: utilities, data centers or industry?",
+    "How large does the HALEU order book have to be before enrichers invest without more public money?",
+    "The transcript has EBR-2 operating for about three years. Is that what Shafer said, and is it right?",
+    "What was the actual capacity factor of Fort St. Vrain, which Shafer calls quite low without a figure?"
+  ]
+}

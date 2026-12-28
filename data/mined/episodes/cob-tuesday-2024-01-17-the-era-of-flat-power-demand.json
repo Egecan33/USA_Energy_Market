@@ -1,0 +1,674 @@
+{
+  "episode_id": "cob-tuesday-2024-01-17-the-era-of-flat-power-demand",
+  "one_liner": "Rob Gramlich says US power demand is rising again after about 20 years of almost no growth, but nobody knows how fast, so forecasting, transmission planning and long-term buying need to restart now.",
+  "summary": "Rob Gramlich of Grid Strategies explains his firm's report on the end of flat power demand. The idea came from clients at large technology companies, whose energy buyers told him that AI had made their job ten times bigger within months. His team collected such reports and checked them against FERC Form 714, the one national set of demand forecasts filed with a regulator, which showed forecast growth about doubling in a year. Data centers, chip factories and electrification drive it, and hydrogen was not yet in the forecasts he saw. He does not claim to know the rate, and repeats that uncertainty is as much the story as growth: Texas had just missed its own load forecast by nine gigawatts. Transmission is his main remedy, because in past severe weather the regions that did well were those that could move power over long distances. He expects electric heating to shift peaks toward winter mornings, when solar gives little. On markets, he argues that much of the country lacks load-serving entities able to sign contracts of ten years or more, and that developers would welcome such buyers. Hosts Maynard Holt and Mike Bradley press him on cost, since demand is rising while coal plants close. Gramlich accepts the risk if interconnection stays slow, and describes a double burden of replacing old wires while adding new ones, partly balanced by more load to share costs and cheaper solar and storage. He uses Holt's basketball team image to say that solar, storage and wind are three players and a grid needs five, and says cost, not environmental opposition, now slows nuclear. He doubts that off-grid supply will ever reach one percent of electricity use, though Holt sees more companies thinking about it.",
+  "why_it_matters": "This is a record from January 2024 of the case that US load growth was back. It separates what the author had evidence for, a clear turn upward in filed forecasts, from what he said was unknown, the size and speed. Gramlich's firm works on transmission policy and advises large technology buyers, so his preference for long lines and long contracts fits his business. His expectation that power behind the fence would stay rare is one to check against later data center projects.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "capacity-adequacy",
+    "wholesale-design",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Rob Gramlich",
+      "role": "Founder and President",
+      "org": "Grid Strategies"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:11",
+      "title": "Market opening and cold weather",
+      "summary": "Mike Bradley covers the Chevron deference case, oil and a sharp fall in gas production; Todd describes near misses on the Oahu and Alberta grids."
+    },
+    {
+      "at": "00:07:34",
+      "title": "Where the report came from",
+      "summary": "Data center clients reported a sudden jump in power needs, and FERC Form 714 filings confirmed a turn in forecasts."
+    },
+    {
+      "at": "00:14:18",
+      "title": "Where load is growing",
+      "summary": "Texas, Loudoun County, Phoenix and Atlanta lead, and data centers spread out to wherever power is available."
+    },
+    {
+      "at": "00:18:58",
+      "title": "Transmission and severe weather",
+      "summary": "Regions that could import over long distances did best in past storms; Texas chose isolation."
+    },
+    {
+      "at": "00:21:20",
+      "title": "Resource adequacy and the test of markets",
+      "summary": "California caught up with storage, MISO prices rose and drew entry, and EPA rules may let plants stay as backup."
+    },
+    {
+      "at": "00:25:43",
+      "title": "Who decides in Washington",
+      "summary": "FERC has the most authority, with Congress and DOE's Grid Deployment Office also important."
+    },
+    {
+      "at": "00:29:03",
+      "title": "Winter morning peaks",
+      "summary": "Electric heating could move peaks away from hot July afternoons to times with little solar."
+    },
+    {
+      "at": "00:32:40",
+      "title": "Will power cost more",
+      "summary": "New sites, permits and old assets push costs up; shared fixed costs and cheap solar and storage push down."
+    },
+    {
+      "at": "00:38:10",
+      "title": "Market design and long-term contracts",
+      "summary": "Gramlich wants load-serving entities that look ten or more years ahead."
+    },
+    {
+      "at": "00:44:45",
+      "title": "Chevron deference and expertise",
+      "summary": "Gramlich prefers decisions by an expert agency over judges or Congress."
+    },
+    {
+      "at": "00:46:50",
+      "title": "The grid as a basketball team",
+      "summary": "Different resources give different products; solar, storage and wind are not enough on their own."
+    },
+    {
+      "at": "00:53:39",
+      "title": "Forecast error, other countries and off-grid supply",
+      "summary": "Forecast error is the next challenge, China and Europe build more transmission, and going off grid stays costly."
+    }
+  ],
+  "claims": [
+    {
+      "text": "FERC Form 714 filings, the one national database of power demand forecasts filed with a regulator, showed a significant nationwide rise by late 2023, with the forecast growth rate about double that of the previous year.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:10:46",
+      "quote": "we did see a significant nationwide uptick, like a doubling of the growth percent from the previous year",
+      "concepts": [
+        "Load Growth",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US power demand had about 20 years of basically no growth, maybe half a percent a year, because efficiency gains such as compact fluorescent and LED lighting met few new uses of electricity.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:11:47",
+      "quote": "Like we had 20 years of basically no growth, um, you know, maybe half a percent",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In January 2024 Gramlich said it was too early to tell whether growth would return to the two or three percent a year of the 1980s and 1990s or the five percent or more of the 1960s and 1970s.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:10:46",
+      "quote": "we couldn't tell if this low growth gets us back into the era of the 80s and 90s",
+      "concepts": [
+        "Load Growth",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The drivers behind the demand upturn are data centers, AI above all, chip manufacturing supported by the CHIPS Act, and electrification of transport and heating backed by the Inflation Reduction Act. Hydrogen was not in any forecast his team reviewed.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:09:36",
+      "quote": "hydrogen, which has not even been factored into any of the forecasts that we looked at",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Energy buyers at large technology companies told Gramlich in the second half of 2023 that AI had raised the power they had to procure to about ten times what they had expected three months earlier.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:08:36",
+      "quote": "I have to do 10x the job that I thought I had to do three months ago",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center siting was driven for several years by closeness to fiber, as in Loudoun County, Virginia. By early 2024 power had become the first constraint, so developers were spreading out to wherever they could get it.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:15:25",
+      "quote": "you can connect to fiber but you can't get power",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Holt cites a figure of about 2.5% of US power going to data centers, rising to about 7.5% in the next decade. Gramlich agrees with the range and says it could get quite a bit bigger.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:16:45",
+      "quote": "yeah that's in that range and it it could get quite a bit bigger",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In severe weather over the last ten to fifteen years, the regions that did okay were those that could bring many gigawatts from neighbors over long distances, because any generation type can fail while large transmission lines are usually there.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:18:58",
+      "quote": "the regions that ended up doing okay were the ones that delivered a lot of uh gigawatts across long distances to save the day",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During Winter Storm Uri there was plenty of power available in systems next to Texas, but the state had chosen to stay isolated and could not draw on it.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:20:04",
+      "quote": "There was plenty of available power in neighboring systems, but they chose not to uh get it",
+      "concepts": [
+        "Winter Storm Uri",
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California fell behind on resource adequacy and had rolling blackouts, then largely caught up by adding a ton of storage, which carries solar power into hot evenings.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:21:20",
+      "quote": "they actually caught up, they put a ton of storage into their procurement",
+      "concepts": [
+        "Resource Adequacy",
+        "Battery Energy Storage System",
+        "Firm Load Shed"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When MISO ran short, capacity prices went way up, which worried consumers but then kept some generation open and attracted new supply. Gramlich still calls it an open question and a real test of power markets.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:22:25",
+      "quote": "the prices went up, consumers were concerned, but then that higher price attracted entry",
+      "concepts": [
+        "Capacity Market",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gramlich's understanding is that the EPA power plant rules then under discussion let a plant cut its running hours without closing, so it could still count as backup for resource adequacy.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:24:30",
+      "quote": "you don't have to close the plant, you just have to uh reduce the operation",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heat pumps and resistance heating would move peak demand in more regions from hot July afternoons to cold winter mornings, when little solar power is likely to be available.",
+      "kind": "forecast",
+      "speaker": "Rob Gramlich",
+      "at": "00:30:13",
+      "quote": "we're going to start seeing a lot more peaks around that winter, winter morning situation",
+      "concepts": [
+        "Winter Peaking",
+        "Electrification",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US power industry handled five to seven percent annual growth in the 1970s, so the present challenge is manageable if it is planned for and permitting and market rules let private capital build.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:31:25",
+      "quote": "we used to have five to seven percent per year growth",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mike Bradley objects that growth of four to six percent in the 1970s came with fewer regulations, and that fast growth under today's rules points to much higher power prices.",
+      "kind": "opinion",
+      "speaker": "Michael Bradley",
+      "at": "00:32:40",
+      "quote": "back then is you didn't have as many regulations in in in place as well",
+      "concepts": [
+        "Energy Affordability",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth does not have to raise bills: when investments are efficient, their cost is spread over more users. But land, rights of way and permits for new lines and plants have become more expensive.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:33:49",
+      "quote": "you're spreading the cost over a greater number of people",
+      "concepts": [
+        "Energy Affordability",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Much US transmission and distribution equipment is 50 to 70 years old, so customers face a double burden: paying to replace worn assets and paying to add capacity at the same time.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:34:52",
+      "quote": "a lot of the transmission assets and distribution are 50 to 70 years old",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Much of the country lacks load-serving entities able to sign power contracts of ten years or more. Gramlich says such buyers would get better rates and give developers of assets lasting 40 to 50 years the certainty an hourly spot market cannot.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:39:19",
+      "quote": "We don't really have effective load-serving entities that do that type of uh investment um in in much of the country",
+      "concepts": [
+        "Load-Serving Entity",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 1.2 terawatts of generation was waiting in US interconnection queues, as Gramlich states it. Nobody expects all of it to be built, but faster connection of a large share could balance rising demand and hold prices down.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:42:37",
+      "quote": "we have 1.2 terawatts of generation in the interconnection queues",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A megawatt is not a megawatt: night power, day power, inertia and firm availability are different products, and economic storage in early 2024 covered four to six hours, not several days.",
+      "kind": "mechanism",
+      "speaker": "Rob Gramlich",
+      "at": "00:43:44",
+      "quote": "the economic storage we have is four to six hours and not like multi-day long-term uh storage",
+      "concepts": [
+        "Storage Duration",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Moving detailed energy decisions from agencies to judges or Congress would be worse, in Gramlich's view, because FERC, an agency of about 1,200 people, draws on its economists, engineers and lawyers while judges and legislators spend very little time on energy. He notes his bias as a former FERC official.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:46:50",
+      "quote": "the idea of some judge who has probably spent less than 1% of their life thinking about energy making a decision on policy",
+      "concepts": [
+        "Chevron Deference"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most US environmental groups had come around to nuclear power within about five years, so Gramlich says cost, not opposition from them, was what slowed new plants in early 2024.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:51:31",
+      "quote": "I don't think it's the environmental community um slowing it down. I think it's cost right now",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas missed its load forecast by nine gigawatts, or 10 to 15 percent, during the January 2024 cold spell. Gramlich thinks electric resistance heating was the reason, because it is hard to predict.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:53:39",
+      "quote": "Texas uh missed their load forecast by nine gigawatts",
+      "concepts": [
+        "Short-Term Load Forecast",
+        "Winter Peaking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Supply behind the fence is a last resort for data centers and other users because it is so expensive relative to grid power, so Gramlich expects it to stay relatively rare. Holt says he sees more and more companies at least thinking about it.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:58:05",
+      "quote": "it's so expensive relative to grid power that they it's a really a last resort",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "China's State Grid was set to approve seven new ultra-high-voltage lines in 2024 and invest $70 billion a year in transmission for five years. Gramlich says US governance differs but the scale of investment is worth moving toward.",
+      "kind": "number",
+      "speaker": "Rob Gramlich",
+      "at": "00:57:04",
+      "quote": "invest 70 billion dollars a year over the next five years in transmission",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "During the January 2024 cold, Alberta's reserve capacity fell to about 10 megawatts on a load of about 12,000 megawatts, or less than 0.1 percent.",
+      "kind": "number",
+      "speaker": "Todd",
+      "at": "00:05:24",
+      "quote": "they got down to 10 megawatts of reserve capacity across the entire province. The load was about 12,000 megawatts",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Average US power demand growth over the flat period",
+      "value": "maybe 0.5",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:11:47"
+    },
+    {
+      "metric": "Share of US power used by data centers, as cited by Holt",
+      "value": "about 2.5",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Maynard Holt",
+      "at": "00:16:45"
+    },
+    {
+      "metric": "Share of US power used by data centers in the next decade, as cited by Holt",
+      "value": "7.5 or so",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Maynard Holt",
+      "at": "00:16:45"
+    },
+    {
+      "metric": "PJM long-term demand forecast, new level about 15 years out against an earlier range of about 150",
+      "value": "up to 175",
+      "unit": "GW",
+      "as_of": null,
+      "region": "PJM",
+      "speaker": "Rob Gramlich",
+      "at": "00:16:45"
+    },
+    {
+      "metric": "Generation waiting in US interconnection queues, as stated",
+      "value": "1.2",
+      "unit": "TW",
+      "as_of": "2024-01",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:42:37"
+    },
+    {
+      "metric": "Texas load forecast miss in the January 2024 cold",
+      "value": "9",
+      "unit": "GW",
+      "as_of": "2024-01",
+      "region": "Texas",
+      "speaker": "Rob Gramlich",
+      "at": "00:53:39"
+    },
+    {
+      "metric": "Age of many US transmission and distribution assets",
+      "value": "50 to 70",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:34:52"
+    },
+    {
+      "metric": "Duration of economic storage",
+      "value": "4 to 6",
+      "unit": "hours",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Rob Gramlich",
+      "at": "00:43:44"
+    },
+    {
+      "metric": "State Grid Corporation of China planned transmission investment, per year over five years",
+      "value": "70",
+      "unit": "billion USD per year",
+      "as_of": "2024",
+      "region": "China",
+      "speaker": "Rob Gramlich",
+      "at": "00:57:04"
+    },
+    {
+      "metric": "US natural gas production before the January 2024 cold",
+      "value": "103",
+      "unit": "Bcf/d",
+      "as_of": "2024-01",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:03:18"
+    },
+    {
+      "metric": "US natural gas production at the low point of the January 2024 cold",
+      "value": "92 to 93",
+      "unit": "Bcf/d",
+      "as_of": "2024-01",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:03:18"
+    },
+    {
+      "metric": "Alberta reserve capacity at its low point on a load of about 12,000 MW",
+      "value": "10",
+      "unit": "MW",
+      "as_of": "2024-01",
+      "region": "Alberta",
+      "speaker": "Todd",
+      "at": "00:05:24"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The grid as a basketball team",
+      "explanation": "Electricity is a set of different products such as energy, inertia and power available at a given hour. Solar may be the most valuable player, storage the rookie of the year and wind a steady forward, but that is three players and a team needs five.",
+      "speaker": "Rob Gramlich",
+      "at": "00:49:16"
+    },
+    {
+      "name": "Borrow from the neighbor or stock your own pantry",
+      "explanation": "A grid can cover a shortage by importing from a neighbor, which needs transmission, or by keeping excess supply just in case, which is reserve margin. Holt argues that the second habit has faded.",
+      "speaker": "Maynard Holt",
+      "at": "00:20:04"
+    },
+    {
+      "name": "Long-lived assets need a long-term buyer",
+      "explanation": "Few industries rely only on an hourly spot price for investments that last 40 or 50 years. A buyer who commits to a share of output for ten years or more lets the developer hedge most of the project and keep some market risk.",
+      "speaker": "Rob Gramlich",
+      "at": "00:38:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Peak demand in many US regions will move toward winter mornings as heating is electrified.",
+      "speaker": "Rob Gramlich",
+      "at": "00:30:13",
+      "quote": "we're going to start seeing a lot more peaks around that winter, winter morning situation",
+      "deadline": null
+    },
+    {
+      "text": "FERC will soon issue significant new rules on transmission planning.",
+      "speaker": "Rob Gramlich",
+      "at": "00:52:31",
+      "quote": "FERC is about to, I think about to issue significant new rules on transmission planning",
+      "deadline": null
+    },
+    {
+      "text": "The open FERC commissioner seats will be filled during 2024.",
+      "speaker": "Rob Gramlich",
+      "at": "00:26:48",
+      "quote": "a couple open seats that I expect will be filled this year",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "Users that fully leave the grid will not reach one percent of US electricity use.",
+      "speaker": "Rob Gramlich",
+      "at": "00:37:07",
+      "quote": "if that ever reaches, you know, one percent of electricity usage, I'll be very surprised",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether load growth means a utility death spiral",
+      "position": "Replacing old wires and connecting many thousands of resources means heavy spending on transmission and distribution whatever happens, and fully leaving the grid will stay marginal.",
+      "against": "Reports of a utility death spiral and the end of the utility business model",
+      "speaker": "Rob Gramlich",
+      "at": "00:36:02"
+    },
+    {
+      "topic": "Who should decide detailed energy policy",
+      "position": "An expert agency weighing advice from economists, engineers and lawyers decides better than judges or Congress.",
+      "against": "The challenge to Chevron deference then before the Supreme Court",
+      "speaker": "Rob Gramlich",
+      "at": "00:45:48"
+    },
+    {
+      "topic": "Power behind the fence",
+      "position": "It costs too much relative to grid power and will be relatively rare, even if the trend is probably upward.",
+      "against": "Maynard Holt's view that a company needing reliable, cheap power will put supply behind the fence and not depend on the grid",
+      "speaker": "Rob Gramlich",
+      "at": "00:58:05"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Short-Term Load Forecast",
+    "Data Center",
+    "Speed to Power",
+    "Electrification",
+    "Interregional Transmission Planning",
+    "Resource Adequacy",
+    "Winter Peaking",
+    "Peak Demand",
+    "Winter Storm Uri",
+    "Battery Energy Storage System",
+    "Firm Load Shed",
+    "Capacity Market",
+    "Energy Affordability",
+    "Load-Serving Entity",
+    "Power Purchase Agreement",
+    "Interconnection Queue",
+    "Storage Duration",
+    "Chevron Deference",
+    "Behind-the-Meter Generation",
+    "Off-Grid Data Center"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Grid Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "Rob Gramlich",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Grid Deployment Office",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "CHIPS and Science Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Clean Air Act",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "State Grid Corporation of China",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "The Era of Flat Power Demand is Over",
+      "author": "Grid Strategies",
+      "at": "00:11:47"
+    },
+    {
+      "kind": "dataset",
+      "title": "FERC Form 714 demand forecasts",
+      "author": "Federal Energy Regulatory Commission",
+      "at": "00:10:46"
+    }
+  ],
+  "open_questions": [
+    "Would growth settle near two or three percent a year, or return to the five percent or more of the 1960s and 1970s?",
+    "How much of the generation in interconnection queues could connect fast enough to hold prices down?",
+    "Who could act as a long-term buyer in states with retail competition, where load-serving entities do not plan ten years ahead?",
+    "Will the higher MISO capacity prices keep attracting supply, or prove temporary?",
+    "How should planners handle electric resistance heating when it drives large winter forecast errors?"
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "episode_id": "suncast-2025-04-22-807-say-goodbye-to-virtual-power",
+  "one_liner": "Eversource's Tilak Subrahmanian says calling customer devices a virtual power plant sets them up to lose the comparison. He calls them demand flexibility and shows what the utility uses them for beyond grid shortages.",
+  "summary": "In a live interview at a Boston trade show, Eversource vice president Tilak Subrahmanian rejects the term virtual power plant. The results are real, he says, and measuring customer devices against a power plant means losing, because they solve different problems. He prefers demand flexibility or demand management. His example is July 16, 2024. New England utilities called a retail event and shifted about 340 MW, some 200 MW of it from Eversource, which has about 70,000 residential customers enrolled. The grid operator had no shortage that day. The utilities wanted to avoid firing another costly, high-emission peaker and to lower the demand that sets how much capacity New England buys. Demand management also covers steady problems such as electric cars, where slowing the charge rate protects a distribution grid that was not built for 12 kW per house. He then describes the control system. A grid platform tied to the utility's SCADA tracks power flow and large batteries, while a separate customer platform holds contracts and signals partners such as Renew Home, which adjust the thermostats. Eversource does not control the devices itself. State policy, not federal, drives this work, he says, though economics takes over later. On whether customers save money he is careful: that is the hope, and it takes detailed work, as with a breakfast chain that left its toasters on after the rush. He thinks some regulators are simply not aware of what is possible. The account comes from the utility that runs the programs, without independent results.",
+  "why_it_matters": "It shows that a utility can call on customer devices for reasons that never appear as a grid emergency: avoiding a peaker, lowering a future capacity requirement, or slowing car charging on one street. Anyone who values these programs only by emergency events will miss part of what they are used for. It also explains why a utility may keep customer contracts and grid operations on separate software.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Tilak Subrahmanian",
+      "role": "Vice President",
+      "org": "Eversource Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:07",
+      "title": "Why the term virtual power plant misleads",
+      "summary": "Subrahmanian prefers demand flexibility, because customer assets solve different problems from a power plant."
+    },
+    {
+      "at": "00:05:15",
+      "title": "The July 16, 2024 event",
+      "summary": "New England utilities shifted about 340 MW using thermostats, business loads and batteries."
+    },
+    {
+      "at": "00:08:24",
+      "title": "From on-off switches to policy goals",
+      "summary": "Events can now answer grid conditions, avoid peakers and emissions, or influence how much capacity is bought."
+    },
+    {
+      "at": "00:11:36",
+      "title": "Electric cars and demand management",
+      "summary": "Managed charging lowers the charge rate because drivers only need the car ready by morning."
+    },
+    {
+      "at": "00:12:46",
+      "title": "Two control platforms",
+      "summary": "A grid system tracks power flow and large assets, and a customer system manages contracts and dispatch."
+    },
+    {
+      "at": "00:16:53",
+      "title": "Private aggregators as partners",
+      "summary": "Eversource sends signals to device companies, which then control thermostats, batteries or cars."
+    },
+    {
+      "at": "00:20:18",
+      "title": "State policy, economics and cost",
+      "summary": "State climate law drives the work, efficiency has saved large volumes, and savings for customers need case-by-case effort."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Eversource's Tilak Subrahmanian avoids the term virtual power plant because comparing customer devices with a power plant sets them up to lose. They are a different asset that solves different problems.",
+      "kind": "opinion",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:02:07",
+      "quote": "the moment you start comparing these assets to a power plant, you're gonna lose in a sense because it's an incorrect framing",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "On July 16, 2024, utilities in five New England states called a retail demand event that shifted about 340 MW, of which Eversource supplied about 200 MW from thermostats, business loads and batteries.",
+      "kind": "number",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:05:15",
+      "quote": "We got about 340 megawatts of demand shift. Right. Which is a lot. Eversos alone accounted for about 200 megawatts of that",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Eversource's demand programs had about 70,000 residential customers and 350 to 400 commercial and industrial customers enrolled in early 2025, who either cut load or discharge batteries.",
+      "kind": "number",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:05:15",
+      "quote": "we've got in our programs today about 70,000 residential customers. Yes. About 350, 400 commercial and industrial customers",
+      "concepts": [
+        "Demand Response",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New England's grid operator had no shortage when utilities called the July 2024 event. One purpose was to keep another peaker from starting, since peakers in the region are usually single-cycle turbines with high costs and emissions.",
+      "kind": "mechanism",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:09:30",
+      "quote": "What we were trying to do is mitigate the risk of another pico plant beginning fired",
+      "concepts": [
+        "Peaking Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities can use retail demand programs to influence how much capacity New England buys, because the grid operator calculates an installed capacity requirement before it procures. Eversource says the July 2024 event aimed to influence that calculation by cutting demand.",
+      "kind": "mechanism",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:10:31",
+      "quote": "the way the ISO calculates their install capacity requirement, the calculus they go through to determine how much capacity they're gonna procure. We were trying to influence that by reducing demand",
+      "concepts": [
+        "Installed Capacity Requirement",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Smart thermostats turned demand response from a switch that shuts off air conditioning into something finer: homes can be pre-cooled before an event, and customers get a message on the device, so comfort is kept.",
+      "kind": "mechanism",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:08:24",
+      "quote": "You can do pre-cooling, yeah. So you're still maintaining customer comfort",
+      "concepts": [
+        "Direct Load Control",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "One electric car charging at home can draw about 12 kW, against a typical household peak of 3 to 4 kW, and distribution grids were not designed for many neighbours doing it together. Managed charging lowers the rate, since drivers only need a full car by morning.",
+      "kind": "mechanism",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:11:36",
+      "quote": "a typical single family home might pull three or four kilowatts peak. Yeah. When we got our EV a few years back, the EV alone was pulling 12 kilowatts",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Managed Charging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Eversource is building two control systems: a grid platform coupled to SCADA that knows power flow and dispatches large front-of-the-meter batteries, and a customer platform that holds contracts and picks which customer devices to call. Cybersecurity is one reason to separate them.",
+      "kind": "mechanism",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:15:49",
+      "quote": "there's a lot of reasons why we would want to separate the two from cybersecurity or uh reasons and so forth",
+      "concepts": [
+        "Distributed Energy Resource Management System",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Eversource does not signal customers' devices directly. It sends requests to companies such as Renew Home, ecobee or carmakers, which adjust the thermostats or cars, and it now reaches cars through their telematics rather than the charger.",
+      "kind": "mechanism",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:18:00",
+      "quote": "They are the ones going and sending the signal to the thermostats in your home. We are not directly sending a signal to your thermostat",
+      "concepts": [
+        "DER Aggregation",
+        "Managed Charging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A battery that Eversource runs in Provincetown, Massachusetts can supply the town for four hours at peak, an example of a large asset dispatched directly from the grid control system.",
+      "kind": "fact",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:14:49",
+      "quote": "province town that can carry province down for four hours",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Grid Resilience"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "State policy drives customer-side energy work in the US more than federal policy does. Subrahmanian names Massachusetts' 2021 climate law as probably the largest driver there, while federal decisions matter more for large generation such as offshore wind.",
+      "kind": "opinion",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:20:18",
+      "quote": "We are very driven by state policies",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy efficiency programs that began with Massachusetts' 2008 Green Communities Act saved 15 TWh over 12 to 15 years, by Eversource's account, which it compares with the annual output of five units the size of the retired Mystic plant's last unit.",
+      "kind": "number",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:22:25",
+      "quote": "the energy reductions we've achieved in Massachusetts, that's 15 terawatt-hours",
+      "concepts": [
+        "Energy Efficiency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lower energy bills are the hope behind demand flexibility, not an automatic result. Subrahmanian says the energy system is too complex for a simple promise and that savings take detailed work with each kind of customer.",
+      "kind": "opinion",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:23:27",
+      "quote": "That's the premise we hope, right?",
+      "concepts": [
+        "Load Flexibility",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Comparing a breakfast chain's electricity use with its sales data showed electric toasters running through hours when almost no toasted food was sold. Turning them off cut the shops' costs without any advanced software.",
+      "kind": "fact",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:25:28",
+      "quote": "We looked at their load profile and compared it to the point of sale data",
+      "concepts": [
+        "Energy Efficiency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lack of awareness among regulators holds back demand flexibility in some US states. After a study trip to Denmark in 2024, commissioners called Subrahmanian to ask how Massachusetts had set up programs it already ran.",
+      "kind": "opinion",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:27:35",
+      "quote": "I think some of it is just a missing awareness, and I think we'll get there",
+      "concepts": [
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Demand shifted by New England utilities on July 16, 2024",
+      "value": "about 340",
+      "unit": "MW",
+      "as_of": "2024-07-16",
+      "region": "New England",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:05:15"
+    },
+    {
+      "metric": "Eversource's part of the July 16, 2024 demand shift",
+      "value": "about 200",
+      "unit": "MW",
+      "as_of": "2024-07-16",
+      "region": "New England",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:05:15"
+    },
+    {
+      "metric": "Residential customers in Eversource's demand programs",
+      "value": "about 70,000",
+      "unit": "customers",
+      "as_of": "2025",
+      "region": "New England",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:05:15"
+    },
+    {
+      "metric": "Commercial and industrial customers in Eversource's demand programs",
+      "value": "about 350 to 400",
+      "unit": "customers",
+      "as_of": "2025",
+      "region": "New England",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:05:15"
+    },
+    {
+      "metric": "Peak draw of a typical single-family home",
+      "value": "3 to 4",
+      "unit": "kW",
+      "as_of": "2025",
+      "region": "New England",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:11:36"
+    },
+    {
+      "metric": "Draw of the speaker's own electric car when charging at home",
+      "value": "12",
+      "unit": "kW",
+      "as_of": "2025",
+      "region": "New England",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:11:36"
+    },
+    {
+      "metric": "Energy saved by efficiency programs over the last 12 to 15 years",
+      "value": "15",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "Massachusetts",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:22:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Name the problem before the asset",
+      "explanation": "Start from what is to be solved, such as a local feeder limit, a costly peaker, a capacity requirement or a policy goal, and then choose which customer assets to call. The same thermostats and batteries have a different worth in each case.",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:03:08"
+    },
+    {
+      "name": "Response against management",
+      "explanation": "Demand response waits for a triggering event. Demand management shapes use ahead of time, as with lower car charging rates, so that the problem does not arise.",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:10:31"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "The term virtual power plant",
+      "position": "The outcomes are real and the assets are not power plants, so demand flexibility describes them better.",
+      "against": "The common use of the term in the solar and storage industry, which host Nico Johnson says it is attached to",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:02:07"
+    },
+    {
+      "topic": "Grid investment or customer assets",
+      "position": "Both have a role, and the task is to integrate them and get the best value for the money.",
+      "against": "An all-or-nothing way of arguing that he sees in the energy industry",
+      "speaker": "Tilak Subrahmanian",
+      "at": "00:03:08"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Load Flexibility",
+    "Demand Response",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Distributed Energy Resource Management System",
+    "Direct Load Control",
+    "Managed Charging",
+    "Electric Vehicle Charging Load",
+    "Peaking Power Plant",
+    "Installed Capacity Requirement",
+    "Battery Energy Storage System",
+    "Energy Efficiency"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Utility software that monitors and dispatches distributed assets. Eversource splits it into a grid platform tied to SCADA and a customer platform that manages contracts and device partners.",
+      "aliases": [
+        "DERMS"
+      ]
+    },
+    {
+      "name": "Managed Charging",
+      "definition": "Control of when and how fast electric vehicles charge so that they are ready when needed without overloading the grid.",
+      "aliases": [
+        "smart charging"
+      ]
+    },
+    {
+      "name": "Installed Capacity Requirement",
+      "definition": "The amount of capacity a grid operator calculates it must procure to meet its reliability standard, based on forecast demand.",
+      "aliases": [
+        "ICR"
+      ]
+    },
+    {
+      "name": "Energy Efficiency",
+      "definition": "Reducing the energy used to deliver the same service, through better equipment, controls or habits.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    {
+      "name": "Eversource Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Tilak Subrahmanian",
+      "kind": "person"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Renew Home",
+      "kind": "company"
+    },
+    {
+      "name": "ecobee",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Massachusetts Department of Public Utilities",
+      "kind": "agency"
+    },
+    {
+      "name": "Massachusetts Department of Energy Resources",
+      "kind": "agency"
+    },
+    {
+      "name": "Massachusetts Green Communities Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much did the July 16, 2024 event lower New England's later capacity requirement, and what was that worth to customers?",
+    "Did the event in fact keep a peaker from running? Subrahmanian states the aim, not the result.",
+    "What do customers earn in Eversource's programs, and what do the programs cost those who do not take part?",
+    "Is the 15 TWh of efficiency savings an annual figure or a total over the 12 to 15 years?"
+  ]
+}

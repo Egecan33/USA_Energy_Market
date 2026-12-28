@@ -1,0 +1,66 @@
+{
+  "episode_id": "power-podcast-2025-05-21-191-modular-geothermal-power-gradients-scalable",
+  "one_liner": "Gradient Geothermal's Ben Burke sells small, movable units that take heat from oil and gas well water; many clients value the cheaper fluid cooling more than the 75 to 300 kW of power.",
+  "summary": "Ben Burke, chief executive of Gradient Geothermal, describes a business that differs from conventional geothermal in size and mobility. Its equipment pairs an off-the-shelf organic Rankine cycle unit with a heat exchanger that can take dirty flow of oil, gas and water. Units come in 75, 150 and 300 kW sizes, turn about 10% of the heat into electricity and need a grid connection. The power is generally used on site. Burke says the cooling is often worth more to operators than the electricity, because it replaces fluid chillers that only consume power. There are two uses. At mature fields with steady flow, units stay for good. At new pads, hot water comes back in the first 6 to 18 months, so units follow the drilling rig from pad to pad, with one day to install. Flow from several wells often has to be combined before there is enough volume. Heat can run out if cold water is injected too close to the hot well, so he advises placing injection at least a mile away, which he says lets the reservoir reheat and makes the resource renewable. Permits are simple for power used on site, but true geothermal projects need rights to the subsurface heat, and states define those differently. The company estimates that 500,000 US wells have suitable temperatures, a theoretical 13 GW, and about 800,000 if it can lower its threshold by some 20 degrees. For data centers he sees cooling, or very small sites of one or two megawatts, and says his units are not feasible for a very large one.",
+  "why_it_matters": "It gives a realistic scale for power from oilfield heat: tens to hundreds of kilowatts per well at about 10% efficiency, with cooling as the main value. That helps to weigh the much larger theoretical figure of 13 GW, which is the company's own estimate and assumes every suitable well is used. Everything here comes from the seller; no customer results or prices are given.",
+  "signal": 2,
+  "pillars": ["generation"],
+  "guests": [
+    {"name": "Ben Burke", "role": "CEO", "org": "Gradient Geothermal"}
+  ],
+  "sections": [
+    {"at": "00:00:00", "title": "Modular geothermal for the oil field", "summary": "What the company makes, leases and sells, and why it can be moved."},
+    {"at": "00:01:10", "title": "Technology and output", "summary": "Heat exchanger plus organic Rankine cycle, 75 to 300 kW, about 10% efficient."},
+    {"at": "00:03:42", "title": "Where units sit and how long", "summary": "At wellheads or after flows are combined; permanent at mature fields, 6 to 18 months at new pads."},
+    {"at": "00:07:01", "title": "Orphan wells and heat mining", "summary": "Work with a sibling firm on plugging, and how injection distance decides whether heat lasts."},
+    {"at": "00:12:14", "title": "Data centers", "summary": "Cooling is possible; power only for very small sites."},
+    {"at": "00:15:24", "title": "Projects and rules", "summary": "Pilot in Nevada, commercial work in the Williston and Haynesville, and state differences in heat rights."},
+    {"at": "00:18:00", "title": "Temperature range and potential", "summary": "From 150 to 302 degrees Fahrenheit today, with a lower threshold in development."}
+  ],
+  "claims": [
+    {"text": "Gradient Geothermal pairs an off-the-shelf organic Rankine cycle unit, which needs very clean water, with a heat exchanger that accepts any mix of oil, gas and water, so heat can be taken from oilfield flow without cleaning it.", "kind": "mechanism", "speaker": "Ben Burke", "at": "00:01:10", "quote": "We can take any ratio of oil, gas and water, convey heat from that", "concepts": ["Behind-the-Meter Generation"], "confidence": "high"},
+    {"text": "A typical oil or gas well can support one of Gradient's units of 75, 150 or 300 kW, at about 10% efficiency from thermal to electric energy, depending on how hot the water is and how much flows.", "kind": "number", "speaker": "Ben Burke", "at": "00:02:23", "quote": "We're generally about 10% efficient in terms of taking thermal kilowatts and translating those to electric kilowatts", "concepts": ["Behind-the-Meter Generation"], "confidence": "medium"},
+    {"text": "Many of Gradient's oilfield clients find more value in cooling than in power, because the unit replaces fluid chillers that only consume electricity and can return some power as well.", "kind": "fact", "speaker": "Ben Burke", "at": "00:02:23", "quote": "a lot of our operators tend to find the most value in the cooling service", "concepts": ["Behind-the-Meter Generation"], "confidence": "medium"},
+    {"text": "New oil and gas pads return a slug of hot water in the first 6 to 18 months, so movable heat units can follow the drilling rig from pad to pad with a delay, while at mature fields with steady flow they stay in place.", "kind": "mechanism", "speaker": "Ben Burke", "at": "00:05:01", "quote": "we in a sense follow a drill rig but with a with a delay", "concepts": ["Horizontal Well"], "confidence": "high"},
+    {"text": "Individual wells are often hot enough but too small in flow for power generation, so units are usually placed on the pad after flows are combined and before they enter a midstream pipeline.", "kind": "mechanism", "speaker": "Ben Burke", "at": "00:03:42", "quote": "we tend to be on pads at the point after flows are aggregated but before they go into a mid-stream pipeline", "concepts": ["Gathering System"], "confidence": "high"},
+    {"text": "Geothermal heat can be mined out if cold water is reinjected too close to the hot well; Burke says injection at least a mile away lets the ground reheat the water, so that the resource does not deplete.", "kind": "mechanism", "speaker": "Ben Burke", "at": "00:08:52", "quote": "say at least a mile from where the hot water is being pulled out of the ground", "concepts": ["Hydrothermal Geothermal Power"], "confidence": "medium"},
+    {"text": "Geothermal companies have begun to ask for the movable units to test wells and to supply small amounts of power during the years a large permanent plant takes to build.", "kind": "fact", "speaker": "Ben Burke", "at": "00:08:52", "quote": "we can come in with a well testing solution and a small multimegawatt power gen solution", "concepts": ["Hydrothermal Geothermal Power", "Speed to Power"], "confidence": "medium"},
+    {"text": "Burke says his units are not feasible as the power source for a very large data center; they could suit sites of one or two megawatts, while liquid-cooled data centers usually discharge water too cool for generation.", "kind": "opinion", "speaker": "Ben Burke", "at": "00:12:14", "quote": "our small modular solution is not not really feasible in terms of powering a very large data center like that", "concepts": ["Data Center"], "confidence": "high"},
+    {"text": "Rights to geothermal heat vary by US state: they may pass with the surface, count as a mineral or count as a water right, while power used only on an oil and gas site needs little more than the paperwork for a generator.", "kind": "fact", "speaker": "Ben Burke", "at": "00:16:47", "quote": "those vary by state as to whether they are conveyed with the surface or are considered a mineral in the subsurface or considered a water right", "concepts": ["Site Control"], "confidence": "high"},
+    {"text": "Gradient estimates that about 500,000 US wells fit its temperature range of 150 to 302 degrees Fahrenheit, a theoretical 13 GW if all were used, and about 800,000 wells if the lower limit fell by some 20 degrees.", "kind": "number", "speaker": "Ben Burke", "at": "00:18:00", "quote": "about 500,000 wells in the US fit the fit the temperature profile", "concepts": ["Hydrothermal Geothermal Power"], "confidence": "low"},
+    {"text": "Utilities welcome the units, Burke says, because they limit new load in oil fields at the far end of the grid.", "kind": "opinion", "speaker": "Ben Burke", "at": "00:20:38", "quote": "they're not getting high loads popping up in oil fields which tend to be at the very end of the line power-wise", "concepts": ["Oil and Gas Electrification", "Load Growth"], "confidence": "low"}
+  ],
+  "numbers": [
+    {"metric": "Unit sizes offered by Gradient", "value": "75, 150 and 300", "unit": "kW", "as_of": "2025", "region": null, "speaker": "Ben Burke", "at": "00:02:23"},
+    {"metric": "Thermal to electric efficiency", "value": "about 10", "unit": "percent", "as_of": "2025", "region": null, "speaker": "Ben Burke", "at": "00:02:23"},
+    {"metric": "Installation time", "value": "1", "unit": "day", "as_of": "2025", "region": null, "speaker": "Ben Burke", "at": "00:05:01"},
+    {"metric": "Working fluid temperature range", "value": "150 to 302", "unit": "degrees Fahrenheit", "as_of": "2025", "region": null, "speaker": "Ben Burke", "at": "00:18:00"},
+    {"metric": "US wells within the current temperature range, company estimate", "value": "about 500,000", "unit": "wells", "as_of": "2025", "region": "United States", "speaker": "Ben Burke", "at": "00:18:00"},
+    {"metric": "Theoretical power if all suitable wells were used, company estimate", "value": "about 13", "unit": "GW", "as_of": "2025", "region": "United States", "speaker": "Ben Burke", "at": "00:18:00"},
+    {"metric": "US wells in range if the threshold fell by about 20 degrees, company estimate", "value": "closer to 800,000", "unit": "wells", "as_of": "2025", "region": "United States", "speaker": "Ben Burke", "at": "00:18:00"},
+    {"metric": "Client savings on fluid chilling, as stated by the company", "value": "10 to 20", "unit": "percent", "as_of": "2025", "region": null, "speaker": "Ben Burke", "at": "00:19:12"}
+  ],
+  "mental_models": [
+    {"name": "Sell the cooling, keep the power", "explanation": "Low-temperature heat gives little electricity, but the act of removing it can be the service a customer already pays for. Compare such a project with the cooling cost it replaces, not only with the price of power.", "speaker": "Ben Burke", "at": "00:02:23"}
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": ["Hydrothermal Geothermal Power", "Behind-the-Meter Generation", "Data Center", "Gathering System", "Oil and Gas Electrification", "Horizontal Well", "Speed to Power"],
+  "new_concepts": [
+    {"name": "Organic Rankine Cycle", "definition": "A closed power cycle that boils an organic fluid with a low boiling point, so that low-temperature heat from wells or industry can drive a turbine or expander.", "aliases": ["ORC", "organic Rankine cycle unit"]}
+  ],
+  "entities": [
+    {"name": "Gradient Geothermal", "kind": "company"},
+    {"name": "Ben Burke", "kind": "person"},
+    {"name": "Chord Energy", "kind": "company"},
+    {"name": "Bakken Formation", "kind": "market"},
+    {"name": "Haynesville Shale", "kind": "market"}
+  ],
+  "references": [],
+  "open_questions": [
+    "What does the power cost per kilowatt-hour, and what share of the savings comes from cooling instead?",
+    "How much electricity did the Nevada pilot and the Williston project deliver over a year?",
+    "How many of the estimated 500,000 wells also have enough flow, and not only enough temperature?",
+    "Does injection a mile from the producing well keep the temperature stable over decades?"
+  ]
+}

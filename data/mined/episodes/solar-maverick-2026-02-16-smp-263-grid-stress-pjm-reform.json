@@ -1,0 +1,212 @@
+{
+  "episode_id": "solar-maverick-2026-02-16-smp-263-grid-stress-pjm-reform",
+  "one_liner": "In a short news recap, David Magid highlights a PJM emergency auction expected in September 2026 with 15-year capacity contracts and fixed accreditation, and Benoy Thanjan reports that cleantech venture money is cautious.",
+  "summary": "This is a short industry recap recorded on February 5, 2026, by two solar executives. David Magid opens with PJM, where capacity prices have hit their ceiling. He says an emergency auction is expected in September 2026 and would offer 15-year capacity contracts. Capacity normally sells one year at a time, which he says makes new generation very hard to finance. He adds a second point that he calls absolutely huge. The share of a plant's size that counts as capacity normally changes each year, and for batteries it is now perhaps 40% to 50%, but under these contracts it would be fixed for the whole term. Projects must reach a certain maturity to take part, and he sends listeners to linked documents for the rules. He also mentions a Massachusetts pilot of about 1 MW that gives away vehicle-to-grid chargers. Benoy Thanjan hopes the long contracts will ease the increases in PJM power prices. He then reports from two conferences in San Diego. At DistribuTECH the talk was of data center demand growing faster than grid upgrades, and of microgrids that can be installed sooner than new lines. At the Cleantech Forum, venture investors told him that exits take longer, that many startups are running low on cash, and that 2026 is about capital efficiency and real revenue. Nothing is explored in depth, and the auction terms are described without naming the order or document behind them.",
+  "why_it_matters": "The useful point is Magid's note that the planned contracts would fix accreditation as well as the term, since the yearly reset he describes changes the quantity a plant is paid for. The auction was months away when this was recorded, so its terms should be checked against PJM's own documents.",
+  "signal": 2,
+  "pillars": [
+    "capacity-adequacy",
+    "regional-markets",
+    "project-finance-development",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "David Magid",
+      "role": "Co-host; renewable energy executive",
+      "org": null
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:10",
+      "title": "PJM's emergency auction",
+      "summary": "Magid describes 15-year capacity contracts, a maturity test and accreditation fixed for the term."
+    },
+    {
+      "at": "00:02:30",
+      "title": "Vehicle-to-grid pilot in Massachusetts",
+      "summary": "The state is giving away chargers for a pilot of about 1 MW."
+    },
+    {
+      "at": "00:03:33",
+      "title": "DistribuTECH: demand, resilience and microgrids",
+      "summary": "Data center growth outpaces grid upgrades, and utilities look at microgrids as a faster option."
+    },
+    {
+      "at": "00:05:40",
+      "title": "Cleantech Forum: cautious venture capital",
+      "summary": "Investors report longer exits, startups short of cash and a focus on capital efficiency."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM was expected in February 2026 to hold an emergency auction in September 2026 offering 15-year capacity contracts, instead of the usual one-year commitment that makes new generation very hard to finance.",
+      "kind": "fact",
+      "speaker": "David Magid",
+      "at": "00:00:10",
+      "quote": "the emergency auction is going to be putting out 15-year contracts for capacity",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's planned 15-year capacity contracts would fix a project's accreditation for the whole term, while the usual rating is reset each year, so a developer would know the quantity it is paid for as well as the length of the contract.",
+      "kind": "mechanism",
+      "speaker": "David Magid",
+      "at": "00:02:30",
+      "quote": "they're actually fixing the capacity factor for the whole 15-year duration time",
+      "concepts": [
+        "Capacity Accreditation",
+        "Reliability Backstop Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery storage in PJM is credited with roughly 40% to 50% of its size as capacity, by Magid's estimate, so a 100 MW battery receives capacity rights for nearly half of that.",
+      "kind": "number",
+      "speaker": "David Magid",
+      "at": "00:01:27",
+      "quote": "battery energy storage is somewhere around the neighborhood of maybe 40-50 percent of a capacity factor",
+      "concepts": [
+        "Capacity Accreditation",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Massachusetts is giving away vehicle-to-grid chargers for a pilot of about 1 MW, meant as a step toward virtual power plants.",
+      "kind": "fact",
+      "speaker": "David Magid",
+      "at": "00:02:30",
+      "quote": "providing quote unquote free V2G chargers",
+      "concepts": [
+        "Virtual Power Plant",
+        "Vehicle-to-Grid"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities at the DistribuTECH conference in February 2026 described microgrids as a creative answer for critical sites, because one can be installed much faster than a transmission or distribution upgrade.",
+      "kind": "mechanism",
+      "speaker": "Benoy Thanjan",
+      "at": "00:04:34",
+      "quote": "you could put in a microgrid a lot faster than transmission distribution upgrade",
+      "concepts": [
+        "Microgrid",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cleantech venture investors reported in early 2026 that exits from existing holdings take longer, that funds are slower to invest, and that many startups are short of cash, above all in capital-intensive sectors.",
+      "kind": "fact",
+      "speaker": "Benoy Thanjan",
+      "at": "00:06:41",
+      "quote": "Many startups are running low on cash, especially uh the more capital intensive the sector where they need the cash",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Length of capacity contracts in PJM's planned emergency auction",
+      "value": "15",
+      "unit": "years",
+      "as_of": "2026-02",
+      "region": "PJM",
+      "speaker": "David Magid",
+      "at": "00:00:10"
+    },
+    {
+      "metric": "Share of a battery's size credited as capacity, approximate",
+      "value": "maybe 40 to 50",
+      "unit": "percent",
+      "as_of": "2026-02",
+      "region": "PJM",
+      "speaker": "David Magid",
+      "at": "00:01:27"
+    },
+    {
+      "metric": "Size of the Massachusetts vehicle-to-grid pilot",
+      "value": "about 1",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "Massachusetts",
+      "speaker": "David Magid",
+      "at": "00:02:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fix the quantity as well as the term",
+      "explanation": "A long capacity contract gives more certainty if the accredited share of the plant is fixed too, because that share is normally reset each year. Magid makes the point about certainty; that revenue is price times accredited quantity, so a reset can shrink it, is the miner's inference.",
+      "speaker": "David Magid",
+      "at": "00:02:30"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PJM's emergency capacity auction with 15-year contracts will start in September 2026.",
+      "speaker": "David Magid",
+      "at": "00:01:27",
+      "quote": "the auction is scheduled and expected to start in September of this year",
+      "deadline": "2026-09"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Reliability Backstop Auction",
+    "Capacity Market",
+    "Capacity Accreditation",
+    "Battery Energy Storage System",
+    "Virtual Power Plant",
+    "Vehicle-to-Grid",
+    "Microgrid",
+    "Speed to Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Use of an electric vehicle's battery to send power back to the grid through a two-way charger.",
+      "aliases": [
+        "V2G"
+      ]
+    },
+    {
+      "name": "Microgrid",
+      "definition": "A local group of generation, storage and loads that can run connected to the grid or separately from it.",
+      "aliases": []
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "David Magid",
+      "kind": "person"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "kind": "person"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What maturity must a project reach to take part in PJM's emergency auction? Magid refers listeners to links.",
+    "Who pays for the 15-year contracts, and would they lower customer bills, as Thanjan hopes?",
+    "What happens under a fixed accreditation if a technology's measured value to the grid falls during the 15 years?"
+  ]
+}

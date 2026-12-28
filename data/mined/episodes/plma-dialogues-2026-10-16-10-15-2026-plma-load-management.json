@@ -1,0 +1,324 @@
+{
+  "episode_id": "plma-dialogues-2026-10-16-10-15-2026-plma-load-management",
+  "one_liner": "Two load management specialists set virtual power plants against hourly prices and mostly agree: control suits homes and feeder emergencies, prices suit large customers who already manage their energy, and each should borrow from the other.",
+  "summary": "This is a short follow-up to two debates held by PLMA, a load management industry group. Eric Van Orden moderates; he and John Powers are PLMA board members, and Ari Cornelis of Cadmus is a member. Virtual power plants here mean utility control of customer devices, and dynamic rates mean prices such as day-ahead hourly ones. Powers says hourly pricing gets too little attention. Customers already know surge and happy hour prices, and with enough automation hourly rates let them save in ways that control programs cannot. Cornelis wants the gap narrowed: control programs should be open to any device and recruit capacity at a stated price, while rates should reflect local distribution limits as well as wholesale prices. Both hold that grid benefits depend on what customers get, since unhappy customers leave. Powers thinks a price signal is more likely to persist in a system emergency, but grants that prices do not work well down at feeder level, where switching devices off directly beats losing the feeder. Cornelis raises Griddy, the Texas retailer whose customers faced prices near $10 per kWh in February 2021 and which went bankrupt. Powers replies that tariffs can be revenue neutral with capped prices, and that either approach can be designed badly. They end in agreement that homes and small businesses mostly fit control programs and large customers fit prices, with exceptions. No measured results are cited.",
+  "why_it_matters": "It offers a simple sorting rule for flexible load programs: who controls the equipment well enough to act on a price, and at what level of the grid the problem sits. That helps a utility or regulator decide where to spend on dispatch platforms and where to change rates. The episode has no data on load response, so it frames the question rather than settling it.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Eric Van Orden",
+      "role": "PLMA board member and moderator",
+      "org": "Resource Innovations"
+    },
+    {
+      "name": "John Powers",
+      "role": "PLMA board member, speaking for dynamic rates (company name as transcribed)",
+      "org": "Alexity"
+    },
+    {
+      "name": "Ari Cornelis",
+      "role": "PLMA member, speaking for virtual power plants (surname as transcribed)",
+      "org": "Cadmus Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:28",
+      "title": "Two approaches defined",
+      "summary": "Utility control of devices against day-ahead or hourly prices."
+    },
+    {
+      "at": "00:02:41",
+      "title": "The case for hourly prices",
+      "summary": "Powers says customers already understand varying prices and can respond with automation."
+    },
+    {
+      "at": "00:04:52",
+      "title": "Narrowing the gap",
+      "summary": "Cornelis wants control programs to act more like rates and rates more like control programs."
+    },
+    {
+      "at": "00:07:00",
+      "title": "Customer benefit and grid benefit",
+      "summary": "Persistence of response, emergencies and the limits of prices at feeder level."
+    },
+    {
+      "at": "00:09:45",
+      "title": "The Griddy lesson",
+      "summary": "Extreme bills in Texas in 2021 and how rate design can prevent them."
+    },
+    {
+      "at": "00:13:03",
+      "title": "Which customers fit which tool",
+      "summary": "Homes and small firms lean to control, large firms to prices."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Customers would find day-ahead hourly electricity prices familiar, Powers argues, because they already deal with time-of-use rates, surge pricing and changing travel fares; with enough automation, hourly prices become an advantage.",
+      "kind": "opinion",
+      "speaker": "John Powers",
+      "at": "00:04:52",
+      "quote": "it's not that much of a leap to say with sufficient automation, day ahead hourly pricing is an advantage to the customer",
+      "concepts": [
+        "Dynamic Pricing",
+        "Time-of-Use Rate",
+        "Critical Peak Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Day-ahead hourly prices shift load in closer line with the utility's true cost of power than classic virtual power plant designs do, in Powers's view, and the industry underrates them.",
+      "kind": "opinion",
+      "speaker": "John Powers",
+      "at": "00:03:47",
+      "quote": "deliver load shifting that's much more in line with the true costs of power that the utility faces",
+      "concepts": [
+        "Dynamic Pricing",
+        "Load Flexibility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plants would improve by acting more like rates: open to any device or maker, with the utility stating the price it will pay for capacity and managing the result as one aggregated resource, Cornelis says.",
+      "kind": "opinion",
+      "speaker": "Ari Cornelis",
+      "at": "00:05:59",
+      "quote": "setting the price that you want to pay for uh a resource and you're recruiting it",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dynamic rates would be more useful if they reflected constraints on the local distribution system and not only bulk wholesale prices, according to Cornelis.",
+      "kind": "opinion",
+      "speaker": "Ari Cornelis",
+      "at": "00:07:00",
+      "quote": "trying to make rates dynamically represent distribution constraints, not just uh bulk system uh uh wholesale prices",
+      "concepts": [
+        "Dynamic Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid benefits from flexible load come only from customer benefits, both debaters hold, because participants who are unhappy drop out and the resource is then missing when it is needed.",
+      "kind": "mechanism",
+      "speaker": "John Powers",
+      "at": "00:08:01",
+      "quote": "in an emergency, you don't want to discover that your customers have dropped out of the program",
+      "concepts": [
+        "Load Flexibility",
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Powers expects a price signal to persist better in a system-wide emergency than a virtual power plant, whose effect can vary with weather and with several event days in a row that push customers to leave.",
+      "kind": "opinion",
+      "speaker": "John Powers",
+      "at": "00:08:01",
+      "quote": "the price signal is more likely to be persistent in an emergency at a system level",
+      "concepts": [
+        "Dynamic Pricing",
+        "Virtual Power Plant",
+        "Emergency Demand Response"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Prices are a poor tool at feeder level in an emergency, Powers concedes; turning equipment off directly, even if customers dislike it, is better than losing the whole feeder.",
+      "kind": "opinion",
+      "speaker": "John Powers",
+      "at": "00:08:01",
+      "quote": "turning stuff off directly even if it is not the most customer friendly thing to do it's better than losing the whole feeder",
+      "concepts": [
+        "Direct Load Control",
+        "Emergency Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Griddy, a Texas retailer that passed real-time wholesale prices to homes, left customers with bills of thousands of dollars in the February 2021 winter storm, when prices neared $10 per kWh as Cornelis recalls, and then went bankrupt.",
+      "kind": "fact",
+      "speaker": "Ari Cornelis",
+      "at": "00:10:51",
+      "quote": "Customers were paying, I think it approached $10 a kilowatt-hour",
+      "concepts": [
+        "Dynamic Pricing",
+        "Winter Storm Uri",
+        "Retail Electric Provider"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Future dynamic pricing needs built-in protection for vulnerable customers who lack the technology or tools to react to extreme prices, Cornelis argues from the Griddy case.",
+      "kind": "opinion",
+      "speaker": "Ari Cornelis",
+      "at": "00:10:51",
+      "quote": "have better protection for for potentially vulnerable customers who who maybe don't have the technology or the right tools",
+      "concepts": [
+        "Dynamic Pricing",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A retail day-ahead hourly tariff can be designed to be revenue neutral for customers who do not shift load, which means limiting prices so they do not pass through extreme market levels, Powers says.",
+      "kind": "mechanism",
+      "speaker": "John Powers",
+      "at": "00:12:01",
+      "quote": "it's completely possible to design a retail tariff that is revenue neutral under no shifting for day-a-head hourly pricing",
+      "concepts": [
+        "Dynamic Pricing",
+        "Rate Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential and small commercial customers generally suit virtual power plants, which hand control to a third party, while large commercial and industrial customers with energy management systems and staff suit dynamic rates; Cornelis notes exceptions both ways.",
+      "kind": "opinion",
+      "speaker": "Ari Cornelis",
+      "at": "00:14:11",
+      "quote": "they're well positioned uh uh to to implement the types of strategies that that they would need to successfully adapt to uh dynamic rates",
+      "concepts": [
+        "Virtual Power Plant",
+        "Dynamic Pricing",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The best guide to choosing between prices and outside control is how well a customer controls its own energy assets, Powers says: good control favors prices, poor control favors letting someone else do it.",
+      "kind": "opinion",
+      "speaker": "John Powers",
+      "at": "00:14:11",
+      "quote": "the biggest determining factor is how good the customers own control of their energy is",
+      "concepts": [
+        "Dynamic Pricing",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Real-time price faced by Griddy customers in the February 2021 storm, as recalled",
+      "value": "approached 10",
+      "unit": "$/kWh",
+      "as_of": "2021-02",
+      "region": "Texas",
+      "speaker": "Ari Cornelis",
+      "at": "00:10:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Who controls the asset well",
+      "explanation": "Choose the tool by the customer's own ability to act. Where energy use is already well controlled, send a price and let the customer set thresholds. Where it is not, let a third party run the devices.",
+      "speaker": "John Powers",
+      "at": "00:14:11"
+    },
+    {
+      "name": "Converge the two designs",
+      "explanation": "Improve each approach by giving it the other's strength: control programs that recruit any device at a posted price, and rates that carry local grid signals.",
+      "speaker": "Ari Cornelis",
+      "at": "00:05:59"
+    },
+    {
+      "name": "Match the tool to the level of the grid",
+      "explanation": "Prices can work for system-wide needs, but a single overloaded feeder calls for direct control, because prices are hard to make work at that level.",
+      "speaker": "John Powers",
+      "at": "00:08:01"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether hourly prices suit residential customers",
+      "position": "Customers already understand varying prices and gain from hourly rates once automation is in place.",
+      "against": "Cornelis's view that many homes would struggle if put on a day-ahead dynamic rate by default",
+      "speaker": "John Powers",
+      "at": "00:04:52"
+    },
+    {
+      "topic": "What the Griddy failure shows",
+      "position": "One badly designed product should not discredit dynamic pricing, since control programs can be badly designed too.",
+      "against": "The use of Griddy as a warning against dynamic pricing, raised by Cornelis",
+      "speaker": "John Powers",
+      "at": "00:12:01"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Dynamic Pricing",
+    "Time-of-Use Rate",
+    "Critical Peak Pricing",
+    "Load Flexibility",
+    "Demand Response",
+    "Direct Load Control",
+    "Emergency Demand Response",
+    "DER Aggregation",
+    "Rate Design",
+    "Winter Storm Uri",
+    "Retail Electric Provider",
+    "Energy Affordability"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Eric Van Orden",
+      "kind": "person"
+    },
+    {
+      "name": "John Powers",
+      "kind": "person"
+    },
+    {
+      "name": "Ari Cornelis",
+      "kind": "person"
+    },
+    {
+      "name": "PLMA",
+      "kind": "organization"
+    },
+    {
+      "name": "Resource Innovations",
+      "kind": "company"
+    },
+    {
+      "name": "Cadmus Group",
+      "kind": "company"
+    },
+    {
+      "name": "Griddy",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "PLMA conference and webinar debates on virtual power plants and dynamic rates (2026)",
+      "author": "PLMA",
+      "at": "00:01:28"
+    }
+  ],
+  "open_questions": [
+    "How large and how lasting is the load response to day-ahead hourly prices compared with virtual power plant dispatch for similar customers?",
+    "How could a retail rate signal a constraint on a single feeder without confusing customers?",
+    "What price limits protect households while leaving enough reason to shift load?",
+    "How much home automation is needed before a default hourly rate would work for most residential customers?"
+  ]
+}

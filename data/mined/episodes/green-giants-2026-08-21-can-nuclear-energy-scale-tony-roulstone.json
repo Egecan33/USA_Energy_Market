@@ -1,0 +1,634 @@
+{
+  "episode_id": "green-giants-2026-08-21-can-nuclear-energy-scale-tony-roulstone",
+  "one_liner": "Cambridge lecturer and former Rolls-Royce nuclear head Tony Roulstone argues that small reactors cost more if built the old way, and pay off only with standard designs, factory-made modules and a steady run of repeat units.",
+  "summary": "Wes Ashworth interviews Tony Roulstone, who teaches nuclear engineering at Cambridge and formerly ran Rolls-Royce's nuclear engineering business. Roulstone starts with an aerospace failure: Rolls-Royce could not deliver digital engine controls, so 747s sat in Seattle without engines, and the cure was to raise systems engineers in the organization. He says nuclear has a similar problem of delivery, not physics. A large plant is as complex as a 747 but is built in a field, by people who have mostly never done it before. France in the 1980s and Korea more recently did well because the same crews repeated similar designs. The industry answered cost problems with bigger reactors, yet statisticians could not find economies of scale in about 100 US units, perhaps because larger ones take longer and overheads consume the savings. Small reactors do not escape this automatically: built in the traditional way, they would cost more than large ones. His case rests on three steps in order: radical standardization, modularization that moves work into factories, and production learning from a steady flow of units. Smaller unit cost also makes finance easier. He is optimistic because he expects GE and Rolls-Royce, his former employer, to get close to a minimum order book, and because private equity has arrived. He then reviews gas-cooled, liquid-metal and molten salt reactors, blames Chernobyl on an unstable design and poor safety management, and rejects a choice between nuclear and renewables, expecting at least 50% renewables almost everywhere. His test for 2035 is predictability: cost within 10% and delivery on the promised date. His cost figures for small reactors are rough, and he gives no example of a series already built this way.",
+  "why_it_matters": "It gives a clear test for small modular reactor claims: ask about the order book, the share of work done in factories and design freeze, not about reactor size. Roulstone's points that economies of scale did not show up in US cost data, and that the nuclear data show no learning, cut against both large-reactor and small-reactor sales pitches. He formerly ran a business at one of the vendors he praises, and several figures are recalled from memory.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "project-finance-development",
+    "coal-nuclear-fuel"
+  ],
+  "guests": [
+    {
+      "name": "Tony Roulstone",
+      "role": "Lecturer in nuclear engineering; former Group Managing Director of Rolls-Royce Nuclear Engineering",
+      "org": "University of Cambridge"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:32",
+      "title": "The missing engine controls",
+      "summary": "A failure to deliver digital engine controls at Rolls-Royce was solved by reorganizing around systems engineering."
+    },
+    {
+      "at": "00:07:53",
+      "title": "Building a 747 in a field",
+      "summary": "Large reactors are as complex as aircraft but are built on site by new teams, which makes work slow and unproductive."
+    },
+    {
+      "at": "00:11:06",
+      "title": "What France, Korea and China repeated",
+      "summary": "Experienced crews moving between similar plants learned the practice and the paperwork."
+    },
+    {
+      "at": "00:14:53",
+      "title": "Why smaller is not automatically cheaper",
+      "summary": "Scaling did not show up in US cost data, and small reactors need standardization, modules and learning to pay off."
+    },
+    {
+      "at": "00:24:36",
+      "title": "Order books for light water SMRs",
+      "summary": "Roulstone expects GE and Rolls-Royce to get close to a minimum order level, with others behind them."
+    },
+    {
+      "at": "00:27:20",
+      "title": "127 projects and private money",
+      "summary": "Many small reactor projects are privately funded instead of waiting for governments."
+    },
+    {
+      "at": "00:29:33",
+      "title": "Three families of advanced reactors",
+      "summary": "Gas-cooled, liquid-metal and molten salt designs, with their advantages and how much experience exists for each."
+    },
+    {
+      "at": "00:35:31",
+      "title": "Lessons from Chernobyl",
+      "summary": "An unstable design and poor safety management caused the accident; WANO was formed to share experience."
+    },
+    {
+      "at": "00:40:02",
+      "title": "Nuclear with renewables",
+      "summary": "Roulstone expects at least half of future supply to be renewable and wants every tool used."
+    },
+    {
+      "at": "00:42:09",
+      "title": "The 2035 test",
+      "summary": "Success means that ordering a reactor is routine, with cost and schedule close to what was promised."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Large nuclear sites are unproductive because crews compete for access and wait for materials, paperwork and inspectors; Hinkley Point C has 13,000 people on site and is the first UK reactor build in 30 years.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:07:53",
+      "quote": "The site is very unproductive because you can't get access",
+      "concepts": [
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "France built 30 three-loop and 24 four-loop Westinghouse-type reactors in a program that Roulstone dates to the 1980s, at four or five years each, because the same crews moved between similar sites and learned the practice.",
+      "kind": "fact",
+      "speaker": "Tony Roulstone",
+      "at": "00:11:06",
+      "quote": "in the 1980s the French built 30 3 Loop Westinghouse PWRs and 24 4 Loop Westinghouse PWRs",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Korea adapted one American design and generally built one reactor a year, with four or six very similar units on a site, and the know-how sat with welders, planners, schedulers and inspectors, not physicists.",
+      "kind": "fact",
+      "speaker": "Tony Roulstone",
+      "at": "00:11:06",
+      "quote": "they built one of these a year generally on very similar sites",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roulstone says a small reactor built in the traditional way, with concrete, rebar and wiring assembled on site, would cost more than a large one; smaller size alone does not make nuclear cheaper.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "actually they will cost more than large reactor",
+      "concepts": [
+        "Small Modular Reactor",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Statisticians who examined the cost of about 100 US reactors could not find the economies of scale that designers assume, according to Roulstone.",
+      "kind": "fact",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "when we look at the economies of scale in the cost of the 100 reactors we build in the States, we can't find it",
+      "concepts": [
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One explanation for missing economies of scale is that larger reactors take longer to build, so the standing army of administrators and overheads consumes any saving and the final bill is no less.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "because you have this standing army of administrators and overheads any cost savings get consumed by the longer duration",
+      "concepts": [
+        "Overnight Capital Cost",
+        "Interest During Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The economic case for small modular reactors rests on three linked steps: radical standardization, modularization to move work into factories, and production learning from a steady series; without the first, the other two do not follow.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "these three ideas, standardization, breaking to bits of modularization and production learning, which means you have to have a series of these things going forward",
+      "concepts": [
+        "Small Modular Reactor",
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US built 101 reactors in the 1970s and 1980s, and Roulstone says that, apart from a couple such as the Diablo Canyon units, nearly all differ, even at the same site and from the same vendor.",
+      "kind": "fact",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "there's 101 reactors built in the 1970s and 80s",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Factory-made parts such as vessels, turbines, control systems and fuel make up only about 25% of the cost of a reactor unit today, so modularization has to reach further, including steelwork, concrete and rebar.",
+      "kind": "number",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "this is only probably 25% of the cost of the unit",
+      "concepts": [
+        "Small Modular Reactor",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "At Hinkley Point, inspectors were said to have found 70,000 rebar spacing anomalies, each needing a computer analysis that cost several thousand pounds; Roulstone multiplies this to about half a billion pounds, though the tolerances proved acceptable.",
+      "kind": "number",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "they said there were 70,000 anomalies where the rebar wasn't spaced correctly",
+      "concepts": [
+        "Overnight Capital Cost"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Nuclear cost data show no evidence of learning, which Roulstone puts down to long gaps between units: with a year between repeats, whatever was learned is forgotten.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "if you have a year between things, any learning is lost, is forgotten",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large reactors cost $10 billion to $15 billion a unit, while a small one might cost a couple of billion and take three or four years instead of ten, so half a dozen small units could be financed in place of one large one.",
+      "kind": "number",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "large reactors cost 10 or 15 billion dollars a unit",
+      "concepts": [
+        "Small Modular Reactor",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Innovation in light water small reactors is in how they are produced, not in reactor technology, which has about 18,000 reactor-years of operation behind it.",
+      "kind": "opinion",
+      "speaker": "Tony Roulstone",
+      "at": "00:24:36",
+      "quote": "Fundamentally it's about how you change the production approach",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A reactor vendor needs a minimum order book before it can pay for development, set-up and a supply chain; Roulstone notes that Rolls-Royce would not launch an aircraft engine without an order for 500.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:24:36",
+      "quote": "we didn't launch an engine unless we had an order for 500",
+      "concepts": [
+        "Small Modular Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Roulstone counts GE orders for four units in Canada and others in Poland and perhaps Slovakia, and Rolls-Royce orders for three in the UK, six in the Czech Republic and three in Sweden; he does not separate firm orders from agreements.",
+      "kind": "fact",
+      "speaker": "Tony Roulstone",
+      "at": "00:24:36",
+      "quote": "GE have got an order for four in Canada they're building",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The World Nuclear Association's tracker listed 127 serious small reactor projects worldwide when Roulstone last looked, covering light water and advanced designs, and he expects that not all of them will succeed.",
+      "kind": "number",
+      "speaker": "Tony Roulstone",
+      "at": "00:27:20",
+      "quote": "127 small reactor projects that have been done seriously around the world",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Private equity is the new factor in nuclear finance, replacing a model of waiting for government money; Roulstone's example is microreactor developer Valar, which he says raised a billion dollars in an IPO with about 50 staff.",
+      "kind": "fact",
+      "speaker": "Tony Roulstone",
+      "at": "00:27:20",
+      "quote": "they've just gone and done an IPO and raised a billion dollars",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "High-temperature gas-cooled reactors use TRISO fuel, whose ceramic layers retain fission products and melt at around 3,000 degrees Celsius, and their low power density lets the reactor shut itself down after a power disturbance.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:29:33",
+      "quote": "you have a power change but you don't do anything about it, actual reactor shuts itself down",
+      "concepts": [
+        "Tristructural Isotropic Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "X-energy's Texas project with Dow uses reactors of slightly under 100 MW electric, and Dow wants both the power and process heat at perhaps 700 to 800 degrees Celsius for petrochemicals.",
+      "kind": "fact",
+      "speaker": "Tony Roulstone",
+      "at": "00:29:33",
+      "quote": "they want to use some of the process heat for some of their petrochemicals",
+      "concepts": [
+        "Tristructural Isotropic Fuel",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sodium-cooled fast reactors can breed new fuel and stay liquid over a wide temperature range, but sodium burns in air and releases hydrogen in water; molten salt avoids that hazard but has very little operating experience.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:29:33",
+      "quote": "the sodium-cooled fast reactors have this thing you have to protect against, but the molten salt ones don't",
+      "concepts": [
+        "Nuclear Fuel Cycle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roulstone says TerraPower's Natrium has its ticket from the US regulator and real work under way at its site, which he places in Wisconsin, while Oklo is further behind.",
+      "kind": "fact",
+      "speaker": "Tony Roulstone",
+      "at": "00:29:33",
+      "quote": "It's got a ticket from the NRC. They're actually building and doing real work",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Chernobyl had two causes: a reactor that was not stable in all conditions, where inserting control rods could raise power, and a weak safety organization that ran an experiment outside the operating limits.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:35:31",
+      "quote": "there was a fundamental design fault of not having a stable reactor",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Roulstone expects at least 50% renewables in pretty well every future energy system, with storage becoming a more acute issue above that level, and says heat, industry and transport also need nuclear.",
+      "kind": "forecast",
+      "speaker": "Tony Roulstone",
+      "at": "00:40:02",
+      "quote": "If you go above 50%, the storage issue becomes more acute",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For nuclear to be financeable it has to deliver on the promised schedule and within plus or minus 10% of the promised cost, because utilities cannot wait and lateness ruins the financiers' business case.",
+      "kind": "opinion",
+      "speaker": "Tony Roulstone",
+      "at": "00:42:09",
+      "quote": "we've got to do X plus or minus 10 percent",
+      "concepts": [
+        "Overnight Capital Cost",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Workers on site at Hinkley Point C",
+      "value": "13,000",
+      "unit": "people",
+      "as_of": "2026",
+      "region": "United Kingdom",
+      "speaker": "Tony Roulstone",
+      "at": "00:07:53"
+    },
+    {
+      "metric": "French three-loop reactors built, dated by Roulstone to the 1980s",
+      "value": "30",
+      "unit": "reactors",
+      "as_of": null,
+      "region": "France",
+      "speaker": "Tony Roulstone",
+      "at": "00:11:06"
+    },
+    {
+      "metric": "French four-loop reactors built, dated by Roulstone to the 1980s",
+      "value": "24",
+      "unit": "reactors",
+      "as_of": null,
+      "region": "France",
+      "speaker": "Tony Roulstone",
+      "at": "00:11:06"
+    },
+    {
+      "metric": "EPR reactor size",
+      "value": "1,700",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Europe",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "Share of reactor unit cost made in factories",
+      "value": "probably 25",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "Rebar anomalies reported at Hinkley Point",
+      "value": "70,000",
+      "unit": "anomalies",
+      "as_of": null,
+      "region": "United Kingdom",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "Cost of analyzing the rebar anomalies, Roulstone's estimate",
+      "value": "about 0.5",
+      "unit": "billion GBP",
+      "as_of": null,
+      "region": "United Kingdom",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "Cost of a large reactor",
+      "value": "10 to 15",
+      "unit": "billion $ per unit",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "Cost of a small modular reactor, rough figure",
+      "value": "a couple",
+      "unit": "billion $ per unit",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "Build time claimed for a small modular reactor",
+      "value": "3 to 4",
+      "unit": "years",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "Light water reactor operating experience, excluding submarines",
+      "value": "18,000",
+      "unit": "reactor-years",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Tony Roulstone",
+      "at": "00:24:36"
+    },
+    {
+      "metric": "Small reactor projects in the World Nuclear Association tracker",
+      "value": "127",
+      "unit": "projects",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Tony Roulstone",
+      "at": "00:27:20"
+    },
+    {
+      "metric": "Renewable share expected in future energy systems",
+      "value": "at least 50",
+      "unit": "percent",
+      "as_of": null,
+      "region": "World",
+      "speaker": "Tony Roulstone",
+      "at": "00:40:02"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Building a 747 in a field",
+      "explanation": "Compare where complex things get built. An aircraft moves along a line where tools, parts and paperwork come to trained people. A large reactor makes new teams go and find all of these on a crowded site.",
+      "speaker": "Tony Roulstone",
+      "at": "00:07:53"
+    },
+    {
+      "name": "Standardize, modularize, then learn",
+      "explanation": "The order matters. A fixed design makes factory modules possible, and a steady flow of the same modules makes learning possible. A vendor who still customizes each unit cannot claim the later savings.",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "name": "Collective forgetting",
+      "explanation": "Learning curves need a short gap between repeats. When months or a year pass, people move on and the team starts again, so count the time between units as well as the number of units.",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "name": "Predictability as the scaling test",
+      "explanation": "An industry has scaled when buying its product is no big deal: it arrives close to the promised date and cost, and explaining exceptional circumstances is no longer acceptable.",
+      "speaker": "Tony Roulstone",
+      "at": "00:42:09"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The UK government's order for three Rolls-Royce small modular reactors will probably grow to six or twelve.",
+      "speaker": "Tony Roulstone",
+      "at": "00:24:36",
+      "quote": "they've got order for three in the UK from the UK government but they'll probably be six or twelve",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Economies of scale in nuclear",
+      "position": "The benefit of ever larger reactors does not show up in cost data, because longer construction consumes any saving.",
+      "against": "Reactor designers at the big design houses, who say anything small will cost more",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53"
+    },
+    {
+      "topic": "Nuclear or renewables",
+      "position": "It is both: future systems will be at least half renewable, and every tool is needed to cut emissions from power, heat, industry and transport.",
+      "against": "People who frame nuclear and renewable energy as opposing camps",
+      "speaker": "Tony Roulstone",
+      "at": "00:40:02"
+    }
+  ],
+  "concepts": [
+    "Small Modular Reactor",
+    "Microreactor",
+    "Overnight Capital Cost",
+    "Learning Rate",
+    "First-of-a-Kind Plant",
+    "Interest During Construction",
+    "Tristructural Isotropic Fuel",
+    "Nuclear Fuel Cycle",
+    "Clean Firm Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Modular Nuclear Construction",
+      "definition": "Designing a reactor from the outset so that large parts of it are made as modules in factories and only assembled on site, which moves labor to a controlled setting and allows learning between units.",
+      "aliases": [
+        "design for modular manufacture",
+        "reactor modularization"
+      ]
+    },
+    {
+      "name": "Molten Salt Reactor",
+      "definition": "An advanced reactor cooled by molten fluoride or chloride salt, with fuel either dissolved in the salt or held in tubes or particles, which operates at high temperature with little operating experience so far.",
+      "aliases": [
+        "MSR",
+        "molten salt reactors"
+      ]
+    },
+    {
+      "name": "High-Temperature Gas-Cooled Reactor",
+      "definition": "An advanced reactor cooled by gas such as helium that runs hotter than light water designs, usually with coated ceramic particle fuel, and can supply industrial process heat as well as power.",
+      "aliases": [
+        "HTGR",
+        "high temperature gas reactor"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Tony Roulstone",
+      "kind": "person"
+    },
+    {
+      "name": "Rolls-Royce",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova Hitachi Nuclear Energy",
+      "kind": "company"
+    },
+    {
+      "name": "X-energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dow",
+      "kind": "company"
+    },
+    {
+      "name": "TerraPower",
+      "kind": "company"
+    },
+    {
+      "name": "Oklo",
+      "kind": "company"
+    },
+    {
+      "name": "Holtec International",
+      "kind": "company"
+    },
+    {
+      "name": "NuScale Power",
+      "kind": "company"
+    },
+    {
+      "name": "Valar Atomics",
+      "kind": "company"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Tennessee Valley Authority",
+      "kind": "agency"
+    },
+    {
+      "name": "World Nuclear Association",
+      "kind": "organization"
+    },
+    {
+      "name": "World Association of Nuclear Operators",
+      "kind": "organization"
+    },
+    {
+      "name": "University of Cambridge",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "World Nuclear Association tracker of small modular reactor projects",
+      "author": "World Nuclear Association",
+      "at": "00:27:20"
+    },
+    {
+      "kind": "paper",
+      "title": "Statistical studies of economies of scale in US reactor costs",
+      "author": null,
+      "at": "00:14:53"
+    }
+  ],
+  "open_questions": [
+    "What does a factory-built small reactor cost per kilowatt once several identical units are complete?",
+    "How many identical orders does a vendor need before a supply chain and learning pay off?",
+    "Will utilities and regulators accept one frozen design across sites and countries?",
+    "How much of the concrete and rebar work can really move into factories under seismic rules?",
+    "Which molten salt configuration, if any, will prove practical?",
+    "Is TerraPower's Natrium site in Wisconsin, as Roulstone says? The state looks doubtful and should be checked against the NRC docket."
+  ]
+}

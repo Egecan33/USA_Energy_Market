@@ -1,0 +1,711 @@
+{
+  "episode_id": "cob-tuesday-2026-02-04-its-bad-that-residential-prices-are",
+  "one_liner": "Utility investor Jim Murchie argues that most of the ten-year rise in US residential rates sits in distribution and other costs, and that data centers can lower rates in cost-plus states while raising them in deregulated ones.",
+  "summary": "Jim Murchie runs Energy Income Partners, which mostly owns regulated monopolies and pipelines, so his case for cost-plus utilities matches his holdings. He starts with history. Nuclear cost overruns in the 1970s and 1980s pushed wholesale power to about 6 cents/kWh, large customers threatened to leave, utilities stopped investing, and deregulated wholesale markets followed. Merchant gas plants were then overbuilt, which left spare capacity that later backed up wind and solar. Wholesale power is still about 6 cents, so in real terms it is down by about two thirds, while delivery has gone from a third to two thirds of a residential bill. Over ten years the average residential rate rose about 4.5 cents to 17.5 cents, and he says generation and transmission together explain only 1.5 cents of it. The rest is a third bucket holding line work, storms, taxes, customer service and state programs, which tracks the cost of living across states. On data centers he splits the country. In 35 vertically integrated states price is average cost over volume, so large new load can lower bills. In 15 deregulated states and the District of Columbia the marginal plant sets the price, and industrial prices there rose about 3 cents in four years while the other group stayed nearly flat. Merchant owners will not build without long-term contracts, which is why the White House is pressing hyperscalers to sign them. He agrees with the energy secretary that the country has a peaking problem more than a supply problem, points to about 100 GW of backup engines, and closes with a proposal he has put to FERC: let utilities keep part of any operating savings for five years.",
+  "why_it_matters": "The same data center can push rates down in one state and up in another, so any claim about its bill impact needs the market structure stated first. Murchie's split of the bill also moves attention from generation to distribution, storm, tax and program costs. The figures are his firm's reading of Department of Energy data, and his firm invests mainly in regulated utilities and pipelines.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "utilities-finance",
+    "wholesale-design",
+    "demand-load-growth",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Jim Murchie",
+      "role": "Co-founder, co-portfolio manager and CEO",
+      "org": "Energy Income Partners"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:12",
+      "title": "Market recap",
+      "summary": "Michael Bradley reviews volatile oil, gas and bitcoin prices, a steady 10-year yield and a shift from tech toward cyclical stocks."
+    },
+    {
+      "at": "00:06:21",
+      "title": "Investing in regulated monopolies",
+      "summary": "Murchie explains why his firm holds cost-plus utilities and pipelines, and covers his path through BP, Sanford Bernstein, Tiger Management and a long-short fund."
+    },
+    {
+      "at": "00:17:00",
+      "title": "How deregulated wholesale power came about",
+      "summary": "Nuclear overruns, departing industrial customers, a stop in utility investment, Enron-era tightness and then a merchant gas overbuild."
+    },
+    {
+      "at": "00:24:41",
+      "title": "Three buckets of a residential bill",
+      "summary": "Generation about 7.5 cents, transmission about 1.5 cents and distribution about 8 cents, with most of the ten-year increase in the last one."
+    },
+    {
+      "at": "00:32:38",
+      "title": "Why states differ",
+      "summary": "Distribution costs track the cost of living, growing demand spreads fixed costs in Texas, and items such as Connecticut's public benefits charge fall into the third bucket."
+    },
+    {
+      "at": "00:39:27",
+      "title": "Data centers under two market structures",
+      "summary": "Average cost over volume sets price in vertically integrated states, the marginal unit sets it in deregulated ones."
+    },
+    {
+      "at": "00:46:38",
+      "title": "Incentives to build",
+      "summary": "Merchant shareholders resist uncontracted plants, utility shareholders want a growing investment base, and hyperscalers go to vertically integrated states."
+    },
+    {
+      "at": "00:51:47",
+      "title": "The White House and long-term contracts",
+      "summary": "Murchie reads the push on hyperscalers as fear of blackouts, with nuclear deals as the first examples."
+    },
+    {
+      "at": "00:56:17",
+      "title": "Behind the meter, backup power and peaks",
+      "summary": "Hyperscalers want the grid but build backup engines; low average utilization shows the stress is at the peaks."
+    },
+    {
+      "at": "01:03:28",
+      "title": "Bill transparency, incentives and the value of reliability",
+      "summary": "States label bill items differently; Murchie proposes shared operating savings and describes the value of avoided outages in Florida."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Jim Murchie says US wholesale power costs about 6 cents/kWh at the plant gate, roughly what it cost in the mid-1980s, so after 3.3 times general inflation it is down by about two thirds in real terms over 40 years.",
+      "kind": "number",
+      "speaker": "Jim Murchie",
+      "at": "00:24:41",
+      "quote": "wholesale price of electricity adjusted for inflation are down by 2/3 over the last 40 years",
+      "concepts": [
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the mid-1980s power was about two thirds of a US residential customer's cost and delivery one third; Murchie says the shares have since flipped, because monopoly poles and wires costs kept growing with inflation.",
+      "kind": "fact",
+      "speaker": "Jim Murchie",
+      "at": "00:24:41",
+      "quote": "So 2/3 of the cost back then to a residential customer was the power and one/ird was delivery. Those have completely flipped.",
+      "concepts": [
+        "Residential Electric Bill",
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Over the ten years to early 2026 the average US residential rate rose about 4.5 cents, from 13 to 17.5 cents/kWh. Murchie says higher generation and transmission costs together would explain only 1.5 cents of that, even if all of it were blamed on wind and solar.",
+      "kind": "number",
+      "speaker": "Jim Murchie",
+      "at": "00:29:24",
+      "quote": "It would explain only 1.5 of the 4 1.5 cent increase that residential customers on average in the US have experienced",
+      "concepts": [
+        "Residential Electric Bill",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The distribution part of a US residential bill works as a catch-all for everything that is not generation or transmission: line crews, storm repair, accounting, legal, customer service, property taxes, income taxes and state programs.",
+      "kind": "mechanism",
+      "speaker": "Jim Murchie",
+      "at": "00:31:24",
+      "quote": "And so all of that tends to get thrown into that last mile or two on the distribution category.",
+      "concepts": [
+        "Residential Electric Bill",
+        "Storm Cost Recovery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Energy Income Partners reports a 95% correlation between states' electricity distribution costs and their cost-of-living index, after grouping states into ten deciles of five. Murchie's reason is that distribution is labor-heavy while generation and transmission are not.",
+      "kind": "number",
+      "speaker": "Jim Murchie",
+      "at": "00:31:24",
+      "quote": "there is this 95% correlation between the distribution costs of the different states and that state's cost of living index",
+      "concepts": [
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fixed grid costs are divided by kilowatt hours sold, so a state with growing demand such as Texas gets better rate arithmetic than California, where Murchie says demand has not grown or has been shrinking.",
+      "kind": "mechanism",
+      "speaker": "Jim Murchie",
+      "at": "00:33:48",
+      "quote": "We have much better arithmetic in Texas where demand is growing than California where it was shrinking.",
+      "concepts": [
+        "Fixed Cost Offset",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Connecticut let unpaid customer bills build up through COVID to more than $1 billion by Murchie's account, then passed them through in a bill category called public benefits, which is neither generation nor transmission and so lands in the distribution bucket.",
+      "kind": "fact",
+      "speaker": "Jim Murchie",
+      "at": "00:36:27",
+      "quote": "it's like over a billion dollars for a small state like Connecticut",
+      "concepts": [
+        "Societal Benefits Charge",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "States use regulated utilities to fund public programs without raising taxes, but charging for them per kilowatt hour makes the cost regressive, unlike an income tax.",
+      "kind": "opinion",
+      "speaker": "Jim Murchie",
+      "at": "00:38:01",
+      "quote": "The trouble is when you put things on a per kilowatt hour basis, it's a regressive tax",
+      "concepts": [
+        "Volumetric Rate",
+        "Societal Benefits Charge",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thirty-five US states kept vertically integrated cost-plus utilities, while 15 states and the District of Columbia moved generation into competitive markets; Murchie says writing about power prices without separating the two groups misses the most important dynamic.",
+      "kind": "fact",
+      "speaker": "Jim Murchie",
+      "at": "00:41:15",
+      "quote": "15 states today, plus the District of Columbia, chose not to do that.",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Electricity Restructuring",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Over about the last four years industrial power prices were essentially flat in vertically integrated US states, up maybe half a cent per kWh, and rose about 3 cents in deregulated states, according to Energy Income Partners, which uses them as a proxy for wholesale prices.",
+      "kind": "number",
+      "speaker": "Jim Murchie",
+      "at": "00:43:16",
+      "quote": "in the deregulated states, they're up about 3 cents",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In vertically integrated states average cost divided by volume sets the price of power, while in deregulated markets marginal cost sets the price for all output, so the same demand growth can lower rates in the first group and raise them in the second.",
+      "kind": "mechanism",
+      "speaker": "Jim Murchie",
+      "at": "00:45:17",
+      "quote": "The marginal cost sets the price. In vertically integrated states, the average cost divided by volume sets the price.",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Cost-of-Service Regulation",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "At the November 2025 EEI conference AES showed its vertically integrated Indiana utility's rate going from 15 to about 16 or 16.5 cents/kWh over seven to ten years in the base case, and lower in each case with more data center demand.",
+      "kind": "forecast",
+      "speaker": "Jim Murchie",
+      "at": "00:43:16",
+      "quote": "the more data center demand they had, the more the price went down because the denominator was growing faster than the costs",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Data Center",
+        "Fixed Cost Offset"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Merchant power shareholders oppose building plants without a long-term contract after about 15 years of weak profits, and new capacity would shave the price peaks they now earn from; utility shareholders want a larger investment base because it earns an allowed return.",
+      "kind": "mechanism",
+      "speaker": "Jim Murchie",
+      "at": "00:46:38",
+      "quote": "if you even reach for your wallet to build a merchant power plant without a long-term contract I am pulling this trigger",
+      "concepts": [
+        "Independent Power Producer",
+        "Merchant Generation",
+        "Rate Base Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Merchant generators earn more than all of their profit in less than 10% of hours, when prices spike, and mostly just recover operating costs in between, which Murchie gives as the reason they are not driven to add capacity.",
+      "kind": "mechanism",
+      "speaker": "Jim Murchie",
+      "at": "00:48:40",
+      "quote": "Those merchant power guys make over 100% of their profits in less than 10% of the time when those prices spike.",
+      "concepts": [
+        "Merchant Generation",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas created a $10 billion incentive fund through Proposition 7 about two years before this interview to get dispatchable plants built, which Murchie offers as evidence that merchant owners are not driven to add capacity on their own.",
+      "kind": "fact",
+      "speaker": "Jim Murchie",
+      "at": "00:48:40",
+      "quote": "Texas have Prop 7 two years ago that created a $10 billion incentive fund",
+      "concepts": [
+        "Merchant Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meta's Louisiana campus, served by Entergy with combined-cycle gas, starts with a 2.3 GW phase and could reach 4.5 GW, which Murchie puts at nearly 40% of the state's current demand; he calls it the biggest deal signed to date.",
+      "kind": "fact",
+      "speaker": "Jim Murchie",
+      "at": "00:50:41",
+      "quote": "that 4.5 gigawwatts represents nearly 40% of Louisiana's current demand",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Vertically Integrated Utility",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Murchie relays that Entergy tells customers in Mississippi and Louisiana that new load will cut bills 15% with all else equal, and adds that inflation or higher natural gas prices could offset the gain.",
+      "kind": "forecast",
+      "speaker": "Jim Murchie",
+      "at": "00:51:47",
+      "quote": "all else equal people's bills will go down 15%",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Fixed Cost Offset"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Murchie reads the White House push for hyperscalers to sign long-term power contracts as fear of blackouts before the midterm elections, after generators said they would not build without a contract.",
+      "kind": "opinion",
+      "speaker": "Jim Murchie",
+      "at": "00:52:47",
+      "quote": "this administration is is hyper sensitive to any blackouts especially going into the the the midterm elections",
+      "concepts": [
+        "Resource Adequacy",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microsoft's contract with Constellation to restart a Three Mile Island unit was at about 12 cents/kWh by Murchie's account, twice the wholesale price; similar nuclear deals in Ohio and Illinois put a floor under merchant margins.",
+      "kind": "number",
+      "speaker": "Jim Murchie",
+      "at": "00:53:48",
+      "quote": "they signed a contract at about 12 cents a kilowatt hour, two times the wholesale price",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Merchant Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For the most part hyperscalers do not want to rely on power behind the meter: they want the grid's reliability, voltage and frequency support, and every data center now being built also has its own backup power.",
+      "kind": "opinion",
+      "speaker": "Jim Murchie",
+      "at": "00:56:17",
+      "quote": "For the most part, the hyperscalers do not want to have power behind the meter.",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Hyperscale Data Center",
+        "Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Texas law passed in 2025, which Murchie calls Senate Bill 7, lets large loads such as data centers be cut off when the grid is stressed, leaving them to run their own backup generators.",
+      "kind": "fact",
+      "speaker": "Jim Murchie",
+      "at": "00:59:16",
+      "quote": "So, if you're a large load customer like a data center, and the system is stressed like it was just a few days ago, if we need your the power that you're consuming, we're shutting you off.",
+      "concepts": [
+        "Large Load",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US has probably 100 GW of mostly diesel backup engines at factories and data centers, equal to about 10% of dispatchable capacity, but reaching them would take thousands of calls in minutes, and air rules bar units from running when the blackout is not in their own area.",
+      "kind": "number",
+      "speaker": "Jim Murchie",
+      "at": "00:59:16",
+      "quote": "we have probably 100 gawatts, 10% of our dispatchable in, you know, generation capacity",
+      "concepts": [
+        "Emergency Use of Back-up Generators",
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US generation excluding wind and solar runs at 41% average utilization by Murchie's figure, because the system is sized for summer and winter peaks; he agrees with the energy secretary that the country has a peaking problem more than a supply problem.",
+      "kind": "number",
+      "speaker": "Jim Murchie",
+      "at": "01:01:16",
+      "quote": "the utilization rate of of this of the power generation system in this country is 41%",
+      "concepts": [
+        "Peak Demand",
+        "Capacity Factor",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy Income Partners has twice submitted testimony to FERC proposing that utilities keep part of any operating cost savings for five years: customers' bills would fall while the utility's return rose a little.",
+      "kind": "opinion",
+      "speaker": "Jim Murchie",
+      "at": "01:07:36",
+      "quote": "how about if you let them keep some of the cost savings from cutting operating costs for 5 years",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "State-regulated utilities can justify reliability spending that merchant generators cannot, because the benefit goes to the wider economy: Murchie says one day of outage across Florida Power & Light's territory costs $1 billion.",
+      "kind": "mechanism",
+      "speaker": "Jim Murchie",
+      "at": "01:10:02",
+      "quote": "If you're a merchant power producer, you don't capture that benefit. If you're a state regulated utility where all the costs are socialized, you do.",
+      "concepts": [
+        "Grid Resilience",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Average residential electricity rate",
+      "value": "17.5",
+      "unit": "cents/kWh",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:24:41"
+    },
+    {
+      "metric": "Average residential electricity rate ten years earlier",
+      "value": "13",
+      "unit": "cents/kWh",
+      "as_of": "2016",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:29:24"
+    },
+    {
+      "metric": "Average generation charge at trading nodes, citing DOE",
+      "value": "about 7.5",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:24:41"
+    },
+    {
+      "metric": "Transmission part of the residential rate",
+      "value": "about 1.5",
+      "unit": "cents/kWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:26:11"
+    },
+    {
+      "metric": "Distribution part of the residential rate",
+      "value": "about 8",
+      "unit": "cents/kWh",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:28:12"
+    },
+    {
+      "metric": "Fixed cost share of the power system",
+      "value": "about 80, up from at least 50 in the 1980s",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:19:03"
+    },
+    {
+      "metric": "Industrial price change over about four years, deregulated states",
+      "value": "about 3",
+      "unit": "cents/kWh",
+      "as_of": "2026-02",
+      "region": "15 deregulated US states and the District of Columbia",
+      "speaker": "Jim Murchie",
+      "at": "00:43:16"
+    },
+    {
+      "metric": "Industrial price change over about four years, vertically integrated states",
+      "value": "maybe 0.5",
+      "unit": "cents/kWh",
+      "as_of": "2026-02",
+      "region": "35 vertically integrated US states",
+      "speaker": "Jim Murchie",
+      "at": "00:43:16"
+    },
+    {
+      "metric": "Natural gas plant utilization, 10 to 15 years ago",
+      "value": "high 30s to low 40s",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:21:29"
+    },
+    {
+      "metric": "Natural gas plant utilization",
+      "value": "mid to upper 60s",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:22:51"
+    },
+    {
+      "metric": "Meta Louisiana campus, first phase",
+      "value": "2.3",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "Louisiana",
+      "speaker": "Jim Murchie",
+      "at": "00:48:40"
+    },
+    {
+      "metric": "Meta Louisiana campus at full build",
+      "value": "4.5",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "Louisiana",
+      "speaker": "Jim Murchie",
+      "at": "00:50:41"
+    },
+    {
+      "metric": "Wholesale prices during the late January 2026 cold spell, against a normal 5 cents",
+      "value": "20 to 60",
+      "unit": "cents/kWh",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:48:40"
+    },
+    {
+      "metric": "Average utilization of generation excluding wind and solar",
+      "value": "41",
+      "unit": "percent",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "01:01:16"
+    },
+    {
+      "metric": "Backup generation at factories and data centers",
+      "value": "probably 100",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Jim Murchie",
+      "at": "00:59:16"
+    },
+    {
+      "metric": "Cost of one day of outage across the Florida Power & Light footprint",
+      "value": "1",
+      "unit": "$ billion",
+      "as_of": "2026-02",
+      "region": "Florida",
+      "speaker": "Jim Murchie",
+      "at": "01:10:02"
+    },
+    {
+      "metric": "Expected gas storage at the end of the withdrawal season, as most people see it",
+      "value": "1.6 to 1.7",
+      "unit": "Tcf",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:02:07"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Average cost against marginal cost states",
+      "explanation": "Before judging what new load does to rates, ask how price is set. Where price is total cost over volume, a growing denominator pulls it down. Where the marginal unit sets the price for everyone, demand that outruns supply pushes it up.",
+      "speaker": "Jim Murchie",
+      "at": "00:45:17"
+    },
+    {
+      "name": "Three buckets of the bill",
+      "explanation": "Split a residential rate into generation, transmission and everything else, then ask which bucket grew. Murchie finds the public argument is about the first two, while most of the ten-year increase is in the third.",
+      "speaker": "Jim Murchie",
+      "at": "00:29:24"
+    },
+    {
+      "name": "Follow the shareholder's incentive",
+      "explanation": "Two owners of the same type of plant behave differently because one earns an allowed return on what it builds and the other earns from price peaks that new supply would shave. To change behavior, change the incentive.",
+      "speaker": "Jim Murchie",
+      "at": "00:46:38"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The US power system will go through another period of stress like that of late January 2026 in late July and early August 2026.",
+      "speaker": "Jim Murchie",
+      "at": "01:02:27",
+      "quote": "the stress times that we're going through just this last two weeks and we will go through again in late July and early August",
+      "deadline": "2026-08"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What drove residential rate increases",
+      "position": "Generation and transmission explain about a third of the ten-year increase, so most of the public argument is about the smaller part.",
+      "against": "Both sides of the public debate over whether renewables or the gas backup and wires they need are raising bills",
+      "speaker": "Jim Murchie",
+      "at": "00:29:24"
+    },
+    {
+      "topic": "Data centers and power prices",
+      "position": "In vertically integrated states data centers can lower everyone's rate by spreading fixed costs; only in deregulated states does demand ahead of supply raise the price.",
+      "against": "The view Michael Bradley attributes to most residential customers and politicians, that data centers are driving up prices",
+      "speaker": "Jim Murchie",
+      "at": "00:43:16"
+    },
+    {
+      "topic": "Merchant plants' claimed cost advantage",
+      "position": "Gas plants built in the wave after deregulation might have had an edge over similar gas plants but were at a disadvantage to existing coal and nuclear, which with overbuilding and debt led to financial distress.",
+      "against": "Merchant builders such as Calpine that said they had a cost advantage",
+      "speaker": "Jim Murchie",
+      "at": "00:21:29"
+    }
+  ],
+  "concepts": [
+    "Residential Electric Bill",
+    "Energy Affordability",
+    "Electricity Restructuring",
+    "Vertically Integrated Utility",
+    "Cost-of-Service Regulation",
+    "Fixed Cost Offset",
+    "Large Load Rate Impact",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Independent Power Producer",
+    "Merchant Generation",
+    "Rate Base Growth",
+    "Scarcity Pricing",
+    "Power Purchase Agreement",
+    "Behind-the-Meter Generation",
+    "Emergency Use of Back-up Generators",
+    "Reciprocating Internal Combustion Engine",
+    "Peak Demand",
+    "Load Factor",
+    "Performance-Based Regulation",
+    "Societal Benefits Charge",
+    "Volumetric Rate",
+    "Grid Resilience",
+    "Load Growth",
+    "Capacity Factor",
+    "Combined-Cycle Gas Turbine",
+    "Inertia",
+    "Large Load",
+    "Load Flexibility",
+    "Resource Adequacy",
+    "Storm Cost Recovery"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Energy Income Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Jim Murchie",
+      "kind": "person"
+    },
+    {
+      "name": "Michael Bradley",
+      "kind": "person"
+    },
+    {
+      "name": "AES Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "Entergy",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Florida Power & Light",
+      "kind": "company"
+    },
+    {
+      "name": "Calpine",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Power Struggle I: How False Political Narratives Cloud the Drivers of Higher Residential Electricity Prices",
+      "author": "Energy Income Partners",
+      "at": "00:26:11"
+    },
+    {
+      "kind": "report",
+      "title": "Power Struggle II: How Market Structure Affects Wholesale Power Price Increases",
+      "author": "Energy Income Partners",
+      "at": "00:39:27"
+    },
+    {
+      "kind": "podcast",
+      "title": "C.O.B. Tuesday episode with Thomas Popik of the Foundation for Resilient Societies",
+      "author": "Veriten",
+      "at": "00:59:16"
+    }
+  ],
+  "open_questions": [
+    "Murchie says peak US demand is 105% more than at the trough and then speaks of ratios of 1.3 or 1.4 to one in some places. Which figure is right?",
+    "He calls the Texas large load curtailment law Senate Bill 7. Is that the correct bill number?",
+    "How much of the 95% correlation between distribution cost and cost of living survives if the 50 states are not first grouped into deciles?",
+    "In deregulated states, how much of the roughly 3 cent rise in industrial prices comes from data center demand and how much from fuel, retirements and capacity prices?",
+    "Will the Entergy and AES claims that new load lowers bills hold if gas prices rise or the campuses do not reach full build?",
+    "What will the EPA decide on the proposed rules that would let backup engines run when the shortage is outside their own area?"
+  ]
+}

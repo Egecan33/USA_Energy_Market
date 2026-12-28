@@ -1,0 +1,644 @@
+{
+  "episode_id": "arc-energy-ideas-2025-04-29-electricity-demand-ai-and-market-reform",
+  "one_liner": "TransAlta's CEO says Alberta power at about C$38/MWh cannot justify plants that now cost about C$3 million a megawatt, and wants a stable market that also pays for reliability attributes.",
+  "summary": "John Kousinioris, CEO of TransAlta, talks with Jackie Forrest and Peter Tertzakian on April 28, 2025, Canada's election day. After explaining why TransAlta took back its renewables unit, he turns to demand. His company now plans on load growth of 2 to 3 percent a year without data centers, against a past norm of 1 to 1.5 percent. He finds data center forecasts of 40 to 100 gigawatts by about 2030 staggering and doubts the supply chain could deliver even a part of them easily. Transformers that took 50 weeks take 120 or more, prices are up sharply, and manufacturers want money down. A megawatt of any type that cost about C$1.5 million five years ago may now cost C$3 million. In Alberta he sees room for perhaps 1.5 to 2 gigawatts of data centers using underused gas plants, far below the 12 gigawatts in the queue. He then sets out the investment problem. Companies elsewhere in Canada bought from Alberta wind farms regardless of local need, leaving about 25,000 megawatts for a 12,000 megawatt peak and prices too low for new plants. One energy price pays all generators alike, although only some provide inertia, load following and fast starts. TransAlta paused projects worth C$600 to 650 million until the redesign settles, and he stresses rule changes, citing a 2011 coal plant meant to run to 2063 that now burns gas. He doubts carbon capture on gas and an east-west transmission line on cost grounds, and argues that each province should build on its own resources.",
+  "why_it_matters": "It is a clear account, with numbers, of why a merchant generator will not build into an energy-only market that is long on capacity, even when forecasts show large load growth. The same gap between short price signals and multi-year equipment lead times faces other deregulated markets. TransAlta owns gas, hydro and wind in Alberta and would gain from payments for reliability and from data center load on its sites, so his design preferences are also commercial ones.",
+  "signal": 4,
+  "pillars": [
+    "wholesale-design",
+    "demand-load-growth",
+    "generation",
+    "project-finance-development",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "John Kousinioris",
+      "role": "President and CEO",
+      "org": "TransAlta"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:50",
+      "title": "Alberta redesign news",
+      "summary": "The system operator will change its design and delay it, while Bill 52 lets it act without regulator review."
+    },
+    {
+      "at": "00:02:24",
+      "title": "TransAlta's history and structure",
+      "summary": "From a 1911 hydro plant through coal to gas and renewables, and why the renewables unit was bought back."
+    },
+    {
+      "at": "00:08:55",
+      "title": "Load growth and data centers",
+      "summary": "Underlying growth has roughly doubled and data center forecasts imply a build he cannot see being done."
+    },
+    {
+      "at": "00:13:32",
+      "title": "Data centers in Alberta",
+      "summary": "Underused gas plants could serve a limited amount of new load, with grid backup for on-site supply."
+    },
+    {
+      "at": "00:17:50",
+      "title": "Tariffs, transformers and turbine slots",
+      "summary": "Longer waits, higher prices and prepayments on top of tariff uncertainty."
+    },
+    {
+      "at": "00:20:27",
+      "title": "The cost of a megawatt doubles",
+      "summary": "A rule of thumb of C$1.5 million a megawatt has become C$3 million or more."
+    },
+    {
+      "at": "00:22:24",
+      "title": "Provinces and public procurement",
+      "summary": "Most provinces expect shortages, but government tenders carry price and schedule risk."
+    },
+    {
+      "at": "00:27:18",
+      "title": "Alberta's surplus and what the market pays for",
+      "summary": "Corporate-driven renewables created excess capacity, and one price pays for unequal attributes."
+    },
+    {
+      "at": "00:32:46",
+      "title": "Paused projects and missing stability",
+      "summary": "Why TransAlta stopped its late-stage projects and what low prices mean for a new gas plant."
+    },
+    {
+      "at": "00:40:03",
+      "title": "East-west grid, regional advantage and carbon capture",
+      "summary": "He doubts a national line and capture on gas because of cost and the lack of a shared market."
+    }
+  ],
+  "claims": [
+    {
+      "text": "TransAlta's internal forecasts now assume load growth of 2 to 3 percent a year before data centers, up from a long-run norm of 1 to 1.5 percent in Canada and Alberta, with some jurisdictions near 4 percent.",
+      "kind": "number",
+      "speaker": "John Kousinioris",
+      "at": "00:09:37",
+      "quote": "So we're thinking two, three now, and that excludes data centers",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Forecasts seen by TransAlta put data center load growth at 40 to 100 GW by 2029 or 2030, which could take data centers from a very small share of load to 10 to 15 percent. Kousinioris repeats them at face value and doubts they can be built.",
+      "kind": "forecast",
+      "speaker": "John Kousinioris",
+      "at": "00:10:44",
+      "quote": "anywhere between 40 gigawatts to 100 gigawatts by a 2029-2030 timeframe",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Alberta's load queue held about 12 GW of projects in April 2025, about as much as the province's peak demand. Kousinioris doubts it is all real, because an application takes little effort.",
+      "kind": "opinion",
+      "speaker": "John Kousinioris",
+      "at": "00:14:35",
+      "quote": "it doesn't take much to put an application and get in the queue",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Speculative Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "TransAlta estimates that Alberta can add about 1.5 to 2 GW of data centers on existing generation within transmission and reliability limits; it expected the system operator to confirm a figure in May 2025.",
+      "kind": "number",
+      "speaker": "John Kousinioris",
+      "at": "00:14:35",
+      "quote": "it's probably some number less than two gigawatts that you can bring in and kind of manage",
+      "concepts": [
+        "Data Center",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some Alberta gas plants that ran perhaps 80 percent of the time ten years ago now run about 30 percent, and Kousinioris sees serving data centers from that idle capacity as the first place to look for speed to power.",
+      "kind": "mechanism",
+      "speaker": "John Kousinioris",
+      "at": "00:13:32",
+      "quote": "now are running, call it 30% of the time",
+      "concepts": [
+        "Speed to Power",
+        "Capacity Factor",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kousinioris expects many data centers with on-site generation to want a grid connection as well, so that 5 or 10 percent of their needs, or whatever the gap is, can be backed up to reach very high reliability.",
+      "kind": "mechanism",
+      "speaker": "John Kousinioris",
+      "at": "00:15:37",
+      "quote": "having the ability to backstop 5%, 10%, whatever your needs are off the grid is important",
+      "concepts": [
+        "Co-Location",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transformer waits have gone from about 50 weeks to about 120, and to about 200 weeks for high-voltage units, while prices rose 60 to 80 percent.",
+      "kind": "number",
+      "speaker": "John Kousinioris",
+      "at": "00:18:52",
+      "quote": "you used to be able to get a transformer, say, in 50 weeks. You may now need 120",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Manufacturers no longer hold turbine and equipment slots on a simple reservation: buyers may have to prepay around 30 percent for hardware that arrives two to four years later.",
+      "kind": "fact",
+      "speaker": "John Kousinioris",
+      "at": "00:18:52",
+      "quote": "You may need to pay prepay, you know, 30% of the price of that today",
+      "concepts": [
+        "Slot Reservation Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The rough cost of new generation in Canada has doubled in five years, from about C$1.5 million to about C$3 million a megawatt, broadly alike for wind, solar and gas, and some proposed projects are near C$4 million.",
+      "kind": "number",
+      "speaker": "John Kousinioris",
+      "at": "00:20:27",
+      "quote": "that one and a half in a relatively short period of time has gone to 3 million a meg",
+      "concepts": [
+        "Overnight Capital Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Government power tenders carry real risk: in Alberta's wind procurement several winners never built, because they had bid unrealistic prices, and Kousinioris suspects a contract with a government is harder to renegotiate than a private one.",
+      "kind": "fact",
+      "speaker": "John Kousinioris",
+      "at": "00:25:12",
+      "quote": "they just bid them at prices that were unrealistic and you were unable to get them done",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Alberta went from about 17,000 MW of installed capacity for an 11,000 MW peak roughly eight years earlier to about 25,000 MW for a 12,000 MW peak in 2025.",
+      "kind": "number",
+      "speaker": "John Kousinioris",
+      "at": "00:27:18",
+      "quote": "it's more like 25,000 megawatts of installed capacity",
+      "concepts": [
+        "Planning Reserve Margin"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Alberta's renewable boom did not follow local supply and demand: companies elsewhere in Canada bought from Alberta projects to meet their own ESG goals, because it was pretty much the only province where they could.",
+      "kind": "mechanism",
+      "speaker": "John Kousinioris",
+      "at": "00:28:20",
+      "quote": "the build-out that occurred in the province had nothing to do with fundamental supply and demand within the province",
+      "concepts": [
+        "Virtual Power Purchase Agreement",
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A single spot energy price pays wind and gas alike, although only some plants offer inertia, load following, fast starts and ancillary services. Kousinioris, who owns both kinds, says that makes it hard to keep gas in the market.",
+      "kind": "mechanism",
+      "speaker": "John Kousinioris",
+      "at": "00:30:26",
+      "quote": "Yet they're all basically receiving the same price",
+      "concepts": [
+        "Energy-Only Market",
+        "Ancillary Service",
+        "Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "TransAlta observes that energy itself is losing value over time while the ancillary services that keep the system working are gaining it, so market design has to find a way to pay for them.",
+      "kind": "opinion",
+      "speaker": "John Kousinioris",
+      "at": "00:31:31",
+      "quote": "the electrons are becoming less valuable",
+      "concepts": [
+        "Ancillary Service",
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "TransAlta paused about C$600 to 650 million of late-stage Alberta projects, including wind, peaking gas and a large battery beside its hydro, around mid-2023 because the market redesign made returns impossible to judge.",
+      "kind": "fact",
+      "speaker": "John Kousinioris",
+      "at": "00:32:46",
+      "quote": "We did put that all on pause in, I think it was mid-2023",
+      "concepts": [
+        "Merchant Generation",
+        "Project Certainty"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A new plant does not pay in Alberta: power averaged about C$38/MWh in early 2025, about US$25 and partly carbon cost, while Kousinioris says new gas needs somewhere between US$50 and US$120 and 15 to 20 years to recover its capital.",
+      "kind": "number",
+      "speaker": "John Kousinioris",
+      "at": "00:36:07",
+      "quote": "If I need $50, $60, $70 US to $120 US in terms of a levelized cost of building something new, I can't do it",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Merchant Generation",
+        "Cost of New Entry"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tertzakian argues that deregulated markets send the price signal too late: if prices jump only when supply is short, new plants still need years for turbines and transformers, while state-owned utilities can plan ahead.",
+      "kind": "mechanism",
+      "speaker": "Peter Tertzakian",
+      "at": "00:34:31",
+      "quote": "the state-owned can think long-term, whereas the deregulated has other benefits",
+      "concepts": [
+        "Electricity Restructuring",
+        "Energy-Only Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "TransAlta and Capital Power spent about C$1.5 billion on Keephills 3, a coal plant commissioned in 2011 to run until about 2063. It now burns gas, and Kousinioris questions whether it will last to 2040.",
+      "kind": "fact",
+      "speaker": "John Kousinioris",
+      "at": "00:38:41",
+      "quote": "That was a plant that we were expecting to run. I think it was to 2063",
+      "concepts": [
+        "Merchant Generation",
+        "Coal-Gas Switching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kousinioris says an east-west Canadian grid would cost billions and join provinces with no comparable price, most of which expect to be short, so meeting each province's needs at home may be cheaper.",
+      "kind": "opinion",
+      "speaker": "John Kousinioris",
+      "at": "00:41:35",
+      "quote": "it might be cheaper to just deal with the power needs of each jurisdiction",
+      "concepts": [
+        "Market Seam"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Alberta depends on gas in extreme cold: on a day at minus 30, Kousinioris recalls, the province had three megawatts of wind output despite thousands of megawatts of renewable capacity.",
+      "kind": "fact",
+      "speaker": "John Kousinioris",
+      "at": "00:42:27",
+      "quote": "We had three megawatts of wind that day",
+      "concepts": [
+        "Resource Adequacy",
+        "Correlated Failure"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kousinioris rejects carbon capture on Alberta gas plants for now: he cannot point to a plant that proves the capture rate he would need, and capture would cost more than the power plant itself.",
+      "kind": "opinion",
+      "speaker": "John Kousinioris",
+      "at": "00:43:59",
+      "quote": "the cost of the CCS is more in the power plant",
+      "concepts": [
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "TransAlta folded its renewables yieldco back into the parent in 2023: the parent had cut its debt, both companies were pursuing gas and renewables, and two listings confused investors in a company of its size.",
+      "kind": "fact",
+      "speaker": "John Kousinioris",
+      "at": "00:05:47",
+      "quote": "just simplify who we were and essentially bring the family back together again",
+      "concepts": [
+        "Yieldco"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Alberta's Bill 52, reported on April 10, 2025, lets the system operator change the electricity market directly without the regulator, and Forrest says the operator still planned to bypass the Alberta Utilities Commission on the redesign.",
+      "kind": "fact",
+      "speaker": "Jackie Forrest",
+      "at": "00:00:50",
+      "quote": "this bill allows the ASO to make changes directly to the electricity markets without a regulator",
+      "concepts": [
+        "Electricity Restructuring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By ARC's own math, adding carbon capture to a gas plant makes its power about twice as expensive, maybe more, and Kousinioris warns that such costs would hurt Canadian industry against the US.",
+      "kind": "number",
+      "speaker": "Jackie Forrest",
+      "at": "00:45:01",
+      "quote": "you're talking about electrons that are twice as expensive, maybe more",
+      "concepts": [
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Fall in TransAlta's emissions footprint since about 2005 to 2010",
+      "value": "about 70",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Canada",
+      "speaker": "John Kousinioris",
+      "at": "00:03:26"
+    },
+    {
+      "metric": "Alberta share of TransAlta's installed capacity",
+      "value": "around 58",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Alberta",
+      "speaker": "John Kousinioris",
+      "at": "00:08:09"
+    },
+    {
+      "metric": "Merchant share of TransAlta's Alberta capacity",
+      "value": "about 70",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Alberta",
+      "speaker": "John Kousinioris",
+      "at": "00:08:09"
+    },
+    {
+      "metric": "Global load growth",
+      "value": "4.4",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Global",
+      "speaker": "John Kousinioris",
+      "at": "00:09:37"
+    },
+    {
+      "metric": "Data center share of load if forecasts are right",
+      "value": "10 to 15",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "Canada and United States",
+      "speaker": "John Kousinioris",
+      "at": "00:10:44"
+    },
+    {
+      "metric": "Projects in Alberta's load queue",
+      "value": "about 12",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "Alberta",
+      "speaker": "Jackie Forrest",
+      "at": "00:12:55"
+    },
+    {
+      "metric": "Data center load Alberta could add on existing generation",
+      "value": "1.5 to 2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Alberta",
+      "speaker": "John Kousinioris",
+      "at": "00:15:37"
+    },
+    {
+      "metric": "Transformer wait",
+      "value": "120, from 50",
+      "unit": "weeks",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "John Kousinioris",
+      "at": "00:18:52"
+    },
+    {
+      "metric": "High-voltage transformer wait",
+      "value": "about 200",
+      "unit": "weeks",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "John Kousinioris",
+      "at": "00:18:52"
+    },
+    {
+      "metric": "Transformer price increase",
+      "value": "60 to 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "John Kousinioris",
+      "at": "00:18:52"
+    },
+    {
+      "metric": "Rough cost of new generation",
+      "value": "3, from 1.5 five years earlier",
+      "unit": "million C$/MW",
+      "as_of": "2025",
+      "region": "Canada",
+      "speaker": "John Kousinioris",
+      "at": "00:20:27"
+    },
+    {
+      "metric": "Installed capacity against peak load",
+      "value": "25,000 against 12,000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Alberta",
+      "speaker": "John Kousinioris",
+      "at": "00:27:18"
+    },
+    {
+      "metric": "Average Alberta power price, year to date",
+      "value": "38",
+      "unit": "C$/MWh",
+      "as_of": "2025-04",
+      "region": "Alberta",
+      "speaker": "John Kousinioris",
+      "at": "00:30:26"
+    },
+    {
+      "metric": "Levelized cost needed for a new gas plant",
+      "value": "50 to 120",
+      "unit": "US$/MWh",
+      "as_of": "2025",
+      "region": "Alberta",
+      "speaker": "John Kousinioris",
+      "at": "00:36:07"
+    },
+    {
+      "metric": "Cost of a 400 MW gas plant in his example",
+      "value": "1.2",
+      "unit": "billion C$",
+      "as_of": "2025",
+      "region": "Alberta",
+      "speaker": "John Kousinioris",
+      "at": "00:37:15"
+    },
+    {
+      "metric": "Extra cost of carbon capture on that plant",
+      "value": "about 2, maybe more",
+      "unit": "billion C$",
+      "as_of": "2025",
+      "region": "Alberta",
+      "speaker": "John Kousinioris",
+      "at": "00:37:15"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The three-legged stool",
+      "explanation": "Affordability, reliability and responsible decarbonization hold up a power system together. If policy neglects one leg, the whole thing tips, however strong the other two are.",
+      "speaker": "John Kousinioris",
+      "at": "00:28:20"
+    },
+    {
+      "name": "Stability before certainty",
+      "explanation": "Investors can price uncertainty when the rules hold still. When the rules themselves keep moving, there is nothing to model, and capital goes to another jurisdiction.",
+      "speaker": "Peter Tertzakian",
+      "at": "00:39:42"
+    },
+    {
+      "name": "Convert gigawatts into plants",
+      "explanation": "Test a load forecast by turning it into things to build. A gigawatt is one large nuclear unit or about three gas plants, before counting wires, so 100 GW soon looks unbuildable by 2030.",
+      "speaker": "Peter Tertzakian",
+      "at": "00:12:19"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Leaving data centers aside, Alberta faces a protracted period of weak power prices.",
+      "speaker": "John Kousinioris",
+      "at": "00:36:07",
+      "quote": "we're in a protracted period of weaker pricing",
+      "deadline": null
+    },
+    {
+      "text": "A data center reality check will come at some point, because the forecast load competes with households for power.",
+      "speaker": "Peter Tertzakian",
+      "at": "00:21:46",
+      "quote": "I think there's going to be a data center reality check coming here at some point",
+      "deadline": null
+    },
+    {
+      "text": "British Columbia, Saskatchewan, Manitoba and Quebec will be short of power, as Kousinioris says Ontario already is.",
+      "speaker": "John Kousinioris",
+      "at": "00:22:24",
+      "quote": "So you look at BC, they're gonna be short power",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether Alberta should keep its 25-year-old market design",
+      "position": "The market needs to evolve so that reliability services are paid for, even if that makes it less simple.",
+      "against": "Stakeholders who call the redesign too complicated and prefer the status quo",
+      "speaker": "John Kousinioris",
+      "at": "00:32:46"
+    },
+    {
+      "topic": "National clean electricity rules",
+      "position": "Policy should start from each region's resources, and Alberta cannot do without natural gas.",
+      "against": "The federal Clean Electricity Regulations, which apply a national lens",
+      "speaker": "John Kousinioris",
+      "at": "00:42:27"
+    },
+    {
+      "topic": "An east-west Canadian transmission line",
+      "position": "It is laudable but costly, and provinces without market prices or surplus power could not use it well.",
+      "against": "Politicians who promoted the idea in the 2025 federal election",
+      "speaker": "John Kousinioris",
+      "at": "00:40:29"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Data Center",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Resource Adequacy",
+    "Speed to Power",
+    "Capacity Factor",
+    "Co-Location",
+    "Behind-the-Meter Generation",
+    "Slot Reservation Agreement",
+    "Overnight Capital Cost",
+    "Power Purchase Agreement",
+    "Planning Reserve Margin",
+    "Virtual Power Purchase Agreement",
+    "Electricity Restructuring",
+    "Energy-Only Market",
+    "Ancillary Service",
+    "Inertia",
+    "Merchant Generation",
+    "Project Certainty",
+    "Levelized Cost of Energy",
+    "Cost of New Entry",
+    "Coal-Gas Switching",
+    "Market Seam",
+    "Correlated Failure",
+    "Carbon Capture and Storage",
+    "Yieldco"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "TransAlta",
+      "kind": "company"
+    },
+    {
+      "name": "John Kousinioris",
+      "kind": "person"
+    },
+    {
+      "name": "Alberta Electric System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Alberta Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Capital Power",
+      "kind": "company"
+    },
+    {
+      "name": "Clean Electricity Regulations",
+      "kind": "law"
+    },
+    {
+      "name": "Alberta Bill 52",
+      "kind": "law"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "ARC Energy Ideas episode of March 25, 2025 on Alberta's market redesign",
+      "author": "Duane Reid-Carlson (guest)",
+      "at": "00:00:50"
+    }
+  ],
+  "open_questions": [
+    "What amount of data center load did the Alberta system operator accept in 2025, and how did it allocate it among the queue?",
+    "Can the revised Alberta design pay for inertia, load following and fast starts without a capacity market?",
+    "What price would restart TransAlta's paused wind, peaking gas and battery projects?",
+    "How much would data centers on existing gas plants raise power prices for other Alberta customers?",
+    "Would long-term contracts for new plants fix the lag between price signals and equipment lead times, and who would carry the risk?"
+  ]
+}

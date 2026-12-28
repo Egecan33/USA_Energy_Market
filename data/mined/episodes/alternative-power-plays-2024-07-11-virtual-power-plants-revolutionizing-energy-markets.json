@@ -1,0 +1,469 @@
+{
+  "episode_id": "alternative-power-plays-2024-07-11-virtual-power-plants-revolutionizing-energy-markets",
+  "one_liner": "Swell Energy's Sarah Minczeski Delisle explains how home batteries become virtual power plants under utility contracts, what customers earn, and why permitting, metering proof and rule changes hold them back.",
+  "summary": "John Povilaitis interviews Sarah Minczeski Delisle, who leads government affairs at Swell Energy, a company that sells and finances solar and batteries and runs virtual power plants for utilities. She defines a virtual power plant as a portfolio of actively controlled small energy resources, run for the benefit of the owner and of the grid. It differs from a microgrid because it takes part in the wider system and its members need not share a circuit. Swell focuses on batteries because they can offer many services: capacity, fast frequency response, and delay of local grid upgrades. Its main customers are utilities, through 14 bilateral contracts. Customer payments vary widely. In Hawaii she cites about $50 a month for two batteries, and in Sacramento up to $13,000 over three years. These programs change system design, since customers add more batteries and sometimes less solar. She cites a Brattle report saying 60 GW of virtual power plants could meet resource adequacy needs at $15 billion to $35 billion less over a decade than other options. Swell contributed to that report, and Brattle is a partner in this podcast. Her policy list covers faster permitting, local utility programs, state targets modelled on renewable portfolio standards, studies on the value of deferring grid upgrades, cheaper performance measurement, stable commission rules, better customer data and lower interest rates. The talk is a company view from mid-2024. It does not test how reliably home batteries perform when called, or what happens when an aggregator fails.",
+  "why_it_matters": "It shows how a virtual power plant earns money in practice: a utility contract, a software platform and payments that lower the price of the battery. The policy list names what can stop growth, above all the cost of proving performance to regulators and grid operators. The payments and savings come from a vendor and from a report it helped with, so they need a check against program documents before use.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "capacity-adequacy",
+    "retail-affordability",
+    "regulation-institutions"
+  ],
+  "guests": [
+    {
+      "name": "Sarah Minczeski Delisle",
+      "role": "Vice President of Government Affairs and Communications",
+      "org": "Swell Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:11",
+      "title": "How Swell started",
+      "summary": "Founded in 2014 on the idea that utilities would accept distributed solar more easily with batteries."
+    },
+    {
+      "at": "00:04:30",
+      "title": "Two customers",
+      "summary": "Utilities want balancing and capacity; homes and firms want backup, stable bills and payments."
+    },
+    {
+      "at": "00:06:43",
+      "title": "What a virtual power plant is",
+      "summary": "Actively controlled small resources that serve the owner and the grid, with savings figures from Brattle."
+    },
+    {
+      "at": "00:09:51",
+      "title": "Difference from microgrids",
+      "summary": "A virtual power plant takes part in wider grid operations and can be statewide or limited to a few blocks."
+    },
+    {
+      "at": "00:14:05",
+      "title": "Batteries and system size",
+      "summary": "The platform works with several makers, and incentives push customers to more storage."
+    },
+    {
+      "at": "00:17:22",
+      "title": "What customers earn",
+      "summary": "Program examples from Hawaiian Electric and Sacramento Municipal Utility District."
+    },
+    {
+      "at": "00:20:48",
+      "title": "The control platform",
+      "summary": "GridAmp links the utility, the devices and an optimizer that sets dispatch schedules."
+    },
+    {
+      "at": "00:23:24",
+      "title": "Policy list",
+      "summary": "Permitting, targets, deferral studies, measurement, stable rules, data access and interest rates."
+    },
+    {
+      "at": "00:30:41",
+      "title": "Next three to five years",
+      "summary": "Water heaters, electric vehicles and partner installers join the platform."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A virtual power plant is a portfolio of actively controlled distributed energy resources, optimized one by one and together, that serves the power system as well as the customers who own the devices.",
+      "kind": "mechanism",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:06:43",
+      "quote": "a virtual power plant is a portfolio of actively controlled distributed energy resources",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A home solar and battery system that can run during an outage is a small microgrid; it becomes part of a virtual power plant when it also supports the wider grid, and the members need not be on the same distribution circuit.",
+      "kind": "mechanism",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:10:52",
+      "quote": "a VPP differs in that it is participating in grid operations in support of the broader electric system",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Swell's founders bet that utilities reluctant to embrace solar, partly because of net metering, would support distributed solar more readily when it came with batteries.",
+      "kind": "opinion",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:02:11",
+      "quote": "would be more inclined to support distributed solar if it were coupled with battery storage",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Behind-the-Meter Storage",
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By mid-2024 Swell reported 14 virtual power plant contracts with investor-owned utilities, municipal utilities and community choice aggregators, going back to 2016.",
+      "kind": "number",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:03:23",
+      "quote": "14 virtual power plants with investor-owned utilities, municipal utilities, and CCAs across the country dating back to 2016",
+      "concepts": [
+        "Virtual Power Plant",
+        "Community Choice Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries in a virtual power plant can give a utility capacity in place of gas peaking plants, fast frequency response, and a way to avoid some transmission and distribution upgrades.",
+      "kind": "mechanism",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:04:30",
+      "quote": "They can also avoid gas peaker plant utilization, providing meaningful capacity at times when the grid needs that capacity",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Brattle report found that 60 GW of virtual power plants could meet future US resource adequacy needs at a net cost $15 billion to $35 billion lower than alternatives over a decade, before counting emissions and resilience. Swell contributed to the report.",
+      "kind": "number",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:08:48",
+      "quote": "at a net cost that is 15 billion to 35 billion lower than the cost of alternative options over a decade",
+      "concepts": [
+        "Virtual Power Plant",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some programs target a few blocks and about 50 battery systems so that a utility can avoid one distribution upgrade, while others cover a whole state.",
+      "kind": "mechanism",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:10:52",
+      "quote": "within a five-block radius, they want to deploy, you know, 50 systems that can help them avoid that service upgrade",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plant payments change what customers buy: where incentives are high enough, some choose less solar and more storage, up to four home batteries, to have more capacity to sell.",
+      "kind": "mechanism",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:16:20",
+      "quote": "what that larger battery size enables you to do is have greater amounts of capacity that can contribute into the virtual power plant",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Hawaiian Electric's Home Battery Rewards program, which stacks three grid services, customers receive on average about $50 a month with two batteries or $100 with four. She also cites up to $12,000 over seven years, which the monthly average alone does not reach.",
+      "kind": "number",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:18:28",
+      "quote": "can receive $50 per month and in incentives, or about $100 a month if they have four power walls",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sacramento Municipal Utility District offered $2,500 to $5,000 per home battery for up to two units, plus performance payments, so a customer could earn up to $13,000 in a three-year program.",
+      "kind": "number",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:19:47",
+      "quote": "they're offering between $2,500 to $5,000 per power wall, up to two power walls",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A virtual power plant control system needs three parts: an interface that receives calls from the utility or grid operator, a device interface that gathers data and sends commands, and an optimizer that sets schedules from forecasts of use and weather.",
+      "kind": "mechanism",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:22:01",
+      "quote": "The second necessary capability within grid amp is the device interface",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Permitting delays still slow home solar and batteries, and Delisle wants wider use of the SolarAPP+ automated permitting platform.",
+      "kind": "opinion",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:23:24",
+      "quote": "there are still permitting delays for solar and battery storage impacting uptake",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Where a city, cooperative or community aggregator runs the utility, local government has strong control, and Delisle says one or two committed people can get a virtual power plant program started fairly quickly.",
+      "kind": "opinion",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:24:34",
+      "quote": "with just one or two dedicated individuals at the local level",
+      "concepts": [
+        "Virtual Power Plant",
+        "Community Choice Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A California bill introduced by Senator Stern in the 2024 session would have set virtual power plant goals similar to renewable portfolio standards; Delisle calls it somewhat controversial among stakeholders.",
+      "kind": "fact",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:25:36",
+      "quote": "introduced a bill that would establish virtual power plant goals akin to the renewable renewable portfolio standards",
+      "concepts": [
+        "Virtual Power Plant",
+        "Renewable Portfolio Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Delisle cites a Wood Mackenzie report for the first quarter of 2024 in which utility-scale solar deployment doubled from the prior quarter while residential solar fell 25%, and links the weak home market to net metering changes.",
+      "kind": "number",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:26:36",
+      "quote": "the residential solar deployments have gone down 25% in the same period",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Measurement and verification is a barrier: virtual power plants must prove reliability to commissions and grid operators, but some current data reporting rules are costly and cumbersome.",
+      "kind": "opinion",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:27:45",
+      "quote": "some of the data reporting regimes that we're currently facing are very expensive and cumbersome for the industry",
+      "concepts": [
+        "Virtual Power Plant",
+        "Statistical Sampling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Frequent changes to state program rules confuse customers and installers in the young virtual power plant market, so Delisle asks commissions to align their programs and incentives.",
+      "kind": "opinion",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:27:45",
+      "quote": "where we have frequently changing rules, we see some confusion within the nascent marketplace",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "High interest rates held back home solar and battery adoption in 2024, and Delisle says a rate cut could spur distributed resources and the virtual power plants built on them.",
+      "kind": "opinion",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:29:34",
+      "quote": "an interest rate reduction could spur greater adoption",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Swell plans to widen its platform beyond solar and batteries to smart water heaters and electric vehicles over the next three to five years, and to let other installers' customers join its virtual power plants.",
+      "kind": "fact",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:31:44",
+      "quote": "Smart hot water heaters, electric vehicles, and really creating this ecosystem",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Swell virtual power plant contracts",
+      "value": "14",
+      "unit": "contracts",
+      "as_of": "2024-07",
+      "region": "United States",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:03:23"
+    },
+    {
+      "metric": "Swell Series B funding round",
+      "value": "120",
+      "unit": "million $",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:03:23"
+    },
+    {
+      "metric": "US peak demand need by 2030 as cited by the guest",
+      "value": "200",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:07:43"
+    },
+    {
+      "metric": "Net cost advantage of 60 GW of virtual power plants over a decade, Brattle",
+      "value": "15 to 35",
+      "unit": "billion $",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:08:48"
+    },
+    {
+      "metric": "Average Hawaii program payment with two home batteries",
+      "value": "50",
+      "unit": "$/month",
+      "as_of": "2024",
+      "region": "Hawaii",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:18:28"
+    },
+    {
+      "metric": "Sacramento upfront battery incentive, per unit up to two units",
+      "value": "2,500 to 5,000",
+      "unit": "$",
+      "as_of": "2024",
+      "region": "Sacramento, California",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:19:47"
+    },
+    {
+      "metric": "Maximum customer earnings in Sacramento over three years with two batteries",
+      "value": "up to 13,000",
+      "unit": "$",
+      "as_of": "2024",
+      "region": "Sacramento, California",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:19:47"
+    },
+    {
+      "metric": "Fall in residential solar deployment, Wood Mackenzie",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:26:36"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Value stacking",
+      "explanation": "One battery can be paid for several services, such as capacity, frequency response and avoided grid upgrades. Each new recognized service raises income without new hardware, so rules that limit programs to demand response leave value unused.",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:24:34"
+    },
+    {
+      "name": "Define it by capability",
+      "explanation": "Delisle suggests asking what an aggregation can do for the grid, and spending less effort on the exact definition of a virtual power plant.",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:08:48"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Definition of a virtual power plant",
+      "position": "Attention is better spent on what the systems can do than on the exact definition.",
+      "against": "People in the industry who continue to argue about definitions",
+      "speaker": "Sarah Minczeski Delisle",
+      "at": "00:08:48"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Behind-the-Meter Storage",
+    "Behind-the-Meter Solar",
+    "Net Energy Metering",
+    "Community Choice Aggregation",
+    "Resource Adequacy",
+    "Renewable Portfolio Standard",
+    "Statistical Sampling",
+    "Revenue Stacking"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Swell Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Sarah Minczeski Delisle",
+      "kind": "person"
+    },
+    {
+      "name": "John Povilaitis",
+      "kind": "person"
+    },
+    {
+      "name": "Hawaiian Electric Industries",
+      "kind": "company"
+    },
+    {
+      "name": "Sacramento Municipal Utility District",
+      "kind": "company"
+    },
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Real Reliability: The Value of Virtual Power",
+      "author": "The Brattle Group",
+      "at": "00:08:48"
+    },
+    {
+      "kind": "report",
+      "title": "Wood Mackenzie solar market report covering the first quarter of 2024",
+      "author": "Wood Mackenzie",
+      "at": "00:26:36"
+    },
+    {
+      "kind": "other",
+      "title": "Green Button data initiative",
+      "author": "US Department of Energy",
+      "at": "00:29:34"
+    }
+  ],
+  "open_questions": [
+    "How often do home batteries in these programs deliver the promised output when called, and who pays if they do not?",
+    "The Hawaii figures of $100 a month and up to $12,000 over seven years do not match by simple multiplication. What else is included?",
+    "Delisle says California customers cannot be paid for exports to the grid. How does that fit with the state's net billing tariff?",
+    "Which measurement method would satisfy commissions and grid operators at a lower cost?",
+    "How much of a battery's cost do avoided distribution upgrades cover when a utility measures them?"
+  ]
+}

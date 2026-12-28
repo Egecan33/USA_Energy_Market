@@ -1,0 +1,448 @@
+{
+  "episode_id": "green-giants-2025-02-28-unlocking-the-future-of-energy-storage",
+  "one_liner": "Jason Burwen of storage developer GridStor argues that batteries scaled where contracts, mandates or price signals rewarded them, and that charging rules and shifting accreditation now decide where they go next.",
+  "summary": "Jason Burwen, policy head at battery developer GridStor and a former leader of the storage trade association, explains how US storage grew from under 300 MW in July 2015 to what he believes was over 10 GW installed in 2024 alone. His view from the start was that market rules, more than a tax credit, would decide the outcome. Batteries first went where fast frequency response was paid, in PJM and Texas. Next came long-term contracts with utilities, helped by state mandates, above all in California. Then came Texas, which did not redesign its energy-only market: costs fell far enough, and investors became comfortable enough with merchant risk, for prices alone to draw batteries in. Eastern markets with centralized capacity auctions still see little. He names two obstacles for standalone projects. Operators whose grids lack surplus energy may write strict rules on charging, and capacity credit under ELCC moves with the resource mix, down as storage is added and up as solar is, which makes long contracts hard to plan. On criticism, he says duration should be judged through system planning rather than single outage scenarios. He accepts that losses and charging hours can raise emissions on a fossil-heavy grid, but expects a net reduction over an asset's life as the grid gets cleaner. Looking ahead he sees lithium-ion dominant to 2030 and probably beyond, new hedges sold by Texas batteries, and a hard road for rival chemistries, which must chase a moving target. General problems such as interconnection hit storage hardest, he argues, because it is scaling now.",
+  "why_it_matters": "It gives a compact account of three separate routes to storage growth: paid services, utility contracts and merchant prices. That helps in judging which regions are likely to follow and why. The accreditation point matters for anyone signing a long contract, since the capacity value of a four-hour battery depends on what others build. Burwen works for a developer and spent years in storage advocacy, so his answers on emissions and reliability are the industry's case.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "wholesale-design",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Jason Burwen",
+      "role": "Vice President of Policy and Strategy",
+      "org": "GridStor"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:02",
+      "title": "Why he chose storage",
+      "summary": "Batteries had clear value without subsidy, so the work was in market rules."
+    },
+    {
+      "at": "00:03:28",
+      "title": "From 300 MW to 10 GW",
+      "summary": "In ten years the whole 2015 fleet became the size of one project."
+    },
+    {
+      "at": "00:05:52",
+      "title": "What batteries do",
+      "summary": "They move energy in time, answer frequency in a quarter of a second, and now mainly sell resource adequacy."
+    },
+    {
+      "at": "00:09:09",
+      "title": "How policy and markets shaped growth",
+      "summary": "Frequency markets, then contracts and mandates, then merchant entry in Texas."
+    },
+    {
+      "at": "00:12:45",
+      "title": "Hurdles for standalone storage",
+      "summary": "Rules on charging and capacity accreditation that changes with the mix."
+    },
+    {
+      "at": "00:18:34",
+      "title": "Are four hours enough?",
+      "summary": "Duration is valued by portfolio planning, not by one imagined outage."
+    },
+    {
+      "at": "00:20:55",
+      "title": "Do batteries raise emissions?",
+      "summary": "Studies find losses and dirty charging hours; he answers that storage mirrors a grid that is getting cleaner."
+    },
+    {
+      "at": "00:24:53",
+      "title": "The next decade",
+      "summary": "Lithium-ion stays on top, long-duration options need business models, and Texas batteries begin to sell hedges."
+    },
+    {
+      "at": "00:28:56",
+      "title": "Lessons from California and Texas",
+      "summary": "Policy and price are two working routes; gain operating experience before writing strict rules."
+    },
+    {
+      "at": "00:32:25",
+      "title": "Why new storage technologies struggle",
+      "summary": "Customers need a track record and a track record needs customers."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US battery storage grew from under 300 MW in total in July 2015 to more than 10 GW of installations in 2024, a figure Burwen gives from memory. The first year with 1 GW of installations was 2020.",
+      "kind": "number",
+      "speaker": "Jason Burwen",
+      "at": "00:03:28",
+      "quote": "2020 was the first year that the industry achieved one gigawatt of annual installations",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Burwen says the US added more gigawatts of battery storage in 2024 than of wind or of natural gas plants, though he did not have exact numbers at hand.",
+      "kind": "number",
+      "speaker": "Jason Burwen",
+      "at": "00:16:51",
+      "quote": "more gigawatts of battery storage were deployed than wind or natural gas power plants",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Early US batteries earned money from fast frequency regulation in PJM and Texas, where market rules had been changed to value quick response; a battery can answer a frequency deviation in a quarter of a second.",
+      "kind": "mechanism",
+      "speaker": "Jason Burwen",
+      "at": "00:09:09",
+      "quote": "it took off in places where the market design was modified to value the fast response of the assets",
+      "concepts": [
+        "Frequency Regulation",
+        "Fast Frequency Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By early 2025 the main value sold by US batteries was resource adequacy, with about four hours at rated capacity as the usual convention.",
+      "kind": "fact",
+      "speaker": "Jason Burwen",
+      "at": "00:05:52",
+      "quote": "right now the convention is about four hours of duration at rated capacity",
+      "concepts": [
+        "Resource Adequacy",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 11 or 12 states had storage goals or mandates for their utilities in early 2025. Burwen says how much they drove the market is debatable, but they created long-term demand that let firms build teams and enter interconnection queues early.",
+      "kind": "fact",
+      "speaker": "Jason Burwen",
+      "at": "00:09:09",
+      "quote": "it created long-term demand signals that allowed a lot of businesses to invest in building teams",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas drew batteries without redesigning its energy-only market. Costs fell far enough, and investors grew comfortable enough with merchant risk and upside, for scarcity prices to bring the capacity in.",
+      "kind": "mechanism",
+      "speaker": "Jason Burwen",
+      "at": "00:09:09",
+      "quote": "investors have really become much more comfortable with merchant risk",
+      "concepts": [
+        "Energy-Only Market",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Despite FERC Order 841, storage had taken off only slightly in the Eastern markets with centralized capacity auctions by early 2025, while in MISO and SPP growth was modest and mostly paired with generation.",
+      "kind": "fact",
+      "speaker": "Jason Burwen",
+      "at": "00:09:09",
+      "quote": "you still see very sort of low levels of takeoff in the Eastern markets that have centralized capacity markets",
+      "concepts": [
+        "Capacity Market",
+        "Co-Located Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Standalone storage is both load and supply, which older market rules never expected. Operators without regular surplus energy see its charging as a complication, and strict or unworkable charging rules there can hold back deployment.",
+      "kind": "mechanism",
+      "speaker": "Jason Burwen",
+      "at": "00:12:45",
+      "quote": "the way in which you look at the charging behavior of storage is really a big part of how a lot of grid operators are thinking about storage",
+      "concepts": [
+        "Standalone Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A battery's capacity credit under ELCC depends on the rest of the system: it can fall quickly as more storage arrives and rise as more solar is added. That makes long contracts hard to price, and developers respond with new deal terms or longer durations.",
+      "kind": "mechanism",
+      "speaker": "Jason Burwen",
+      "at": "00:12:45",
+      "quote": "that value can change or decline with significant amounts of batteries or storage coming into the grid fairly quickly",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Capacity Accreditation",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Whether a four-hour battery is reliable enough should be answered by planning models that test a whole portfolio under stress, not by one imagined long outage. The answer will change as the resource mix does.",
+      "kind": "opinion",
+      "speaker": "Jason Burwen",
+      "at": "00:18:34",
+      "quote": "four-hour batteries are very valuable in most grids today",
+      "concepts": [
+        "Storage Duration",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Studies that find batteries raise emissions rest on two effects: round-trip losses, and charging when coal is on the margin while discharging against cleaner gas. Burwen accepts the first and says the second reflects the grid, which gets cleaner over the battery's life.",
+      "kind": "mechanism",
+      "speaker": "Jason Burwen",
+      "at": "00:20:55",
+      "quote": "battery storage or energy storage reflects the grid",
+      "concepts": [
+        "Round-Trip Efficiency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas batteries had begun to sell hedges and structured offtake to retailers by early 2025, a role that gas plants mostly filled before. Burwen hopes this lets projects be financed without a full long-term contract.",
+      "kind": "fact",
+      "speaker": "Jason Burwen",
+      "at": "00:24:53",
+      "quote": "we are seeing now the arrival of structured offtake in that market",
+      "concepts": [
+        "Merchant Storage",
+        "Battery Toll"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Problems shared by the whole power sector, such as interconnection, siting and permitting, hurt storage more than wind and solar because storage has reached its growth phase just now.",
+      "kind": "opinion",
+      "speaker": "Jason Burwen",
+      "at": "00:24:53",
+      "quote": "those are gonna disproportionately impact the path of energy storage",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New storage chemistries face a moving target, since they compete with lithium-ion's future price as well as today's. They also need a track record to win customers, finance, insurance and warranties, and customers to build the record; utility partnerships are the usual way in.",
+      "kind": "mechanism",
+      "speaker": "Jason Burwen",
+      "at": "00:32:25",
+      "quote": "You need the customers to be able to get the track record",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Iron-Air Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Burwen advises grid operators without much storage to put batteries on the system and learn from running them before writing restrictive rules, for example on who manages charging.",
+      "kind": "opinion",
+      "speaker": "Jason Burwen",
+      "at": "00:28:56",
+      "quote": "rather than try to put rules and roadblocks up very early in the process",
+      "concepts": [
+        "State of Charge"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US battery storage in operation, mostly for frequency regulation",
+      "value": "under 300",
+      "unit": "MW",
+      "as_of": "2015-07",
+      "region": "United States",
+      "speaker": "Jason Burwen",
+      "at": "00:03:28"
+    },
+    {
+      "metric": "Annual US storage installations, first year at this level",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2020",
+      "region": "United States",
+      "speaker": "Jason Burwen",
+      "at": "00:03:28"
+    },
+    {
+      "metric": "Annual US storage installations, from memory",
+      "value": "over 10",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jason Burwen",
+      "at": "00:03:28"
+    },
+    {
+      "metric": "States with storage procurement goals or mandates",
+      "value": "11 or 12",
+      "unit": "states",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Jason Burwen",
+      "at": "00:09:09"
+    },
+    {
+      "metric": "Battery response time to a frequency deviation",
+      "value": "0.25",
+      "unit": "seconds",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Jason Burwen",
+      "at": "00:05:52"
+    },
+    {
+      "metric": "Usual duration for resource adequacy batteries",
+      "value": "about 4",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jason Burwen",
+      "at": "00:05:52"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Storage mirrors its grid",
+      "explanation": "A battery has no fixed emissions or fixed capacity value. Both come from the resources around it, so any estimate must say which grid and which year it assumes.",
+      "speaker": "Jason Burwen",
+      "at": "00:20:55"
+    },
+    {
+      "name": "The track record loop",
+      "explanation": "A new technology needs customers to prove itself and proof to win customers, financing and insurance. Look for the partner, often a utility, that is willing to break the loop.",
+      "speaker": "Jason Burwen",
+      "at": "00:32:25"
+    },
+    {
+      "name": "Bottlenecks hit whoever is scaling",
+      "explanation": "A sector-wide delay costs the most to the technology entering its growth phase, while those that matured earlier already have projects through the gate.",
+      "speaker": "Jason Burwen",
+      "at": "00:24:53"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Lithium-ion will stay the dominant grid storage technology through 2030 and probably into the following decade.",
+      "speaker": "Jason Burwen",
+      "at": "00:24:53",
+      "quote": "at least through the end of this decade and probably into the next",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether batteries raise carbon emissions",
+      "position": "Any increase belongs to today's fossil-heavy mix and small renewable additions offset it, so batteries reduce emissions over their life.",
+      "against": "Academic studies that model storage as raising emissions",
+      "speaker": "Jason Burwen",
+      "at": "00:20:55"
+    },
+    {
+      "topic": "Reliability of four-hour batteries",
+      "position": "Four hours is what most US grids need from batteries today, given the other resources around them.",
+      "against": "Policymakers who ask why they should rely on a battery that cannot cover a longer outage",
+      "speaker": "Jason Burwen",
+      "at": "00:18:34"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Standalone Storage",
+    "Storage Duration",
+    "Merchant Storage",
+    "Integrated Resource Plan",
+    "Battery Toll",
+    "Long-Duration Energy Storage",
+    "Capacity Market",
+    "State of Charge",
+    "Interconnection Queue",
+    "Energy-Only Market",
+    "Round-Trip Efficiency",
+    "Co-Located Storage",
+    "Frequency Regulation",
+    "Effective Load Carrying Capability",
+    "Capacity Accreditation",
+    "Resource Adequacy",
+    "Fast Frequency Response",
+    "Iron-Air Battery"
+  ],
+  "new_concepts": [
+    {
+      "name": "Storage Procurement Mandate",
+      "definition": "A state target or requirement for utilities to contract or build a set amount of energy storage by a given date.",
+      "aliases": [
+        "storage mandate",
+        "storage target",
+        "energy storage procurement target"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "GridStor",
+      "kind": "company"
+    },
+    {
+      "name": "Jason Burwen",
+      "kind": "person"
+    },
+    {
+      "name": "Wes Ashworth",
+      "kind": "person"
+    },
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "US Energy Storage Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Bipartisan Policy Center",
+      "kind": "organization"
+    },
+    {
+      "name": "FERC Order 841",
+      "kind": "law"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "ESS Tech",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "2017 analysis of how much added renewable capacity offsets the emissions of storage (title not given)",
+      "author": "Eric Hittinger",
+      "at": "00:20:55"
+    }
+  ],
+  "open_questions": [
+    "How far has four-hour ELCC already fallen in California and Texas, and at what level of storage does six or eight hours pay?",
+    "Which rules on charging keep standalone storage out of the Eastern capacity markets, and are they reliability needs or habit?",
+    "What do retailers pay for a hedge from a battery compared with one from a gas plant?",
+    "How much added renewable energy would offset a battery's emissions on a present-day grid? Burwen recalls only that it is small."
+  ]
+}

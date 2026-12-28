@@ -1,0 +1,494 @@
+{
+  "episode_id": "interchange-recharged-2025-06-17-the-worlds-most-used-carbon-accounting",
+  "one_liner": "Lee Taylor of REsurety says Scope 2 rules created huge voluntary demand for clean power but lack rigor; the rewrite should allow hourly matching and carbon-impact accounting without making either the only path.",
+  "summary": "The Greenhouse Gas Protocol is rewriting Scope 2, the voluntary rule book for how companies report emissions from purchased electricity. Sylvia Leyva Martinez opens with letters from the Clean Energy Buyers Association and ACORE asking it to keep key rules. Her guest is Lee Taylor, chief executive of REsurety, which sells data and risk tools to clean energy buyers. He starts with what worked: since 2015, about 200 GW of clean energy worldwide and close to 100 GW in the US has been tied to voluntary contracts. The weakness is accuracy. A data center in Virginia can cancel its annual use with certificates from a wind farm in western Oklahoma, although the power never arrives and the carbon effect differs, about 600 against 400 kilograms per megawatt-hour in his example. Two fixes are proposed. One is physical: buy in the same hour from a source that can deliver to the load, which runs into the lack of any standard definition of deliverable. The other measures carbon impact, so a buyer compares contracts by dollars per ton and not by dollars per megawatt-hour. Certificates stay useful if they carry time and place. Taylor warns that rules that are too onerous could drive buyers out when federal support is weak and costs are not falling. He wants hourly matching as an option, not a requirement, and consequential accounting on an equal plane, partly because it would credit batteries, which Scope 2 cannot do today. The new rules are due in 2027 in theory, but he says the next three to six months will set most of their direction, and he urges buyers and developers to speak up.",
+  "why_it_matters": "Scope 2 rules decide which power contracts corporate buyers can claim, so a change would move demand between regions, hours and technologies, storage included. Taylor's Virginia and Oklahoma example shows the gap clearly. His firm sells data for all of the methods discussed, and he argues openly for keeping more than one path.",
+  "signal": 4,
+  "pillars": [
+    "environmental-markets",
+    "project-finance-development",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Lee Taylor",
+      "role": "Founder and CEO",
+      "org": "REsurety"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "Why the Scope 2 review matters",
+      "summary": "The host sets out the review and the objections of two industry groups to mandatory hourly and location rules."
+    },
+    {
+      "at": "00:03:42",
+      "title": "What Scope 2 got right",
+      "summary": "Taylor credits the 2015 rules with driving about 200 GW of voluntary contracts worldwide."
+    },
+    {
+      "at": "00:06:56",
+      "title": "The Virginia and Oklahoma problem",
+      "summary": "Annual certificates from a distant grid cancel local use on paper, without physical delivery or equal carbon effect."
+    },
+    {
+      "at": "00:10:05",
+      "title": "Hourly matching and deliverability",
+      "summary": "Same hour and same place is the physical fix, but nobody has a standard definition of deliverable."
+    },
+    {
+      "at": "00:13:15",
+      "title": "Effects on siting, certificates and contracts",
+      "summary": "Demand would move from the cheapest sites to those near load or in dirtier grids; certificates would carry time and location."
+    },
+    {
+      "at": "00:20:42",
+      "title": "Additionality is a separate question",
+      "summary": "Hourly or carbon matching can use new or existing projects, so neither settles whether new supply is built."
+    },
+    {
+      "at": "00:22:47",
+      "title": "Complexity and political climate",
+      "summary": "Rules that are too hard could push buyers out when federal support is weak."
+    },
+    {
+      "at": "00:27:19",
+      "title": "What Taylor would write",
+      "summary": "Hourly matching as an option and consequential accounting on an equal plane, including for storage."
+    },
+    {
+      "at": "00:31:39",
+      "title": "Advice to buyers and developers",
+      "summary": "Give input now, because the direction will be set within months."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About 200 GW of clean energy worldwide, and close to 100 GW in the US, has been tied to contracts with voluntary buyers since Scope 2 rules took effect in 2015, against almost none in the US before.",
+      "kind": "number",
+      "speaker": "Lee Taylor",
+      "at": "00:04:45",
+      "quote": "200 gigawatts of clean energy globally has been built tied to contracts with voluntary buyers",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Voluntary Green Power Procurement",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under current market-based Scope 2 accounting, a company can buy certificates from anywhere in the country within the same year and count its consumption as carbon-free, as with a Virginia data center and an Oklahoma wind farm.",
+      "kind": "mechanism",
+      "speaker": "Lee Taylor",
+      "at": "00:07:58",
+      "quote": "you're sourcing the electricity from Oklahoma for your load in Virginia, and so you are carbon-free under the scope to protocol today",
+      "concepts": [
+        "Market-Based Method",
+        "Scope 2 Emissions",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Load added in Virginia induces about 600 kg of CO2 per MWh, while wind power added in western Oklahoma may avoid about 400 kg, so an equal volume of certificates does not cancel the carbon effect. Taylor offers these as example figures.",
+      "kind": "number",
+      "speaker": "Lee Taylor",
+      "at": "00:08:59",
+      "quote": "your consumption there is going to be inducing about 600 kilograms a megawatt-hour of carbon",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Consequential Carbon Accounting",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The case for revising Scope 2 has grown because the gap between clean and dirty grids widened greatly over the past decade, which makes nationwide annual matching less accurate than in 2015.",
+      "kind": "mechanism",
+      "speaker": "Lee Taylor",
+      "at": "00:05:51",
+      "quote": "the difference between a clean grid and a dirty grid has grown very dramatically over the past decade",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Market-Based Method"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Physical deliverability has no standard definition. The most accepted view is the same interconnection region with no material transmission congestion, which nodal price data could test hour by hour, but many places lack that data and an hourly test is hard to run.",
+      "kind": "mechanism",
+      "speaker": "Lee Taylor",
+      "at": "00:11:12",
+      "quote": "the definition of physically deliverable doesn't exist as a standard term",
+      "concepts": [
+        "Certificate Deliverability",
+        "Hourly Matching",
+        "Transmission Congestion",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Current rules reward the cheapest renewable energy wherever it is, which concentrated projects in places such as western Oklahoma, the Texas Panhandle and California and left higher-impact locations with less.",
+      "kind": "mechanism",
+      "speaker": "Lee Taylor",
+      "at": "00:14:19",
+      "quote": "it's driven demand for effectively the cheapest renewable to buy",
+      "concepts": [
+        "Voluntary Green Power Procurement",
+        "Market-Based Method"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renewable energy certificates will still be needed under new rules to prevent double counting, but they would have to state when and where the power was generated, ideally down to the node.",
+      "kind": "opinion",
+      "speaker": "Lee Taylor",
+      "at": "00:16:28",
+      "quote": "that rec has to include in it where was that rec generated, ideally down to the node, when was it generated",
+      "concepts": [
+        "Granular Certificate",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Time and location stamping of certificates needs adoption by the registries, not new technology, and hourly grid emissions data is already free to the public. Taylor's firm produces such data and partners with WattTime.",
+      "kind": "fact",
+      "speaker": "Lee Taylor",
+      "at": "00:17:32",
+      "quote": "It's really more of an uptake by the rec registries",
+      "concepts": [
+        "Granular Certificate",
+        "Renewable Energy Certificate Tracking System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A carbon-minded buyer moves from the lowest price per MWh to the lowest price per ton: in Taylor's hypothetical, a contract that costs 10% more is the better buy if its location cuts carbon 30% faster.",
+      "kind": "mechanism",
+      "speaker": "Lee Taylor",
+      "at": "00:20:42",
+      "quote": "when you think about the dollar per megawatt-hour divided by the carbon intensity, it is actually the most cost-effective way to pursue your goal",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Consequential Carbon Accounting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The city of Cambridge, Massachusetts chose a power contract by the carbon intensity of the grid where the project was built, not by closeness to Cambridge, an early sign of the new approach.",
+      "kind": "fact",
+      "speaker": "Lee Taylor",
+      "at": "00:18:36",
+      "quote": "they specifically picked a PPA based off of the carbon intensity of the grid",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Consequential Carbon Accounting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Additionality is a separate question from the matching method: hourly matching and carbon matching can each use either a new project or one that already operates.",
+      "kind": "mechanism",
+      "speaker": "Lee Taylor",
+      "at": "00:21:42",
+      "quote": "neither 24-7 nor emissions matching are on their own, sort of for or against uh additionality",
+      "concepts": [
+        "Additionality",
+        "Hourly Matching",
+        "Consequential Carbon Accounting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New Scope 2 rules that are too complicated could reduce clean energy demand, because buyers who already face high costs and little federal support may simply take whatever power the utility supplies.",
+      "kind": "opinion",
+      "speaker": "Lee Taylor",
+      "at": "00:23:59",
+      "quote": "I'm just gonna stop and I'll consume how whatever you know, megawatt-hours uh my utility gives me",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rapid US renewable growth rested on three supports: falling costs, federal support and healthy voluntary demand. In mid-2025 costs were not falling and federal support was weak.",
+      "kind": "opinion",
+      "speaker": "Lee Taylor",
+      "at": "00:23:59",
+      "quote": "it's falling costs, federal support, and healthy voluntary demand",
+      "concepts": [
+        "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US built something like 60 GW of wind, solar and storage in 2024 against about 2.5 GW of gas, so Taylor says clean energy is now the dominant source of new capacity and gas plants cannot be built fast enough to meet demand growth.",
+      "kind": "number",
+      "speaker": "Lee Taylor",
+      "at": "00:26:13",
+      "quote": "we built something like 60 gigawatts of wind, solar, and storage in the United States. We built two and a half gigawatts of gas",
+      "concepts": [
+        "Load Growth",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hourly matching with deliverability should be an option that supports long-duration storage and clean firm power, but not a requirement, because placing generation near load is a non-starter for the vast majority of buyers.",
+      "kind": "opinion",
+      "speaker": "Lee Taylor",
+      "at": "00:28:28",
+      "quote": "24-7 rigorously implemented should be an option, shouldn't be a requirement",
+      "concepts": [
+        "Hourly Matching",
+        "Clean Firm Power",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Consequential accounting rules have existed for a long time, but almost nobody uses them, because they sit outside the scopes and bodies such as SBTi and CDP do not recognize them for targets.",
+      "kind": "fact",
+      "speaker": "Lee Taylor",
+      "at": "00:28:28",
+      "quote": "Those rules have existed for a long time, almost nobody uses them",
+      "concepts": [
+        "Consequential Carbon Accounting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Current Scope 2 rules give no credit for charging a battery in clean hours and discharging it in dirty hours; a rigorous consequential method would.",
+      "kind": "mechanism",
+      "speaker": "Lee Taylor",
+      "at": "00:29:29",
+      "quote": "is something that you categorically cannot take credit for today under current scope two",
+      "concepts": [
+        "Scope 2 Emissions",
+        "Battery Energy Storage System",
+        "Consequential Carbon Accounting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Buyer and developer groups CEBA and ACORE told the GHG Protocol that mandatory hourly and location rules could shut off procurement where matching is not feasible and discourage purchases.",
+      "kind": "fact",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:01:13",
+      "quote": "if hourly and location based emissions tracking were mandatory, it could limit access to clean energy procurement in regions where real-time or local matching isn't feasible",
+      "concepts": [
+        "Hourly Matching",
+        "Location-Based Method",
+        "Scope 2 Emissions"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Clean energy tied to voluntary contracts since 2015, worldwide",
+      "value": "200",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Lee Taylor",
+      "at": "00:04:45"
+    },
+    {
+      "metric": "Clean energy contracted by voluntary buyers since 2015, US",
+      "value": "close to 100",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Lee Taylor",
+      "at": "00:04:45"
+    },
+    {
+      "metric": "Carbon induced by load in Virginia (example)",
+      "value": "about 600",
+      "unit": "kg CO2/MWh",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Lee Taylor",
+      "at": "00:08:59"
+    },
+    {
+      "metric": "Carbon effect of added wind power in western Oklahoma (example)",
+      "value": "400",
+      "unit": "kg CO2/MWh",
+      "as_of": "2025",
+      "region": "Oklahoma",
+      "speaker": "Lee Taylor",
+      "at": "00:08:59"
+    },
+    {
+      "metric": "Wind, solar and storage built in the US",
+      "value": "something like 60",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Lee Taylor",
+      "at": "00:26:13"
+    },
+    {
+      "metric": "Gas generation built in the US",
+      "value": "2.5",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Lee Taylor",
+      "at": "00:26:13"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Dollars per ton, not dollars per megawatt-hour",
+      "explanation": "Divide the price of a clean power contract by the carbon intensity it displaces. A project with a higher price in a dirtier grid can be the cheaper way to cut emissions.",
+      "speaker": "Lee Taylor",
+      "at": "00:19:38"
+    },
+    {
+      "name": "Three legs of the renewable growth stool",
+      "explanation": "Falling costs, federal support and voluntary demand carried past growth. When two of them weaken, a rule change that harms the third carries more risk.",
+      "speaker": "Lee Taylor",
+      "at": "00:23:59"
+    },
+    {
+      "name": "Separate matching from additionality",
+      "explanation": "How a purchase is measured, by hour or by carbon, is one question. Whether it causes a new project to be built is another. Mixing them confuses the debate.",
+      "speaker": "Lee Taylor",
+      "at": "00:20:42"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Most of the direction of the new Scope 2 rules will be set within three to six months of June 2025, although publication is planned for 2027.",
+      "speaker": "Lee Taylor",
+      "at": "00:32:40",
+      "quote": "most of the trajectory of what those new rules are gonna be written to be is gonna be set in the next three to six months",
+      "deadline": "2025-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Making hourly, deliverable matching mandatory",
+      "position": "It should be one option beside consequential accounting; as the only path it is a non-starter for most buyers.",
+      "against": "Advocates of 24/7 matching as the required standard for Scope 2 claims",
+      "speaker": "Lee Taylor",
+      "at": "00:27:19"
+    },
+    {
+      "topic": "Whether certificates become obsolete",
+      "position": "Certificates remain the tool against double counting and only need more information in them.",
+      "against": "The view that emissions-based or hourly metrics remove the need for certificates",
+      "speaker": "Lee Taylor",
+      "at": "00:16:28"
+    }
+  ],
+  "concepts": [
+    "Scope 2 Emissions",
+    "Market-Based Method",
+    "Location-Based Method",
+    "Renewable Energy Certificate",
+    "Granular Certificate",
+    "Hourly Matching",
+    "Certificate Deliverability",
+    "Additionality",
+    "Consequential Carbon Accounting",
+    "Voluntary Green Power Procurement",
+    "Power Purchase Agreement",
+    "Renewable Energy Certificate Tracking System",
+    "Long-Duration Energy Storage",
+    "Clean Firm Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Consequential Carbon Accounting",
+      "definition": "Measuring how much an action, such as a clean energy purchase or battery dispatch, changes total emissions, in contrast to matching purchases with a company's own consumption.",
+      "aliases": [
+        "consequential accounting",
+        "emissions matching",
+        "emissionality"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Greenhouse Gas Protocol",
+      "kind": "organization"
+    },
+    {
+      "name": "REsurety",
+      "kind": "company"
+    },
+    {
+      "name": "Lee Taylor",
+      "kind": "person"
+    },
+    {
+      "name": "Corporate Energy Buyers Association",
+      "kind": "organization"
+    },
+    {
+      "name": "American Council on Renewable Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "WattTime",
+      "kind": "organization"
+    },
+    {
+      "name": "Emissions First Partnership",
+      "kind": "organization"
+    },
+    {
+      "name": "Science Based Targets initiative",
+      "kind": "organization"
+    },
+    {
+      "name": "CDP",
+      "kind": "organization"
+    },
+    {
+      "name": "City of Cambridge",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Clean Energy Buyers Association letter to the GHG Protocol on Scope 2",
+      "author": "Clean Energy Buyers Association",
+      "at": "00:31:39"
+    },
+    {
+      "kind": "other",
+      "title": "ACORE letter to the GHG Protocol on Scope 2",
+      "author": "American Council on Renewable Energy",
+      "at": "00:31:39"
+    },
+    {
+      "kind": "dataset",
+      "title": "Grid Emissions Data (gridemissionsdata.io)",
+      "author": null,
+      "at": "00:17:32"
+    },
+    {
+      "kind": "other",
+      "title": "GHG Protocol Scope 2 Guidance",
+      "author": "Greenhouse Gas Protocol",
+      "at": "00:04:45"
+    }
+  ],
+  "open_questions": [
+    "Will the final Scope 2 rule require hourly matching, or allow it beside other methods?",
+    "How will the new rule define deliverable where no nodal price data exists?",
+    "Would existing long-term contracts keep their Scope 2 value under new rules?",
+    "Will SBTi and CDP accept consequential accounting for company targets?",
+    "How many voluntary buyers would leave the market if hourly matching became mandatory?"
+  ]
+}

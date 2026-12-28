@@ -1,0 +1,82 @@
+{
+  "episode_id": "power-podcast-2024-05-14-161-how-regulatory-burdens-and-misguided",
+  "one_liner": "Todd Snitchler, head of the competitive generators' trade group EPSA, says subsidies and EPA rules push dispatchable plants out too early, and that markets are the best way to replace them because investors carry the risk.",
+  "summary": "Todd Snitchler leads the Electric Power Supply Association, the trade group for independent power producers. He opens with the difference that shapes his whole case. Utilities, public power and cooperatives have customers who must pay for their investments; his members do not, so shareholders pay for bad decisions. He then describes a gap between policy goals and how the system operates. Some resources carry regulatory burdens and others are subsidized, which takes revenue from unsubsidized plants, and dispatchable units retire faster while load grows for the first time in 20 years or more. He says the country has enough megawatts today and calls it an evolving problem. On EPA's April 2024 power plant rules, EPSA argued that carbon capture was not ready at scale and that early retirements would hurt reliability. He adds that the rule could make less efficient, higher-emitting units run more. Hydrogen co-firing was dropped, but litigation is certain in his view. If the aim is lower emissions, he prefers an economy-wide carbon price, while conceding that it is politically out of favor. He expects gas plants to run less but to decide whether the system holds in extreme weather, so markets need a way to pay for that. After Winter Storm Elliott, EPSA wrote a joint paper with gas suppliers and pipelines on coordination. Its conclusion was that no single fix exists, only many small ones. He asks policymakers for a bargain that covers both wires and pipes, and for stable rules, since a policy swing every two to four years does not fit a 30-year investment.",
+  "why_it_matters": "It is a compact statement of the independent power producers' position in spring 2024: competition as risk transfer, pay for dispatchable capacity that rarely runs, and a carbon price instead of plant rules. Snitchler speaks for companies that own such plants and says so. He cites warnings from NERC, FERC and the grid operators but gives no figures for retirements or shortfalls.",
+  "signal": 3,
+  "pillars": ["wholesale-design", "reliability-resilience", "regulation-institutions", "generation", "natural-gas"],
+  "guests": [
+    {"name": "Todd Snitchler", "role": "President and CEO", "org": "Electric Power Supply Association"}
+  ],
+  "sections": [
+    {"at": "00:00:00", "title": "Four business models", "summary": "Competitive generators compared with vertically integrated utilities, public power and rural cooperatives."},
+    {"at": "00:04:25", "title": "The case for competition", "summary": "Investment risk sits with shareholders rather than captive customers."},
+    {"at": "00:06:49", "title": "Warning lights", "summary": "Regulatory burdens, subsidies and faster retirements open a gap between policy goals and operations."},
+    {"at": "00:09:56", "title": "Load growth and cost", "summary": "Data centers, reshoring and electrification raise demand; all replacements cost billions."},
+    {"at": "00:12:13", "title": "Wires, pipes and policy swings", "summary": "A call for a permitting bargain and for regulatory certainty."},
+    {"at": "00:14:54", "title": "EPA's April 2024 rules", "summary": "Carbon capture readiness, hydrogen, perverse dispatch effects and expected litigation."},
+    {"at": "00:19:00", "title": "Emissions and a carbon price", "summary": "Shale gas cut PJM emissions; EPSA supports an economy-wide price on carbon."},
+    {"at": "00:21:04", "title": "FERC and market reform", "summary": "The transmission rule and how to pay for resources that run rarely."},
+    {"at": "00:24:15", "title": "Gas-electric coordination", "summary": "A joint white paper with gas suppliers and pipelines after Winter Storm Elliott."}
+  ],
+  "claims": [
+    {"text": "Independent power producers have no captive customers, so shareholders and investors bear the cost of a bad or badly timed plant investment, unlike vertically integrated utilities, whose regulators provide cost recovery from ratepayers.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "00:04:25", "quote": "risks that are born on the backs of the shareholders and investors only and not any captive customer", "concepts": ["Independent Power Producer", "Cost-of-Service Regulation", "Merchant Generation"], "confidence": "high"},
+    {"text": "Subsidized resources put economic pressure on unsubsidized plants that would otherwise earn enough revenue to stay on the system, according to the trade group for competitive generators.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "00:07:50", "quote": "it creates an economic disadvantage to unsubsidized resources", "concepts": ["Missing Money", "Production Tax Credit", "Merchant Generation"], "confidence": "medium"},
+    {"text": "Snitchler sees a significant acceleration in the retirement of dispatchable plants, coal units first and some older gas units too, because of economics and environmental policy, with replacements that lack the same performance characteristics.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "00:07:50", "quote": "we're also seeing a pretty significant acceleration in retirements off of the system of dispatchable resources", "concepts": ["Planned Coal Retirement", "Resource Adequacy"], "confidence": "medium"},
+    {"text": "As of May 2024 Snitchler said the US had the resources it needed and described reliability as an evolving problem: plants were leaving faster than replacements arrived while demand grew.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "00:09:56", "quote": "this is an evolving problem, but we have the resources needed today", "concepts": ["Resource Adequacy", "Load Growth"], "confidence": "medium"},
+    {"text": "US load is growing significantly for the first time in probably 20 or more years, driven by electrification, data centers, artificial intelligence and the reshoring of manufacturing.", "kind": "fact", "speaker": "Todd Snitchler", "at": "00:09:56", "quote": "we're seeing pretty significant load growth for the first time in probably 20 or more years", "concepts": ["Load Growth", "Data Center", "Reshoring", "Electrification"], "confidence": "high"},
+    {"text": "Even with very high renewable shares, the system will need gas-fired or other dispatchable plants for windless and sunless periods and peaks, so permitting reform must support pipelines as well as transmission lines.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "00:12:13", "quote": "there is still going to be a substantial need for natural gas fired or other dispatchable generation", "concepts": ["Clean Firm Power", "Gas-Electric Coordination"], "confidence": "medium"},
+    {"text": "Policy that swings every two or four years makes 30-year power plant investments very difficult, so generators value stable rules.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "00:14:54", "quote": "The pendulum going too far one direction or the other every two or four years", "concepts": ["Project Certainty"], "confidence": "medium"},
+    {"text": "EPSA told EPA that carbon capture was not ready as a compliance standard for its power plant rule: it had been tried on coal units but never deployed on natural gas units, and not at large scale.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "00:17:00", "quote": "It's not been deployed to natural gas units before, it's been attempted on coal facilities before", "concepts": ["Carbon Capture and Storage", "Best System of Emission Reduction"], "confidence": "medium"},
+    {"text": "EPA's April 2024 carbon rule could have a perverse effect: by limiting how much plants can run, it may make higher-emitting, less efficient units run more than cleaner, more efficient ones.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "00:18:00", "quote": "having units that are higher emitting and lower efficient run more than lower emitting, higher efficient units", "concepts": ["Generation Shifting", "Best System of Emission Reduction", "Capacity Factor"], "confidence": "medium"},
+    {"text": "Snitchler credits low-cost Marcellus and Utica gas with displacing coal and older units in PJM, where a recent PJM report showed emission reductions led by Ohio and Pennsylvania.", "kind": "fact", "speaker": "Todd Snitchler", "at": "00:19:00", "quote": "that led to the retirement of coal units or higher emitting older units", "concepts": ["Coal-Gas Switching"], "confidence": "medium"},
+    {"text": "Snitchler says the United States is the only country whose emissions fell over the last 20 years. The claim is given without a source and looks doubtful.", "kind": "fact", "speaker": "Todd Snitchler", "at": "00:19:00", "quote": "they're the only country in the world where our emissions are down over the last 20 years", "concepts": ["Coal-Gas Switching"], "confidence": "low"},
+    {"text": "EPSA supports an economy-wide price on carbon as the most efficient way to cut emissions, while accepting that it is politically out of favor and that the Inflation Reduction Act changed the politics.", "kind": "opinion", "speaker": "Todd Snitchler", "at": "00:20:01", "quote": "an economy-wide price on carbon would be the most efficient way for us to do that", "concepts": ["Carbon Price"], "confidence": "high"},
+    {"text": "Gas plants will run far less than around the clock but will decide whether the system stays up in a cold snap or heat wave, so markets must find a way to pay them enough to invest and stay.", "kind": "mechanism", "speaker": "Todd Snitchler", "at": "00:22:05", "quote": "they will be the difference between the system staying on and being reliable, and the system having a reliability problem", "concepts": ["Missing Money", "Capacity Factor", "Resource Adequacy", "Capacity Market"], "confidence": "medium"},
+    {"text": "After Winter Storm Elliott, EPSA worked for months with the Natural Gas Supply Association and the interstate pipeline association on a joint white paper, which found no single fix for gas-electric coordination but many small decisions that improve outcomes.", "kind": "fact", "speaker": "Todd Snitchler", "at": "00:25:30", "quote": "there is no one silver bullet", "concepts": ["Gas-Electric Coordination", "Winter Storm Elliott"], "confidence": "high"}
+  ],
+  "numbers": [
+    {"metric": "Time since the US last saw significant load growth", "value": "probably 20 or more", "unit": "years", "as_of": "2024", "region": "United States", "speaker": "Todd Snitchler", "at": "00:09:56"},
+    {"metric": "Horizon of power plant investment decisions", "value": "30", "unit": "years", "as_of": "2024", "region": "United States", "speaker": "Todd Snitchler", "at": "00:14:54"},
+    {"metric": "Environmental rules for fossil plants finalized by EPA on April 25, 2024", "value": "4", "unit": "rules", "as_of": "2024-04-25", "region": "United States", "speaker": "Aaron Larson", "at": "00:14:54"}
+  ],
+  "mental_models": [
+    {"name": "Ask who pays when the investment is wrong", "explanation": "Power business models differ most in who bears a failed or badly timed investment: captive customers under cost recovery, or shareholders in competitive supply. Snitchler argues that putting the loss on investors is what drives low cost and good performance.", "speaker": "Todd Snitchler", "at": "00:05:45"},
+    {"name": "The gap between aspiration and operation", "explanation": "Policy sets goals for the mix; operators need specific services from specific plants. Reliability risk grows in the difference, when plants leave before others can deliver the same services.", "speaker": "Todd Snitchler", "at": "00:07:50"}
+  ],
+  "predictions": [
+    {"text": "EPA's April 2024 power plant rules will be challenged in court.", "speaker": "Todd Snitchler", "at": "00:18:00", "quote": "now we are certain that litigation will follow as a result of the publication of the rule", "deadline": null}
+  ],
+  "disagreements": [
+    {"topic": "Carbon capture as a compliance basis", "position": "Capture is not proven at scale on gas plants, and requiring it will cause early retirements that hurt reliability.", "against": "The Environmental Protection Agency, which kept carbon capture as part of compliance in its April 2024 rule", "speaker": "Todd Snitchler", "at": "00:15:55"},
+    {"topic": "Name of the change under way", "position": "It should be called energy expansion, because load growth means more resources are needed, not fewer.", "against": "The common term energy transition", "speaker": "Todd Snitchler", "at": "00:06:49"}
+  ],
+  "concepts": ["Independent Power Producer", "Merchant Generation", "Cost-of-Service Regulation", "Vertically Integrated Utility", "Missing Money", "Resource Adequacy", "Planned Coal Retirement", "Load Growth", "Carbon Capture and Storage", "Best System of Emission Reduction", "Carbon Price", "Coal-Gas Switching", "Gas-Electric Coordination", "Capacity Factor", "Winter Storm Elliott"],
+  "new_concepts": [],
+  "entities": [
+    {"name": "Electric Power Supply Association", "kind": "organization"},
+    {"name": "Todd Snitchler", "kind": "person"},
+    {"name": "Environmental Protection Agency", "kind": "agency"},
+    {"name": "Carbon Pollution Standards", "kind": "law"},
+    {"name": "Federal Energy Regulatory Commission", "kind": "agency"},
+    {"name": "North American Electric Reliability Corporation", "kind": "organization"},
+    {"name": "PJM Interconnection", "kind": "market"},
+    {"name": "Interstate Natural Gas Association of America", "kind": "organization"},
+    {"name": "Natural Gas Supply Association", "kind": "organization"},
+    {"name": "National Association of Regulatory Utility Commissioners", "kind": "organization"},
+    {"name": "Inflation Reduction Act", "kind": "law"},
+    {"name": "Winter Storm Elliott", "kind": "event"},
+    {"name": "Appalachian Basin", "kind": "market"}
+  ],
+  "references": [
+    {"kind": "report", "title": "Reliability Alliance white paper on gas-electric coordination", "author": "EPSA, Natural Gas Supply Association and Interstate Natural Gas Association of America", "at": "00:25:30"},
+    {"kind": "report", "title": "PJM report on emission reductions in its region, spring 2024", "author": "PJM Interconnection", "at": "00:19:00"}
+  ],
+  "open_questions": [
+    "Snitchler says US emissions alone have fallen over 20 years. What do international emissions data show for other countries over the same period?",
+    "Which market changes would pay a gas plant that runs only in extreme weather, and at what cost to customers?",
+    "How much did subsidies, as opposed to low gas prices, contribute to the retirement of dispatchable plants?",
+    "Which recommendations of the Reliability Alliance paper were adopted by FERC, NERC or the state regulators' task force?",
+    "Would the 2024 carbon rule have shifted running hours to less efficient units, as EPSA argued?"
+  ]
+}

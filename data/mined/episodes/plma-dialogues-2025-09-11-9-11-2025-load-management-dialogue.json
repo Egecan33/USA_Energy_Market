@@ -1,0 +1,617 @@
+{
+  "episode_id": "plma-dialogues-2025-09-11-9-11-2025-load-management-dialogue",
+  "one_liner": "California tied heat pump water heater rebates to time-of-use rates and demand response enrollment, and its implementer found that contractors can sign customers up if they get one-on-one help and proof is eventually required.",
+  "summary": "This PLMA award webinar presents the heat pump water heater program of TECH Clean California. Sebastian Saria of the California Public Utilities Commission explains how it was built. The TECH initiative, run by Energy Solutions under a Southern California Edison contract, already had a brand, a contractor network and program systems, so the commission sent roughly $84 million from the self-generation incentive program through it instead of building something new. About half was ratepayer money and half gas utility cap-and-trade proceeds. Later decisions added two duties for customers who take the incentive: enrollment in an event-based demand response program, and then enrollment of the water heater in a daily load shifting program where the utility offers one. Emily Kmeyer of Energy Solutions explains the delivery. Because the program is midstream, it never meets the customer, so plumbers and HVAC contractors had to explain and complete the enrollments, a subject most had no earlier reason to know. Training, webinars and above all one-on-one talks made this workable: in an August 2024 survey of 56 contractors, 75% were at least somewhat comfortable explaining demand response. Enforcement came in steps. At first contractors were paid on installation and enrollment was checked afterwards, and about 40% of customers enrolled; later, proof of enrollment became a condition of payment. She says this raises enrollment significantly but gives no later rate. In questions she concedes that upfront costs are high, that bill savings are not always strong, that commercial uptake is low, and that only 3% to 5% of water heaters sold a year are heat pump models. The session reports enrollment and comfort, not measured peak load reduction.",
+  "why_it_matters": "It is a practical record of using a large equipment rebate to bring customers into demand flexibility, with the order of steps that worked and the enrollment rate before proof was required. Both speakers represent the program: Energy Solutions is paid to run it and the commission created it, and the session celebrated an award. No load shift result was presented, so it supports conclusions about enrollment, not about grid value.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Sebastian Saria",
+      "role": "Senior regulatory analyst, Energy Division, building decarbonization",
+      "org": "California Public Utilities Commission"
+    },
+    {
+      "name": "Emily Kmeyer",
+      "role": "Senior manager",
+      "org": "Energy Solutions"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "The award",
+      "summary": "Moderator Kevin Knight explains that the program was one of four winners from 20 nominations."
+    },
+    {
+      "at": "00:04:16",
+      "title": "How regulators built the program",
+      "summary": "Saria traces the TECH initiative, its funding laws and the use of self-generation incentive money for water heater load shifting."
+    },
+    {
+      "at": "00:08:40",
+      "title": "Adding demand response duties",
+      "summary": "A 2022 decision required event-based demand response and a December 2023 decision added daily load shifting."
+    },
+    {
+      "at": "00:13:55",
+      "title": "What a participating customer must do",
+      "summary": "Kmeyer lists the schedule setting, the time-of-use rate, demand response and the water heater load shifting program."
+    },
+    {
+      "at": "00:19:21",
+      "title": "Contractors in the lead",
+      "summary": "A midstream program never meets customers, so contractors carry the enrollment work and need training."
+    },
+    {
+      "at": "00:23:41",
+      "title": "What the contractor survey found",
+      "summary": "Most contractors became at least somewhat comfortable with demand response, and one-on-one support was rated highest."
+    },
+    {
+      "at": "00:29:18",
+      "title": "Design advice",
+      "summary": "Fund contractor support, keep rules simple, and phase in enforcement with room for exemptions."
+    },
+    {
+      "at": "00:35:47",
+      "title": "Why the money was approved",
+      "summary": "Saria speculates that momentum, timing and available funds from two proceedings came together."
+    },
+    {
+      "at": "00:43:43",
+      "title": "Market share and barriers",
+      "summary": "Heat pump models are a small part of annual sales; cost, electrical work, permitting and weak bill savings hold them back."
+    },
+    {
+      "at": "00:50:10",
+      "title": "Commercial customers",
+      "summary": "Uptake is low because of missing technology, electrical limits and too few layered incentives."
+    },
+    {
+      "at": "00:56:26",
+      "title": "Incentive levels over time",
+      "summary": "The base incentive fell in steps while participation held steady."
+    }
+  ],
+  "claims": [
+    {
+      "text": "California funded water heater load shifting through its self-generation incentive proceeding because the tanks can store thermal energy, and it ran the money through the existing TECH initiative to reuse its brand, contractor network and program systems.",
+      "kind": "mechanism",
+      "speaker": "Sebastian Saria",
+      "at": "00:10:45",
+      "quote": "contractor network, the program infrastructure that had already been built by Energy Solutions",
+      "concepts": [
+        "Load Flexibility",
+        "Heat Pump Water Heater"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About $84 million was allocated to California's heat pump water heater load shifting program, roughly half from ratepayers and half from cap-and-trade proceeds of the gas utilities.",
+      "kind": "number",
+      "speaker": "Sebastian Saria",
+      "at": "00:37:05",
+      "quote": "there's roughly 84 million dollars that was allocated towards this program",
+      "concepts": [
+        "Heat Pump Water Heater",
+        "Cap-and-Invest"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The California Public Utilities Commission required incentive customers to join an event-based demand response program under a 2022 decision, and in December 2023 it added enrollment of the water heater in a daily load shifting program.",
+      "kind": "fact",
+      "speaker": "Sebastian Saria",
+      "at": "00:08:40",
+      "quote": "required that customers be enrolled in event-based demand response programs",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Daily water heater load shifting could be required only where a program existed: PG&E and Southern California Edison ran one, San Diego Gas & Electric did not at the time, and the community choice provider San Diego Community Power later started its own.",
+      "kind": "fact",
+      "speaker": "Sebastian Saria",
+      "at": "00:10:45",
+      "quote": "San Diego Gas and Electric did not have a daily load shifting program at the time",
+      "concepts": [
+        "Community Choice Aggregation",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "TECH Clean California had supported more than 15,000 heat pump water heaters since the end of 2021, mostly replacing gas units, with incentives that averaged upwards of $3,500 and more for income-qualified customers.",
+      "kind": "number",
+      "speaker": "Emily Kmeyer",
+      "at": "00:16:05",
+      "quote": "we've incentivized over 15,000 heat pump water heater units",
+      "concepts": [
+        "Heat Pump Water Heater",
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Heat pump water heaters that qualify in California can shift use away from peak hours with a schedule on the device, with no connection or outside signal, but the feature is off by default and the contractor has to set it up at installation.",
+      "kind": "mechanism",
+      "speaker": "Emily Kmeyer",
+      "at": "00:17:05",
+      "quote": "This feature isn't turned on by default though, so contractors have to work with customers to do so at the time of install",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Temporal Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As new greenhouse gas reduction money from the California Air Resources Board funded further incentives, commission staff wanted most of the load shifting requirements carried over into the main TECH program, so that the duty would outlast the original funding.",
+      "kind": "fact",
+      "speaker": "Sebastian Saria",
+      "at": "00:12:53",
+      "quote": "in order to continue the load shifting ability and learnings that we have gained so far",
+      "concepts": [
+        "Load Flexibility",
+        "Cap-and-Invest"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The event-based demand response programs that customers had to join mostly do not control the water heater; they are behavioral programs or act on other household loads.",
+      "kind": "fact",
+      "speaker": "Emily Kmeyer",
+      "at": "00:17:05",
+      "quote": "these demand response programs are primarily event-based programs that don't connect to the water heater itself",
+      "concepts": [
+        "Demand Response",
+        "Customer-Initiated Load Reduction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The program removed one step for customers by having utilities move them to a time-of-use rate automatically after a signed consent, and Southern California Edison also placed them on a rate credit option for homes with a heat pump water heater.",
+      "kind": "fact",
+      "speaker": "Emily Kmeyer",
+      "at": "00:13:55",
+      "quote": "we instead coordinated with the utilities to automatically put customers on a time of use rate after we got their consent via signature",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A large equipment incentive is an effective moment to ask for demand flexibility: the program already has the customer's attention, and the enrollment is a small extra task that earns a large payment.",
+      "kind": "mechanism",
+      "speaker": "Emily Kmeyer",
+      "at": "00:19:21",
+      "quote": "it's a smaller, more straightforward ask to complete the enrollments when it's earning them a large incentive",
+      "concepts": [
+        "Integrated Demand-Side Management",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a midstream incentive program the implementer rarely speaks to customers, so contractors must explain, complete and track demand response enrollment, which complicates their sales and can affect their profit.",
+      "kind": "mechanism",
+      "speaker": "Emily Kmeyer",
+      "at": "00:20:22",
+      "quote": "adding these new requirements can complicate the sales and installation process, which can impact the contractor's bottom line",
+      "concepts": [
+        "Integrated Demand-Side Management",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In an August 2024 survey by Opinion Dynamics, 75% of 56 responding contractors said they were at least somewhat comfortable explaining demand response, after about two and a half years of outreach and roughly a year of the requirement.",
+      "kind": "number",
+      "speaker": "Emily Kmeyer",
+      "at": "00:23:41",
+      "quote": "75% of contractors said that they were at least somewhat comfortable explaining demand response to customers",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Contractors rated one-on-one discussions the most useful support in the 2024 survey: 92% found them at least somewhat helpful, against an 80% average across resources, with 'don't know, haven't used' answers left out.",
+      "kind": "number",
+      "speaker": "Emily Kmeyer",
+      "at": "00:25:52",
+      "quote": "92% of contractors rated them as at least somewhat helpful",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "When contractors were paid on installation and enrollment was checked afterwards, early data showed only about 40% of California heat pump water heater customers joining a demand response program.",
+      "kind": "number",
+      "speaker": "Emily Kmeyer",
+      "at": "00:32:34",
+      "quote": "early data was indicating that roughly 40% of customers were enrolling",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kmeyer says that requiring proof of demand response enrollment before paying the contractor raises enrollment significantly, and that a phased start kept contractors in the program. She gives no enrollment rate for the period after the change.",
+      "kind": "opinion",
+      "speaker": "Emily Kmeyer",
+      "at": "00:31:26",
+      "quote": "enforcement significantly increases enrollment rates, but be intentional about how and when you enforce those requirements",
+      "concepts": [
+        "Demand Response",
+        "Integrated Demand-Side Management"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Contractors named four main obstacles to customer enrollment: telling several flexibility requirements apart, winning consent from customers worried about control of their equipment, choosing or identifying a program, and fixing enrollment errors.",
+      "kind": "fact",
+      "speaker": "Emily Kmeyer",
+      "at": "00:26:55",
+      "quote": "getting customers to actually agree to those enrollment requirements, which include addressing their concerns, for example, control of their technology",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Contractors who succeeded raised the enrollment requirement in the first conversation, recommended one specific program to limit indecision, followed up with direct links and sometimes enrolled the customer on site.",
+      "kind": "fact",
+      "speaker": "Emily Kmeyer",
+      "at": "00:28:04",
+      "quote": "recommend one specific demand response program to reduce customer indecision or confusion",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California handled the grid effect of replacing gas water heaters through rules for the customer, namely time-of-use rates, load shifting and demand response, more than through coordination with utility operations teams.",
+      "kind": "mechanism",
+      "speaker": "Emily Kmeyer",
+      "at": "00:40:27",
+      "quote": "it was less about kind of getting the utilities operations teams involved in this particular regard",
+      "concepts": [
+        "Electrification",
+        "Peak Demand",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Heat pump models make up only 3% to 5% of water heaters sold annually, a figure Kmeyer attributes to the California Heat Pump Partnership and believes applies to California.",
+      "kind": "number",
+      "speaker": "Emily Kmeyer",
+      "at": "00:44:45",
+      "quote": "three to five percent are heat pump water heaters",
+      "concepts": [
+        "Heat Pump Water Heater",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "High upfront cost, unfamiliar installation, electrical upgrades and slow permitting hold back heat pump water heaters, and bill savings are not always a strong argument because they depend on electric rates.",
+      "kind": "opinion",
+      "speaker": "Emily Kmeyer",
+      "at": "00:46:59",
+      "quote": "there's not always a strong value proposition of like bill savings depending on on the rates",
+      "concepts": [
+        "Heat Pump Water Heater",
+        "Energy Affordability",
+        "Rate Design"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Customers who take the incentive agree in signed terms to stay enrolled in the flexibility programs for three years, a period set by the commission's decision.",
+      "kind": "fact",
+      "speaker": "Emily Kmeyer",
+      "at": "00:49:10",
+      "quote": "the stated requirements to enroll for three years or stay enrolled for three years",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Small commercial buildings were slow to take up heat pump water heaters in the program because few models had the required demand response controls, electrical limits were more common, and there were fewer incentives to combine than for homes.",
+      "kind": "fact",
+      "speaker": "Emily Kmeyer",
+      "at": "00:50:10",
+      "quote": "the electrical infrastructure challenges can be more present than in the residential setting",
+      "concepts": [
+        "Heat Pump Water Heater",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The program cut its base incentive in steps from $3,100 to $1,100, with a tank size addition still available, and participation held steady; Kmeyer suggests contractors may be learning to work profitably with less support but says she lacks the full answer.",
+      "kind": "number",
+      "speaker": "Emily Kmeyer",
+      "at": "00:56:26",
+      "quote": "going from 3100 to 1100 base incentive with the opportunity still for a tank size adder, and we're still seeing the participation stay steady",
+      "concepts": [
+        "Heat Pump Water Heater",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Funding allocated to the water heater load shifting program",
+      "value": "roughly 84 million",
+      "unit": "$",
+      "as_of": "2025-09",
+      "region": "California",
+      "speaker": "Sebastian Saria",
+      "at": "00:37:05"
+    },
+    {
+      "metric": "Heat pump water heaters supported by TECH incentives",
+      "value": "over 15,000",
+      "unit": "units",
+      "as_of": "2025-09",
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:16:05"
+    },
+    {
+      "metric": "Average historical incentive per heat pump water heater",
+      "value": "upwards of 3,500",
+      "unit": "$",
+      "as_of": "2025-09",
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:16:05"
+    },
+    {
+      "metric": "Base incentive after step-downs, from 3,100",
+      "value": "1,100",
+      "unit": "$",
+      "as_of": "2025-09",
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:56:26"
+    },
+    {
+      "metric": "Customers enrolling in demand response before proof was required",
+      "value": "roughly 40",
+      "unit": "percent",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:32:34"
+    },
+    {
+      "metric": "Contractors at least somewhat comfortable explaining demand response",
+      "value": "75",
+      "unit": "percent of 56 respondents",
+      "as_of": "2024-08",
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:23:41"
+    },
+    {
+      "metric": "Contractors rating one-on-one discussions at least somewhat helpful",
+      "value": "92",
+      "unit": "percent",
+      "as_of": "2024-08",
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:25:52"
+    },
+    {
+      "metric": "Contractors who completed the early load shifting training",
+      "value": "over 300",
+      "unit": "contractors",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:21:26"
+    },
+    {
+      "metric": "Contractors who have submitted incentive claims",
+      "value": "over 350",
+      "unit": "contractors",
+      "as_of": "2025-09",
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:52:16"
+    },
+    {
+      "metric": "Heat pump share of water heaters sold annually",
+      "value": "3 to 5",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:44:45"
+    },
+    {
+      "metric": "Heat pump units installed, all types, California Heat Pump Partnership estimate",
+      "value": "1.9 million",
+      "unit": "units",
+      "as_of": "2024-12",
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:43:43"
+    },
+    {
+      "metric": "Required enrollment period for incentive customers",
+      "value": "3",
+      "unit": "years",
+      "as_of": "2025-09",
+      "region": "California",
+      "speaker": "Emily Kmeyer",
+      "at": "00:49:10"
+    },
+    {
+      "metric": "Cost of a heat pump water heater, from an audience comment",
+      "value": "roughly 8,000",
+      "unit": "$",
+      "as_of": "2025-09",
+      "region": null,
+      "speaker": "Kevin Knight",
+      "at": "00:53:18"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask for flexibility when you pay for the equipment",
+      "explanation": "The moment of a large rebate is when a customer will accept a small extra duty. Joining the technology incentive, the time-of-use rate and the demand response enrollment in one transaction reaches people who would not sign up for flexibility alone.",
+      "speaker": "Emily Kmeyer",
+      "at": "00:19:21"
+    },
+    {
+      "name": "Stepping stones to enforcement",
+      "explanation": "Pay first and verify afterwards, use the results to talk with contractors and repair the process, then make proof a condition of payment, with exemptions for real field problems. This trades some early compliance for steady participation.",
+      "speaker": "Emily Kmeyer",
+      "at": "00:32:34"
+    },
+    {
+      "name": "Write rules around the goal",
+      "explanation": "State the outcome, such as daily load shifting, and leave the exact measure flexible so that the program can adapt to new products and evaluation results.",
+      "speaker": "Emily Kmeyer",
+      "at": "00:31:26"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Demand Response",
+    "Load Flexibility",
+    "Time-of-Use Rate",
+    "Electrification",
+    "Peak Demand",
+    "Temporal Flexibility",
+    "Heat Pump Water Heater",
+    "Integrated Demand-Side Management",
+    "Community Choice Aggregation",
+    "Rate Design",
+    "Energy Affordability",
+    "Cap-and-Invest",
+    "Customer-Initiated Load Reduction",
+    "Learning Rate"
+  ],
+  "new_concepts": [
+    {
+      "name": "Heat Pump Water Heater",
+      "definition": "An electric water heater that moves heat from the surrounding air into a storage tank, and whose tank can hold thermal energy so that electricity use shifts away from peak hours.",
+      "aliases": [
+        "HPWH"
+      ]
+    },
+    {
+      "name": "Integrated Demand-Side Management",
+      "definition": "A program design that joins several ways of changing customer demand, such as equipment incentives, demand response, load shifting and time-of-use rates, in one offer.",
+      "aliases": [
+        "IDSM",
+        "integrated demand side management"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Energy Solutions",
+      "kind": "company"
+    },
+    {
+      "name": "PLMA",
+      "kind": "organization"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "San Diego Gas & Electric",
+      "kind": "company"
+    },
+    {
+      "name": "San Diego Community Power",
+      "kind": "organization"
+    },
+    {
+      "name": "Opinion Dynamics",
+      "kind": "company"
+    },
+    {
+      "name": "Verdant",
+      "kind": "company"
+    },
+    {
+      "name": "California Heat Pump Partnership",
+      "kind": "organization"
+    },
+    {
+      "name": "Self-Generation Incentive Program",
+      "kind": "law"
+    },
+    {
+      "name": "California Air Resources Board",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "TECH Clean California load shifting final report",
+      "author": "Energy Solutions",
+      "at": "00:33:39"
+    },
+    {
+      "kind": "report",
+      "title": "California Heat Pump Partnership Blueprint",
+      "author": "California Heat Pump Partnership",
+      "at": "00:43:43"
+    },
+    {
+      "kind": "report",
+      "title": "2024 State of the Market report",
+      "author": "Advanced Water Heating Initiative",
+      "at": "00:48:10"
+    },
+    {
+      "kind": "other",
+      "title": "CPUC decision D.23-12-004 on daily load shifting for heat pump water heaters (number as transcribed)",
+      "author": "California Public Utilities Commission",
+      "at": "00:08:40"
+    },
+    {
+      "kind": "dataset",
+      "title": "TECH Clean California published installation cost data",
+      "author": "TECH Clean California",
+      "at": "00:54:18"
+    }
+  ],
+  "open_questions": [
+    "What share of customers enrolled in demand response after proof became a condition of payment? The show notes speak of high enrollment rates but nobody gives a number on air.",
+    "How much peak load did the enrolled water heaters actually shift? The evaluator Verdant was hired for this question and no result was presented.",
+    "Do customers stay enrolled for the full three years, and does anyone check?",
+    "Kmeyer gives a state goal of six million heat pump water heaters by 2030 but compares it with 1.9 million heat pump units of all types. Which count does the goal use?",
+    "Do installed costs fall as contractors gain experience, or do the smaller incentives only shift cost to customers?"
+  ]
+}

@@ -1,0 +1,733 @@
+{
+  "episode_id": "cob-tuesday-2023-11-08-building-the-grid-well-leave-for",
+  "one_liner": "NERC chief Jim Robb says the grid performs well today but is losing its slack: the danger is how fast dispatchable plants and their reliability services leave, not how fast wind, solar and batteries arrive.",
+  "summary": "NERC president Jim Robb explains what his organization does and where he sees the risk. NERC received authority to set and enforce reliability standards after the 2003 blackout, and its mission is to avoid cascading outages, uncontrolled separation and instability. Those basics keep improving, he says, so problems have moved to the edges: resource adequacy, interconnection and variable output. Demand is turning at the same time. Electricity carries about 20% of US end-use energy, and EPRI studies suggest the sector could double or triple in 20 to 30 years. Infrastructure is hard to build; the two-state SunZia line took 17 years to reach its last construction permit, and transformers are short. NERC cannot order anyone to build. Its standards are a baseline that protects neighbors from each other. Robb welcomes wind, solar and batteries, but argues that closing coal, nuclear or gas plants removes dispatchability and essential reliability services along with energy. He splits the renewables problem into three: inverters that trip on small faults, as near Odessa, Texas; variability, which can be planned around; and wide wind droughts, such as a June 2023 day when about 60 GW of wind delivered 200 MW. Four-hour batteries help but days of storage are needed. Gas is now the fuel that keeps the lights on, and its performance is probably the largest single driver of outages in severe winter storms, so gas and power should be run as one system. NERC's latest long-term assessment shows capacity falling 3% on average while demand grows 4%. Unless the path changes, he expects outage risk to rise under less extreme conditions. He also expects power to get more expensive, at least for a while.",
+  "why_it_matters": "It is a November 2023 statement, from the head of the body that enforces US reliability standards, of the adequacy concerns tied to data centers, electrification and plant retirements. It gives a usable split of the renewable integration problem into inverter behavior, variability and long droughts, each with a different remedy. It also points to work under way at the time: standards for smaller inverter-based resources, an energy rather than capacity criterion, and a study of interregional transfer capacity ordered by Congress.",
+  "signal": 4,
+  "pillars": [
+    "reliability-resilience",
+    "capacity-adequacy",
+    "grid-fundamentals",
+    "transmission-interconnection",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Jim Robb",
+      "role": "President and CEO",
+      "org": "North American Electric Reliability Corporation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:14",
+      "title": "Market opening: weak crude and strong utility load",
+      "summary": "Michael Bradley covers the fall in crude and utilities raising their demand growth outlook, led by Southern Company."
+    },
+    {
+      "at": "00:07:31",
+      "title": "What NERC is",
+      "summary": "A standards setter and enforcer for the bulk power system, created in its current form after the 2003 blackout and also covering Canada and a small part of Mexico."
+    },
+    {
+      "at": "00:10:04",
+      "title": "Issues migrate to the edges",
+      "summary": "Core operations improve while adequacy, interconnection and variability become the hard problems, and demand starts to grow."
+    },
+    {
+      "at": "00:15:35",
+      "title": "Transmission and siting",
+      "summary": "Robb blames development processes more than the patchwork structure and uses SunZia as the example."
+    },
+    {
+      "at": "00:19:41",
+      "title": "Supply chain and transformers",
+      "summary": "Distribution transformers are almost a consumable, custom designed and hard to get; imports also raise security questions."
+    },
+    {
+      "at": "00:25:13",
+      "title": "Who NERC regulates and how",
+      "summary": "It oversees grid operators, utilities and generators, can only inform and collaborate with state commissions, which are outside its jurisdiction, and sets performance standards rather than ordering construction."
+    },
+    {
+      "at": "00:34:12",
+      "title": "The water is going out",
+      "summary": "With less depth in the system, old weaknesses show: grid-following inverters and dependence on gas in winter storms."
+    },
+    {
+      "at": "00:37:28",
+      "title": "Closing plants and losing services",
+      "summary": "Retirements remove essential reliability services and dispatchability; Robb names three separate problems with renewables."
+    },
+    {
+      "at": "00:43:52",
+      "title": "Storage duration and scale",
+      "summary": "Four-hour batteries have helped California and Texas, but multi-day storage at far greater scale is needed."
+    },
+    {
+      "at": "00:45:00",
+      "title": "NERC's assessments",
+      "summary": "Each year more of the continent shows heightened risk of energy shortfalls, even as current performance is good."
+    },
+    {
+      "at": "00:49:08",
+      "title": "Distributed resources and visibility",
+      "summary": "Operators see neither all generation nor true demand; batteries and virtual power plants still helped California avoid outages."
+    },
+    {
+      "at": "00:54:43",
+      "title": "Cost and reliability over ten years",
+      "summary": "Robb refuses to accept lower reliability but expects higher costs for a while because of the capital needed."
+    }
+  ],
+  "claims": [
+    {
+      "text": "NERC was given statutory authority to set and enforce reliability standards for the bulk power system after the 2003 Northeast blackout, and it works in Canada through agreements with each province.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:07:31",
+      "quote": "we were given statutory authority to uh set and enforce reliability standards",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Bulk Power System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC defines bulk power reliability as avoiding cascading outages, uncontrolled separation and instability, and looks at every issue through that lens.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:08:54",
+      "quote": "avoiding cascading outages, uncontrolled separation, and in instability",
+      "concepts": [
+        "Cascading Outage",
+        "Bulk Power System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Traditional grid performance measures such as transmission availability and misoperation rates keep improving, while the hard problems have moved to resource adequacy, generator interconnection and the variability of renewable output.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:10:04",
+      "quote": "What's fascinating now is that the issues are migrating to the edges",
+      "concepts": [
+        "Resource Adequacy",
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electricity delivers about 20% of US end-use energy; full electrification could in theory mean a fivefold industry, which Robb says nobody expects, while EPRI studies suggest the sector could double or triple over 20 to 30 years to meet policy goals.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:11:16",
+      "quote": "over the next 20 to 30 years, we could double or triple the size of the uh electric sector to meet all the policy objectives",
+      "concepts": [
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even without policy on transport or heating, technology use is raising US power demand, concentrated in certain jurisdictions with data centers and crypto mining; Robb says, without exact figures, that a ChatGPT query uses multiples of the energy of a normal internet search.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:14:33",
+      "quote": "just because of the rise of technology and the different ways we're using technology right now, we're seeing significant growth in and concentrated in certain jurisdictions",
+      "concepts": [
+        "Data Center",
+        "Cryptocurrency Mining Load",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Southern Company told investors in late 2023 that electricity demand growth would rise from about zero to 1% in the previous decade to mid or high single digits over the next five years, driven by AI, data centers and manufacturing.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:02:15",
+      "quote": "They're talking about electricity production over the next five years is gonna be up mid-single digits to high single digits",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robb sees the processes for developing transmission as a bigger obstacle than the patchwork structure of the US grid: development of the two-state SunZia line began in 2006 and it got its final construction permit in summer 2023, 17 years later.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:17:38",
+      "quote": "Development on that started in 2006, and it just received its final construction permit this summer",
+      "concepts": [
+        "Permitting Reform",
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wind and solar increase the need for interstate transmission because, unlike other fuels, they cannot be moved: power has to be produced where the wind and sun are.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:17:38",
+      "quote": "uh you can't move the fuel, right? You gotta produce it where the fuel is, right",
+      "concepts": [
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Distribution transformers are close to a consumable for US utilities, replaced after storms, accidents and growth, but the supply chain is weak, most units are custom designed to one utility's specification, and pending efficiency rules would require more exotic materials.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:23:00",
+      "quote": "they're almost a consumable, right? Utilities are constantly replacing transformers",
+      "concepts": [
+        "Transformer Shortage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Standardizing transformer designs across utilities is an opportunity the sector is still working out, because the industry never agreed on common layouts for connections and cooling.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:24:07",
+      "quote": "most transformers are custom designed for uh for a particular utility spec",
+      "concepts": [
+        "Transformer Shortage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC cannot order anyone to build anything: construction and resource choices are reserved to the states by law, while NERC standards govern how the system is planned, operated and secured.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:28:36",
+      "quote": "we do not have authority to order anybody to build anything",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Resource Adequacy Jurisdiction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar on the distribution system can affect bulk reliability even though it falls outside NERC's formal jurisdiction, so in 2023 NERC was working out how to register such inverter-based resources and which requirements to apply, mostly by consent.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:26:27",
+      "quote": "we're in the process right now of figuring out how to register them and then think through an appropriate set of requirements for them",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Robb says one of the big open issues for NERC is how to judge resource adequacy in a system limited by energy and not by capacity. Australia may be the best model, or at least the furthest ahead, in designing to an energy availability standard instead of the one-in-ten-year capacity criterion.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:27:30",
+      "quote": "how to think about resource adequacy in a in a system that is energy constrained, not capacity constrained",
+      "concepts": [
+        "Energy Adequacy",
+        "Resource Adequacy",
+        "One-Day-in-Ten-Years Criterion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Where solar reaches 20% to 40% of the resource mix it can no longer just follow the voltage and frequency set by large spinning plants, so NERC was turning to requirements for grid-forming inverters.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:35:16",
+      "quote": "when it's that big, they can't follow anymore. They got to start to lead",
+      "concepts": [
+        "Grid-Forming Inverter",
+        "Grid-Following Inverter",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Natural gas has become the fuel that keeps the lights on, and Robb says the performance of the gas system is probably the largest single driver of power interruptions in extreme winter events such as Uri and Elliott.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:35:16",
+      "quote": "the performance of the natural gas system is probably the single biggest driver of uh power interruptions",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Winter Storm Uri",
+        "Winter Storm Elliott"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas and electricity need to operate as one harmonized system, above all in extreme cold: power plants need gas and gas compressors need power, while the fuel flexibility that once covered gas disruptions, from coal and nuclear, has shrunk.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:36:24",
+      "quote": "we really need to start thinking about particularly gas and electric as one harmonized system that needs to operate in sync",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Closing a coal, nuclear or gas plant removes more than energy: it also removes essential reliability services and dispatchability, which is why NERC worries more about the rate of loss of these plants than about the rate of new wind, solar and batteries.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:38:34",
+      "quote": "our concern has always been the rate at which we're losing those reliability services and dispatchability, much more so than the rate at which we're adding",
+      "concepts": [
+        "Essential Reliability Services",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Near Odessa, Texas, a ground fault that would have cleared by itself made West Texas inverters trip, losing 1,700 MW and then a further 800 MW of conventional generation, about 2.5 GW in total.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:40:47",
+      "quote": "The inverters uh in West Texas saw it, panicked, they all tripped off the grid. We lost 1700 megawatts of generation",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Ride-Through",
+        "Momentary Cessation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "On June 6, 2023, roughly 60 GW of wind capacity along the central backbone of the continent delivered about 200 MW, Robb recalls, which is why systems moving to weather-dependent fuels need other resources for widespread droughts.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:41:48",
+      "quote": "roughly 60 gigawatts of wind across the backbone of the continent. On June 6th of this year, 200 megawatts showed up",
+      "concepts": [
+        "Dunkelflaute",
+        "Energy Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Four-hour lithium-ion batteries have made a large difference in California and Texas for variability and solar ramps, but the grid needs days of storage, and perhaps half a terawatt of capacity compared with the 2 to 3 GW being celebrated.",
+      "kind": "opinion",
+      "speaker": "Jim Robb",
+      "at": "00:43:52",
+      "quote": "But four hours isn't enough. Right. We need we need days",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NERC's forthcoming 2023 long-term assessment showed capacity falling by 3% on average while demand grows 4%, which Robb adds up to a 7% deficit; he gives no time span for the figures.",
+      "kind": "number",
+      "speaker": "Jim Robb",
+      "at": "00:48:02",
+      "quote": "we're seeing capacity on average decline by 3% and growth increase by 4%",
+      "concepts": [
+        "Load Growth",
+        "Resource Adequacy",
+        "Planning Reserve Margin"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Each year NERC's 10-year outlook shows more of the continent at heightened risk of energy shortfalls in extreme weather, although the grid performs well today, because the resource mix is changing over and weather conditions are changing.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:45:56",
+      "quote": "every year we produce them more and more parts of the country are at heightened risk",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Distributed resources leave bulk operators with less visibility: rooftop solar shows up only as lower load, so operators know neither what generation will appear nor what true demand is, and need better data exchange with distribution systems.",
+      "kind": "mechanism",
+      "speaker": "Jim Robb",
+      "at": "00:50:14",
+      "quote": "you really don't know what generation is going to show up because you got more and more wind and solar",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California rotated outages in the August 2020 heat wave but had none in the later Labor Day heat event, and Robb says the biggest difference was batteries, together with virtual power plants and more solar.",
+      "kind": "fact",
+      "speaker": "Jim Robb",
+      "at": "00:51:17",
+      "quote": "the biggest difference in the system was the presence of batteries",
+      "concepts": [
+        "Virtual Power Plant",
+        "Firm Load Shed"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas infrastructure will stay essential even if power plants burn fewer molecules over time, because balancing wind and solar will need all of the existing system and probably more storage and flexibility.",
+      "kind": "forecast",
+      "speaker": "Jim Robb",
+      "at": "00:53:42",
+      "quote": "we're going to need all that infrastructure and probably more and more storage, more flexibility",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power will become more expensive for at least a while because transmission and new generation need a lot of capital at higher interest rates; later, generation with zero or negative marginal cost may bring some consumer benefit.",
+      "kind": "forecast",
+      "speaker": "Jim Robb",
+      "at": "00:55:43",
+      "quote": "I do think it's going to become more expensive at least for a while",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of end-use energy delivered as electricity",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Jim Robb",
+      "at": "00:11:16"
+    },
+    {
+      "metric": "Possible growth of the electric sector over 20 to 30 years, citing EPRI",
+      "value": "double or triple",
+      "unit": null,
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Jim Robb",
+      "at": "00:11:16"
+    },
+    {
+      "metric": "Time from start of development to final construction permit, SunZia line",
+      "value": "17",
+      "unit": "years",
+      "as_of": "2023",
+      "region": "Desert Southwest",
+      "speaker": "Jim Robb",
+      "at": "00:17:38"
+    },
+    {
+      "metric": "Inverter-based generation lost in the Odessa event",
+      "value": "1,700",
+      "unit": "MW",
+      "as_of": "2022",
+      "region": "ERCOT",
+      "speaker": "Jim Robb",
+      "at": "00:40:47"
+    },
+    {
+      "metric": "Conventional generation lost in the Odessa event",
+      "value": "800",
+      "unit": "MW",
+      "as_of": "2022",
+      "region": "ERCOT",
+      "speaker": "Jim Robb",
+      "at": "00:40:47"
+    },
+    {
+      "metric": "Wind output from roughly 60 GW of capacity on June 6",
+      "value": "200",
+      "unit": "MW",
+      "as_of": "2023-06-06",
+      "region": "Central North America",
+      "speaker": "Jim Robb",
+      "at": "00:41:48"
+    },
+    {
+      "metric": "Average change in capacity in NERC's latest long-term assessment",
+      "value": "-3",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "North America",
+      "speaker": "Jim Robb",
+      "at": "00:48:02"
+    },
+    {
+      "metric": "Average demand growth in NERC's latest long-term assessment",
+      "value": "4",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "North America",
+      "speaker": "Jim Robb",
+      "at": "00:48:02"
+    },
+    {
+      "metric": "Storage capacity that may eventually be needed",
+      "value": "half a terawatt",
+      "unit": "TW",
+      "as_of": null,
+      "region": "North America",
+      "speaker": "Jim Robb",
+      "at": "00:44:56"
+    },
+    {
+      "metric": "Customers affected by rotating outages in the August 2020 California heat wave",
+      "value": "nearly a million",
+      "unit": "customers",
+      "as_of": "2020-08",
+      "region": "CAISO",
+      "speaker": "Jim Robb",
+      "at": "00:50:14"
+    },
+    {
+      "metric": "Regional entities working under delegation from NERC",
+      "value": "six",
+      "unit": "entities",
+      "as_of": "2023",
+      "region": "North America",
+      "speaker": "Jim Robb",
+      "at": "00:33:10"
+    },
+    {
+      "metric": "WTI crude price, down about 9 dollars since October 7",
+      "value": "about 77.50",
+      "unit": "$/bbl",
+      "as_of": "2023-11",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:01:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Standards are about your neighbor",
+      "explanation": "Reliability standards work like homeowners association rules. The best run utility can still be harmed by a badly run neighbor, so the rules set a floor for everyone. They are a baseline and not a ceiling, above all in cyber and physical security.",
+      "speaker": "Jim Robb",
+      "at": "00:30:44"
+    },
+    {
+      "name": "The water is going out",
+      "explanation": "Spare depth in a system hides weaknesses. When coal and nuclear margins were large, gas disruptions and grid-following solar did not matter much. As the margin shrinks, old problems show up without any new failure mode being needed.",
+      "speaker": "Jim Robb",
+      "at": "00:34:12"
+    },
+    {
+      "name": "Three separate renewable problems",
+      "explanation": "Ask which problem is meant. Inverter behavior in faults is a programming and standards issue. Hourly variability can be planned around with flexible supply or demand. Long, wide droughts need other resources or multi-day storage. A remedy for one does not solve the others.",
+      "speaker": "Jim Robb",
+      "at": "00:40:47"
+    },
+    {
+      "name": "Watch the exit rate, not the entry rate",
+      "explanation": "New wind, solar and batteries are not the reliability risk in themselves. The risk is how fast dispatchable plants and the services they provide leave before something else can supply them.",
+      "speaker": "Jim Robb",
+      "at": "00:38:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Without a change in trajectory, North American outage risk will keep rising and will appear under progressively less extreme conditions.",
+      "speaker": "Jim Robb",
+      "at": "00:48:02",
+      "quote": "we will continue to see elevated risk for uh for outages um under increasingly less extreme conditions",
+      "deadline": null
+    },
+    {
+      "text": "Electricity will become more expensive for at least a while as capital is spent on transmission and new generation.",
+      "speaker": "Jim Robb",
+      "at": "00:55:43",
+      "quote": "I do think it's going to become more expensive at least for a while",
+      "deadline": null
+    },
+    {
+      "text": "If crude prices stay where they are, OPEC will probably extend its 1.3 million barrel a day production cuts into 2024.",
+      "speaker": "Michael Bradley",
+      "at": "00:02:15",
+      "quote": "If crude stays the way it is, it's probably gonna be extended to next year",
+      "deadline": "2024-01"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether to rank utilities by reliability",
+      "position": "Ranking would not help, because climate and system conditions differ so much across the continent that comparisons are unfair.",
+      "against": "Maynard Holt's suggestion that NERC could rate all US power systems",
+      "speaker": "Jim Robb",
+      "at": "00:31:56"
+    },
+    {
+      "topic": "Whether power will be less reliable in ten years",
+      "position": "NERC's job is to keep the current level of reliability through the transition; only higher cost, at least for a while, is conceded.",
+      "against": "Maynard Holt's conclusion that power will probably be both more expensive and less reliable",
+      "speaker": "Jim Robb",
+      "at": "00:55:43"
+    },
+    {
+      "topic": "Whether customers will leave the grid",
+      "position": "Some role for the interconnected system will remain, because going off the grid is too risky for people and companies.",
+      "against": "The idea that home and corporate generation could fragment the system",
+      "speaker": "Jim Robb",
+      "at": "00:53:42"
+    }
+  ],
+  "concepts": [
+    "Mandatory Reliability Standard",
+    "Bulk Power System",
+    "Cascading Outage",
+    "Resource Adequacy",
+    "Electrification",
+    "Load Growth",
+    "Data Center",
+    "Cryptocurrency Mining Load",
+    "Interregional Transmission Planning",
+    "Resource Adequacy Jurisdiction",
+    "Inverter-Based Resource",
+    "Distributed Energy Resource",
+    "One-Day-in-Ten-Years Criterion",
+    "Grid-Forming Inverter",
+    "Grid-Following Inverter",
+    "Gas-Electric Coordination",
+    "Winter Storm Uri",
+    "Winter Storm Elliott",
+    "Planned Coal Retirement",
+    "Ride-Through",
+    "Momentary Cessation",
+    "Long-Duration Energy Storage",
+    "Storage Duration",
+    "Planning Reserve Margin",
+    "Net Load",
+    "Virtual Power Plant",
+    "Firm Load Shed",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Energy Adequacy",
+      "definition": "A test of whether a power system has enough energy in every hour, including long droughts of wind, sun or fuel, and not only enough capacity at the peak.",
+      "aliases": [
+        "energy availability standard",
+        "energy-constrained planning"
+      ]
+    },
+    {
+      "name": "Essential Reliability Services",
+      "definition": "Services such as frequency and voltage control that spinning generators provide along with energy and that inverter-based resources must be designed to supply.",
+      "aliases": [
+        "ERS",
+        "essential reliability service"
+      ]
+    },
+    {
+      "name": "Dunkelflaute",
+      "definition": "A long and widespread period of little wind or sun in which renewable output stays far below normal.",
+      "aliases": [
+        "wind drought",
+        "renewable drought"
+      ]
+    },
+    {
+      "name": "Transformer Shortage",
+      "definition": "Long lead times and thin supply of distribution and transmission transformers, made worse by custom designs, imports and storm replacement needs.",
+      "aliases": [
+        "transformer lead time",
+        "transformer bottleneck"
+      ]
+    },
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to siting and approval rules meant to shorten the time needed to build energy infrastructure such as interstate transmission.",
+      "aliases": [
+        "permitting overhaul"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Jim Robb",
+      "kind": "person"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "SunZia",
+      "kind": "company"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Northeast Blackout of 2003",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Edison Electric Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Organization of the Petroleum Exporting Countries",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "NERC long-term (10-year) reliability assessment, 2023 edition",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:48:02"
+    },
+    {
+      "kind": "report",
+      "title": "NERC winter assessment for 2023-24",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:44:56"
+    },
+    {
+      "kind": "book",
+      "title": "Shorting the Grid",
+      "author": "Meredith Angwin",
+      "at": "00:39:45"
+    },
+    {
+      "kind": "report",
+      "title": "EPRI studies on electrification and growth of the electric sector",
+      "author": "Electric Power Research Institute",
+      "at": "00:11:16"
+    }
+  ],
+  "open_questions": [
+    "What will the study of interregional transfer capacity that Congress ordered find, given that Robb would not comment while it was running?",
+    "What time span and region do the 3% capacity decline and 4% growth figures cover in NERC's 2023 long-term assessment?",
+    "Robb dates the Odessa inverter event to August of the previous year. Which date and loss figures does NERC's own event report give?",
+    "Which operating region and hour does the figure of 200 MW from about 60 GW of wind refer to?",
+    "Who would pay for multi-day storage, and what technology could reach the scale Robb describes?",
+    "How would an energy availability standard be set and enforced when states, not NERC, control resource choices?"
+  ]
+}

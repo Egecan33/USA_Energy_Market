@@ -1,0 +1,444 @@
+{
+  "episode_id": "power-podcast-2024-10-22-172-what-are-microreactors-and-how",
+  "one_liner": "Idaho National Laboratory's John Jackson puts the cost target for the first microreactors near 60 to 70 cents/kWh, which suits only remote or high-resilience sites, with broad use waiting for the hundredth unit or later.",
+  "summary": "John Jackson leads the Department of Energy's microreactor program at Idaho National Laboratory, which exists to speed up commercial development and pays for the MARVEL test reactor. He begins with the lab's tools: the DOME facility, where companies can run scaled demonstration units, a cell for a molten chloride experiment, and an electrically heated rig for testing components. MARVEL is a tiny reactor of about 100 kW thermal, to be run at about 85, cooled by natural convection. In October 2024 he put first criticality in late 2027 if everything goes right, with fuel due in early spring 2026 and the power conversion system still being reconsidered. It is not a commercial design, since national labs may not compete with companies; its purpose is to test procedures, train operators and set precedents, such as using a shorter environmental assessment. The military's Project Pele is larger, at 1 to 5 MW, and built to be moved. On economics he is direct. The first ten or so units will be expensive and perhaps clunky, with a cost target of 60 to 70 cents/kWh, so they make sense only where fuel is costly or resilience is essential. Costs should fall with factory production by the hundredth to thousandth unit. He sees the natural comparison as a diesel generator of about 5 MW that runs ten years without refueling. He denies that DOE authorization is easier than NRC licensing, plays down waste and security worries, and ends by warning that announcing reactors for next year could turn public, political and investor support the other way.",
+  "why_it_matters": "A program head who wants microreactors to succeed gives the cost figure that limits them: at 60 to 70 cents/kWh the first units make sense only where fuel is very expensive or resilience is essential. His dates for MARVEL and the DOME demonstrations give a baseline from October 2024 for judging later company announcements.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "coal-nuclear-fuel"
+  ],
+  "guests": [
+    {
+      "name": "John Jackson",
+      "role": "National Technical Director, Department of Energy microreactor program",
+      "org": "Idaho National Laboratory"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:10",
+      "title": "Programs and test facilities",
+      "summary": "DOME, the LOTUS cell and an electrically heated test rig support company demonstrations."
+    },
+    {
+      "at": "00:04:28",
+      "title": "MARVEL status",
+      "summary": "Size, coolant, fuel, funding and a late 2027 target for first criticality."
+    },
+    {
+      "at": "00:10:53",
+      "title": "What MARVEL is for",
+      "summary": "A shared platform for procedures, training and precedent, not a commercial design."
+    },
+    {
+      "at": "00:12:01",
+      "title": "Pele and DOME",
+      "summary": "The military's mobile reactor compared with MARVEL, and the timetable for company demonstrations."
+    },
+    {
+      "at": "00:18:38",
+      "title": "DOE authorization and the NRC",
+      "summary": "The two processes are described as very similar, with findings to be shared."
+    },
+    {
+      "at": "00:19:48",
+      "title": "Who buys the first units",
+      "summary": "High early cost points to remote sites, mines, disaster response and defense, with broader use after many units."
+    },
+    {
+      "at": "00:22:48",
+      "title": "Safety, security and waste",
+      "summary": "Simple self-regulating designs, a correction of the pickup truck myth, and a relaxed view of waste volumes."
+    },
+    {
+      "at": "00:29:45",
+      "title": "Metrics and realistic timing",
+      "summary": "Diesel replacement at about 5 MW, and a warning about overpromising."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Idaho National Laboratory's MARVEL microreactor can produce about 100 kW of heat and will be run at about 85 kW to protect instruments; it is cooled by natural convection of sodium-potassium and uses high-assay low-enriched uranium.",
+      "kind": "fact",
+      "speaker": "John Jackson",
+      "at": "00:05:33",
+      "quote": "capable of generating about 100 kilowatts thermal energy. It'll be operated at about 85 kilowatts",
+      "concepts": [
+        "Microreactor",
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of October 2024 MARVEL was slated for first criticality in November or December 2027 if everything went right, with fuel delivery estimated for early spring 2026.",
+      "kind": "forecast",
+      "speaker": "John Jackson",
+      "at": "00:06:52",
+      "quote": "It is slated for criticality if everything goes right in in late 2027",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The MARVEL team was reconsidering its power conversion system in October 2024 because the Stirling engines first chosen were proving complex.",
+      "kind": "fact",
+      "speaker": "John Jackson",
+      "at": "00:08:45",
+      "quote": "we had started down the path with Sterling engines",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MARVEL is not a commercial concept, because national laboratories are legally barred from competing with the private sector; its role is to polish procedures, train operators and test how far operation can be automated.",
+      "kind": "fact",
+      "speaker": "John Jackson",
+      "at": "00:10:53",
+      "quote": "we are prohibited legally from competing with the private sector",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MARVEL went through an environmental assessment instead of a full environmental impact statement, which Jackson says saved significant time and set a precedent for later demonstrations at the DOME facility.",
+      "kind": "fact",
+      "speaker": "John Jackson",
+      "at": "00:12:01",
+      "quote": "rather than a full-blown environmental impact statement, which saved us significant time",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A mobile microreactor such as the Defense Department's 1 to 5 MW Project Pele can be idled, moved and restarted at a new site, while a transportable one is only shipped to its site; both are meant to be deployed in days to months.",
+      "kind": "mechanism",
+      "speaker": "John Jackson",
+      "at": "00:13:04",
+      "quote": "There is a difference between between a mobile micro reactor and a transportable micro reactor",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jackson expected company microreactor demonstrations in Idaho National Laboratory's DOME facility as early as 2026 or early 2027, and recalled, asking not to be quoted, that three companies had done front-end engineering for it.",
+      "kind": "forecast",
+      "speaker": "John Jackson",
+      "at": "00:15:28",
+      "quote": "we anticipate those demonstrations sometime uh as early as uh 2026 or or early 2027",
+      "concepts": [
+        "Microreactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "DOE authorization of test reactors that do not feed the grid is very similar to NRC licensing and not easier, according to Jackson, whose lab uses the DOE route and plans to share its findings with the NRC.",
+      "kind": "opinion",
+      "speaker": "John Jackson",
+      "at": "00:18:38",
+      "quote": "is easier than the NRC regulatory process, and that that's simply not true",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The first microreactors, up to about the tenth unit, are expected to cost about 60 to 70 cents/kWh as a target, so they make economic sense only where fuel is very expensive or resilience is essential.",
+      "kind": "number",
+      "speaker": "John Jackson",
+      "at": "00:20:55",
+      "quote": "in the vicinity of 60 to 70 cents a kilowatt-hour for for some of the initial ones",
+      "concepts": [
+        "Microreactor",
+        "Levelized Cost of Energy",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jackson sees broad market use of microreactors only around the hundredth to thousandth unit, once factories, licensing experience and fuel supply have brought costs down.",
+      "kind": "forecast",
+      "speaker": "John Jackson",
+      "at": "00:20:55",
+      "quote": "we should see broad market penetration as we get to say the hundredth to to thousandths of a kind",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microreactors are not easy to carry off: Jackson calls the pickup truck story a myth because units weigh on the order of 50 tons and need construction equipment to lift.",
+      "kind": "fact",
+      "speaker": "John Jackson",
+      "at": "00:23:52",
+      "quote": "these things still weigh on the order of, you know, 50 tons",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "High-temperature gas microreactors using TRISO fuel hold radioactive material inside the fuel itself, which Jackson says could remove the need for large concrete containment structures.",
+      "kind": "mechanism",
+      "speaker": "John Jackson",
+      "at": "00:23:52",
+      "quote": "removing the need for for the large cement uh containment structures because containment is now at a local level",
+      "concepts": [
+        "Tristructural Isotropic Fuel",
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jackson expects factory-built, transportable microreactors to stay at or below about 20 MW of electric output, and names BWXT's BANR at about 17 MW as the largest he knows of.",
+      "kind": "opinion",
+      "speaker": "John Jackson",
+      "at": "00:29:45",
+      "quote": "won't see uh concepts uh exceeding about 20 megawatts of electric output capability",
+      "concepts": [
+        "Microreactor",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A microreactor of about 5 MW could stand in for diesel generators and run sometimes ten years or more before refueling or replacement, and could share a microgrid with solar and wind.",
+      "kind": "opinion",
+      "speaker": "John Jackson",
+      "at": "00:29:45",
+      "quote": "a like-for-like replacement with diesel generators, you look at something in the five megawatt range",
+      "concepts": [
+        "Microreactor",
+        "Microgrid"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jackson expects used reactor fuel to be recycled eventually and is not worried about waste volumes; he repeats, as something he has heard, that recycling could stretch fuel supply to about 500 years.",
+      "kind": "opinion",
+      "speaker": "John Jackson",
+      "at": "00:28:44",
+      "quote": "somewhere on the order of uh you know 500 years",
+      "concepts": [
+        "Spent Nuclear Fuel",
+        "Nuclear Fuel Reprocessing"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The microreactor program is developing automated control to keep staffing low, but Jackson says the field is not ready for fully autonomous operation.",
+      "kind": "opinion",
+      "speaker": "John Jackson",
+      "at": "00:32:00",
+      "quote": "I always stop short of suggesting that we're gonna have full autonomous operation",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jackson warns that bold claims such as having a microreactor next year can backfire, because public, policy and investor support can swing the other way after too much enthusiasm.",
+      "kind": "opinion",
+      "speaker": "John Jackson",
+      "at": "00:32:00",
+      "quote": "there can be a depression following an over exuberant",
+      "concepts": [
+        "Microreactor"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "MARVEL peak thermal output",
+      "value": "about 100",
+      "unit": "kW thermal",
+      "as_of": "2024-10",
+      "region": "Idaho",
+      "speaker": "John Jackson",
+      "at": "00:05:33"
+    },
+    {
+      "metric": "MARVEL planned operating output",
+      "value": "about 85",
+      "unit": "kW thermal",
+      "as_of": "2024-10",
+      "region": "Idaho",
+      "speaker": "John Jackson",
+      "at": "00:05:33"
+    },
+    {
+      "metric": "MARVEL funding hoped for in a bill not yet passed",
+      "value": "25",
+      "unit": "$ million",
+      "as_of": "2024-10",
+      "region": "United States",
+      "speaker": "John Jackson",
+      "at": "00:08:45"
+    },
+    {
+      "metric": "Project Pele output",
+      "value": "1 to 5",
+      "unit": "MW",
+      "as_of": "2024-10",
+      "region": "Idaho",
+      "speaker": "John Jackson",
+      "at": "00:13:04"
+    },
+    {
+      "metric": "Target levelized cost of early microreactors",
+      "value": "60 to 70",
+      "unit": "cents/kWh",
+      "as_of": "2024-10",
+      "region": "United States",
+      "speaker": "John Jackson",
+      "at": "00:20:55"
+    },
+    {
+      "metric": "Approximate weight of a microreactor",
+      "value": "about 50",
+      "unit": "tons",
+      "as_of": "2024-10",
+      "region": null,
+      "speaker": "John Jackson",
+      "at": "00:23:52"
+    },
+    {
+      "metric": "Largest microreactor concept Jackson knows of, BWXT's BANR",
+      "value": "about 17",
+      "unit": "MW electric",
+      "as_of": "2024-10",
+      "region": "United States",
+      "speaker": "John Jackson",
+      "at": "00:29:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Unit count decides the market",
+      "explanation": "Ask which copy of a technology is being sold. Copies one to ten go where alternatives are very expensive, and broad markets open only after factories, regulators and suppliers have repeated the work many times.",
+      "speaker": "John Jackson",
+      "at": "00:20:55"
+    },
+    {
+      "name": "Compare with the diesel generator",
+      "explanation": "Instead of arguing over power ratings, measure a microreactor against the machine it would replace: similar size, similar ease of deployment, but years between refuelings.",
+      "speaker": "John Jackson",
+      "at": "00:29:45"
+    },
+    {
+      "name": "Overpromising costs support",
+      "explanation": "Public, policy and investor backing swing like a pendulum. Dates that are missed after loud promises can set a technology back further than cautious dates would.",
+      "speaker": "John Jackson",
+      "at": "00:32:00"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The MARVEL microreactor at Idaho National Laboratory will reach first criticality in November or December 2027 if everything goes right.",
+      "speaker": "John Jackson",
+      "at": "00:06:52",
+      "quote": "probably November or December of 2027",
+      "deadline": "2027-12"
+    },
+    {
+      "text": "Commercial developers will demonstrate microreactors in the DOME facility as early as 2026 or early 2027.",
+      "speaker": "John Jackson",
+      "at": "00:15:28",
+      "quote": "we anticipate those demonstrations sometime uh as early as uh 2026 or or early 2027",
+      "deadline": null
+    },
+    {
+      "text": "Either Project Pele or MARVEL will be the first reactor built at Idaho National Laboratory in over 50 years.",
+      "speaker": "John Jackson",
+      "at": "00:05:33",
+      "quote": "will be the first reactor built at Idaho National Laboratory in over 50 years",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "DOE authorization against NRC licensing",
+      "position": "The two processes are very similar, and lessons from DOE authorization can help the NRC regulate new designs.",
+      "against": "A common belief that the DOE process is easier than the NRC's",
+      "speaker": "John Jackson",
+      "at": "00:18:38"
+    },
+    {
+      "topic": "Timing of the first microreactor",
+      "position": "Excitement is good, but dates should be realistic because broken promises can turn support away.",
+      "against": "People who declare that a microreactor will run next year",
+      "speaker": "John Jackson",
+      "at": "00:32:00"
+    }
+  ],
+  "concepts": [
+    "Microreactor",
+    "Small Modular Reactor",
+    "First-of-a-Kind Plant",
+    "High-Assay Low-Enriched Uranium",
+    "Tristructural Isotropic Fuel",
+    "Levelized Cost of Energy",
+    "Microgrid",
+    "Spent Nuclear Fuel",
+    "Nuclear Fuel Reprocessing"
+  ],
+  "new_concepts": [
+    {
+      "name": "Microgrid",
+      "definition": "A small local power system that combines sources such as a generator, solar, wind or storage and can supply its own loads, connected to the main grid or separate from it.",
+      "aliases": [
+        "micro grid",
+        "microgrids"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Idaho National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "John Jackson",
+      "kind": "person"
+    },
+    {
+      "name": "Aaron Larson",
+      "kind": "person"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "National Reactor Innovation Center",
+      "kind": "organization"
+    },
+    {
+      "name": "BWX Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "Project Pele",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Is the target of 60 to 70 cents/kWh based on an engineering estimate, and what does it assume about fuel cost and years between refuelings?",
+    "What replaced the Stirling engines in MARVEL, and did the change move the late 2027 date?",
+    "Which companies tested in the DOME facility first, and did they meet the 2026 to early 2027 window?",
+    "The show notes define microreactors as below 20 MW of heat, while Jackson speaks of up to about 20 MW of electricity. Which limit applies?",
+    "How many units would have to be ordered before a factory is worth building, and who orders units ten to one hundred?"
+  ]
+}

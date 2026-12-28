@@ -1,0 +1,744 @@
+{
+  "episode_id": "political-climate-2025-06-26-the-grid-s-all-hands-on",
+  "one_liner": "PJM's Asim Haque argues the interconnection queue is now a scapegoat: 47 GW has cleared it but is not being built at a rapid pace, while data center load grows and states lean on the market for supply.",
+  "summary": "The first half is a hosts' discussion, recorded on June 23, 2025, of the Senate Finance draft of the reconciliation bill. Julia Pyper lays out the wind and solar glide path (full credit in 2025, 60% in 2026, 20% in 2027, then nothing) and notes that the Senate ties it to the start of construction. Neil Chatterjee, a former FERC chairman, calls the draft a mixed bag that is better than the House bill in places, and says Senate leaders hope Utah's two senators, Mike Lee and John Curtis, will agree on a compromise, while the parliamentarian decides what may stay in the bill. He doubts permitting reform can pass until a planned AI data center leaves the country for lack of power. Brandon Hurlbut points to Google paying for grid-enhancing technology without waiting for utilities.\n\nIn the second half Asim Haque of PJM describes a system where supply is shrinking and demand is rising. On the day of the interview PJM forecast a peak near 161,000 MW against a record of 165,000 MW. Data centers added about 2.5 GW over three years and were expected to add about 2 GW more in 2025, and the long-term forecast goes from roughly 180 to 220 GW in 15 years, with real uncertainty in the later years. He says the queue backlog is down from over 200 GW to 67 GW, and that 47 GW has finished PJM's process yet is not being built quickly because of supply chains, permitting and financing. The next disputes, he says, are how to integrate and charge large loads, and what restructured states owe the market when they import much of their power. PJM wants every watt, but renewables are not a one-for-one swap for thermal plants. In his view policy went wrong when resources were pushed off the system before replacements were running.",
+  "why_it_matters": "It is a senior PJM official's own account of where the constraint sits in mid-2025: after the queue, in permitting, financing and supply chains, not in the studies. He also names the two disputes he expects next in wholesale policy: how large loads join the system and who pays, and how much responsibility restructured states carry for bringing supply. He speaks for PJM, whose queue is, in his words, often blamed, so the scapegoat argument is also a defence of his employer. The hosts have stakes too: Chatterjee works for a clean technology developer and Hurlbut's fund Overture looks at grid technology companies.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "transmission-interconnection",
+    "demand-load-growth",
+    "regional-markets",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Asim Haque",
+      "role": "Senior Vice President, Governmental and Membership Services",
+      "org": "PJM Interconnection"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:05",
+      "title": "Senate draft of the reconciliation bill",
+      "summary": "The Senate version phases out wind and solar credits by construction start year, with softer treatment for nuclear and geothermal than the House bill."
+    },
+    {
+      "at": "00:07:27",
+      "title": "The parliamentarian and the Byrd rule",
+      "summary": "Chatterjee explains how the parliamentarian decides what may stay in a budget bill and why overruling her would end the legislative filibuster."
+    },
+    {
+      "at": "00:12:48",
+      "title": "Is permitting reform possible",
+      "summary": "The parties are split on gas pipelines and transmission lines; Chatterjee expects movement only after AI data centers start going abroad."
+    },
+    {
+      "at": "00:15:58",
+      "title": "Google and grid-enhancing technology",
+      "summary": "Google's work with CTC Global is read as a sign that hyperscalers will not wait for utilities; Order 881 compliance is slipping."
+    },
+    {
+      "at": "00:17:59",
+      "title": "Iran, cyber risk and energy security",
+      "summary": "The hosts discuss the US strike on Iran, cyber attacks on infrastructure and whether gas alone can meet new demand."
+    },
+    {
+      "at": "00:25:31",
+      "title": "PJM's supply and demand picture",
+      "summary": "Haque gives the day's peak forecast, data center growth so far and the 15-year load forecast with its uncertainties."
+    },
+    {
+      "at": "00:30:54",
+      "title": "The queue and the projects behind it",
+      "summary": "PJM says the backlog is nearly cleared and that 47 GW of approved projects are held up by other causes."
+    },
+    {
+      "at": "00:35:03",
+      "title": "Virtual power plants",
+      "summary": "PJM welcomes aggregated resources but says barriers to them are not a topic it spends much time on."
+    },
+    {
+      "at": "00:37:11",
+      "title": "Large loads and the future of the capacity market",
+      "summary": "Haque names co-location, cost responsibility and the duties of restructured states as the coming disputes."
+    },
+    {
+      "at": "00:43:04",
+      "title": "Renewables, thermal plants and accreditation",
+      "summary": "All resources are wanted, but they differ in availability, spinning mass services and accredited value."
+    },
+    {
+      "at": "00:46:20",
+      "title": "One national market or several",
+      "summary": "Haque defends separate grid operators because neighbours can help when one control room fails."
+    },
+    {
+      "at": "00:48:32",
+      "title": "What the country gets right and wrong",
+      "summary": "Affordability concern is right; pushing resources off before replacements run was wrong; permitting is the thing to fix."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Senate Finance draft of June 2025 would keep wind and solar tax credits at full value through 2025, cut them to 60% in 2026 and 20% in 2027, then end them, with each project's rate set by the year it commences construction.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:02:05",
+      "quote": "then drop to 60% of the tax credit value in 2026, then drop to just 20% of the tax credit value in 2027 before being eliminated entirely",
+      "concepts": [
+        "Technology-Neutral Credit Phase-Out",
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chatterjee, who advised Mitch McConnell in the Senate, argues that overruling the parliamentarian on what belongs in a budget reconciliation bill would in effect end the legislative filibuster, which he says is in neither party's interest.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:08:29",
+      "quote": "Once you overrule a parliamentarian's determination on the birdbath, you've basically killed the legislative filibuster",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee believes that pairing permitting reform with the energy tax title that became the IRA could have won bipartisan support; because no permitting deal was struck, the credits went through reconciliation and were left more exposed to repeal.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:11:46",
+      "quote": "because there wasn't a willingness to cut a deal on permitting reform, Manchin had to pivot and try and get it done through reconciliation",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal permitting reform is stuck, Chatterjee says, because the left will not ease natural gas pipeline siting and the right will not ease transmission siting and cost allocation.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:13:49",
+      "quote": "the right doesn't want to do anything to make transmission siding and cost allocation easier",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hurlbut reads Google's collaboration with CTC Global on grid-enhancing technology as a hyperscaler choosing to pay for more capacity on existing lines rather than wait for utilities; he says such technologies exist but are not being deployed. He has looked at investing in these companies.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:16:58",
+      "quote": "there's some amazing technologies out there, but they're not getting deployed",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Advanced Conductor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities, RTOs and ISOs faced a July 12, 2025 compliance deadline under FERC Order 881 on line ratings, and Chatterjee says most were asking for extensions.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:16:58",
+      "quote": "There's actually a compliance deadline of July 12th for utilities and the RTOs and the ISOs to come in with their plans. And most are asking for extensions",
+      "concepts": [
+        "Ambient-Adjusted Line Rating",
+        "Dynamic Line Rating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers alone added about 2.5 GW of demand in PJM over the three years to mid-2025, and PJM expected them to add about another 2 GW during 2025.",
+      "kind": "number",
+      "speaker": "Asim Haque",
+      "at": "00:26:37",
+      "quote": "we have seen about a two and a half gigawatt increase in demand over the last three years due purely to data center load",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM, which Haque characterises as roughly a 180 GW system, expected in mid-2025 to need about 220 GW in 15 years; the forecast is revised every year.",
+      "kind": "forecast",
+      "speaker": "Asim Haque",
+      "at": "00:27:45",
+      "quote": "we expect to need about 220 gigawatts in 15 years",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM has a fairly good view of near-term data center load, because developers are buying land and building, but the later years of its 15-year forecast are uncertain: projects may not come to fruition and data centers may use power more efficiently.",
+      "kind": "mechanism",
+      "speaker": "Asim Haque",
+      "at": "00:29:52",
+      "quote": "there's certainly going to be uncertainty in whether or not those projects will actually come to fruition",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Speculative Load",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's interconnection backlog fell from over 200 GW of projects to about 67 GW by June 2025, following queue reform that FERC approved in 2022.",
+      "kind": "number",
+      "speaker": "Asim Haque",
+      "at": "00:31:57",
+      "quote": "We began with over 200 gigawatts of projects. We're now down to, I believe the number 67 gigawatts",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 47 GW of projects, primarily renewable, have finished PJM's interconnection process but are not being built at a rapid pace; the reasons developers give PJM are global supply chains, state and federal permitting, and financing.",
+      "kind": "fact",
+      "speaker": "Asim Haque",
+      "at": "00:32:57",
+      "quote": "47 gigawatts are through the queue with nothing left to do with PJM",
+      "concepts": [
+        "Interconnection Queue",
+        "Project Certainty"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Haque argues the PJM queue is used as a scapegoat: a gas plant takes five to seven years to build, so a project that enters now and is processed by 2028 is not held up by the queue.",
+      "kind": "opinion",
+      "speaker": "Asim Haque",
+      "at": "00:31:57",
+      "quote": "I think it's been used as sort of a scapegoat in many instances",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Local opposition to both generation and transmission projects has the potential to paralyse the build-out of the grid, according to PJM's Haque, who says PJM has publicly supported permitting reform, including former Senator Manchin's version.",
+      "kind": "opinion",
+      "speaker": "Asim Haque",
+      "at": "00:33:59",
+      "quote": "has the potential to truly paralyze the advancement of the power grid",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM says virtual power plants are welcome in its wholesale market where it makes sense, but Haque says what is holding them back is not something PJM spends much time talking about, perhaps because it operates the bulk system.",
+      "kind": "fact",
+      "speaker": "Asim Haque",
+      "at": "00:36:09",
+      "quote": "that's not a conversation that we spend a lot of time having",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's independent market monitor reported that data centers raised costs in PJM's last capacity auction by $9 billion, as Haque cites it.",
+      "kind": "number",
+      "speaker": "Asim Haque",
+      "at": "00:37:11",
+      "quote": "data centers drove up pricing in our last capacity market by nine billion dollars",
+      "concepts": [
+        "Capacity Market",
+        "Data Center",
+        "Independent Market Monitor",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers could be seen as potential cost causers on the PJM system, Haque says, and because they have access to capital the policy question is how to get them to bring generation along with their demand.",
+      "kind": "opinion",
+      "speaker": "Asim Haque",
+      "at": "00:38:23",
+      "quote": "How do we get them to bring generation to the system to help with their increase in demand?",
+      "concepts": [
+        "Cost Causation",
+        "Large Load Interconnection",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Haque raises the question of what restructured states owe PJM's market when they do not bring balanced portfolios: a state importing, for instance, 40% of its power leans on the rest of the system and pushes prices up.",
+      "kind": "opinion",
+      "speaker": "Asim Haque",
+      "at": "00:40:01",
+      "quote": "What is a restructured state's responsibility when they don't bring balanced portfolios to the market structure?",
+      "concepts": [
+        "Electricity Restructuring",
+        "Resource Adequacy",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's capacity price jumped from $28 to $270 in its last auction before June 2025, and prices are capped at about $325 for the next two auctions, which runs to mid-2028; the effect on consumer bills is not directly proportional.",
+      "kind": "number",
+      "speaker": "Asim Haque",
+      "at": "00:42:02",
+      "quote": "Our capacity price in our last auction jumped from $28 to $270",
+      "concepts": [
+        "Base Residual Auction",
+        "PJM Capacity Price Collar",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Haque says the hardest point to get across to policymakers is that intermittent renewables are not a one-for-one swap for thermal plants, which also provide essential reliability services as spinning mass.",
+      "kind": "mechanism",
+      "speaker": "Asim Haque",
+      "at": "00:44:10",
+      "quote": "policymakers that I have interacted with struggle with is this idea of renewables and the thermal resources being a one-for-one swap",
+      "concepts": [
+        "Inertia",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM pays capacity by reliability value, using effective load carrying capability: nuclear is highest at 95% and solar is around 10% for fixed and 14% for tracking systems, as of mid-2025.",
+      "kind": "number",
+      "speaker": "Asim Haque",
+      "at": "00:45:20",
+      "quote": "Nuclear is the gold standard at 95%, and everything degrades from there",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "ELCC Class Rating",
+        "Capacity Accreditation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Haque prefers several grid operators to one national market: if one control room makes an error, neighbours in the Eastern Interconnection can help, whereas an error by a single operator would reach many more people with no outside help.",
+      "kind": "opinion",
+      "speaker": "Asim Haque",
+      "at": "00:47:22",
+      "quote": "if there is error for whatever reason, it's gonna impact a lot more people and you won't be able to get help",
+      "concepts": [
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Haque's view decarbonization is a fine goal, and what went wrong was pushing resources off the system before replacements were shown to be operational, and advancing the policy apart from reliability and affordability.",
+      "kind": "opinion",
+      "speaker": "Asim Haque",
+      "at": "00:51:43",
+      "quote": "you're pushing resources off the system before replacements were shown to be operational",
+      "concepts": [
+        "Resource Adequacy",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many policymakers accept that reliability matters but have not internalised it, Haque says, because they have not lived through a reliability event; he has given more than 30 pieces of state testimony since 2019.",
+      "kind": "opinion",
+      "speaker": "Asim Haque",
+      "at": "00:51:43",
+      "quote": "because they haven't experienced a reliability event, they have not internalized it",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "DOE's 202(c) emergency order kept the Eddystone units in Pennsylvania running; they had been set to deactivate the day after their owner received the order.",
+      "kind": "fact",
+      "speaker": "Asim Haque",
+      "at": "00:55:00",
+      "quote": "They were actually set to deactivate the day after the company who owns those units received the DOE 202C order",
+      "concepts": [
+        "Stay-Open Order",
+        "Section 202(c) Emergency"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Wind and solar tax credit value for projects starting construction in 2026, Senate Finance draft",
+      "value": "60",
+      "unit": "percent of full credit",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:02:05"
+    },
+    {
+      "metric": "Wind and solar tax credit value for projects starting construction in 2027, Senate Finance draft",
+      "value": "20",
+      "unit": "percent of full credit",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:02:05"
+    },
+    {
+      "metric": "Cost of the Senate reconciliation package under the current policy baseline",
+      "value": "441",
+      "unit": "billion $",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:06:27"
+    },
+    {
+      "metric": "Capacity to be added to the grid over the next five years, as stated by a host",
+      "value": "400",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:22:21"
+    },
+    {
+      "metric": "PJM all-time peak load",
+      "value": "165,000",
+      "unit": "MW",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:25:31"
+    },
+    {
+      "metric": "PJM forecast peak on the day of the interview",
+      "value": "about 161,000",
+      "unit": "MW",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:25:31"
+    },
+    {
+      "metric": "Demand added by data centers over the last three years",
+      "value": "about 2.5",
+      "unit": "GW",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:26:37"
+    },
+    {
+      "metric": "Demand expected from data center growth during 2025",
+      "value": "a couple, later stated as 2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:28:51"
+    },
+    {
+      "metric": "PJM long-term need, 15 years ahead, against a system of roughly 180 GW",
+      "value": "about 220",
+      "unit": "GW",
+      "as_of": "2040",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:27:45"
+    },
+    {
+      "metric": "Projects in the PJM backlog when queue reform began",
+      "value": "over 200",
+      "unit": "GW",
+      "as_of": "2022",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:31:57"
+    },
+    {
+      "metric": "Projects left in the PJM backlog",
+      "value": "67",
+      "unit": "GW",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:31:57"
+    },
+    {
+      "metric": "Projects through the PJM queue with nothing left to do with PJM",
+      "value": "47",
+      "unit": "GW",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:32:57"
+    },
+    {
+      "metric": "Turnaround for projects entering the PJM queue after the backlog is processed",
+      "value": "1 to 2",
+      "unit": "years",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:31:57"
+    },
+    {
+      "metric": "Time to build a natural gas plant, from developers",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:31:57"
+    },
+    {
+      "metric": "Added cost in PJM's last capacity auction attributed to data centers by the market monitor",
+      "value": "9",
+      "unit": "billion $",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:37:11"
+    },
+    {
+      "metric": "PJM capacity price before and after the last auction",
+      "value": "28 to 270",
+      "unit": "$/MW-day (unit not stated on air)",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:42:02"
+    },
+    {
+      "metric": "PJM capacity price cap for the next two auctions",
+      "value": "325",
+      "unit": "$/MW-day (unit not stated on air)",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:42:02"
+    },
+    {
+      "metric": "ELCC accreditation of nuclear",
+      "value": "95",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:45:20"
+    },
+    {
+      "metric": "ELCC accreditation of solar, fixed and tracking",
+      "value": "about 10 and 14",
+      "unit": "percent",
+      "as_of": "2025-06",
+      "region": "PJM",
+      "speaker": "Asim Haque",
+      "at": "00:45:20"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Look behind the queue",
+      "explanation": "Compare what is waiting for studies with what has already been cleared but is not built. If a large volume sits behind the queue, the binding constraint has moved to permitting, financing and supply chains, and fixing the queue further will not bring the megawatts.",
+      "speaker": "Asim Haque",
+      "at": "00:32:57"
+    },
+    {
+      "name": "Three circles: clean energy policy, reliability, affordability",
+      "explanation": "Haque describes PJM's work with states as finding the best combination of three circles that trade off against each other, clean energy policy, reliability and affordability, and hitting the sweet spot in the middle. States in one market weigh them differently.",
+      "speaker": "Asim Haque",
+      "at": "00:41:02"
+    },
+    {
+      "name": "More supply or choked-off demand",
+      "explanation": "High prices in a supply-demand crunch are relieved only by more supply or by choking off demand. If economic development and national security rule out choking demand, everything other than keeping existing supply and adding new supply is a band-aid.",
+      "speaker": "Asim Haque",
+      "at": "00:49:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PJM will process the 67 GW left in its interconnection backlog during 2025 and 2026.",
+      "speaker": "Asim Haque",
+      "at": "00:31:57",
+      "quote": "we will be processing those 67 gigawatts this year and next",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Data center growth will add about 2 GW of demand in PJM during 2025.",
+      "speaker": "Asim Haque",
+      "at": "00:26:37",
+      "quote": "we expect to add an additional couple gigawatts of demand based purely on data center growth",
+      "deadline": "2025-12-31"
+    },
+    {
+      "text": "PJM will need about 220 GW in 15 years, up from a system of roughly 180 GW in 2025.",
+      "speaker": "Asim Haque",
+      "at": "00:27:45",
+      "quote": "we expect to need about 220 gigawatts in 15 years",
+      "deadline": "2040"
+    },
+    {
+      "text": "The day of the interview in late June 2025, forecast at about 161,000 MW, will likely be PJM's summer peak day of 2025.",
+      "speaker": "Asim Haque",
+      "at": "00:56:08",
+      "quote": "what will likely be peak summer day this year",
+      "deadline": "2025-09-30"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the PJM interconnection queue is the bottleneck",
+      "position": "The queue is an old process to blame; the backlog is nearly cleared and 47 GW of cleared projects are held up by permitting, supply chains and financing.",
+      "against": "The widely repeated view that PJM's queue is what keeps new supply off the grid",
+      "speaker": "Asim Haque",
+      "at": "00:33:59"
+    },
+    {
+      "topic": "One national electricity market",
+      "position": "Separate grid operators should stay, because neighbours can assist when one operator fails and because changed structures are very hard to unwind.",
+      "against": "Brandon Hurlbut, who asks whether there should be one electricity market, as the FAA runs one air traffic system",
+      "speaker": "Asim Haque",
+      "at": "00:46:20"
+    },
+    {
+      "topic": "Meeting new demand with natural gas alone",
+      "position": "Gas plants take five to seven years and costs have risen, so the country should run towards solar, wind, batteries and electric vehicles.",
+      "against": "The Trump administration's energy policy, which Hurlbut says seems to be doing everything it can to prevent those technologies",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:22:21"
+    }
+  ],
+  "concepts": [
+    "Technology-Neutral Credit Phase-Out",
+    "Technology-Neutral Clean Electricity Credit",
+    "Transmission Cost Allocation",
+    "Grid-Enhancing Technology",
+    "Advanced Conductor",
+    "Ambient-Adjusted Line Rating",
+    "Dynamic Line Rating",
+    "Data Center",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Speculative Load",
+    "Interconnection Queue",
+    "Project Certainty",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Capacity Market",
+    "Independent Market Monitor",
+    "Large Load Rate Impact",
+    "Cost Causation",
+    "Large Load Interconnection",
+    "Co-Location",
+    "Electricity Restructuring",
+    "Resource Adequacy",
+    "Base Residual Auction",
+    "PJM Capacity Price Collar",
+    "Energy Affordability",
+    "Inertia",
+    "Effective Load Carrying Capability",
+    "ELCC Class Rating",
+    "Capacity Accreditation",
+    "Regional Transmission Organization",
+    "Stay-Open Order",
+    "Section 202(c) Emergency",
+    "Prohibited Foreign Entity"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to law or agency practice that shorten or simplify the approval of energy projects, such as deadlines, narrower reviews, siting authority and limits on litigation.",
+      "aliases": [
+        "permit reform",
+        "energy permitting reform"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "CTC Global",
+      "kind": "company"
+    },
+    {
+      "name": "Asim Haque",
+      "kind": "person"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    },
+    {
+      "name": "Brandon Hurlbut",
+      "kind": "person"
+    },
+    {
+      "name": "Julia Pyper",
+      "kind": "person"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 881",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 871",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act Section 202(c)",
+      "kind": "law"
+    },
+    {
+      "name": "Eddystone Emergency Orders",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Independent market monitor report on data centers' effect on PJM's last capacity auction",
+      "author": "PJM Independent Market Monitor",
+      "at": "00:37:11"
+    }
+  ],
+  "open_questions": [
+    "How much of the 47 GW that has cleared PJM's queue will be built, and how much depends on the tax credits being cut in the reconciliation bill?",
+    "How should PJM charge large loads for the capacity costs they cause, and should they have to bring their own generation?",
+    "What obligation, if any, should restructured states that import much of their power carry for resource adequacy in PJM?",
+    "What is stopping virtual power plants from joining PJM's wholesale market? Haque had no answer.",
+    "Would PJM be better supplied today if the expanded minimum offer price rule from Chatterjee's time at FERC had stayed in place? Chatterjee asked; Haque did not reply."
+  ]
+}

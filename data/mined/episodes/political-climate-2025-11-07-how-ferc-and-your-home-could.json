@@ -1,0 +1,656 @@
+{
+  "episode_id": "political-climate-2025-11-07-how-ferc-and-your-home-could",
+  "one_liner": "Two routes to power for AI: DOE's push for FERC to fast-track flexible large loads, which Neil Chatterjee expects to pass 5-0, and Rewiring America's case for hyperscalers paying to electrify homes.",
+  "summary": "The hosts recorded this in early November 2025, during the government shutdown. Brandon Hurlbut reports from Washington that permitting reform is under active discussion and that many insiders see the coming year as the last best chance. The panel then turns to Energy Secretary Chris Wright's October 23 letter, which directs FERC to write rules for large load interconnection under Section 403 of the DOE Organization Act. Julia Pyper sets out the background: 128 GW of expected load growth in five years, at least 93 GW of it from hyperscalers, and a proposed deadline of April 30. Neil Chatterjee, a former FERC chairman now at the clean tech developer Palmetto, compares it with the 2017 coal and nuclear proposal, which he admits he mishandled, and finds this one more thoughtful because it leaves FERC room to act independently. He expects complaints from utilities and states, and a unanimous final rule. The common thread is flexibility: loads that accept short curtailments can use slack that already exists. Ari Matusiak of Rewiring America then presents his group's report. It says that heat pumps, batteries and rooftop solar in homes could free or supply capacity equal to all projected hyperscaler growth, with efficient heat pumps in about 15 million electrically heated homes covering a third. Hyperscalers would pay, utilities would validate the capacity, and a program operator would enroll homes. He says plainly that homes will not in fact cover 100%; the aim is a place in the portfolio. The hosts raise upfront cost, lost tax credits, vetoed California bills and the need to prove that home devices deliver. Chatterjee adds that Order 2222 has made very little progress in five years because grid operators and utilities resisted.",
+  "why_it_matters": "The federal large load proposal and home electrification are presented as one argument: use existing grid slack before building. For anyone following the FERC docket, the episode records a former chairman's early reading of its politics. For the household route, it lays out who would pay, who would verify and what stands in the way, with the advocate himself calling 100% a potential and not a forecast.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "storage-flexibility",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Ari Matusiak",
+      "role": "Co-founder, President and CEO",
+      "org": "Rewiring America"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:16",
+      "title": "Washington update: shutdown and permitting reform",
+      "summary": "Hurlbut reports no active shutdown talks and a real effort on permitting reform before committee posts change."
+    },
+    {
+      "at": "00:07:21",
+      "title": "The filibuster debate",
+      "summary": "Hurlbut favors ending the filibuster; Chatterjee defends it as a source of legal stability."
+    },
+    {
+      "at": "00:14:32",
+      "title": "DOE's directive to FERC",
+      "summary": "Pyper explains the October 23 letter, the load growth forecasts and the Section 403 route."
+    },
+    {
+      "at": "00:17:52",
+      "title": "Why this differs from 2017",
+      "summary": "Chatterjee contrasts the proposal with the coal and nuclear notice of 2017 and predicts a unanimous final rule."
+    },
+    {
+      "at": "00:22:08",
+      "title": "Flexibility as the core idea",
+      "summary": "The Duke University headroom study, curtailment options for data centers and the bargaining power of hyperscalers against utilities."
+    },
+    {
+      "at": "00:28:38",
+      "title": "Homes as energy infrastructure",
+      "summary": "Matusiak links rising bills, hyperscaler growth and a sense of scarcity, and presents the report's 100% finding."
+    },
+    {
+      "at": "00:34:21",
+      "title": "How the money and roles would work",
+      "summary": "Large load tariffs or a program could send hyperscaler money to homes, with utilities validating the capacity."
+    },
+    {
+      "at": "00:42:18",
+      "title": "Barriers",
+      "summary": "Vetoed virtual power plant bills, high US soft costs and slow progress on FERC Order 2222."
+    },
+    {
+      "at": "00:49:33",
+      "title": "The politics of the power bill",
+      "summary": "The panel debates whether bills should become a campaign issue and whether distributed energy can cross party lines."
+    }
+  ],
+  "claims": [
+    {
+      "text": "DOE directed FERC on October 23, 2025 to begin a rulemaking on large load interconnection under Section 403 of the DOE Organization Act, a seldom used authority, although FERC has not historically asserted jurisdiction over most load interconnection.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:16:39",
+      "quote": "FERC has not historically asserted jurisdiction over most load interconnection",
+      "concepts": [
+        "Section 403 Proposal",
+        "Large Load Interconnection",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "DOE's draft rule would let customers file joint interconnection requests for co-located load and generation, which have traditionally been filed separately, and DOE says it would cut study times and grid upgrade costs.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:14:32",
+      "quote": "allows customers to file joint co-located load and generation interconnection requests",
+      "concepts": [
+        "Co-Location",
+        "Large Load Interconnection",
+        "Section 403 Proposal"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US load is expected to grow by 128 GW over five years, a fivefold increase over earlier projections, with hyperscalers adding at least 93 GW, according to a Grid Strategies report cited by Pyper.",
+      "kind": "number",
+      "speaker": "Julia Pyper",
+      "at": "00:15:37",
+      "quote": "US load growth is expected to increase by 128 gigawatts over the next five years",
+      "concepts": [
+        "Load Growth",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 DOE large load proposal is more thoughtful than DOE's 2017 coal and nuclear proposal because it states the administration's goals but leaves FERC enough latitude to act as an independent commission. Chatterjee admits he mishandled the 2017 proceeding.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:17:52",
+      "quote": "they leave FERC enough latitude to make clear the commission is still independent",
+      "concepts": [
+        "Independent Regulatory Agency",
+        "Section 403 Proposal"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meeting large data center loads while keeping reliability, resource adequacy and affordability is the most challenging issue before FERC and the power sector in late 2025, in Chatterjee's view.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:19:01",
+      "quote": "This is the most challenging issue before FERC and before the power sector right now",
+      "concepts": [
+        "Large Load",
+        "Resource Adequacy",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Investor-owned utilities and states will object to the DOE large load proposal because it moves away from the status quo, although Chatterjee says it has met broad support across the energy sector.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:20:03",
+      "quote": "Investor owned utilities and states are going to gripe about moving away from the status quo",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A February 2025 Duke University study estimated that the current US grid has about 100 GW of available power if large loads accept modest, short curtailments under certain system conditions, without major new generation or transmission.",
+      "kind": "number",
+      "speaker": "Julia Pyper",
+      "at": "00:22:08",
+      "quote": "They estimated that the current grid has a hundred gigawatts of available power if we leverage load flexibility",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers can be flexible by pausing non-critical compute, shifting workloads to other sites, running on backup systems or batteries, or co-locating with dispatchable generation.",
+      "kind": "mechanism",
+      "speaker": "Julia Pyper",
+      "at": "00:22:08",
+      "quote": "that could be delaying or pausing non-critical compute",
+      "concepts": [
+        "Flexible Data Center",
+        "Spatial Flexibility",
+        "Temporal Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hyperscalers are the first counterparties utilities have met that are as powerful as they are or more so, and both sides will have to give: hyperscalers more flexibility, utilities some of their guaranteed returns or system upgrades.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:23:09",
+      "quote": "this is the first time these utilities have encountered counterparties that are as powerful, if not more powerful, than they are",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Hyperscale Data Center",
+        "Authorized Return on Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US grid has large slack outside peak hours: Hurlbut puts total capacity at about 1,200 GW, summer peak at about 850 GW and normal use at about 400 to 450 GW.",
+      "kind": "number",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:24:24",
+      "quote": "We are normally using about 400 to 450 gigawatts",
+      "concepts": [
+        "Peak Demand",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rewiring America's analysis across all 50 states finds that heat pumps, heat pump water heaters, batteries and rooftop solar in homes could effectively supply 100% of projected hyperscaler load growth.",
+      "kind": "number",
+      "speaker": "Ari Matusiak",
+      "at": "00:32:13",
+      "quote": "you could effectively furnish 100% of the projected load growth from hyperscalers",
+      "concepts": [
+        "Electrification",
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The 100% figure is a potential, not a forecast: Matusiak says homes will not in fact meet all data center growth, and that buyers will take a portfolio approach in which households are one place to invest.",
+      "kind": "opinion",
+      "speaker": "Ari Matusiak",
+      "at": "00:35:30",
+      "quote": "the report shows that 100% of the load growth could be met by households. Will it be? No",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Replacing old electric heating and inefficient air conditioning with efficient heat pumps in about 15 million US single-family homes would free enough power for 33% of projected hyperscaler load growth, by Rewiring America's estimate.",
+      "kind": "number",
+      "speaker": "Ari Matusiak",
+      "at": "00:33:15",
+      "quote": "support 33% of the projected load growth from hyperscalers, just with that",
+      "concepts": [
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Rewiring America's model the hyperscaler pays what it would have spent on equivalent generation, which works like a subsidy for the household; the utility validates the capacity and gives the credit; and a program operator enrolls homes together to get volume pricing.",
+      "kind": "mechanism",
+      "speaker": "Ari Matusiak",
+      "at": "00:41:17",
+      "quote": "they are giving the credit for the capacity that's being delivered. The hyperscaler, as you said, is the wallet",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large load tariffs, which charge customers such as hyperscalers for the capacity investments they cause, could direct some of that money to household electrification and efficiency.",
+      "kind": "opinion",
+      "speaker": "Ari Matusiak",
+      "at": "00:35:30",
+      "quote": "these dollars could go directly toward households and household electrification and efficiency",
+      "concepts": [
+        "Large Load Tariff",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electrifying more uses on a grid with low asset utilization can push rates down, but only if the peak is managed, which is why home batteries and flexible load matter.",
+      "kind": "mechanism",
+      "speaker": "Ari Matusiak",
+      "at": "00:46:28",
+      "quote": "if you electrify more things on the grid, it actually puts downward pressure on rates. But the thing you have to solve for is the peak",
+      "concepts": [
+        "Electrification",
+        "Peak Demand",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center growth does not necessarily raise rates: Pyper, citing a Lawrence Berkeley National Laboratory report, says new load can spread costs over a better used grid and push rates down in some places, although the effect varies across the country.",
+      "kind": "mechanism",
+      "speaker": "Julia Pyper",
+      "at": "00:47:30",
+      "quote": "it doesn't necessarily cause rates to increase. In some ways, it could add more utilization of the grid itself",
+      "concepts": [
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC Order 2222, which opened wholesale markets to aggregated distributed resources, had seen very little progress five years after adoption, which its author Chatterjee, now at the clean tech developer Palmetto, blames on resistance from grid operators and utilities.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:45:23",
+      "quote": "we've seen very little progress because we've seen resistance from the RTOs and the ISOs and the utilities",
+      "concepts": [
+        "DER Aggregation",
+        "Distributed Energy Resource",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 7 kW home solar system costs about $28,000 in the US and about $4,000 in Australia, a gap Hurlbut attributes entirely to soft costs and regulation, citing a Permit Power report.",
+      "kind": "number",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:42:18",
+      "quote": "if you want a seven kilowatt solar system on your house in America, that costs $28,000. In Australia, it's four",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Operators still need proof that home batteries and reduced household use will perform as reliably as a gas plant, and Pyper says regulators lack frameworks and shared metrics for this. She works at GoodLeap, which finances such assets.",
+      "kind": "opinion",
+      "speaker": "Julia Pyper",
+      "at": "00:48:32",
+      "quote": "the battery operates the way it's going to work in a home, the way we count on it from a gas plant",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three virtual power plant bills were vetoed in California in 2025, a sign of how hard it is to change the usual ways of meeting load growth.",
+      "kind": "fact",
+      "speaker": "Julia Pyper",
+      "at": "00:42:18",
+      "quote": "we've tried to pass legislation in California this year on VPPs and all three of them got vetoed",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many Washington insiders told Hurlbut that the next year is the last best chance for permitting reform, because the 2026 elections could move committee posts to senators less open to compromise.",
+      "kind": "opinion",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:05:19",
+      "quote": "the insiders think really the next year is the last best chance for this",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Expected US load growth over five years (Grid Strategies)",
+      "value": "128",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:15:37"
+    },
+    {
+      "metric": "Expected load growth from hyperscalers",
+      "value": "at least 93",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:15:37"
+    },
+    {
+      "metric": "US generation capacity",
+      "value": "about 1,200",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:15:37"
+    },
+    {
+      "metric": "US summer peak load",
+      "value": "about 850",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:24:24"
+    },
+    {
+      "metric": "Normal US load",
+      "value": "about 400 to 450",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:24:24"
+    },
+    {
+      "metric": "Available power with flexible large loads (Duke University)",
+      "value": "100",
+      "unit": "GW",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Julia Pyper",
+      "at": "00:22:08"
+    },
+    {
+      "metric": "Solar deployed in China in the first half of 2025",
+      "value": "212",
+      "unit": "GW",
+      "as_of": "2025-06",
+      "region": "China",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:25:26"
+    },
+    {
+      "metric": "Increase in household energy bills over the prior four years",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "00:29:50"
+    },
+    {
+      "metric": "Utility rate requests in the first half of 2025",
+      "value": "29 or so",
+      "unit": "billion $",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Unclear speaker",
+      "at": "00:29:50"
+    },
+    {
+      "metric": "Single-family homes with old electric heating and inefficient cooling",
+      "value": "about 15",
+      "unit": "million homes",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "00:33:15"
+    },
+    {
+      "metric": "Share of hyperscaler growth covered by efficient heat pumps in those homes (estimate)",
+      "value": "33",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "00:33:15"
+    },
+    {
+      "metric": "Cost of a 7 kW home solar system in the US",
+      "value": "28,000",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:42:18"
+    },
+    {
+      "metric": "Cost of a 7 kW home solar system in Australia",
+      "value": "4,000",
+      "unit": "$",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:43:19"
+    },
+    {
+      "metric": "Possible yearly saving on energy bills for a home that replaces old electric heating and cooling with heat pumps, as stated",
+      "value": "hundreds, if not thousands",
+      "unit": "$/year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ari Matusiak",
+      "at": "00:33:15"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The household as energy infrastructure",
+      "explanation": "Treat a home as a core part of the power system, not the end of the line. Money that would build generation can then buy efficiency, storage and rooftop solar, and the household shares the benefit of the load growth it is asked to accept.",
+      "speaker": "Ari Matusiak",
+      "at": "00:30:57"
+    },
+    {
+      "name": "Order 2222 for large loads",
+      "explanation": "Chatterjee compares the DOE proposal with his own order on distributed resources: a federal rule that removes barriers and opens the grid to a new class of participant.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:22:08"
+    },
+    {
+      "name": "A faucet, not an on/off switch",
+      "explanation": "Power to a large facility can be turned down for short periods instead of being all or nothing, so the grid can serve more load with the capacity it has.",
+      "speaker": "Julia Pyper",
+      "at": "00:23:09"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "FERC will turn the DOE large load interconnection proposal into a final rule by a unanimous 5-0 vote.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:20:03",
+      "quote": "FERC will ultimately turn this into a final rule, and it'll be 5-0",
+      "deadline": null
+    },
+    {
+      "text": "FERC will move the large load proposal from an advance notice to a full notice of proposed rulemaking.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:19:01",
+      "quote": "this thing is most certainly going to become a full NOPR",
+      "deadline": null
+    },
+    {
+      "text": "Rising energy bills will be a headline issue in the 2026 US political cycle.",
+      "speaker": "Ari Matusiak",
+      "at": "00:29:50",
+      "quote": "I think it's going to be a headliner in the 2026 sort of political cycle and ongoing",
+      "deadline": "2026-11"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Fast FERC action on large loads",
+      "position": "The proposal is important and the country should move faster, even if it comes from the Trump administration.",
+      "against": "The Center for Biological Diversity and fellow Democrats who object on process grounds",
+      "speaker": "Brandon Hurlbut",
+      "at": "00:25:26"
+    },
+    {
+      "topic": "Whether home upgrades need subsidies",
+      "position": "Higher power bills are an incentive in themselves, so subsidies may not be needed.",
+      "against": "The view that upgrades may not pencil out for households after the loss of the tax credits",
+      "speaker": "Neil Chatterjee",
+      "at": "00:38:57"
+    },
+    {
+      "topic": "Whether power bills should be a campaign issue",
+      "position": "Politics could derail the work, and technical experts should solve it.",
+      "against": "Brandon Hurlbut's view that there is a political opening for whoever delivers distributed energy",
+      "speaker": "Neil Chatterjee",
+      "at": "00:51:34"
+    }
+  ],
+  "concepts": [
+    "Section 403 Proposal",
+    "Large Load Interconnection",
+    "Federal-State Jurisdictional Divide",
+    "Co-Location",
+    "Load Growth",
+    "Hyperscale Data Center",
+    "Curtailment-Enabled Headroom",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Electrification",
+    "Large Load Tariff",
+    "Peak Demand",
+    "Energy Affordability",
+    "Independent Regulatory Agency",
+    "Large Load Rate Impact"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Rewiring America",
+      "kind": "organization"
+    },
+    {
+      "name": "Ari Matusiak",
+      "kind": "person"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "James Danly",
+      "kind": "person"
+    },
+    {
+      "name": "Department of Energy Organization Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Grid Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "Duke University",
+      "kind": "organization"
+    },
+    {
+      "name": "Permit Power",
+      "kind": "organization"
+    },
+    {
+      "name": "GoodLeap",
+      "kind": "company"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Homegrown Energy: How Household Upgrades Can Meet 100% of Data Center Demand Growth",
+      "author": "Rewiring America",
+      "at": "00:27:37"
+    },
+    {
+      "kind": "report",
+      "title": "Grid Strategies report on five-year US load growth",
+      "author": "Grid Strategies",
+      "at": "00:15:37"
+    },
+    {
+      "kind": "paper",
+      "title": "Duke University study on large load flexibility and curtailment-enabled headroom",
+      "author": "Duke University",
+      "at": "00:22:08"
+    },
+    {
+      "kind": "report",
+      "title": "Permit Power report on home solar costs in the US and abroad",
+      "author": "Permit Power",
+      "at": "00:42:18"
+    },
+    {
+      "kind": "report",
+      "title": "Lawrence Berkeley National Laboratory report on load growth and rates",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:47:30"
+    }
+  ],
+  "open_questions": [
+    "Matusiak calls 128 GW almost 20% of current US supply, while Pyper gives 1,200 GW of capacity, which would make it about 11%. What base does he use?",
+    "Which utility or regulator would certify that home upgrades deliver firm capacity a data center can rely on?",
+    "Will FERC's assertion of jurisdiction over large load interconnection survive a challenge from the states?",
+    "Have any hyperscalers agreed to pay for household upgrades in place of new generation?"
+  ]
+}

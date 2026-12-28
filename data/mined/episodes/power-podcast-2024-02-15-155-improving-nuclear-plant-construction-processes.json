@@ -1,0 +1,347 @@
+{
+  "episode_id": "power-podcast-2024-02-15-155-improving-nuclear-plant-construction-processes",
+  "one_liner": "Construction consultant Todd Zabelle argues nuclear projects fail because planning is separated from the work and owners hand off control, and that neither modules nor smaller reactors fix that without managing the project as production.",
+  "summary": "Todd Zabelle, author of Built to Fail and founder of the consulting firm Strategic Project Solutions, tells POWER's Aaron Larson why large projects overrun and what he would change. He first sets the scale: buildings, data centers, the energy transition and mining all need electricity, so everything depends on a construction industry that he says has not improved since the early 1900s. Skilled labor is short, equipment lead times have gone from weeks to years, buyers hoard parts and interest rates have risen. He traces the root problem to Frederick Taylor's idea of separating planning from doing. Schedulers predict events two years ahead without input from the people who weld and install, contractors win on low bids and then look for ways to earn money, and layers of administration watch the work. His remedy is operations science: treat a project as a production system, involve builders early, design in enough detail and sequence fabrication to match installation. He says his approach routinely saves 30% of cost and schedule, a figure from someone who sells the service. On nuclear, he believes the AP1000 can be made financially viable, but that modular construction demands automotive levels of detail that construction firms do not have; moving work off site can simply create builders in sheds. He gives the same answer on small modular reactors: smaller units bring the same problems plus local codes and ground conditions, and the industry has little practice at building small. Owners, he insists, must lead, learn how projects are delivered and design to a cost. He worries less about the number of workers than about recruiting people, since he thinks sites need half the labor they use.",
+  "why_it_matters": "It is a useful counterweight to the idea that factory-built modules or small reactors will by themselves end nuclear cost overruns: the claim here is that sequencing, detailed design and owner control decide the outcome. Treat the savings and labor figures as a vendor's assertions, since no project data is offered and Zabelle's firms sell this kind of work.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Todd Zabelle",
+      "role": "Founder; author of Built to Fail",
+      "org": "Strategic Project Solutions"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "Background and the book",
+      "summary": "Zabelle describes his career in construction technology, lean construction and Heathrow Terminal 5."
+    },
+    {
+      "at": "00:02:15",
+      "title": "The scale of what must be built",
+      "summary": "Buildings, data centers, energy transition and mining all depend on the power industry."
+    },
+    {
+      "at": "00:05:26",
+      "title": "Why projects are dysfunctional",
+      "summary": "Labor shortages, long lead times, hoarding, higher interest rates and local opposition meet an industry that has not modernized."
+    },
+    {
+      "at": "00:07:41",
+      "title": "Planning separated from doing",
+      "summary": "Taylor's scientific management survives in schedules made without the people who carry them out."
+    },
+    {
+      "at": "00:12:57",
+      "title": "Projects as production systems",
+      "summary": "Operations science is offered as the missing knowledge, with claimed savings of 30%."
+    },
+    {
+      "at": "00:17:10",
+      "title": "Lessons from the AP1000 projects",
+      "summary": "Modular construction needs a level of detail and supply chain control that builders lack, and owners must lead."
+    },
+    {
+      "at": "00:22:43",
+      "title": "Are small modular reactors the answer",
+      "summary": "Smaller units move the problem and add site and code complications."
+    },
+    {
+      "at": "00:25:53",
+      "title": "Other countries and the workforce",
+      "summary": "The problem is global; recruiting matters more than headcount because sites waste labor."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Zabelle puts energy transition spending at $5 trillion a year up to a total of $100 trillion by 2050, and says a figure from COP28 has since raised the need to $9.2 trillion a year.",
+      "kind": "number",
+      "speaker": "Todd Zabelle",
+      "at": "00:03:16",
+      "quote": "We now need to spend 9.2 trillion per annum. Okay, we're nowhere near that.",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Lead times for equipment used in data centers, refineries, power plants and LNG plants went from weeks to months and now to years, which has led to hoarding and panic buying; some large companies do not know where everything they bought is stored.",
+      "kind": "fact",
+      "speaker": "Todd Zabelle",
+      "at": "00:05:26",
+      "quote": "went from weeks to months, now it's years",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Construction still follows Frederick Taylor's early 1900s model of separating planning from doing: schedulers decide how a project should be built with little input from the people who have to build it.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:08:49",
+      "quote": "Here's how it should be built, without any input from the guys that actually have to execute this, right?",
+      "concepts": [
+        "Project Production System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Predicting what will happen on a construction site in a given week two years ahead is not possible, in Zabelle's view, yet critical path schedules assume it.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:09:51",
+      "quote": "people in construction believe they can look out two years and figure out what's gonna happen on a certain day or a certain week",
+      "concepts": [
+        "Project Production System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Competitive bidding on a finished design puts contractor and owner at odds: the job typically goes to the low bid, and the winner then has to work out how to make money on it.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:11:55",
+      "quote": "you have a difference between how the contractor's business model operates and the owner's business model",
+      "concepts": [
+        "Engineering Procurement and Construction Contract",
+        "Change Order"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Managing projects from a production operations perspective routinely saves 30% of cost and schedule, according to Zabelle, whose company sells this service; he cites no project data on air.",
+      "kind": "number",
+      "speaker": "Todd Zabelle",
+      "at": "00:12:57",
+      "quote": "we do this routinely now, 30% cost and schedule gains by looking at this from a production operations perspective",
+      "concepts": [
+        "Project Production System",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "On many projects, power plants included, modules are not fabricated in the same sequence in which they have to be installed on site, so fabrication and installation are not synchronized.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:15:05",
+      "quote": "the modules are not made in the same sequence that you need to install them on site",
+      "concepts": [
+        "Offsite Modular Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Moving to modular design can take time out of the design phase, so fabrication starts with the design not fully completed and the consequences show up later in fabrication and installation.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:16:08",
+      "quote": "you may be taking time out of design, which then has a repercussion and unintended consequence in fabrication installation",
+      "concepts": [
+        "Offsite Modular Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Modular construction needs automotive levels of design detail and tolerance management that construction firms lack; without them, Zabelle says, off-site shops are just builders in sheds, with more work in process and more logistics.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:18:22",
+      "quote": "they're like builders in sheds, they just move the work off site and they act like it's a construction site",
+      "concepts": [
+        "Offsite Modular Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zabelle believes the Westinghouse AP1000 could have been, and still can be, made financially viable, and blames too little understanding of how to build it.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:20:24",
+      "quote": "We could we could have made and can make the claim of AP1000 financially viable, right?",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Pressurized Water Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Owners must lead large projects themselves because they capture the value of the decisions; handing the job to a construction management or EPCM firm and hoping for the best does not work.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:21:33",
+      "quote": "You cannot just hand it over to a construction management firm and hope for the best or an EPCM, right?",
+      "concepts": [
+        "Engineering Procurement and Construction Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors do not remove the construction problem: factory and site work need different management, and local codes, ground and seismic conditions make 'plopping it down' far more complex than promoters suggest.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:23:43",
+      "quote": "There is a different framework for how you manage one work in a factory versus on a construction site.",
+      "concepts": [
+        "Small Modular Reactor",
+        "Offsite Modular Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After decades of building large plants, the industry does not know how to build small ones well, and in Zabelle's opinion it had not built the large ones that well either.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:24:52",
+      "quote": "now we want to build small stuff. We don't really know how to do that very well.",
+      "concepts": [
+        "Small Modular Reactor",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zabelle claims construction sites need only half the labor they use today, so he worries less about a skilled labor shortage than about attracting recruits to an outdated industry.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:27:59",
+      "quote": "we need half the labor that we have on construction sites today",
+      "concepts": [
+        "Project Production System"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Annual spending needed for net zero by 2050, figure Zabelle attributes to COP28",
+      "value": "9.2",
+      "unit": "trillion USD per year",
+      "as_of": "2024",
+      "region": "World",
+      "speaker": "Todd Zabelle",
+      "at": "00:03:16"
+    },
+    {
+      "metric": "Cost and schedule savings claimed for production-based project management (vendor figure)",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Todd Zabelle",
+      "at": "00:12:57"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A project is a production system",
+      "explanation": "Look at a project as a set of linked steps that turn an owner's need into output, and manage inventory, sequence and flow across design, fabrication and installation. This is not the same as calling construction manufacturing, which Zabelle rejects.",
+      "speaker": "Todd Zabelle",
+      "at": "00:15:05"
+    },
+    {
+      "name": "Builders in sheds",
+      "explanation": "Moving work into a factory changes the location, not the method. If the shop is run like a construction site, it adds transport, temporary supports and work in process without a gain in productivity.",
+      "speaker": "Todd Zabelle",
+      "at": "00:18:22"
+    },
+    {
+      "name": "Design to a cost",
+      "explanation": "Set clear requirements and a financial model first and make the design fit them, in place of repeatedly pricing whatever the design has become.",
+      "speaker": "Todd Zabelle",
+      "at": "00:21:33"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Small modular reactors as the fix for nuclear cost",
+      "position": "Size does not matter; the same delivery problems exist in small and large projects, and small ones bring new complications.",
+      "against": "The view, put by Aaron Larson, that factory-built small reactors assembled quickly on site are the new answer",
+      "speaker": "Todd Zabelle",
+      "at": "00:22:43"
+    },
+    {
+      "topic": "Construction as manufacturing",
+      "position": "Construction should borrow operations science but is not a form of manufacturing.",
+      "against": "A manufacturing specialist Zabelle debated, who called construction a division of manufacturing",
+      "speaker": "Todd Zabelle",
+      "at": "00:14:04"
+    }
+  ],
+  "concepts": [
+    "Project Production System",
+    "Offsite Modular Construction",
+    "Small Modular Reactor",
+    "First-of-a-Kind Plant",
+    "Pressurized Water Reactor",
+    "Overnight Capital Cost",
+    "Engineering Procurement and Construction Contract",
+    "Change Order",
+    "Learning Rate",
+    "Speed to Power",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "Project Production System",
+      "definition": "A way of managing construction that treats design, fabrication, logistics and installation as one production process governed by operations science, with attention to inventory, sequence and flow, and not mainly to schedules and contracts.",
+      "aliases": [
+        "project production management"
+      ]
+    },
+    {
+      "name": "Offsite Modular Construction",
+      "definition": "Building large, fully outfitted plant sections in a fabrication yard or factory and moving them to the site for assembly, in place of building from individual parts on site.",
+      "aliases": [
+        "modularization"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Vogtle Units 3 and 4 Completion",
+      "kind": "event"
+    },
+    {
+      "name": "V.C. Summer Nuclear Expansion",
+      "kind": "event"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Strategic Project Solutions",
+      "kind": "company"
+    },
+    {
+      "name": "Project Production Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Todd Zabelle",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Built to Fail: Why Construction Projects Take So Long, Cost Too Much, and How to Fix It",
+      "author": "Todd Zabelle",
+      "at": "00:00:00"
+    }
+  ],
+  "open_questions": [
+    "Which nuclear projects, if any, have achieved the claimed 30% savings, and compared with what baseline?",
+    "What would an owner's organization need in order to lead an AP1000 project the way Zabelle describes the Heathrow Terminal 5 owner doing?",
+    "Can small modular reactor developers reach automotive levels of design detail before taking orders?",
+    "How far do competitive bidding rules for regulated utilities prevent early contractor involvement?"
+  ]
+}

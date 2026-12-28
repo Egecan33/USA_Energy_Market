@@ -1,0 +1,342 @@
+{
+  "episode_id": "power-podcast-2023-05-04-134-new-technology-offers-options-for",
+  "one_liner": "Two ABB managers present seabed substations as a lighter alternative to floating ones for deep-water wind, and a small Danish plant that turns variable wind and solar into ammonia; both were in development or pilot stage in 2023.",
+  "summary": "Aaron Larson talks to two ABB Energy Industries managers about products their company is developing, so this is a supplier's view throughout. Asmund Maland, who runs subsea and offshore power from Oslo, wants to move equipment built for subsea oil and gas into offshore wind. As projects go to deeper water they would need floating substations. Placing the substation on the seabed would cut steel to about a fifth and, he says, might save over 30% of capital cost. Filling equipment with oil to balance water pressure allows thinner walls. Existing technology suits projects of a couple of hundred megawatts and has to grow to 400 or 500 MW per system. ABB also works on a seabed collector that connects turbines in a star instead of a daisy chain. He expected ABB to be ready for orders by the end of 2024, and sees California as the largest later US market because the water there gets deep close to shore.\n\nTom Zøllner, who leads the Danish division, describes a power-to-ammonia plant in Jutland of about 10 MW with its own wind turbines and solar panels. It must ramp with the weather, which is the technical problem to solve. Ammonia was chosen because it stores more energy and is easier to transport than hydrogen. The Danish government gave about $12 million, which he calls crucial. He names two obstacles to scale: who will own the pipelines, and too few skilled people. Maland closes by arguing that carbon capture must go ahead in parallel with green energy.",
+  "why_it_matters": "It is an early record of two ideas that depend on scale: subsea substations for floating wind and flexible ammonia plants. The figures for steel, cost and timing come from the vendor and describe goals, not results, so the end of 2024 readiness date is the obvious thing to check.",
+  "signal": 2,
+  "pillars": [
+    "generation",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Asmund Maland",
+      "role": "Head of subsea and offshore power",
+      "org": "ABB Energy Industries"
+    },
+    {
+      "name": "Tom Zøllner",
+      "role": "Head of ABB Energy Industries, Denmark",
+      "org": "ABB Energy Industries"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "The two guests and their work",
+      "summary": "Maland covers subsea power for oil and gas and offshore assets; Zøllner runs ABB's Danish energy division."
+    },
+    {
+      "at": "00:03:24",
+      "title": "Putting the substation on the seabed",
+      "summary": "Subsea equipment could replace floating substations as wind moves to deeper water, with less steel and cost."
+    },
+    {
+      "at": "00:07:47",
+      "title": "From oil and gas ratings to wind ratings",
+      "summary": "Pressure compensation and subsea switchgear carry over, but capacity per system has to double."
+    },
+    {
+      "at": "00:11:36",
+      "title": "US market outlook",
+      "summary": "Maland expects the East Coast first, then the Gulf, then California, where deep water is closest to shore."
+    },
+    {
+      "at": "00:12:42",
+      "title": "A dynamic power-to-ammonia plant in Denmark",
+      "summary": "A small off-grid plant is meant to show that ammonia production can follow wind and sun."
+    },
+    {
+      "at": "00:21:15",
+      "title": "Obstacles to scaling power-to-X",
+      "summary": "Pipeline ownership and a shortage of skilled people hold larger projects back."
+    },
+    {
+      "at": "00:24:29",
+      "title": "Control systems and carbon capture",
+      "summary": "ABB sees its role in control, simulation and electrification, including for captured CO2."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ABB says replacing a floating offshore wind substation with a seabed one would cut the steel to about one fifth and might save over 30% of capital cost. This is a vendor estimate for a product still in development in 2023.",
+      "kind": "number",
+      "speaker": "Asmund Maland",
+      "at": "00:05:31",
+      "quote": "reduce to one fifth of the steel",
+      "concepts": [
+        "Offshore Wind Power",
+        "Subsea Substation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Offshore wind farms in deeper water would need floating substations, because today's substations stand on jackets fixed to the sea floor; Maland expects floating wind to accelerate towards 2030.",
+      "kind": "mechanism",
+      "speaker": "Asmund Maland",
+      "at": "00:04:30",
+      "quote": "we kind of expect this will accelerate uh towards 2030",
+      "concepts": [
+        "Offshore Wind Power",
+        "Floating Offshore Wind"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Seabed substations could be built at smaller yards, which matters because Maland expects shipyard capacity for offshore wind to be probably sold out.",
+      "kind": "mechanism",
+      "speaker": "Asmund Maland",
+      "at": "00:06:38",
+      "quote": "you can do it on smaller yards if you like",
+      "concepts": [
+        "Offshore Wind Power",
+        "Subsea Substation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Subsea electrical technology in 2023 could serve wind projects of a couple of hundred megawatts; larger projects need systems of 400 to 500 MW, run in parallel to reach 1 GW.",
+      "kind": "number",
+      "speaker": "Asmund Maland",
+      "at": "00:07:47",
+      "quote": "you need to say double it up to four or five hundred megawatt per kind of system",
+      "concepts": [
+        "Offshore Wind Power",
+        "Subsea Substation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Filling subsea equipment with transformer oil balances the water pressure, so walls can be thinner, less material is used and, Maland says, reliability improves.",
+      "kind": "mechanism",
+      "speaker": "Asmund Maland",
+      "at": "00:07:47",
+      "quote": "it's actually more reliable because you pressure compensate it",
+      "concepts": [
+        "Subsea Substation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wind turbines at sea are usually linked in a daisy chain of array cables, which gets hard to install in 80 to 100 meters of water; a seabed collector would connect each turbine separately in a star.",
+      "kind": "mechanism",
+      "speaker": "Asmund Maland",
+      "at": "00:08:58",
+      "quote": "today you connect the windmills with so called array cables, you daisy chain them",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Maland expects California could be the biggest US market for subsea wind equipment because deep water starts close to shore, but only after the East Coast and then the Gulf of Mexico have developed.",
+      "kind": "forecast",
+      "speaker": "Asmund Maland",
+      "at": "00:11:36",
+      "quote": "we anticipate that could maybe be the biggest uh market in US",
+      "concepts": [
+        "Offshore Wind Power",
+        "Floating Offshore Wind"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A Danish demonstration plant of about 10 MW is designed to make ammonia from its own wind and solar supply, and its main technical task is to keep producing when wind and sun fall away. The first output is meant mainly for heavy transport.",
+      "kind": "fact",
+      "speaker": "Tom Zøllner",
+      "at": "00:13:55",
+      "quote": "we should be able to produce even though the wind is not blowing and the sun is not shining",
+      "concepts": [
+        "Power-to-X"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zøllner prefers ammonia to hydrogen for this project because it stores more energy and is easier to transport, so it can move Danish renewable power from where it is produced to where it is used.",
+      "kind": "mechanism",
+      "speaker": "Tom Zøllner",
+      "at": "00:19:23",
+      "quote": "it's easier to to storage more energy in in ammonia and it's easier to transport",
+      "concepts": [
+        "Power-to-X"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Danish government put about $12 million into the ammonia project, support that Zøllner calls crucial for getting it running.",
+      "kind": "number",
+      "speaker": "Tom Zøllner",
+      "at": "00:19:23",
+      "quote": "they had the funded with the 12 million US dollars",
+      "concepts": [
+        "Power-to-X"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two obstacles hold back larger ammonia and hydrogen projects in Denmark, Zøllner says: it is not settled who will own the pipelines, and very few people have the needed skills.",
+      "kind": "opinion",
+      "speaker": "Tom Zøllner",
+      "at": "00:21:15",
+      "quote": "Who is going to own that in the Danish",
+      "concepts": [
+        "Power-to-X"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oil and gas experience with process safety, subsea equipment and control systems carries over to offshore wind and hydrogen, and Maland says workers are already moving across.",
+      "kind": "opinion",
+      "speaker": "Asmund Maland",
+      "at": "00:24:29",
+      "quote": "quite useful for producing high hydrogen or ammoniac",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Maland argues that the energy transition has to include carbon capture and storage in parallel with green energy to cut CO2 enough. ABB sells equipment for both.",
+      "kind": "opinion",
+      "speaker": "Asmund Maland",
+      "at": "00:27:42",
+      "quote": "in my mind actually needs to include CCS as well",
+      "concepts": [
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Steel needed for a seabed substation compared with a floating one, vendor estimate",
+      "value": "one fifth",
+      "unit": null,
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Asmund Maland",
+      "at": "00:05:31"
+    },
+    {
+      "metric": "Possible capital cost saving from a seabed substation, vendor estimate",
+      "value": "maybe over 30",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Asmund Maland",
+      "at": "00:05:31"
+    },
+    {
+      "metric": "Capacity needed per subsea system for large wind projects",
+      "value": "400 to 500",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Asmund Maland",
+      "at": "00:07:47"
+    },
+    {
+      "metric": "Size of the Danish power-to-ammonia demonstration plant",
+      "value": "10",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "Denmark",
+      "speaker": "Tom Zøllner",
+      "at": "00:13:55"
+    },
+    {
+      "metric": "Danish government support for the ammonia project",
+      "value": "12",
+      "unit": "million $",
+      "as_of": "2023",
+      "region": "Denmark",
+      "speaker": "Tom Zøllner",
+      "at": "00:19:23"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Rivals with the same idea are a good sign",
+      "explanation": "For a new product, several competitors working on the same concept raise the chance that a market forms. Being alone with an idea leaves more doubt about whether it is right.",
+      "speaker": "Asmund Maland",
+      "at": "00:10:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ABB will be ready to take orders for subsea offshore wind systems by the end of 2024.",
+      "speaker": "Asmund Maland",
+      "at": "00:05:31",
+      "quote": "end of 24 we will be ready to take orders",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "Floating offshore wind will accelerate towards 2030.",
+      "speaker": "Asmund Maland",
+      "at": "00:04:30",
+      "quote": "we kind of expect this will accelerate uh towards 2030",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the energy transition should include carbon capture",
+      "position": "Carbon capture and green energy must be developed in parallel to reach a sufficient CO2 cut.",
+      "against": "A view he sees in the EU that only pure green energy should count",
+      "speaker": "Asmund Maland",
+      "at": "00:27:42"
+    }
+  ],
+  "concepts": [
+    "Offshore Wind Power",
+    "Carbon Capture and Storage"
+  ],
+  "new_concepts": [
+    {
+      "name": "Subsea Substation",
+      "definition": "Transformers, switchgear and cable collection placed on the seabed in place of a fixed or floating offshore platform.",
+      "aliases": [
+        "seabed substation",
+        "subsea collector system"
+      ]
+    },
+    {
+      "name": "Floating Offshore Wind",
+      "definition": "Offshore wind turbines on moored floating platforms, used where the water is too deep for foundations fixed to the sea floor.",
+      "aliases": [
+        "floating wind"
+      ]
+    },
+    {
+      "name": "Power-to-X",
+      "definition": "Use of electricity, usually from renewables, to make a fuel or chemical such as hydrogen or ammonia that can be stored and transported.",
+      "aliases": [
+        "PtX",
+        "power-to-ammonia"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ABB",
+      "kind": "company"
+    },
+    {
+      "name": "Asmund Maland",
+      "kind": "person"
+    },
+    {
+      "name": "Tom Zøllner",
+      "kind": "person"
+    },
+    {
+      "name": "Aaron Larson",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Was ABB ready to take orders for subsea wind substations by the end of 2024, and has anyone placed one?",
+    "How much ammonia does the plant make? The audio sounds like 55,000 tons a year, while the show notes say about 5,000 tons.",
+    "Is the plant fully off the grid? Zøllner says so, but he also says its controls should choose between selling power to the market and making ammonia.",
+    "What does ammonia from a plant that follows the weather cost compared with ammonia from natural gas? No cost is given."
+  ]
+}

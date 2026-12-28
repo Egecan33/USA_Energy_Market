@@ -1,0 +1,657 @@
+{
+  "episode_id": "decouple-2026-02-26-nuclear-fuel-the-most-sophisticated-industrial",
+  "one_liner": "Fuel engineer Michael Seely explains why reactor fuel is a bespoke manufactured product limited by its cladding, how US fuel failures were nearly eliminated, and why he sees HALU as short of firm demand more than of supply.",
+  "summary": "Chris Keefer and fuel engineer Michael Seely start from a contrast: fossil fuel is destroyed in use, while nuclear fuel must come out of the reactor looking almost as it went in. Uranium dioxide pellets help because they are a ceramic with a very high melting point that traps most fission products. The thin zirconium cladding is the next barrier and for decades it leaked, through debris wear, weld faults or moisture. Seely says more than half of the US fleet ran with some fuel failures until EPRI and others launched a zero-by-2010 push, which basically succeeded. Leakers cost money: boiling water reactors must push power elsewhere in the core, and outages need more shielding and surveys. He then shows how little fuel is standardized. Grid size, pin diameter, length and enrichment patterns differ between plants, and designers optimize each core years ahead. That is why reusing an already qualified fuel is a selling point for the BWRX-300. Burnup in light water reactors, about 50 to 60 GWd per ton, is capped by the cladding, not by a lack of fissile atoms. Accident-tolerant fuel research after Fukushima gave little accident benefit but opened the way to LEU Plus, which may reach 70 to 90 GWd per ton and for now costs two to three times as much as standard fuel. HALU needs far more natural uranium, stricter criticality controls and smaller batches. Seely argues that enrichers lack firm orders, with the Department of Energy as the main buyer of Centrus's roughly 900 kg a year. The talk closes with deconversion, pressing, sintering and rod loading; TRISO and metallic fuels are left for a second episode.",
+  "why_it_matters": "Seely presents the HALU problem as one of contracts: enrichers want multi-year volume before they build, and prototype developers want single cores. The episode also shows why a new fuel form is a licensing and factory problem as well as an enrichment one, since plants, procedures and training were built around a 5% limit. Seely works in the fuel field but no employer is named on air, and his HALU arithmetic is rough and not fully consistent, so check feed and SWU figures before using them.",
+  "signal": 4,
+  "pillars": [
+    "coal-nuclear-fuel",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Michael Seely",
+      "role": "Nuclear fuel engineer and video producer",
+      "org": "The Atomic Blender"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:13",
+      "title": "Fuel that must survive its own use",
+      "summary": "Nuclear fuel is far denser than fossil fuel and is transformed without being destroyed, so the plant is built around keeping it intact."
+    },
+    {
+      "at": "00:08:28",
+      "title": "Pellet and cladding as barriers",
+      "summary": "Ceramic uranium dioxide traps most fission products; zirconium cladding holds the gases that escape the pellet."
+    },
+    {
+      "at": "00:11:39",
+      "title": "Leakers and the zero-by-2010 push",
+      "summary": "Debris wear, weld faults and moisture made fuel failures routine until an industry initiative nearly ended them."
+    },
+    {
+      "at": "00:16:55",
+      "title": "What a fuel failure costs",
+      "summary": "Boiling water reactors suppress the leaking assembly and lose margin; outages at any plant need more protection and surveys."
+    },
+    {
+      "at": "00:23:15",
+      "title": "Why fuel is bespoke",
+      "summary": "Geometry, grids and enrichment patterns vary by reactor, and each core load is optimized for years ahead."
+    },
+    {
+      "at": "00:29:30",
+      "title": "Standard designs and qualified fuel",
+      "summary": "CANDU bundles, China's two designs and the BWRX-300 show the value of one proven fuel type."
+    },
+    {
+      "at": "00:33:50",
+      "title": "Burnup and what limits it",
+      "summary": "Energy per ton rises with enrichment, but gas pressure, oxidation and hydrogen pickup in the cladding set the limit."
+    },
+    {
+      "at": "00:41:15",
+      "title": "LEU Plus after Fukushima",
+      "summary": "Accident-tolerant fuel work turned into higher-enrichment, higher-burnup fuel whose adoption depends on outage economics."
+    },
+    {
+      "at": "00:50:56",
+      "title": "HALU demand, feed and handling",
+      "summary": "Firm orders are missing, feed needs multiply, and facilities built for 5% must change geometry, batches and security."
+    },
+    {
+      "at": "01:06:52",
+      "title": "Chemistry, deconversion and pellet making",
+      "summary": "Uranium hexafluoride is stripped of fluorine, pressed, sintered, ground and sealed in helium-filled rods."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Uranium dioxide works well as reactor fuel because it is a ceramic with a very high melting point and its crystal structure keeps the vast majority of fission products, including krypton, xenon and iodine gases, inside the pellet.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:09:32",
+      "quote": "the vast majority of these fission products do stay within the UO2",
+      "concepts": [
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Until the late 1990s and early 2000s, more than half of the US reactor fleet operated with some measurable fuel failures and the industry treated that as normal; later in the talk Seely puts the share at 70 to 80% of the fleet.",
+      "kind": "fact",
+      "speaker": "Michael Seely",
+      "at": "00:12:42",
+      "quote": "more than half of the US fleet is operating with some measurable amount of fuel failures normally",
+      "concepts": [
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Common causes of leaking fuel pins were debris such as metal brush bristles wedged between rods, which vibrated and wore through the zirconium cladding, along with failed end welds and leftover moisture that hydrided the cladding.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:11:39",
+      "quote": "it'll get wedged in between the fuel rods, it'll start to vibrate, and it can wear a hole through this cladding",
+      "concepts": [
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI and others launched an initiative for zero fuel failures by 2010, covering debris exclusion, weld and moisture quality control, and grid and material design. Seely says it basically succeeded: most US plants now run defect free, with an occasional one or two failures.",
+      "kind": "fact",
+      "speaker": "Michael Seely",
+      "at": "00:13:42",
+      "quote": "in one of those like nice success stories, we we basically made it",
+      "concepts": [
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A boiling water reactor with a leaking assembly inserts control blades to cut that assembly's power, which pushes power elsewhere in the core, eats into thermal and safety margins, and can shorten the cycle before refueling. Pressurized water reactors typically keep running with the leaker.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:18:55",
+      "quote": "you're not necessarily reducing power, but you are pushing power elsewhere in the core",
+      "concepts": [
+        "Boiling Water Reactor",
+        "Pressurized Water Reactor",
+        "Refueling Outage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fuel failures raise outage costs because escaped radioactive material deposits on surfaces and equipment, so workers need extra shielding, radiation surveys and entry and exit checks.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:21:03",
+      "quote": "there are real impacts to fuel failure uh on economics and the work that goes on during the outages",
+      "concepts": [
+        "Refueling Outage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Light water reactor fuel is not interchangeable between plants: grid size, pin and pellet diameter, cladding thickness, assembly length (under 12 feet to over 14 feet) and support grids all vary, and US plants differ because the country never standardized its reactor design.",
+      "kind": "fact",
+      "speaker": "Michael Seely",
+      "at": "00:24:16",
+      "quote": "There's going to be different dimensions in the fuel pins, the diameter of the fuel pins",
+      "concepts": [
+        "Nuclear Fuel Fabrication",
+        "Pressurized Water Reactor",
+        "Boiling Water Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most plants run about 4 to 5% enrichment on average in the center of the core and lower enrichment at the top and bottom, partly to protect the reactor vessel from neutron embrittlement; some choose full enrichment for more energy and accept the extra neutron bombardment.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:25:17",
+      "quote": "most plants will now run 4% to 5% on average in the center",
+      "concepts": [
+        "Low-Enriched Uranium",
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A fuel assembly can stay in the core for two or three cycles, up to about six years, so designers must optimize its enrichment pattern for its whole life before it is fabricated.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:28:26",
+      "quote": "They can be in there for up to six years. And so you have to plan from the very beginning",
+      "concepts": [
+        "Nuclear Fuel Fabrication",
+        "Refueling Outage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A standard reactor design brings a standard fuel design. Seely says China has more or less narrowed to two designs, Hualong One and CAP1000, so it needs two fuel types for its build-out.",
+      "kind": "fact",
+      "speaker": "Michael Seely",
+      "at": "00:31:35",
+      "quote": "China has more or less down selected now to two reactor designs",
+      "concepts": [
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The BWRX-300 at Darlington uses an existing GE boiling water reactor fuel design, so the developer can show the regulator years of commercial operating data and avoid qualifying a new fuel type.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:32:41",
+      "quote": "this is the same fuel that gets used in GE's other reactor designs",
+      "concepts": [
+        "Boiling Water Reactor",
+        "Small Modular Reactor",
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Burnup is the energy extracted per metric ton of uranium loaded. CANDU reactors on natural uranium get about 7 to 8 gigawatt-days per ton, and light water reactors on 4 to 5% enrichment get about 50 to 60.",
+      "kind": "number",
+      "speaker": "Michael Seely",
+      "at": "00:34:52",
+      "quote": "you're getting around seven to eight gigawatt days per metric ton",
+      "concepts": [
+        "Fuel Burnup",
+        "Low-Enriched Uranium",
+        "Pressurized Water Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By the end of a fuel cycle in a pressurized water reactor, roughly half of the power comes from plutonium bred from uranium-238 inside the fuel and half from the remaining uranium-235.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:37:00",
+      "quote": "50 50 of your power is coming from plutonium that was generated in the fuel assembly",
+      "concepts": [
+        "Fuel Burnup",
+        "Nuclear Fuel Cycle"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Light water reactor burnup is limited mainly by the zirconium cladding, not by running out of fissile atoms: fission gas pressure makes it creep outward, while oxidation and hydrogen pickup thin and embrittle it, which matters most in a rapid transient.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:38:05",
+      "quote": "what is really limiting is the cladding material, this zirconium cladding material that we have on the outside",
+      "concepts": [
+        "Fuel Burnup",
+        "Pressurized Water Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Coated claddings and doped pellets were developed after Fukushima as accident-tolerant fuel. They gave little benefit under accident conditions but potential benefit in normal operation, so the industry redirected them to higher-burnup LEU Plus fuel in the mid to late 2010s.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:44:25",
+      "quote": "Neither of these was really providing a lot of benefit under accident conditions, but what it was providing was a lot of benefit",
+      "concepts": [
+        "Low-Enriched Uranium Plus",
+        "Fuel Burnup",
+        "Accident-Tolerant Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "LEU Plus fuel from Framatome and Westinghouse, enriched above 5% and below 10%, with doped pellets and chromium-coated cladding, could raise burnup from 50 to 60 up to 70, 80 or maybe 90 gigawatt-days per ton, allowing longer cycles, smaller reloads and less spent fuel.",
+      "kind": "forecast",
+      "speaker": "Michael Seely",
+      "at": "00:44:25",
+      "quote": "you can now start pushing it up to 70, 80, maybe even 90 uh gigawatt days per ton",
+      "concepts": [
+        "Low-Enriched Uranium Plus",
+        "Fuel Burnup",
+        "Spent Nuclear Fuel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Whether a plant adopts LEU Plus will most likely be an economic choice about outages. Three-unit Palo Verde fits 18-month cycles with one outage every six months, while a four-unit site such as Vogtle or Barakah has overlapping outages at 18 months and gains from a 24-month cycle.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:47:47",
+      "quote": "it will be most likely a purely economic decision about who's going to go in what direction",
+      "concepts": [
+        "Low-Enriched Uranium Plus",
+        "Refueling Outage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Seely estimates LEU Plus fuel costs two to three times as much as standard fuel today because it is made in small demonstration batches, and perhaps one and a half to two and a half times as much at full-scale production.",
+      "kind": "number",
+      "speaker": "Michael Seely",
+      "at": "00:48:50",
+      "quote": "LEU plus is probably on the order of two, maybe two and a half, three times more expensive",
+      "concepts": [
+        "Low-Enriched Uranium Plus",
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Seely argues that the HALU problem is a little more a demand shortage than a supply shortage: developers want single cores, and nobody has offered enrichers a long-term order, such as 50 metric tons a year for 30 years, that would justify building capacity.",
+      "kind": "opinion",
+      "speaker": "Michael Seely",
+      "at": "00:55:10",
+      "quote": "it's in my view, a little bit more of a demand shortage",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Uranium Enrichment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Centrus, which the speakers call the only HALU enricher in the Western world, makes around 900 kilograms a year. Its buyer is the US Department of Energy, whose guaranteed purchases justified the line and whose extended contract supports adding centrifuges.",
+      "kind": "fact",
+      "speaker": "Michael Seely",
+      "at": "00:54:08",
+      "quote": "it's a very small line producing around 900 kilograms a year",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Gas Centrifuge Enrichment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Keefer estimates current world HALU use at five or six metric tons a year, about one ton for research reactors and four to five for Russia's icebreaker fleet, against an older Department of Energy estimate of 30 to 40 tons a year for a future US advanced reactor fleet.",
+      "kind": "number",
+      "speaker": "Chris Keefer",
+      "at": "00:52:06",
+      "quote": "we're sitting at maybe five or six um tons of of uh HALU use per year",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "One kilogram of HALU at up to 20% needs around 40 to 45 kilograms of natural uranium, passing through about 4.5 kilograms of LEU. Seely also says 4.5 kilograms of natural uranium make one kilogram of LEU, which does not fit that chain, so treat the LEU feed figure as a slip.",
+      "kind": "number",
+      "speaker": "Michael Seely",
+      "at": "00:58:26",
+      "quote": "you need around 40, 45 kilograms of material uh in order to start uh with natural uranium",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Uranium Enrichment",
+        "Separative Work Unit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most of the enrichment work for HALU is spent getting from natural uranium to about 5%. Seely puts that step at about 36 SWU and the step to 20% at about six more, and cites Centrus for a ratio of about six LEU cascades feeding each HALU cascade.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "00:59:27",
+      "quote": "You need about six supporting um low enrichment cascades in order to provide the enriched material",
+      "concepts": [
+        "Separative Work Unit",
+        "High-Assay Low-Enriched Uranium",
+        "Gas Centrifuge Enrichment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Commercial fuel plants, their procedures, training and quality systems were built around a 5% enrichment limit. Going higher changes equipment spacing, batch size, flooding control, inventory control and security, so LEU Plus and HALU need special areas.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "01:02:38",
+      "quote": "everything is built around this idea of, yeah, 5%'s the limit",
+      "concepts": [
+        "Low-Enriched Uranium Plus",
+        "High-Assay Low-Enriched Uranium",
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "An accident at a Japanese plant preparing research reactor fuel of around 18% enrichment shows the hazard with higher enrichment: uranium solution poured into a processing container went critical on and off for about 20 hours, and two workers died of radiation sickness.",
+      "kind": "fact",
+      "speaker": "Michael Seely",
+      "at": "01:03:42",
+      "quote": "this liquid material into uh a container that was going to be part of the processing, and it went critical",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Turning uranium hexafluoride back into uranium dioxide uses water or steam and yields hydrofluoric acid. The chemistry is the same at any enrichment, but criticality and accounting limits force HALU into smaller batches and special equipment, which makes it more labor intensive for now.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "01:13:12",
+      "quote": "now you have to do it in smaller batches",
+      "concepts": [
+        "Deconversion",
+        "Uranium Hexafluoride",
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Uranium dioxide powder cannot be pressed to final size, so pellets are pressed oversized, sintered in a furnace until the grains fuse and shrink, polished and inspected for composition, chips and density, then sealed in rods backfilled with helium.",
+      "kind": "mechanism",
+      "speaker": "Michael Seely",
+      "at": "01:16:45",
+      "quote": "it goes into a furnace and they sinter it at high temperature for a specific amount of time",
+      "concepts": [
+        "Nuclear Fuel Fabrication"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of the US fleet operating with fuel failures before the zero-by-2010 initiative",
+      "value": "more than half; later stated as 70 to 80",
+      "unit": "percent",
+      "as_of": "2000",
+      "region": "United States",
+      "speaker": "Michael Seely",
+      "at": "00:14:43"
+    },
+    {
+      "metric": "Nuclear share of US installed capacity and of generation",
+      "value": "about 5 and 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Chris Keefer",
+      "at": "00:15:54"
+    },
+    {
+      "metric": "Fuel share of nuclear operating expense",
+      "value": "like 15 to 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Chris Keefer",
+      "at": "00:28:26"
+    },
+    {
+      "metric": "Burnup of CANDU fuel on natural uranium",
+      "value": "7 to 8",
+      "unit": "GWd per metric ton",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Michael Seely",
+      "at": "00:34:52"
+    },
+    {
+      "metric": "Burnup of light water reactor fuel at 4 to 5% enrichment",
+      "value": "50 to 60",
+      "unit": "GWd per metric ton",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Michael Seely",
+      "at": "00:35:59"
+    },
+    {
+      "metric": "Potential burnup of LEU Plus fuel",
+      "value": "70, 80, maybe 90",
+      "unit": "GWd per metric ton",
+      "as_of": null,
+      "region": null,
+      "speaker": "Michael Seely",
+      "at": "00:44:25"
+    },
+    {
+      "metric": "Enrichment of LEU Plus test rods",
+      "value": "5 to 7.5",
+      "unit": "percent U-235",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Michael Seely",
+      "at": "00:41:15"
+    },
+    {
+      "metric": "Cost of LEU Plus fuel relative to standard LEU fuel, demonstration stage (guest estimate)",
+      "value": "2 to 3",
+      "unit": "times",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Michael Seely",
+      "at": "00:48:50"
+    },
+    {
+      "metric": "Russian share of world uranium enrichment capacity",
+      "value": "about 46",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Chris Keefer",
+      "at": "00:50:56"
+    },
+    {
+      "metric": "Estimated future US HALU need, from Department of Energy documents Keefer calls probably five years old",
+      "value": "30 or 40",
+      "unit": "metric tons per year",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "Chris Keefer",
+      "at": "00:50:56"
+    },
+    {
+      "metric": "World HALU use (host estimate)",
+      "value": "maybe 5 or 6",
+      "unit": "metric tons per year",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Chris Keefer",
+      "at": "00:52:06"
+    },
+    {
+      "metric": "Centrus HALU output",
+      "value": "around 900",
+      "unit": "kg per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Michael Seely",
+      "at": "00:54:08"
+    },
+    {
+      "metric": "Natural uranium needed per kilogram of HALU",
+      "value": "40 to 45",
+      "unit": "kg",
+      "as_of": null,
+      "region": null,
+      "speaker": "Michael Seely",
+      "at": "00:58:26"
+    },
+    {
+      "metric": "HALU load for one 5 MW microreactor, reverse-engineered estimate, with pushback toward the low end",
+      "value": "between 1 and 4",
+      "unit": "metric tons",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Chris Keefer",
+      "at": "00:56:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fuel as a survivor, not a consumable",
+      "explanation": "Fossil fuel is destroyed in use, while nuclear fuel has to come out in nearly the same shape it went in. Plant design, quality control and the limits on output follow from keeping the pellet and cladding intact.",
+      "speaker": "Michael Seely",
+      "at": "00:07:27"
+    },
+    {
+      "name": "Not unique is an advantage",
+      "explanation": "For a regulator, a fuel is known only if geometry, grids, materials, enrichment and pellet composition are all the same as fuel already run in commercial reactors. Matching it lets a new reactor borrow that operating record.",
+      "speaker": "Michael Seely",
+      "at": "00:32:41"
+    },
+    {
+      "name": "Demand shortage behind a supply shortage",
+      "explanation": "A product looks scarce when many buyers each want a small one-off amount. A supplier builds capacity only for volume it can bank on over many years, so ask who has signed for firm quantity before calling it a supply problem.",
+      "speaker": "Michael Seely",
+      "at": "00:55:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "At full-scale production LEU Plus fuel may cost about one and a half to two and a half times as much as standard fuel, down from two to three times at the demonstration stage.",
+      "speaker": "Michael Seely",
+      "at": "00:49:55",
+      "quote": "maybe on the order of uh one and a half, two, two and a half times more expensive",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether there is a HALU shortage",
+      "position": "Talk of a shortage is a bit of a misnomer: the missing piece is firm, multi-year demand that an enricher could bank on.",
+      "against": "People who say there is a HALU shortage and not enough availability",
+      "speaker": "Michael Seely",
+      "at": "00:55:10"
+    },
+    {
+      "topic": "How fast nuclear technology changes",
+      "position": "Improvements in nuclear come over decades in response to operating experience and accidents.",
+      "against": "People who expect rapid transformation from exotic coolants or moderators",
+      "speaker": "Chris Keefer",
+      "at": "00:45:47"
+    }
+  ],
+  "concepts": [
+    "Nuclear Fuel Fabrication",
+    "Fuel Burnup",
+    "Nuclear Fuel Cycle",
+    "Low-Enriched Uranium",
+    "Low-Enriched Uranium Plus",
+    "High-Assay Low-Enriched Uranium",
+    "Separative Work Unit",
+    "Uranium Enrichment",
+    "Gas Centrifuge Enrichment",
+    "Uranium Hexafluoride",
+    "Deconversion",
+    "Boiling Water Reactor",
+    "Pressurized Water Reactor",
+    "Small Modular Reactor",
+    "Refueling Outage",
+    "Spent Nuclear Fuel"
+  ],
+  "new_concepts": [
+    {
+      "name": "Accident-Tolerant Fuel",
+      "definition": "Reactor fuel redesigned after Fukushima, for example with chromium-coated cladding or doped pellets, to lengthen the time a core can go without cooling and to cut hydrogen production from hot zirconium.",
+      "aliases": [
+        "ATF",
+        "accident tolerant fuel"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Michael Seely",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Keefer",
+      "kind": "person"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Centrus Energy",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Framatome",
+      "kind": "company"
+    },
+    {
+      "name": "Global Nuclear Fuel Americas",
+      "kind": "company"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "The Atomic Blender video on HALU",
+      "author": "Michael Seely",
+      "at": "00:02:06"
+    },
+    {
+      "kind": "podcast",
+      "title": "Decouple episode on uranium enrichment with James Krellenstein",
+      "author": "Chris Keefer",
+      "at": "00:50:56"
+    }
+  ],
+  "open_questions": [
+    "Who will place the first multi-year HALU order large enough for an enricher to build on without a Department of Energy guarantee?",
+    "How much would LEU Plus have to save on outages and replacement power to cover a fuel premium of 1.5 to 2.5 times?",
+    "Which facilities will be licensed to fabricate fuel above 5% at commercial scale, and what will the smaller batches cost?",
+    "The show notes say HALU takes six times the separative work of conventional fuel, while Seely describes six more SWU and a six-to-one cascade ratio. Which figure is right for a kilogram of product?"
+  ]
+}

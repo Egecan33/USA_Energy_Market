@@ -1,0 +1,528 @@
+{
+  "episode_id": "solar-maverick-2026-06-04-smp-285-how-battery-storage-is",
+  "one_liner": "Convergent's CFO says customer-sited batteries can earn mid-teens project returns against 7% to 9% at utility scale, but only if overhead per project is kept low and many small projects are financed as one portfolio.",
+  "summary": "Russell Laplante, chief financial officer of Convergent Energy and Power, explains how a distributed battery company makes and finances its money. He moved from utility-scale wind and solar because project returns there are competed down to about 7% to 9%, while distributed projects can reach the mid-teens. The catch is overhead: small projects generate little value each, so success depends on net present value per dollar of overhead. Convergent, by his account, has deployed over $1 billion and has 800 MW operating, in construction or in development. It earns money in two main ways. Utilities pay a toll for batteries that they dispatch, often to defer grid upgrades. Commercial and industrial customers share the savings when a battery cuts their measured peak, which lowers capacity and transmission charges for the following year. The toll is steady; shared savings are closer to merchant, because they depend on predicting peaks and on where those charges go. The financing tools match utility scale (tax equity, partnership flips, back leverage and mini-perms), but no single small project could bear the transaction costs, so everything is pooled. He then turns to demand. Data centers care more about getting connected quickly than about power price, and a battery can help one work within the share of its load the grid can serve at first. On policy, storage kept its investment tax credit for about a decade, which he thinks spares it the repricing ahead for wind and solar. Current projects were safe harbored in 2025; he expects the first financings under the new foreign entity rules to be messy but workable.",
+  "why_it_matters": "It gives a finance chief's view of why customer-sited storage is hard to scale even when project returns look high, and which revenue counts as contracted. The return, savings and pipeline figures come from the company itself and were not tested by the host. He also does not say how often a peak forecast misses, although his shared-savings model depends on it.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "federal-policy-tax",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Russell Laplante",
+      "role": "Chief Financial Officer",
+      "org": "Convergent Energy and Power"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:14",
+      "title": "From wind startup to storage CFO",
+      "summary": "Laplante's path through Own Energy, TradeWind and Savion, including Savion's shift from selling projects to owning them."
+    },
+    {
+      "at": "00:14:08",
+      "title": "Why distributed storage",
+      "summary": "Higher project returns than utility scale, offset by the overhead needed to win small projects."
+    },
+    {
+      "at": "00:16:17",
+      "title": "Convergent's two business lines",
+      "summary": "Utility tolls that defer grid upgrades, and behind-the-meter peak shaving with shared savings."
+    },
+    {
+      "at": "00:21:09",
+      "title": "Contracted against merchant revenue",
+      "summary": "Tolls depend on availability; shared savings depend on predicting peaks and on capacity and transmission rates."
+    },
+    {
+      "at": "00:23:14",
+      "title": "Filling the capital stack",
+      "summary": "Tax equity, partnership flips and back leverage applied to a portfolio of small projects."
+    },
+    {
+      "at": "00:29:04",
+      "title": "Where batteries make sense",
+      "summary": "High prices, constrained grids and new load, with gas plants taking five to seven years."
+    },
+    {
+      "at": "00:32:30",
+      "title": "Data centers and speed to grid",
+      "summary": "Compute is worth so much that connection time outweighs power price."
+    },
+    {
+      "at": "00:37:18",
+      "title": "Tax credit runway and foreign entity rules",
+      "summary": "Storage keeps its credit for about a decade; new supply chain tests make the first financings harder."
+    },
+    {
+      "at": "00:44:26",
+      "title": "The assembly line",
+      "summary": "Distributed development needs repeatable programs and software more than one-off deals."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Utility-scale renewable projects earn about 7% to 9% after tax, while distributed generation projects can reach the mid-teens at project level, according to the CFO of a distributed storage developer.",
+      "kind": "number",
+      "speaker": "Russell Laplante",
+      "at": "00:14:08",
+      "quote": "Whereas in the DG space space, you could find returns in in the mid teens on a project level",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The hard part of distributed energy is not project returns but overhead: small projects create little net present value each, so a company succeeds or fails on the ratio of value created to selling and administrative cost.",
+      "kind": "mechanism",
+      "speaker": "Russell Laplante",
+      "at": "00:14:08",
+      "quote": "What is really hard about DG is generating NPV efficiently from an SGA perspective",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Development Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Convergent Energy and Power says it has deployed over $1 billion in 15 years and has 800 MW of storage and solar-plus-storage projects operating, under construction or in development; the split between the three is not given.",
+      "kind": "number",
+      "speaker": "Russell Laplante",
+      "at": "00:16:17",
+      "quote": "We have 800 megawatts of projects that are either operational in construction or under development",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Convergent says its behind-the-meter batteries and solar-plus-storage generally save commercial and industrial customers up to 40% on their electricity bills.",
+      "kind": "number",
+      "speaker": "Russell Laplante",
+      "at": "00:17:22",
+      "quote": "we generally save uh C and I customers up to forty percent on their bills",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Under a utility toll, the battery owner is paid for being available and responding to the utility's dispatch signals, and the utility often uses the battery to put off costly transmission projects.",
+      "kind": "mechanism",
+      "speaker": "Russell Laplante",
+      "at": "00:18:30",
+      "quote": "we're just basically getting toll revenue for being available and for responding to dispatch signals",
+      "concepts": [
+        "Battery Toll",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Behind-the-meter peak shaving works by predicting the peak hours that set a customer's capacity and transmission charges, discharging the battery in them, and taking a share of the lower bill over the subsequent year.",
+      "kind": "mechanism",
+      "speaker": "Russell Laplante",
+      "at": "00:19:35",
+      "quote": "we are trying to predict the peaks, and then we're dispatching the batteries to reduce their peak",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Peak Load Contribution",
+        "Coincident Peak"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shared-savings battery revenue is partly merchant: it depends on forecasting and hitting the peaks and on where capacity prices and transmission rates go, so it earns more than a toll but is less stable.",
+      "kind": "mechanism",
+      "speaker": "Russell Laplante",
+      "at": "00:22:13",
+      "quote": "that's a little bit more merchant in nature, so obviously higher returning",
+      "concepts": [
+        "Merchant Storage",
+        "Battery Toll",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Distributed storage uses the same capital structure as utility scale (tax equity, partnership flips, mini-perm debt), but projects must be financed as a portfolio because transaction costs would overwhelm a single small one.",
+      "kind": "mechanism",
+      "speaker": "Russell Laplante",
+      "at": "00:24:15",
+      "quote": "Transaction costs will just eat us alive",
+      "concepts": [
+        "Tax Equity",
+        "Partnership Flip",
+        "Mini-Perm Loan",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a storage partnership flip the credit equals fair market value times eligible basis times the credit rate; the tax equity investor puts in about 1.1 to 1.2 times that, takes 99% of the credit plus some cash and depreciation, and flips out after about five to seven years.",
+      "kind": "mechanism",
+      "speaker": "Russell Laplante",
+      "at": "00:25:21",
+      "quote": "measured you know based on the fair market value times the eligible basis times whatever the ITC rate is",
+      "concepts": [
+        "Investment Tax Credit",
+        "Tax Equity",
+        "Partnership Flip",
+        "Qualified Investment",
+        "Domestic Content Bonus"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lenders size debt on a storage portfolio with separate debt service coverage ratios, one for contracted cash flow and a stricter one for merchant-like revenue, so the portfolio must hold enough contracted revenue to support the loan.",
+      "kind": "mechanism",
+      "speaker": "Russell Laplante",
+      "at": "00:25:21",
+      "quote": "they're generally sized based on debt service coverage ratio",
+      "concepts": [
+        "Debt Service Coverage Ratio",
+        "Merchant Exposure Cap"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A gas generation project that used to take a couple of years to bring online now takes five to seven, by Laplante's account, which raises the value of faster options such as batteries.",
+      "kind": "fact",
+      "speaker": "Russell Laplante",
+      "at": "00:30:08",
+      "quote": "It used to take a couple years to put a gas uh generation project online. Now it's taking five to seven",
+      "concepts": [
+        "Speed to Power",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center operators are relatively insensitive to power price because computing earns so much; their main constraint is how soon they can get power.",
+      "kind": "mechanism",
+      "speaker": "Russell Laplante",
+      "at": "00:32:30",
+      "quote": "their major constraint right now is getting online and having the power to support that",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The grid can rarely serve all of a new data center's load right away, so a battery behind the meter can help it use the transmission capacity it does have, and later cut its peak-based capacity and transmission charges.",
+      "kind": "mechanism",
+      "speaker": "Russell Laplante",
+      "at": "00:32:30",
+      "quote": "it's maybe rarely the case that 100% of the data center's load can be served by the transmission grid right away",
+      "concepts": [
+        "Flexible Data Center",
+        "Behind-the-Meter Storage",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The July 2025 budget law left battery storage with close to a decade of tax credit certainty, so Laplante expects it to avoid the rush, softness and repricing that he sees ahead for wind and solar.",
+      "kind": "forecast",
+      "speaker": "Russell Laplante",
+      "at": "00:38:20",
+      "quote": "because of the tax credit runway, I don't I I think we can avoid that sort of recalibration phase of the growth cycle",
+      "concepts": [
+        "Investment Tax Credit",
+        "Wind and Solar Credit Termination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Investors paid highly for renewable developers' pipelines in 2020 and 2021 but in the past couple of years have not paid for growth; Laplante expects pipeline value to return for storage.",
+      "kind": "opinion",
+      "speaker": "Russell Laplante",
+      "at": "00:39:37",
+      "quote": "The past couple years that has not been the case. People have not been valuing growth",
+      "concepts": [
+        "Development Pipeline",
+        "Independent Power Producer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Convergent safe harbored all of its current build projects at the end of 2025, through the five percent test or physical work, so the projects it was financing in mid-2026 did not face the new foreign entity rules.",
+      "kind": "fact",
+      "speaker": "Russell Laplante",
+      "at": "00:41:55",
+      "quote": "we were able to safe harbor, you know, all of our current build projects",
+      "concepts": [
+        "Five Percent Safe Harbor",
+        "Physical Work Test",
+        "Prohibited Foreign Entity",
+        "Safe-Harbored Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The first storage financings under the foreign entity material assistance rules will probably be messy, because investors will have many questions and there is no proven way to demonstrate compliance yet.",
+      "kind": "forecast",
+      "speaker": "Russell Laplante",
+      "at": "00:42:56",
+      "quote": "the first couple of financings will probably be messy in the sense that investors will have a lot of questions",
+      "concepts": [
+        "Material Assistance Cost Ratio",
+        "Prohibited Foreign Entity",
+        "Supplier Certification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Laplante sees battery cell manufacturing already moving out of the restricted countries, partly to the United States, and expects storage to adapt as solar did when it moved supply to earn the domestic content bonus.",
+      "kind": "forecast",
+      "speaker": "Russell Laplante",
+      "at": "00:42:56",
+      "quote": "a lot of cell manufacturing move out of the fiak countries",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Domestic Content Bonus"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A utility-scale project can afford to be a one-off because one build creates so much value; distributed development has to work like an assembly line, with repeatable programs and software that shares project status.",
+      "kind": "opinion",
+      "speaker": "Russell Laplante",
+      "at": "00:45:31",
+      "quote": "it is more about an assembly line. It is more about building out uh a programmatic framework",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "After-tax returns on utility-scale renewable projects (the transcript suggests unlevered)",
+      "value": "7 to 9",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Russell Laplante",
+      "at": "00:14:08"
+    },
+    {
+      "metric": "Project-level returns on distributed generation",
+      "value": "mid-teens",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Russell Laplante",
+      "at": "00:14:08"
+    },
+    {
+      "metric": "Convergent projects operating, in construction or in development",
+      "value": "800",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Russell Laplante",
+      "at": "00:16:17"
+    },
+    {
+      "metric": "Capital deployed by Convergent over 15 years",
+      "value": "over 1",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Russell Laplante",
+      "at": "00:16:17"
+    },
+    {
+      "metric": "Bill savings for commercial and industrial customers, company figure",
+      "value": "up to 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Russell Laplante",
+      "at": "00:17:22"
+    },
+    {
+      "metric": "Share of the tax credit taken by the tax equity investor in a partnership flip",
+      "value": "99",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Russell Laplante",
+      "at": "00:25:21"
+    },
+    {
+      "metric": "Usual time before a tax equity investor flips out",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Russell Laplante",
+      "at": "00:25:21"
+    },
+    {
+      "metric": "Time to bring a gas generation project online",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Russell Laplante",
+      "at": "00:30:08"
+    },
+    {
+      "metric": "Growth in electricity demand over the next 25 years in the higher forecasts he has seen",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Russell Laplante",
+      "at": "00:30:08"
+    },
+    {
+      "metric": "Time for a data center to come online, against five to seven years for new gas generation",
+      "value": "3 to 4",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Russell Laplante",
+      "at": "00:32:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Value per unit of overhead",
+      "explanation": "Judge a distributed energy business by the net present value it creates for each dollar of people and administration, not by project returns alone. High returns on tiny projects can still lose money for the company.",
+      "speaker": "Russell Laplante",
+      "at": "00:14:08"
+    },
+    {
+      "name": "Toll or share of savings",
+      "explanation": "The same battery can sell availability, which is steady and lender-friendly, or a share of avoided peak charges, which pays more but depends on forecasting peaks and on future tariff levels. The use case decides what must be managed.",
+      "speaker": "Russell Laplante",
+      "at": "00:21:09"
+    },
+    {
+      "name": "Assembly line versus one-off",
+      "explanation": "Large projects can absorb custom work because each one carries the cost. Small projects need standard designs, contracts and tracking, so that the effort of the tenth is far below that of the first.",
+      "speaker": "Russell Laplante",
+      "at": "00:45:31"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Wind and solar will see a rush to build within the tax credit window, then a repricing and probably some softness after the build cycle.",
+      "speaker": "Russell Laplante",
+      "at": "00:38:20",
+      "quote": "gonna probably lead to a little bit of softness after this build cycle",
+      "deadline": null
+    },
+    {
+      "text": "Investors will again pay for the development pipelines of battery storage companies, not only for their built assets.",
+      "speaker": "Russell Laplante",
+      "at": "00:39:37",
+      "quote": "I do believe that the value of growth will, you know, come back",
+      "deadline": null
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Behind-the-Meter Storage",
+    "Distributed Energy Resource",
+    "Battery Toll",
+    "Merchant Storage",
+    "Merchant Exposure Cap",
+    "Peak Load Contribution",
+    "Coincident Peak",
+    "Tax Equity",
+    "Partnership Flip",
+    "Mini-Perm Loan",
+    "Project Finance",
+    "Debt Service Coverage Ratio",
+    "Investment Tax Credit",
+    "Qualified Investment",
+    "Domestic Content Bonus",
+    "Development Pipeline",
+    "Independent Power Producer",
+    "Speed to Power",
+    "Data Center",
+    "Flexible Data Center",
+    "Wind and Solar Credit Termination",
+    "Five Percent Safe Harbor",
+    "Physical Work Test",
+    "Safe-Harbored Pipeline",
+    "Prohibited Foreign Entity",
+    "Material Assistance Cost Ratio",
+    "Supplier Certification"
+  ],
+  "new_concepts": [
+    {
+      "name": "Shared Savings Agreement",
+      "definition": "A contract in which the owner of a customer-sited battery or other energy asset is paid a percentage of the bill savings it creates, so its revenue moves with performance and with the utility charges avoided.",
+      "aliases": [
+        "shared-savings model",
+        "savings share contract"
+      ]
+    },
+    {
+      "name": "Portfolio Financing",
+      "definition": "Raising tax equity and debt against a pool of small energy projects together, because the transaction costs of a separate financing would be too high for each one.",
+      "aliases": [
+        "pooled project financing"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Convergent Energy and Power",
+      "kind": "company"
+    },
+    {
+      "name": "Savion",
+      "kind": "company"
+    },
+    {
+      "name": "Shell plc",
+      "kind": "company"
+    },
+    {
+      "name": "Fluence Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Let's Share the Sun",
+      "kind": "organization"
+    },
+    {
+      "name": "Russell Laplante",
+      "kind": "person"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How often does peak forecasting miss, and who bears the loss under a shared-savings contract?",
+    "What share of Convergent's 800 MW is operating rather than in development?",
+    "What minimum share of contracted revenue do lenders ask for in a distributed storage portfolio?",
+    "How will storage projects that start after 2025 prove compliance with the material assistance rules when most cells still come from China?"
+  ]
+}

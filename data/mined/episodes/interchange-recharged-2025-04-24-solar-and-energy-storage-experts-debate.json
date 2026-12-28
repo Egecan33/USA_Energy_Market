@@ -1,0 +1,628 @@
+{
+  "episode_id": "interchange-recharged-2025-04-24-solar-and-energy-storage-experts-debate",
+  "one_liner": "Four short interviews from April 2025: tariff swings are pausing US renewable investment, utility virtual power plants are still small, and grid batteries lose value because operators cannot see their true state.",
+  "summary": "Sylvia Leyva Martinez records four interviews at Wood Mackenzie's solar and storage summit in Denver. David Carroll of ENGIE says the on-again, off-again tariffs do more harm than any single rate: people across the conference are pausing investments. He expects the clean energy tax credits to survive with a phase-down, wants the manufacturing credits kept, and favors sodium-ion batteries for grid storage because sodium is abundant and safer. ENGIE itself withdrew from a gas project because turbine lead times could not meet the contract. Sarah Noll of Arizona Public Service sets the utility's scale: a peak a little over 8 GW, more than 16 GW of data center requests, and about 200 MW of virtual power plant capacity built over years, against hundreds of megawatts or more that a procurement round can buy in a few. She argues the programs can now scale faster because customers buy devices on their own, though the utility still runs on a 2022 demand-side budget. Shyam Srinivasan of Zitara, which sells battery software, says ancillary services are shallow and wholesale energy trading is the lasting revenue. Chinese suppliers are often barred from providing dispatch-facing software, which leaves a gap in battery monitoring; available energy and power signals can be 20% to 25% off. He sees a move from merchant to contracted projects as revenues compress. Samantha Frisk of Pivot Energy closes on local opposition: developers are among the least trusted voices, so early outreach, farming on the same land and local messengers matter.",
+  "why_it_matters": "The storage segment is the useful part: it names a specific source of lost battery revenue, inaccurate state data, and links it to rules that keep Chinese suppliers' software away from dispatch. The utility segment gives a sober scale for virtual power plants next to data center requests. Each guest speaks for a company that gains from the case being made.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "federal-policy-tax",
+    "demand-load-growth",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "David Carroll",
+      "role": "Chief Renewables Officer and Senior Vice President, North America",
+      "org": "ENGIE"
+    },
+    {
+      "name": "Sarah Noll",
+      "role": "Manager, virtual power plant innovation and strategic initiatives",
+      "org": "Arizona Public Service"
+    },
+    {
+      "name": "Shyam Srinivasan",
+      "role": "CEO and co-founder",
+      "org": "Zitara Technologies"
+    },
+    {
+      "name": "Samantha Frisk",
+      "role": "Director of Community Relations and Impact",
+      "org": "Pivot Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:02",
+      "title": "ENGIE on sodium-ion batteries and investment",
+      "summary": "Carroll favors sodium-ion for grid storage and doubts that the US is making the needed investment yet."
+    },
+    {
+      "at": "00:03:09",
+      "title": "Tax credits, tariffs and paused projects",
+      "summary": "He expects a phase-down of credits and says shifting tariffs have stopped investment decisions."
+    },
+    {
+      "at": "00:06:30",
+      "title": "Meeting load growth",
+      "summary": "Wind, solar and batteries are fastest to market, while turbine lead times made ENGIE drop a gas project."
+    },
+    {
+      "at": "00:09:37",
+      "title": "Arizona Public Service and data centers",
+      "summary": "The queue is about twice the utility's peak, and new load must not burden existing customers."
+    },
+    {
+      "at": "00:12:51",
+      "title": "Can virtual power plants scale",
+      "summary": "About 200 MW exists after years of programs; customer-owned devices, automation and cost effectiveness are the path to more."
+    },
+    {
+      "at": "00:16:14",
+      "title": "Regulators, budgets and customer trust",
+      "summary": "A new battery pilot was approved, but demand-side budgets are stale and door-to-door sales hurt trust."
+    },
+    {
+      "at": "00:24:52",
+      "title": "How grid batteries earn money",
+      "summary": "CAISO, ERCOT and the UK moved from ancillary services to wholesale energy trading."
+    },
+    {
+      "at": "00:28:12",
+      "title": "The battery software gap",
+      "summary": "Hardware suppliers are kept out of dispatch software, so owners work with inaccurate battery data."
+    },
+    {
+      "at": "00:32:31",
+      "title": "From merchant to contracted storage",
+      "summary": "Revenue compression raises financing cost for merchant assets, and utilities look at batteries to defer grid spending."
+    },
+    {
+      "at": "00:38:49",
+      "title": "Community engagement for solar",
+      "summary": "Pivot describes farming on solar sites, early contact and local messengers as the response to rural opposition."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Sodium-ion batteries suit utility-scale storage because sodium is far more available than lithium, thermal runaway risk is lower and their energy density is enough for grid use, even if not for electric vehicles.",
+      "kind": "opinion",
+      "speaker": "David Carroll",
+      "at": "00:02:02",
+      "quote": "it also allows for an energy density that meets what we need, not what the EV industry needs",
+      "concepts": [
+        "Sodium-Ion Battery",
+        "Thermal Runaway"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Carroll argues that tariffs usually protect incumbents and stifle innovation, and that he sees sodium-ion innovation happening in China while US investment in it is not yet clear.",
+      "kind": "opinion",
+      "speaker": "David Carroll",
+      "at": "00:03:09",
+      "quote": "It usually stifles innovation because it protects the incumbent parties already",
+      "concepts": [
+        "Sodium-Ion Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In April 2025 US businesses were pausing investments, in renewables and other industries, because tariff levels kept changing and no one could price a commitment.",
+      "kind": "fact",
+      "speaker": "David Carroll",
+      "at": "00:05:20",
+      "quote": "People are pausing investments, and it's not only in renewables",
+      "concepts": [
+        "Project Certainty",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US had about 50 GW of solar production in April 2025 but still lacked cells and subcomponents; wind equipment has long been made largely in the US, while batteries have not.",
+      "kind": "fact",
+      "speaker": "David Carroll",
+      "at": "00:04:18",
+      "quote": "We have about 50 gigawatts of solar production here in the US",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ENGIE withdrew from a gas generation project it was considering because gas turbine lead times meant it could not meet the needs of the contract.",
+      "kind": "fact",
+      "speaker": "David Carroll",
+      "at": "00:07:32",
+      "quote": "We just couldn't meet the needs of the contract, so we had to pull out",
+      "concepts": [
+        "Speed to Power",
+        "Combustion Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wind, solar and batteries were the fastest generation to market in the US in 2025, according to ENGIE's renewables chief, whose company builds them; new gas turbines were years away.",
+      "kind": "opinion",
+      "speaker": "David Carroll",
+      "at": "00:07:32",
+      "quote": "The fastest to market right now are wind, solar, and battery",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Arizona Public Service had more than 16 GW of data center interconnection requests against a peak demand of a little over 8 GW that took the company about 150 years to reach.",
+      "kind": "number",
+      "speaker": "Sarah Noll",
+      "at": "00:09:37",
+      "quote": "we've had over 16 gigawatts sitting in our queue of potential data center customers",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Peak Demand",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After several years of pilots, Arizona Public Service can dispatch about 200 MW through its virtual power plant programs, while an all-source procurement can bring in hundreds of megawatts or up to a gigawatt in just a few years.",
+      "kind": "number",
+      "speaker": "Sarah Noll",
+      "at": "00:12:51",
+      "quote": "currently we have about 200 megawatts of dispatchable capacity under our various programs",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Noll expects virtual power plants to scale faster because customers now buy connected devices without a utility program, so the utility needs only a voluntary way to engage them, and whole-home automation could make load shifting nearly unnoticed.",
+      "kind": "opinion",
+      "speaker": "Sarah Noll",
+      "at": "00:12:51",
+      "quote": "our customers are adopting them on their own, even without our programs",
+      "concepts": [
+        "Virtual Power Plant",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Arizona regulators recently approved an Arizona Public Service pilot in which customers bring their own batteries, and they support virtual power plants as long as the programs prove cost effective.",
+      "kind": "fact",
+      "speaker": "Sarah Noll",
+      "at": "00:17:14",
+      "quote": "they just recently approved our next virtual power plant pilot program, which is a bring your own device battery pilot",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Arizona Public Service files its virtual power plant programs in demand-side management plans and has worked on an old budget since 2022, which makes it hard to scale the programs.",
+      "kind": "fact",
+      "speaker": "Sarah Noll",
+      "at": "00:18:19",
+      "quote": "we're working on an old budget, which really makes it hard to scale programs",
+      "concepts": [
+        "Virtual Power Plant",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some door-to-door solar and storage installers in Arizona damaged customer trust, so Arizona Public Service set up a list of vetted installers to help adoption of batteries, chargers and thermostats.",
+      "kind": "fact",
+      "speaker": "Sarah Noll",
+      "at": "00:19:19",
+      "quote": "Not all of the installers that want to install solar and now storage have been the most forthcoming",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In CAISO, ERCOT and the UK, grid batteries first earned from ancillary services; exposing them to wholesale energy markets against every other form of generation is now, in Srinivasan's view, the best way to earn and the best for the grid.",
+      "kind": "opinion",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:27:03",
+      "quote": "exposing these bests to wholesale energy markets and having them compete with every other form of generation",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Energy Arbitrage",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ancillary services are shallow but valuable markets for batteries: early entrants are paid well, but there is not enough volume for all the batteries coming online, so they cannot be the main source of revenue.",
+      "kind": "mechanism",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:28:12",
+      "quote": "There's not sufficient volume for all of the batteries that are coming online",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In many markets Chinese battery makers may not provide dispatch-facing software for cybersecurity and resiliency reasons, so the companies that know the hardware best cannot support its operation, which leaves a gap in monitoring and maintenance.",
+      "kind": "mechanism",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:29:13",
+      "quote": "the Chinese best OEM is not allowed to provide, you know, market-facing, dispatch-facing software for cybersecurity and resiliency reasons",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Signals for available energy and power in a typical grid-scale battery can be 20% to 25% off, according to the CEO of a battery software vendor; systems are oversized enough to avoid failure, but owners lose bidding opportunities.",
+      "kind": "number",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:30:19",
+      "quote": "Those signals can be 20 to 25% off in a typical grid scale system",
+      "concepts": [
+        "State of Charge",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many batteries built in 2022 and 2023 had no power purchase agreement; after revenue compression in Texas and the UK, fully merchant storage became more expensive to finance and owners began moving toward contracts.",
+      "kind": "mechanism",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:32:31",
+      "quote": "the bankability of a fully merchant asset is, I mean, you know, it's just more expensive to finance",
+      "concepts": [
+        "Merchant Storage",
+        "Battery Toll",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Contracts raise the value of accurate battery data, because an owner who stacks revenues must know the available energy and power to avoid liquidated damages while still trading for daily revenue.",
+      "kind": "mechanism",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:32:31",
+      "quote": "knowing how much energy and power you have, especially if you're trying to value stack, is how you're gonna avoid liquidated damages",
+      "concepts": [
+        "Liquidated Damages",
+        "Revenue Stacking",
+        "State of Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Northeastern utilities are looking at batteries at substations to shave seasonal peaks and defer transmission and distribution spending; in this use a battery held idle at high charge may degrade faster, so different practices are needed.",
+      "kind": "mechanism",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:33:33",
+      "quote": "put a battery on a substation and shave peaks kind of like it's a commercial and industrial facility, and that substation might last 10 years longer",
+      "concepts": [
+        "Battery Energy Storage System",
+        "State of Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wholesale market rules now let a battery report its state of charge, set limits on how far it will charge or discharge, and update available energy and power every five minutes for dispatch; CAISO needed this to call on resource adequacy batteries.",
+      "kind": "mechanism",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:34:33",
+      "quote": "your best is actually reporting every five minutes how much energy and power it has that's used in your grid dispatch decision",
+      "concepts": [
+        "State of Charge",
+        "Resource Adequacy",
+        "Security-Constrained Economic Dispatch"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage project results were diverging by April 2025: some sites earned well above their target return while distressed ones were already being sold in foreclosure.",
+      "kind": "fact",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:36:35",
+      "quote": "we're seeing distressed sites that are being sold in foreclosure already today",
+      "concepts": [
+        "Merchant Storage",
+        "Levered Internal Rate of Return"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Local opposition and local ordinances are the reason solar developers face growing permitting friction, and rural concerns center on land use, loss of farming, appearance, and health and safety.",
+      "kind": "fact",
+      "speaker": "Samantha Frisk",
+      "at": "00:42:59",
+      "quote": "the reason for this permitting friction is due to local opposition and local ordinances",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pivot Energy says its solar sites do not displace farming, because it works with willing landowners and keeps crops or sheep grazing on the same land; this is the developer's own account.",
+      "kind": "opinion",
+      "speaker": "Samantha Frisk",
+      "at": "00:40:53",
+      "quote": "there really is not a displacement of agriculture on these lands",
+      "concepts": [
+        "Agrivoltaics"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers are among the least trusted sources on solar in rural communities; neighbors of existing projects, farming groups, community organizations and local university staff are among the most trusted.",
+      "kind": "opinion",
+      "speaker": "Samantha Frisk",
+      "at": "00:45:33",
+      "quote": "developers are among the least trusted sources",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Studies cited by Frisk show that local communities do not believe solar projects bring them economic benefits, and Pivot answers with early outreach and community benefits plans developed with residents.",
+      "kind": "fact",
+      "speaker": "Samantha Frisk",
+      "at": "00:44:14",
+      "quote": "studies are showing that local communities don't actually believe there are benefits to them",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US solar production capacity, as stated",
+      "value": "about 50",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "David Carroll",
+      "at": "00:04:18"
+    },
+    {
+      "metric": "Arizona Public Service peak demand",
+      "value": "a little over 8",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "Arizona",
+      "speaker": "Sarah Noll",
+      "at": "00:09:37"
+    },
+    {
+      "metric": "Data center requests in the Arizona Public Service queue",
+      "value": "over 16",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "Arizona",
+      "speaker": "Sarah Noll",
+      "at": "00:09:37"
+    },
+    {
+      "metric": "Arizona Public Service dispatchable virtual power plant capacity",
+      "value": "about 200",
+      "unit": "MW",
+      "as_of": "2025-04",
+      "region": "Arizona",
+      "speaker": "Sarah Noll",
+      "at": "00:12:51"
+    },
+    {
+      "metric": "Grid-scale storage investment over four years",
+      "value": "something like 120",
+      "unit": "billion $",
+      "as_of": "2025-04",
+      "region": "North America and Europe",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:24:52"
+    },
+    {
+      "metric": "Deployed storage supported by Zitara software",
+      "value": "over 400",
+      "unit": "MWh",
+      "as_of": "2025-04",
+      "region": null,
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:24:52"
+    },
+    {
+      "metric": "Error in available energy and power signals of a typical grid-scale battery",
+      "value": "20 to 25",
+      "unit": "percent",
+      "as_of": "2025-04",
+      "region": null,
+      "speaker": "Shyam Srinivasan",
+      "at": "00:30:19"
+    },
+    {
+      "metric": "Possible life extension of a substation from a peak-shaving battery",
+      "value": "10",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "US Northeast",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:33:33"
+    },
+    {
+      "metric": "Pivot Energy donations to local organizations to date",
+      "value": "1.32",
+      "unit": "million $",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Samantha Frisk",
+      "at": "00:45:33"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Shallow but valuable markets",
+      "explanation": "A small service market pays early batteries very well and then fills. Treat ancillary revenue as an advantage for the first to arrive and value the project on wholesale energy trading.",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:28:12"
+    },
+    {
+      "name": "Bidding choices and equipment knowledge are separate problems",
+      "explanation": "Optimization usually means market strategy, but a good bid also needs a true reading of the battery. If the hardware data is wrong, a better trading strategy still leaves revenue behind.",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:30:19"
+    },
+    {
+      "name": "Who says it matters as much as what is said",
+      "explanation": "A developer is a biased party in its own project. Local neighbors, farmers and university staff can carry the same facts with more trust, so find them before the first public dispute.",
+      "speaker": "Samantha Frisk",
+      "at": "00:45:33"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Inflation Reduction Act tax credits will remain in place, probably with a phase-down added.",
+      "speaker": "David Carroll",
+      "at": "00:03:09",
+      "quote": "There will probably be a phase down associated with it",
+      "deadline": null
+    },
+    {
+      "text": "There will be some clarity on the future of the Inflation Reduction Act by the end of 2025.",
+      "speaker": "David Carroll",
+      "at": "00:07:32",
+      "quote": "we'll get some clarity by the end of the year on the IRA",
+      "deadline": "2025-12-31"
+    },
+    {
+      "text": "Storage projects will move toward contracted revenue and away from full merchant exposure.",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:32:31",
+      "quote": "we're gonna see a trend, and this is already happening with our customers, towards more contracted assets",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether storage deployment is being held back",
+      "position": "Storage is not being deployed too slowly; it reached 100 GW globally faster than solar did, and the problems now come from the speed of growth.",
+      "against": "The host's suggestion that something is holding back advanced batteries and software",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:28:12"
+    },
+    {
+      "topic": "Whether CAISO has a capacity market",
+      "position": "California has no true capacity market; it obliges energy market participation through resource adequacy to get a similar effect.",
+      "against": "The host's description of CAISO as a market with a capacity market",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:27:03"
+    }
+  ],
+  "concepts": [
+    "Sodium-Ion Battery",
+    "Thermal Runaway",
+    "Virtual Power Plant",
+    "Battery Energy Storage System",
+    "Ancillary Service",
+    "Ancillary Service Saturation",
+    "State of Charge",
+    "Merchant Storage",
+    "Energy Arbitrage",
+    "Revenue Stacking",
+    "Resource Adequacy",
+    "Load Interconnection Queue",
+    "Data Center",
+    "Speed to Power",
+    "Behind-the-Meter Storage",
+    "Distributed Energy Resource",
+    "Liquidated Damages",
+    "Project Certainty",
+    "Community Solar",
+    "Agrivoltaics"
+  ],
+  "new_concepts": [
+    {
+      "name": "Agrivoltaics",
+      "definition": "Using the same land for solar panels and farming, such as crops under panels or sheep grazing between rows.",
+      "aliases": [
+        "dual-use solar",
+        "dual harvest"
+      ]
+    },
+    {
+      "name": "Community Solar",
+      "definition": "A shared solar project on the distribution network whose output is credited to the bills of many subscribers instead of one rooftop owner.",
+      "aliases": [
+        "community solar program",
+        "shared solar"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ENGIE",
+      "kind": "company"
+    },
+    {
+      "name": "Arizona Public Service",
+      "kind": "company"
+    },
+    {
+      "name": "Arizona Corporation Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Zitara Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "Pivot Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "David Carroll",
+      "kind": "person"
+    },
+    {
+      "name": "Sarah Noll",
+      "kind": "person"
+    },
+    {
+      "name": "Shyam Srinivasan",
+      "kind": "person"
+    },
+    {
+      "name": "Samantha Frisk",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Is the 20% to 25% error in battery energy and power signals measured across a fleet, and by whom? The figure comes from a vendor of battery software.",
+    "How much revenue does an inaccurate state of charge cost a merchant battery in ERCOT or CAISO?",
+    "Can Arizona Public Service grow its virtual power plant beyond 200 MW while its demand-side budget dates from 2022?",
+    "How much of the 16 GW data center queue will become load on an 8 GW system?",
+    "Is anyone investing in sodium-ion manufacturing in the US at scale?"
+  ]
+}

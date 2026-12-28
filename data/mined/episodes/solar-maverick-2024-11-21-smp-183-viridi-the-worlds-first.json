@@ -1,0 +1,351 @@
+{
+  "episode_id": "solar-maverick-2024-11-21-smp-183-viridi-the-worlds-first",
+  "one_liner": "Viridi chief Jon Williams pitches lithium-ion packs built so that a failed cell never causes fire or smoke, which he says lets storage go inside ordinary buildings and raise the use of the existing grid.",
+  "summary": "This is a friendly interview with a vendor, and nearly every performance figure comes from the vendor. Jon Williams, chief executive of the Buffalo battery maker Viridi, says storage will scale for buildings only if it is fail-safe, meaning that thermal runaway in the pack leads to no fire, smoke or secondary loss. He argues that battery research was shaped by passenger cars, where range came first and a burning car at the roadside was tolerated, and that everything outside cars needs a different design. Viridi says it solved the problem with material science, not chemistry, and has more than 100 MWh of packs in the field. Williams then makes the grid case. Fossil fuel is dependable because it is stored at the point of use, so electricity needs the same. A building with a 200 amp connection may average 30 amps, so a battery behind the meter can charge in the gaps and push more energy through the same wires. His thought experiment for New York is 600 kWh in each of 10,000 commercial buildings, or 6 GWh that could be controlled as one asset. He also describes hybrid use with diesel generators, at West Point and at a desert festival, and claims that it needs one fifth of the fuel for the same energy. The rest covers his view of storage as a once in centuries market, advice for founders, and Green Force, a program that brings residents of three poor Buffalo zip codes into factory jobs. Costs, test results and the price premium for the safer pack are not discussed.",
+  "why_it_matters": "The useful idea is the location argument: if a battery can sit safely inside a building, storage can use spare capacity on existing connections without waiting for grid upgrades. The evidence offered is a manufacturer's own description, with no cost, test standard or independent data, and some national figures look wrong, so this is a lead to check and not a source for numbers.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Jon Williams",
+      "role": "CEO",
+      "org": "Viridi"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:15",
+      "title": "What fail-safe means",
+      "summary": "Viridi's founding idea is a pack that causes no fire, smoke or secondary loss when cells fail."
+    },
+    {
+      "at": "00:05:25",
+      "title": "Why car batteries set the wrong design goal",
+      "summary": "Range and weight shaped research, leaving the rest of the economy without a safe enough pack."
+    },
+    {
+      "at": "00:08:39",
+      "title": "Field use and hybrid generators",
+      "summary": "More than 100 MWh deployed, a desert festival and a West Point trial that cut diesel use."
+    },
+    {
+      "at": "00:16:07",
+      "title": "Batteries at the end of the line",
+      "summary": "Behind-the-meter packs fill the gap between average and peak use; a 10,000 building example for New York."
+    },
+    {
+      "at": "00:21:41",
+      "title": "The size of the market",
+      "summary": "Williams calls the energy transition the largest unaddressed market in history."
+    },
+    {
+      "at": "00:25:45",
+      "title": "Waste as opportunity",
+      "summary": "Advice to founders, built on the share of fossil energy lost in conversion."
+    },
+    {
+      "at": "00:27:51",
+      "title": "Hiring in East Buffalo",
+      "summary": "Green Force handles transport, housing and legal barriers so that nearby residents can hold factory jobs."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Viridi says its lithium-ion pack can go into any building without added fire suppression, construction or ventilation, because a failure in the pack never leads to smoke, fire or heat.",
+      "kind": "fact",
+      "speaker": "Jon Williams",
+      "at": "00:04:24",
+      "quote": "our pack can go into any facility in any building without additional fire suppression, without additional construction, and without any additional ventilation",
+      "concepts": [
+        "Thermal Runaway",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Battery research was shaped by passenger cars, where range and low weight came first and a car burning at the roadside was accepted, so packs for buildings were left without a safe enough design.",
+      "kind": "opinion",
+      "speaker": "Jon Williams",
+      "at": "00:05:25",
+      "quote": "it was based on making a pack more energy dense and lighter, so you could go farther",
+      "concepts": [
+        "Thermal Runaway",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Viridi says it stopped a failed cell from spreading by using material science instead of a new chemistry.",
+      "kind": "fact",
+      "speaker": "Jon Williams",
+      "at": "00:07:32",
+      "quote": "we ended up solving it with material science and not chemistry",
+      "concepts": [
+        "Thermal Runaway"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Viridi reports more than 100 MWh of its fail-safe packs in the field as of late 2024, running for three to three and a half years.",
+      "kind": "number",
+      "speaker": "Jon Williams",
+      "at": "00:08:39",
+      "quote": "There's over a hundred megawatt-hours of pack systems in the field today",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fossil energy feels dependable because most of it is stored at the point of use, in car tanks and local gas systems; Williams argues that electricity would be relied on the same way if it were stored there too.",
+      "kind": "mechanism",
+      "speaker": "Jon Williams",
+      "at": "00:10:45",
+      "quote": "the majority of storage of fossil is at the point of use",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery behind the meter raises use of an existing connection: a building with a 200 amp service may average about 30 amps and peak at 180, so the pack can charge whenever demand is below the peak.",
+      "kind": "mechanism",
+      "speaker": "Jon Williams",
+      "at": "00:16:07",
+      "quote": "there's a 200 amp connection to this building, but the building only uses about 30 amps on average",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Grid Utilization Metric",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Williams claims that batteries at the end of the line can double the energy delivered through the existing grid without changing a wire. He gives no study or measured case.",
+      "kind": "opinion",
+      "speaker": "Jon Williams",
+      "at": "00:17:11",
+      "quote": "I can double the units of energy you push through the existing system without changing a wire",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Non-Wires Alternative"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In Williams's thought experiment, 600 kWh batteries in 10,000 of New York State's roughly one million commercial buildings would give 6 GWh that the grid operator could control as one asset.",
+      "kind": "number",
+      "speaker": "Jon Williams",
+      "at": "00:18:14",
+      "quote": "let's put 600 kilowatt-hours on 10,000 buildings",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Viridi says pairing its battery with a diesel generator cuts fuel use to about one fifth for the same energy, which matters to the military because fuel trucks are the most targeted vehicles.",
+      "kind": "number",
+      "speaker": "Jon Williams",
+      "at": "00:14:00",
+      "quote": "if you connect my battery system to that diesel, you're only going to burn 20 gallons of fuel",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Viridi says its batteries delivered about 75 MWh at a desert festival and offset nearly 100,000 gallons of diesel compared with running generators alone.",
+      "kind": "number",
+      "speaker": "Jon Williams",
+      "at": "00:09:45",
+      "quote": "we delivered about 75 megawatt-hours of renewable energy and offset nearly a hundred thousand gallons of diesel fuel",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Williams says less than 20% of the energy in fossil fuel becomes useful output, and that the Department of Energy puts it closer to 15%, against more than 80% for electricity.",
+      "kind": "number",
+      "speaker": "Jon Williams",
+      "at": "00:26:47",
+      "quote": "about 15% of the energy content in a gallon of fossil ends up in actual output of energy",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Viridi says 83 of its roughly 140 employees live in the three zip codes around its Buffalo plant and that it keeps almost 90% after two years; a linked program, Green Force, helps with transport, criminal records and housing.",
+      "kind": "number",
+      "speaker": "Jon Williams",
+      "at": "00:32:00",
+      "quote": "83 of those live within the three zip codes surrounding us",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Viridi packs deployed",
+      "value": "over 100",
+      "unit": "MWh",
+      "as_of": "2024-11",
+      "region": null,
+      "speaker": "Jon Williams",
+      "at": "00:08:39"
+    },
+    {
+      "metric": "Viridi annual manufacturing capacity",
+      "value": "about 0.75",
+      "unit": "GWh/year",
+      "as_of": "2024-11",
+      "region": "New York",
+      "speaker": "Jon Williams",
+      "at": "00:35:11"
+    },
+    {
+      "metric": "Capacity Viridi says it can expand to",
+      "value": "about 3",
+      "unit": "GWh/year",
+      "as_of": null,
+      "region": "New York",
+      "speaker": "Jon Williams",
+      "at": "00:35:11"
+    },
+    {
+      "metric": "Diesel use with a hybrid battery system against a generator alone, vendor claim",
+      "value": "20 instead of 100",
+      "unit": "gallons",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Jon Williams",
+      "at": "00:14:00"
+    },
+    {
+      "metric": "Mobile battery used at West Point with a diesel generator given as 25 kWh",
+      "value": "150",
+      "unit": "kWh",
+      "as_of": "2024",
+      "region": "New York",
+      "speaker": "Jon Williams",
+      "at": "00:13:00"
+    },
+    {
+      "metric": "Commercial buildings with utility meters in New York State",
+      "value": "1 million",
+      "unit": "buildings",
+      "as_of": "2024",
+      "region": "New York",
+      "speaker": "Jon Williams",
+      "at": "00:17:11"
+    },
+    {
+      "metric": "Viridi employees living in the three nearest zip codes, of roughly 140",
+      "value": "83",
+      "unit": "people",
+      "as_of": "2024-11",
+      "region": "Buffalo, New York",
+      "speaker": "Jon Williams",
+      "at": "00:32:00"
+    },
+    {
+      "metric": "US daily oil use, as stated by Williams (doubtful)",
+      "value": "55 million",
+      "unit": "barrels per day",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jon Williams",
+      "at": "00:25:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Store energy where it is used",
+      "explanation": "Reliability comes from having fuel at the point of use, as with a car's tank. Judge a power system by how much energy customers can reach locally, not only by how much it can generate.",
+      "speaker": "Jon Williams",
+      "at": "00:10:45"
+    },
+    {
+      "name": "Design for the 97%",
+      "explanation": "When a whole industry optimizes for one customer, here the passenger car, look for the requirement it is allowed to ignore. That gap can be the entry point for a different product.",
+      "speaker": "Jon Williams",
+      "at": "00:06:29"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Scale of building batteries",
+      "position": "Many small packs in commercial buildings can add up to the gigawatt-hours a grid operator needs.",
+      "against": "New York ISO staff who, by his account, said a 50 kWh pack is too small for an operator that needs gigawatt-hours",
+      "speaker": "Jon Williams",
+      "at": "00:17:11"
+    }
+  ],
+  "concepts": [
+    "Thermal Runaway",
+    "Behind-the-Meter Storage",
+    "Battery Energy Storage System",
+    "Grid Resilience",
+    "Grid Utilization Metric",
+    "Load Factor",
+    "Non-Wires Alternative",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Hybrid Power Plant",
+    "Electrification"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "Use of storage, demand response or other local resources to defer or avoid a transmission or distribution upgrade.",
+      "aliases": [
+        "non-wires solution",
+        "NWA"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Viridi",
+      "kind": "company"
+    },
+    {
+      "name": "Jon Williams",
+      "kind": "person"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "US Military Academy at West Point",
+      "kind": "organization"
+    },
+    {
+      "name": "Green Force",
+      "kind": "organization"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Which test standard and independent results support the claim that a pack failure never causes smoke, fire or heat?",
+    "What does the fail-safe pack cost per kWh compared with standard packs that need fire suppression or outdoor siting?",
+    "The figure of 55 million barrels of oil a day for the United States looks far too high. What was it meant to measure?",
+    "New York's 2030 storage goal is given as 6 GWh. Should it be read as power in GW, and how does that change the 10,000 building example?",
+    "Do 75 MWh delivered and nearly 100,000 gallons of diesel avoided fit together, and what generator loading does that assume?"
+  ]
+}

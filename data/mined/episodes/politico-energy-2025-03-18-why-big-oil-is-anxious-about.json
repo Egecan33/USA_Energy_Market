@@ -1,0 +1,54 @@
+{
+  "episode_id": "politico-energy-2025-03-18-why-big-oil-is-anxious-about",
+  "one_liner": "POLITICO's Ben Lefebvre heard two CERAWeeks in March 2025: executives celebrating the return of oil and gas on stage, and off stage worrying that on-and-off tariffs make it hard to plan or strike deals.",
+  "summary": "Josh Siegel talks with POLITICO reporter Ben Lefebvre about the mood at CERAWeek in Houston in March 2025. On stage, he says, the message was that oil and gas is back and the energy transition need not be discussed. One panel with tariffs in its title did not mention them in 45 minutes. He takes this as a sign that many in the industry did not want to be seen criticizing President Trump.\n\nIn the corridors it was different. People stopped him to ask what was happening in Washington. The complaint was less about tariffs as such than about their instability. An analyst at the trading house Gunvor said the firm could model tariffs of known size and length, but not ones announced on Monday and removed on Thursday. Companies that deal with Canada or the EU wondered whether to do nothing until policy settled.\n\nOpinion was split. Smaller independents with little foreign trade still backed the White House message, although even they were lukewarm or a little anxious about the policy. Some hoped the trade fight would open markets, for example for more US gas in Europe. Lefebvre saw nothing on the horizon that would make critics speak out, though one source suggested the summer driving season might. Firms feared being singled out.\n\nHe adds that Energy Secretary Chris Wright, who comes from the independents, may be less sympathetic to the majors. The episode ends with news that DOE would release nearly $57 million for the Palisades nuclear restart. No executive is named or heard, and no cost figures are given.",
+  "why_it_matters": "It is a short, dated record of how policy instability, more than any tariff level, was affecting decisions in the oil trade, and of why public statements from the industry understated it. For anyone reading company messaging from early 2025, the gap between stage and corridor is the useful part. The evidence is one reporter's conversations with unnamed people.",
+  "signal": 2,
+  "pillars": ["federal-policy-tax", "oil-refined-products"],
+  "guests": [
+    {"name": "Ben Lefebvre", "role": "Energy reporter", "org": "POLITICO"}
+  ],
+  "sections": [
+    {"at": "00:01:10", "title": "Two CERAWeeks", "summary": "Celebration on stage and silence on tariffs, with confusion and questions in the corridors."},
+    {"at": "00:03:24", "title": "Instability as the problem", "summary": "Traders cannot model tariffs that come and go, and some deals wait; small independents are calmer."},
+    {"at": "00:04:32", "title": "Why critics stay quiet", "summary": "Fear of being singled out and hope for new markets keep complaints private."},
+    {"at": "00:06:40", "title": "Chris Wright and the independents", "summary": "The energy secretary's background may favour smaller producers over the majors."},
+    {"at": "00:07:50", "title": "Palisades funding", "summary": "DOE says it will disburse nearly $57 million for a nuclear restart financed under Biden."}
+  ],
+  "claims": [
+    {"text": "At CERAWeek in March 2025 oil and gas executives mostly avoided the trade war in public; one panel with tariffs in its title ran for 45 minutes without mentioning them, by Lefebvre's account.", "kind": "fact", "speaker": "Ben Lefebvre", "at": "00:02:17", "quote": "during the 45 minutes of that panel discussion, tariffs never came up", "concepts": [], "confidence": "medium"},
+    {"text": "For oil traders the main harm from early 2025 US trade policy was instability: a Gunvor analyst said tariffs of known size and length can be modelled, but not ones imposed on a Monday and removed on a Thursday.", "kind": "mechanism", "speaker": "Ben Lefebvre", "at": "00:03:24", "quote": "if we knew what the tariffs were going to be on and for how long, we can model what we should be doing", "concepts": [], "confidence": "medium"},
+    {"text": "Some companies that trade with Canada or the EU considered holding off on deals in March 2025 until US trade policy settled, according to people Lefebvre spoke with.", "kind": "fact", "speaker": "Ben Lefebvre", "at": "00:04:32", "quote": "maybe we should just not do anything until the trade policy kind of settles down", "concepts": [], "confidence": "medium"},
+    {"text": "The oil industry was divided by exposure to trade: smaller independents with little foreign business still supported the White House message, though they too were lukewarm or somewhat anxious about its larger policies.", "kind": "opinion", "speaker": "Ben Lefebvre", "at": "00:04:32", "quote": "some of the smaller companies that were more independent and didn't really do much international trade", "concepts": [], "confidence": "medium"},
+    {"text": "Oil and gas companies kept their complaints about tariffs private in March 2025 because they feared that public critics would be singled out by the administration.", "kind": "opinion", "speaker": "Ben Lefebvre", "at": "00:05:32", "quote": "if you criticize the administration publicly, they're gonna play whack-a-mole with you", "concepts": [], "confidence": "medium"},
+    {"text": "Part of the industry hoped the trade fight would give the US leverage to open markets for its products, for example more natural gas sales to Europe.", "kind": "fact", "speaker": "Ben Lefebvre", "at": "00:05:32", "quote": "we can get more natural gas into Europe, maybe with with Trump at the helm", "concepts": ["Liquefied Natural Gas"], "confidence": "medium"},
+    {"text": "Energy Secretary Chris Wright comes from the independent oil and gas sector, so a source told Lefebvre he was likely to be closer to companies such as Continental Resources or Devon than to Exxon or Chevron.", "kind": "opinion", "speaker": "Ben Lefebvre", "at": "00:06:40", "quote": "Chris Wright might not be the most sympathetic of uh shoulders", "concepts": [], "confidence": "medium"},
+    {"text": "In March 2025 the Trump administration said it would disburse nearly $57 million for the Palisades nuclear restart in Michigan, which had secured its financing under Biden, while DOE was still reviewing other loans and grants from that period.", "kind": "fact", "speaker": "Josh Siegel", "at": "00:07:50", "quote": "it would distribute nearly $57 million to help restart a shuttered nuclear plant", "concepts": ["Nuclear Plant Restart", "Federal Loan Guarantee"], "confidence": "high"}
+  ],
+  "numbers": [
+    {"metric": "Announced DOE disbursement for the Palisades restart", "value": "nearly 57", "unit": "million $", "as_of": "2025-03-17", "region": "Michigan", "speaker": "Josh Siegel", "at": "00:07:50"}
+  ],
+  "mental_models": [
+    {"name": "Known cost against moving cost", "explanation": "A trader or investor can price a known cost, even a high one. A cost that changes every few days cannot be modelled for long, and some firms then prefer to wait.", "speaker": "Ben Lefebvre", "at": "00:03:24"}
+  ],
+  "predictions": [],
+  "disagreements": [
+    {"topic": "What was said about LNG a year earlier", "position": "Former Energy Secretary Jennifer Granholm had said that the LNG pause, not LNG itself, would be in the rear-view mirror by the next CERAWeek.", "against": "Chris Wright's account of her remark on stage in March 2025", "speaker": "Ben Lefebvre", "at": "00:06:40"}
+  ],
+  "concepts": ["Liquefied Natural Gas", "Nuclear Plant Restart", "Federal Loan Guarantee"],
+  "new_concepts": [],
+  "entities": [
+    {"name": "CERAWeek 2025", "kind": "event"},
+    {"name": "Chris Wright", "kind": "person"},
+    {"name": "Gunvor", "kind": "company"},
+    {"name": "US Department of Energy", "kind": "agency"},
+    {"name": "Palisades Restart", "kind": "event"},
+    {"name": "Ben Lefebvre", "kind": "person"}
+  ],
+  "references": [],
+  "open_questions": [
+    "Which oil and gas costs did the early 2025 tariffs raise, and by how much? The episode gives no figure.",
+    "Did executives start to criticize trade policy in public once the summer 2025 driving season began?",
+    "How many deals with Canadian or European partners were delayed or dropped because of tariff uncertainty?"
+  ]
+}

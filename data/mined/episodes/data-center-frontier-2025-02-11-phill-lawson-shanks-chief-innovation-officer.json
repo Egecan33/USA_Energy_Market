@@ -1,0 +1,364 @@
+{
+  "episode_id": "data-center-frontier-2025-02-11-phill-lawson-shanks-chief-innovation-officer",
+  "one_liner": "Aligned's Phill Lawson-Shanks calls small reactors inevitable for data centers, sees transmission as a bigger obstacle than generation, and predicts gas engines will fill the gap and later replace diesel backup.",
+  "summary": "This friendly trade interview, apparently recorded in December 2024, features the chief innovation officer of Aligned Data Centers, which leases large sites to cloud companies. Phill Lawson-Shanks first describes how demand changed. Hyperscalers used to buy in cycles of about 18 months; the pandemic and then ChatGPT turned that into a race. Training large language models could be done wherever power was available. He expects AI agents to need three things at once: dense computing, low delay and utility-scale power, because they must sit near the cloud data they draw on. Existing city data centers would suit this, but they are full and often not designed for such density. He says liquid cooling handles about 70% to 80% of the heat, so air systems remain necessary, and a hall now built for 6 MW might hold 12 or 24 MW in the same space. On power, he calls nuclear for data centers inevitable, praising Oklo's design a day after its announcement of up to 12 GW with Switch, though he puts it a few years away with licensing still ahead. His sharper point is that generation is less of a problem than transmission, which he says typically takes 12 years to build, so a new source close to the site is attractive. Until reactors arrive, he expects gas reciprocating engines to run sites and later to replace diesel backup. He describes hydrogen as a way to move energy, not a source. The rest covers tracking embodied carbon, where he says North America lags, and growth in Latin America, where Aligned's waterless cooling suits dry Santiago.",
+  "why_it_matters": "It records what a large data center landlord was telling the trade press at the end of 2024: transmission time, not generation, drives interest in power next to the site. The sequence he predicts, gas engines first, reactors later, engines kept as backup, can be checked against what the industry builds. He sells data center space and gives no costs, so the nuclear claims are enthusiasm, not analysis.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Phill Lawson-Shanks",
+      "role": "Chief Innovation Officer",
+      "org": "Aligned Data Centers"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:01",
+      "title": "From buying cycles to a race",
+      "summary": "The pandemic and then AI replaced steady hyperscaler purchasing with a rush for capacity."
+    },
+    {
+      "at": "00:04:44",
+      "title": "AI agents and the new edge",
+      "summary": "Agents need dense computing, low delay and large power supply together."
+    },
+    {
+      "at": "00:09:03",
+      "title": "Air, liquid and denser halls",
+      "summary": "Both cooling methods remain necessary, and the same hall may hold two to four times the load."
+    },
+    {
+      "at": "00:13:20",
+      "title": "Open Compute standards",
+      "summary": "Aligned helped define a facility standard so hyperscalers can move loaded racks safely."
+    },
+    {
+      "at": "00:18:03",
+      "title": "Nuclear and transmission",
+      "summary": "He calls small reactors inevitable and says transmission is the harder problem."
+    },
+    {
+      "at": "00:22:38",
+      "title": "Gas engines and hydrogen",
+      "summary": "Gas engines are the interim answer and may later replace diesel backup."
+    },
+    {
+      "at": "00:25:52",
+      "title": "Carbon tracking and Latin America",
+      "summary": "Aligned extends embodied-carbon tracking to its Latin American company ODATA."
+    }
+  ],
+  "claims": [
+    {
+      "text": "For data centers, transmission is a bigger obstacle than generation: Lawson-Shanks says new lines typically take about 12 years once approved, and some now going into Virginia were approved 25 years ago.",
+      "kind": "opinion",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:20:18",
+      "quote": "it's not so much the generation, it's the transmission",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center operators are drawn to power sources next to their sites because a nearby generator avoids the long wait for transmission.",
+      "kind": "mechanism",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:21:20",
+      "quote": "to have some adjacency with a tether uh to some new generation source is very exciting to me",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small reactors for data centers are inevitable, in the view of Aligned's innovation chief, but still a few years away because designs need Nuclear Regulatory Commission approval and each site needs 12 to 18 months of certification.",
+      "kind": "forecast",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:20:18",
+      "quote": "you have to get the land certified which you know can take 12 18 months",
+      "concepts": [
+        "Small Modular Reactor",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Until small reactors supply steady power, data centers will probably run on natural gas reciprocating engines, which could then replace the diesel backup generators that customers require today.",
+      "kind": "forecast",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:23:40",
+      "quote": "we'll be doing natural gas reciprocating engines or something of that fashion in plants until we get uh some form of steady state utility grade power",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renewable fuel for backup generators is not a full answer for data centers, because the engines still emit a lot of nitrogen compounds and the fuel is not readily available.",
+      "kind": "fact",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:24:46",
+      "quote": "the supply of that biofuel isn't still readily available",
+      "concepts": [
+        "Renewable Diesel"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydrogen is better understood as a way to transport energy than as an energy source, and its corrosiveness and very small molecules make it hard to handle.",
+      "kind": "mechanism",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:22:38",
+      "quote": "Hydrogen's really an energy transportation methodology instead of a an energy source",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "AI training sites could be built wherever large amounts of power were available because delay mattered little, but AI agents need dense computing, low delay and utility-scale power together, close to cloud data.",
+      "kind": "mechanism",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:04:44",
+      "quote": "not only do we need high density, but we need low latency, and also we need access to utility scale power",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers already inside large cities would suit AI inference, but they have no free space and many were not designed for high-density equipment.",
+      "kind": "fact",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:07:56",
+      "quote": "But there's no space in those anymore",
+      "concepts": [
+        "AI Inference Workload",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Liquid cooling at the chip removes maybe 70% to 80% of the heat in an AI server room, so data centers will need both liquid and air cooling for the foreseeable future.",
+      "kind": "number",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:09:03",
+      "quote": "that's maybe 70-80% of the heat load that we need to deal with",
+      "concepts": [
+        "Data Center Liquid Cooling"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data hall that Aligned typically builds for 6 MW could hold 12 or perhaps 24 MW in the same footprint as equipment gets denser, which strains electrical and cooling design.",
+      "kind": "number",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:10:13",
+      "quote": "that same footprint could be 12, it might be 24",
+      "concepts": [
+        "Data Center",
+        "Data Center Liquid Cooling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers used to buy data center space in distinct cycles of about 18 months; pandemic cloud growth and then the launch of ChatGPT turned purchasing into a race.",
+      "kind": "fact",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:01:01",
+      "quote": "there was a very distinct buy cycle with the hyperscalers in particular you know there was an 18 month",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "North American suppliers trail the rest of the world in publishing lifecycle assessments and environmental product declarations, so a data center's supply chain emissions still contain gaps filled with similar products.",
+      "kind": "fact",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:28:06",
+      "quote": "they're a little behind the rest of the world when it comes to creating lifecycle assessments",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Waterless cooling matters in Santiago, Chile, because there is not enough water for the population, so data centers cannot rely on evaporation to remove heat; Aligned sells such a system.",
+      "kind": "fact",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:29:07",
+      "quote": "our ability to do high density cooling without evaporative um heat rejection is ideal",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Typical time to build transmission after approval, as stated",
+      "value": "about 12",
+      "unit": "years",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:21:20"
+    },
+    {
+      "metric": "Age of approvals for some transmission lines now being built in Virginia, as stated",
+      "value": "25",
+      "unit": "years",
+      "as_of": "2024-12",
+      "region": "Virginia",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:21:20"
+    },
+    {
+      "metric": "Capacity in the Oklo and Switch agreement through 2044, per the host",
+      "value": "up to 12",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Matt Vincent",
+      "at": "00:18:03"
+    },
+    {
+      "metric": "Site certification time for a small reactor",
+      "value": "12 to 18",
+      "unit": "months",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:20:18"
+    },
+    {
+      "metric": "Share of server heat removed by liquid at the chip",
+      "value": "maybe 70 to 80",
+      "unit": "percent",
+      "as_of": "2024-12",
+      "region": null,
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:09:03"
+    },
+    {
+      "metric": "Load of a typical Aligned data hall",
+      "value": "6",
+      "unit": "MW",
+      "as_of": "2024-12",
+      "region": null,
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:10:13"
+    },
+    {
+      "metric": "Possible load of the same data hall with denser equipment",
+      "value": "12, maybe 24",
+      "unit": "MW",
+      "as_of": "2024-12",
+      "region": null,
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:10:13"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three needs that pull a data center's location",
+      "explanation": "Ask how much a workload needs of three things: computing density, low delay and large power supply. Training could give up low delay and go where power was; agents need all three, which narrows the usable sites.",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:04:44"
+    },
+    {
+      "name": "Bridge equipment with a second life",
+      "explanation": "Choose interim power equipment for the job it can do afterward. Gas engines can run a site until permanent supply arrives and then take over the backup role from diesel.",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:23:40"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data centers will run on natural gas engines until small reactors provide steady power, and those engines will then probably replace diesel backup generators.",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:23:40",
+      "quote": "then I would anticipate those those gas uh engines would then probably migrate and and replace the diesel generators",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How data centers should be built",
+      "position": "Aligned rejects the inherited supply chain and layout and redesigns cooling, buildings and energy purchasing.",
+      "against": "An industry habit of repeating designs from the mainframe era of the 1970s",
+      "speaker": "Phill Lawson-Shanks",
+      "at": "00:24:46"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Speed to Power",
+    "Behind-the-Meter Generation",
+    "Small Modular Reactor",
+    "Reciprocating Internal Combustion Engine",
+    "Behind-the-Meter Gas Generation",
+    "Renewable Diesel",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Data Center Liquid Cooling",
+    "Hyperscale Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Data Center Liquid Cooling",
+      "definition": "Removing heat from servers with liquid piped to the chip or rack instead of air alone, which allows much higher power density in the same floor space; some air cooling is still needed for other components.",
+      "aliases": [
+        "direct-to-chip cooling",
+        "liquid-to-chip cooling"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Aligned Data Centers",
+      "kind": "company"
+    },
+    {
+      "name": "Phill Lawson-Shanks",
+      "kind": "person"
+    },
+    {
+      "name": "Oklo",
+      "kind": "company"
+    },
+    {
+      "name": "Switch",
+      "kind": "company"
+    },
+    {
+      "name": "ODATA",
+      "kind": "company"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Data Center Frontier tour article on Aligned's Phoenix data center",
+      "author": "Matt Vincent",
+      "at": "00:18:03"
+    }
+  ],
+  "open_questions": [
+    "How much would power from small reactors cost a data center compared with gas engines or the grid?",
+    "Who would operate and hold the license for a reactor beside a leased data center?",
+    "Can gas engines used as main supply meet local air permits near large cities?",
+    "Does data center demand near cities grow as AI agents spread, or does most new load still go where power is available?"
+  ]
+}

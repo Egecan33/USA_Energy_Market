@@ -1,0 +1,556 @@
+{
+  "episode_id": "solar-maverick-2026-01-06-smp-257-why-the-next-five",
+  "one_liner": "Jarand Rystad says solar has far outrun past forecasts, but in 2025 several markets reached the limit of the midday power they can absorb, so the next two to five years will be about storage.",
+  "summary": "Benoy Thanjan, who runs a solar development and consulting firm, interviews Jarand Rystad, founder of the research company Rystad Energy. Rystad opens with old forecasts. The World Energy Outlook of 2008 expected 200 terawatt-hours of solar in 2025 at about $2,500 a kilowatt; he puts the outcome at about 2,700 terawatt-hours, with the best utility-scale plants near $500. Even his firm's 2022 forecast, made at the height of green optimism, was beaten by solar, while offshore wind, hydrogen and carbon capture fell behind. Then comes the turn. In several markets the flexible gas and hydro that absorbed solar are used up. He cites curtailment above 5 to 8 percent in half of China's provinces, negative daytime prices in Western Australia, and European solar earning up to 80 percent below the average price in May and June 2025. He therefore expects solar additions to be flat or slightly down for a few years while batteries climb steeply, and says storage will later allow a new wave of solar. He also points to pumped hydro, summer heat stored in rock, and used car batteries as cheap grid storage. On data centers, he accepts that the US has the sharpest conflict over power but argues that the country is not short of resources. Gas turbine manufacturing limits gas, small reactors have a long runway, and solar, wind and batteries are ready now. When Thanjan raises US policy barriers, Rystad answers mainly that choices should be pragmatic and economic, using farmland and built land instead of wild nature. He ends with electrification as a merger of separate industries onto one platform.",
+  "why_it_matters": "The sequence is useful: solar growth stalls on its own success until storage catches up, and the sign to watch is the solar capture price and curtailment, not installed gigawatts. For the US, the turbine manufacturing figures frame how much gas can do for data centers by 2030. The numbers come from Rystad's own research business, are partly quoted from memory, and mix global, European and Chinese markets, so they need checking before use.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "demand-load-growth",
+    "wholesale-design"
+  ],
+  "guests": [
+    {
+      "name": "Jarand Rystad",
+      "role": "Founder and CEO",
+      "org": "Rystad Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:04",
+      "title": "Rystad Energy and its US work",
+      "summary": "From oil and gas field data to all energy sources, with growing work on powering data centers."
+    },
+    {
+      "at": "00:05:09",
+      "title": "Solar against its forecasts",
+      "summary": "Output and cost beat the 2008 outlook by wide margins, and the 2022 forecast too."
+    },
+    {
+      "at": "00:08:32",
+      "title": "Saturation and cannibalization",
+      "summary": "Too much midday solar lowers capture prices once flexible gas and hydro are used up."
+    },
+    {
+      "at": "00:10:53",
+      "title": "Batteries take over the growth",
+      "summary": "European and Chinese battery additions surge as solar growth flattens."
+    },
+    {
+      "at": "00:13:58",
+      "title": "What storage does and what blocks it",
+      "summary": "Arbitrage, frequency and capacity services, with laws in some countries lagging."
+    },
+    {
+      "at": "00:16:17",
+      "title": "Used car batteries",
+      "summary": "Retired vehicle batteries last longer in gentle grid use and make cheap storage."
+    },
+    {
+      "at": "00:18:30",
+      "title": "Power for US data centers",
+      "summary": "Location limits, gas prices, turbine manufacturing and the case for solar, wind and batteries."
+    },
+    {
+      "at": "00:22:51",
+      "title": "Pragmatism, land use and fuel cells",
+      "summary": "Dual use of farmland and gas fuel cells that make carbon dioxide easy to capture."
+    },
+    {
+      "at": "00:26:05",
+      "title": "Electrification as one platform",
+      "summary": "Separate energy industries merge, creating room for new businesses and home energy systems."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Solar output reached about 2,700 terawatt-hours in 2025, around 13 times the 200 terawatt-hours that the 2008 World Energy Outlook had forecast for that year, according to Rystad.",
+      "kind": "number",
+      "speaker": "Jarand Rystad",
+      "at": "00:06:13",
+      "quote": "we are not at 200 terawatt-hours, but at 2700 terawatt-hours, or 13 times more than what we expected",
+      "concepts": [
+        "Forecast Bias"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The best utility-scale solar plants cost about $500 a kilowatt in 2025, one fifth of the roughly $2,500 a kilowatt that the 2008 World Energy Outlook expected by then.",
+      "kind": "number",
+      "speaker": "Jarand Rystad",
+      "at": "00:06:13",
+      "quote": "the cost is at 500 in the utility scale, the best solar facilities today",
+      "concepts": [
+        "Learning Rate",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rystad Energy's 2022 forecast expected 1,800 GW of installed solar by 2025; the figure was about 2,400 GW, even though clean energy shares more than halved and policy turned against the sector.",
+      "kind": "number",
+      "speaker": "Jarand Rystad",
+      "at": "00:07:16",
+      "quote": "We are actually at 2400 gigawatt",
+      "concepts": [
+        "Forecast Bias"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clean technologies have not all beaten expectations: against Rystad Energy's 2022 forecast, onshore wind is on track, offshore wind is 25 percent behind, and hydrogen and carbon capture are about 35 percent behind.",
+      "kind": "number",
+      "speaker": "Jarand Rystad",
+      "at": "00:07:16",
+      "quote": "in terms of hydrogen and CCUS, we are about 35% behind",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Forecast Bias"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar cannibalization follows from using up flexibility: gas and hydro plants that could turn down for midday solar absorbed it until about 2025, and markets with less of them saturate sooner.",
+      "kind": "mechanism",
+      "speaker": "Jarand Rystad",
+      "at": "00:09:43",
+      "quote": "the more you have on gas and hydropower, the more flexible and the more ability you have to absorb all of these new electrons",
+      "concepts": [
+        "Market Value of Renewable Generation",
+        "Duck Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar saturation showed up in 2025 as curtailment above 5 to 8 percent in half of China's provinces, and as negative prices from 8 a.m. to 4 p.m. at times in Western Australia.",
+      "kind": "number",
+      "speaker": "Jarand Rystad",
+      "at": "00:10:53",
+      "quote": "we have more than five to eight percent curtailments in half of the states of China",
+      "concepts": [
+        "Renewable Curtailment",
+        "Negative Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wind holds its value better than solar because output varies across weather systems and partly offsets solar: wind capture prices are typically 20 percent below average, while European solar fell as far as 80 percent below in May and June 2025.",
+      "kind": "mechanism",
+      "speaker": "Jarand Rystad",
+      "at": "00:12:56",
+      "quote": "solar has been down to 80% below the average price",
+      "concepts": [
+        "Market Value of Renewable Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "European growth moved from solar to batteries in 2025: solar additions slipped about 5 percent to 65 GW, while battery additions more than doubled to an expected 16.5 GW.",
+      "kind": "number",
+      "speaker": "Jarand Rystad",
+      "at": "00:10:53",
+      "quote": "it's most likely going to land at 16.5 gigawatt of batteries",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rystad expects solar additions to be flat or slightly lower for a few years while storage ramps steeply, after which the added storage will allow a new period of solar growth.",
+      "kind": "forecast",
+      "speaker": "Jarand Rystad",
+      "at": "00:11:55",
+      "quote": "I think we will see a flat to slightly declining solar for a few years, but with a steep ramp up storage",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Market Value of Renewable Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid batteries earn from several services: moving midday power to the evening, stabilizing frequency within milliseconds, and being paid to stand ready in short-duration markets even when they are not used.",
+      "kind": "mechanism",
+      "speaker": "Jarand Rystad",
+      "at": "00:13:58",
+      "quote": "you can earn quite good money on just offering that capacity",
+      "concepts": [
+        "Energy Arbitrage",
+        "Frequency Regulation",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulation lags the technology in some countries, where Rystad says connecting storage at a solar plant to the grid is not even legal because the law does not define it. The transcript has solar where storage seems meant.",
+      "kind": "fact",
+      "speaker": "Jarand Rystad",
+      "at": "00:13:58",
+      "quote": "it's not defined in the legislation because it's not been updated yet",
+      "concepts": [
+        "Co-Located Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "More than 100 projects in Norway are developing seasonal heat storage in rock: water wells carry in summer heat, for example from waste incineration, and return it in winter to heat buildings.",
+      "kind": "fact",
+      "speaker": "Jarand Rystad",
+      "at": "00:15:15",
+      "quote": "this is more than 100 projects now in Norway",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Used electric vehicle batteries make some of the most capital-efficient grid storage, Rystad says, because hard acceleration wears a battery in a car while slow cycling on the grid lets it last much longer.",
+      "kind": "mechanism",
+      "speaker": "Jarand Rystad",
+      "at": "00:17:21",
+      "quote": "some of the most cost-efficient capital efficient battery energy storage systems are based on used car batteries",
+      "concepts": [
+        "Second-Life Battery",
+        "Battery Degradation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar, batteries and gas plants together can supply data centers cheaply, Rystad argues, above all where gas is stranded; his firm sees this combination in Texas.",
+      "kind": "opinion",
+      "speaker": "Jarand Rystad",
+      "at": "00:17:21",
+      "quote": "you can see very inexpensive power solutions to, for example, to feed data centers",
+      "concepts": [
+        "Data Center",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers for training AI models cannot simply follow the cheapest power, because they need density and closeness to other data centers, but new hubs can be built where electricity is cheap.",
+      "kind": "mechanism",
+      "speaker": "Jarand Rystad",
+      "at": "00:18:30",
+      "quote": "you cannot spread that across the globe to the lowest cost electricity",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Global gas turbine manufacturing runs at about 70 to 75 GW a year and will reach only about 90 GW in 2030, by Rystad's figures, which limits how fast gas can serve new load. He gives the capacity without saying per year.",
+      "kind": "number",
+      "speaker": "Jarand Rystad",
+      "at": "00:19:31",
+      "quote": "it will be increased to about 90 gigawatt in 2030",
+      "concepts": [
+        "Combustion Turbine",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rystad does not think the US must face a power squeeze from data centers: it has ample renewable resources, and solar, wind and batteries can be added faster than gas or small modular reactors.",
+      "kind": "opinion",
+      "speaker": "Jarand Rystad",
+      "at": "00:20:46",
+      "quote": "solar and wind and batteries together will enable you to grow much faster on this",
+      "concepts": [
+        "Data Center",
+        "Small Modular Reactor",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solid oxide fuel cells running on methane produce power at high efficiency and leave a stream rich in carbon dioxide at one end, which Rystad says makes capture easier.",
+      "kind": "mechanism",
+      "speaker": "Jarand Rystad",
+      "at": "00:25:05",
+      "quote": "you will have a high concentration of CO2 in one end of that",
+      "concepts": [
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A car with a 100 kilowatt-hour battery could run a house for three or four days if it has the right equipment, which Rystad presents as household energy security; not all models can do it yet.",
+      "kind": "number",
+      "speaker": "Jarand Rystad",
+      "at": "00:28:12",
+      "quote": "you could be off-grid supply your host for like three, four days",
+      "concepts": [
+        "Grid Resilience",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rystad thinks solar and wind will strain the grid in the near term, but that batteries in homes, cars, data centers and hospitals will in the end make it more decentralized and more robust.",
+      "kind": "opinion",
+      "speaker": "Jarand Rystad",
+      "at": "00:30:21",
+      "quote": "ultimately will make the grid actually more robust",
+      "concepts": [
+        "Grid Resilience",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Solar generation",
+      "value": "2,700",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Jarand Rystad",
+      "at": "00:06:13"
+    },
+    {
+      "metric": "Solar generation forecast for 2025 in the 2008 World Energy Outlook",
+      "value": "200",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Jarand Rystad",
+      "at": "00:05:09"
+    },
+    {
+      "metric": "Cost of the best utility-scale solar",
+      "value": "500",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Jarand Rystad",
+      "at": "00:06:13"
+    },
+    {
+      "metric": "Installed solar capacity",
+      "value": "2,400",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Jarand Rystad",
+      "at": "00:07:16"
+    },
+    {
+      "metric": "Solar generation added in the year",
+      "value": "about 650",
+      "unit": "TWh",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Jarand Rystad",
+      "at": "00:07:16"
+    },
+    {
+      "metric": "New solar capacity in Europe",
+      "value": "65",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Europe",
+      "speaker": "Jarand Rystad",
+      "at": "00:10:53"
+    },
+    {
+      "metric": "New battery capacity in Europe, expected",
+      "value": "16.5",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Europe",
+      "speaker": "Jarand Rystad",
+      "at": "00:10:53"
+    },
+    {
+      "metric": "China's battery target for 2027, as Rystad recalls",
+      "value": "180",
+      "unit": "GW",
+      "as_of": "2027",
+      "region": "China",
+      "speaker": "Jarand Rystad",
+      "at": "00:10:53"
+    },
+    {
+      "metric": "Growth in European onshore wind",
+      "value": "18",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Europe",
+      "speaker": "Jarand Rystad",
+      "at": "00:12:56"
+    },
+    {
+      "metric": "Wind capture price discount to the average price",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Europe",
+      "speaker": "Jarand Rystad",
+      "at": "00:12:56"
+    },
+    {
+      "metric": "Gas price, Europe against the US",
+      "value": "about 10 against 3",
+      "unit": "$/MMBtu",
+      "as_of": "2025",
+      "region": "Europe and United States",
+      "speaker": "Jarand Rystad",
+      "at": "00:19:31"
+    },
+    {
+      "metric": "Global gas turbine capacity",
+      "value": "70 to 75",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Jarand Rystad",
+      "at": "00:19:31"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Growth moves to the bottleneck",
+      "explanation": "When one technology saturates the hours it serves, value shifts to whatever lifts the limit. Solar growth used up the system's flexibility, so storage grows next and then opens room for more solar.",
+      "speaker": "Jarand Rystad",
+      "at": "00:11:55"
+    },
+    {
+      "name": "Merging platforms",
+      "explanation": "Electrification may do to energy what the internet did to newspapers, television and telecoms: separate industries move onto one platform, and things such as cars gain a second role in the system.",
+      "speaker": "Jarand Rystad",
+      "at": "00:26:05"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "China will reach its battery storage goal of about 180 GW by the end of 2026, a year ahead of the 2027 target.",
+      "speaker": "Jarand Rystad",
+      "at": "00:11:55",
+      "quote": "most likely they will be able to reach this level by the end of 2026",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Solar additions will be flat to slightly declining for a few years while storage ramps up steeply.",
+      "speaker": "Jarand Rystad",
+      "at": "00:11:55",
+      "quote": "I think we will see a flat to slightly declining solar for a few years",
+      "deadline": null
+    },
+    {
+      "text": "Global gas turbine manufacturing capacity will rise from 70 to 75 GW to about 90 GW in 2030.",
+      "speaker": "Jarand Rystad",
+      "at": "00:19:31",
+      "quote": "it will be increased to about 90 gigawatt in 2030",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the US lacks power for AI",
+      "position": "Resources are ample if solar, wind and batteries are used, so there is no need for a power squeeze.",
+      "against": "The view the host attributes to Sam Altman, that a lack of electrons is the biggest risk",
+      "speaker": "Jarand Rystad",
+      "at": "00:21:51"
+    },
+    {
+      "topic": "Relying on small modular reactors for near-term load",
+      "position": "They have a longer runway, and depending on them alone puts capacity at risk.",
+      "against": "Plans that count mainly on new nuclear",
+      "speaker": "Jarand Rystad",
+      "at": "00:21:51"
+    }
+  ],
+  "concepts": [
+    "Forecast Bias",
+    "Learning Rate",
+    "Overnight Capital Cost",
+    "Carbon Capture and Storage",
+    "Market Value of Renewable Generation",
+    "Duck Curve",
+    "Renewable Curtailment",
+    "Negative Pricing",
+    "Battery Energy Storage System",
+    "Energy Arbitrage",
+    "Frequency Regulation",
+    "Ancillary Service",
+    "Co-Located Storage",
+    "Long-Duration Energy Storage",
+    "Second-Life Battery",
+    "Battery Degradation",
+    "Data Center",
+    "Hybrid Power Plant",
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine",
+    "Small Modular Reactor",
+    "Speed to Power",
+    "Grid Resilience",
+    "Virtual Power Plant",
+    "Distributed Energy Resource"
+  ],
+  "new_concepts": [
+    {
+      "name": "Solid Oxide Fuel Cell",
+      "definition": "A high-temperature fuel cell that can turn natural gas into electricity without combustion, with an exhaust stream rich in carbon dioxide.",
+      "aliases": [
+        "SOFC",
+        "solid oxide fuel cells"
+      ]
+    },
+    {
+      "name": "Borehole Thermal Storage",
+      "definition": "Seasonal storage that heats rock through wells in summer and draws the heat back out in winter to warm buildings.",
+      "aliases": [
+        "geothermal heat storage",
+        "seasonal rock heat storage"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Rystad Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Jarand Rystad",
+      "kind": "person"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "kind": "person"
+    },
+    {
+      "name": "Reneu Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Siemens Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Octopus Energy",
+      "kind": "company"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "World Energy Outlook 2008",
+      "author": "International Energy Agency",
+      "at": "00:05:09"
+    }
+  ],
+  "open_questions": [
+    "Will US solar additions flatten with those in Europe, or does US load growth delay saturation?",
+    "How soon will battery growth compress its own arbitrage spreads the way solar compressed midday prices?",
+    "What does second-life battery storage cost per kilowatt-hour once testing, integration and warranties are counted?",
+    "What share of the 70 to 75 GW of gas turbine capacity is available to US buyers before 2030?",
+    "How do US tariffs and foreign entity rules, which the host raised, change the case for solar and batteries?"
+  ]
+}

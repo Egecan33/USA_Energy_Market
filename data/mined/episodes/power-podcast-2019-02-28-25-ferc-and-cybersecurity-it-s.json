@@ -1,0 +1,467 @@
+{
+  "episode_id": "power-podcast-2019-02-28-25-ferc-and-cybersecurity-it-s",
+  "one_liner": "Energy lawyer Carol Holahan contrasts voluntary, thinly staffed cyber oversight of US gas pipelines in 2019 with mandatory rules for the power grid, and sees a growing concern for gas-reliant New England.",
+  "summary": "Aaron Larson interviews Carol Holahan, counsel at Foley Hoag and formerly in-house at the generator Dynegy. She begins with a mismatch. Gas pipelines, some 2.7 million miles, are overseen by the Transportation Security Administration (TSA), which according to two FERC commissioners had six staff on the job, no mandatory standards and a reliance on self-reporting. The bulk power system has nine cyber standards with more than 45 requirements under FERC and NERC, with Homeland Security and the Energy Department (DOE) also involved. The commissioners, one from each party, asked for pipelines to move to DOE after a 2018 hacking event hit several pipeline companies without stopping service. The matter was still being debated. New England shows the risk, because gas is the main fuel for about half its power on any given day. On the electric side she says intruders had come close to being able to flip switches. FERC found a reporting gap for 2016, when NERC reported no events, DOE four and Homeland Security 59, and ordered a lower threshold. A $10 million NERC fine sent the message that lax attention would cost money. She favors one coordinated federal plan with good information sharing. The second half covers New England's plant closures, with Brayton Point gone and Pilgrim due to close in June 2019, and Massachusetts policy on offshore wind and a clean peak standard. She closes with worries about FERC's independence from DOE pressure to help coal, and about how state-supported resources can join markets without distorting prices.",
+  "why_it_matters": "It is a dated but clear snapshot of the oversight gap between gas and power, and of why the two systems share one risk in gas-dependent regions. The 2016 reporting counts show how a definition can hide a problem. Holahan's firm represented Vineyard Wind and advises generators, which bears on her remarks about renewables and market rules.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "regulation-institutions",
+    "natural-gas",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Carol Holahan",
+      "role": "Counsel, Energy and Cleantech practice",
+      "org": "Foley Hoag"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:04",
+      "title": "Gas pipeline cyber oversight",
+      "summary": "TSA has few staff and no mandatory standards; two FERC commissioners want the job moved to DOE."
+    },
+    {
+      "at": "00:04:32",
+      "title": "Gas and power share the risk",
+      "summary": "In New England gas is the main power fuel, so an attack on one system reaches the other."
+    },
+    {
+      "at": "00:05:35",
+      "title": "Rules for the bulk power system",
+      "summary": "Four federal-level bodies and mandatory standards, with growing exposure from new connection points."
+    },
+    {
+      "at": "00:07:41",
+      "title": "Reporting gap and a large fine",
+      "summary": "Agencies counted 2016 events very differently; FERC lowered the threshold and NERC issued a $10 million fine."
+    },
+    {
+      "at": "00:10:54",
+      "title": "Plant retirements in New England",
+      "summary": "Low gas prices and environmental rules closed Brayton Point, and Pilgrim nuclear is next."
+    },
+    {
+      "at": "00:15:16",
+      "title": "Massachusetts clean energy policy",
+      "summary": "Offshore wind and clean energy solicitations, then a clean peak standard after a cold snap."
+    },
+    {
+      "at": "00:17:18",
+      "title": "FERC's independence and docket",
+      "summary": "Vacancies, pressure to help coal, and how state-backed resources fit into markets."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In 2019 the Transportation Security Administration oversaw cybersecurity for about 2.7 million miles of US pipelines with six dedicated employees, according to a letter by two FERC commissioners, or about 450,000 miles per person.",
+      "kind": "number",
+      "speaker": "Carol Holahan",
+      "at": "00:02:05",
+      "quote": "TSA has six employees dedicated to this oversight",
+      "concepts": [
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US gas pipelines had no mandatory cybersecurity compliance or reporting rules in early 2019; the overseeing agency relied on companies to report events themselves.",
+      "kind": "fact",
+      "speaker": "Carol Holahan",
+      "at": "00:02:05",
+      "quote": "TSA has no mandatory compliance or reporting requirements and relies basically on company self-reporting",
+      "concepts": [
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In 2018 several US pipeline companies reported communication system shutdowns and at least five blamed hacking; service was not disrupted, but the event helped prompt a call to move oversight to the Energy Department.",
+      "kind": "fact",
+      "speaker": "Carol Holahan",
+      "at": "00:02:05",
+      "quote": "at least five of those companies reported that it was the result of hacking",
+      "concepts": [
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A cyberattack on gas supply is also a risk to electricity in New England, where natural gas is the primary fuel for about 50% of the grid on any given day.",
+      "kind": "mechanism",
+      "speaker": "Carol Holahan",
+      "at": "00:04:32",
+      "quote": "50% of our grid on any given day, you know, is is natural gas",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US bulk power system must follow nine cybersecurity standards with more than 45 separate requirements, set under FERC authority and carried out by NERC, and compliance is not cheap.",
+      "kind": "fact",
+      "speaker": "Carol Holahan",
+      "at": "00:05:35",
+      "quote": "include nine standards and more than 45 separate requirements embedded in those standards",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Mandatory Reliability Standard",
+        "Bulk Power System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Automation and customer access widen the attack surface of gas and power systems, because every digital device or new connection point is another possible way in.",
+      "kind": "mechanism",
+      "speaker": "Carol Holahan",
+      "at": "00:06:40",
+      "quote": "it creates greater vulnerability because you're increasing the number of interconnection points with the grid",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Holahan says attackers in 2018 got far enough into some US utilities' operating systems that they could have flipped switches but did not. She names no utility or source.",
+      "kind": "fact",
+      "speaker": "Carol Holahan",
+      "at": "00:07:41",
+      "quote": "to the point where they could have flipped switches but did not",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In 2018 FERC ordered NERC to adopt rules that lower the threshold for reporting cyber incidents, standardize reports and share more information with other agencies, in particular Homeland Security.",
+      "kind": "fact",
+      "speaker": "Carol Holahan",
+      "at": "00:07:41",
+      "quote": "FERC issued an order and instructed NERC to adopt new rules",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC found a cyber reporting gap for 2016: NERC reported zero events, the Energy Department four and Homeland Security 59, because there was no shared view of what counted as reportable.",
+      "kind": "number",
+      "speaker": "Carol Holahan",
+      "at": "00:08:46",
+      "quote": "NERC reported zero events. D for the same period, DOE reported four events, and Homeland Security reported 59 events",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC announced a $10 million fine for cybersecurity violations in early 2019, citing lax attention to cyber issues, which Holahan reads as a warning to every company under its rules.",
+      "kind": "fact",
+      "speaker": "Carol Holahan",
+      "at": "00:08:46",
+      "quote": "it had issued a $10 million fine related to cybersecurity violations",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Mandatory Reliability Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Energy cybersecurity would benefit from one coordinated federal oversight effort plus a well-designed way to share information, because attention is split among several agencies.",
+      "kind": "opinion",
+      "speaker": "Carol Holahan",
+      "at": "00:09:48",
+      "quote": "the industry could probably benefit from a coordinated effort with respect to oversight at the federal level",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 1,500 MW Brayton Point coal plant in Massachusetts closed on June 1, 2018 because low gas prices left it running only on the coldest days while environmental rules added cost. Holahan calls it New England's final coal plant; the show notes say last big one.",
+      "kind": "mechanism",
+      "speaker": "Carol Holahan",
+      "at": "00:11:57",
+      "quote": "they just weren't running except on the coldest days of the year",
+      "concepts": [
+        "Coal-Gas Switching",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New England was set to lose the 680 MW Pilgrim nuclear plant on June 1, 2019, leaving three nuclear units: two at Millstone and one at Seabrook.",
+      "kind": "fact",
+      "speaker": "Carol Holahan",
+      "at": "00:13:00",
+      "quote": "another 680 megawatts as of June 1 of this year off the grid",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Holahan argues that wind and solar paired with batteries can take part in the market as baseload. She gives no duration or cost to support it.",
+      "kind": "opinion",
+      "speaker": "Carol Holahan",
+      "at": "00:14:08",
+      "quote": "they can participate in the market as a base load fuel",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Traditional fossil and nuclear generating companies were starting renewable platforms by 2019 to keep up with the market, and there was talk of reusing the 300-acre Brayton Point coal site as a base for renewable energy.",
+      "kind": "fact",
+      "speaker": "Carol Holahan",
+      "at": "00:14:08",
+      "quote": "repurposing the 300-acre Brayton Point facility",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Massachusetts adopted a clean peak standard in 2018, modeled on its renewable portfolio standard, after a long cold snap made generators burn a lot of oil and raised emissions; it requires utilities to buy clean resources for peak demand.",
+      "kind": "mechanism",
+      "speaker": "Carol Holahan",
+      "at": "00:16:16",
+      "quote": "require utilities to purchase a certain number of clean resources to be deployed during peak demand",
+      "concepts": [
+        "Renewable Portfolio Standard",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC has traditionally stood above politics, but in early 2019, with one seat empty and another member leaving, there was concern that the Energy Department would press it for relief for certain plants, mainly coal.",
+      "kind": "opinion",
+      "speaker": "Carol Holahan",
+      "at": "00:18:20",
+      "quote": "DOE will continue to try to exert some pressure over the agency",
+      "concepts": [
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A central question for FERC in 2019 was how to let state-supported resources into competitive markets without harming price formation or the signals for entry and exit.",
+      "kind": "opinion",
+      "speaker": "Carol Holahan",
+      "at": "00:19:24",
+      "quote": "without compromising price formation or market entry and exit signals",
+      "concepts": [
+        "Price Formation",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Length of the US pipeline network overseen by TSA",
+      "value": "about 2.7",
+      "unit": "million miles",
+      "as_of": "2018",
+      "region": "United States",
+      "speaker": "Carol Holahan",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "TSA employees dedicated to pipeline oversight, per a FERC commissioners' letter",
+      "value": "6",
+      "unit": "employees",
+      "as_of": "2018-06",
+      "region": "United States",
+      "speaker": "Carol Holahan",
+      "at": "00:02:05"
+    },
+    {
+      "metric": "Cyber standards and separate requirements for the bulk power system",
+      "value": "9 standards, more than 45 requirements",
+      "unit": null,
+      "as_of": "2019",
+      "region": "United States",
+      "speaker": "Carol Holahan",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Cyber events reported by NERC, DOE and Homeland Security for the same year",
+      "value": "0, 4 and 59",
+      "unit": "events",
+      "as_of": "2016",
+      "region": "United States",
+      "speaker": "Carol Holahan",
+      "at": "00:08:46"
+    },
+    {
+      "metric": "NERC fine for cybersecurity violations",
+      "value": "10",
+      "unit": "million $",
+      "as_of": "2019",
+      "region": "United States",
+      "speaker": "Carol Holahan",
+      "at": "00:08:46"
+    },
+    {
+      "metric": "Share of New England's grid with gas as the primary fuel on any given day",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2019",
+      "region": "ISO-NE",
+      "speaker": "Carol Holahan",
+      "at": "00:04:32"
+    },
+    {
+      "metric": "Capacity of the retired Brayton Point coal plant",
+      "value": "1,500",
+      "unit": "MW",
+      "as_of": "2018-06-01",
+      "region": "Massachusetts",
+      "speaker": "Carol Holahan",
+      "at": "00:10:54"
+    },
+    {
+      "metric": "Capacity of the Pilgrim nuclear plant due to retire",
+      "value": "680",
+      "unit": "MW",
+      "as_of": "2019-06-01",
+      "region": "Massachusetts",
+      "speaker": "Carol Holahan",
+      "at": "00:13:00"
+    },
+    {
+      "metric": "Massachusetts offshore wind and clean energy solicitations under 2016 legislation, as stated",
+      "value": "800 and 1,200",
+      "unit": "MW",
+      "as_of": "2016",
+      "region": "Massachusetts",
+      "speaker": "Carol Holahan",
+      "at": "00:15:16"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Compare the counts before trusting the zero",
+      "explanation": "When several agencies count the same kind of event and get very different totals, the definition is the problem. A zero in one report may mean that the threshold is too high, not that nothing happened.",
+      "speaker": "Carol Holahan",
+      "at": "00:08:46"
+    },
+    {
+      "name": "The parity test for linked systems",
+      "explanation": "If an attack on one system also stops another that depends on it, ask whether both should face the same rules. Holahan poses this parity question for gas and power and does not settle it.",
+      "speaker": "Carol Holahan",
+      "at": "00:03:18"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Who should oversee pipeline cybersecurity",
+      "position": "Pipelines should come under the Energy Department instead of the Transportation Security Administration, in the view of the two commissioners; Holahan supports coordination at federal level without naming an agency.",
+      "against": "The existing arrangement, with voluntary standards under the Transportation Security Administration",
+      "speaker": "Carol Holahan",
+      "at": "00:02:05"
+    }
+  ],
+  "concepts": [
+    "Critical Infrastructure Protection Standard",
+    "Mandatory Reliability Standard",
+    "Bulk Power System",
+    "Gas-Electric Coordination",
+    "Interstate Natural Gas Pipeline",
+    "Coal-Gas Switching",
+    "Planned Coal Retirement",
+    "Resource Adequacy",
+    "Hybrid Power Plant",
+    "Battery Energy Storage System",
+    "Renewable Portfolio Standard",
+    "Peak Demand",
+    "Price Formation",
+    "Independent Regulatory Agency",
+    "Federal-State Jurisdictional Divide"
+  ],
+  "new_concepts": [
+    {
+      "name": "Clean Peak Standard",
+      "definition": "A state rule modeled on the renewable portfolio standard that requires utilities to buy a set amount of clean resources delivered during peak demand hours.",
+      "aliases": [
+        "CPS",
+        "clean peak energy standard"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Transportation Security Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Homeland Security",
+      "kind": "agency"
+    },
+    {
+      "name": "Foley Hoag",
+      "kind": "company"
+    },
+    {
+      "name": "Vineyard Wind",
+      "kind": "company"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Carol Holahan",
+      "kind": "person"
+    },
+    {
+      "name": "Aaron Larson",
+      "kind": "person"
+    },
+    {
+      "name": "Cheryl LaFleur",
+      "kind": "person"
+    },
+    {
+      "name": "Kevin McIntyre",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Letter by two FERC commissioners urging that pipeline cybersecurity oversight move to the Department of Energy, June 2018",
+      "author": null,
+      "at": "00:02:05"
+    },
+    {
+      "kind": "other",
+      "title": "FERC order directing NERC to expand cyber incident reporting, 2018",
+      "author": "Federal Energy Regulatory Commission",
+      "at": "00:07:41"
+    }
+  ],
+  "open_questions": [
+    "Should gas pipelines face the same mandatory cybersecurity standards as the bulk power system, and which agency should enforce them?",
+    "How many reportable cyber events would NERC have counted for 2016 under the lower threshold?",
+    "How can FERC admit state-supported resources to capacity markets without weakening entry and exit signals?",
+    "Has pipeline cybersecurity become mandatory since this 2019 interview?"
+  ]
+}

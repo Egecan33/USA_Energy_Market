@@ -1,0 +1,241 @@
+{
+  "episode_id": "ai-energy-climate-2025-03-31-chris-james-part-1-ai-power",
+  "one_liner": "Investor Chris James of Engine No. 1 argues in March 2025 that AI power demand is real and will be paid for, and that the US will have used up most spare grid supply by 2026, so new round-the-clock power must be built.",
+  "summary": "David Sandalow talks to Chris James, a long-time semiconductor investor who founded Engine No. 1 and has power deals with Chevron and Crusoe. James adds up US demand growth in three parts: 4 to 5 GW a year from ordinary data centers, 7 to 11 from factories and electric vehicles, and AI from low double digits in 2025 to the low 20s over the next years. Factory and vehicle loads can be shaped to match renewables and short batteries, he says, but large data centers need power day and night. AI needs somewhat less reliability than cloud services, and training may become easier to schedule, yet companies will keep throwing as much computing as they can at each model. He expects cheaper computing to raise demand, with busts along the way as in the dot-com years. He rejects the argument that AI must earn 600 billion dollars a year to justify its cost, since the largest platforms reach billions of users and small gains in clicks or sales are very profitable. Other companies will adopt more slowly because they must redesign how they work. He trusts founders who have a strong economic stake in success, while granting that they cannot see the return on every dollar. On supply he says an interconnection is not power, only a right to draw power made elsewhere, and that almost no new round-the-clock supply has been built. Once spare supply is gone, small shortages can cause very large price jumps, as in PJM's capacity prices. He ends with a call to drop ideological objections and build.",
+  "why_it_matters": "It is an early statement, from March 2025, of the investment case for new firm power for data centers, by an investor with deals in it. The distinction between a grid connection and actual energy is useful for judging any data center queue. James gains if his view is right, because Engine No. 1 invests in this kind of supply, and he offers his demand figures without a source. The host's challenges on revenue and on duplicate requests are only partly answered.",
+  "signal": 3,
+  "pillars": ["demand-load-growth", "capacity-adequacy", "generation"],
+  "guests": [
+    {"name": "Chris James", "role": "Founder and CEO", "org": "Engine No. 1"}
+  ],
+  "sections": [
+    {"at": "00:01:08", "title": "Background and reindustrialization", "summary": "James links his work in semiconductors, his coal town childhood and his wish to see factories return to the US."},
+    {"at": "00:07:52", "title": "How much new power the US needs", "summary": "He breaks demand growth into ordinary data centers, industry and vehicles, and AI."},
+    {"at": "00:10:31", "title": "How reliable the supply must be", "summary": "Cloud services, training and inference need different levels of reliability, and some flexibility will come."},
+    {"at": "00:16:07", "title": "Cheaper computing and more demand", "summary": "James expects demand to keep growing through booms and busts."},
+    {"at": "00:18:24", "title": "Can revenue justify the spending", "summary": "He says large platforms can turn AI into income, while other companies adopt it more slowly."},
+    {"at": "00:24:07", "title": "Founders and incentives", "summary": "Founder-led companies spend early because they see both a threat and a chance."},
+    {"at": "00:27:37", "title": "Connections are not power", "summary": "Spare supply is nearly used up, and price spikes follow unless new plants are built."}
+  ],
+  "claims": [
+    {
+      "text": "US power demand from ordinary data centers has grown by a steady 4 to 5 GW a year, while reshored industry and electric vehicles have gone from zero growth to probably 7 to 11 GW a year, by Chris James's estimate in March 2025.",
+      "kind": "number",
+      "speaker": "Chris James",
+      "at": "00:07:52",
+      "quote": "gone from zero growth to probably somewhere between seven and eleven um gigawatts a year of demand",
+      "concepts": ["Load Growth", "Reshoring", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI could add from low double digits of gigawatts of US power demand in 2025 to the low 20s a year over the next three to four years, judging by land purchases, connection requests and money already invested.",
+      "kind": "forecast",
+      "speaker": "Chris James",
+      "at": "00:07:52",
+      "quote": "anywhere between uh low double digits this year you know and ramping to somewhere in the low 20s",
+      "concepts": ["Load Growth", "Data Center", "Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Not all new load is alike: factories and electric vehicles can be shaped to fit renewables with two-hour batteries, while hyperscale data centers need supply around the clock at three to five nines of reliability.",
+      "kind": "mechanism",
+      "speaker": "Chris James",
+      "at": "00:07:52",
+      "quote": "we shouldn't fall into the trap of assuming all power is created equally",
+      "concepts": ["Load Flexibility", "Hyperscale Data Center", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI computing runs around the clock, but parts of AI inference are less critical than ordinary cloud services and do not need five nines of reliability, which leaves room for efficiency.",
+      "kind": "mechanism",
+      "speaker": "Chris James",
+      "at": "00:11:32",
+      "quote": "there are parts of of inference where that you you don't need five nines",
+      "concepts": ["AI Inference Workload", "AI Training Workload", "Flexible Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI training will become more flexible as companies learn to schedule runs and split them over sites 20 or 30 miles apart, but flexibility has limits because more computing still makes better models.",
+      "kind": "forecast",
+      "speaker": "Chris James",
+      "at": "00:14:55",
+      "quote": "there's only so much flexibility you're gonna add in",
+      "concepts": ["AI Training Workload", "Flexible Data Center", "Temporal Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In March 2025 AI was completely compute constrained: the newest models were not widely available on most platforms because there was not enough computing capacity.",
+      "kind": "fact",
+      "speaker": "Chris James",
+      "at": "00:13:48",
+      "quote": "right now we're completely compute constrained",
+      "concepts": ["Data Center", "AI Inference Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cheaper computing raises total use because each price drop makes new applications possible, so James does not expect AI demand to fall off, although there will be booms and busts as with internet and fiber companies around 2000.",
+      "kind": "opinion",
+      "speaker": "Chris James",
+      "at": "00:17:14",
+      "quote": "it it doesn't mean that we're not gonna go through ups and downs",
+      "concepts": ["Load Growth", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The claim that AI spending needs $600 billion of yearly revenue to pay off is wrong in James's view, because large platforms with one to four billion users can earn very high margins on small gains in clicks and sales.",
+      "kind": "opinion",
+      "speaker": "Chris James",
+      "at": "00:19:40",
+      "quote": "The ability to monetize this intelligence among these scale companies is extraordinary",
+      "concepts": ["Hyperscale Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Large companies outside the technology sector will adopt AI more slowly than hyperscalers, because they have to redesign their internal processes first, as they did with the move to the cloud.",
+      "kind": "forecast",
+      "speaker": "Chris James",
+      "at": "00:20:42",
+      "quote": "that's going to be slower because you you have to re-engineer your process inside an organization",
+      "concepts": ["AI Inference Workload"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Founder-led technology companies spend most aggressively on AI because they see it as both a threat to survival and an opportunity, even though they cannot see the return on every dollar.",
+      "kind": "opinion",
+      "speaker": "Chris James",
+      "at": "00:24:07",
+      "quote": "this is a existential threat and opportunity for their business",
+      "concepts": ["Hyperscale Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Engine No. 1's interest in firm power began with a rough check in ChatGPT: a large GE Vernova turbine burning $2 gas seemed to make power at about 2 cents per kWh, so James preferred to own the power and not the gas.",
+      "kind": "number",
+      "speaker": "Chris James",
+      "at": "00:23:00",
+      "quote": "I'd much rather be long two cent um hour than two dollar gas",
+      "concepts": ["Spark Spread"],
+      "confidence": "low"
+    },
+    {
+      "text": "A grid interconnection is not a power supply: it only gives a customer the ability to draw power that has been generated somewhere else.",
+      "kind": "mechanism",
+      "speaker": "Chris James",
+      "at": "00:27:37",
+      "quote": "what interconnection really is is the ability to get power that's been generated someplace else",
+      "concepts": ["Load Interconnection Queue", "Large Load Interconnection"],
+      "confidence": "high"
+    },
+    {
+      "text": "Virtually no new round-the-clock power has been built in the US, and Engine No. 1 estimates that most spare supply reachable through a grid connection will be absorbed at some point in 2026.",
+      "kind": "forecast",
+      "speaker": "Chris James",
+      "at": "00:27:37",
+      "quote": "in 26 we have absorbed most of the excess power that sat in the system",
+      "concepts": ["Planning Reserve Margin", "Resource Adequacy", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Once a power system has no slack, a small excess of demand over supply causes an exponential change in prices; James points to PJM's capacity prices and says brownouts are possible in the summer of 2025.",
+      "kind": "mechanism",
+      "speaker": "Chris James",
+      "at": "00:29:46",
+      "quote": "a small amount of excess demand versus supply and you see an exponential change in in prices",
+      "concepts": ["Scarcity Pricing", "Capacity Market", "Planning Reserve Margin"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US still has the people, process knowledge and packaging technology to make leading-edge chips again, but relied too much on Intel and now needs leaders and the will to do it.",
+      "kind": "opinion",
+      "speaker": "Chris James",
+      "at": "00:05:46",
+      "quote": "we put a lot all our eggs in one basket with Intel",
+      "concepts": ["Reshoring"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "US demand growth from ordinary data centers", "value": "4 to 5", "unit": "GW per year", "as_of": "2025-03", "region": "United States", "speaker": "Chris James", "at": "00:07:52"},
+    {"metric": "US demand growth from reshored industry and electric vehicles", "value": "7 to 11", "unit": "GW per year", "as_of": "2025-03", "region": "United States", "speaker": "Chris James", "at": "00:07:52"},
+    {"metric": "US demand growth from AI, rising over the next three to four years", "value": "low double digits to low 20s", "unit": "GW per year", "as_of": "2025-03", "region": "United States", "speaker": "Chris James", "at": "00:07:52"},
+    {"metric": "Yearly revenue said to be needed to justify AI spending, a view James rejects", "value": "600", "unit": "$ billion per year", "as_of": null, "region": "Global", "speaker": "David Sandalow", "at": "00:18:24"},
+    {"metric": "Rough cost of power from a large gas turbine with gas at 2 dollars", "value": "2", "unit": "cents/kWh", "as_of": null, "region": "United States", "speaker": "Chris James", "at": "00:23:00"}
+  ],
+  "mental_models": [
+    {
+      "name": "A connection is not a power plant",
+      "explanation": "Queue numbers count rights to draw from the grid, not electricity. Ask who generates the power behind each connection, because when spare supply runs out a connection brings price risk instead of energy.",
+      "speaker": "Chris James",
+      "at": "00:27:37"
+    },
+    {
+      "name": "Sort load by shape before matching supply",
+      "explanation": "Split new demand into load that can move and load that cannot. Movable load can pair with renewables and short batteries; round-the-clock load needs firm supply. One total growth figure hides this.",
+      "speaker": "Chris James",
+      "at": "00:07:52"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US AI power demand will grow by low double digits of gigawatts in 2025 and ramp to somewhere in the low 20s of gigawatts a year within about four years.",
+      "speaker": "Chris James",
+      "at": "00:07:52",
+      "quote": "that's going to be a number for the next four years or so",
+      "deadline": "2029"
+    },
+    {
+      "text": "Most excess US power supply that can be reached through a grid connection will be used up at some point in 2026.",
+      "speaker": "Chris James",
+      "at": "00:27:37",
+      "quote": "by our estimate at some point in in 26 we have absorbed most of the excess power",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether AI revenue can justify the capital spending",
+      "position": "The argument is wrong and overblown, because hyperscalers have huge customer bases and many ways to earn from AI.",
+      "against": "The author of the piece called the $600 billion question, as raised by the host",
+      "speaker": "Chris James",
+      "at": "00:18:24"
+    },
+    {
+      "topic": "Objections to new round-the-clock generation",
+      "position": "The US has to build new power, and groups should give up the view that any added plant does unjustified harm to the environment.",
+      "against": "Groups he describes as ideologically opposed to adding power",
+      "speaker": "Chris James",
+      "at": "00:29:46"
+    }
+  ],
+  "concepts": [
+    "Load Growth", "Data Center", "Hyperscale Data Center", "AI Training Workload", "AI Inference Workload",
+    "Flexible Data Center", "Temporal Flexibility", "Load Flexibility", "Reshoring", "Battery Energy Storage System",
+    "Spark Spread", "Load Interconnection Queue", "Large Load Interconnection",
+    "Planning Reserve Margin", "Resource Adequacy", "Scarcity Pricing", "Capacity Market", "Speculative Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {"name": "Engine No. 1", "kind": "company"},
+    {"name": "Chevron Corporation", "kind": "company"},
+    {"name": "Crusoe", "kind": "company"},
+    {"name": "GE Vernova", "kind": "company"},
+    {"name": "Google", "kind": "company"},
+    {"name": "Meta Platforms", "kind": "company"},
+    {"name": "Microsoft", "kind": "company"},
+    {"name": "OpenAI", "kind": "company"},
+    {"name": "PJM", "kind": "market"},
+    {"name": "Chris James", "kind": "person"},
+    {"name": "David Sandalow", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "other", "title": "The $600 billion question, an essay on AI spending and revenue", "author": null, "at": "00:18:24"},
+    {"kind": "podcast", "title": "Dwarkesh Podcast interview with Jeff Dean", "author": "Dwarkesh Patel", "at": "00:14:55"}
+  ],
+  "open_questions": [
+    "How many data center requests are duplicates? The host asks, and James answers with a different point about supply.",
+    "Does the figure of 2 cents per kWh cover only fuel, or also the turbine, maintenance and financing?",
+    "Was most spare US supply really used up during 2026, and in which regions first?",
+    "What sources lie behind the estimates for industry, vehicles and AI, and do they count peak demand or energy?",
+    "How much would data centers pay for the last step from two nines to five nines of reliability?"
+  ]
+}

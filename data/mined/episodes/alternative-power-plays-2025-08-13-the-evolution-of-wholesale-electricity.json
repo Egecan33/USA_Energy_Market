@@ -1,0 +1,538 @@
+{
+  "episode_id": "alternative-power-plays-2025-08-13-the-evolution-of-wholesale-electricity",
+  "one_liner": "Brattle's Andrew Levitt argues that PJM, MISO and NYISO still pay for the flexibility needs of 20 years ago, and that new ancillary services, hourly capacity modeling and fairer battery offers would show what storage is worth.",
+  "summary": "Alan Seltzer and Metin Celebi interview Andrew Levitt of Brattle, formerly on PJM's market design team, about a storage market design report that Brattle wrote for the American Clean Power Association, an industry group. Levitt starts with growth: US batteries went from almost none in 2018 to nearly 10 GW in ERCOT and 15 GW in California, as costs fell and wind and solar raised the value of flexibility. Most market rules were written for slow thermal plants, predictable demand and a single peak hour. Now the riskiest hour may be a medium-demand hour with no wind or sun, or a cold day when gas pipelines are full. California and ERCOT reached storage by opposite routes. California made a state decision to use storage for resource adequacy. ERCOT, an energy-only market open to entry, roughly tripled its ancillary services after Winter Storm Uri and held them out of the energy market, which raised the profitability of short batteries. For the other markets Levitt proposes four changes: new or larger ancillary services matched to ramps and forecast error; careful hourly modeling of storage in capacity accreditation; bid limits that recognize intraday opportunity cost, with offers that can be updated; and a step before old city plants retire to see whether batteries are cheaper than transmission. He believes people will be surprised by how much value appears once flexibility is priced. He declines to give a date, saying it could be later this decade or the 2030s, because subsidy rules and costs are uncertain, and expects state mandates to bring storage in first.",
+  "why_it_matters": "It ties battery revenue to specific market rules instead of to technology cost alone, and gives a checklist for judging whether a market is ready for storage: which reserves it buys, how it accredits duration, and what its bid limits allow. The report was paid for by a clean energy trade association, and the numerical examples given on air are illustrations, not results.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "wholesale-design",
+    "capacity-adequacy",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Andrew Levitt",
+      "role": "Senior Consultant; seven years on PJM's market design team before Brattle",
+      "org": "The Brattle Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:39",
+      "title": "What storage is",
+      "summary": "Storage converts electricity to another form and back, and acts like a fast but energy-limited generator."
+    },
+    {
+      "at": "00:04:54",
+      "title": "Why batteries grew",
+      "summary": "Costs fell with electric vehicle scale while wind and solar raised the value of flexibility."
+    },
+    {
+      "at": "00:06:00",
+      "title": "Three markets, one revenue stream",
+      "summary": "Energy, ancillary services and capacity together have to cover a resource's fixed cost."
+    },
+    {
+      "at": "00:09:10",
+      "title": "Rules built for thermal plants",
+      "summary": "Conventional design assumed slow plants, smooth demand and one peak hour."
+    },
+    {
+      "at": "00:14:45",
+      "title": "Why PJM, MISO and NYISO",
+      "summary": "Large size, renewable forecasts, gas problems and state goals make these markets candidates for reform."
+    },
+    {
+      "at": "00:18:03",
+      "title": "California and ERCOT as opposites",
+      "summary": "One planned its storage through state policy and the other drew it in with ancillary service revenue."
+    },
+    {
+      "at": "00:23:39",
+      "title": "Proposed reforms",
+      "summary": "New ancillary services, hourly accreditation, opportunity cost in offers and flexible bid updates."
+    },
+    {
+      "at": "00:29:12",
+      "title": "Batteries in place of retiring city plants",
+      "summary": "A supply-side check before costly transmission upgrades triggered by retirements."
+    },
+    {
+      "at": "00:31:22",
+      "title": "How long catching up will take",
+      "summary": "State mandates push storage now; the market pull may come this decade or in the 2030s."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US battery installations went from approximately none in 2018 to nearly 10,000 MW in ERCOT and 15,000 MW in California by mid-2025.",
+      "kind": "number",
+      "speaker": "Andrew Levitt",
+      "at": "00:04:54",
+      "quote": "pushing 10,000 megawatts in ERCOT today and 15,000 megawatts in California",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utility batteries became cost-effective because lithium-ion factories scaled up first for laptops, then power tools, then electric vehicles, over something like 30 years.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "00:04:54",
+      "quote": "piggybacked on power tool scale up, which piggybacked on laptop scale up",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Outside Texas and California, wholesale market rules were designed around 2000 for relatively slow thermal plants, smooth and predictable demand, and planning that checked a single peak hour, so flexibility had little value.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "00:09:10",
+      "quote": "were really designed uh in the early 2000s, maybe even the late 1990s",
+      "concepts": [
+        "Organized Wholesale Market",
+        "Ancillary Service",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "With large amounts of wind and solar, the hardest hour for resource adequacy can be an off-peak hour of medium demand with no wind or sun, when all the backup resources are needed.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "00:12:18",
+      "quote": "there could be actually an off-peak hour that just doesn't have any wind or solar at all",
+      "concepts": [
+        "Resource Adequacy",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "All of PJM's major grid emergencies in more than a decade have been driven by winter events made more severe by gas pipeline scheduling and availability problems, says Levitt, a former PJM market designer.",
+      "kind": "fact",
+      "speaker": "Andrew Levitt",
+      "at": "00:12:18",
+      "quote": "all the major grid emergencies in the last more than a decade have been driven by winter events",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wind sometimes serves 80% to 90% of load in the Southwest Power Pool, and forecasts put MISO at SPP's wind levels in the early 2030s.",
+      "kind": "number",
+      "speaker": "Andrew Levitt",
+      "at": "00:14:45",
+      "quote": "sometimes 80%, 90% of their load is served by wind",
+      "concepts": [
+        "Net Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In PJM, gas and storage resources have similar derating factors in resource adequacy planning, because gas plants are not very reliable in very cold winter emergencies.",
+      "kind": "fact",
+      "speaker": "Andrew Levitt",
+      "at": "00:16:51",
+      "quote": "they actually have similar derating factors according to the analysis",
+      "concepts": [
+        "Capacity Accreditation",
+        "Effective Load Carrying Capability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York's market is closely tied to one state's policy, which Levitt describes as essentially zero carbon by 2040, so NYISO has to make room for storage in an orderly way if those goals are to be met.",
+      "kind": "opinion",
+      "speaker": "Andrew Levitt",
+      "at": "00:16:51",
+      "quote": "It's uh zero carbon by 2040, essentially",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California's storage growth was a policy decision: state legislation and the CPUC moved planning from fossil resources to storage, and almost all of its 15,000 MW now provides resource adequacy on a system of roughly 45,000 MW.",
+      "kind": "fact",
+      "speaker": "Andrew Levitt",
+      "at": "00:19:10",
+      "quote": "with 15,000 megawatts on a roughly 45,000 megawatt system, they are now quite reliant on storage for resource adequacy",
+      "concepts": [
+        "Resource Adequacy",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's battery fleet charges on midday solar for about four hours and discharges into the evening, spreading solar over more hours and leaving less for hydro, wind, imports and finally gas to balance.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "00:20:11",
+      "quote": "they're basically smoothing out the availability of solar over more hours",
+      "concepts": [
+        "Energy Arbitrage",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After Winter Storm Uri, ERCOT, which has no capacity market, basically tripled its ancillary services over a couple of years and held them entirely out of the energy market, raising the value of both.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "00:21:24",
+      "quote": "they basically tripled the amount of ancillary services that they need",
+      "concepts": [
+        "Ancillary Service",
+        "Energy-Only Market",
+        "Winter Storm Uri"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Higher ancillary service demand made one-hour and two-hour batteries profitable in ERCOT and drew so much investment that storage came to supply close to all of those services; scarcity in the energy market later became a growing revenue source.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "00:21:24",
+      "quote": "there was this kind of investment bonanza to supply effectively close to all of the ancillary services from storage resources",
+      "concepts": [
+        "Ancillary Service",
+        "Storage Duration",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Existing ancillary services fit needs of 20 years ago, the loss of a large generator and minute-to-minute balancing, not multi-hour solar ramps and forecast errors, so Brattle recommends new services or buying more of the current ones.",
+      "kind": "opinion",
+      "speaker": "Andrew Levitt",
+      "at": "00:24:40",
+      "quote": "we recommend that you take those ancillary services and you actually introduce new types of ancillary services",
+      "concepts": [
+        "Ancillary Service",
+        "Ramp Capability Product",
+        "Contingency Reserve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capacity accreditation for storage should come from hourly analysis across many scenarios that compares how long shortage events last with how long the battery can run, and ends in one rating such as 60 MW of capacity for a 100 MW battery (Levitt's illustration).",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "00:27:05",
+      "quote": "A hundred megawatt battery is worth 60 megawatts of capacity",
+      "concepts": [
+        "Capacity Accreditation",
+        "Storage Duration",
+        "Effective Load Carrying Capability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery's willingness to sell now depends on the price it can earn later the same day, so if the evening price will be $1,000/MWh for four hours, a four-hour battery should not offer below that earlier in the day.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "00:27:05",
+      "quote": "a battery does not want to be discharging for less than a thousand dollars right now",
+      "concepts": [
+        "Lost Opportunity Cost",
+        "Value of Stored Energy",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Market power rules cap what generators may bid, and in some markets those caps ignore a battery's intraday opportunity cost; Brattle recommends including it and letting batteries update offers as conditions change.",
+      "kind": "opinion",
+      "speaker": "Andrew Levitt",
+      "at": "00:28:09",
+      "quote": "incorporating those intraday opportunity costs into any limits that apply to battery offers",
+      "concepts": [
+        "Market Power Mitigation",
+        "Lost Opportunity Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Retiring an old plant inside a city can overload transmission; in Levitt's example, losing an 800 MW generator causes a multi-billion dollar upgrade that takes eight years.",
+      "kind": "mechanism",
+      "speaker": "Andrew Levitt",
+      "at": "00:29:12",
+      "quote": "you lose a 800 megawatt generator, and that causes a multi-billion dollar transmission upgrade that takes eight years",
+      "concepts": [
+        "Reliability Must-Run",
+        "Retirement Deferral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries can be deployed quickly near a retiring city plant without air permits or water use, so Levitt wants grid operators to add a step that looks for a cheaper supply-side alternative before approving transmission.",
+      "kind": "opinion",
+      "speaker": "Andrew Levitt",
+      "at": "00:30:14",
+      "quote": "is there a more cost-effective supply side solution to this transmission upgrade",
+      "concepts": [
+        "Retirement Deferral",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State policy is already driving storage outside California and ERCOT: storage mandates in New Jersey and Virginia, strict limits on new fossil plants in Illinois, New York's goals, and utility planning in MISO.",
+      "kind": "fact",
+      "speaker": "Andrew Levitt",
+      "at": "00:32:24",
+      "quote": "there's a very recent storage mandate in New Jersey, we have a storage mandate in Virginia",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Multi-hour batteries of several hundred megawatts were already offering into and clearing PJM's capacity market in 2025.",
+      "kind": "fact",
+      "speaker": "Andrew Levitt",
+      "at": "00:32:24",
+      "quote": "multi-hundred megawatt, multi-hour duration batteries are are offering into and clearing the PGM capacity market",
+      "concepts": [
+        "Capacity Market",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery costs are about level in nominal terms over the long run despite tariffs and supply chain problems, which means falling in real terms, while gas generation equipment is getting more expensive.",
+      "kind": "opinion",
+      "speaker": "Andrew Levitt",
+      "at": "00:33:26",
+      "quote": "gas generation equipment is is going up in cost",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Levitt expects people to be surprised by how much value rises once flexibility is fully priced, with revenue concentrated in the hours that matter, but he cannot say whether that comes later this decade or in the 2030s.",
+      "kind": "forecast",
+      "speaker": "Andrew Levitt",
+      "at": "00:33:26",
+      "quote": "folks will be surprised by how big the value jump is when that flexibility need gets fully incorporated into the market",
+      "concepts": [
+        "Scarcity Pricing",
+        "Price Formation"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Battery capacity in ERCOT",
+      "value": "pushing 10,000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Andrew Levitt",
+      "at": "00:04:54"
+    },
+    {
+      "metric": "Battery capacity in California",
+      "value": "15,000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Andrew Levitt",
+      "at": "00:04:54"
+    },
+    {
+      "metric": "California system size as stated",
+      "value": "roughly 45,000",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Andrew Levitt",
+      "at": "00:19:10"
+    },
+    {
+      "metric": "Share of SPP load sometimes served by wind",
+      "value": "80 to 90",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "SPP",
+      "speaker": "Andrew Levitt",
+      "at": "00:14:45"
+    },
+    {
+      "metric": "Share of US demand in PJM and MISO together",
+      "value": "about a third",
+      "unit": null,
+      "as_of": "2025",
+      "region": "PJM and MISO",
+      "speaker": "Andrew Levitt",
+      "at": "00:14:45"
+    },
+    {
+      "metric": "NYISO peak demand as stated",
+      "value": "something like 35",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "NYISO",
+      "speaker": "Andrew Levitt",
+      "at": "00:18:03"
+    },
+    {
+      "metric": "Growth in ERCOT ancillary service quantity after Winter Storm Uri",
+      "value": "basically tripled",
+      "unit": null,
+      "as_of": null,
+      "region": "ERCOT",
+      "speaker": "Andrew Levitt",
+      "at": "00:21:24"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Size the service to today's surprise",
+      "explanation": "Reserve products copy the shape of an old problem. List the surprises the grid now faces, how quickly each arrives and how long it lasts, then check whether any product matches that speed and duration.",
+      "speaker": "Andrew Levitt",
+      "at": "00:24:40"
+    },
+    {
+      "name": "Two roads to storage",
+      "explanation": "Storage arrives either because a state decides to plan for it or because market rules make it profitable. Ask which road a region is on, since the first follows legislation and the second follows reserve and scarcity prices.",
+      "speaker": "Andrew Levitt",
+      "at": "00:20:11"
+    },
+    {
+      "name": "A battery's cost is its next best hour",
+      "explanation": "A battery burns no fuel, so its marginal cost is the price it gives up later. A bid cap that ignores this forces it to sell early and leaves it empty when it is most valuable.",
+      "speaker": "Andrew Levitt",
+      "at": "00:27:05"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "MISO will reach the levels of wind that SPP has today in the early 2030s, according to forecasts Levitt cites.",
+      "speaker": "Andrew Levitt",
+      "at": "00:15:47",
+      "quote": "they will be at at SPP levels according to forecasts in the early 2030s",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Transmission upgrades after plant retirements",
+      "position": "Grid operators should test supply-side replacements such as batteries before they commit to transmission.",
+      "against": "Retirement processes that go straight to a transmission solution",
+      "speaker": "Andrew Levitt",
+      "at": "00:30:14"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Learning Rate",
+    "Organized Wholesale Market",
+    "Ancillary Service",
+    "Resource Adequacy",
+    "Net Load",
+    "Gas-Electric Coordination",
+    "Capacity Accreditation",
+    "Effective Load Carrying Capability",
+    "Energy Arbitrage",
+    "Energy-Only Market",
+    "Winter Storm Uri",
+    "Storage Duration",
+    "Scarcity Pricing",
+    "Ramp Capability Product",
+    "Contingency Reserve",
+    "Frequency Regulation",
+    "Lost Opportunity Cost",
+    "Value of Stored Energy",
+    "Market Power Mitigation",
+    "Reliability Must-Run",
+    "Retirement Deferral",
+    "Integrated Resource Plan",
+    "Capacity Market",
+    "Price Formation"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "MISO",
+      "kind": "market"
+    },
+    {
+      "name": "NYISO",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "Buchanan Ingersoll & Rooney",
+      "kind": "company"
+    },
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Andrew Levitt",
+      "kind": "person"
+    },
+    {
+      "name": "Metin Celebi",
+      "kind": "person"
+    },
+    {
+      "name": "Alan Seltzer",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Energy storage market design report for the American Clean Power Association",
+      "author": "The Brattle Group",
+      "at": "00:06:00"
+    }
+  ],
+  "open_questions": [
+    "How much would new flexibility reserves cost consumers in PJM, MISO and NYISO, and what would they save in energy cost?",
+    "Will battery revenue in ERCOT hold up now that storage supplies nearly all ancillary services?",
+    "Which retiring city plants could be replaced by batteries instead of transmission, and for how many hours a day?",
+    "How should bid limits verify a battery's claimed intraday opportunity cost?"
+  ]
+}

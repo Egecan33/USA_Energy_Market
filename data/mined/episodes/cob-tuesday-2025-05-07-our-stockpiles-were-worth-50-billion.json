@@ -1,0 +1,388 @@
+{
+  "episode_id": "cob-tuesday-2025-05-07-our-stockpiles-were-worth-50-billion",
+  "one_liner": "Former DOE official Ashley Zumwalt-Forbes says faster mine permits will not break China's hold on critical minerals: the US lacks profitable processing, buyers for the output and stable public support.",
+  "summary": "Michael Bradley opens with oil: Diamondback has told shareholders that US onshore production has likely peaked, and OPEC+ is adding barrels to a market that already has too many. Ashley Zumwalt-Forbes, who spent 2024 at the Department of Energy placing infrastructure law and IRA money in the battery supply chain, then explains why critical minerals are hard to bring home. Her job was to take demand risk off companies that must build at large scale before US battery plants exist to buy their output. She welcomes faster permitting but says it does not touch the real problem, which is unit economics. Chinese firms own mine, processing and factory together and need no profit at any step, while in the US each separate owner must earn a margin. Tariffs can protect new industries, but when the US put 25 percent on graphite, China cut prices by the same amount. Processing is the choke point, yet refined metal also needs a buyer outside China, and almost nobody else makes permanent magnets. This leads to stockpiles, which she says fell from 50 billion dollars in the Cold War to 800 million today. New supply from the seabed could even lower prices and discourage investors, and Ukraine's resources are uncertain and at best a decade away. Mining capital is scarce: a few private equity groups, trading houses and small majors. Copying China will not work, so she looks for cheaper processing methods, modular plants for niche defense minerals and support from the Department of Defense. She says she loves free markets but that the private sector cannot do this alone, and that companies need stable rules once the 2025 budget reconciliation is settled.",
+  "why_it_matters": "It moves the critical minerals debate from geology and permits to margins, demand and capital, which are the points where US projects fail. The graphite example shows how a rival that does not need profit can cancel a tariff. Zumwalt-Forbes knows the subject first-hand, but she also works in the mining business and wants to do deals in niche minerals and processing, so her case for public support is not neutral. Most figures are spoken from memory.",
+  "signal": 4,
+  "pillars": ["federal-policy-tax", "storage-flexibility", "oil-refined-products", "project-finance-development"],
+  "guests": [
+    {"name": "Ashley Zumwalt-Forbes", "role": "Former Deputy Director for Batteries and Critical Materials; co-founder of Black Mountain Metals", "org": "US Department of Energy (until January 2025)"}
+  ],
+  "sections": [
+    {"at": "00:01:08", "title": "Oil market opening", "summary": "Bradley covers cuts in producer spending, Diamondback's letter on peak US onshore output and the OPEC+ increases."},
+    {"at": "00:08:04", "title": "Placing DOE money in the battery chain", "summary": "Zumwalt-Forbes explains her mandate, its legal limits and the grants to lithium brine projects in the Smackover."},
+    {"at": "00:10:06", "title": "Lithium brine and direct extraction", "summary": "The technology is at a tipping point and now depends on scale and on avoiding Chinese inputs."},
+    {"at": "00:12:00", "title": "Mining in the US and public support", "summary": "Fast-tracked projects, mining-friendly states, local opposition and the case for sourcing from friends."},
+    {"at": "00:16:45", "title": "Demand risk and new processing methods", "summary": "Large plants must be built before buyers exist; China's nickel process in Indonesia shows what better chemistry can do."},
+    {"at": "00:21:06", "title": "Copper, 45X and permitting", "summary": "Tax credit eligibility can decide a project, but permits alone do not fix unit economics."},
+    {"at": "00:27:47", "title": "Targeted tariffs and China's answer", "summary": "Tariffs give new industries room, yet China met the graphite tariff with an equal price cut."},
+    {"at": "00:33:25", "title": "Processing, magnets and stockpiles", "summary": "Refining is the choke point but needs downstream buyers; the US sold off most of its Cold War stockpile."},
+    {"at": "00:37:30", "title": "Seabed mining and Ukraine", "summary": "More ore does not solve the problem, and Ukraine's resources are uncertain, early and partly occupied."},
+    {"at": "00:43:28", "title": "Workers, processing location and mining finance", "summary": "Skills have left the country, processing sometimes belongs next to the end user, and few investors fund mines."},
+    {"at": "00:56:03", "title": "Government structure and what comes next", "summary": "She calls for near-term public support, stable rules after reconciliation and modular refining for defense."}
+  ],
+  "claims": [
+    {
+      "text": "Diamondback Energy told shareholders in May 2025 that US onshore oil production has likely peaked and will begin to decline, because activity slows at current prices while geological headwinds outweigh gains from technology.",
+      "kind": "fact",
+      "speaker": "Michael Bradley",
+      "at": "00:03:09",
+      "quote": "it is likely that US onshore production has peaked and will begin to decline",
+      "concepts": ["Tight Oil", "Shale Treadmill", "Capital Discipline"],
+      "confidence": "high"
+    },
+    {
+      "text": "OPEC+ added 400,000 barrels a day for May and again for June 2025 into an oversupplied market, which Michael Bradley reads mostly as Saudi Arabia taking back market share now that shale's efficiency gains are used up.",
+      "kind": "opinion",
+      "speaker": "Michael Bradley",
+      "at": "00:03:09",
+      "quote": "OPEC uh raised production by 400,000 barrels a day for June",
+      "concepts": ["Required Production", "Tight Oil"],
+      "confidence": "medium"
+    },
+    {
+      "text": "DOE's battery program under the infrastructure law and the IRA could not fund mines: the furthest upstream it could go was a concentrator, plus the infrastructure around a mine.",
+      "kind": "fact",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:08:04",
+      "quote": "the furthest upstream that I could go would be a concentrator",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "high"
+    },
+    {
+      "text": "DOE awarded two grants of $225 million each to lithium brine projects in the Smackover, one of them to a venture involving Standard Lithium.",
+      "kind": "fact",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:08:04",
+      "quote": "two $225 million grants um out in the smackover",
+      "concepts": ["Direct Lithium Extraction"],
+      "confidence": "high"
+    },
+    {
+      "text": "Direct lithium extraction from US brines is at a tipping point: costs now fall through scale more than through a breakthrough, and plants must avoid Chinese membranes and solvents because China has banned exports of related technology.",
+      "kind": "mechanism",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:11:41",
+      "quote": "a ban on technology related to DLE extraction",
+      "concepts": ["Direct Lithium Extraction", "First-of-a-Kind Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "Public money in the US battery supply chain mainly buys down demand risk: processing plants must be built at enormous scale to approach Chinese unit costs, years before US battery factories exist to take the output.",
+      "kind": "mechanism",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:16:45",
+      "quote": "I saw my job as really buying down demand risk",
+      "concepts": ["Critical Mineral Processing", "Reshoring"],
+      "confidence": "high"
+    },
+    {
+      "text": "The US cannot win by copying the Chinese supply chain, because Chinese producers have structural cost advantages over US manufacturing, so it has to use different methods, often from startups.",
+      "kind": "opinion",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:18:02",
+      "quote": "we quite simply cannot set up the same supply chain and expect to win",
+      "concepts": ["Critical Mineral Processing", "Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Indonesia, Chinese companies changed the nickel industry by turning low-grade ore that others had dismissed into battery-grade sulfate directly from a hydroxide, without smelting and dissolving briquettes in acid.",
+      "kind": "mechanism",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:19:31",
+      "quote": "converting a nickel hydroxide directly into a sulfate",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "high"
+    },
+    {
+      "text": "Zumwalt-Forbes says copper was on DOE's critical minerals list but not on the USGS list, and that this matters because the 45X production credit of 10 percent can turn an investment decision from no to yes.",
+      "kind": "fact",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:21:06",
+      "quote": "it was always on the department of energy critical minerals list but it wasn't on USGS",
+      "concepts": ["Applicable Critical Mineral"],
+      "confidence": "low"
+    },
+    {
+      "text": "Faster permitting will not fix US critical minerals on its own, because the problem lies in unit economics: separate owners of mine, processing and factory must each earn a margin, while China's integrated chains need not earn one anywhere.",
+      "kind": "mechanism",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:25:09",
+      "quote": "You don't have to make a margin at every juncture of the supply chain",
+      "concepts": ["Critical Mineral Processing", "Project Certainty"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Targeted tariffs can raise the US price of critical minerals enough for new producers to survive and grow, but US costs will not reach the Chinese level with current technology.",
+      "kind": "opinion",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:27:47",
+      "quote": "I do not believe we will be able to bring down costs to the Chinese level with current technology",
+      "concepts": ["Section 232 Tariff", "Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "When the Biden administration put a tariff of about 25 percent on Chinese graphite, China cut its prices by 25 percent almost at once and kept its market share.",
+      "kind": "fact",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:31:02",
+      "quote": "Almost immediately what we saw China do was just cut market prices by 25%",
+      "concepts": ["Section 232 Tariff"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rare earths, tungsten and antimony were outside the reach of DOE's battery funds because they are not in the lithium-ion chain, which Zumwalt-Forbes calls a big oversight given their role in defense.",
+      "kind": "opinion",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:32:21",
+      "quote": "And I think that was a big oversight",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building US rare earth separation and metal plants does not end dependence on China, because apart from a few cases only China makes the permanent magnets that use the metal.",
+      "kind": "mechanism",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:35:25",
+      "quote": "Only China makes permanent magnets out outside of a few instances",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "high"
+    },
+    {
+      "text": "The US defense stockpile of critical materials was worth $50 billion during the Cold War and about $800 million in 2025, after sales in the 1990s and early 2000s to help finance government deficits.",
+      "kind": "number",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:35:25",
+      "quote": "our stock piles were worth $50 billion. Today, they're worth 800 million",
+      "concepts": ["Critical Mineral Stockpile"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US government is unlikely to run mineral processing plants itself; the Department of Defense is more likely to offer blended finance so that private companies build them.",
+      "kind": "forecast",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:33:25",
+      "quote": "I genuinely don't think the US is going to go all the way to fully running processing directly",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Deep-sea mining could make the supply chain weaker, because more raw metal lowers prices and makes investment in processing less attractive, although secure ore supply does give some comfort to downstream investors.",
+      "kind": "opinion",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:37:30",
+      "quote": "we've brought more metal into the market driven down market prices",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US-Ukraine minerals deal has little near-term mineral value for the US: the geological data is from the Soviet era, many resources lie in areas occupied by Russia, and it will not solve the rare earth problem.",
+      "kind": "opinion",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:42:25",
+      "quote": "the last ge geological data that we have is from Soviet era",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "One reason China dominates rare earths is that it processed them right next to the users, so it could test and change formulas quickly until its permanent magnets beat all others.",
+      "kind": "mechanism",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:44:55",
+      "quote": "they did processing directly next to end users",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Skilled labor is the second largest obstacle to bringing mineral processing back to the US, after the ability to make money and attract capital, because the country let those skills leave.",
+      "kind": "opinion",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:43:28",
+      "quote": "who is going to be working in these facilities",
+      "concepts": ["Reshoring"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mining is harder to finance than oil and gas because risk comes later and lasts longer: it can take a decade to learn whether a mine makes money, and thin margins leave no room for error.",
+      "kind": "mechanism",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:49:35",
+      "quote": "Mining it could take a decade to figure out if you're going to make money or not",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "high"
+    },
+    {
+      "text": "Critical minerals projects have few sources of money: a select few private equity groups, global trading houses with large balance sheets, and mining majors that are much smaller than the oil majors.",
+      "kind": "fact",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:53:03",
+      "quote": "you have a a select few private equity groups that are focused on mining",
+      "concepts": ["Critical Mineral Processing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The private sector cannot rebuild these industries alone, because Chinese rivals do not need to make money, so government has to structure support at least in the near term.",
+      "kind": "opinion",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:56:03",
+      "quote": "we cannot do this the private sector alone it just it's not going to work",
+      "concepts": ["Reshoring", "Critical Mineral Processing"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In mineral processing the money will go to whoever proves a workable technology first, not to whoever has the best one, because the West needs a solution that is ready.",
+      "kind": "opinion",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:58:04",
+      "quote": "Doesn't actually have to be the best technology",
+      "concepts": ["Critical Mineral Processing", "First-of-a-Kind Plant"],
+      "confidence": "low"
+    },
+    {
+      "text": "Critical minerals projects have lives of about 30 years, so companies need stable rules: Zumwalt-Forbes calls finishing the 2025 budget reconciliation, and then not changing or repealing the result, the most important thing politicians could do.",
+      "kind": "opinion",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "01:00:05",
+      "quote": "We need to be able to give them some certainty",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "OPEC+ production increase for June 2025, after the same in May", "value": "400,000", "unit": "barrels per day", "as_of": "2025-06", "region": "Global", "speaker": "Michael Bradley", "at": "00:03:09"},
+    {"metric": "DOE grants to lithium brine projects in the Smackover, two of this size", "value": "225", "unit": "$ million each", "as_of": "2024", "region": "United States", "speaker": "Ashley Zumwalt-Forbes", "at": "00:08:04"},
+    {"metric": "Mining projects given faster federal permitting", "value": "about 20", "unit": "projects", "as_of": "2025-05", "region": "United States", "speaker": "Ashley Zumwalt-Forbes", "at": "00:11:41"},
+    {"metric": "45X production credit as cited for critical minerals", "value": "10", "unit": "percent", "as_of": "2025", "region": "United States", "speaker": "Ashley Zumwalt-Forbes", "at": "00:21:06"},
+    {"metric": "US tariff on graphite, as recalled", "value": "25", "unit": "percent", "as_of": "2024", "region": "United States", "speaker": "Ashley Zumwalt-Forbes", "at": "00:31:02"},
+    {"metric": "Value of US critical material stockpiles during the Cold War", "value": "50", "unit": "$ billion", "as_of": null, "region": "United States", "speaker": "Ashley Zumwalt-Forbes", "at": "00:35:25"},
+    {"metric": "Value of US critical material stockpiles today", "value": "800", "unit": "$ million", "as_of": "2025", "region": "United States", "speaker": "Ashley Zumwalt-Forbes", "at": "00:35:25"},
+    {"metric": "Minerals named in the US-Ukraine agreement, including oil and gas", "value": "55", "unit": "minerals", "as_of": "2025-05", "region": "Ukraine", "speaker": "Ashley Zumwalt-Forbes", "at": "00:42:25"}
+  ],
+  "mental_models": [
+    {
+      "name": "Margin at every link",
+      "explanation": "A supply chain split among separate owners has to pay a profit at each step. An integrated rival needs one profit for the whole chain, or none if the goal is market share. Permits do not change that gap.",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:25:09"
+    },
+    {
+      "name": "The choke point needs a customer",
+      "explanation": "Fixing the narrow middle of a chain helps only if someone downstream can buy the product. If the only buyer is the rival, new processing capacity ends as a stockpile question.",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:35:25"
+    },
+    {
+      "name": "The third owner makes the money",
+      "explanation": "An industry saying: the first two owners of a mine go bankrupt and the third earns the return. It warns early investors that geology, cost and time risk fall on them.",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:49:35"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The first commercial plants for direct lithium extraction in the US will start up between late 2025 and 2026.",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:11:41",
+      "quote": "We're going to start seeing those come online through the end of 2025 and into 2026",
+      "deadline": "2026-12"
+    },
+    {
+      "text": "No major investment decisions in US critical minerals will be made before the 2025 budget reconciliation law is completed.",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:23:07",
+      "quote": "I genuinely don't think we'll see major investment decisions in advance of reconciliation being completed",
+      "deadline": null
+    },
+    {
+      "text": "Within 12 to 18 months of May 2025 the Department of Defense will have made clear progress on modular refining of niche materials such as heavy rare earths.",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "01:00:05",
+      "quote": "I really expect to see quite a bit of progress on um, Department of Defense",
+      "deadline": "2026-11"
+    },
+    {
+      "text": "Private companies will not pay for mineral exploration in Ukraine in the near term; the best case is that something happens a decade from now.",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:40:24",
+      "quote": "best case scenario is something happens a decade from now",
+      "deadline": "2035"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether permitting reform solves the minerals problem",
+      "position": "Permitting is an enormous problem, but the missing piece is the middle of the supply chain and its economics.",
+      "against": "A strategy built on permitting alone, which she links to the Trump administration's focus",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:33:25"
+    },
+    {
+      "topic": "Going it alone on critical minerals",
+      "position": "The US lacks the resources, skills and know-how to do this by itself and needs to source and process with friendly countries as well.",
+      "against": "A reading of America First that means full self-sufficiency",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:15:18"
+    },
+    {
+      "topic": "Funds that refuse to invest in mining because it is dirty",
+      "position": "Staying out only removes any influence over how materials are mined, while the same funds still use them.",
+      "against": "Clean energy investors and limited partners who exclude mining",
+      "speaker": "Ashley Zumwalt-Forbes",
+      "at": "00:48:01"
+    }
+  ],
+  "concepts": [
+    "Applicable Critical Mineral", "Reshoring", "First-of-a-Kind Plant", "Section 232 Tariff",
+    "Project Certainty", "Tight Oil", "Shale Treadmill", "Capital Discipline", "Required Production"
+  ],
+  "new_concepts": [
+    {
+      "name": "Direct Lithium Extraction",
+      "definition": "Methods that pull lithium out of brine with sorbents, membranes or solvents instead of evaporation ponds, used in projects such as those in the Smackover formation.",
+      "aliases": ["DLE", "lithium brine extraction"]
+    },
+    {
+      "name": "Critical Mineral Processing",
+      "definition": "The midstream steps that turn ore or concentrate into refined metal, oxide or battery and magnet material, where China holds most of the capacity.",
+      "aliases": ["critical minerals refining", "midstream minerals processing"]
+    },
+    {
+      "name": "Critical Mineral Stockpile",
+      "definition": "A government reserve of materials needed for defense and industry, such as rare earths, antimony and tungsten, held against supply cuts and sometimes used to guarantee demand.",
+      "aliases": ["national defense stockpile", "strategic minerals stockpile"]
+    }
+  ],
+  "entities": [
+    {"name": "US Department of Energy", "kind": "agency"},
+    {"name": "US Department of Defense", "kind": "agency"},
+    {"name": "Inflation Reduction Act", "kind": "law"},
+    {"name": "Infrastructure Investment and Jobs Act", "kind": "law"},
+    {"name": "Advanced Manufacturing Production Credit", "kind": "law"},
+    {"name": "One Big Beautiful Bill Act", "kind": "law"},
+    {"name": "Section 232 of the Trade Expansion Act", "kind": "law"},
+    {"name": "US-Ukraine Minerals Agreement", "kind": "event"},
+    {"name": "OPEC+", "kind": "organization"},
+    {"name": "Diamondback Energy", "kind": "company"},
+    {"name": "Coterra Energy", "kind": "company"},
+    {"name": "Standard Lithium", "kind": "company"},
+    {"name": "ExxonMobil", "kind": "company"},
+    {"name": "Black Mountain Metals", "kind": "company"},
+    {"name": "Ashley Zumwalt-Forbes", "kind": "person"},
+    {"name": "Maynard Holt", "kind": "person"},
+    {"name": "Michael Bradley", "kind": "person"},
+    {"name": "Donald Trump", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "other", "title": "Letter to stockholders, May 2025", "author": "Diamondback Energy", "at": "00:01:08"}
+  ],
+  "open_questions": [
+    "Did US onshore oil production peak in 2025, as Diamondback's letter said was likely?",
+    "She ties 45X eligibility to the USGS list. Does the credit follow that list or a list written into the statute?",
+    "She names Section 232 as the tool for the graphite tariff. Which authority was used, and what rate applied?",
+    "Who buys US-refined rare earth metal if magnet plants outside China are not built at the same time?",
+    "How large would a tariff or price floor have to be to survive a matching Chinese price cut?",
+    "How are the $50 billion and $800 million stockpile values measured, and are they adjusted for inflation?"
+  ]
+}

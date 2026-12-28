@@ -1,0 +1,290 @@
+{
+  "episode_id": "solar-maverick-2025-06-03-smp-213-unlocking-energy-storage-value",
+  "one_liner": "Brattle's Serena Patel names two PJM market changes that would help batteries most: let them bid the opportunity cost of discharging early, and pay for ramping and uncertainty reserves instead of out-of-market fixes.",
+  "summary": "In a live interview at a mid-Atlantic solar and storage conference in May 2025, Benoy Thanjan asks Serena Patel about a Brattle report on energy storage market design, written for the American Clean Power Association. Patel says the authors picked reforms that can be acted on now and give storage developers the most value for the least effort. For PJM two stand out. The first is opportunity cost bidding. A battery has limited duration, so energy sold in a low-price hour cannot be sold in a later high-price hour. That lost sale is a real cost, but PJM's market power rules, written for conventional generators, do not let batteries put it in their offers. Other grid operators have found ways to control market power and still allow it. The second is new reserve products for uncertainty and for ramps. Today operators often handle uncertainty by paying generators outside the market to stay online, which is costly and suppresses the price signals that would reward flexible resources. Patel adds a third idea that is not strictly market design: when a large plant retires and leaves a local reliability gap, PJM could run an all-source competition instead of paying the plant to stay under an expensive contract while transmission is built. She does not know how long the changes would take, but says PJM has shown interest in the reserves, has a task force on them and can copy lessons from other operators. She urges developers to join the stakeholder process.",
+  "why_it_matters": "It gives a compact explanation of why a battery's true cost in an hour is the later sale it gives up, and why offer rules built on fuel cost miss that. The report was paid for by a clean power trade association, no dollar value is given for either reform, and the market power concern behind PJM's rule is mentioned but not argued.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "wholesale-design",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Serena Patel",
+      "role": "Energy Research Associate",
+      "org": "The Brattle Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:05",
+      "title": "How the reforms were chosen",
+      "summary": "Changes that can be acted on now and give storage the most value for the least effort."
+    },
+    {
+      "at": "00:04:13",
+      "title": "Opportunity cost bidding",
+      "summary": "Batteries should be able to reflect the later high-price sale they give up, which PJM rules prevent."
+    },
+    {
+      "at": "00:06:21",
+      "title": "Reserves for ramps and uncertainty",
+      "summary": "Market products would replace costly out-of-market payments that suppress prices."
+    },
+    {
+      "at": "00:09:27",
+      "title": "Timeline and how to take part",
+      "summary": "No firm timeline, but PJM has a task force and can learn from other operators."
+    },
+    {
+      "at": "00:11:30",
+      "title": "All-source procurement for local reliability",
+      "summary": "A competition could replace expensive contracts that keep retiring plants running."
+    },
+    {
+      "at": "00:13:40",
+      "title": "Audience question on battery size",
+      "summary": "Distribution-level and transmission-level batteries relieve congestion in different places."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A battery's cost of selling in a given hour includes the later high-price sale it gives up, because its duration is limited and energy discharged early is no longer available at the peak.",
+      "kind": "mechanism",
+      "speaker": "Serena Patel",
+      "at": "00:05:16",
+      "quote": "discharging their entire battery in this low price periods, then you forego the opportunity to sell at the high price periods",
+      "concepts": [
+        "Energy Arbitrage",
+        "Storage Duration",
+        "Value of Stored Energy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of May 2025, PJM's market power mitigation rules did not let batteries include their opportunity cost in energy offers, according to Brattle's report for the American Clean Power Association.",
+      "kind": "fact",
+      "speaker": "Serena Patel",
+      "at": "00:05:16",
+      "quote": "because of market mitigation rules in PJM, they aren't allowed to do that",
+      "concepts": [
+        "Value of Stored Energy",
+        "Market Power Mitigation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's offer rules disadvantage storage by origin rather than intent: they were written to control the market power of traditional generators, whose costs work differently.",
+      "kind": "mechanism",
+      "speaker": "Serena Patel",
+      "at": "00:05:16",
+      "quote": "these market rules are built off of mitigating market power for traditional generators",
+      "concepts": [
+        "Market Power Mitigation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Other US grid operators have found ways to address market power and still let storage reflect its opportunity cost, which Brattle offers to PJM as models.",
+      "kind": "fact",
+      "speaker": "Serena Patel",
+      "at": "00:05:16",
+      "quote": "how other RTOs had also dealt with market power, but allowed storage resources to reflect their opportunity costs today",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Value of Stored Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Two new PJM reserve products, one for forecast uncertainty and one for expected ramps, would give storage an additional revenue stream for flexibility that Patel says is undervalued today.",
+      "kind": "opinion",
+      "speaker": "Serena Patel",
+      "at": "00:06:21",
+      "quote": "storage be able to get paid and compensated for the flexibilities that they provide to the system",
+      "concepts": [
+        "Ramp Capability Product",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Paying generators outside the market to stay online for reliability is costly and suppresses price signals, which weakens the reward for flexible resources such as batteries.",
+      "kind": "mechanism",
+      "speaker": "Serena Patel",
+      "at": "00:07:25",
+      "quote": "it's very costly to just pay these generators out of market",
+      "concepts": [
+        "Uplift",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar, wind and storage make up, by Patel's rough recollection, 90% of new connections in PJM, so variability will grow in predictable ways, such as sunset, and in uncertain ones.",
+      "kind": "number",
+      "speaker": "Serena Patel",
+      "at": "00:06:21",
+      "quote": "essentially with solar and storage and wind, you know, being, I don't know, 90% of their connections",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "When a large PJM plant retires, the local reliability gap is filled with new transmission, and the old plant gets an expensive reliability must-run contract in the meantime, at consumers' cost.",
+      "kind": "mechanism",
+      "speaker": "Serena Patel",
+      "at": "00:12:37",
+      "quote": "they give a quite expensive contract to the generator that was there",
+      "concepts": [
+        "Reliability Must-Run",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Brattle suggests that PJM consider all-source competitive procurement and a longer notice period, now about three months as Patel recalls, so that storage and other options can compete to meet local reliability needs.",
+      "kind": "opinion",
+      "speaker": "Serena Patel",
+      "at": "00:11:30",
+      "quote": "maybe PJM should consider all source procurement thing, like competitive processes for dealing with the reliability solutions",
+      "concepts": [
+        "Reliability Must-Run",
+        "Competitive Transmission Process"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Patel does not know how long the PJM reforms would take, but says they were chosen as implementable this decade and that PJM has a task force and has shown interest in new reserves.",
+      "kind": "opinion",
+      "speaker": "Serena Patel",
+      "at": "00:10:28",
+      "quote": "we thought these are the ones that are implementable at least this decade",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators understand that current markets undervalue flexibility, Patel says, but the result also depends on storage developers taking part in the stakeholder process.",
+      "kind": "opinion",
+      "speaker": "Serena Patel",
+      "at": "00:08:25",
+      "quote": "it's systematically undervaluing flexible resources",
+      "concepts": [
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries on the distribution grid can relieve local congestion and join virtual power plants, while utility-scale ones can relieve transmission congestion and may sit next to large new loads.",
+      "kind": "opinion",
+      "speaker": "Serena Patel",
+      "at": "00:13:40",
+      "quote": "alleviating some kind of distribution level congestions, also participating in virtual power plans",
+      "concepts": [
+        "Virtual Power Plant",
+        "Co-Location",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of solar, wind and storage in new PJM connections, rough recollection",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2025-05",
+      "region": "PJM",
+      "speaker": "Serena Patel",
+      "at": "00:06:21"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A battery's fuel is the sale it gives up",
+      "explanation": "A conventional plant's offer is built on fuel. A battery's real cost in any hour is the best later price it can no longer reach once it is empty, so rules that only accept physical costs misprice it.",
+      "speaker": "Serena Patel",
+      "at": "00:05:16"
+    },
+    {
+      "name": "Buy the service, not the exception",
+      "explanation": "If an operator keeps paying plants outside the market for the same need, that need should become a product. Then the price shows its value and any resource that can provide it can compete.",
+      "speaker": "Serena Patel",
+      "at": "00:07:25"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Keeping retiring plants for local reliability",
+      "position": "An open competition with a longer notice period could find lower-cost solutions than a must-run contract plus new transmission.",
+      "against": "PJM's current process for local reliability needs after a retirement",
+      "speaker": "Serena Patel",
+      "at": "00:12:37"
+    }
+  ],
+  "concepts": [
+    "Energy Arbitrage",
+    "Value of Stored Energy",
+    "Storage Duration",
+    "Market Power Mitigation",
+    "Revenue Stacking",
+    "Reliability Must-Run",
+    "Scarcity Pricing",
+    "Virtual Power Plant",
+    "Battery Energy Storage System",
+    "Uplift",
+    "Ramp Capability Product"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "NYISO",
+      "kind": "market"
+    },
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Serena Patel",
+      "kind": "person"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "kind": "person"
+    },
+    {
+      "name": "Mid-Atlantic Solar and Storage Industries Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Reserve Certainty Senior Task Force",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Energy Storage Market Design Reforms: A Roadmap to Unlock the Potential of Energy Storage",
+      "author": "The Brattle Group for the American Clean Power Association",
+      "at": "00:07:25"
+    }
+  ],
+  "open_questions": [
+    "How much would opportunity cost bidding add to a PJM battery's revenue, and how much would it cost consumers?",
+    "How would PJM tell a genuine opportunity cost from an attempt to withhold supply?",
+    "How large would the new ramping and uncertainty reserves be, and how soon would batteries saturate them?",
+    "How long a notice period would let storage compete to replace a retiring plant?"
+  ]
+}

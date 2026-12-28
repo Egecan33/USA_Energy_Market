@@ -1,0 +1,732 @@
+{
+  "episode_id": "petronerds-2026-07-12-oil-markets-iran-china-and-the",
+  "one_liner": "Trisha Curtis argues that Iran's hold on Hormuz is fading as crude finds other routes, and that China can cut imports because it had been stockpiling, so world oil demand was probably overstated.",
+  "summary": "Recorded on July 9, 2026, with WTI near $72 and the ceasefire with Iran broken, this is a conversation between Trisha Curtis of PetroNerds and Jason Isaac, who heads the American Energy Institute, an advocacy group where Curtis is also chief economist. Curtis starts from producer incentives: Gulf states live on oil revenue, so high prices and a closed strait push them to move crude by shuttle ship, truck and pipeline. She reads the June price slide as a sign that crude was getting out, and Iran's new strikes as desperation. Isaac adds that new pipelines will make the strait matter less within months. On the Strategic Petroleum Reserve, both stress that the 2026 release was an exchange, to be repaid with a premium, not a sale. Curtis says the drawdown tracked US crude exports and capped prices in April and May, but at 319 million barrels the reserve must be refilled, which she thinks helps put a floor under prices. Her sharpest claim concerns China. She does not think it is drawing on stocks to any material degree; she thinks it had been adding three to five million barrels a day and simply stopped, so true world demand was nearer 100 than 104 million barrels a day. The second half is mostly advocacy: Isaac welcomes the World Bank dropping its climate finance target, attacks climate lawsuits and fuel taxes, and objects to Texas transmission lines whose cost falls on ratepayers. Curtis argues that the Permian needs gas takeaway and local power plants, and that flaring limits should have been lifted during the price spike. No opposing view is heard.",
+  "why_it_matters": "If Curtis is right about China, the cushion that kept prices down in 2026 was a pause in stockpiling, and it could reverse when Beijing returns to the market. Her case rests on inference from trade data, since China does not publish its stocks the way the US does, and she names no source for her demand range. The reserve arithmetic is easier to check and gives a concrete buyer to watch at lower prices.",
+  "signal": 3,
+  "pillars": [
+    "oil-refined-products",
+    "natural-gas",
+    "environmental-markets",
+    "federal-policy-tax",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Jason Isaac",
+      "role": "Head of the institute; former Texas state representative",
+      "org": "American Energy Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:04",
+      "title": "Market snapshot and renewed conflict",
+      "summary": "Prices on July 9, 2026, the end of the ceasefire and Iranian attacks on ships and US bases."
+    },
+    {
+      "at": "00:04:09",
+      "title": "How crude left the Gulf",
+      "summary": "Escorts, shuttle vessels, trucks and pipelines moved crude while the strait was called closed."
+    },
+    {
+      "at": "00:10:30",
+      "title": "Shadow fleets, Russia and Ukraine",
+      "summary": "Ukraine hits tankers and refineries, but Russia earned more from high prices and gets products back from India."
+    },
+    {
+      "at": "00:15:46",
+      "title": "The petroleum reserve as an exchange",
+      "summary": "The 2026 release is a loan of barrels with a premium, and its drawdown fed US exports."
+    },
+    {
+      "at": "00:24:08",
+      "title": "Africa, lawsuits and corruption",
+      "summary": "Isaac criticizes a European suit against a Ugandan pipeline; Curtis warns about corruption and Chinese influence."
+    },
+    {
+      "at": "00:28:28",
+      "title": "China's stockpile and true demand",
+      "summary": "Curtis argues China stopped adding to stocks instead of drawing them down, and that agencies overstate its demand."
+    },
+    {
+      "at": "00:34:46",
+      "title": "Development finance and climate policy",
+      "summary": "World Bank and Export-Import Bank changes, European heat and the RCP 8.5 scenario."
+    },
+    {
+      "at": "00:42:20",
+      "title": "Fuel taxes and climate litigation",
+      "summary": "California's fuel cost stack and suits against oil companies in several states."
+    },
+    {
+      "at": "00:45:32",
+      "title": "Texas grid, transmission and Permian gas",
+      "summary": "Objections to long transmission lines, short batteries and power purchase agreements, and a call for gas plants in the Permian."
+    },
+    {
+      "at": "00:52:54",
+      "title": "Craig, solar and closing remarks",
+      "summary": "Curtis uses the Craig coal plant and a nearby solar field to argue that renewables raise bills."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Curtis argues that oil keeps moving even when the Strait of Hormuz is called closed: Gulf states depend on oil revenue, so when prices are high and exports are blocked they will find some way to get crude out.",
+      "kind": "mechanism",
+      "speaker": "Trisha Curtis",
+      "at": "00:05:17",
+      "quote": "they're gonna find a way to get the crude out because they need that revenue",
+      "concepts": [
+        "Hormuz Bypass"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During the 2026 Iran war, crude left the Persian Gulf by shuttle: smaller ships loaded from large tankers waiting inside the strait and carried the oil to waters off Fujairah, where it went onto bigger vessels.",
+      "kind": "fact",
+      "speaker": "Trisha Curtis",
+      "at": "00:05:17",
+      "quote": "we started seeing the shuttling of taking smaller ships",
+      "concepts": [
+        "Hormuz Bypass",
+        "Very Large Crude Carrier"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Curtis reads the June 2026 fall in oil prices, before the US-Iran memorandum was signed, as evidence that more crude was leaving the Gulf than analysts believed.",
+      "kind": "opinion",
+      "speaker": "Trisha Curtis",
+      "at": "00:06:23",
+      "quote": "when you saw pressure on oil prices in June, it was telling you that there's crude moving",
+      "concepts": [
+        "Hormuz Bypass"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Curtis says Iran loses leverage over oil flows with each day of conflict, because Gulf pipelines already run above nameplate capacity and the UAE is building more; she believes Saudi Arabia is too.",
+      "kind": "mechanism",
+      "speaker": "Trisha Curtis",
+      "at": "00:08:25",
+      "quote": "Iran loses their leverage in this conflict because pipelines are getting built",
+      "concepts": [
+        "Hormuz Bypass"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Russia's shadow fleet numbers well over a thousand vessels, so Curtis thinks Ukraine must hit many more tankers before the attacks bite, though she calls the effort meaningful over time.",
+      "kind": "number",
+      "speaker": "Trisha Curtis",
+      "at": "00:11:38",
+      "quote": "Russia has a massive shadow fleet of vessels at like well over a thousand",
+      "concepts": [
+        "Dark Fleet"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Curtis says Russia doubled its oil revenue in March 2026 because the Iran war raised prices, which repaired much of its fiscal strain even as Ukraine damaged its refineries.",
+      "kind": "number",
+      "speaker": "Trisha Curtis",
+      "at": "00:14:44",
+      "quote": "they doubled their revenues from oil in the month of March because of the war",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "India refined about 2.5 million barrels a day of Russian crude in June 2026, by Curtis's recollection, and sent refined product back to Russia, which softened the effect of Ukrainian strikes on Russian refineries.",
+      "kind": "number",
+      "speaker": "Trisha Curtis",
+      "at": "00:14:44",
+      "quote": "I think it was two and a half million barrels a day last month",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2026 US Strategic Petroleum Reserve release was structured as a loan: companies that take crude must return a higher grade plus a premium that Isaac recalls as 15 to 25 percent, depending on timing over the next two years.",
+      "kind": "mechanism",
+      "speaker": "Jason Isaac",
+      "at": "00:16:50",
+      "quote": "we're not selling the oil, we're loaning it",
+      "concepts": [
+        "Strategic Petroleum Reserve Exchange"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US share of the coordinated emergency oil release announced in March 2026 was 172 million barrels out of about 400 million worldwide, arranged with the International Energy Agency.",
+      "kind": "number",
+      "speaker": "Trisha Curtis",
+      "at": "00:17:50",
+      "quote": "releasing 172 million barrels of a 400 million barrel global release",
+      "concepts": [
+        "Strategic Petroleum Reserve Exchange"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Curtis charted weekly reserve drawdowns against US crude exports and sees them moving together: exchange barrels went onto tankers that would otherwise have gone to the Middle East, which helped cap prices in April and May 2026.",
+      "kind": "mechanism",
+      "speaker": "Trisha Curtis",
+      "at": "00:19:56",
+      "quote": "you can chart that with US crude oil exports on a weekly basis, and there's a direct correlation",
+      "concepts": [
+        "Strategic Petroleum Reserve Exchange"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US Strategic Petroleum Reserve held 319 million barrels in the latest June 2026 data Curtis had seen, and she warns that the market will read a low level as less room to respond to the next conflict.",
+      "kind": "number",
+      "speaker": "Trisha Curtis",
+      "at": "00:21:01",
+      "quote": "we're at 319 million barrels as of the latest data",
+      "concepts": [
+        "Strategic Petroleum Reserve Exchange"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Curtis sees something of a floor under oil prices, partly because emptied strategic reserves must be refilled: at prices in the $50s or low $60s, governments would have a good opportunity to buy.",
+      "kind": "opinion",
+      "speaker": "Trisha Curtis",
+      "at": "00:23:06",
+      "quote": "I do think there's kind of a floor on oil prices, partly because of the SPR a little bit",
+      "concepts": [
+        "Strategic Petroleum Reserve Exchange"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If the oil glut that analysts announced after the June 2026 memorandum is real, Curtis says, the world may not need Iran's roughly five million barrels a day; she is not sure the glut is completely true.",
+      "kind": "opinion",
+      "speaker": "Trisha Curtis",
+      "at": "00:22:02",
+      "quote": "it means that the five million barrels a day that Iran was producing, we may not need",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Curtis disputes the common view that China drew down oil stocks during the 2026 war. She believes it had been stockpiling three to five million barrels a day for several years and could cut imports simply by no longer adding.",
+      "kind": "opinion",
+      "speaker": "Trisha Curtis",
+      "at": "00:29:29",
+      "quote": "I do not think that China is dipping into their stockpiles",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "If China's extra imports went into storage, Curtis reasons, world oil consumption before the war was probably nearer 100 million barrels a day than the 104 million commonly cited.",
+      "kind": "opinion",
+      "speaker": "Trisha Curtis",
+      "at": "00:30:33",
+      "quote": "the world demand was probably not 104 million barrels a day",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Curtis puts Chinese oil demand somewhere between 13 and 16 million barrels a day, below the 17 million she attributes to the IEA and others, and suspects China also produces more than it reports. She cites no dataset.",
+      "kind": "number",
+      "speaker": "Trisha Curtis",
+      "at": "00:33:41",
+      "quote": "It's not 17 million barrels a day, as the IEA and everyone contends",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Iran was sending China about two million barrels a day before the war, and Curtis says trade data hid it by listing the barrels as exports from Malaysia or Oman. Her aside that Malaysia produces no crude is an overstatement.",
+      "kind": "fact",
+      "speaker": "Trisha Curtis",
+      "at": "00:28:28",
+      "quote": "Iran was exporting two million barrels a day to to China",
+      "concepts": [
+        "Dark Fleet"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "China exported over a million barrels a day of gasoline, diesel and jet fuel before the conflict and then cut that sharply; Curtis thinks it now releases cargoes case by case where it gains leverage.",
+      "kind": "number",
+      "speaker": "Trisha Curtis",
+      "at": "00:31:35",
+      "quote": "they were exporting over a million barrels a day of refined product pre-conflict",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Isaac says the World Bank is dropping its goal of devoting 45 percent of its funding to climate projects, and credits pressure from the Trump administration; the bank itself said the goal had been met.",
+      "kind": "fact",
+      "speaker": "Jason Isaac",
+      "at": "00:34:46",
+      "quote": "abandon their goals to devote 45% of their funding resources to so-called climate change projects",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Isaac adds up California's gasoline charges as $1.40 a gallon in fuel tax, 25 cents for the low carbon fuel standard and 37 cents for renewable fuel standards, just over $2 in total. He counts the two standards as climate taxes.",
+      "kind": "number",
+      "speaker": "Jason Isaac",
+      "at": "00:43:29",
+      "quote": "it's a dollar 40 is their fuel tax",
+      "concepts": [
+        "Low Carbon Fuel Standard Credit"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Texas plans more than 2,500 miles of high-voltage transmission at an initial cost Isaac puts at $33 billion. He objects that ratepayers will pay when the generators or the end users asking for it should.",
+      "kind": "opinion",
+      "speaker": "Jason Isaac",
+      "at": "00:48:46",
+      "quote": "They're going to cost $33 billion initially. And guess who pays for it?",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Cost Causation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Curtis says too little gas takeaway in the Permian Basin penalizes oil producers: some lost hundreds of thousands of dollars paying to have gas taken away, just as high oil prices told them to produce more.",
+      "kind": "mechanism",
+      "speaker": "Trisha Curtis",
+      "at": "00:47:43",
+      "quote": "they were paying to take this gas away",
+      "concepts": [
+        "Associated Natural Gas",
+        "Takeaway Capacity",
+        "Negative Gas Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Curtis argues that Permian flaring limits should have been lifted for about a month at the height of the 2026 conflict, so that smaller operators short of gas takeaway could raise oil output.",
+      "kind": "opinion",
+      "speaker": "Trisha Curtis",
+      "at": "00:51:52",
+      "quote": "lifting flaring restrictions would have been a smart move",
+      "concepts": [
+        "Associated Natural Gas",
+        "Takeaway Capacity"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Isaac says a corporate power purchase agreement does not deliver solar power to the buyer: Microsoft contracts with a Virginia solar farm, but the electricity goes to the grid and Microsoft draws from the grid.",
+      "kind": "mechanism",
+      "speaker": "Jason Isaac",
+      "at": "00:49:48",
+      "quote": "that electricity is getting put on the grid when it's producing electricity",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Isaac claims that Texas batteries, which he says last two hours at most, sometimes charge during peak demand because subsidies let them pay high prices. He offers no data on air.",
+      "kind": "opinion",
+      "speaker": "Jason Isaac",
+      "at": "00:49:48",
+      "quote": "batteries are actually charging during those peak demand times",
+      "concepts": [
+        "Storage Duration",
+        "Energy Arbitrage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "US crude output reached 13.94 million barrels a day in April 2026, which Curtis presents as producers answering $100 oil even while Permian gas takeaway was constrained.",
+      "kind": "number",
+      "speaker": "Trisha Curtis",
+      "at": "00:18:52",
+      "quote": "in the month of April, we were producing 13.94 million barrels of day of crude oil",
+      "concepts": [
+        "Takeaway Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Isaac says the UN climate panel withdrew the RCP 8.5 worst-case scenario in April 2026 as implausible, after nearly 20,000 papers and articles had used it since 2017, and that his institute has tracked over 76 uses since.",
+      "kind": "fact",
+      "speaker": "Jason Isaac",
+      "at": "00:40:10",
+      "quote": "this climate model was completely impossible, implausible, not going to happen",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "The Craig coal plant in Colorado stays open on successive 90-day Department of Energy extensions, and Curtis says not knowing whether it will be shut is a serious matter for a town that depends on its jobs and power.",
+      "kind": "fact",
+      "speaker": "Trisha Curtis",
+      "at": "00:52:54",
+      "quote": "they don't know if this power plant's gonna get shut off or not",
+      "concepts": [
+        "Stay-Open Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Curtis believes wind, solar and batteries have a lot to do with rising US electricity prices, because of what they cost once built into the grid. She gives no figures for it.",
+      "kind": "opinion",
+      "speaker": "Trisha Curtis",
+      "at": "00:53:55",
+      "quote": "they are not free and they're very expensive once you put them into the grid",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "WTI crude price",
+      "value": "71.96",
+      "unit": "$/bbl",
+      "as_of": "2026-07-09",
+      "region": "United States",
+      "speaker": "Trisha Curtis",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "Brent crude price",
+      "value": "76",
+      "unit": "$/bbl",
+      "as_of": "2026-07-09",
+      "region": "Global",
+      "speaker": "Trisha Curtis",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "Henry Hub natural gas price",
+      "value": "3",
+      "unit": "$/Mcf",
+      "as_of": "2026-07-09",
+      "region": "United States",
+      "speaker": "Trisha Curtis",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "Crude flow once the strait began to reopen",
+      "value": "17 to 19",
+      "unit": "million b/d",
+      "as_of": "2026",
+      "region": "Strait of Hormuz",
+      "speaker": "Trisha Curtis",
+      "at": "00:06:23"
+    },
+    {
+      "metric": "Cargo of a very large crude carrier",
+      "value": "2",
+      "unit": "million barrels",
+      "as_of": null,
+      "region": "Global",
+      "speaker": "Trisha Curtis",
+      "at": "00:06:23"
+    },
+    {
+      "metric": "Vessels in Russia's shadow fleet",
+      "value": "well over 1,000",
+      "unit": "vessels",
+      "as_of": "2026-07",
+      "region": "Russia",
+      "speaker": "Trisha Curtis",
+      "at": "00:11:38"
+    },
+    {
+      "metric": "Russian crude refined in India",
+      "value": "about 2.5",
+      "unit": "million b/d",
+      "as_of": "2026-06",
+      "region": "India",
+      "speaker": "Trisha Curtis",
+      "at": "00:14:44"
+    },
+    {
+      "metric": "Reserve sale under the Biden administration",
+      "value": "about 180",
+      "unit": "million barrels",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Jason Isaac",
+      "at": "00:16:50"
+    },
+    {
+      "metric": "Exchange premium owed on borrowed reserve crude",
+      "value": "15 to 25",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jason Isaac",
+      "at": "00:16:50"
+    },
+    {
+      "metric": "US share of the coordinated release",
+      "value": "172 of 400",
+      "unit": "million barrels",
+      "as_of": "2026-03",
+      "region": "Global",
+      "speaker": "Trisha Curtis",
+      "at": "00:17:50"
+    },
+    {
+      "metric": "US crude oil production",
+      "value": "13.94",
+      "unit": "million b/d",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Trisha Curtis",
+      "at": "00:18:52"
+    },
+    {
+      "metric": "Strategic Petroleum Reserve level",
+      "value": "319",
+      "unit": "million barrels",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Trisha Curtis",
+      "at": "00:21:01"
+    },
+    {
+      "metric": "Iranian crude exports to China before the war",
+      "value": "2",
+      "unit": "million b/d",
+      "as_of": null,
+      "region": "China",
+      "speaker": "Trisha Curtis",
+      "at": "00:28:28"
+    },
+    {
+      "metric": "Chinese stockpiling rate over several years, Curtis's estimate",
+      "value": "3 to 5",
+      "unit": "million b/d",
+      "as_of": null,
+      "region": "China",
+      "speaker": "Trisha Curtis",
+      "at": "00:29:29"
+    },
+    {
+      "metric": "Chinese refined product exports before the conflict",
+      "value": "over 1",
+      "unit": "million b/d",
+      "as_of": null,
+      "region": "China",
+      "speaker": "Trisha Curtis",
+      "at": "00:31:35"
+    },
+    {
+      "metric": "Damages sought in the Multnomah County climate suit",
+      "value": "51",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": "Oregon",
+      "speaker": "Jason Isaac",
+      "at": "00:44:29"
+    },
+    {
+      "metric": "Initial cost of the Texas high-voltage transmission plan",
+      "value": "33",
+      "unit": "billion $",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Jason Isaac",
+      "at": "00:48:46"
+    },
+    {
+      "metric": "US natural gas production",
+      "value": "136",
+      "unit": "Bcf/d",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Trisha Curtis",
+      "at": "00:53:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Leverage decays as bypasses are built",
+      "explanation": "Each day a chokepoint stays closed, producers who need the revenue build and fill ways around it, by truck, shuttle ship and pipeline, so the party that controls it holds a weaker card over time.",
+      "speaker": "Trisha Curtis",
+      "at": "00:08:25"
+    },
+    {
+      "name": "Stopping a build looks like falling demand",
+      "explanation": "When a large importer cuts purchases quickly without pain, ask whether it had been filling storage. The size of the painless cut hints at how much past demand was stockpiling.",
+      "speaker": "Trisha Curtis",
+      "at": "00:30:33"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Isaac does not expect oil prices to return above $100 a barrel after the July 2026 renewal of the Iran conflict.",
+      "speaker": "Jason Isaac",
+      "at": "00:03:07",
+      "quote": "I don't think they go back up over a hundred like they were",
+      "deadline": null
+    },
+    {
+      "text": "New Gulf pipelines will be finished within months, not years, and shippers will stop relying on the Strait of Hormuz for oil.",
+      "speaker": "Jason Isaac",
+      "at": "00:03:07",
+      "quote": "they're gonna finish these pipelines and people are gonna stop shipping oil through there",
+      "deadline": null
+    },
+    {
+      "text": "Japan will refill the oil stocks it released during the 2026 conflict.",
+      "speaker": "Trisha Curtis",
+      "at": "00:31:35",
+      "quote": "Japan will refill their stocks",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether China drew down its oil stocks in 2026",
+      "position": "China mostly stopped adding to stocks; it is not dipping into them to any material degree.",
+      "against": "Stu Turley and others who say China is using its stockpile",
+      "speaker": "Trisha Curtis",
+      "at": "00:29:29"
+    },
+    {
+      "topic": "Level of Chinese oil demand",
+      "position": "Demand is well under 17 million barrels a day, and China had been storing the difference.",
+      "against": "The IEA and other forecasters",
+      "speaker": "Trisha Curtis",
+      "at": "00:33:41"
+    },
+    {
+      "topic": "Whether oil would flow once the strait opened",
+      "position": "Producers with full tankers would move them at once, and they did.",
+      "against": "Television analysts who predicted lasting delays, including from barnacles on idle hulls",
+      "speaker": "Trisha Curtis",
+      "at": "00:06:23"
+    },
+    {
+      "topic": "All-of-the-above energy policy in Texas",
+      "position": "Texas should favor affordable and reliable sources, which Isaac lists as gas, coal and nuclear.",
+      "against": "Texas leaders who want all forms of energy",
+      "speaker": "Jason Isaac",
+      "at": "00:47:43"
+    }
+  ],
+  "concepts": [
+    "Hormuz Bypass",
+    "Very Large Crude Carrier",
+    "Strategic Petroleum Reserve Exchange",
+    "Low Carbon Fuel Standard Credit",
+    "Transmission Cost Allocation",
+    "Cost Causation",
+    "Associated Natural Gas",
+    "Takeaway Capacity",
+    "Negative Gas Price",
+    "Power Purchase Agreement",
+    "Renewable Energy Certificate",
+    "Storage Duration",
+    "Energy Arbitrage",
+    "Stay-Open Order",
+    "Energy Affordability"
+  ],
+  "new_concepts": [
+    {
+      "name": "Dark Fleet",
+      "definition": "Tankers that move sanctioned crude outside normal tracking, insurance and reporting, often with relabeled origin.",
+      "aliases": [
+        "shadow fleet",
+        "shadow tanker fleet"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "American Energy Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "PetroNerds",
+      "kind": "company"
+    },
+    {
+      "name": "Trisha Curtis",
+      "kind": "person"
+    },
+    {
+      "name": "Jason Isaac",
+      "kind": "person"
+    },
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    },
+    {
+      "name": "Strait of Hormuz Closure",
+      "kind": "event"
+    },
+    {
+      "name": "June 2026 US-Iran Memorandum of Understanding",
+      "kind": "event"
+    },
+    {
+      "name": "2026 IEA Collective Action",
+      "kind": "event"
+    },
+    {
+      "name": "Strategic Petroleum Reserve",
+      "kind": "organization"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "World Bank",
+      "kind": "organization"
+    },
+    {
+      "name": "Export-Import Bank of the United States",
+      "kind": "agency"
+    },
+    {
+      "name": "Craig Emergency Orders",
+      "kind": "event"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "They Knew, a tracker of RCP 8.5 use",
+      "author": "American Energy Institute",
+      "at": "00:41:16"
+    },
+    {
+      "kind": "dataset",
+      "title": "EIA weekly petroleum data",
+      "author": "Energy Information Administration",
+      "at": "00:17:50"
+    }
+  ],
+  "open_questions": [
+    "What evidence, such as satellite tank data, would separate a Chinese stock draw from a pause in stockpiling?",
+    "At what price and pace will the US and its allies refill their strategic reserves, and will that hold up prices as Curtis expects?",
+    "When will China return to the crude market, and how many barrels a day would it take back?",
+    "How much Gulf export capacity avoids the Strait of Hormuz once the new UAE and Saudi pipelines are finished?",
+    "Who should pay for the Texas high-voltage lines if load growth in West Texas slows?"
+  ]
+}

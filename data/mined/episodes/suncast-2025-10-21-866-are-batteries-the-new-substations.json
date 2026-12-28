@@ -1,0 +1,345 @@
+{
+  "episode_id": "suncast-2025-10-21-866-are-batteries-the-new-substations",
+  "one_liner": "Two Wärtsilä Energy executives argue that batteries are now reliable enough to be bought like substations, and that US markets trail Australia and the UK in paying them for grid stability services.",
+  "summary": "Nico Johnson interviews Tamara de Gruyter, president of energy storage at Wärtsilä, and David Hebert, who leads global sales and strategy there, on a stage at the RE+ event. Both work for a supplier of storage systems and software, and the talk is partly promotional. De Gruyter, five months into the role, says tariffs are a short-term headwind while customers want more services and revenue models, with software as a large part of the value. Hebert describes how storage markets grow up. Almost every new one starts with frequency regulation and one-hour batteries, then moves to combined uses. Australia, the UK and soon Saudi Arabia ask for grid-forming capability, black start, virtual inertia and reactive power. The US is improving, with ERCOT closest to the Australian model, but he has not yet seen really advanced features there. He says the technical gap is small and cites 99% uptime across Wärtsilä's fleet. Data centers are the next step, and here he is careful: the solutions work in power system models, but nobody has built one, so utilities may still ask for a transmission wire. He sees revenue moving to batteries from other assets that already provide these services, pushed by regulation or pulled by developers. Most developers, roughly 80% by his rule of thumb, still just want an offtake contract. Asked what is at stake, he says the grid could go down or development could stop; de Gruyter disagrees and expects the industry to get there. Both end by urging developers to work with suppliers early instead of sending a fixed request for bids.",
+  "why_it_matters": "It gives a simple way to place a storage market by the services it pays for, and it admits a gap in the data center case: the designs exist in models and not yet in the field. The evidence is thin and comes from a vendor, so it is better used as a view of what suppliers want US markets to buy than as proof of performance.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "grid-fundamentals",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Tamara de Gruyter",
+      "role": "President of Energy Storage",
+      "org": "Wärtsilä Energy"
+    },
+    {
+      "name": "David Hebert",
+      "role": "Vice President of Global Sales and Strategy",
+      "org": "Wärtsilä Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:00",
+      "title": "The US storage market in 2025",
+      "summary": "De Gruyter sees tariff headwinds, a maturing market and data centers as an opportunity."
+    },
+    {
+      "at": "00:04:08",
+      "title": "How storage markets mature abroad",
+      "summary": "Hebert traces the path from frequency regulation to stacked and stability services in Australia, the UK and Saudi Arabia."
+    },
+    {
+      "at": "00:07:18",
+      "title": "Virtual inertia and Shetland",
+      "summary": "A plain explanation of synthetic inertia, and batteries as cover for the loss of a subsea cable."
+    },
+    {
+      "at": "00:08:20",
+      "title": "From nice toy to grid asset",
+      "summary": "Fleet uptime and controls have changed utility views, while data center uses are still unbuilt."
+    },
+    {
+      "at": "00:14:33",
+      "title": "Who pays for the services",
+      "summary": "Revenue moves from existing assets to batteries through regulation or through developers who negotiate directly."
+    },
+    {
+      "at": "00:17:43",
+      "title": "What is at stake",
+      "summary": "The guests differ on how likely failure is, then agree that countries will move at different speeds."
+    },
+    {
+      "at": "00:21:00",
+      "title": "Advice to developers",
+      "summary": "Bring the technology provider in early and consider performance-based terms for software."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hebert says grid operators have moved in about ten years from calling batteries a nice toy to buying them like substations and turbines, because the cells, inverters and controls have become reliable enough.",
+      "kind": "opinion",
+      "speaker": "David Hebert",
+      "at": "00:09:22",
+      "quote": "I'm actually buying this, like I'm buying substations and turbines",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wärtsilä reports system-wide uptime of 99% across its entire battery storage fleet; the figure is the company's own and no method is given.",
+      "kind": "number",
+      "speaker": "David Hebert",
+      "at": "00:09:22",
+      "quote": "we have system-wide uptime for our entire fleet of 99%",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "New battery markets almost always begin with frequency regulation from one-hour systems, as in New Jersey, ERCOT and California, before they move to more complex combinations of services.",
+      "kind": "mechanism",
+      "speaker": "David Hebert",
+      "at": "00:05:09",
+      "quote": "It feels like every market that ever opens up, that's the first thing they do",
+      "concepts": [
+        "Frequency Regulation",
+        "Battery Energy Storage System",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australia, the UK and increasingly Saudi Arabia ask batteries to be grid forming and to combine frequency regulation with energy or capacity products, with black start as needed, according to Hebert.",
+      "kind": "fact",
+      "speaker": "David Hebert",
+      "at": "00:05:09",
+      "quote": "Everything needs to be grid forming",
+      "concepts": [
+        "Grid-Forming Inverter",
+        "Black Start Service",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A public Wärtsilä battery project for Zenobe in the UK provides stability services, including virtual inertia and reactive power.",
+      "kind": "fact",
+      "speaker": "David Hebert",
+      "at": "00:05:09",
+      "quote": "it's doing stability services, right? So virtual inertia, reactive power",
+      "concepts": [
+        "Virtual Inertia",
+        "Reactive Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Among US markets, ERCOT is closest to Australia's more mature participation model for batteries, but Hebert had not yet seen really advanced services in the US as of late 2025.",
+      "kind": "opinion",
+      "speaker": "David Hebert",
+      "at": "00:06:11",
+      "quote": "ERCOT more closely mirrors Australia at this point",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual inertia replaces the support once given by spinning generators: an inverter has no rotating mass, so the effect has to be synthesized in the waveform it produces.",
+      "kind": "mechanism",
+      "speaker": "David Hebert",
+      "at": "00:07:18",
+      "quote": "there's no spinning mass on an inverter, so you really have to synthesize that",
+      "concepts": [
+        "Virtual Inertia",
+        "Inertia",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "On the Shetland Islands, which have a lot of wind power and a subsea DC cable, batteries and other devices offer a way to wind generation down if the cable is lost, or to bring the grid back from a black start.",
+      "kind": "mechanism",
+      "speaker": "David Hebert",
+      "at": "00:08:20",
+      "quote": "how do you mitigate the loss of the transmission infrastructure",
+      "concepts": [
+        "Black Start Service",
+        "High-Voltage Direct Current Transmission",
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery solutions for the grid problems caused by AI data centers work in power system models, but Hebert says nobody has physically built one, and until someone does utilities may refuse and ask for a transmission line.",
+      "kind": "opinion",
+      "speaker": "David Hebert",
+      "at": "00:10:24",
+      "quote": "until somebody builds it and believes it, the utilities are gonna balk",
+      "concepts": [
+        "Data Center",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries seek revenue for services that generators, reserves and capacitor banks already provide, so the shift from one asset to the other is either pushed by regulation or pulled by developers who look for it.",
+      "kind": "mechanism",
+      "speaker": "David Hebert",
+      "at": "00:15:40",
+      "quote": "either gonna get pushed by regulation or it's gonna get pulled by developers that seek it",
+      "concepts": [
+        "Revenue Stacking",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By Hebert's rule of thumb about 80% of storage developers just want an offtake contract, often because their capital source wants nothing complex, while about 20% try bilateral or more advanced deals.",
+      "kind": "opinion",
+      "speaker": "David Hebert",
+      "at": "00:16:41",
+      "quote": "80% of the developers are gonna go and say, I just want an off take",
+      "concepts": [
+        "Battery Toll",
+        "Merchant Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A project in Georgia works under a bilateral agreement to deliver guaranteed capacity from solar at a fixed time and carries penalties if it fails, a risk that the developer has to hedge.",
+      "kind": "fact",
+      "speaker": "David Hebert",
+      "at": "00:16:41",
+      "quote": "deliver guaranteed capacity from solar at a certain fixed point in time",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Bilateral Capacity Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "De Gruyter says the power blackout in Spain made people see the need for a stronger grid and led to calls there for more investment in batteries.",
+      "kind": "opinion",
+      "speaker": "Tamara de Gruyter",
+      "at": "00:13:32",
+      "quote": "there's now a lot of call like we need to invest more in batteries",
+      "concepts": [
+        "Grid Resilience",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Both Wärtsilä executives advise storage developers to involve the technology provider before fixing a specification, since a closed request for bids can miss software functions or performance-based terms they did not know were available.",
+      "kind": "opinion",
+      "speaker": "David Hebert",
+      "at": "00:21:00",
+      "quote": "if you try and decide what you want in the silo and say here's our RFP",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Uptime across the Wärtsilä storage fleet, company figure",
+      "value": "99",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "David Hebert",
+      "at": "00:09:22"
+    },
+    {
+      "metric": "Share of storage developers that only want an offtake contract, rule of thumb",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "David Hebert",
+      "at": "00:16:41"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Storage market maturity ladder",
+      "explanation": "Place a market by what it buys: first frequency regulation from short batteries, then load shifting and mixed energy and capacity products, then stability services such as virtual inertia, reactive power and black start. Some countries try to start near the top.",
+      "speaker": "David Hebert",
+      "at": "00:05:09"
+    },
+    {
+      "name": "Same service, different asset",
+      "explanation": "A battery seldom invents a new grid need. It competes for money already spent on another asset, so ask which asset is paid today and whether a rule or a negotiating developer will move that payment.",
+      "speaker": "David Hebert",
+      "at": "00:15:40"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "How serious the risk is if storage does not step in",
+      "position": "The technology exists, suppliers and customers are learning, and the industry will get there.",
+      "against": "David Hebert's statement that the grid could go down, or that data center and factory development could stop",
+      "speaker": "Tamara de Gruyter",
+      "at": "00:17:43"
+    },
+    {
+      "topic": "How to buy storage",
+      "position": "Developers should work out a solution with the supplier.",
+      "against": "The practice of sending a finished request for quotation and asking only for a price",
+      "speaker": "Tamara de Gruyter",
+      "at": "00:22:01"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Frequency Regulation",
+    "Revenue Stacking",
+    "Grid-Forming Inverter",
+    "Black Start Service",
+    "Virtual Inertia",
+    "Reactive Power",
+    "Inertia",
+    "Inverter-Based Resource",
+    "High-Voltage Direct Current Transmission",
+    "Onshore Wind Power",
+    "Data Center",
+    "Ancillary Service",
+    "Battery Toll",
+    "Merchant Storage",
+    "Hybrid Power Plant",
+    "Bilateral Capacity Contract",
+    "Grid Resilience"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Wärtsilä",
+      "kind": "company"
+    },
+    {
+      "name": "Zenobe",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    },
+    {
+      "name": "Tamara de Gruyter",
+      "kind": "person"
+    },
+    {
+      "name": "David Hebert",
+      "kind": "person"
+    },
+    {
+      "name": "Nico Johnson",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How is the 99% fleet uptime measured, and does it cover partial loss of capacity or only full outages?",
+    "What are batteries in the UK and Australia paid for virtual inertia and reactive power, and is it enough to change a US business case?",
+    "Which US market or utility will be first to pay a battery for stability services at a data center?",
+    "Will grid-forming capability become a requirement in US markets, as Hebert says it is abroad?"
+  ]
+}

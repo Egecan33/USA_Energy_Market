@@ -1,0 +1,692 @@
+{
+  "episode_id": "interchange-recharged-2017-08-29-travis-fisher-on-doe-s-epic",
+  "one_liner": "The DOE appointee who coordinated the 2017 grid study says markets work as designed and the grid is reliable, but that resilience is poorly understood and low prices are squeezing the plants he considers most resilient.",
+  "summary": "Stephen Lacey and Shayle Kann of GTM interview Travis Fisher, the DOE political appointee who coordinated the staff report on electricity markets and reliability that Secretary Perry requested on April 14, 2017. Fisher first defends the process. Sixty days was impossible, it took 120, more than two-thirds of the contributors were career federal staff, and the leaked draft changed only how tightly the document was held. He then accepts Kann's reading of the main finding: markets are functioning as designed and reliability is sufficient, with challenges ahead. The revenue problem comes from four forces acting together: cheap gas flattening the supply curve, weaker demand than expected, new wind and solar with very low marginal cost, and environmental rules. The study names cheap gas as the primary cause of baseload retirements. Fisher separates reliability, which he thinks is in good hands, from resilience, which he thinks is not. He cites a PJM study in which only a third of some 90 reliable portfolios were also resilient, and says nuclear did especially well in the polar vortex while coal suffered less than gas. The hosts push back: coal stockpiles freeze, PJM's study does not take microgrids and storage seriously, and climate change is missing from the DOE report. Fisher leaves the climate question to the secretary and says storage and renewables will not make a dent in the next few years. The policy part covers price formation, including PJM's proposal to let inflexible units set the locational marginal price, which Kann suspects is a thumb on the scale, and fuel-neutral valuation of essential reliability services. Fisher closes by saying government should mostly pull back from guiding the energy sector.",
+  "why_it_matters": "It records, from the person who coordinated it, what the 2017 DOE study did and did not claim: cheap gas as the main driver of baseload retirements, no present reliability crisis, and an open question about resilience. The arguments over inflexible units setting price, uplift moved into the market price, and paying for services instead of technologies are laid out here in plain terms by both a supporter and a skeptic.",
+  "signal": 3,
+  "pillars": [
+    "wholesale-design",
+    "reliability-resilience",
+    "regulation-institutions",
+    "generation",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Travis Fisher",
+      "role": "Senior advisor, Office of Electricity Delivery and Energy Reliability (political appointee), and coordinator of the 2017 grid study; earlier an economist at FERC for seven years",
+      "org": "US Department of Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "Hype against content",
+      "summary": "The hosts say the study is dense and fairly anodyne compared with the political expectations set by the April memo."
+    },
+    {
+      "at": "00:05:56",
+      "title": "Fisher's background and Order 745",
+      "summary": "He explains his free market views and why he thought FERC's demand response pricing rule turned out the wrong way."
+    },
+    {
+      "at": "00:10:09",
+      "title": "Process, politics and the leak",
+      "summary": "How the study was staffed, why 60 days became 120, and why he says the leak did not change the findings."
+    },
+    {
+      "at": "00:21:08",
+      "title": "Markets as designed and the missing money",
+      "summary": "Cheap gas, weak demand, low marginal cost renewables and environmental rules reduce price spikes and revenue for baseload plants."
+    },
+    {
+      "at": "00:28:04",
+      "title": "Fisher's 2015 report against the 2017 study",
+      "summary": "He says the policy threats he saw in 2015 have basically gone away while cyber threats are growing."
+    },
+    {
+      "at": "00:32:15",
+      "title": "Reliability and resilience",
+      "summary": "Fisher is comfortable with reliability but not resilience; Kann asks whether the idea of resilience is dated."
+    },
+    {
+      "at": "00:37:49",
+      "title": "The missing climate question",
+      "summary": "Lacey says the report leaves out climate and public health; Fisher points to the secretary and to existing nuclear plants."
+    },
+    {
+      "at": "00:46:44",
+      "title": "Energy price formation",
+      "summary": "Letting inflexible units set LMP, moving uplift into the price, and whether that favors baseload."
+    },
+    {
+      "at": "00:55:26",
+      "title": "Essential reliability services and fuel neutrality",
+      "summary": "Unbundle what plants used to supply together, define each service, and let any technology compete."
+    },
+    {
+      "at": "01:03:22",
+      "title": "Research agenda and what was left out",
+      "summary": "Why the report does not name most DOE programs, and Fisher's view that government should pull back."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Fisher thinks FERC's Order 745, which pays demand response the full wholesale price, turned out the wrong way: he says economists filed against it and that FERC got away with one when the Supreme Court upheld it.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "00:09:08",
+      "quote": "I thought FERC got away with one there because they were ultimately upheld by the Supreme Court",
+      "concepts": [
+        "Demand Response",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher says the leak of a draft of the DOE grid study only led the team to hold the document more tightly and changed neither the findings nor the scope, against press accounts that credited the leaker with shaping the outcome.",
+      "kind": "fact",
+      "speaker": "Travis Fisher",
+      "at": "00:20:06",
+      "quote": "the only thing the leak changed was we had to tighten the process a bit",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher, who coordinated DOE's August 2017 grid study, agreed that US electricity markets were doing incredibly well relative to how they were designed, while state out-of-market actions showed there were reasons to move beyond those design parameters.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "00:22:10",
+      "quote": "I think as they were designed, they're they're doing incredibly well",
+      "concepts": [
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wholesale revenue shrinks when cheap gas flattens the supply curve and weaker demand than expected moves the market to a lower point on it; both reduce price spikes, and low marginal cost wind and solar push the curve out further.",
+      "kind": "mechanism",
+      "speaker": "Travis Fisher",
+      "at": "00:24:42",
+      "quote": "it's gas prices, flattening that supply curve, it's lower demand than expected, putting you on different parts of that supply curve",
+      "concepts": [
+        "Missing Money",
+        "Merit Order",
+        "Price Formation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "DOE's 2017 staff study identified low natural gas prices as the primary cause of baseload (largely coal and nuclear) retirements, followed by flattening demand, more low marginal cost wind and solar, and environmental regulation.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:25:48",
+      "quote": "The the study itself identifies low natural gas prices as the primary cause",
+      "concepts": [
+        "Missing Money",
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fisher says the federal policy threats to the grid that he described in a 2015 Institute for Energy Research report had basically gone away by 2017, as the production tax credit moved to a phase-out schedule and the Clean Power Plan's status changed, while cyber threats were growing.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "00:31:11",
+      "quote": "the policy threats I was seeing in 2015 have all basically gone away",
+      "concepts": [
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher distinguishes reliability, both second-by-second operation and years-ahead resource adequacy, where he thinks the US was doing well in 2017, from resilience to events such as hurricanes or a polar vortex, where he thinks it was doing less well.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "00:33:29",
+      "quote": "I think where we're doing less well is the resilience point of view",
+      "concepts": [
+        "Grid Resilience",
+        "Resource Adequacy",
+        "Operating Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher recalls that in PJM's 2017 resource mix study, only a third of the 90-odd portfolios considered desirable for reliability were also resilient when tested against an extreme event.",
+      "kind": "number",
+      "speaker": "Travis Fisher",
+      "at": "00:33:29",
+      "quote": "of the 90-something portfolios that were considered desirable from a reliability point of view, only a third of those were also resilient",
+      "concepts": [
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "No resource is perfect for resilience: coal stockpiles can freeze and many coal plants lack stockpiles, and Kann argues that PJM's study did not take newer options such as microgrids and energy storage seriously.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:35:49",
+      "quote": "no resource is perfect when it comes to resiliency",
+      "concepts": [
+        "Grid Resilience",
+        "Coal Stockpile"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the 2014 polar vortex, coal plants suffered setbacks but not nearly as much as gas plants, and the nuclear fleet did especially well, according to the DOE study's data as described by Fisher.",
+      "kind": "fact",
+      "speaker": "Travis Fisher",
+      "at": "00:36:49",
+      "quote": "coal suffered setbacks, but not nearly as much as gas",
+      "concepts": [
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher said that nuclear plants in Texas were still operating at 100% during Hurricane Harvey in late August 2017, though he added that one cannot generalize from the type of power plant.",
+      "kind": "fact",
+      "speaker": "Travis Fisher",
+      "at": "00:36:49",
+      "quote": "the nuclear plants in Texas, they're still operating 100%",
+      "concepts": [
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lacey criticizes the 2017 DOE study for leaving out climate change and, by extension, public health; asked whether emissions should be factored into such an analysis, Fisher said that was a question for Secretary Perry.",
+      "kind": "opinion",
+      "speaker": "Stephen Lacey",
+      "at": "00:37:49",
+      "quote": "there's one big thing that's missing from this report, climate change, and by extension, public health impacts",
+      "concepts": [
+        "Carbon Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fisher says Secretary Perry is very concerned with CO2 but asks why so many people who share that concern oppose existing nuclear plants.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "00:38:52",
+      "quote": "why are so many people against the existing nuclear power plants",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher says closing California's Diablo Canyon nuclear plant would remove 2.3 GW of electricity free of CO2 and other air pollutants, which he sees as inconsistent with a policy concerned about CO2.",
+      "kind": "number",
+      "speaker": "Travis Fisher",
+      "at": "00:40:00",
+      "quote": "that's 2.3 gigawatts of CO2 and other air pollutant emissions free electricity",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fisher said in August 2017 that he did not see variable renewables and storage coming along anywhere near fast enough to make a dent in the next few years in the need for dispatchable CO2-free supply.",
+      "kind": "forecast",
+      "speaker": "Travis Fisher",
+      "at": "00:42:04",
+      "quote": "I just I don't see it coming along anywhere near fast enough to make a dent in the next few years",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Clean Firm Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Lacey argues, from his reporters' visits to utilities and pilot plants, that using distributed resources for frequency regulation or capacity is probably limited more by market rules than by technology.",
+      "kind": "opinion",
+      "speaker": "Stephen Lacey",
+      "at": "00:43:05",
+      "quote": "there are probably fewer technical constraints than there are market rule constraints",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Frequency Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher does not dispute that a grid of variable renewables plus storage could be engineered, but says battery storage was very expensive in 2017 and that choosing that route should be done with a clear idea of the cost.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "00:44:19",
+      "quote": "we should do it with eyes open with a very clear idea of of the cost of doing so",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Making the grid as resilient as possible carries a price, in the same way that radical decarbonization would, and Fisher says the staff report raised the cost trade-off so that the secretary could weigh it.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "00:45:41",
+      "quote": "each one of those choices come comes with its own set of costs",
+      "concepts": [
+        "Grid Resilience",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Letting inflexible units set the locational marginal price would act somewhat like a price floor in off-peak hours, when falling demand otherwise causes a steep price drop that Fisher calls make or break for a large nuclear plant.",
+      "kind": "mechanism",
+      "speaker": "Travis Fisher",
+      "at": "00:48:49",
+      "quote": "to put somewhat of a uh of a price floor on LMP in sort of off-peak hours",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When prices fall below an inflexible plant's minimum operating cost but it must keep running, it either loses money or receives uplift, a payment outside the market that makes up for what it lost in the market.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:50:51",
+      "quote": "sort of a an outside the market payment that will go to these generators to make up for whatever they lost in the market",
+      "concepts": [
+        "Uplift",
+        "Price Formation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's June 2017 price formation proposal had two parts: let inflexible units set LMP when running at minimum, and add a separate load following product that rewards flexibility. Kann notes the first part would raise LMP for every generator, not only the one that would have received uplift.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:51:57",
+      "quote": "because that generator is then allowed to set the LMP all of the other plants also benefit from the higher LMP",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Uplift",
+        "Ramp Capability Product"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher defends PJM's plan to let inflexible units set price as moving an out-of-market payment into the market, which he says makes LMP a truer picture of the system and gives better information.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "00:53:11",
+      "quote": "if prices are meant to convey information I think you're getting better information in in the PJM proposal than before",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Uplift",
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators need more flexibility, but there are two schools on how to pay for it: fast enough changes in the energy price alone, or a separate product for load following.",
+      "kind": "mechanism",
+      "speaker": "Travis Fisher",
+      "at": "00:53:11",
+      "quote": "all you need is fast enough changes in energy price to incentivize that and some say it has to be a separate product",
+      "concepts": [
+        "Ramp Capability Product",
+        "Price Formation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Inertia, governor response and frequency response used to come bundled with a coal plant; once those services are unbundled, units that do not respond to low grid frequency leave a gap that is not currently priced.",
+      "kind": "mechanism",
+      "speaker": "Travis Fisher",
+      "at": "00:56:28",
+      "quote": "all of these things were historically part of a bundled package deal",
+      "concepts": [
+        "Inertia",
+        "Primary Frequency Response",
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher argues that market rules should define the grid service that is needed and let all resources compete to supply it, instead of changing rules to accommodate a specific new technology.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "00:57:33",
+      "quote": "let's define the service and then let's compete on the service",
+      "concepts": [
+        "Ancillary Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann says FERC's proposed storage rule is not a carve-out: open-ended rules, in capacity markets in particular, left it unclear how storage could qualify, and the rule asks grid operators to make that clear.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:58:35",
+      "quote": "It's not entirely clear how energy storage can play and whether it can qualify",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann attributes the pushback against the study to its context, not its content: the president favors coal, and incoming FERC chairman Neil Chatterjee had recently said coal and nuclear should receive additional compensation for the value they provide to the grid.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:59:35",
+      "quote": "he thinks coal and nuclear should receive additional compensation and recognition for the value that they provide to the grid",
+      "concepts": [
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fisher argues that moving from what he calls the previous administration's anti-coal agenda to a coal-neutral position will look pro-coal to many, and that ending technology subsidies will look anti-wind or anti-solar.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "01:00:39",
+      "quote": "moving from that to sort of a coal neutral point of view that's going to come off to a lot of people as being incredibly pro-coal",
+      "concepts": [
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Earlier drafts of the DOE study named specific research programs, but the team removed most names so that an omission would not be read as policy; GTM had criticized the report for barely mentioning distributed resource work and ARPA-E.",
+      "kind": "fact",
+      "speaker": "Travis Fisher",
+      "at": "01:04:56",
+      "quote": "at different stages of the draft had included very specific programs",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fisher, by then a DOE appointee, still held that the biggest changes in energy would come from pulling back federal involvement and not from policy that advances a certain agenda.",
+      "kind": "opinion",
+      "speaker": "Travis Fisher",
+      "at": "01:09:25",
+      "quote": "more to pull back the involvement of the federal government",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Length of the DOE staff report",
+      "value": "187",
+      "unit": "pages",
+      "as_of": "2017-08",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:01:28"
+    },
+    {
+      "metric": "Time originally given for the DOE grid study",
+      "value": "60",
+      "unit": "days",
+      "as_of": "2017-04",
+      "region": "United States",
+      "speaker": "Travis Fisher",
+      "at": "00:12:20"
+    },
+    {
+      "metric": "Time the DOE grid study took",
+      "value": "120",
+      "unit": "days",
+      "as_of": "2017-08",
+      "region": "United States",
+      "speaker": "Travis Fisher",
+      "at": "00:13:26"
+    },
+    {
+      "metric": "Share of contributors to the DOE study who were career federal staff",
+      "value": "more than two-thirds of multiple dozens",
+      "unit": "share of people",
+      "as_of": "2017",
+      "region": "United States",
+      "speaker": "Travis Fisher",
+      "at": "00:29:06"
+    },
+    {
+      "metric": "Reliable portfolios in PJM's 2017 study that were also resilient",
+      "value": "a third of 90-something",
+      "unit": "portfolios",
+      "as_of": "2017-03",
+      "region": "PJM",
+      "speaker": "Travis Fisher",
+      "at": "00:33:29"
+    },
+    {
+      "metric": "Diablo Canyon nuclear capacity",
+      "value": "2.3",
+      "unit": "GW",
+      "as_of": "2017",
+      "region": "California",
+      "speaker": "Travis Fisher",
+      "at": "00:40:00"
+    },
+    {
+      "metric": "Policy recommendations in the DOE study",
+      "value": "7",
+      "unit": "recommendations",
+      "as_of": "2017-08",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:46:44"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Define the service, then compete",
+      "explanation": "Instead of writing rules for each new technology, name the service the grid needs, state how much is needed, and let every resource that can supply it compete.",
+      "speaker": "Travis Fisher",
+      "at": "00:57:33"
+    },
+    {
+      "name": "Unbundling the old plant",
+      "explanation": "Conventional plants supplied inertia, governor response and frequency response together with energy, so nobody had to price them. As the mix changes, each piece has to be recognized separately.",
+      "speaker": "Travis Fisher",
+      "at": "00:56:28"
+    },
+    {
+      "name": "Reliable is not the same as resilient",
+      "explanation": "Test a portfolio twice: first for meeting demand second by second and years ahead, then against an event such as a hurricane or polar vortex. A portfolio can pass the first test and fail the second.",
+      "speaker": "Travis Fisher",
+      "at": "00:33:29"
+    },
+    {
+      "name": "Neutral looks like opposition",
+      "explanation": "When a policy has leaned one way, moving it to neutral feels to those who benefited like a thumb on the other side of the scale. Judge the new position itself, not the direction of the move.",
+      "speaker": "Travis Fisher",
+      "at": "01:00:39"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "RTOs will either create new flexibility products or work out how to reward fast ramping through energy prices alone, with each RTO finding its own answer.",
+      "speaker": "Travis Fisher",
+      "at": "00:54:17",
+      "quote": "I would expect RT of us to either come up with new products or to figure out how best to uh incentivize a fast ramp",
+      "deadline": null
+    },
+    {
+      "text": "DOE's Grid Modernization Initiative will continue under Secretary Perry.",
+      "speaker": "Travis Fisher",
+      "at": "01:06:05",
+      "quote": "the the GMI is is gonna go forward",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Inflexible units setting the energy price",
+      "position": "PJM's plan only brings an uplift payment into the market and makes the price more accurate; it is not a thumb on the scale.",
+      "against": "Shayle Kann, who asks why the market should make inflexible resources whole and notes that every other plant would also earn the higher LMP",
+      "speaker": "Travis Fisher",
+      "at": "00:51:57"
+    },
+    {
+      "topic": "Whether the study's idea of resilience is dated",
+      "position": "It is not dated: the polar vortex was only in 2014 and its lessons are still being learned.",
+      "against": "Shayle Kann's suggestion that microgrids and storage are ignored and that the study relies on a somewhat dated notion of what provides resilience",
+      "speaker": "Travis Fisher",
+      "at": "00:36:49"
+    },
+    {
+      "topic": "FERC's proposed storage rule",
+      "position": "The rule does not pick a winner; it asks grid operators to make clear how a unique resource can take part.",
+      "against": "Stephen Lacey's description of it as creating rules to value energy storage in particular",
+      "speaker": "Shayle Kann",
+      "at": "00:58:35"
+    },
+    {
+      "topic": "Effect of the leaked draft",
+      "position": "The leak had no effect on the findings, the scope or the politics of the report.",
+      "against": "People who credited the leaker with painting DOE into a corner",
+      "speaker": "Travis Fisher",
+      "at": "00:20:06"
+    },
+    {
+      "topic": "Novelty of the study",
+      "position": "It is probably the best post-mortem on power plant retirements that he has seen, covering about 15 years in one paper.",
+      "against": "Critics who say the DOE study contains nothing new",
+      "speaker": "Travis Fisher",
+      "at": "00:22:10"
+    }
+  ],
+  "concepts": [
+    "Price Formation",
+    "Missing Money",
+    "Merit Order",
+    "Locational Marginal Pricing",
+    "Uplift",
+    "Grid Resilience",
+    "Resource Adequacy",
+    "Operating Reliability",
+    "Coal Stockpile",
+    "Ramp Capability Product",
+    "Inertia",
+    "Primary Frequency Response",
+    "Reactive Power",
+    "Ancillary Service",
+    "Battery Energy Storage System",
+    "Capacity Market",
+    "Clean Firm Power",
+    "Distributed Energy Resource",
+    "Frequency Regulation",
+    "Energy Affordability",
+    "Carbon Price",
+    "Production Tax Credit",
+    "Demand Response"
+  ],
+  "new_concepts": [
+    {
+      "name": "Essential Reliability Services",
+      "definition": "Grid services such as inertia, frequency response, voltage support and ramping that keep the bulk power system stable, long supplied as a by-product of conventional plants and only partly priced or covered by standards.",
+      "aliases": [
+        "ERS",
+        "essential reliability service"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "US Supreme Court",
+      "kind": "organization"
+    },
+    {
+      "name": "FERC Order 745",
+      "kind": "law"
+    },
+    {
+      "name": "Travis Fisher",
+      "kind": "person"
+    },
+    {
+      "name": "Rick Perry",
+      "kind": "person"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "DOE staff report on electricity markets and reliability",
+      "author": "US Department of Energy",
+      "at": "00:01:28"
+    },
+    {
+      "kind": "report",
+      "title": "PJM study of resource portfolios, reliability and resilience (March 2017)",
+      "author": "PJM",
+      "at": "00:33:29"
+    },
+    {
+      "kind": "report",
+      "title": "PJM proposal on energy price formation (June 2017)",
+      "author": "PJM",
+      "at": "00:49:49"
+    },
+    {
+      "kind": "report",
+      "title": "2015 report on policy threats to the US power grid",
+      "author": "Travis Fisher, Institute for Energy Research",
+      "at": "00:28:04"
+    }
+  ],
+  "open_questions": [
+    "Which resources provide resilience, and would the answer change if microgrids and storage were tested alongside conventional plants?",
+    "Will the resilience work be finished before economically stressed nuclear plants close?",
+    "How much would wholesale prices rise if inflexible units could set LMP?",
+    "Should emissions be part of a federal study of reliability and market design?",
+    "Why has FERC's price formation work taken as long as it has?"
+  ]
+}

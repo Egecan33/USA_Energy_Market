@@ -1,0 +1,495 @@
+{
+  "episode_id": "power-podcast-2018-04-26-17-net-metering-and-energy-storage",
+  "one_liner": "Nevada energy lawyer Curt Ledford describes how the state cut rooftop solar credits in 2015, met public revolt, fixed them in law in 2017 and then turned to optional time-variant rates to reward home batteries.",
+  "summary": "Attorney Curt Ledford, interviewed in March 2018, tells the story of Nevada's rooftop solar rules. From 1997 customers got one kilowatt-hour of credit for each one sent to the grid. A 2015 law, SB 374, told the utility commission to use a marginal cost study, and its decision stepped the credit down over years to about two cents against a retail price of about 11. It also applied to people who already owned or leased systems. Protests followed, and in 2017 the legislature passed AB 405, which wrote the credit into statute and took it out of the commission's hands. Ledford says installers came back. The same law pushed new time-variant rates for homes and small businesses with batteries. Nevada law bars a utility from forcing such rates on customers, so they are optional, and some include a demand charge, new for the state. A battery charged at low prices and used on a July afternoon lowers both the customer's bill and the system peak. How to prove that stored power came from solar panels was still being decided. Ledford also describes a ballot measure on retail choice, a statute that lets casinos and other large users buy power elsewhere after paying an exit fee, and the move of the Valley Electric cooperative into the California ISO in 2013. He did not believe that anything was then selling into California over that system. On the main objection, that solar customers avoid paying for the wires, he argues that surplus power goes next door, but concedes the point deserves discussion. He worked for SolarCity, Tesla and Valley Electric in these matters.",
+  "why_it_matters": "Nevada is a compact test of what happens when a net metering credit is cut sharply and applied to existing customers: Ledford's account ends with protests and a legislature that took the decision away from the regulator. It also shows an early design that pays for batteries through optional time-based rates. The account comes from a lawyer who represented SolarCity and Tesla in the two main cases, and the utility's side is only summarized. The transcript also has a gap of more than a minute before the closing remarks.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "regulation-institutions",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Curt Ledford",
+      "role": "Energy and regulatory attorney",
+      "org": "McDonald Carano"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:04",
+      "title": "Time-variant rates for batteries",
+      "summary": "Nevada cannot force time-based rates on customers, so new optional ones are meant to reward home and small business storage."
+    },
+    {
+      "at": "00:06:26",
+      "title": "Selling stored solar power",
+      "summary": "Stored solar earns the same credit as direct output, but proving the source is still open."
+    },
+    {
+      "at": "00:09:40",
+      "title": "The 2015 net metering fight",
+      "summary": "A marginal cost study cut credits to about two cents, including for existing customers, and set off protests."
+    },
+    {
+      "at": "00:12:02",
+      "title": "AB 405 and the return of installers",
+      "summary": "The legislature wrote the credit into law and rooftop companies resumed work."
+    },
+    {
+      "at": "00:16:19",
+      "title": "Community solar and energy choice",
+      "summary": "Exclusive service territories block shared projects, and a ballot measure could end them."
+    },
+    {
+      "at": "00:18:43",
+      "title": "What storage does for the utility",
+      "summary": "Moving demand off the afternoon peak could lower high market prices."
+    },
+    {
+      "at": "00:20:57",
+      "title": "Valley Electric joins the California ISO",
+      "summary": "A Nevada cooperative became the first out-of-state participating transmission owner to open a path for solar sales."
+    },
+    {
+      "at": "00:25:18",
+      "title": "Casinos leave the utility",
+      "summary": "Statute 704B lets large customers buy power elsewhere if they pay an exit fee."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Nevada law does not let a utility require time-based rates, so an average customer can keep a flat rate all year and time-variant rates must be optional.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:03:11",
+      "quote": "does not allow a utility to require time of use or time variant rate rates",
+      "concepts": [
+        "Time-of-Use Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nevada's 2017 law AB 405 led to optional time-variant rates for homes and small businesses with batteries, some of which add a demand charge, a new component for the state.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:05:22",
+      "quote": "these new optional rates, some of which with demand charges",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Retail Demand Charge",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A home battery on a time-variant rate can charge when power is cheap and discharge on a July afternoon when it is dear, which cuts the customer's bill and the utility's peak load together.",
+      "kind": "mechanism",
+      "speaker": "Curt Ledford",
+      "at": "00:04:13",
+      "quote": "you can charge the device on off-peak rates and potentially discharge the device when the rates are higher",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Time-of-Use Rate",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "From 1997 until 2015 Nevada credited rooftop solar customers one kilowatt-hour for each one they sent to the grid, to be used in a later period.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:09:40",
+      "quote": "Nevada has had a net metering program since 1997, and that program allowed for a one-for-one credit",
+      "concepts": [
+        "Net Energy Metering"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After SB 374 required a marginal cost of service study, Nevada's commission stepped the value of surplus rooftop solar down over several years to about two cents a kilowatt-hour, while customers paid the utility about 11 cents.",
+      "kind": "number",
+      "speaker": "Curt Ledford",
+      "at": "00:10:54",
+      "quote": "ultimately being in the two cents per kilowatt-hour range, wherein you were buying power from the utility at roughly 11 cents",
+      "concepts": [
+        "Net Energy Metering",
+        "Cost-of-Service Study"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nevada's 2015 decision also moved customers who had already bought or leased rooftop systems to the new lower credit, which Ledford says caused great concern and led to hundreds of people protesting at the commission.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:10:54",
+      "quote": "all the customers that had already purchased and installed or leased and installed net metering systems were subject to the new rate",
+      "concepts": [
+        "Net Energy Metering",
+        "Legacy Clause"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AB 405, passed in 2017 by a wide margin and signed by the governor, wrote the surplus solar credit into Nevada statute, so the commission no longer sets it through a marginal cost study.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:13:05",
+      "quote": "It's simply hard-coded into the law as to what you get uh when you sell your energy back to the grid",
+      "concepts": [
+        "Net Billing",
+        "Net Energy Metering"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ledford says rooftop solar companies returned to work in Nevada after AB 405, because everyone again knew what surplus energy would earn. His evidence is seeing Tesla, Sunrun and other trucks on the road.",
+      "kind": "opinion",
+      "speaker": "Curt Ledford",
+      "at": "00:13:05",
+      "quote": "others that are back on rooftops, putting renewable green energy",
+      "concepts": [
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Ledford's reading of Nevada law, solar power stored in a battery and sent out later earns the same credit as direct solar output, but grid power stored in the battery does not. A separate docket was deciding how to verify the source, by meter or by inverter software.",
+      "kind": "mechanism",
+      "speaker": "Curt Ledford",
+      "at": "00:07:32",
+      "quote": "If it's green energy that is in your battery system and you discharge that to the grid, then you get excess credit",
+      "concepts": [
+        "Net Billing",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar advocates argued that surplus rooftop power should not be charged for the wider grid because it flows to the house next door, which usually has no solar.",
+      "kind": "opinion",
+      "speaker": "Curt Ledford",
+      "at": "00:26:31",
+      "quote": "we're not using those transmission distribution resources because they're going right next door",
+      "concepts": [
+        "Cost Shifting",
+        "Net Energy Metering"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The case against net metering is that solar customers stop paying for transmission and distribution assets others must then carry. Ledford, who argued the other side for SolarCity, says he does not discount it and that the dispute was over the size of the effect.",
+      "kind": "opinion",
+      "speaker": "Curt Ledford",
+      "at": "00:27:40",
+      "quote": "I'm not discounting their argument, that there's there's certainly uh things that can be discussed in that regard",
+      "concepts": [
+        "Cost Shifting",
+        "Net Energy Metering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nevada's exclusive utility service territories prevented a community from generating and selling its own solar power as a group in 2018.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:17:27",
+      "quote": "a community would be sort of preempted from generating and selling their solar in an aggregated way",
+      "concepts": [
+        "Community Choice Aggregation",
+        "Community Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Nevada ballot measure called energy choice, which would end exclusive utility territories, passed widely in 2016 and had to go before voters again in 2018.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:17:27",
+      "quote": "passed widely in 2016 and is up again for the people to vote on on in 2018",
+      "concepts": [
+        "Retail Choice"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Peak power prices in Nevada can reach hundreds of dollars a megawatt-hour in summer. Home and utility-scale storage could smooth that peak and so change wholesale prices, though Ledford notes storage was still expensive in 2018.",
+      "kind": "mechanism",
+      "speaker": "Curt Ledford",
+      "at": "00:18:43",
+      "quote": "it can be in the hundreds of dollars per megawatt-hour range when we're experiencing peak pricing",
+      "concepts": [
+        "Peak Demand",
+        "Battery Energy Storage System",
+        "Duck Curve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Valley Electric, a small Nevada cooperative, became the first out-of-state utility to join the California ISO as a participating transmission owner, connecting its 230 kV system in January 2013.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:20:57",
+      "quote": "first out-of-state utility to become a participating transmission owner of the California ISO",
+      "concepts": [
+        "Participating Transmission Owner"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Valley Electric's aim was regional trade: solar could be built faster and perhaps more cheaply in Nevada, then delivered to California utilities as a bucket one renewable resource with no extra tariff.",
+      "kind": "mechanism",
+      "speaker": "Curt Ledford",
+      "at": "00:22:04",
+      "quote": "you can use our transmission line to deliver it to California utilities, including PG and E in Southern California Edison, as a bucket one resource with no tariff",
+      "concepts": [
+        "Participating Transmission Owner",
+        "Renewable Portfolio Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Five years after Valley Electric joined the California ISO, Ledford did not believe that any project on its system was selling into California, because many large plants had been built in California itself at the same time.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:24:08",
+      "quote": "I don't believe that anything is currently connected to that um to that Valley Electric system selling into California",
+      "concepts": [
+        "Participating Transmission Owner"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nevada's statute 704B lets large customers leave the utility and buy power from a market supplier. They must pay an exit fee meant to cover infrastructure built for them and keep the remaining customers whole.",
+      "kind": "mechanism",
+      "speaker": "Curt Ledford",
+      "at": "00:26:31",
+      "quote": "pay an exit fee, which is um designed to cover the infrastructure costs that they would have paid for",
+      "concepts": [
+        "Exit Fee",
+        "Retail Choice"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "MGM, Wynn and Caesars were approved to leave the utility under 704B, and the data company Switch and the Peppermill casino also left, drawn by a fall in wholesale prices over the five or six years to 2018.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:27:40",
+      "quote": "all three of them have uh had applications that were approved to exit",
+      "concepts": [
+        "Exit Fee",
+        "Retail Choice"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large customers that leave under 704B still pay the utility for wires service. In most cases Ledford followed, the utility did not intervene.",
+      "kind": "fact",
+      "speaker": "Curt Ledford",
+      "at": "00:29:46",
+      "quote": "They won't be selling them energy. We still will be selling them services over the wires",
+      "concepts": [
+        "Exit Fee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The West needs more transmission across state lines to move wind from Wyoming and Colorado and solar from Nevada and Arizona, and Ledford is optimistic that a regional approach is coming.",
+      "kind": "opinion",
+      "speaker": "Curt Ledford",
+      "at": "00:25:18",
+      "quote": "we still need more cross the line transmission to move these renewable resources",
+      "concepts": [
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Final value of surplus rooftop solar under the 2015 commission decision",
+      "value": "about 2",
+      "unit": "cents/kWh",
+      "as_of": "2015",
+      "region": "Nevada",
+      "speaker": "Curt Ledford",
+      "at": "00:10:54"
+    },
+    {
+      "metric": "Retail price of power at the time of the 2015 decision",
+      "value": "roughly 11",
+      "unit": "cents/kWh",
+      "as_of": "2015",
+      "region": "Nevada",
+      "speaker": "Curt Ledford",
+      "at": "00:10:54"
+    },
+    {
+      "metric": "Year Nevada's net metering program began",
+      "value": "1997",
+      "unit": "year",
+      "as_of": "1997",
+      "region": "Nevada",
+      "speaker": "Curt Ledford",
+      "at": "00:09:40"
+    },
+    {
+      "metric": "Summer peak wholesale price",
+      "value": "in the hundreds",
+      "unit": "$/MWh",
+      "as_of": "2017-06",
+      "region": "Nevada",
+      "speaker": "Curt Ledford",
+      "at": "00:18:43"
+    },
+    {
+      "metric": "Voltage of the Valley Electric system that joined the California ISO",
+      "value": "230",
+      "unit": "kV",
+      "as_of": "2013-01",
+      "region": "Nevada",
+      "speaker": "Curt Ledford",
+      "at": "00:20:57"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Pay for the hour, not for the device",
+      "explanation": "Instead of a subsidy for batteries, offer a rate whose price differs by hour and season. A customer who can shift use gains, and the shift is worth most to the system in the same hours.",
+      "speaker": "Curt Ledford",
+      "at": "00:04:13"
+    },
+    {
+      "name": "Exit with a fee",
+      "explanation": "When customers can leave a utility that built assets in large pieces for them, a fee set at departure pays for those assets. Ledford says a similar argument about avoiding infrastructure costs is made against net metering.",
+      "speaker": "Curt Ledford",
+      "at": "00:26:31"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Nevada's utility commission will adopt the agreed optional time-variant rates for customers with batteries on March 14, 2018. The host's introduction says it did so days after the interview.",
+      "speaker": "Curt Ledford",
+      "at": "00:05:22",
+      "quote": "March 14th is likely the day that the commission will adopt uh a stipulation",
+      "deadline": "2018-03-14"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What surplus rooftop solar is worth",
+      "position": "It has real value close to the customer because the power serves the neighbor and does not use the wider grid.",
+      "against": "The utility's position that the credit should be lower because solar customers avoid paying for transmission and distribution",
+      "speaker": "Curt Ledford",
+      "at": "00:10:54"
+    }
+  ],
+  "concepts": [
+    "Net Energy Metering",
+    "Net Billing",
+    "Time-of-Use Rate",
+    "Retail Demand Charge",
+    "Behind-the-Meter Storage",
+    "Battery Energy Storage System",
+    "Peak Demand",
+    "Duck Curve",
+    "Cost-of-Service Study",
+    "Cost Shifting",
+    "Legacy Clause",
+    "Community Choice Aggregation",
+    "Community Solar",
+    "Retail Choice",
+    "Exit Fee",
+    "Renewable Portfolio Standard",
+    "Participating Transmission Owner",
+    "Interregional Transmission Planning"
+  ],
+  "new_concepts": [
+    {
+      "name": "Participating Transmission Owner",
+      "definition": "A utility that places its transmission lines under a grid operator's control and tariff, as Valley Electric did with the California ISO, so that power can move across them on the operator's terms.",
+      "aliases": [
+        "PTO",
+        "participating TO"
+      ]
+    },
+    {
+      "name": "Community Solar",
+      "definition": "A distribution-connected solar project whose output is shared by subscribers who receive bill credits, without panels on their own premises.",
+      "aliases": [
+        "shared solar"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Public Utilities Commission of Nevada",
+      "kind": "agency"
+    },
+    {
+      "name": "Nevada Assembly Bill 405",
+      "kind": "law"
+    },
+    {
+      "name": "Nevada Senate Bill 374",
+      "kind": "law"
+    },
+    {
+      "name": "Nevada Revised Statutes Chapter 704B",
+      "kind": "law"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "SolarCity",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Valley Electric Association",
+      "kind": "organization"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "MGM Resorts",
+      "kind": "company"
+    },
+    {
+      "name": "Switch",
+      "kind": "company"
+    },
+    {
+      "name": "Curt Ledford",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Brooks",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Happening, documentary film by Jamie Redford (called The Happening on air)",
+      "author": "Jamie Redford",
+      "at": "00:14:07"
+    }
+  ],
+  "open_questions": [
+    "How will the commission verify that power sent from a home battery came from solar panels?",
+    "How many customers chose the new battery rates, and did they lower the summer peak?",
+    "Were the 704B exit fees high enough to keep the remaining customers whole?",
+    "Did voters approve the energy choice measure a second time in 2018?",
+    "Why had no project, as far as Ledford knew in 2018, used the Valley Electric system to sell into California?"
+  ]
+}

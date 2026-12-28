@@ -1,0 +1,429 @@
+{
+  "episode_id": "build-repeat-2026-10-07-live-from-climate-week-how-redwood",
+  "one_liner": "Claire McConnell of Redwood Materials says used electric vehicle packs, sold with a capacity guarantee, can power AI data centers with solar off-grid or help them connect sooner, and points to a 63 MWh site in Nevada.",
+  "summary": "Claire McConnell runs energy storage business development at Redwood Materials, and host James McWalter's company Paces works with Redwood, so this live recording is a friendly vendor interview. She says the storage business began when electric vehicle packs came back with useful life left just as AI data centers hit limits on grid access. Redwood recycles about 20 GWh of battery material a year and projects that repurposed packs could serve up to half of the North American storage market by 2030. She frames delay as lost revenue: $25 to $40 million a month for a 100 MW data center. Storage helps in two ways, by qualifying a load for faster interconnection when it brings its own capacity, as in SPP, or by running it off-grid with solar. Cheaper batteries make eight-hour and 24-hour uses pay. The example is a 63 MWh second-life battery with solar that has powered Crusoe's modular data centers in Nevada for about a year at over 99.2% availability, and, she says, at lower cost than the grid. Redwood guarantees state of health and swaps packs, so it carries the degradation risk. Going off-grid shifts the risk to permitting and equipment, but those can run in parallel. She expects renewables plus storage to become the standard fast path, with gas as backup. In audience questions she says the core technology is a manager that lets packs of different makes work as one system. Land needs and local opposition come up, but no independent cost data does.",
+  "why_it_matters": "It puts a number on the cost of waiting for the grid and gives an operating example of second-life batteries serving a data center, which is rarer than announcements. The figures on lost revenue, availability, cost and 2030 market share all come from the seller. The capacity guarantee is the detail to check, because it decides who pays if used packs age faster than expected.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Claire McConnell",
+      "role": "VP of business development for energy storage",
+      "org": "Redwood Materials"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:01",
+      "title": "From Tesla to Redwood",
+      "summary": "McConnell's 15 years in batteries, from Model S cost cuts to electric trucks."
+    },
+    {
+      "at": "00:03:24",
+      "title": "Why Redwood entered storage",
+      "summary": "Returning packs with useful life met data centers without grid access."
+    },
+    {
+      "at": "00:04:27",
+      "title": "The cost of waiting",
+      "summary": "Lost data center revenue, bring-your-own-capacity rules and off-grid systems."
+    },
+    {
+      "at": "00:07:51",
+      "title": "The Crusoe microgrid",
+      "summary": "A 63 MWh second-life battery with solar has run for about a year in Nevada."
+    },
+    {
+      "at": "00:10:03",
+      "title": "Guaranteeing used batteries",
+      "summary": "Capacity maintenance agreements move degradation risk to Redwood."
+    },
+    {
+      "at": "00:12:09",
+      "title": "What replaces the interconnection bottleneck",
+      "summary": "Permitting and equipment supply, plus community trust."
+    },
+    {
+      "at": "00:14:19",
+      "title": "Outlook, land and utilities",
+      "summary": "Renewables plus storage as the fast path and utility interest in four to 24 hours."
+    },
+    {
+      "at": "00:20:39",
+      "title": "Audience questions",
+      "summary": "Carmakers as rivals, best locations, mixing battery types and 24-hour supply."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Redwood Materials projects that repurposed electric vehicle batteries could serve up to 50% of the North American battery storage market by 2030; the figure is the company's own.",
+      "kind": "forecast",
+      "speaker": "Claire McConnell",
+      "at": "00:04:27",
+      "quote": "by 2030, up to 50% of the North American best market could be served by repurposed electric vehicles",
+      "concepts": [
+        "Second-Life Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Redwood Materials processes about 20 GWh of battery material a year, which it equates to 250,000 electric vehicles, and calls itself the leading lithium-ion recycler in North America.",
+      "kind": "number",
+      "speaker": "Claire McConnell",
+      "at": "00:03:24",
+      "quote": "So we process now 20 gigawatt-hours per year of battery um materials",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 100 MW data center gives up about $25 to $40 million of revenue for each month it waits for a grid connection, by Redwood's estimate, against waits of five to seven years.",
+      "kind": "number",
+      "speaker": "Claire McConnell",
+      "at": "00:04:27",
+      "quote": "for a hundred megawatt data center, you're talking about 25 to 40 million dollars a month of foregone revenue",
+      "concepts": [
+        "Speed to Power",
+        "Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage can speed a data center's grid connection where the operator offers faster timelines to loads that bring their own generation and storage, as in SPP's process for high-impact large loads.",
+      "kind": "mechanism",
+      "speaker": "Claire McConnell",
+      "at": "00:05:34",
+      "quote": "grid operators are increasingly allowing accelerated interconnection timelines for loads that bring their own generation and storage",
+      "concepts": [
+        "Expedited Interconnection Track",
+        "Large Load Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center customers are growing more comfortable with fully off-grid solar and storage, McConnell says, because cheaper storage gives high availability at competitive cost, and a grid connection can still follow later.",
+      "kind": "opinion",
+      "speaker": "Claire McConnell",
+      "at": "00:05:34",
+      "quote": "that doesn't mean you don't get an interconnection eventually. So it doesn't have to be an either-or",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lower battery cost makes longer durations pay, such as an eight-hour grid battery or a 24-hour solar-plus-storage system that would not have been economic before.",
+      "kind": "mechanism",
+      "speaker": "Claire McConnell",
+      "at": "00:02:13",
+      "quote": "when you lower the cost, you can make things longer duration or medium duration economically attractive",
+      "concepts": [
+        "Storage Duration",
+        "Levelized Cost of Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 63 MWh battery made only of repurposed electric vehicle packs, paired with solar, has powered Crusoe's modular AI data centers at Redwood's Nevada campus for about a year at over 99.2% availability, Redwood reports.",
+      "kind": "number",
+      "speaker": "Claire McConnell",
+      "at": "00:07:51",
+      "quote": "it's been operating at very high availability, over 99.2%",
+      "concepts": [
+        "Second-Life Battery",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood sells each storage system with a capacity maintenance agreement: it guarantees a minimum state of health for the contract life and swaps packs when needed, so the customer does not carry degradation risk.",
+      "kind": "mechanism",
+      "speaker": "Claire McConnell",
+      "at": "00:10:03",
+      "quote": "We sell every system of ours with a capacity maintenance agreement",
+      "concepts": [
+        "Second-Life Battery",
+        "Battery Augmentation",
+        "Cycle Aging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Going off-grid replaces interconnection risk with permitting and equipment supply risk, which McConnell considers easier because those steps can run in parallel and do not depend on a single queue.",
+      "kind": "opinion",
+      "speaker": "Claire McConnell",
+      "at": "00:12:09",
+      "quote": "the benefit of those versus the interconnection timeline is that those can hopefully all happen in parallel",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "McWalter says nondisclosure agreements by hyperscale customers once made sense but now hurt projects locally, and that developers who are open about benefits are more likely to get projects approved.",
+      "kind": "opinion",
+      "speaker": "James McWalter",
+      "at": "00:13:17",
+      "quote": "there just needs to be a lot more transparency from everybody up and down the chain",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood sees renewables plus storage becoming the standard path to fast power for large loads, with gas as backup or firming rather than the primary supply.",
+      "kind": "forecast",
+      "speaker": "Claire McConnell",
+      "at": "00:14:19",
+      "quote": "going to become the standard path to speed to power with gas acting as a backup or firming role",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Some utilities are interested in second-life batteries for four to 24 hours of storage, a range where McConnell sees a bit of a gap in the market.",
+      "kind": "opinion",
+      "speaker": "Claire McConnell",
+      "at": "00:16:31",
+      "quote": "this four to 24 hour storage application that they seem to be quite excited about",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood's core technology is a pack manager that translates each vehicle battery's own management system, so packs of different chemistry, shape and health can work as one storage system.",
+      "kind": "mechanism",
+      "speaker": "Claire McConnell",
+      "at": "00:22:48",
+      "quote": "acts as a universal translator for each of the battery packs",
+      "concepts": [
+        "Second-Life Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "McConnell sees Redwood's advantage over carmakers in second-life storage in its freedom from any single manufacturer's supply chain, though she grants that some carmakers are entering too.",
+      "kind": "opinion",
+      "speaker": "Claire McConnell",
+      "at": "00:20:39",
+      "quote": "we're not subject to one specific OEM supply chain we can do it at a much larger scale",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Redwood says its Nevada solar-plus-storage microgrid already costs less than grid power while reaching 99.2% availability; it gave no price or method.",
+      "kind": "number",
+      "speaker": "Claire McConnell",
+      "at": "00:23:55",
+      "quote": "achieving 99.2% availability with lower costs than the grid",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Battery material Redwood processes",
+      "value": "20",
+      "unit": "GWh/year",
+      "as_of": "2026-10",
+      "region": "North America",
+      "speaker": "Claire McConnell",
+      "at": "00:03:24"
+    },
+    {
+      "metric": "Share of North American storage market repurposed packs could serve",
+      "value": "up to 50",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "North America",
+      "speaker": "Claire McConnell",
+      "at": "00:04:27"
+    },
+    {
+      "metric": "Revenue lost per month of delay for a 100 MW data center",
+      "value": "25 to 40",
+      "unit": "$ million/month",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Claire McConnell",
+      "at": "00:04:27"
+    },
+    {
+      "metric": "Revenue lost per day of delay, the host's rule of thumb",
+      "value": "1",
+      "unit": "$ million/day",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "James McWalter",
+      "at": "00:06:46"
+    },
+    {
+      "metric": "Size of the second-life battery serving Crusoe",
+      "value": "63",
+      "unit": "MWh",
+      "as_of": "2026-10",
+      "region": "Nevada",
+      "speaker": "Claire McConnell",
+      "at": "00:07:51"
+    },
+    {
+      "metric": "Availability of the Crusoe microgrid",
+      "value": "over 99.2",
+      "unit": "percent",
+      "as_of": "2026-10",
+      "region": "Nevada",
+      "speaker": "Claire McConnell",
+      "at": "00:07:51"
+    },
+    {
+      "metric": "Cost of piping water to a New Mexico data center project",
+      "value": "20 to 30",
+      "unit": "$ million",
+      "as_of": "2026",
+      "region": "New Mexico",
+      "speaker": "James McWalter",
+      "at": "00:06:46"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Price delay in lost revenue",
+      "explanation": "Turn months of waiting into forgone revenue and compare that with the cost of any shortcut. McWalter's example is trucking in water once instead of paying $20 to $30 million for a pipe, because the pipe's cost equals weeks of revenue.",
+      "speaker": "Claire McConnell and James McWalter",
+      "at": "00:06:46"
+    },
+    {
+      "name": "Trade one serial queue for parallel tasks",
+      "explanation": "An interconnection queue is a single line nobody can speed up. Permits and equipment are also risks, but they can be worked on at the same time, so a plan with more tasks can still finish sooner.",
+      "speaker": "Claire McConnell",
+      "at": "00:12:09"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Repurposed electric vehicle batteries could serve up to half of the North American battery storage market by 2030, by Redwood's projection.",
+      "speaker": "Claire McConnell",
+      "at": "00:04:27",
+      "quote": "we actually project that by 2030, up to 50% of the North American best market could be served",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What powers data centers fastest",
+      "position": "Renewables plus storage become the standard path and gas moves to a backup role.",
+      "against": "The view, near universal a year earlier according to McWalter, that gas is the answer to everything",
+      "speaker": "Claire McConnell",
+      "at": "00:14:19"
+    },
+    {
+      "topic": "Whether second-life storage is unproven",
+      "position": "It uses the same technology already deployed at scale in vehicles and storage, so performance should not differ much.",
+      "against": "Utilities and others who treat repurposed batteries as a novel technology",
+      "speaker": "Claire McConnell",
+      "at": "00:17:31"
+    }
+  ],
+  "concepts": [
+    "Second-Life Battery",
+    "Battery Energy Storage System",
+    "Speed to Power",
+    "Data Center",
+    "Large Load Interconnection",
+    "Expedited Interconnection Track",
+    "Off-Grid Data Center",
+    "Storage Duration",
+    "Long-Duration Energy Storage",
+    "Battery Augmentation",
+    "Cycle Aging",
+    "Levelized Cost of Energy",
+    "Levelized Cost of Storage",
+    "Hyperscale Data Center",
+    "Behind-the-Meter Gas Generation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Battery Recycling",
+      "definition": "Recovery of lithium, nickel, cobalt and other materials from used or scrap batteries for new cells, often after a check on whether the pack can first be reused.",
+      "aliases": [
+        "lithium-ion recycling"
+      ]
+    },
+    {
+      "name": "Capacity Maintenance Agreement",
+      "definition": "A storage contract in which the supplier guarantees a minimum state of health or usable capacity for the contract life and replaces modules to keep it.",
+      "aliases": [
+        "capacity guarantee"
+      ]
+    },
+    {
+      "name": "Microgrid",
+      "definition": "A local set of generation, storage and loads that can run connected to the main grid or on its own.",
+      "aliases": [
+        "off-grid microgrid"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Claire McConnell",
+      "kind": "person"
+    },
+    {
+      "name": "James McWalter",
+      "kind": "person"
+    },
+    {
+      "name": "Redwood Materials",
+      "kind": "company"
+    },
+    {
+      "name": "Paces",
+      "kind": "company"
+    },
+    {
+      "name": "Crusoe",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Climate Week NYC",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What does Redwood charge for a second-life system, and how does that compare with new lithium iron phosphate batteries?",
+    "How large a solar field stands behind the 63 MWh battery, and what load does it serve at 99.2% availability?",
+    "What minimum state of health does the capacity agreement guarantee, and for how many years?",
+    "How many vehicle packs would have to return, and in what condition, to supply half the North American market by 2030?",
+    "How will local opposition to data centers affect projects that need large solar fields next to them?"
+  ]
+}

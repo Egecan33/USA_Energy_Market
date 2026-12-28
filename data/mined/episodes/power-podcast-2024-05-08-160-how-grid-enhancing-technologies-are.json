@@ -1,0 +1,325 @@
+{
+  "episode_id": "power-podcast-2024-05-08-160-how-grid-enhancing-technologies-are",
+  "one_liner": "AES's Alexina Jackson explains how line sensors, batteries, switching and flow control free unused grid capacity quickly, and says wider use needs education, more deployments and help with utilities' switching costs.",
+  "summary": "Alexina Jackson, who leads grid strategy in the innovation business of AES, a company that both develops renewables and owns utilities, explains four grid-enhancing technologies. Her starting point is that the grid is run below its full capacity for good reliability reasons, while new high-voltage lines are delayed by permitting across land, communities and states. Dynamic line rating comes first: a sensor and software show how much a line can really carry at a given time. AES installed LineVision sensors on poles in under 30 minutes each, without outages, and went from idea to working system in a matter of months. The other three act on that information. Storage as transmission puts batteries at one or both ends of a constrained line, so energy can be moved when there is room; she complains that rules make a battery choose between being an energy asset and a transmission asset. Topology optimization opens and closes switches to redirect flows. Advanced power flow control changes a line's impedance to push power toward less loaded paths. None of them is right everywhere. Line rating suits windy areas, and the rest depend on the local grid. To spread them she asks for education, more field deployments and help from policymakers with what she calls switching or menu costs: new software and control systems, and a utility model that profits from its capital base. The host does not press her on savings, costs or cases where the tools fall short.",
+  "why_it_matters": "It is a clear, short primer on how the four tools differ: one measures, three act. The most useful point is about incentives: changing software, controls and routines costs utilities money, so Jackson wants policy to help make these tools a normal part of the capital they profit from. AES has a stake as both a renewable developer that needs grid access and a utility owner, and the interview gives no figure for the capacity its own line rating project unlocked.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "grid-fundamentals",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Alexina Jackson",
+      "role": "Vice President of Strategic Development",
+      "org": "AES Corporation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:06",
+      "title": "What grid-enhancing technologies do",
+      "summary": "Unlock headroom on a grid that is deliberately run below its full capacity."
+    },
+    {
+      "at": "00:02:16",
+      "title": "Dynamic line rating",
+      "summary": "Why new lines take so long, and how sensors show capacity that already exists."
+    },
+    {
+      "at": "00:05:26",
+      "title": "Working with LineVision",
+      "summary": "Pole-mounted LiDAR sensors installed without outages, and why AES chose them."
+    },
+    {
+      "at": "00:07:35",
+      "title": "Storage as transmission",
+      "summary": "Batteries at either end of a constrained line, and the rule that makes storage pick one role."
+    },
+    {
+      "at": "00:09:56",
+      "title": "Switching and flow control",
+      "summary": "Topology optimization and changing impedance to steer power."
+    },
+    {
+      "at": "00:11:59",
+      "title": "Getting to scale",
+      "summary": "Education, deployments, policy help with switching costs and choosing the right tool for each place."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Power grids are deliberately run below full capacity for reliability, so tools that show and use the headroom can carry more energy over the lines that already exist.",
+      "kind": "mechanism",
+      "speaker": "Alexina Jackson",
+      "at": "00:01:06",
+      "quote": "we are not making the fullest use of the electricity system as it's built for very good reasons for reliability",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Thermal Limit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid-enhancing technologies divide into one that makes capacity visible, dynamic line rating, and three that act on it: storage as transmission, advanced power flow control and topology optimization.",
+      "kind": "mechanism",
+      "speaker": "Alexina Jackson",
+      "at": "00:01:06",
+      "quote": "storage as transmission, advanced power flow control, topology optimization, they all allow us to operate the grid in its dynamic capability",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Dynamic Line Rating",
+        "Advanced Power Flow Control",
+        "Topology Optimization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New high-voltage lines are slow because they need wide rights of way and cross many communities and state or federal boundaries, so permitting can cause a considerable delay before construction even starts.",
+      "kind": "mechanism",
+      "speaker": "Alexina Jackson",
+      "at": "00:03:25",
+      "quote": "because of that complexity, permitting can result in a considerable delay in building these assets",
+      "concepts": [
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Dynamic line rating combines a sensor on the line with software that measures how much energy the line can carry, so operators know when spare capacity is available.",
+      "kind": "mechanism",
+      "speaker": "Alexina Jackson",
+      "at": "00:03:25",
+      "quote": "it puts a sensor combined with software to be able to measure the full capacity of that line to carry energy",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Transmission Line Rating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AES went from the idea of dynamic line rating to a working installation in a matter of months, and six months later was considering how the data might change maintenance, operation and planning; using it in regional grid operations was still a future conversation.",
+      "kind": "fact",
+      "speaker": "Alexina Jackson",
+      "at": "00:04:25",
+      "quote": "We were able to deploy in a series of months from the idea of wanting to deploy a dynamic line rating to actually getting it on the grid",
+      "concepts": [
+        "Dynamic Line Rating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "LineVision's line-rating sensors mount on poles or towers, so AES technicians could install them in under 30 minutes each without taking the line out of service.",
+      "kind": "fact",
+      "speaker": "Alexina Jackson",
+      "at": "00:05:26",
+      "quote": "in less than 30 minutes install sensors and start getting data from the field",
+      "concepts": [
+        "Dynamic Line Rating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "LiDAR line sensors show how a conductor moves and whether trees are encroaching, which helps a utility see both the line's capacity and what would raise it.",
+      "kind": "mechanism",
+      "speaker": "Alexina Jackson",
+      "at": "00:06:33",
+      "quote": "the trees that might be encroaching, how the line is moving in space",
+      "concepts": [
+        "Dynamic Line Rating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries at either end of a constrained line can act as transmission: they charge when wind and solar are plentiful, send power when the line has room, and hold it near the load until it is needed.",
+      "kind": "mechanism",
+      "speaker": "Alexina Jackson",
+      "at": "00:08:46",
+      "quote": "if you imagine it as a battery at either end of a potentially constrained line",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries are underused because they are told to be either an energy asset or a transmission asset, and the value of doing both from one device goes unrealized, argues AES, which develops storage.",
+      "kind": "opinion",
+      "speaker": "Alexina Jackson",
+      "at": "00:07:35",
+      "quote": "we tell storage that it has to either be energy or maybe a transmission asset",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Topology optimization uses studies of constraints and overload risk to decide which lines to switch in or out, so that power flows in the most useful way.",
+      "kind": "mechanism",
+      "speaker": "Alexina Jackson",
+      "at": "00:09:56",
+      "quote": "changing the switches on and off so that the energy flows in the most beneficial way",
+      "concepts": [
+        "Topology Optimization",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Advanced power flow control moves power without switching: it changes the impedance of a line, so that more flows on a less constrained path and less on a crowded one.",
+      "kind": "mechanism",
+      "speaker": "Alexina Jackson",
+      "at": "00:10:57",
+      "quote": "Instead of using switches, it actually changes what's called the impedance on the line",
+      "concepts": [
+        "Advanced Power Flow Control",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities are slow to adopt grid-enhancing technologies partly because change adds software, control-system and operating costs to an already large job; Jackson wants policy to make the tools part of the capital base from which utilities profit.",
+      "kind": "opinion",
+      "speaker": "Alexina Jackson",
+      "at": "00:13:05",
+      "quote": "these technologies can be just another part of the capital base that utilities profit from",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "No single grid-enhancing technology fits every case: the need and the electrical characteristics of the local grid decide, and dynamic line rating is especially useful in windy areas.",
+      "kind": "opinion",
+      "speaker": "Alexina Jackson",
+      "at": "00:15:25",
+      "quote": "DLR, for example, fantastic in high in in windy areas",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Time to install one pole-mounted line-rating sensor at AES",
+      "value": "less than 30",
+      "unit": "minutes",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Alexina Jackson",
+      "at": "00:05:26"
+    },
+    {
+      "metric": "Time after deployment until AES was drawing planning and operating questions from the line-rating data",
+      "value": "6",
+      "unit": "months",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Alexina Jackson",
+      "at": "00:04:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "See, then steer",
+      "explanation": "Split tools for a crowded grid into those that measure real capacity and those that move power to use it. Doing both lets operators use more of the capacity that already exists.",
+      "speaker": "Alexina Jackson",
+      "at": "00:02:16"
+    },
+    {
+      "name": "Warehousing and logistics for power",
+      "explanation": "Treat a constrained line like a delivery route with rush hours. Storage at each end lets energy travel when the route is free and wait close to the customer, so the same line delivers more.",
+      "speaker": "Alexina Jackson",
+      "at": "00:08:46"
+    },
+    {
+      "name": "Menu costs of a better tool",
+      "explanation": "A cheaper and faster technology can still stall because the buyer must change software, controls and routines to use it. Policy has to cover that cost of switching, not only prove that the tool works.",
+      "speaker": "Alexina Jackson",
+      "at": "00:13:05"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "How storage is classified",
+      "position": "One battery should be allowed to serve as both an energy resource and a transmission asset.",
+      "against": "Current practice that makes storage choose one role",
+      "speaker": "Alexina Jackson",
+      "at": "00:07:35"
+    }
+  ],
+  "concepts": [
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Advanced Power Flow Control",
+    "Topology Optimization",
+    "Transmission Line Rating",
+    "Thermal Limit",
+    "Transmission Congestion",
+    "Battery Energy Storage System",
+    "Rate Base"
+  ],
+  "new_concepts": [
+    {
+      "name": "Storage as Transmission",
+      "definition": "Use of batteries at one or both ends of a constrained line to move energy when the line has room, so that storage does the work of added transmission capacity.",
+      "aliases": [
+        "storage as a transmission asset",
+        "SATA",
+        "virtual transmission"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "AES Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "LineVision",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Alexina Jackson",
+      "kind": "person"
+    },
+    {
+      "name": "Aaron Larson",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Smarter Use of the Dynamic Grid",
+      "author": "AES Corporation",
+      "at": "00:00:00"
+    }
+  ],
+  "open_questions": [
+    "How much extra capacity did AES's dynamic line rating deployment show, and has it been used in operations?",
+    "What rule change would let one battery earn both market revenue and a regulated transmission return?",
+    "Should utilities earn a return on grid-enhancing technologies, a share of the savings, or both?"
+  ]
+}
