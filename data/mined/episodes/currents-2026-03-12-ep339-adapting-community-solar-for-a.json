@@ -1,6 +1,6 @@
 {
   "episode_id": "currents-2026-03-12-ep339-adapting-community-solar-for-a",
-  "one_liner": "Developer Aaron Halimi argues that where subscription community solar will not open, utility-run procurement is a workable substitute, and that California distributed projects need credit against resource adequacy to scale.",
+  "one_liner": "Developer Aaron Halimi argues that where subscription community solar will not open, utility-run procurement is a workable substitute, and that credit against resource adequacy would let California distributed projects scale.",
   "summary": "Todd Alexander of Norton Rose Fulbright talks with Aaron Halimi, founder and CEO of the distributed solar developer Renewable Properties. Halimi would still prefer community solar with third-party subscriptions everywhere, but says the industry has failed to open new states that way in the last couple of years. His alternative is procurement run by the utility: developers bid their lowest price, and the utility, which already has the customers, passes on the discount. California does this for disadvantaged communities, and Duke's sleeved green tariff in the Carolinas is a similar case of a utility staying in the middle. He concedes that pricing community solar at the full retail rate is over, and puts its value somewhere between that and remote utility-scale power. In California his new trade group wants the Energy Commission to treat front-of-the-meter distributed projects as load modifiers, which would cut a utility's resource adequacy requirement. It also wants lawmakers to revisit how the utility commission carried out AB 2316. Data centers help small projects because they can be online faster than a 500 MW plant. After the 2025 tax law, he says, the rules are at least known and deal volume is up, but capital favors established sponsors that safe-harbored their projects, and smaller developers are selling. His utility PPA bids are about 20% higher than 12 to 18 months earlier, which he puts down to tariffs, labor and safe-harbor costs. The scarce input, in his view, is people. He is most bullish on small batteries, and expects standalone storage to beat solar plus storage around 2029 or 2030, when the solar credit is gone.",
   "why_it_matters": "It is a developer's account of how a 1 to 20 MW project gets sold when no subscription program exists: a utility procurement, a price below retail, and in California a credit against the resource adequacy requirement. It also describes a split market in early 2026, where sponsors with safe-harbored pipelines get capital and others sell. Halimi's company sells projects into this market and belongs to the trade group behind the California proposal, so the price and valuation statements are one seller's view, without data.",
   "signal": 3,
@@ -83,7 +83,7 @@
       "confidence": "high"
     },
     {
-      "text": "In a utility-led community solar procurement, developers bid the lowest price they can into a utility solicitation, and the utility uses its existing customer relationships to offer subscribers a discount. California does this for low-to-moderate-income customers in its disadvantaged communities program.",
+      "text": "In a utility-led community solar procurement, developers bid the lowest price they can into a utility solicitation, and the utility uses its existing customer relationships to offer subscribers a discount. California does this for low-to-moderate-income customers in its disadvantaged communities program. He adds that Massachusetts set its clearing price through a request for proposals about a decade ago.",
       "kind": "mechanism",
       "speaker": "Aaron Halimi",
       "at": "00:02:18",
@@ -274,6 +274,18 @@
       "confidence": "high"
     },
     {
+      "text": "Halimi says the US is short of capacity more than of kilowatt-hours, which is why he is bullish on storage; he adds that the 2025 tax law left the storage credit alone apart from foreign entity rules.",
+      "kind": "opinion",
+      "speaker": "Aaron Halimi",
+      "at": "00:19:29",
+      "quote": "we have a capacity problem here in the United States, not as much a kilowatt-hour problem",
+      "concepts": [
+        "Standalone Storage",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Renewable Properties avoided foreign entity rules for most of its pipeline by starting construction in 2025, so it does not expect the rules to matter much for it until 2030. Projects it safe harbored in 2026 are subject to them.",
       "kind": "fact",
       "speaker": "Aaron Halimi",
@@ -289,7 +301,7 @@
   ],
   "numbers": [
     {
-      "metric": "Renewable Properties projects completed",
+      "metric": "Renewable Properties projects done to date, as stated",
       "value": "58",
       "unit": "projects",
       "as_of": "2026-03",
@@ -298,7 +310,7 @@
       "at": "00:11:55"
     },
     {
-      "metric": "Renewable Properties capacity completed",
+      "metric": "Renewable Properties capacity done to date, as stated",
       "value": "a little over 300",
       "unit": "MW",
       "as_of": "2026-03",
@@ -360,8 +372,8 @@
       "at": "00:05:40"
     },
     {
-      "name": "Known rules beat good rules",
-      "explanation": "For a capital-intensive developer, settled rules it dislikes can be better for raising money than better rules that might still change, because investors return once the terms are fixed.",
+      "name": "Known rules bring investors back",
+      "explanation": "Settled rules can bring investors back even when a developer dislikes them. Halimi says only that the rules are now known and that deal volume is up.",
       "speaker": "Aaron Halimi",
       "at": "00:10:53"
     }

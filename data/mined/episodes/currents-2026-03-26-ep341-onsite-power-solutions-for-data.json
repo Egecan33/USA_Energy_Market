@@ -2,7 +2,7 @@
   "episode_id": "currents-2026-03-26-ep341-onsite-power-solutions-for-data",
   "one_liner": "Bloom Energy's data center sales lead argues that slow grid connections have turned onsite fuel cells from an alternative some customers wanted into one they need, in a short pitch that leaves cost and carbon unanswered.",
   "summary": "Todd Alexander of Norton Rose Fulbright interviews Rebecca McDonald, who sells to data centers for Bloom Energy, so nearly everything here is a vendor's case for its own product. Her main point is about demand. For years the utility was always an option and Bloom competed with it. Now, she says, customers cannot get power on the utility's schedule, hear waits that move from 12 to 36 months, and need something else. Some want bridge power for a short gap and others are discussing 15 years or more, because she expects the grid to need over a decade to catch up. She describes solid oxide fuel cells that turn natural gas into electricity without burning it, at 54% efficiency against 35 to 40% for competitors she does not name, with up to 99.9% uptime guaranteed and little spare equipment. Units are built mostly in the factory and arrive on skids, which shortens site work. Bloom installs, monitors and services them and guarantees the same efficiency through the contract. Customers can buy the power under a purchase agreement or buy the equipment with a maintenance agreement. She says the systems qualify for a 30% federal tax credit and typically fall below air permit thresholds. Bloom has half a gigawatt deployed, a gigawatt of annual factory capacity and a plan for two by the end of 2026. Alexander asks for the typical payback and she does not give one. She calls the cells clean and pollution-free and says they can cut a data center's carbon footprint, but gives no emissions figure for running on gas.",
-  "why_it_matters": "It is a compact record of how the leading argument for onsite fuel cells was sold in early 2026: speed first, with efficiency, permits and the tax credit in support. The useful details are contractual, namely who installs, who services, what is guaranteed and how customers pay. The gaps matter as much: no price, no payback and no emissions figure were offered.",
+  "why_it_matters": "It is a compact record of how the leading argument for onsite fuel cells was sold in early 2026: speed first, with efficiency, permits and the tax credit in support. The useful details are contractual, namely who installs, who services, what is guaranteed and how customers pay. The gaps matter as much: no price, no payback and no emissions figure were offered. Host Todd Alexander says he was an investor in fuel cells around 1999 and a big fan of the technology.",
   "signal": 2,
   "pillars": [
     "demand-load-growth",
@@ -45,7 +45,7 @@
     {
       "at": "00:09:44",
       "title": "Tax credit and air permits",
-      "summary": "A 30% credit and low emissions of nitrogen and sulfur oxides that ease permitting."
+      "summary": "A 30% credit, and air permits often not needed because, Bloom says, the cells emit no nitrogen or sulfur oxides."
     },
     {
       "at": "00:10:49",
@@ -207,6 +207,18 @@
         "Data Center"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Bloom Energy says its own testing shows that its fuel cells can follow the changing load of AI data centers. No test data was given on air.",
+      "kind": "fact",
+      "speaker": "Rebecca McDonald",
+      "at": "00:11:51",
+      "quote": "some of the testing that we've done we've been able to prove that we can support this AI growth",
+      "concepts": [
+        "Solid Oxide Fuel Cell",
+        "Data Center"
+      ],
+      "confidence": "low"
     }
   ],
   "numbers": [

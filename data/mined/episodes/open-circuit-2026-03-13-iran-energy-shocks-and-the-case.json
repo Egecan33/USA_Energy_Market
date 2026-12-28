@@ -2,7 +2,7 @@
   "episode_id": "open-circuit-2026-03-13-iran-energy-shocks-and-the-case",
   "one_liner": "The Iran war may push fuel importers past LNG to solar and storage, Jigar Shah argues, while Julia Hamm makes the case for hyperscalers funding home batteries and efficiency as a bridge to faster power.",
   "summary": "Recorded on March 11, 2026, with the Strait of Hormuz shut and Qatar declaring force majeure on some LNG exports, the episode links two subjects. The first is the shock itself. Stephen Lacey, Jigar Shah and Julia Hamm expect uneven effects: Asia worst, Europe far less than in the Ukraine crisis so far, and within the United States New England and Hawaii more than other regions. Shah argues that the lasting damage is to trust. If the United States will not protect shipping lanes, countries weighing a costly switch from coal to gas may skip it and go straight to solar and batteries, keeping coal plants as rarely used capacity. Hamm is more cautious: a short war will be forgotten, and one senior industry contact fears gas-to-coal switching instead. Shah also thinks the United States will move more slowly than importers because it is a petrostate. The second subject is bring your own distributed capacity, in which a large customer such as a data center pays for batteries, heat pumps and efficiency in homes near a constraint to free up room on the grid. Hamm, whose firm wrote a paper on it with the Alliance to Save Energy, says it will not supply all the capacity a hyperscaler needs. A Brattle study put demand response and efficiency at up to 18% of one Midwestern utility's 2030 seasonal peak, while Rewiring America claims household upgrades could cover all data center demand growth. Adoption is early: Google put $50 million into Xcel's program in Minnesota, but Nevada regulators sent a similar NV Energy plan back. Shah says the missing piece is a shared story about grid utilization, and that Duke openly resists it. Lacey doubts that environmental groups and industry will agree on serving AI load.",
-  "why_it_matters": "The useful part is the early evidence on bring your own distributed capacity: who has funded it, which regulator rejected it, and how far apart the potential estimates are, from 18% of one utility's peak to all data center growth. All three speakers favor distributed resources, and two work in the industry, so the Nevada setback and the gap between those estimates deserve as much weight as the enthusiasm.",
+  "why_it_matters": "The useful part is the early evidence on bring your own distributed capacity: who has funded it, which regulator sent it back for more proof, and how far apart the potential estimates are, from 18% of one utility's peak to all data center growth. All three speakers favor distributed resources, and two work in the industry, so the Nevada setback and the gap between those estimates deserve as much weight as the enthusiasm.",
   "signal": 3,
   "pillars": [
     "demand-load-growth",
@@ -66,6 +66,15 @@
     }
   ],
   "claims": [
+    {
+      "text": "A political action committee backed by the solar industry spent hundreds of thousands of dollars against Texas Congressman Chip Roy in his 2026 primary and helped force a runoff. Co-host Jigar Shah supported the effort.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:04:53",
+      "quote": "spent hundreds of thousands of dollars targeting Texas Congressman Chip Roy",
+      "concepts": [],
+      "confidence": "medium"
+    },
     {
       "text": "The Iran war shut the Strait of Hormuz, which carries about a fifth of the world's oil and gas supply, and Qatar, supplier of roughly 20% of world LNG, declared force majeure on some exports. Gas prices nearly doubled in some markets.",
       "kind": "fact",
@@ -196,6 +205,17 @@
         "Oil Supply Shock"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Shah says a friend told him that about $100 billion of contracts pending for over a year were signed in one weekend after the oil shock, and he names solar projects in Algeria, India and South Africa. This is hearsay without a source.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:32:09",
+      "quote": "a hundred billion dollars worth of contracts that have been pending for over 12 months that just got signed over the last weekend",
+      "concepts": [
+        "Energy Security"
+      ],
+      "confidence": "low"
     },
     {
       "text": "Shah argues the United States will move off fossil fuels more slowly than importing countries because it is a petrostate with an interest in keeping its old industry going, while importers are desperate for alternatives.",

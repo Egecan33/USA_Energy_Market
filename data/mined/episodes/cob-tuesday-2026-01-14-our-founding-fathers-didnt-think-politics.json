@@ -200,6 +200,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Stitt says Oklahoma's electricity prices for industry and households are consistently among the lowest in the US, credits free markets for it, and says this draws manufacturers and data centers. He gives no price.",
+      "kind": "opinion",
+      "speaker": "Kevin Stitt",
+      "at": "00:02:37",
+      "quote": "year after year, we're consistently among the lowest in the country",
+      "concepts": [
+        "Energy Affordability",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "Electricity prices have replaced gasoline prices as the inflation measure that moves voters, Bradley argues, pointing to Democratic wins in the Virginia and New Jersey governor races.",
       "kind": "opinion",
       "speaker": "Michael Bradley",
@@ -218,6 +230,17 @@
       "quote": "60% of their clients are either bearish or slightly bearish crude oil that is a 10ear low in oil sentiment",
       "concepts": [
         "Managed Money Position"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After a Goldman Sachs energy conference in January 2026, Bradley expects 2026 capital budgets to be roughly flat with annualized fourth quarter levels, and calls the shared plan of no growth, dividends and buybacks group think.",
+      "kind": "forecast",
+      "speaker": "Michael Bradley",
+      "at": "00:08:09",
+      "quote": "budgets are going to probably be flattish",
+      "concepts": [
+        "Capital Discipline"
       ],
       "confidence": "medium"
     },
@@ -299,7 +322,7 @@
   "mental_models": [
     {
       "name": "The pendulum tax",
-      "explanation": "When each administration cancels what the last one approved, developers price in the next reversal or leave. Stable rules help every technology, so a party that blocks a rival's project weakens its own favorites later.",
+      "explanation": "When each administration cancels what the last one approved, developers give up, as Stitt says they did on Keystone XL. His remedy is fixed rules: a project that follows them gets approved, whichever side likes it.",
       "speaker": "Kevin Stitt",
       "at": "00:24:01"
     }
@@ -345,7 +368,7 @@
     {
       "topic": "State vetoes over interstate pipelines",
       "position": "One state should not be able to stop another from delivering its gas to a willing buyer.",
-      "against": "Northeastern states that have used water quality reviews to block pipelines",
+      "against": "States, not named here, that use section 401 water reviews as leverage against projects crossing them",
       "speaker": "Kevin Stitt",
       "at": "00:24:01"
     }
@@ -360,7 +383,8 @@
     "Correlated Failure",
     "Interconnection Queue",
     "Energy Affordability",
-    "Managed Money Position"
+    "Managed Money Position",
+    "Capital Discipline"
   ],
   "new_concepts": [
     {

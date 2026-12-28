@@ -152,6 +152,17 @@
       "confidence": "high"
     },
     {
+      "text": "Qatar declared force majeure on LNG and said it would be down for a long period, which Jaffe puts at perhaps one to three months, not a week or two, since such plants do not switch on and off like a light.",
+      "kind": "fact",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:28:20",
+      "quote": "we're talking about maybe a month or two or three, not a week or two or more",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Before the war the LNG market was expected to have a 10 to 13 BCM surplus in 2026. Jaffe says a three-month Qatari outage would go well beyond that.",
       "kind": "forecast",
       "speaker": "Amy Myers Jaffe",
@@ -163,7 +174,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Jaffe puts Qatar's LNG export portfolio at 170 to 179 BCM before its expansion. Outside knowledge: published capacity of about 77 million tonnes a year is nearer 105 BCM, so the figure may include planned volumes or be a slip.",
+      "text": "Jaffe puts Qatar's LNG export portfolio at 170 to 179 BCM a year before its expansion. The figure looks doubtful and she names no source, so check it before use.",
       "kind": "number",
       "speaker": "Amy Myers Jaffe",
       "at": "00:32:38",
@@ -266,6 +277,26 @@
         "Oil Supply Shock"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "With European gas prices soaring for the second time in four years, Crooks argues that the case for renewables, nuclear, transmission and demand response is stronger on energy security grounds alone, though the shift has to be slow.",
+      "kind": "opinion",
+      "speaker": "Ed Crooks",
+      "at": "01:05:06",
+      "quote": "the case for investing in renewables, in nuclear power, in more transmission to connect grids together",
+      "concepts": [
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crooks says green hydrogen turned into ammonia could become a viable route to fertilizer sooner if Gulf urea supply stays disrupted, above all in low-cost places such as China and India. He gives no cost figures.",
+      "kind": "opinion",
+      "speaker": "Ed Crooks",
+      "at": "01:08:41",
+      "quote": "that green hydrogen value chain really rising towards commercial viability much more rapidly",
+      "concepts": [],
+      "confidence": "low"
     }
   ],
   "numbers": [
@@ -324,6 +355,15 @@
       "at": "00:08:46"
     },
     {
+      "metric": "Share of world urea supply that passes through Hormuz, from differing figures Crooks has seen",
+      "value": "maybe 35 to 45",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Strait of Hormuz",
+      "speaker": "Ed Crooks",
+      "at": "00:08:46"
+    },
+    {
       "metric": "Jet fuel normally leaving through Hormuz",
       "value": "1.1",
       "unit": "million barrels/day",
@@ -345,7 +385,7 @@
       "metric": "Share of recently contracted LNG that went to portfolio players",
       "value": "45",
       "unit": "percent",
-      "as_of": "2026",
+      "as_of": null,
       "region": "Global",
       "speaker": "Amy Myers Jaffe",
       "at": "00:31:32"
@@ -441,7 +481,8 @@
     "Hormuz Bypass",
     "Oil Production Shut-In",
     "Liquefied Natural Gas",
-    "Very Large Crude Carrier"
+    "Very Large Crude Carrier",
+    "Demand Response"
   ],
   "new_concepts": [
     {
@@ -537,6 +578,7 @@
     "How long will Iraqi and Qatari output take to return once ships can sail?",
     "Can escorts and counter-drone units produce the run of quiet days that Jaffe thinks owners need to see?",
     "How much US LNG will actually turn from Europe to Asia, and what will that do to European storage?",
-    "Does the link between oil prices and clean technology investment hold if the price spike is short?"
+    "Does the link between oil prices and clean technology investment hold if the price spike is short?",
+    "What was Qatar's actual LNG export capacity before the war, since the 170 to 179 BCM given here looks too high?"
   ]
 }

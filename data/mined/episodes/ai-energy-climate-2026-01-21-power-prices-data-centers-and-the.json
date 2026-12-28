@@ -1,8 +1,8 @@
 {
   "episode_id": "ai-energy-climate-2026-01-21-power-prices-data-centers-and-the",
   "one_liner": "Brattle's Peter Fox-Penner says data centers raise or lower rates depending on spare grid capacity and cost allocation, and that the January 2026 PJM principles leave the allocation to the states.",
-  "summary": "David Sandalow interviews Peter Fox-Penner, principal and former chair of the Brattle Group, days after the Trump administration and 13 governors announced principles for the PJM region in January 2026. Fox-Penner starts with prices: up about 19% in four years, with the largest rises on the coasts and in the Midwest, while most interior states have not outpaced inflation. Citing a report by Lawrence Berkeley National Laboratory and Brattle, he lists gas price swings, extreme weather and wildfires, aging infrastructure and supply chain costs as drivers, and says market-purchased wind and solar lowered prices, while special state renewable programs and rooftop solar credits raised them in a handful of states. Data centers can cut either way. More sales spread fixed costs, so filling spare capacity lowers rates; needing new plants and lines raises them, and the final layer is how the costs are allocated. He thinks it likely that data centers raised prices in PJM, but says the amount is a real question and that Brattle has not studied it directly. On the principles, he explains that an existing backstop auction would be brought forward with 15-year contracts signed by utilities, not data centers, so only state commissions can send the cost to data centers. PJM's board answered with a letter that largely commits to speeding up that auction and adds faster interconnection, connect and manage, and co-location. He sees arguments on both sides of extending the price cap of about $325/MW-day, and warns that a capped and an uncapped auction could draw supply away from each other. He expects little price relief while supply chains stay tight, though he argues that wind, solar and better transmission planning would help.",
-  "why_it_matters": "It separates three questions that the public debate runs together: does new load use spare capacity, who is assigned the cost, and which body can assign it. The answer to the last one, the states, means that the January 2026 announcement protects no household by itself. Fox-Penner notes that Brattle does a lot of work on PJM's capacity auction, and he also has a senior role at an energy investment firm.",
+  "summary": "David Sandalow interviews Peter Fox-Penner, principal and former chair of the Brattle Group, days after the Trump administration and 13 governors announced principles for the PJM region in January 2026. Fox-Penner starts with prices: up about 19% in four years, with the largest rises on the coasts and in the Midwest, while most interior states have not outpaced inflation. Citing a report by Lawrence Berkeley National Laboratory and Brattle, he lists gas price swings, extreme weather and wildfires, aging infrastructure and supply chain costs as drivers, and says market-purchased wind and solar lowered prices, while special state renewable programs and rooftop solar credits raised them in a handful of states. Data centers can cut either way. More sales spread fixed costs, so filling spare capacity lowers rates; needing new plants and lines raises them, and the final layer is how the costs are allocated. He thinks it likely that data centers raised prices in PJM, but says the amount is a real question and that Brattle has not studied it directly. On the principles, he explains that an existing backstop auction would be brought forward with 15-year contracts signed by utilities, not data centers, so only state commissions can send the cost to data centers. PJM's board answered with a letter that largely commits to speeding up that auction and adds faster interconnection, connect and manage, and co-location. He sees arguments on both sides of extending the price cap of about $325/MW-day, and warns that a capped auction could lose supply to one with 15-year contracts and presumably no cap. He expects little price relief while supply chains stay tight, though he argues that wind, solar and better transmission planning would help.",
+  "why_it_matters": "It separates three questions that the public debate runs together: does new load use spare capacity, who is assigned the cost, and which body can assign it. Because the answer to the last one is the states, the January 2026 announcement is, as both speakers agree, the start of a process and not a finished protection. Fox-Penner notes that Brattle does a lot of work on PJM's capacity auction, and he also has a senior role at an energy investment firm.",
   "signal": 4,
   "pillars": [
     "retail-affordability",
@@ -125,6 +125,18 @@
       "confidence": "high"
     },
     {
+      "text": "Data centers paying the added cost they cause is becoming the accepted principle state by state, Fox-Penner says, and he praises a January 2026 statement by Microsoft's president as an example of a company accepting it.",
+      "kind": "opinion",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:11:06",
+      "quote": "the president of Microsoft about 10 days ago issued a statement on data centers",
+      "concepts": [
+        "Cost Causation",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Data center developers seek places with surplus grid capacity because connection there is quicker, and in doing so they use the surplus up, so some places where data centers lowered rates may soon need new capacity, as PJM does.",
       "kind": "forecast",
       "speaker": "Peter Fox-Penner",
@@ -230,7 +242,7 @@
       "confidence": "high"
     },
     {
-      "text": "Running a capped capacity auction beside an uncapped one with 15-year contracts could pull generators out of the market where capacity is most wanted. Fox-Penner still sees a case for keeping the cap for a few years while supply chains are strained.",
+      "text": "Running a capped capacity auction beside one with 15-year contracts and presumably no cap could pull generators out of the market where capacity is most wanted. Fox-Penner still sees a case for keeping the cap for a few years while supply chains are strained.",
       "kind": "mechanism",
       "speaker": "Peter Fox-Penner",
       "at": "00:36:48",
@@ -253,6 +265,17 @@
         "Regional Transmission Planning"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "The January 2026 White House principles ask PJM to keep its capacity price cap of about $325/MW-day for at least the next two auctions. PJM's own letter only asks stakeholders to comment on an extension.",
+      "kind": "fact",
+      "speaker": "Peter Fox-Penner",
+      "at": "00:34:28",
+      "quote": "White House principals ask PJM to extend it at least for the next two auctions",
+      "concepts": [
+        "PJM Capacity Price Collar"
+      ],
+      "confidence": "high"
     },
     {
       "text": "US power prices are unlikely to fall while steel, aluminum, copper and equipment costs stay high, which tariffs make worse. Relief could come from factory expansion, slower data center building, faster interconnection and better transmission planning.",
@@ -369,7 +392,7 @@
     },
     {
       "name": "Two auctions compete for one supply",
-      "explanation": "When the same plants can sell into a capped market or into a second market with longer contracts and no cap, the terms of one change supply in the other.",
+      "explanation": "When the same plants can sell into a capped market or into a second market with longer contracts and, presumably, no cap, the terms of one change supply in the other.",
       "speaker": "Peter Fox-Penner",
       "at": "00:36:48"
     }
