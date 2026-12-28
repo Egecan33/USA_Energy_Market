@@ -1,0 +1,430 @@
+# Audit: lesson claims with an ERCOT, NYISO or CAISO source (issue #3)
+
+Audited 2026-12-28. Lessons: `ercot-kitlik`, `uzlasma-araligi`, `muzayedesiz-yeterlilik`,
+`teklif-siniri-negatif`, `piyasa-haritasi`, `ppa`, `nyiso-isone-veri`, `lmp-dogrulama`,
+`gridstatus`, `veri-haritasi`, `surum-saat-tuzaklari`. No lesson was edited.
+
+The last two sections answer questions from the session that edits the lessons. They touch
+`gazdan-lmp-ye`, `gaz-gunu` and `nyiso-isone-kapasite`, which are outside the list above.
+
+## Method
+
+- Every document was downloaded on 2026-12-28 from the operator's own site, with a plain request
+  and no sign-in, and read from its own text. Quotes are a few words at most.
+- Verdicts are "right", "wrong, should be ..." or "could not open". "Right" can carry a limit in the
+  note. Claims a lesson marks as "not read" are answered under "Open points now answered".
+- The ERCOT protocols are Word files. Section 2 and 4 pages are the printed footers. For Section 6
+  the page is the one in the file's own contents list, which runs a few pages ahead of the footer in
+  the converted copy. Use the section and paragraph number to find a passage. "PDF p." is the page of
+  the file.
+- The ASDC numbers were recalculated in Python from the protocol formula. They match ERCOT's own
+  points within $0.005 over 10,703 points at a VOLL of $5,000 and 10,750 points at $2,000.
+
+## Hosts
+
+| Host | Result on 2026-12-28 |
+|---|---|
+| www.ercot.com, developer.ercot.com | Open |
+| www.nyiso.com, mis.nyiso.com | Open. For `mis` only https was reachable from here |
+| www.caiso.com, bpmcm.caiso.com | Open. `bpmcm` holds the Business Practice Manuals |
+
+The first attempt was refused by the session's own network settings, not by the operators. The owner
+then approved an environment that allows these hosts.
+
+## Limits
+
+- No market data was fetched, and nothing at all from CAISO OASIS. Claims that need a data row were
+  not tested. For MIS only the index pages were read, not the files they list.
+- ERCOT's report NP6-576-ER, the table of LOLP parameters by season and time block, now answers
+  "Product Not Found".
+- NYISO's `Summer-2026-ICAP-Market-Parameters.pdf` was not found on the Installed Capacity page.
+- Rules marked "upon system implementation" in the protocols are not in force yet.
+
+## Result
+
+| Lesson | Right | Wrong | Could not open |
+|---|---:|---:|---:|
+| `ercot-kitlik` | 9 | 5 | 1 |
+| `uzlasma-araligi` | 3 | 0 | 0 |
+| `muzayedesiz-yeterlilik` | 4 | 3 | 0 |
+| `teklif-siniri-negatif` | 1 | 2 | 0 |
+| `piyasa-haritasi` | 3 | 1 | 0 |
+| `ppa` | 1 | 0 | 0 |
+| `nyiso-isone-veri` | 2 | 2 | 0 |
+| `lmp-dogrulama` | 1 | 0 | 0 |
+| `gridstatus` | 1 | 0 | 0 |
+| `veri-haritasi` | 1 | 0 | 0 |
+| `surum-saat-tuzaklari` | 1 | 2 | 0 |
+
+## Sources and revisions
+
+| Source | Revision or date |
+|---|---|
+| [ERCOT Nodal Protocols, Section 2][np2] | December 1, 2026 |
+| [ERCOT Nodal Protocols, Section 4][np4] | December 1, 2026 |
+| [ERCOT Nodal Protocols, Section 6][np6] | December 1, 2026 |
+| [NPRR1269][n1269], [NPRR1309][n1309], [NPRR1315][n1315] PUCT Reports | 2025-05-15, 2026-07-09, 2026-07-09 |
+| Status pages of NPRR [1290][i1290], [1309][i1309], [1310][i1310], [1315][i1315], [1323][i1323] | Read 2026-12-28 |
+| [AORDC regression parameters][aordc] and [ASDC tool][asdc], linked from the [RTC+B task force page][rtcbtf] | 2025-09-22 and 2025-10-08 |
+| [ORDC methodology][ordc], zip with a Word file | October 1, 2024 |
+| [2026 Biennial Report on ORDC and ASDC][bien] | 2026-11-04, 59 PDF pages |
+| [Settlement deck, energy and PTP obligations][ptp] | Created 2024-09-09, 87 pages |
+| [Settlement deck, CRR][crr] | Created 2026-09-15, 76 pages |
+| [Market notice M-C110525-01][notice] | 2025-11-05 |
+| [NYISO LBMP deck][lbmp] | File date 2026-10-06, 77 pages |
+| [NYISO demand curve model][nydc] | Created 2026-06-22, 1 page |
+| [CAISO comments, R.23-10-011][caisora] | 2025-06-11, 17 pages |
+| CAISO tariff, [Section 39][s39], [Section 30][s30], [Appendix A][appa] | 2026-05-01, 2026-05-01, 2026-05-29 |
+| [CAISO BPM for Market Instruments][bpmmi] | v96, 2026-12-07 |
+
+## `ercot-kitlik`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| `RT15MinPriceAdders` carries RTRDPA, RTRDPRU, RTRDPRD, RTRDPRRS, RTRDPECRS, RTRDPNS | [EWS page][rt15] | right | |
+| `RTSCEDPriceAdders` carries System Lambda, one adder for energy and one per reserve product | [EWS page][rtsced] | right | The page shows them only in an XML example. The protocols define the terms in 6.7.2.2 to 6.7.2.6 |
+| RTC+B went live 2025-12-05 with new reports NP4-212-CD, NP4-412-CD and a renamed NP6-323-CD | [Release notes][rel], 2025-R11, Dec 05, 2025 | right | |
+| Report types 13221, 24893 (lesson source: client code) | Product pages of [NP6-323-CD][p323], [NP4-212-CD][p212], [NP4-412-CD][p412] | right | 13221, 24893 and 24885. ERCOT's own pages can replace the client code as the source |
+| Real-time AS charges are in Protocols §6.7.5 and §6.7.6 | [Section 6][np6], contents and pp. 6-317 to 6-343 | wrong, should be §6.7.1, §6.7.2 (6.7.2.1 to 6.7.2.8) and §6.7.3 | No 6.7.5 or 6.7.6 exists in the files of 2025-12-05 or 2026-12-01. The [notice][notice] of 2025-11-05 still uses older numbers. Formulas are below |
+| Net real-time payment for an award is (real-time award − day-ahead award) × real-time MCPC / 4 | [Section 6][np6], 6.7.2.2(1), p. 6-323; 6.6.1.6(1), p. 6-151 | right | Complete only for a resource award. Self-arranged quantities and AS trades are extra terms, and the MCPC includes the reliability deployment adder |
+| RDPA is the pricing-run price minus the dispatch price ("the sign is an interpretation") | [Section 6][np6], 6.5.7.3.1(2)(o) and (p), section from p. 6-78 | right | The text says "positive difference". In firm load shed under EEA Level 3 the adder is VOLL minus the SCED price |
+| ECRS and Non-Spin curves have a $15 floor (NPRR1269) | [Section 4][np4], 4.4.12(9), p. 4-84; [NPRR1269][n1269] | right | $15 per MW per hour, for every ASDC, and only for the part of the curve that covers the AS Plan. Reg-Up and RRS already stop at $250 and $100, so it matters for ECRS and Non-Spin |
+| The AORDC is "defined out to 10,000 MW" | [Section 4][np4], 4.4.12(6), pp. 4-80 to 4-81; [ERCOT points][aordc] | wrong, should be: it runs until its price reaches $0.01/MWh, which is 10,702 MW at a VOLL of $5,000 and 10,749 MW at $2,000 | 10,000 MW is a filter on the historical intervals used for the regression |
+| The gap to 10,000 MW goes to NSRS: max(10,000 − ΣAS Plan, 0) | [Section 4][np4], 4.4.12(7)(b)(iv); [ASDC tool][asdc] | wrong, should be: every remaining 1 MW step priced above $0.01 goes to Non-Spin | In ERCOT's tool a plan of 9,453 MW leaves 1,250 MW, not 547, priced from about $0.37 down to $0.01 and not at the floor. The lesson's 8,600 MW plan would leave about 2,100 MW, not 1,400. This also changes the quiz explanation |
+| The four up-reserve curves must sum to the AORDC | [Section 4][np4], 4.4.12(4), (7), pp. 4-80 to 4-82 | wrong, should be: true only above the Minimum Contingency Level of 3,000 MW | Inside the first 3,000 MW the curves start above VOLL: Reg-Up VOLL + 4,052, RRS VOLL + 2,051, ECRS VOLL + 50, Non-Spin VOLL |
+| μ' = 0.5μ and σ' = 0.707σ for the first half hour | [2026 biennial report][bien], PDF p. 54 | right | |
+| X = 2,000 MW and VOLL $9,000, "as of 2017" | [2026 biennial report][bien], PDF p. 54; [ORDC methodology][ordc] §4.1, §4.2 | right | Right for 2017. Both changed on 2022-01-01, to 3,000 MW and $5,000. The last ORDC also shifted μ by 0.5σ |
+| Capped and uncapped prices are both published since 2026-08-27 | Status pages of [NPRR1290][i1290] and [NPRR1323][i1323]; [Section 6][np6], 6.5.7.3(14)(d) | wrong, should be 2026-08-28 | That is the effective date of NPRR1290 Phase 2 and of NPRR1323. The lesson's source is a client changelog |
+| LOLP μ and σ by season and time block, latest values | NP6-576-ER, "Product Not Found" | could not open | See "Last ORDC parameters" for what ERCOT still publishes |
+
+### Open points now answered
+
+**How the cap binds.** 6.5.7.3(14)(d): System Lambda and the reserve MCPCs are capped at the effective
+VOLL. A bus LMP above VOLL becomes the greater of VOLL or the LMP minus (System Lambda − VOLL). So in
+Example 2 the energy price would be capped at $5,000 instead of $5,300. Congestion can still leave one
+bus above VOLL.
+
+**Which offer cap applies.** The HCAP row of the lesson is right for the day-ahead market only. See
+`teklif-siniri-negatif`.
+
+**NPRR 1309.** Approved by the PUCT on 2026-07-09, as the lesson says. The two-hour Non-Spin duration is
+confirmed ([Section 2][np2], p. 2-65, boxed text). No start date is set: it applies "upon system
+implementation", and the [PUCT Report][n1309] gives a project of 20 to 30 months. DRRS must reach its
+output within two hours and hold it for at least four consecutive hours, with a floor of $10 per MW per
+hour.
+
+**The 15-minute price.** 6.6.1.1, p. 6-139: RTSPP = max(−251, Σ RNWF × (RTLMP + RTRDPA)), where RNWF is
+each SCED interval's share of the 15 minutes. It is coded and tested in `src/usgrid/rules/ercot.yaml`.
+
+### Real-time ancillary service settlement
+
+Section 6.7.2.2, p. 6-323, for Reg-Up. Reg-Down (6.7.2.3), RRS (6.7.2.4), Non-Spin (6.7.2.5) and ECRS
+(6.7.2.6) have the same form with their own prices. Dollars per QSE and 15-minute interval, and a
+positive amount is a charge to the QSE.
+
+$$
+\mathrm{RTRUIMBAMT}_q = -\left[\sum_r\left(\mathrm{RTRUREV}_{q,r} - \tfrac14\,\mathrm{PCRUR}_{r,q}\,P\right)
+- \tfrac14\,\mathrm{DASARUQ}_q\,P + \tfrac14\,(\mathrm{RUTP}_q - \mathrm{RUTS}_q)\,P\right]
+$$
+
+$$
+\mathrm{RTRUREV}_{q,r} = \tfrac14\,\mathrm{RTRUAWD}_{q,r}\,\mathrm{RTMCPCRUR}_{q,r},\qquad
+P = \sum_y \mathrm{RNWF}_y\,(\mathrm{RTMCPCRUS}_y + \mathrm{RTRDPARUS}_y)
+$$
+
+| Term | Meaning | Unit |
+|---|---|---|
+| $P$ | RTMCPCRU, the 15-minute Reg-Up price (6.6.1.6(1), p. 6-151) | $/MW per hour |
+| RTMCPCRUS, RTRDPARUS | MCPC and reliability deployment adder of SCED interval $y$ | $/MW per hour |
+| RNWF | Interval's share of the 15 minutes, by seconds | none |
+| RTRUAWD | Time-weighted real-time award of resource $r$ | MW |
+| RTMCPCRUR | The same price, weighted by award × seconds for resource $r$ | $/MW per hour |
+| PCRUR | Day-ahead award of resource $r$ | MW |
+| DASARUQ | Self-arranged quantity | MW |
+| RUTP, RUTS | Reg-Up trades bought and sold | MW |
+
+The protocols print the unit as "$/MW"; the ¼ in the formula makes it an hourly rate.
+
+Related charges in the same section:
+
+- A day-ahead AS-only award has no resource behind it and is charged back in full:
+  RTRUOAMT = ¼ × DARUOAWD × $P$. A trade overage is charged the same way: RTRUTOAMT = ¼ × RTRUTO × $P$.
+- 6.7.1, p. 6-317, recomputes each QSE's share of the day-ahead AS cost with its real-time hourly load
+  ratio share: DARTPCRUAMT = (DARUNOBL − DASARUQ) × DARUPR − DARUAMT.
+- **Who pays the net.** 6.7.3, p. 6-343: LARTRUAMT = −(sum of the three amounts above over all QSEs) ×
+  LRS. Load carries the balance by load ratio share, one line per product.
+- 6.7.2.7 and 6.7.2.8, pp. 6-339 to 6-342, cover a payment for derated AS capability, charged to load by
+  the same share.
+
+### AORDC and ASDC values
+
+4.4.12(6), pp. 4-80 to 4-81. With reserves $R$ in MW, Φ the standard normal distribution and
+$R \ge 3{,}000$:
+
+$$
+\mathrm{AORDC}(R) = \left[1 - \Phi\!\left(\frac{R - 3000 - \mu^*}{\sigma^*}\right)\right]\times \mathrm{VOLL}
+$$
+
+Below 3,000 MW the value is VOLL. ERCOT's parameters ([regression file][aordc], cells B3:B5 and E3:E5,
+fitted on 2014-06-01 to 2025-08-31):
+
+| VOLL | μ* | σ* | Last MW above the cut-off |
+|---:|---:|---:|---:|
+| $5,000 (HCAP) | 675 | 1,524 | 10,702 |
+| $2,000 (LCAP, ECAP) | 532 | 1,634 | 10,749 |
+
+| Reserves, MW | 3,000 | 4,000 | 5,000 | 6,000 | 7,000 | 8,000 | 9,000 | 10,000 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| VOLL $5,000 | 3,355.43 | 2,077.82 | 961.54 | 317.78 | 72.82 | 11.35 | 1.19 | 0.08 |
+| VOLL $2,000 | 1,255.26 | 774.56 | 368.97 | 130.94 | 33.80 | 6.25 | 0.82 | 0.08 |
+
+How the curve is split, from the table in 4.4.12(7)(a), p. 4-82, at a VOLL of $5,000:
+
+| Product | Highest price | Share of the plan inside the first 3,000 MW |
+|---|---:|---|
+| Reg-Up | $9,052 | 90% |
+| RRS | $7,051 | up to 90% |
+| ECRS | $5,050 | up to 30%, at least 40 MW |
+| Non-Spin | $5,000 | at least 10 MW |
+
+Reg-Down is not part of the AORDC; its curve is flat at VOLL. These parameters were published for the
+go-live, and no later file was found on the task force page. The PUCT decided on 2026-08-20 that the ASDCs
+need not stay tied to the AORDC, and ERCOT expects to propose changes in 2027 ([biennial report][bien],
+PDF p. 11).
+
+### Last ORDC parameters
+
+The ORDC ended on 2025-12-04. ERCOT's table by season and time block could not be opened, but the
+[2026 biennial report][bien] says why it stopped being needed: the six time blocks were used only before
+2019, and from 2019 there is one distribution per season (PDF p. 55). μ was raised by 0.25σ in March 2019
+and by another 0.25σ in March 2020 (PDF p. 54).
+
+Figure 32 (PDF p. 55) plots the seasonal values. ERCOT prints no numbers, so these were measured from the
+picture, with an error of about 10 MW. Do not quote them as published values.
+
+| Season starting | μ, MW | σ, MW |
+|---|---:|---:|
+| March 2025 | 910 | 1,335 |
+| June 2025 | 910 | 1,345 |
+| September 2025 | 920 | 1,345 |
+| December 2025 | 935 | 1,360 |
+
+The last floors on the online adder were $20/MWh at or below 6,500 MW of online reserves and $10/MWh from
+there to 7,000 MW (PDF p. 13, note 8).
+
+## `uzlasma-araligi`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| A Load Zone has a second, energy-weighted price, RTSPPEW | [Settlement deck][ptp], pp. 32-34 and 43-45; [Section 6][np6], 6.6.3.2, p. 6-182 | right | RTSPP settles financial positions, RTSPPEW settles metered load net of settlement-only generation. Still in force on 2026-12-01. The deck's reserve adder term is from before RTC+B |
+| NP6-788-CD is produced every SCED run and shown for 5 days | [Product page][p788] | right | "Event - Per SCED Run", display duration 5. The original page can replace the archive copy |
+| SCED runs every five minutes, the settlement point price is per 15 minutes | [Market Prices][prices]; [Section 6][np6], 6.6.1.1, p. 6-139 | right | |
+
+**Open points now answered.** "The full equation could not be read": it can be read in 6.6.1.1 to 6.6.3.3,
+pp. 6-139 to 6-186, and is coded in `src/usgrid/rules/ercot.yaml` with ERCOT's published examples as
+tests. The load row "ERCOT, not confirmed" is 15 minutes too (6.6.3.2). The settlement point
+price of a resource node is the time-weighted average the lesson assumes, plus the deployment adder and
+with a floor of −$251.
+
+**The lesson's example does not fit metered generation.** The $1,250 result holds for schedules and trades,
+which settle at that time-weighted price. A generator's metered energy settles at a meter price weighted by
+base point × seconds (6.6.3.1(4), section from p. 6-167). With base points of 0, 36 and 84 MW the lesson's
+10 MWh would earn $2,290, the same as five-minute settlement, not $1,250. The lesson labels the example as
+illustrative, but it should say that metered generation is not paid this way.
+
+## `muzayedesiz-yeterlilik`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| NP4-791-CD publishes the offer caps | [Product page][p791]; [release notes][rel] | right | Daily, display duration 31 |
+| 18% PRM found insufficient for 0.1 LOLE | [CAISO comments][caisora], PDF p. 6 | right | For 2026: 18% plus an "effective" 1,260 to 2,300 MW. The Energy Division study it cites needs at least 21% in summer and 20% off-peak. This is CAISO's position in a proceeding |
+| PNM threshold $315,000/MW, POC = 10 × gas index | [Section 4][np4], 4.4.11 table and 4.4.11.1(1)(b), p. 4-78 | right | The price is the ERCOT Hub Average 345 kV hub and the gas index is the Katy fuel index price |
+| NPRR 1309 approved 2026-07-09, not in force | [Status page][i1309] | right | Details under `ercot-kitlik` |
+| HCAP is $5,000 and today's cap is $5,000 | [Section 4][np4], 4.4.11 table and (2), p. 4-78 | wrong, should be: $5,000 for day-ahead offers and $2,000 for real-time offers | The $5,000 remains the VOLL that caps prices, so the PNM arithmetic stands |
+| After the threshold, the cap drops for the rest of the year | [Section 4][np4], 4.4.11.1(3), p. 4-79 | wrong, should be: from the second day after the crossing to year-end | The high cap stays for the day of the crossing and the day after. It resets for January 1 |
+| NPRR 1315 is a proposal | [Status page][i1315]; [PUCT Report][n1315] | wrong, should be: approved by the PUCT 2026-07-09, in force since 2026-07-10 | See below |
+
+**NPRR 1310, "later status not confirmed".** Still pending on 2026-12-28 ([status page][i1310]). It got
+Urgent status and was tabled on 2025-12-10. The last document is from 2026-03-06, no vote followed, and
+there is no final text.
+
+**NPRR 1315, final text.** It changes 4.4.9.4.1 and 6.5.1.1. Under [6.5.1.1(4) and (5)][np6], ERCOT may buy
+extra capacity to prevent an expected emergency: up to two years ahead for a local constraint, and for the
+current or next season for a system-wide shortage. It must analyse the need and show its assumptions to
+the Board before any award. The mitigated offer cap of such capacity places it after market offers.
+
+**Missing from the lesson: the Emergency Pricing Program.** [Section 4][np4], 4.4.11(1)(a)(i), pp. 4-76 to
+4-77, in force since 2025-12-05 ([notice][notice], NPRR1216 Phase 1):
+
+- **Trigger:** real-time System Lambda plus the energy deployment adder is at or above $5,000 for a total
+  of 12 hours in a rolling 24 hours, using SCED prices averaged to 15 minutes.
+- **Effect:** the day-ahead offer cap and the VOLL behind the ASDCs fall to the emergency cap of $2,000
+  from the next operating hour ERCOT can manage.
+- **End:** the later of 24 hours after the change or 24 hours after ERCOT leaves EEA.
+- NPRR1214 will drop the adder from the test; it is not in force. ERCOT posts the running hours in
+  [NP4-412-CD][p412].
+
+## `teklif-siniri-negatif`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| NP4-791-CD, "Day-Ahead and Real-Time System Wide-Offer Caps" | [Product page][p791]; [release notes][rel] | right | |
+| ERCOT: system-wide cap $5,000 (HCAP), then $2,000 (LCAP) | [Section 4][np4], 4.4.11 table and (2), p. 4-78 | wrong, should be: $5,000 for day-ahead offers, $2,000 for real-time offers | The real-time cap applies to offers sent after 14:30 the day before (4.4.9.3.1(2), p. 4-48). LCAP and the emergency cap are $2,000. "Tops out at $5,000" is right for System Lambda and MCPCs, but one bus can exceed it through congestion (6.5.7.3(14)(d)) |
+| "The floor limits offers, not prices", applied to ERCOT | [Section 4][np4], 4.4.9.3.1(2), p. 4-48; [Section 6][np6], 6.6.1(1), 6.6.1.1 and 6.6.1.2, pp. 6-139 to 6-142 | wrong, should be: in ERCOT both are limited | Offers may not go below −$250/MWh, and the real-time settlement point price is floored at −$251/MWh. The lesson says it had not read the ERCOT text |
+
+**CAISO row, "not read in the sources".** Soft Energy Bid Cap $1,000/MWh ([Appendix A][appa], PDF p. 206),
+Hard Energy Bid Cap $2,000/MWh (PDF p. 102), minimum bid −$150/MWh ([Section 39][s39], PDF p. 5). Bids
+above the soft cap need cost verification.
+
+## `piyasa-haritasi`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| The Market Prices page lists LMPs and 15-minute settlement point prices | [Market Prices][prices] | right | |
+| Notice M-C110525-01 lists NPRR1010 and NPRR1012 for 2025-12-05 | [Notice][notice] | right | |
+| PNM trigger $315,000/MW lowers the cap from $5,000 to $2,000 | [Section 4][np4], 4.4.11.1(3), p. 4-79 | right | It lowers the day-ahead offer cap and the VOLL, from the second day after the crossing |
+| Offer cap $5,000/MWh | [Section 4][np4], 4.4.11 table, p. 4-78 | wrong, should be: $5,000 day-ahead, $2,000 real-time | |
+
+The source note "Load Zone calculation not verified" can be closed with 6.6.1.2, p. 6-142, and 6.6.3.2,
+p. 6-182.
+
+## `ppa`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| Target Payment = (Sink DASPP − Source DASPP) × Quantity | [CRR deck][crr], p. 40 | right | Limit to add: the payment can be derated when the sink is a resource node (pp. 38-46). "Today's HCAP is $5,000" holds for day-ahead offers |
+
+## `nyiso-isone-veri`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| LBMP = Energy + Loss − Congestion | [LBMP deck][lbmp], pp. 8 and 32 | right | Read directly, so "search summary, secondary" can be dropped. The reference bus is Marcy (p. 9) |
+| MIS holds about sixty report families | [MIS menu][mismenu] | right | 54 local report pages among 59 links |
+| In October 2026 MIS stopped updating `isolf`, `btminstalledcapacitytracking` and `btmactualforecast` | Index pages [P-7][p7], [P-70A][p70a], [P-70C][p70c] | wrong, should be: all three are updated on MIS on 2026-12-28 | Last updates 2026-12-28 07:15, 2026-12-27 07:50 and 2026-12-28 06:47 EST. Monthly archives for October and November are listed. A pause in October cannot be ruled out from the index |
+| Only the last 7 days are plain CSV | [P-2A][p2a], [P-7][p7] | wrong, should be about 10 days | P-2A lists ten daily files, 2026-12-19 to 2026-12-28 |
+
+The lesson gives the load forecast time as 7:55. The P-7 page shows daily updates between 07:10 and 08:25
+EST from 2026-12-18 to 2026-12-28.
+
+## `lmp-dogrulama`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| NYISO: LBMP = Energy + Loss − Congestion | [LBMP deck][lbmp], pp. 8 and 32 | right | Primary source, read directly. No live row was tested |
+
+## `gridstatus`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| NYISO: LBMP = Energy + Loss − Congestion | [LBMP deck][lbmp], pp. 8 and 32 | right | Same as above |
+
+## `veri-haritasi`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| ERCOT API: 30 requests a minute, 1,000 files a download, "regions outside the United States of America are restricted" | [Known limits][limits], read 2026-12-28 | right | The lesson's 403 on `www.ercot.com` did not happen from here. `api.ercot.com` was not tried |
+
+## `surum-saat-tuzaklari`
+
+| Claim | Source and section | Verdict | Note |
+|---|---|---|---|
+| ERCOT 2026-R7, 2026-07-30: SOGLMPsPC, `DSTFlag` replaced by `RepeatedHourFlag` | [EWS document revisions][ewsrev] | right | Product pages also confirm display durations: [NP6-788-CD][p788] 5, [NP6-905-CD][p905] 7, [NP4-190-CD][p190] 31 days |
+| MIS stopped updating the load forecast and behind-the-meter files in October 2026 | [P-7][p7], [P-70A][p70a], [P-70C][p70c] | wrong, should be: still updated on 2026-12-28 | See `nyiso-isone-veri` |
+| Only the last 7 days are plain CSV | [P-2A][p2a] | wrong, should be about 10 days | See `nyiso-isone-veri` |
+
+## Other lessons: gas index and market times
+
+**ERCOT fuel index price (`gazdan-lmp-ye`, "fuel index rule not read").** [Section 2][np2], p. 2-38,
+December 1, 2026: the daily midpoint or average gas price for the Katy area, in $/MMBtu. A Market Notice
+names the source. Where it is used:
+
+- Mitigated offer cap, [Section 4][np4] 4.4.9.4.1, p. 4-50: MOC = max[GIHR × max(FIP, WAFP),
+  IHR × FPRC + OM]. GIHR is 10.5 for units in commercial operation by 2004-01-01, otherwise 14.5. WAFP is
+  the unit's own weighted average fuel price.
+- Peaker Net Margin, 4.4.11.1(1)(b), p. 4-78: POC = 10 × FIP. The lesson's row is right.
+
+**Day-ahead times (`gaz-gunu`).**
+
+| Market | Offers due, day before | Results | Source |
+|---|---|---|---|
+| ERCOT | 10:00 Central | No later than 13:30 Central | [Section 4][np4], 4.5.1(1), p. 4-85; 4.5.2(1), (2), p. 4-90; December 1, 2026 |
+| CAISO | 10:00 Pacific | 13:00 Pacific | [Appendix A][appa], "Market Close", PDF p. 128; [BPM][bpmmi] v96, PDF pp. 37-38. The BPM also says "approximately 1300" (PDF p. 133) |
+
+**CAISO gas index for default energy bids and commitment costs (`gazdan-lmp-ye`).**
+[Section 39][s39], 39.7.1.1.1.3, PDF pp. 11-13, May 1, 2026:
+
+- **Day-ahead:** Intercontinental Exchange volume-weighted average for next-day gas, reported between 8:00
+  and 9:00 a.m. Pacific one day before the trading day.
+- **Real-time:** at least one of Natural Gas Intelligence, SNL Energy/BTU's Daily Gas Wire or Platts Gas
+  Daily, updated between 7:00 and 10:00 p.m. Pacific.
+- **Mondays:** a Monday-only index if it averages at least 25,000 MMBtu and has at least five transactions.
+- **Missing price:** the most recent one available.
+- **Commitment costs:** the proxy cost option uses the same price ([Section 30][s30], 30.4.5.1(a), PDF p. 6).
+  The registered cost option uses Henry Hub futures plus basis, averaged over the first 21 days of the month
+  ([Section 39][s39], 39.6.1.6.1, PDF pp. 6-7).
+
+## Other lessons: NYISO ICAP demand curves, summer 2026
+
+`nyiso-isone-kapasite`. Source: [Demand Curve Model, CY 2026-2027][nydc], one page, created 2026-06-22,
+linked from the Installed Capacity page as "Demand Curve Parameters". $/kW-month.
+
+| Locality | Summer reference point | Summer maximum | Curve length | Winter reference point | Winter maximum |
+|---|---:|---:|---:|---:|---:|
+| NYCA | 6.53 | 22.41 | 12% | 4.13 | 14.16 |
+| G-J | 6.70 | 24.02 | 15% | 3.69 | 13.23 |
+| NYC | 17.81 | 42.67 | 18% | 10.18 | 21.10 |
+| Long Island | 7.89 | 29.09 | 18% | 8.36 | 30.82 |
+
+The winter values match the lesson: right. Two cautions on the summer values:
+
+- The title says the model carries winter-summer adjustments for the CHPE line, and it is the June 2026
+  version for a filing.
+- NYISO's [auction deck][nysum] of 2026-04-08, pp. 2-3, says that parameters without CHPE applied from May
+  2026 and that a separate parameters PDF lists them. That PDF was not found, so the values used in the
+  first summer auctions are not confirmed.
+
+[np2]: https://www.ercot.com/files/docs/2024/06/28/02-120126_Nodal.docx
+[np4]: https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx
+[np6]: https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx
+[n1269]: https://www.ercot.com/files/docs/2025/05/19/1269NPRR-18-PUCT-Report-051525.docx
+[n1309]: https://www.ercot.com/files/docs/2026/07/11/1309NPRR-35-PUCT-Report-070926.docx
+[n1315]: https://www.ercot.com/files/docs/2026/07/13/1315NPRR-24-PUCT-Report-070926.docx
+[i1290]: https://www.ercot.com/mktrules/issues/NPRR1290
+[i1309]: https://www.ercot.com/mktrules/issues/NPRR1309
+[i1310]: https://www.ercot.com/mktrules/issues/NPRR1310
+[i1315]: https://www.ercot.com/mktrules/issues/NPRR1315
+[i1323]: https://www.ercot.com/mktrules/issues/NPRR1323
+[aordc]: https://www.ercot.com/files/docs/2025/09/22/Aggregate-Operating-Reserve-Demand-Curve-AORDC-Regression-Fit-Parameters-for-RTC-B-Go-Live.xlsx
+[asdc]: https://www.ercot.com/files/docs/2025/10/08/Ancillary-Service-Demand-Curve-ASDC-Generator-and-Visualization-Tool.xlsm
+[rtcbtf]: https://www.ercot.com/committees/inactive/rtcbtf
+[ordc]: https://www.ercot.com/files/docs/2022/05/26/Methodology%20for%20Implementing%20ORDC%20to%20Calculate%20Real-Time%20Reserve%20Price%20Adder.zip
+[bien]: https://www.ercot.com/files/docs/2026/11/11/ERCOT-2026-Biennial-Report-on-ORDC-and-ASDC-2026.11.04-.pdf
+[ptp]: https://www.ercot.com/files/docs/2024/05/14/2024_09_Settlement_Energy_and_PTP_Obligations.pdf
+[crr]: https://www.ercot.com/files/docs/2026/02/23/2026_09_Settlement_CRR.pdf
+[notice]: https://www.ercot.com/services/comm/mkt_notices/M-C110525-01
+[prices]: https://www.ercot.com/mktinfo/prices/index.html
+[p323]: https://www.ercot.com/mp/data-products/data-product-details?id=NP6-323-CD
+[p212]: https://www.ercot.com/mp/data-products/data-product-details?id=NP4-212-CD
+[p412]: https://www.ercot.com/mp/data-products/data-product-details?id=NP4-412-CD
+[p788]: https://www.ercot.com/mp/data-products/data-product-details?id=NP6-788-CD
+[p791]: https://www.ercot.com/mp/data-products/data-product-details?id=NP4-791-CD
+[p905]: https://www.ercot.com/mp/data-products/data-product-details?id=NP6-905-CD
+[p190]: https://www.ercot.com/mp/data-products/data-product-details?id=NP4-190-CD
+[rt15]: https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%2015-Minute%20Price%20Adders/
+[rtsced]: https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%20SCED%20Price%20Adders/
+[rel]: https://developer.ercot.com/applications/pubapi/relnotes/
+[limits]: https://developer.ercot.com/applications/pubapi/known-limits/
+[ewsrev]: https://developer.ercot.com/applications/ews/Document%20Revisions/
+[lbmp]: https://www.nyiso.com/documents/20142/3037451/3-LMBP.pdf/f7682e03-e921-eaab-09bf-690524b5ade6
+[nydc]: https://www.nyiso.com/documents/d/guest/demand-curve-model-cy-2026-2027-final-for-filing-affidavit
+[nysum]: https://www.nyiso.com/documents/20142/57614757/summer%202026%20icap%20market%20auctions%20040826%20icap.pdf/a6f59999-3f78-5dd1-2560-ad707616655e
+[mismenu]: https://mis.nyiso.com/public/menu.htm
+[p7]: https://mis.nyiso.com/public/P-7list.htm
+[p2a]: https://mis.nyiso.com/public/P-2Alist.htm
+[p70a]: https://mis.nyiso.com/public/P-70Alist.htm
+[p70c]: https://mis.nyiso.com/public/P-70Clist.htm
+[caisora]: https://www.caiso.com/documents/jun-11-2025-opening-comments-on-the-proposed-decision-adopting-local-capacity-obligations-for-2026-2028-flexible-capacity-obligations-for-2026-and-program-refinement-resource-adequacy-program-r-23-10-011.pdf
+[s39]: https://www.caiso.com/documents/section-39-market-power-mitigation-procedures-as-of-may-1-2026.pdf
+[s30]: https://www.caiso.com/documents/section-30-bid-and-self-schedule-submission-in-california-iso-markets-as-of-may-1-2026.pdf
+[appa]: https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf
+[bpmmi]: https://bpmcm.caiso.com/BPM%20Document%20Library/Market%20Instruments/BPM_for_Market%20Instruments_V96_Clean.doc
