@@ -197,6 +197,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Citing work by CSIS and the IEA, Jaffe says AI could save energy across buildings, transport and other sectors, perhaps two to four times what it uses for training and inference.",
+      "kind": "number",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:26:09",
+      "quote": "those energy savings might be something like two, three or four times the energy use in training the models",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "On June 23, 2025, a Meta data center in Virginia dropped from 200 MW to 20 MW for an hour as PJM prices rose from $30 to $1,700/MWh, according to Wood Mackenzie's grid sensors.",
       "kind": "number",
       "speaker": "Xizhou Zhou",
@@ -231,6 +243,17 @@
         "Flexible Data Center"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Jaffe says official US outage data, studied by her students, shows the highest outage rate by a wide margin in PJM, not in California or Texas, and she credits batteries for the difference.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:39:35",
+      "quote": "The data shows that the highest rate of outages by a wide wide margin is actually in PJM",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
     },
     {
       "text": "AWS cautions that data center flexibility is not one-size-fits-all, because its cloud runs workloads for hospitals and government agencies that need high uptime.",
@@ -280,7 +303,7 @@
       "confidence": "medium"
     },
     {
-      "text": "AWS took an equity stake in X-energy to support 5 GW of small reactors and share first-of-a-kind risk. It wants the full 5 GW by the end of the 2030s, starting with Energy Northwest in Washington State.",
+      "text": "AWS took an equity stake in X-energy to support 5 GW of small reactors and share first-of-a-kind risk. It wants the full 5 GW by the end of the 2030s, although Sundstrom earlier in the show said ideally by the mid 2030s, starting with Energy Northwest in Washington State.",
       "kind": "fact",
       "speaker": "Craig Sundstrom",
       "at": "00:52:26",

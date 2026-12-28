@@ -86,7 +86,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Newer reasoning models send a token through several models before it reaches the user, so inference sites want to be close to other AI infrastructure and to the customer's data, which works against remote sites chosen only for cheap power.",
+      "text": "Sharp, whose company owns data centers in the established hubs, says newer reasoning models send a token through several models before it reaches the user, so inference sites want to be close to other AI infrastructure and to the customer's data, which works against remote sites chosen only for cheap power.",
       "kind": "mechanism",
       "speaker": "Chris Sharp",
       "at": "00:08:27",
@@ -311,6 +311,18 @@
         "Load Flexibility"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Sharp expects liquid cooling to make data centers more efficient and coming chip generations to produce far more tokens per watt, but he gives no efficiency figure.",
+      "kind": "opinion",
+      "speaker": "Chris Sharp",
+      "at": "00:34:21",
+      "quote": "The ability of the token production against the watts associated with that",
+      "concepts": [
+        "Data Center",
+        "Power Usage Effectiveness"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -428,7 +440,8 @@
     "Flexible Data Center",
     "Non-Firm Load Service",
     "Behind-the-Meter Generation",
-    "Load Flexibility"
+    "Load Flexibility",
+    "Power Usage Effectiveness"
   ],
   "new_concepts": [],
   "entities": [

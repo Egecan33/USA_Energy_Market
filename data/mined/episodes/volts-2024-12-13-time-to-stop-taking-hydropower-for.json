@@ -1,8 +1,8 @@
 {
   "episode_id": "volts-2024-12-13-time-to-stop-taking-hydropower-for",
   "one_liner": "The US hydropower lobby argues that the existing fleet is at risk: license terms are ending in a wave, renewal typically takes about eight years, markets underpay reliability services, and tax credits reward only new capacity.",
-  "summary": "David Roberts talks with Malcolm Woolf, who heads the National Hydropower Association, and Connor Nelson, author of its recent paper. They present hydropower as clean firm power that already exists: 80 GW of generation and 22 GW of pumped storage, 6.2% of US electricity, but 40% of black start resources and 96% of storage. Roberts points out that a federal report shows almost all dams due for relicensing are applying. Woolf answers that starting the process does not mean finishing it. Relicensing takes about eight years and often more than ten, with unknown cost, and owners can turn off the powerhouse and keep the dam. About 65 mostly small facilities gave up licenses in a dozen years, and 16 to 17 GW in some 450 projects come up by 2035. He blames agencies that study in series and add conditions unrelated to power. Nelson adds that markets pay for services such as voltage support through uplift or not at all, so prices do not reward them. Woolf says the Inflation Reduction Act pays only for new hydropower, and wants credits for repowering, dam safety and environmental upgrades. Growth would come from adding turbines to existing dams, about 13 GW by a federal estimate, and from pumped storage that does not use a river, where over 90 projects and 50 GW have been proposed. He expects most of those not to be built. The last US pumped storage plant opened twenty years ago, and both he and Roberts accept that none will be ready for the near-term data center boom.",
-  "why_it_matters": "It frames hydropower as a retention problem like nuclear, with a wave of license decisions to watch through 2035. All the evidence comes from the industry's trade group: the claim of coming large retirements is a fear, not a trend, since surrenders so far are mostly small plants. The host mentions complaints about ecology and methane, but they are not examined.",
+  "summary": "David Roberts talks with Malcolm Woolf, who heads the National Hydropower Association, and Connor Nelson, author of its recent paper. They present hydropower as clean firm power that already exists: 80 GW of generation and 22 GW of pumped storage, 6.2% of US electricity, but 40% of black start resources and 96% of storage. Roberts points out that a federal report shows almost all dams due for relicensing are applying. Woolf answers that starting the process does not mean finishing it. Relicensing takes about eight years and often more than ten, with unknown cost, and owners can turn off the powerhouse and keep the dam. About 65 mostly small facilities gave up licenses in a dozen years, and 16 to 17 GW in some 450 projects come up by 2035. He blames agencies that study in series and add conditions unrelated to power. A bipartisan licensing reform bill, worked out with environmental, tribal and dam safety groups, was introduced in Congress but did not move. Nelson adds that markets pay for services such as voltage support through uplift or not at all, so prices do not reward them. Woolf says the Inflation Reduction Act pays only for new hydropower, and wants credits for repowering, dam safety and environmental upgrades. Growth would come from adding turbines to existing dams, about 13 GW by a federal estimate, and from pumped storage that does not use a river, where over 90 projects and 50 GW have been proposed. He expects most of those not to be built. The last US pumped storage plant opened twenty years ago, and both he and Roberts accept that none will be ready for the near-term data center boom.",
+  "why_it_matters": "It frames hydropower as a retention problem like nuclear, with a wave of license decisions to watch through 2035. The evidence is presented by the industry's trade group: the claim of coming large retirements is a fear, not a trend, since surrenders so far are mostly small plants. The host mentions complaints about ecology and methane, but they are not examined.",
   "signal": 4,
   "pillars": [
     "generation",
@@ -252,6 +252,17 @@
       "confidence": "high"
     },
     {
+      "text": "A bipartisan bill pending in late 2024, with 13 senators including six Republicans, would give a tax credit to existing dams that invest in safety or environmental improvements. Woolf, who heads the hydropower trade group, says it would go a long way to change their economics.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "p0094",
+      "quote": "there is a bipartisan bill pending in Congress with 13 senators on board, including six Republicans",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Adding turbines to existing US dams that have none could supply about 13 GW, by a federal estimate, and 88 of the 100 best sites belong to the Army Corps of Engineers, for which power is a low priority, Woolf says.",
       "kind": "number",
       "speaker": "Malcolm Woolf",
@@ -318,6 +329,18 @@
       "quote": "the region's hydropower sustained 80% of its average generating capacity",
       "concepts": [
         "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A licensing reform bill grew out of a Stanford process between the hydropower industry and environmental, tribal and dam safety groups. It would set a two or three-year process for low-impact projects, such as turbines on non-powered dams and off-river pumped storage. It was introduced with support from both parties but did not move.",
+      "kind": "fact",
+      "speaker": "Malcolm Woolf",
+      "at": "p0125",
+      "quote": "it included a two or three-year licensing process for these kinds of new generation",
+      "concepts": [
+        "Hydropower Relicensing",
+        "Pumped Storage Hydropower"
       ],
       "confidence": "medium"
     }

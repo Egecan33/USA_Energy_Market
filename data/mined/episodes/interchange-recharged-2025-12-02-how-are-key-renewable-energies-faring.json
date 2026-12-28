@@ -38,7 +38,18 @@
     { "text": "US wind installations fell about 60% year on year in the first half of 2025, and offshore developers were still canceling projects amid permitting uncertainty later in the year.", "kind": "number", "speaker": "Bridget van Dorsten", "at": "00:25:19", "quote": "with about a 60% drop year on year", "concepts": ["Onshore Wind Power", "Offshore Wind Power"], "confidence": "medium" },
     { "text": "Commenting in May 2025 on the House tax bill, Maldonado called its foreign entity of concern rules unworkable: wind turbines hold so many small parts, some of which come directly from China, that the draft would shut any project out of tax credits.", "kind": "opinion", "speaker": "Stephen Maldonado", "at": "00:27:21", "quote": "is unworkable and really disqualifies any project from gaining access to tax credits", "concepts": ["Prohibited Foreign Entity", "Onshore Wind Power"], "confidence": "medium" },
     { "text": "Policy uncertainty hurts wind before any rule takes effect: Maldonado says tariff volatility and the prospect of the tax bill left almost no turbine orders in the first quarter of 2025.", "kind": "mechanism", "speaker": "Stephen Maldonado", "at": "00:30:49", "quote": "it tanked uh announced turbine order intake", "concepts": ["Onshore Wind Power", "Project Certainty"], "confidence": "medium" },
-    { "text": "Wind projects usually need 18 to 24 months from the turbine order announcement to delivery, so the House draft's end-2028 in-service date left little room. He also supposes that megaprojects such as the 3.5 GW SunZia tie up some of the few suitable cranes.", "kind": "mechanism", "speaker": "Stephen Maldonado", "at": "00:32:54", "quote": "from the time of announcement to turbine delivery is usually between 18 and 24 months", "concepts": ["Placed-in-Service Date", "Wind and Solar Credit Termination", "Onshore Wind Power"], "confidence": "medium" }
+    { "text": "Wind projects usually need 18 to 24 months from the turbine order announcement to delivery, so the House draft's end-2028 in-service date left little room. He also supposes that megaprojects such as the 3.5 GW SunZia tie up some of the few suitable cranes.", "kind": "mechanism", "speaker": "Stephen Maldonado", "at": "00:32:54", "quote": "from the time of announcement to turbine delivery is usually between 18 and 24 months", "concepts": ["Placed-in-Service Date", "Wind and Solar Credit Termination", "Onshore Wind Power"], "confidence": "medium" },
+    {
+      "text": "The EU's RED III rules create real demand for green hydrogen: refiners such as Repsol and TotalEnergies have confirmed that it is their most competitive way to comply, although many member states are late in writing the directive into law and penalties remain unclear.",
+      "kind": "fact",
+      "speaker": "Bridget van Dorsten",
+      "at": "00:18:47",
+      "quote": "green hydrogen is their most competitive route to regulatory compliance",
+      "concepts": [
+        "Low-Carbon Hydrogen"
+      ],
+      "confidence": "medium"
+    }
   ],
   "numbers": [
     { "metric": "TotalEnergies investment in low-carbon initiatives, period not given", "value": "20", "unit": "$ billion", "as_of": "2025", "region": "Global", "speaker": "Bridget van Dorsten", "at": "00:07:38" },

@@ -103,7 +103,7 @@
       "confidence": "high"
     },
     {
-      "text": "Balancing the grid also means cutting supply very quickly: if a 1 GW load falls suddenly to 200 MW, generation must fall with it, and not every type of plant can do that.",
+      "text": "Balancing the grid also means cutting supply very quickly: if a 1 GW load falls suddenly to 200 MW, generation has to fall with it.",
       "kind": "mechanism",
       "speaker": "Ruchira Shah",
       "at": "00:14:52",
@@ -251,6 +251,19 @@
         "Load Growth"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Host Leyva Martinez argues that batteries can stand in for expensive utility grid upgrades when data centers connect, at lower capital cost, which would keep the expense away from ratepayers.",
+      "kind": "opinion",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:17:56",
+      "quote": "instead of the utility investing in grid upgrades, which are quite expensive, instead they can use batteries",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Data Center",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
     }
   ],
   "numbers": [
@@ -348,7 +361,8 @@
     "Generator Interconnection",
     "Non-Firm Load Service",
     "Behind-the-Meter Gas Generation",
-    "Speed to Power"
+    "Speed to Power",
+    "Energy Affordability"
   ],
   "new_concepts": [],
   "entities": [
