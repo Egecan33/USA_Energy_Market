@@ -1,0 +1,361 @@
+{
+  "doc_id": "obika2026estimated",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "An open dataset estimates hourly 2016-2023 electricity demand for every contiguous US county, but county totals rest on population shares and miss reported 2023 figures by a median 18% in California and 13% in New Jersey.",
+  "summary": "Three authors at the National Laboratory of the Rockies describe an open dataset of hourly electricity demand for each county in the contiguous United States from 2016 to 2023, built mainly for grid planning models that need demand matched in time to wind and solar data.\n\nEach county profile is the sum of two parts. The first covers retail sales and on-site use of self-generated power. Annual state retail sales are split among counties by population, and plant-level direct use is added by location. The hourly shape comes from the balancing authorities and subregions that serve the county, taken from EIA's hourly grid data and weighted by the estimated share of county load each one serves. The second part is on-site consumption of distributed solar, shaped by modeled solar output.\n\nBefore scaling, the authors replace anomalous hourly values with a published imputation method, which changed 1.5 percent of raw values. They also add back load lost in major disturbances, such as Winter Storm Uri, using day-ahead forecasts where available.\n\nThe annual estimates were checked against reported 2023 county data in two states. Median absolute errors were 18.4 percent in California and 13.2 percent in New Jersey, with maximums of 63.3 and 34.4 percent. Four alternative allocation methods did not clearly beat population. For hourly shape there is no actual county data to test against, so the authors compare only a California total with EIA's state-level load. The match is almost exact without solar, which the method makes likely by construction, and moderate once solar consumption is included.",
+  "why_it_matters": "It gives load modelers a free, documented county layer that lines up with 2016-2023 weather, together with the evidence needed to judge it: annual county totals can be far off where commercial or industrial load does not follow population, and the hourly shapes are borrowed from the serving balancing authority instead of being measured in the county.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "demand-load-growth"
+  ],
+  "question": "How can public data be combined to estimate hourly electricity demand for every county in the contiguous United States from 2016 to 2023, and how accurate are the results?",
+  "method": "All 34 pages of the unedited article-in-press version were read. This is a data descriptor, not a causal study. It combines EIA-861 state sales, Census populations, EIA-923 and EIA-860 plant data, EIA-930 and grid operator hourly load for balancing authorities and subregions, EIA disturbance reports, modeled distributed solar capacity factors (reV) and county solar capacity (dGen). Annual totals are allocated to counties and used to scale hourly profiles. Validation compares 2023 annual estimates with reported county data for California and New Jersey, tests four other allocation methods, and correlates an aggregated California hourly profile with EIA state load.",
+  "findings": [
+    {
+      "text": "The dataset gives hourly load in megawatts for each county in the contiguous United States from 2016 to 2023. It is published in UTC with the hour-ending convention, one column per county keyed by its FIPS code, on the Open Energy Data Initiative, and the code is on GitHub (p.25, 32). The years were chosen because they match the EIA hourly grid data available when the work was done. Price information is not included.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "In this data descriptor, we present hourly electricity demand estimates for each county in the contiguous United States from 2016 to 2023.",
+      "concepts": [
+        "County-Level Load Allocation",
+        "Hourly Electric Grid Monitor",
+        "Hour-Ending Convention"
+      ]
+    },
+    {
+      "text": "County retail sales are state retail sales (total sales minus sales by third-party owners of net-metered resources) multiplied by the county's share of state population in that year: r_ct = r_st × p_ct / p_st. The authors call this error-prone, because commercial and industrial activity, electrification and building stock are not well represented by population.",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "sales based solely on share of population is error-prone, as will be shown in the “Technical Validation” section below, and represents a limitation of this dataset.",
+      "concepts": [
+        "County-Level Load Allocation",
+        "Sales to Ultimate Customers",
+        "Annual Electric Power Industry Report"
+      ]
+    },
+    {
+      "text": "Retail sales make up about 95 percent of nationwide electricity consumption, so the authors name their population-based allocation as the largest source of uncertainty in the annual county estimates. The remainder is direct use of self-generated power, taken for plants above 1 MW as the smaller of gross generation and on-site consumption (p.5), and on-site consumption of distributed solar.",
+      "kind": "fact",
+      "page": 27,
+      "quote": "constitute the vast majority (95%) of nationwide electricity consumption and allocating them based on population is the largest source of uncertainty in the annual county-level consumption estimates.",
+      "concepts": [
+        "Sales to Ultimate Customers",
+        "Direct Use of Electricity",
+        "County-Level Load Allocation"
+      ]
+    },
+    {
+      "text": "Against reported 2023 county data, the absolute relative error had a median of 18.4 percent, a mean of 21.7 percent and a maximum of 63.3 percent in California (total consumption), and 13.2, 14.2 and 34.4 percent in New Jersey (retail sales only). State totals were close: 275.1 TWh against the California Energy Commission's 276.7 TWh, and 70.2 TWh against 68.4 TWh in New Jersey, where some utilities did not report or withheld data. The authors therefore attribute most of the county error to the population split.",
+      "kind": "number",
+      "page": 27,
+      "quote": "For California, the median, mean, and maximum absolute relative error respectively are 18.4%, 21.7%, and 63.3%.",
+      "concepts": [
+        "County-Level Load Allocation",
+        "Mean Absolute Percentage Error"
+      ]
+    },
+    {
+      "text": "Four other ways to split state sales did not clearly win. In California, population had the lowest median, mean and maximum error; allocation by GDP alone had a median of 41.0 percent and a maximum of 246.5 percent. In New Jersey, allocation by estimated supply-derived load had a lower median (7.9 percent) and mean (13.9 percent), and population plus sector GDP a lower median (10.0 percent), but population kept the lowest maximum error (Table 3, p.29-30). The authors chose population for simplicity and say more sophisticated methods could do better.",
+      "kind": "number",
+      "page": 28,
+      "quote": "For California, allocating retail sales by population produces the lowest median, mean, and maximum absolute relative error.",
+      "concepts": [
+        "County-Level Load Allocation",
+        "Supply-Derived Load"
+      ]
+    },
+    {
+      "text": "Each county borrows its hourly shape from the balancing authorities and subregions that overlap its census tracts. Each one's annual load is spread over the tracts by population, which gives its share of the county's load; its profile is scaled to that share and the scaled profiles are added. In Lancaster County, Nebraska, Lincoln Electric System gets 4,525 GWh and Nebraska Public Power District 1,034 GWh of 5,559 GWh in 2023, although the latter covers most of the land area.",
+      "kind": "mechanism",
+      "page": 20,
+      "quote": "estimated proportions of Lancaster County’s 2023 supply-derived load served by LES and NPPD, respectively, are 0.814 and 0.186.",
+      "concepts": [
+        "Balancing Authority",
+        "Balancing Authority Subregion",
+        "Supply-Derived Load"
+      ]
+    },
+    {
+      "text": "The hourly check for California is weak evidence about county shapes. The summed retail and direct-use profile correlates at 0.997 with EIA's state load for 2023, but the authors expected a near-identical result because the method itself assumes both share the same hourly pattern. They state that no actual county-level profiles exist to test against.",
+      "kind": "fact",
+      "page": 30,
+      "quote": "Since our methods assume retail sales, direct use, and supply-derived load have the same hourly load patterns, we expect the hourly patterns of the retail sales and direct use profile and the supply-derived load profile for California to be nearly identical.",
+      "concepts": [
+        "Supply-Derived Load",
+        "Hourly and Daily Balancing Authority Operations Report"
+      ]
+    },
+    {
+      "text": "Adding on-site consumption of distributed solar changes the shape strongly in California: the correlation between the full county-based profile and EIA's 2023 state load falls to 0.565, because solar consumption sits in daytime hours and moves a larger share of daily load earlier in the day. These profiles therefore include demand that the EIA grid load series does not show.",
+      "kind": "number",
+      "page": 31,
+      "quote": "The Pearson correlation coefficient between the hourly values of the profiles is 0.565, indicating a moderate positive linear correlation",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Net Load",
+        "Supply-Derived Load"
+      ]
+    },
+    {
+      "text": "The profiles mix two definitions. Annual totals match electricity consumption, meaning power delivered to customers. Hourly shapes are adjusted toward demand, by adding estimated lost load before scaling, so that the annual totals are not overstated. The only distributed generation counted is solar, because the authors know of no consumption data for other distributed resources (p.3).",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "In the end, the county-level hourly load profiles reflect consumption in their annual magnitudes and reflect demand in their hourly patterns.",
+      "concepts": [
+        "County-Level Load Allocation",
+        "Behind-the-Meter Solar"
+      ]
+    },
+    {
+      "text": "EIA-930 load is metered net generation minus net interchange, so it equals retail sales plus direct use, transmission and distribution losses and unaccounted-for electricity. The authors call it supply-derived load, use it for hourly shape and for county service shares, and do not use it for county annual totals.",
+      "kind": "mechanism",
+      "page": 6,
+      "quote": "Supply-derived load is consistently larger than retail sales because it represents retail sales plus direct use, electricity losses during transmission and distribution, and unaccounted-for electricity.",
+      "concepts": [
+        "Supply-Derived Load",
+        "Hourly and Daily Balancing Authority Operations Report",
+        "Total Interchange"
+      ]
+    },
+    {
+      "text": "Missing or anomalous hourly values were replaced with multiple imputation by chained equations, a regression method from Ruggles et al. that uses neighboring hours, typical load for the same season and hour, and other areas' load. It changed 1.5 percent of raw values. Ohio Valley Electric Corporation and Seminole Electric Cooperative had too many anomalies and were left out of later steps.",
+      "kind": "number",
+      "page": 10,
+      "quote": "profiles of all other BA/sub-BAs, resulting in the adjustment of 1.5% of raw values overall.",
+      "concepts": [
+        "Imputed Demand",
+        "Anomalous Data Screening"
+      ]
+    },
+    {
+      "text": "Load lost in major events from EIA's disturbance table is added back. Where day-ahead forecasts exist, actual load outside outage hours is regressed on the forecast, the fit predicts load for the affected periods, and the higher of actual and predicted values is kept; otherwise imputation is used. The step can fail: it gave MISO's Zones 8 to 10 a 36 GW peak on February 16, 2021, above MISO's own 31 GW estimate, and the authors replaced that day with the average of the days before and after (p.14).",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "but we acknowledge that the predicted load profile still represents a modeled approximation of actual load.",
+      "concepts": [
+        "Firm Load Shed",
+        "Short-Term Load Forecast",
+        "Imputed Demand"
+      ]
+    },
+    {
+      "text": "Subregional hourly load is uneven across years. EIA-930 covers most subregions only from 2019, so 2016 to 2018 profiles come from grid operators' own sites, and no outside data was found for the subregions of Public Service Company of New Mexico. Some EIA series were unusable: the 2020 profile for PJM's Rockland Electric zone contains a single load value, so PJM's data replaced it (p.10).",
+      "kind": "fact",
+      "page": 7,
+      "quote": "The first year in which EIA-930 provides comprehensive load data for most sub-BAs is 2019, so we collect hourly pre-2019 load profiles",
+      "concepts": [
+        "Balancing Authority Subregion",
+        "Hourly and Daily Balancing Authority Operations Report",
+        "Anomalous Data Screening"
+      ]
+    },
+    {
+      "text": "Distributed solar consumption is state solar generation minus energy sold back to the grid, by sector, split among counties by modeled output. County solar capacity is not available by sector, so every county in a state is assumed to have the same sector mix, and industrial systems use commercial output profiles. All systems are modeled as south-facing with a 16-degree tilt.",
+      "kind": "mechanism",
+      "page": 21,
+      "quote": "we assume every county of a given state has the same proportions of residential, commercial, and industrial DPV capacity.",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Capacity Factor"
+      ]
+    },
+    {
+      "text": "Service area boundaries are another error source. The authors corrected EIA shapefiles for four balancing authorities, including redrawing SPP and PJM subregions against published zone maps and drawing some by hand. A wrong boundary can attach the wrong hourly shape to a county or tie an outage to the wrong area.",
+      "kind": "fact",
+      "page": 16,
+      "quote": "our modifications ultimately represent a best guess based on inference and publicly available online information.",
+      "concepts": [
+        "Balancing Authority Subregion",
+        "Balancing Authority"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Split level from shape",
+      "explanation": "Estimate how much energy a place uses in a year from one source and when it uses it from another, then scale the shape to the level. The two parts have separate errors and need separate tests: here population drives the level error, and the choice of serving area drives the shape error."
+    },
+    {
+      "name": "A check that shares the method's assumption proves little",
+      "explanation": "The 0.997 California correlation compares profiles built from balancing authority load with a state series built from the same balancing authority data. The authors say they expected it. Independent evidence comes only from the annual comparison with reported county data in two states."
+    },
+    {
+      "name": "Grid load is not customer demand",
+      "explanation": "Load seen by the grid includes losses and leaves out rooftop solar used on site. Taking out losses changes the level; adding solar consumption changes the shape, with more load in daytime hours. A user must decide which of the two a model needs (p.6, 31)."
+    }
+  ],
+  "limitations": [
+    "The text is an unedited early version of an accepted manuscript; the publisher warns that errors may be present (p.1).",
+    "Annual accuracy was tested in two states and one year (2023), so the error elsewhere, including counties with large industrial or data center load, is unknown. The paper does not discuss data centers.",
+    "No actual county-level hourly profiles were available, so hourly accuracy at county level is untested.",
+    "Counties served by the same single subregion get the same non-solar hourly shape by construction. This follows from the method; the paper does not state it in these words.",
+    "The New Jersey comparison covers retail sales only, and the reported data there is incomplete.",
+    "Unexpected peaks were found by visual inspection, and the authors say similar but less obvious problems could remain (p.14).",
+    "Consumption of power from distributed resources other than solar is excluded.",
+    "The county error charts and maps carry no readable values in the text, so individual county errors are not reported here.",
+    "The work was funded by the US Department of Energy, and the dataset was created mainly with grid planning models in mind, which the laboratory itself runs."
+  ],
+  "implications": [
+    "The profiles suit planning models that need load, wind and solar from the same 2016 to 2023 hours; the authors designed them for that use and expect others, such as weather correlation studies.",
+    "Anyone siting a project or sizing a single county's load should check the annual total against utility or state data first, since errors above 30 percent occurred in both test states.",
+    "Users who need load as the grid sees it should note that on-site solar consumption is already added in; the published files contain only the sum, according to the data description.",
+    "The code is public, so a user with better county sales data can replace the population allocation and keep the hourly method."
+  ],
+  "concepts": [
+    "County-Level Load Allocation",
+    "Supply-Derived Load",
+    "Balancing Authority Subregion",
+    "Balancing Authority",
+    "Hourly and Daily Balancing Authority Operations Report",
+    "Hourly Electric Grid Monitor",
+    "Annual Electric Power Industry Report",
+    "Power Plant Operations Report",
+    "Annual Electric Generator Report",
+    "Sales to Ultimate Customers",
+    "Direct Use of Electricity",
+    "Behind-the-Meter Solar",
+    "Imputed Demand",
+    "Anomalous Data Screening",
+    "Short-Term Load Forecast",
+    "Hour-Ending Convention"
+  ],
+  "new_concepts": [
+    {
+      "name": "County-Level Load Allocation",
+      "definition": "Splitting state or utility electricity sales among counties by a proxy such as population, GDP or estimated served load, because sales are not published for every county.",
+      "aliases": [
+        "county load allocation",
+        "population-based load allocation"
+      ]
+    },
+    {
+      "name": "Supply-Derived Load",
+      "definition": "Hourly load calculated as metered net generation minus net interchange. It includes retail sales, direct use, transmission and distribution losses and unaccounted-for electricity.",
+      "aliases": [
+        "supply derived load"
+      ]
+    },
+    {
+      "name": "Balancing Authority Subregion",
+      "definition": "A smaller area within a balancing authority, such as a load zone, weather zone or operating company area, for which EIA-930 publishes hourly load.",
+      "aliases": [
+        "sub-BA",
+        "sub-balancing authority",
+        "EIA-930 subregion"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "Kodi Obika",
+      "kind": "person"
+    },
+    {
+      "name": "Wesley Cole",
+      "kind": "person"
+    },
+    {
+      "name": "Marie Rivers",
+      "kind": "person"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "US Census Bureau",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "California Energy Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Public Service Company of New Mexico",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "title": "Developing reliable hourly electricity demand data through screening and imputation",
+      "author": "T. H. Ruggles, D. J. Farnham, D. Tong and K. Caldeira",
+      "year": 2020
+    },
+    {
+      "title": "Hourly Electricity Demand Profiles for Each County in the Contiguous United States (data set, Open Energy Data Initiative)",
+      "author": "K. Obika, W. Cole and M. Rivers",
+      "year": 2025
+    },
+    {
+      "title": "The Renewable Energy Potential (reV) Model: A Geospatial Platform for Technical Potential and Supply Curve Modeling",
+      "author": "G. Maclaurin, N. Grue, A. Lopez and D. Heimiller",
+      "year": 2019
+    },
+    {
+      "title": "The Distributed Generation Market Demand Model (dGen): Documentation",
+      "author": "B. Sigrin et al.",
+      "year": 2016
+    },
+    {
+      "title": "2024 Standard Scenarios Report: A U.S. Electricity Sector Outlook",
+      "author": "P. J. Gagnon et al.",
+      "year": 2024
+    },
+    {
+      "title": "The Wind Integration National Dataset (WIND) Toolkit",
+      "author": "C. Draxl, A. Clifton, B.-M. Hodge and J. McCaa",
+      "year": 2015
+    },
+    {
+      "title": "The National Solar Radiation Data Base (NSRDB)",
+      "author": "M. Sengupta et al.",
+      "year": 2018
+    },
+    {
+      "title": "The role of spatial resolution in global electricity systems modelling",
+      "author": "M. Brinkerink, E. Mayfield and P. Deane",
+      "year": 2024
+    }
+  ],
+  "open_questions": [
+    "How large are the annual errors in states where industrial, oil and gas or data center load is concentrated in a few counties? Only California and New Jersey were tested.",
+    "How different are true county hourly shapes from the balancing authority shapes used here? The authors had no county-level profiles to compare.",
+    "Would allocation by supply-derived load, which gave lower median and mean errors in New Jersey, do better in most states? It did worse than population in California.",
+    "Did other false peaks survive the visual inspection used to catch the MISO and NorthWestern cases?",
+    "Will the dataset be extended past 2023? The paper announces no update plan."
+  ]
+}

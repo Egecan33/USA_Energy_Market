@@ -1,0 +1,243 @@
+{
+  "doc_id": "eia-2026-form-860-instructions",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "EIA-860 defines what the US generator inventory means: who reports, how capacity, status, storage and planned dates are measured, and why heat rates and construction costs are protected.",
+  "summary": "These are EIA's filing instructions for Form EIA-860, the Annual Electric Generator Report, covering plants in the United States and Puerto Rico. Plants with at least 1 MW of total generator nameplate capacity that are connected to the grid must report. Proposed plants report only inside a horizon: ten years for coal and nuclear, five years for everything else.\n\nFilings are due between the first business day of January and the last business day of February. Existing equipment is described as of December 31 of the reporting year, while planned additions, retirements and modifications should use the latest information at filing time.\n\nThe core of the form is Schedule 3, one record per generator. It fixes the definitions users rely on: nameplate, net summer and net winter capacity in AC, separate DC capacity for solar, minimum load, status codes for existing and proposed units, energy sources ranked by Btu, tested heat rate and fuel switching ability. Storage counts as a generator and reports MWh, charge and discharge rates, its main application and how it is coupled to other units. Wind and solar \"generators\" may be any grouping of similar turbines or panels.\n\nSchedule 5 collects construction and financing cost in nominal dollars. Schedule 6 collects boiler, cooling and emission control equipment, with thresholds at 10 MW and 100 MW of steam-electric capacity.\n\nThe closing pages explain disclosure. Contact details, tested heat rate and all Schedule 5 cost data are protected to the extent they qualify for exemption. All other information is treated as non-sensitive and may be released in identifiable form.",
+  "why_it_matters": "Anyone who counts US capacity, planned additions or retirements from EIA-860 needs these rules. They show that the planned list stops at a five or ten year horizon, that construction stage is measured by time and not by spending, that solar and battery fields mix AC, DC, MW and MWh, and that unit heat rates and project costs are not public fields.",
+  "signal": 3,
+  "pillars": ["data-analytics", "generation", "storage-flexibility", "coal-nuclear-fuel"],
+  "question": "Which US power plants and projects must be reported on Form EIA-860, and exactly how are capacity, status, dates, fuels, storage, construction cost and environmental equipment defined and disclosed?",
+  "method": "Read all 64 pages of the instructions, including the code tables, the fuel heat content table and the sanctions and disclosure notes. The document is a reporting manual with no data or results. Findings describe what respondents are told to report, not how accurately they do it.",
+  "findings": [
+    {
+      "text": "An existing plant must file Form EIA-860 if its total generator nameplate capacity is 1 MW or more and it is connected to the local or regional grid and can draw power from it or deliver power to it. In Alaska, Hawaii and Puerto Rico the test is a connection to a transmission or distribution system that supplies the public. Units under 1 MW are included when they sit at a plant of 1 MW or more (page 9). Reporting is mandatory, with a civil penalty of up to $13,273 a day for each violation (page 63).",
+      "kind": "fact",
+      "page": 1,
+      "quote": "The plant’s total generator nameplate capacity is 1 Megawatt (MW) or greater and",
+      "concepts": ["Annual Electric Generator Report", "Installed Capacity Rating"]
+    },
+    {
+      "text": "Proposed plants must report only inside a horizon counted from January 1 of the reporting year: ten years to expected commercial operation for plants fueled mainly by coal or nuclear energy, five years for all others. EIA's example is that reports made in 2025 should reflect plans through December 31, 2029 and December 31, 2034.",
+      "kind": "fact",
+      "page": 1,
+      "quote": "reports made in 2025 should reflect plans through December 31, 2029 (five year horizon) and December 31, 2034 (ten year horizon).",
+      "concepts": ["Annual Electric Generator Report", "Commercial Operation Date"]
+    },
+    {
+      "text": "One filing mixes two dates. Existing equipment is reported as it stood on December 31 of the reporting year. Planned retirements, additions and modifications should reflect the most up to date information at the time of filing, which falls between the first business day of January and the last business day of February. A later decision to add, retire or rerate a unit should be sent to EIA by email as soon as practical.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "the filing should reflect the most up to date information available to the respondent at the time the filing is made.",
+      "concepts": ["Annual Electric Generator Report", "Data Vintage"]
+    },
+    {
+      "text": "Nameplate capacity is the highest value on the generator nameplate, in MW of alternating current rounded to the nearest tenth. If the plate shows kilovolt-amperes, MW equals kVA times power factor divided by 1,000. Net summer and net winter capacity are separate fields, also in AC. When nameplate is below net summer capacity, the respondent must give the reason in the comments.",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "Report the highest value on the generator nameplate in MW rounded to the nearest tenth, as measured in alternating current (AC).",
+      "concepts": ["Installed Capacity Rating", "Net Summer Capacity"]
+    },
+    {
+      "text": "For photovoltaic units, net summer capacity is the peak net output during the day under clear sky on June 21, and net winter capacity the same for December 21, with average seasonal temperatures and wind speeds. DC capacity is a separate field: the sum of module ratings at 1,000 W/m2 and 25 degrees Celsius. Hydro units report instantaneous capacity at maximum water flow. These are output under defined good conditions, not expected output at the system peak (the last sentence is this reader's inference).",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "report the peak net capacity during the day for the generator assuming clear sky conditions on June 21 for summer capacity and on December 21 for winter capacity",
+      "concepts": ["Net Summer Capacity", "Inverter Loading Ratio", "Installed Capacity Rating"]
+    },
+    {
+      "text": "A wind or solar \"generator\" is not a physical machine. It can be any grouping of turbines or panels with similar characteristics such as manufacturer, technical parameters, location or operating date, and a wind or solar plant can be defined by phases or another grouping the reporting entity uses (page 5). Counts of wind and solar generators therefore depend on how respondents group them (inference).",
+      "kind": "mechanism",
+      "page": 9,
+      "quote": "a generator can be any grouping of photovoltaic panels or wind turbines with similar characteristics",
+      "concepts": ["Annual Electric Generator Report"]
+    },
+    {
+      "text": "Energy storage is reported as a generator. Storage other than pumped or thermal storage also gives nameplate energy capacity in MWh, maximum charge and discharge rates in MW, chemistry, and one primary application chosen from the device's revenues or business case during the reporting year. The eleven application codes include arbitrage, frequency response or regulation, ramping or spinning reserve, system peak shaving and storing excess wind and solar generation (pages 17 to 19).",
+      "kind": "fact",
+      "page": 18,
+      "quote": "Based on the revenues or business case of this battery system during the reporting year, select one application from Table 5d.",
+      "concepts": ["Battery Energy Storage System", "Storage Duration", "Energy Arbitrage", "Revenue Stacking"]
+    },
+    {
+      "text": "The form records how storage is tied to other equipment. AC-coupled means the storage and the PV system are not on the same side of an inverter. DC-coupled means they share a side and the battery can still charge from the grid. DC tightly coupled means they share a side and the battery cannot charge from the grid. Respondents also name the plant and generator the storage is meant to firm (page 19).",
+      "kind": "mechanism",
+      "page": 20,
+      "quote": "DC tightly coupled (means the energy storage device and the PV system are on the same side of an inverter and the battery cannot charge from the grid)",
+      "concepts": ["Hybrid Power Plant", "Co-Located Storage", "Battery Energy Storage System"]
+    },
+    {
+      "text": "Proposed units carry a stage code as of December 31. P means approvals not initiated, L approvals pending, T approvals received but not under construction, U under construction and at most 50 percent complete, V more than 50 percent complete, TS construction complete but not yet in commercial operation. IP means indefinitely postponed or no longer in the resource plan, and CN canceled. The 50 percent line is based on construction time to the date of operation, not on money spent or physical progress.",
+      "kind": "mechanism",
+      "page": 23,
+      "quote": "(based on construction time to date of operation)",
+      "concepts": ["Proposed Generator Status", "Project Realization", "Commercial Operation Date"]
+    },
+    {
+      "text": "Each proposed generator has two online dates. The planned original effective date is fixed once first reported, and the planned current effective date is updated when that one is no longer accurate. The gap between them shows how far a project has moved since its first filing (the use of the gap as a delay measure is this reader's inference).",
+      "kind": "mechanism",
+      "page": 24,
+      "quote": "This date will not change after it has been reported the first time.",
+      "concepts": ["Proposed Generator Status", "Commercial Operation Date", "Project Realization"]
+    },
+    {
+      "text": "Existing units are coded by use and expected return, not only by whether they run. OP covers units in service and producing some electricity, including peakers run as needed. SB is available but not normally used. OA was out for some or all of the year but is expected back in the next calendar year, and OS is not expected back in that year. RE is retired.",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "Operating – in service (commercial operation) and producing some",
+      "concepts": ["Annual Electric Generator Report", "Peaking Power Plant"]
+    },
+    {
+      "text": "A planned retirement date is asked for only if the respondent expects the unit to retire within the next ten years, and it is a best estimate in month and year format. A blank therefore means no retirement expected inside ten years, or no answer, rather than a commitment to keep running (the last sentence is an inference).",
+      "kind": "fact",
+      "page": 13,
+      "quote": "If you expect this generator to be retired in the next 10 years, enter your best estimate for this planned retirement date in the format MM-YYYY.",
+      "concepts": ["Planned Coal Retirement", "Retirement Deferral"]
+    },
+    {
+      "text": "The heat rate on this form is a tested value at full load, in Btu of fuel per net kilowatt-hour. It is not the actual heat rate, which is total Btu consumed divided by total net generation. Units tested together report the same result. Combined heat and power units leave out fuel used for useful heat, and may give a manufacturer's figure or an estimate when no test exists, noted in the comments.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "The tested heat rate is the amount of fuel, measured in British thermal units (Btus) necessary to generate one net kilowatt-hour of electric energy. Do not report the actual heat rate",
+      "concepts": ["Heat Rate", "Combined Heat and Power"]
+    },
+    {
+      "text": "Ability to burn more than one fuel has a strict test: the combustion system must have both the regulatory permits and the equipment in working order, including fuel storage. Co-firing means burning two or more fuels at once. Fuel switching means replacing one fuel entirely with another. Start-up and flame stabilization fuel does not count. Units that switch between oil and gas also report maximum summer and winter output on each fuel, the time to switch and limiting factors (page 22).",
+      "kind": "mechanism",
+      "page": 21,
+      "quote": "The equipment, including fuel storage facilities in working order, necessary to either co-fire fuels or fuel switch.",
+      "concepts": ["Dual-Fuel Capability", "Firm Fuel"]
+    },
+    {
+      "text": "Construction cost is reported in nominal dollars, with no adjustment for inflation or discounting. Line 1 covers civil, mechanical, electrical, indirect and owner costs, including electrical interconnection. It leaves out land, financing, government grants, tax benefits and other incentives (page 29). Financing, including AFUDC at investor-owned utilities, is a second line, and the total is their sum.",
+      "kind": "mechanism",
+      "page": 28,
+      "quote": "Total Construction Costs should be provided in nominal dollars (do not discount future costs to reflect the time value of money and do not adjust past costs to reflect inflation)",
+      "concepts": ["Overnight Capital Cost", "Interest During Construction"]
+    },
+    {
+      "text": "Who reports cost depends on fuel. Coal and nuclear units file while under construction, in final testing or in permitting, using the best projection of cost to completion, and also for the year they begin commercial operation, using the best estimate of total cost. Nuclear units also file once they have applied for a combined operating license. All other generators file cost only for the year in which they began commercial operation (page 29). Battery cost is the AC cost (page 30).",
+      "kind": "fact",
+      "page": 28,
+      "quote": "Was under construction, in final testing or in the process of receiving permits and regulatory approvals; or",
+      "concepts": ["Overnight Capital Cost", "Battery Energy Storage System"]
+    },
+    {
+      "text": "Survey contacts, tested heat rate and all Schedule 5 construction cost data are protected to the extent they meet the exemption criteria of the Freedom of Information Act. All other information on the form is treated as non-sensitive and may be released in identifiable form (page 64). Data can still go to other federal agencies on request, committees of Congress or a court. EIA warns that some published statistics rest on fewer than three respondents, so a knowledgeable person may be able to estimate one company's data closely; construction cost statistics are the exception, where protection methods are applied.",
+      "kind": "fact",
+      "page": 64,
+      "quote": "All other information reported on Form EIA-860 will be treated as non-sensitive and may be publicly released in identifiable form.",
+      "concepts": ["Annual Electric Generator Report", "Heat Rate", "Overnight Capital Cost"]
+    },
+    {
+      "text": "The form links generators to market and gas data. Units in an RTO or ISO that calculates a nodal price at their location give the LMP price node designation and the location name used for wholesale sales in FERC's Electric Quarterly Report. Plants that receive natural gas name the local distribution company or pipelines they connect to directly and say whether they have on-site gas storage, including as LNG (pages 7 and 8).",
+      "kind": "fact",
+      "page": 11,
+      "quote": "provide the nodal designation used to identify the price node in RTO/ISO LMP price reports.",
+      "concepts": ["Pricing Node", "Locational Marginal Pricing", "Plant Crosswalk"]
+    },
+    {
+      "text": "Boiler, cooling and emission control data depend on steam-electric nameplate capacity. Plants with 100 MW or more of combustible-fueled steam capacity, including duct-fired combined cycle steam parts, complete all of Schedule 6. Those from 10 MW to under 100 MW complete a shorter set that leaves out cooling systems and stacks. Nuclear, solar thermal and unfired combined cycle steam plants of 100 MW or more complete only the configuration and cooling parts.",
+      "kind": "fact",
+      "page": 45,
+      "quote": "Complete SCHEDULE 6, PART D for plants with a total steam-electric nameplate capacity of 100 MW or greater consisting of:",
+      "concepts": ["Annual Electric Generator Report"]
+    },
+    {
+      "text": "Net metering is a narrow category here. Solar output counts only if the arrangement credits kilowatt-hours against a customer's bill. If credits are only monetary, the unit is not to be reported as net metered. Net metering and virtual net metering are mutually exclusive, and the enrolled capacity is reported in MW of DC.",
+      "kind": "mechanism",
+      "page": 17,
+      "quote": "If the billing arrangement is only for monetary credits do not indicate that the resource is a part of net metering arrangement for EIA purposes.",
+      "concepts": ["Net Energy Metering"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The planned list has an edge",
+      "explanation": "EIA-860 asks for non-coal, non-nuclear projects only up to five years out, and for coal and nuclear up to ten. A thinner list of additions beyond the edge reflects the reporting rule and says nothing about what will be built (this reading of the horizon rule is an inference)."
+    },
+    {
+      "name": "Stage code, then date slip",
+      "explanation": "To judge a proposed unit, first read its stage from P through V and TS, then compare the original date, which never changes, with the current date. The two fields together separate a project that is moving from one that only stays on the list. The method is this reader's use of the two fields; EIA only defines them."
+    },
+    {
+      "name": "One battery, two sizes",
+      "explanation": "Storage reports power in MW and energy in MWh as separate fields. Dividing nameplate MWh by maximum discharge MW gives hours of duration, so neither number alone describes the asset. The division is this reader's step; the form only collects the inputs."
+    }
+  ],
+  "limitations": [
+    "The document says what respondents should report. It gives no evidence on compliance, errors, edits or revisions, and does not describe how EIA checks or publishes the data.",
+    "Planned dates, retirement dates and construction status are respondents' own statements and best estimates, not verified milestones.",
+    "The text shows an approval expiry of July 31, 2029 only in the header of page 35. It gives no edition date and does not list what changed from the previous version.",
+    "Some line references inside the instructions do not match the current numbering, for example fuel switching questions that point to lines 38a, 46b and 50a and a co-firing note that refers to line 45c. Check the form itself before relying on a line number.",
+    "The form's answer lists, such as cold start time bands and steam conditions, are not in the instructions, so those categories cannot be read from this document.",
+    "Heat content ranges for fuels in Table 28 were read but not turned into findings; they are reporting ranges, not measured averages."
+  ],
+  "implications": [
+    "State whether a capacity figure is nameplate, net summer or DC before comparing sources, above all for solar.",
+    "Do not read the end of the five year window as the end of the project pipeline for gas, wind, solar or storage.",
+    "Do not take unit heat rates from EIA-860: the tested value is protected, and it is a full-load figure that differs from the actual heat rate.",
+    "Construction cost is reported on this form in nominal dollars without land or incentives. Before comparing years in statistics built on it, check for inflation adjustment and whether financing is included.",
+    "Treat U and V as time-based stages. A unit coded V is past half of its construction time, which does not show that half the work or spending is done."
+  ],
+  "concepts": [
+    "Annual Electric Generator Report",
+    "Installed Capacity Rating",
+    "Net Summer Capacity",
+    "Inverter Loading Ratio",
+    "Proposed Generator Status",
+    "Commercial Operation Date",
+    "Project Realization",
+    "Planned Coal Retirement",
+    "Retirement Deferral",
+    "Data Vintage",
+    "Battery Energy Storage System",
+    "Storage Duration",
+    "Energy Arbitrage",
+    "Hybrid Power Plant",
+    "Co-Located Storage",
+    "Heat Rate",
+    "Combined Heat and Power",
+    "Dual-Fuel Capability",
+    "Overnight Capital Cost",
+    "Interest During Construction",
+    "Pricing Node",
+    "Locational Marginal Pricing",
+    "Net Energy Metering",
+    "Qualifying Facility",
+    "Balancing Authority",
+    "Plant Crosswalk"
+  ],
+  "new_concepts": [
+    {
+      "name": "Proposed Generator Status",
+      "definition": "The EIA-860 code for how far a planned generating unit has progressed, from approvals not initiated (P) through pending (L), received (T), under construction (U and V, split at 50 percent of construction time) and complete but not yet in commercial operation (TS), with separate codes for postponed (IP) and canceled (CN) units.",
+      "aliases": ["proposed generator status code", "planned generator status"]
+    },
+    {
+      "name": "Combined Heat and Power",
+      "definition": "A plant that produces electricity and useful heat from the same fuel, either with power first and waste heat used afterwards (topping cycle) or with process heat first and power from the waste heat (bottoming cycle).",
+      "aliases": ["CHP", "cogeneration"]
+    }
+  ],
+  "entities": [
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "Nuclear Regulatory Commission", "kind": "agency" },
+    { "name": "North American Electric Reliability Corporation", "kind": "organization" },
+    { "name": "Freedom of Information Act", "kind": "law" },
+    { "name": "Trade Secrets Act", "kind": "law" },
+    { "name": "Federal Energy Administration Act", "kind": "law" }
+  ],
+  "references": [
+    { "title": "EIA Glossary", "author": "U.S. Energy Information Administration", "year": null },
+    { "title": "IEC 61400-1 ed. 2 (wind quality classes)", "author": "International Electrotechnical Commission", "year": null },
+    { "title": "New Source Performance Standards, 40 CFR", "author": "U.S. Environmental Protection Agency", "year": null }
+  ],
+  "open_questions": [
+    "The horizon example says \"reports made in 2025\", while elsewhere the reporting year is the year the data describe and filing takes place early in the next year. Which year does the example mean?",
+    "How often do respondents update the planned current effective date, and how long do units coded P or L stay on the list before they are coded IP or CN?",
+    "How many batteries report arbitrage as their primary application, and how consistent are respondents in judging revenues or business case?",
+    "Which construction cost statistics does EIA publish from Schedule 5, given that the plant-level data are protected?"
+  ]
+}

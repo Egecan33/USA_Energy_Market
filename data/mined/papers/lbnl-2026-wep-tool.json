@@ -1,0 +1,191 @@
+{
+  "doc_id": "lbnl-2026-wep-tool",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "The method note for LBNL's nodal price tool: hourly LMPs from over 50,000 nodes, shown in real dollars, averaged across nodes within an ISO and weighted by hourly load only when ISOs are combined.",
+  "summary": "This three-page ReadMe explains how Lawrence Berkeley National Laboratory builds the figures in its Wholesale Electricity Prices (WEP) tool, version 2026.1. It reports no price results. The authors' premise is that nodal price patterns are complex and are often obscured in regional average annual trends, so the tool lets users compare locations, regions and timeframes.\n\nThe tool has two layers. A map and a plot use clusters of nodes, defined as grid cells with 30 km sides, and show three metrics by year: average price, the percentage of hours with negative prices, and the mean of the 100 highest-priced hours. Each value is found per node first and then averaged across the nodes in the cell. Seven further plots work at the ISO or all-ISO level, with filters for ISO, season and year.\n\nThe note then sets out the choices behind the numbers. Prices are hourly locational marginal prices reported by each ISO and compiled through the commercial product Velocity Suite. All dollars are real and inflated to the most recent year. For most ISO-level price figures, the hourly ISO price is an average across all nodes, and only the all-ISO series is weighted by hourly load. The median figure instead takes the annual average at each node and then the median across nodes. Load and generation leave out part of the energy imbalance market footprint. Storage output can be added for some ISOs and years, while storage charging is always inside total load.\n\nA short passage on negative pricing argues that it is not necessarily a problem in itself, and lists why wind, solar and other generators may run through it.",
+  "why_it_matters": "Anyone who quotes or downloads WEP data needs these definitions. The figures are in real dollars, the ISO averages are taken across nodes, and negative pricing is measured one way on the map and another way in the ISO plots. The note does not say whether the prices are day-ahead or real-time.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "wholesale-design"
+  ],
+  "question": "What data and calculation choices stand behind the prices, negative price frequencies and load figures shown in LBNL's Wholesale Electricity Prices tool?",
+  "method": "A ReadMe for an interactive tool, read in full (three pages). It describes data sources (ISO-reported hourly LMPs, load and renewable generation, mostly compiled in the commercial product Velocity Suite), inflation adjustment, spatial clustering, averaging and weighting, time zones and the storage option. It has no empirical results, tables or statistical identification.",
+  "findings": [
+    {
+      "text": "LBNL's WEP tool draws on hourly locational marginal prices reported by each ISO and compiled through the commercial product Velocity Suite. The note counts over 50,000 individual LMP nodes across the seven major ISOs and associated energy imbalance markets.",
+      "kind": "number",
+      "page": 2,
+      "quote": "There are over 50,000 individual LMP nodes\nacross the 7 major ISOs and associated energy imbalance markets.",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Pricing Node"
+      ]
+    },
+    {
+      "text": "The authors built the tool because nodal wholesale price patterns are often hidden in regional average annual trends. It compares average prices, negative price frequency and extreme high prices across locations and years, and relates price patterns to generation and load.",
+      "kind": "opinion",
+      "page": 1,
+      "quote": "those patterns are often obscured when looking at regional average annual pricing\ntrends.",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Pricing Node"
+      ]
+    },
+    {
+      "text": "The WEP map groups nodes into grid cells with 30 km sides. Each metric is calculated for every node first and then averaged across the nodes in the cell. The mean price of the 100 highest-priced hours is therefore an average of each node's own top 100 hours, not of one shared set of hours.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "the average of the top 100 priced hours is found for each node, and then averaged\nacross all nodes in the cluster to provide the final value.",
+      "concepts": [
+        "Pricing Node",
+        "Locational Marginal Pricing"
+      ]
+    },
+    {
+      "text": "For WEP figures on the average daily cycle, prices under varying conditions and the 365X24 heatmap, the ISO price in each hour is an average across all nodes in that ISO. Only the all-ISO series is weighted, using hourly load, so larger ISOs count for more.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "For each ISO, an hourly average price across all nodes\nin the ISO was calculated. To generate the ‘All-ISO’ figures, the weighted ISO-average prices were\nfound using weights based on hourly load",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Pricing Node"
+      ]
+    },
+    {
+      "text": "The WEP tool measures negative pricing in two ways. The node cluster map shows the percentage of hours with negative prices in a year. The ISO plot of negative price frequency under varying conditions uses, for each hour, the fraction of the ISO's nodes with a negative price.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "for each hour, the fraction of an ISO’s nodes\ncontaining a negative price was calculated.",
+      "concepts": [
+        "Negative Pricing",
+        "Pricing Node"
+      ]
+    },
+    {
+      "text": "All WEP prices are in real dollars, inflated to the most recent year's dollar value. The note cites the Personal consumption expenditures index within the Bureau of Economic Analysis's table of Implicit Price Deflators for Gross Domestic Product.",
+      "kind": "mechanism",
+      "page": 2,
+      "quote": "All reported prices are reported in real, not nominal dollars.",
+      "concepts": [
+        "Locational Marginal Pricing"
+      ]
+    },
+    {
+      "text": "LBNL's figure of median wholesale prices, with 10th and 90th percentiles, shows spread across nodes, not across hours. The annual average is found at each node, and the median and percentiles are then taken across the nodes of an ISO, or of all seven ISOs. It exists on an annual basis only.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "we\nfound the annual average price at each node, and then found the median value across all nodes\nin an ISO",
+      "concepts": [
+        "Pricing Node",
+        "Locational Marginal Pricing"
+      ]
+    },
+    {
+      "text": "WEP load and generation data cover each ISO but not the full energy imbalance regions, for example not all of the Western Imbalance Market. The price nodes do extend to associated energy imbalance markets, so the price footprint and the load footprint differ.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "generation and load are not\nincluded across the full energy imbalance regions",
+      "concepts": [
+        "Pricing Node"
+      ]
+    },
+    {
+      "text": "WEP reports all times in local daylight time. For aggregated statistics it uses one average value for the duplicated hours that occur around the daylight savings change.",
+      "kind": "fact",
+      "page": 3,
+      "quote": "All times are in local daylight time.",
+      "concepts": [
+        "Locational Marginal Pricing"
+      ]
+    },
+    {
+      "text": "When the storage option is checked for the ISOs and years that offer it, WEP adds storage output to the wind and solar chart and subtracts it from net load. The chart leaves out storage charging, which is always counted inside total load.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "storage charging is always included in the total load, whether the storage option is checked\nor not.",
+      "concepts": [
+        "Net Load",
+        "Battery Energy Storage System"
+      ]
+    },
+    {
+      "text": "LBNL's authors write that negative pricing is not necessarily a problem in itself, since it gives generators more reason to cut output and batteries more reason to charge. Wind and solar may keep running for renewable energy credits or the production tax credit. Other plants may run because of slow ramping, ancillary services, shutdown costs or higher prices expected later.",
+      "kind": "opinion",
+      "page": 3,
+      "quote": "Negative pricing is not necessarily, in and of itself, a problem in electricity markets.",
+      "concepts": [
+        "Negative Pricing",
+        "Production Tax Credit",
+        "Renewable Energy Certificate"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask what was averaged first",
+      "explanation": "WEP averages in a different order for different figures. The map finds a value per node and then averages within a cell, the ISO plots average nodes within each hour, and the median figure averages over the year at each node before ranking nodes. Two figures from the same prices can answer different questions."
+    },
+    {
+      "name": "Negative prices as an incentive signal",
+      "explanation": "The note treats a negative price as a stronger version of a low positive price: it pushes generators to reduce output and batteries to charge. Which plants still run then reflects their credits, ramping speed, shutdown costs, ancillary service aims and expected later prices."
+    }
+  ],
+  "limitations": [
+    "This is a user guide, not a study. It gives no price levels, trends or findings about any market, and it does not test the claim that regional averages hide nodal patterns.",
+    "The note says hourly LMP data but never says whether the prices are day-ahead or real-time.",
+    "It does not state which years the tool covers, which ISOs and years have the storage option, or how nodes that appear or disappear between years are handled.",
+    "Prices come through a commercial database, Velocity Suite, so the node set cannot be rebuilt from this note alone.",
+    "The node averages are described without load weights inside an ISO, so they are not a measure of what load paid. That reading is the miner's inference from the stated method."
+  ],
+  "implications": [
+    "Convert WEP prices or the comparison series to the same dollar year before setting them side by side, because the tool restates all years in the latest year's dollars.",
+    "Name the exact WEP metric when citing negative pricing: a share of hours on the map, a share of nodes in the ISO plot.",
+    "Treat the all-ISO series as load weighted across ISOs but averaged across nodes inside each one."
+  ],
+  "concepts": [
+    "Locational Marginal Pricing",
+    "Pricing Node",
+    "Negative Pricing",
+    "Net Load",
+    "Battery Energy Storage System",
+    "Production Tax Credit",
+    "Renewable Energy Certificate"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Dev Millstein",
+      "kind": "person"
+    },
+    {
+      "name": "Eric O'Shaughnessy",
+      "kind": "person"
+    },
+    {
+      "name": "Ryan Wiser",
+      "kind": "person"
+    },
+    {
+      "name": "Bureau of Economic Analysis",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "title": "Implicit Price Deflators for Gross Domestic Product",
+      "author": "Bureau of Economic Analysis",
+      "year": null
+    }
+  ],
+  "open_questions": [
+    "Are the tool's hourly LMPs day-ahead or real-time? The note does not say, and the answer changes how the 100 highest-priced hours and the negative price frequency should be read.",
+    "Which years does version 2026.1 cover, and which ISOs and years include storage output?",
+    "How does the tool treat nodes that are added or retired between years when it compares averages over time?"
+  ]
+}

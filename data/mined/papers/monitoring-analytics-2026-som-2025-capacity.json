@@ -1,0 +1,573 @@
+{
+  "doc_id": "monitoring-analytics-2026-som-2025-capacity",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "PJM's market monitor rates the capacity market not competitive, calls data center load growth the primary reason for recent high prices, and shows the 2027/2028 auction 6,516.6 MW short of required reserves.",
+  "summary": "The Market Monitoring Unit (MMU) starts from purpose: the capacity market exists to supply the missing money the energy market does not pay, so that revenues can support entry, exit and reliability. It rates the aggregate structure, local structure, participant behavior and performance as not competitive, and the design as mixed.\n\nThree auctions were run in 2025. By delivery year, the weighted average price is $45.57 per MW-day for 2024/2025, $296.98 for 2025/2026, $329.17 for 2026/2027 and $333.44 for 2027/2028. The MMU calls data center load growth, actual and forecast, the primary reason for recent and expected conditions, and puts its effect at a combined $16.6 billion over the 2025/2026 and 2026/2027 base auctions. It recommends a queue for large new data center loads until adequate generation exists. Reserves in the 2027/2028 auction were 6,516.6 MW (UCAP) short of the requirement.\n\nThe MMU also faults PJM's design choices: volatile class ratings under Effective Load Carrying Capability (ELCC), thermal accreditation capped at summer ratings, Capacity Performance penalties, a maximum price tied to Gross CONE, and offer caps that ignore net revenues. Demand resources have no must offer requirement or offer cap, yet now count toward required reserves. A temporary price cap and floor agreed with Pennsylvania's governor cut 2026/2027 auction revenue by 16.4 percent in the MMU's comparison.\n\nLater parts cover units kept past retirement under Part V reliability service, Department of Energy emergency orders, and performance. The average forced outage rate (EFORd) rose from 4.9 percent in 2024 to 6.9 percent in 2025.\n\nThe remedies are a data center load queue, unit specific hourly accreditation and payment, net ACR offer caps, equal rules for demand resources, and locational modeling that recognizes constraints inside delivery areas.",
+  "why_it_matters": "It puts the price, volume, reserve and offer cap record of the three PJM capacity auctions held in 2025 in one place, next to the monitor's view of what drove them. A reader can separate reported results, such as the 2027/2028 reserve shortfall and the growing reliance on demand resources, from the monitor's own estimates and proposals, such as the $16.6 billion data center effect and the load queue.",
+  "signal": 4,
+  "pillars": [
+    "capacity-adequacy",
+    "demand-load-growth",
+    "wholesale-design",
+    "regional-markets",
+    "generation"
+  ],
+  "question": "Were the structure, conduct, performance and design of the PJM Capacity Market competitive in 2025, what drove prices and reserves in the auctions held that year, and which rules does the Market Monitoring Unit want changed?",
+  "method": "Annual market monitoring review covering calendar year 2025, with the 2025/2026 Third Incremental Auction and the 2026/2027 and 2027/2028 Base Residual Auctions held that year. It reports auction offers, cleared MW, prices and revenue; applies the three pivotal supplier test and residual supply index; recalculates reserve margins with the latest peak load forecast; counts offer cap types and mitigated offers; tracks replacement capacity, deactivations and Part V costs; and computes outage metrics from PJM GADS data downloaded January 27, 2026. Counterfactual revenue figures (data centers, price collar) come from the MMU's separate auction reports or hold everything else constant. All 66 extracted pages were read; chart images are not readable in the text.",
+  "findings": [
+    {
+      "text": "The MMU estimates that data center load, actual and forecast, raised capacity market revenues by a combined $16.60 billion in PJM's 2025/2026 and 2026/2027 Base Residual Auctions. It calls it misleading to say the results simply reflect supply and demand, because it sees current conditions as almost entirely the result of large data center load additions and not organic growth. It calls it equally misleading to say the capacity market does not work: without the data center demand, it says, the market would have provided reliability at prices consistent with organic load growth and the cost of new capacity, despite the design issues it criticizes. The figure is the monitor's counterfactual from its separate Part A report on the 2026/2027 auction; this section does not show the calculation.",
+      "kind": "number",
+      "page": 10,
+      "quote": "$16,603,301,829.43 44 This total will continue to grow",
+      "concepts": [
+        "Data Center",
+        "Base Residual Auction",
+        "Capacity Market"
+      ]
+    },
+    {
+      "text": "The MMU recommends that PJM set up a load queue so that large new data center loads are not added until there is adequate generation capacity to serve them. An expedited option would let load and generation be added without delay when a large data center brings its own new generation with locational and temporal characteristics reasonably matched to its load profile. The recommendation dates from Q2 2025, has high priority and was not adopted at publication (status on p. 6).",
+      "kind": "opinion",
+      "page": 11,
+      "quote": "large data centers if they bring their own new generation",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Data Center",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "PJM's weighted average capacity price across all RPM auctions held through 2025 was $45.57 per MW-day for 2024/2025, $296.98 for 2025/2026, $329.17 for 2026/2027 and $333.44 for 2027/2028. RPM revenue by delivery year went from $2.57 billion to $14.93 billion, $16.12 billion and $16.41 billion, while cleared capacity was 154,362.5, 137,733.6, 134,205.3 and 134,478.1 MW (UCAP). The last two delivery years could still have incremental auctions after 2025.",
+      "kind": "number",
+      "page": 46,
+      "quote": "2025/2026 $296.98 137,733.6 365 $14,930,072,430 2026/2027 $329.17 134,205.3 365 $16,124,370,889 2027/2028 $333.44 134,478.1 366 $16,411,578,225",
+      "concepts": [
+        "Reliability Pricing Model",
+        "Base Residual Auction",
+        "Unforced Capacity"
+      ]
+    },
+    {
+      "text": "The price cap and floor agreed between Pennsylvania Governor Josh Shapiro and PJM applied for the first time in the 2026/2027 Base Residual Auction. In the MMU's Scenario 1, with everything else held constant, an auction on the unrestricted demand curve would have produced $19.29 billion in revenue, against $16.12 billion in the actual auction. The Agreement therefore lowered revenue by $3.17 billion, or 16.4 percent. The filing set the maximum at approximately $325 per MW-day and the minimum at approximately $175, both in UCAP terms, for the 2026/2027 and 2027/2028 delivery years (p. 26).",
+      "kind": "number",
+      "page": 11,
+      "quote": "of $3,169,915,210, or 16.4 percent, compared to the",
+      "concepts": [
+        "Variable Resource Requirement Curve",
+        "Base Residual Auction"
+      ]
+    },
+    {
+      "text": "For delivery years 2026/2027 through 2029/2030, PJM's demand curve was revised to a maximum price of the greater of Gross CONE or 1.75 times Net CONE up to 99.0 percent of the reliability requirement, then two downward segments, 99.0 to 101.5 percent and 101.5 to 104.5 percent, before the temporary cap and floor changed it for the first two years. The MMU wants a maximum equal to the lesser of 1.5 times Net CONE or Gross CONE. Its reason is that Net CONE deducts energy and ancillary services revenue and so links the two markets. It says PJM's most recent demand curve filing also lacks a full net revenue offset in the maximum price (p. 1), and that the curve's shape makes load pay substantially more than a vertical curve would (p. 6).",
+      "kind": "mechanism",
+      "page": 26,
+      "quote": "greater of Gross CONE or 1.75 times Net CONE for all",
+      "concepts": [
+        "Variable Resource Requirement Curve",
+        "Net Cost of New Entry",
+        "Cost of New Entry",
+        "Energy and Ancillary Services Offset",
+        "Missing Money"
+      ]
+    },
+    {
+      "text": "Total reserves in the 2027/2028 Base Residual Auction were 16,977.4 MW (UCAP), 6,516.6 MW short of the required 23,494.0 MW. In installed capacity terms the reserve margin is 14.4 percent against a 20.0 percent target. The shortfall was 205.1 MW (UCAP) on June 1, 2025, and 208.7 MW in the 2026/2027 auction, or 492.7 MW for June 1, 2026, in Table 5-7, which uses the most recent peak load forecast. These margins leave out energy efficiency and Fixed Resource Requirement load.",
+      "kind": "number",
+      "page": 22,
+      "quote": "In the 2027/2028 BRA, total reserves were 16,977.4 MW, which is 6,516.6 MW (UCAP) short of the required reserve level of 23,494.0 MW (UCAP).",
+      "concepts": [
+        "Planning Reserve Margin",
+        "Reliability Requirement",
+        "Base Residual Auction"
+      ]
+    },
+    {
+      "text": "Table 5-7 shows how the reserve position is built. RPM peak load (ICAP) is forecast peak less FRR load less price responsive demand. The forecast pool requirement is (1 + installed reserve margin) times the pool wide accredited UCAP factor. The reliability requirement is RPM peak load times that figure, and the surplus or shortfall is committed UCAP less the requirement. For June 1, 2027: 164,579.0 - 12,201.9 - 115.0 = 152,262.1 MW; 1.200 x 77.17 percent = 0.926; requirement 140,994.7 MW; committed generation and demand resources 134,478.1 MW; shortfall 6,516.6 MW.",
+      "kind": "mechanism",
+      "page": 22,
+      "quote": "RPM reliability requirement UCAP (MW) 130,714.7 135,039.8 133,749.2 134,698.0 140,994.7 R=K*G",
+      "concepts": [
+        "Reliability Requirement",
+        "Forecast Pool Requirement",
+        "Pool-Wide Accredited UCAP Factor",
+        "Planning Reserve Margin"
+      ]
+    },
+    {
+      "text": "Demand resources cleared 5,530.6 MW in the 2026/2027 auction and 7,298.6 MW in the 2027/2028 auction, and now fill part of the required reserve margin instead of sitting above it. The MMU says this makes reliability significantly less certain than stated margins indicate, because demand resources have no must offer requirement. The report gives their share of total reserves as 25.6 and 31.1 percent, but those values match demand resources divided by required reserves. Against the 16,977.4 MW of reserves in the 2027/2028 auction the share would be about 43 percent (this extraction's arithmetic).",
+      "kind": "number",
+      "page": 22,
+      "quote": "The fact that more than one quarter (25.6 percent of total reserves in the 2026/2027 BRA and 31.1 percent of total reserves in the 2027/2028 BRA) of the PJM reserves depend on demand resources",
+      "concepts": [
+        "Demand Response",
+        "Capacity Must-Offer Requirement",
+        "Planning Reserve Margin"
+      ]
+    },
+    {
+      "text": "The MMU argues that demand resources can sell in the base auction without a physical asset and buy out later in cheaper incremental auctions, which can suppress base prices and displace physical generation. It wants that option removed. The report's own Table 5-14 shows the buyouts have shrunk: replacements were 6,731.8 of 14,943.0 MW cleared for June 1, 2014, and 483.0 of 6,265.9 MW for June 1, 2025.",
+      "kind": "mechanism",
+      "page": 43,
+      "quote": "The dynamic that can result is that the speculative DR suppresses prices in the BRA and displaces physical generation assets.",
+      "concepts": [
+        "Demand Response",
+        "Incremental Auction",
+        "Replacement Capacity"
+      ]
+    },
+    {
+      "text": "Every participant tested in the RTO market failed the three pivotal supplier test in the three auctions held in 2025: 75 of 75 in the 2025/2026 Third Incremental Auction, 153 of 153 in the 2026/2027 base auction and 155 of 155 in the 2027/2028 base auction. The lowest three supplier residual supply index was 0.31, 0.64 and 0.63; at or below 1.0 the owners tested are needed to meet demand and are pivotal. Relevant RTO supply is everything offered at or below 150 percent of the cost-based clearing price. Offer cap mitigation was then applied to 0, 23 and 47 sell offers in those auctions (p. 41).",
+      "kind": "number",
+      "page": 28,
+      "quote": "2027/2028 Base Residual Auction RTO 0.82 0.63 155 155",
+      "concepts": [
+        "Three Pivotal Supplier Test",
+        "Market Power Mitigation",
+        "Residual Supply Index"
+      ]
+    },
+    {
+      "text": "The MMU defines the competitive capacity offer as net avoidable cost rate (ACR): gross avoidable costs, including the cost of mitigating performance risk (CPQR), less energy and ancillary services net revenues, divided by all MW in the offer. Rules approved by FERC in February 2025 and effective with 2026/2027 let sellers offer the higher of net ACR and standalone CPQR with no net revenue offset, and split a unit into capped segments. The MMU says a resource whose competitive offer is $0 can then offer its gross CPQR, which allows the exercise of market power. Use was small: 48 of 1,293 generation resources had standalone CPQR caps in the 2026/2027 base auction and none of 1,351 in the 2027/2028 auction, and no resource had segmented caps in either.",
+      "kind": "mechanism",
+      "page": 41,
+      "quote": "The competitive level is defined as total gross avoidable costs, net of net revenues, divided by the total MW in the offer.",
+      "concepts": [
+        "Market Seller Offer Cap",
+        "Avoidable Cost Rate",
+        "Capacity Performance Quantifiable Risk",
+        "Energy and Ancillary Services Offset"
+      ]
+    },
+    {
+      "text": "Under Capacity Performance, required output in a performance assessment interval is the balancing ratio times a unit's accredited UCAP factor. At 80 percent for each, the unit must deliver only 64 percent of its installed capacity. The MMU calls the design a failed experiment. It wants payment at the daily capacity price only to the extent a unit is available to produce energy or reserves, with the obligation set at full ICAP. Nonperformance charges for December 23 and 24, 2022, were approximately $1.796 billion, reduced to $1.226 billion in a settlement; none were assessed in 2023, 2024 or 2025 (p. 65).",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "percent ELCC accredited UCAP factor would be only 64",
+      "concepts": [
+        "Capacity Performance",
+        "Performance Assessment Interval",
+        "Capacity Accreditation Factor"
+      ]
+    },
+    {
+      "text": "PJM calculated marginal ELCC class ratings for the 2025/2026 delivery year five times between December 2023 and January 2025. Combined cycle ratings ran 87, 80, 79, 77 and 78 percent. From first to last, onshore wind went from 21 to 38 percent, tracking solar from 25 to 14, 4-hour storage from 76 to 55 and demand response from 95 to 77. The MMU calls the ratings inherently volatile and concludes that ELCC is not a viable way to set the reliability contribution of capacity resources in a market. It proposes accreditation on each generator's actual hourly availability.",
+      "kind": "number",
+      "page": 35,
+      "quote": "Gas Combined Cycle 87% 80% 79% 77% 78%",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "ELCC Class Rating",
+        "Marginal Capacity Accreditation"
+      ]
+    },
+    {
+      "text": "From the initial 2025/2026 ELCC ratings to the latest 2027/2028 ratings, the accredited capacity (UCAP) of PJM combined cycle and combustion turbine resources fell by 11.5 GW, while the corresponding installed capacity (ICAP) fell by 1.2 GW. The combined cycle rating is 74 percent for 2027/2028, against 87 percent in the first 2025/2026 posting.",
+      "kind": "number",
+      "page": 36,
+      "quote": "is a decrease of 11.5 GW. The corresponding change in",
+      "concepts": [
+        "ELCC Class Rating",
+        "Unforced Capacity",
+        "Installed Capacity Rating"
+      ]
+    },
+    {
+      "text": "PJM's ELCC model finds mostly winter risk, yet caps the accreditation of thermal resources at their summer ratings. The MMU says this unnecessarily limits supply and also changes the ratings of all other resources and the reliability requirement. It says PJM could partially offset the lost capacity in the short run by assigning excess winter capacity interconnection rights to these resources immediately.",
+      "kind": "mechanism",
+      "page": 36,
+      "quote": "ELCC model is winter risk but the ELCC accreditation values for thermal resources are capped at the summer ratings.",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Capacity Interconnection Right",
+        "Winter Risk Share",
+        "Capacity Accreditation"
+      ]
+    },
+    {
+      "text": "From the 2026/2027 delivery year, generators no longer pay the Capacity Resource Deficiency Charge when a shortage is caused by a drop in the final ELCC rating after the base auction. Before, a seller had to buy replacement capacity or pay a penalty equal to 20 percent of the base auction price for each MW short; page 64 defines the daily deficiency rate as the clearing price plus the greater of 20 percent or $20 per MW-day. PJM presented the change as mitigating risk, and FERC approved it on June 17, 2025. The MMU opposed it as moving the rating risk from generation owners to load.",
+      "kind": "mechanism",
+      "page": 18,
+      "quote": "the new rule does not mitigate the risk as asserted by PJM but simply transfers the ELCC rating volatility risk to the load.",
+      "concepts": [
+        "ELCC Class Rating",
+        "Base Residual Auction",
+        "Replacement Capacity"
+      ]
+    },
+    {
+      "text": "PJM's capacity market prices differences only between delivery areas and treats all resources inside one as perfect substitutes. The MMU says this is a design flaw: internal constraints missing from the auction later lead PJM to keep retiring units under reliability must run (Part V) service. It recommends nodal clearing or, failing that, a non-nested model with all delivery areas modeled, and the same reliability standard in auctions as in transmission planning.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "The lack of a fully locational design is a market design flaw that has resulted in the designation of units as RMRs based on internal constraints",
+      "concepts": [
+        "Locational Deliverability Area",
+        "Reliability Must-Run"
+      ]
+    },
+    {
+      "text": "PJM units kept on under Part V reliability service have been paid about 2.9 times the market price of capacity under the cost of service option and about 1.6 times under the deactivation avoidable cost rate, on average. Seven of nine owners chose cost of service. Final rates for Brandon Shores and Wagner, which started service on June 1, 2025, were not set; their actual cost through December 31, 2025, was $235.48 and $134.12 per MW-day, below the $319.88 weighted average RPM clearing price in the same table. The MMU wants both options replaced by actual incremental cost plus a defined incentive.",
+      "kind": "number",
+      "page": 55,
+      "quote": "For units using the cost of service recovery rate option, revenues have averaged about 2.9 times the corresponding market price of capacity while for units using the deactivation avoidable cost rate, revenues have averaged about 1.6 times",
+      "concepts": [
+        "Reliability Must-Run",
+        "Avoidable Cost Rate"
+      ]
+    },
+    {
+      "text": "The MMU reports that 18 PJM units totaling 812.0 MW withdrew their deactivation requests in 2025 as a result of the 2025/2026 auction prices, after 483 MW at the Elgin plant did so in 2024. It still counts 10,963 MW at risk of retirement in 2026 through 2030, made up of 8,330 MW planning to retire and 2,633 MW expected to be uneconomic (p. 20).",
+      "kind": "number",
+      "page": 52,
+      "quote": "Forked River 2), accounting for 812.0 MW, rescinded",
+      "concepts": [
+        "Retirement Deferral",
+        "Base Residual Auction"
+      ]
+    },
+    {
+      "text": "PJM's installed capacity was 184,201.9 MW on December 31, 2025, up 4,545.7 MW or 2.5 percent from January 1. Gas was 48.3 percent of the total, coal 20.4 percent, nuclear 17.5 percent, solar and hydro 4.5 percent each and wind 2.4 percent. The overview on page 4 gives the increase as 2,072.3 MW or 1.2 percent, which does not fit the two totals it cites.",
+      "kind": "number",
+      "page": 18,
+      "quote": "184,201.9 MW on December 31, 2025, an increase of 4,545.7 MW or 2.5 percent from the January 1 level.",
+      "concepts": [
+        "Installed Capacity Rating",
+        "Reliability Pricing Model"
+      ]
+    },
+    {
+      "text": "Of 22,187.4 MW of new, reactivated and uprated generation that cleared RPM auctions for 2025/2026 through 2027/2028, 6,912.3 MW was not yet in service, and the MMU applies a historical completion rate of 63.9 percent to projects in development. Market funding backs 82.1 percent of the additions. From 2007/2008 through 2024/2025, 57,618.3 MW of additions were outweighed by 65,105.4 MW of deactivations and derates, so internal installed capacity fell by 7,487.1 MW (p. 21).",
+      "kind": "number",
+      "page": 23,
+      "quote": "Applying the historical completion rates, 63.9 percent of all the projects in development are expected to go into service",
+      "concepts": [
+        "Installed Capacity Rating",
+        "Reliability Pricing Model"
+      ]
+    },
+    {
+      "text": "Location mattered in PJM's 2025/2026 capacity charges. The net load price was $432.48 per MW-day in Dominion and $306.84 in BGE, after a $164.48 credit from capacity transfer rights, against $270.43 in the rest of the RTO. Dominion load paid $3.41 billion on 21,570.5 MW. The 2026/2027 and 2027/2028 base auctions cleared with no price separation, so transfer rights had zero value.",
+      "kind": "number",
+      "page": 48,
+      "quote": "DOM $446.81 $14.33 $432.48 21,570.5 365 $3,405,010,751",
+      "concepts": [
+        "Capacity Transfer Right",
+        "Locational Deliverability Area"
+      ]
+    },
+    {
+      "text": "PJM pays capacity sellers on auction prices and quantities but bills load on each zone's share of the peak load forecast used for the Third Incremental Auction, so obligations can drift from what cleared. ComEd cleared 27,932.1 MW in the 2021/2022 base auction, its obligation right after was 24,983.0 MW, and its final obligation was 22,721.2 MW. The MMU recommends settling on market clearing results or reviewing the reallocation process.",
+      "kind": "mechanism",
+      "page": 25,
+      "quote": "actually charges customers for the total MW needed for",
+      "concepts": [
+        "Capacity Transfer Right",
+        "Incremental Auction",
+        "Daily Unforced Capacity Obligation"
+      ]
+    },
+    {
+      "text": "PJM's average equivalent demand forced outage rate (EFORd) rose from 4.9 percent in 2024 to 6.9 percent in 2025. By type it went from 3.8 to 6.4 percent for combined cycles, 8.7 to 11.6 percent for coal and 6.4 to 7.5 percent for combustion turbines, and stood at 0.9 percent for nuclear. The equivalent availability factor fell from 83.6 to 81.9 percent. The MMU prefers availability as the measure because EFORd leaves out planned and maintenance outages. Owners may still correct the underlying data after publication.",
+      "kind": "number",
+      "page": 60,
+      "quote": "The average PJM EFORd in 2025 was 6.9 percent, an increase from 4.9 percent in 2024.",
+      "concepts": [
+        "Equivalent Forced Outage Rate Demand",
+        "Equivalent Availability Factor"
+      ]
+    },
+    {
+      "text": "The number of PJM resources assessed daily capacity deficiency charges rose from 30 in 2021 to 65 in 2022, 176 in 2023, 432 in 2024 and 577 in 2025. The MMU attributes the increase to class average ELCC from the 2023/2024 delivery year and marginal ELCC from 2025/2026. The report counts resources and does not give the MW or dollars.",
+      "kind": "number",
+      "page": 65,
+      "quote": "432 resources were assessed for deficiency charges in 2024, and 577 resources were assessed for deficiency charges in 2025.",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Replacement Capacity"
+      ]
+    },
+    {
+      "text": "Department of Energy orders under Section 202(c) of the Federal Power Act kept Constellation's Eddystone 3 and 4, due to retire on May 31, 2025, available from May 30, 2025, with extensions to February 24, 2026, and Talen's Wagner 4 from July 28, 2025. PJM and Constellation agreed on a rate built on a modified deactivation avoidable cost method. The MMU says it reflects actual fuel costs and a reasonable approximation of avoidable costs, unlike the cost of service model in recent reliability must run cases.",
+      "kind": "fact",
+      "page": 57,
+      "quote": "4 were previously scheduled to retire on May 31, 2025.",
+      "concepts": [
+        "Stay-Open Order",
+        "Section 202(c) Emergency",
+        "Emergency Order Cost Recovery"
+      ]
+    },
+    {
+      "text": "In MMU studies for Illinois, Maryland, New Jersey, Ohio, Virginia and the District of Columbia, leaving the auction for the Fixed Resource Requirement (FRR) option raised costs for load inside the FRR area in all but a few scenarios, while prices in the rest of the PJM Capacity Market would be significantly lower in all scenarios. The studies cited date from about 2019 to 2021, before the 2025/2026 price rise. Dominion Energy Virginia used the option for 2022/2023 through 2024/2025 and returned to the auction for 2025/2026.",
+      "kind": "opinion",
+      "page": 49,
+      "quote": "the MMU finds that the FRR leads to higher costs for",
+      "concepts": [
+        "Fixed Resource Requirement",
+        "Capacity Market"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Net CONE as the link between two markets",
+      "explanation": "The MMU treats capacity revenue as the balancing item: gross cost of new entry less energy and ancillary services net revenue is the missing money. A maximum price set on Gross CONE breaks that link. If the logic of the markets implies a low Net CONE, the MMU says, that is the right answer; errors in the calculation should be fixed directly (pp. 1, 17, 27)."
+    },
+    {
+      "name": "Tight by design, so pivotal by design",
+      "explanation": "Demand is close to inelastic and total supply is generally only slightly larger than demand. Any supplier that owns more capacity than that small gap is individually pivotal. Structural market power is therefore endemic, and the MMU says a competitive result depends on the market power mitigation rules (pp. 10-11)."
+    },
+    {
+      "name": "Option versus obligation",
+      "explanation": "To judge whether a product is a full substitute for capacity, the MMU asks whether the seller must offer, must be physical, has an offer cap and must deliver a defined increment of energy. Demand resources fail these tests in its view: a base auction sale can be bought back in a cheaper incremental auction, so the sale works as an option (pp. 11, 43)."
+    },
+    {
+      "name": "Pay for availability, do not penalize rare events",
+      "explanation": "Large penalties tied to a few emergency intervals add risk, raise offers and give little daily incentive, because such events are high impact and low probability. The MMU's alternative pays the daily capacity price only to the extent a unit is available to produce energy or reserves, hour by hour, measured against its full ICAP (p. 12)."
+    },
+    {
+      "name": "Who carries the accreditation risk",
+      "explanation": "When an accreditation rating can change between the auction and the delivery year, someone is short. If sellers must cover the gap, the risk sits with owners. If they are excused, load carries it. The MMU applies basic market logic: investors should bear the risk that comes with owning generation (pp. 18, 36)."
+    },
+    {
+      "name": "Constraints left out of the auction return as side payments",
+      "explanation": "If the auction ignores transmission limits inside a delivery area, a needed unit can fail to clear, decide to retire, and then be retained at an out of market rate while transmission is built. The price signal for replacement generation is missing when it would be useful, before the retirement (pp. 9, 15, 53)."
+    },
+    {
+      "name": "Forced outage rate versus availability",
+      "explanation": "EFORd measures failure when a unit is needed and leaves out planned and maintenance outages. One minus the equivalent availability factor counts all of them. In PJM in 2025 the two readings were 6.9 and 18.1 percent for all units, and 11.6 and 29.9 percent for coal, and the MMU calls availability the more accurate measure of capacity actually available to meet load (pp. 61-62)."
+    }
+  ],
+  "limitations": [
+    "The author is PJM's Independent Market Monitor and an active party to the disputes it describes. It filed a complaint on data center loads (Docket No. EL26-30), protested several PJM filings and petitioned FERC over NRG's cost documentation. Its evaluations and recommendations are advocacy as well as monitoring, and PJM, seller and data center arguments appear only as the MMU summarizes them.",
+    "The central causal claim, that data center load added $16.6 billion of capacity revenue, rests on the MMU's separate auction reports. The method, load assumptions and sensitivity are not shown here.",
+    "The price collar comparison holds everything else constant, so it does not test whether offers would have changed under the unrestricted curve.",
+    "Installed capacity growth in 2025 is stated two ways (pp. 4, 18). On page 18 the listed components also do not add up to 4,545.7 MW, and derates and deactivations carry the same 1,875.9 MW figure, so one of them looks doubtful.",
+    "Annual charges to load for 2025/2026 are given as $14.9 billion in the text (pp. 4, 44), while Table 5-26 totals $14.77 billion; the $14.93 billion in Table 5-24 is RPM revenue.",
+    "The deactivation timing text counts 222 requests through September 2025, while Table 5-31 lists 228 for 2018 through 2025.",
+    "Participant behavior was rated not competitive for the 2026/2027 base auction and market performance was judged on that same auction. The section gives no separate rating for the 2027/2028 auction, whose results it reports.",
+    "Outage and availability figures use GADS data downloaded on January 27, 2026, which owners may revise. Figures and maps are not readable in the extracted text, so only tabulated or stated values were used."
+  ],
+  "implications": [
+    "Reserve headlines for PJM should name the unit, the auction and the load forecast vintage: the 2026/2027 shortfall is 208.7 MW in the auction text and 492.7 MW in Table 5-7.",
+    "A change in PJM's accredited supply should be split into rating changes and physical changes, since gas UCAP fell 11.5 GW between rating sets while ICAP fell 1.2 GW.",
+    "The MMU links the 2025/2026 price rise to withdrawn retirement requests, so its at risk retirement count and the deactivation list are worth tracking together after each auction.",
+    "Design choices that the MMU ties to capacity prices include the data center load queue, the maximum price on the demand curve, the winter capability of thermal units and offer rules for demand resources.",
+    "The MMU newly recommends dropping the Minimum Offer Price Rule unless it is meaningfully changed. In the 2027/2028 base auction 1,740.1 of the 1,788.3 MW subject to the rule cleared (pp. 8, 42).",
+    "The 2025 federal tax law matters for offer caps: with 100 percent bonus depreciation, the five year capital recovery factor falls from 0.314 to 0.249 for the 2027/2028 Third Incremental Auction (p. 50)."
+  ],
+  "concepts": [
+    "Capacity Market",
+    "Reliability Pricing Model",
+    "Base Residual Auction",
+    "Incremental Auction",
+    "Data Center",
+    "Load Interconnection Queue",
+    "Missing Money",
+    "Net Cost of New Entry",
+    "Cost of New Entry",
+    "Variable Resource Requirement Curve",
+    "Planning Reserve Margin",
+    "Reliability Requirement",
+    "Forecast Pool Requirement",
+    "Effective Load Carrying Capability",
+    "ELCC Class Rating",
+    "Marginal Capacity Accreditation",
+    "Three Pivotal Supplier Test",
+    "Market Power Mitigation",
+    "Market Seller Offer Cap",
+    "Avoidable Cost Rate",
+    "Capacity Performance",
+    "Performance Assessment Interval",
+    "Demand Response",
+    "Capacity Must-Offer Requirement",
+    "Capacity Transfer Right",
+    "Locational Deliverability Area",
+    "Reliability Must-Run",
+    "Equivalent Forced Outage Rate Demand",
+    "Fixed Resource Requirement",
+    "Minimum Offer Price Rule",
+    "Capital Recovery Factor",
+    "Stay-Open Order",
+    "Independent Market Monitor"
+  ],
+  "new_concepts": [
+    {
+      "name": "Capacity Performance Quantifiable Risk",
+      "definition": "The quantifiable and reasonably supported cost of mitigating the risk of nonperformance that comes with a capacity offer in PJM, counted as a component of gross avoidable cost.",
+      "aliases": [
+        "CPQR",
+        "standalone CPQR"
+      ]
+    },
+    {
+      "name": "Replacement Capacity",
+      "definition": "Capacity a seller buys to cover a commitment when the committed resource will not be available or is short for the delivery year, often through an incremental auction.",
+      "aliases": [
+        "replacement capacity transaction",
+        "capacity buyout"
+      ]
+    },
+    {
+      "name": "Residual Supply Index",
+      "definition": "A ratio that tests whether demand can be met without the supply of one or more named owners. At or below 1.0 those owners are pivotal.",
+      "aliases": [
+        "RSI",
+        "RSI3"
+      ]
+    },
+    {
+      "name": "Equivalent Availability Factor",
+      "definition": "The proportion of hours in a year when a generating unit is available at full capacity, after forced, planned and maintenance outages and deratings.",
+      "aliases": [
+        "EAF"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Capacity Price Collar",
+      "kind": "law"
+    },
+    {
+      "name": "PJM Tariff Attachment DD",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act Section 202(c)",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "2025-2026 Base Residual Auction",
+      "kind": "event"
+    },
+    {
+      "name": "2026-2027 Base Residual Auction",
+      "kind": "event"
+    },
+    {
+      "name": "2027-2028 Base Residual Auction",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "2014 Polar Vortex",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "title": "Analysis of the 2026/2027 RPM Base Residual Auction - Part A",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2025
+    },
+    {
+      "title": "Analysis of the 2026/2027 RPM Base Residual Auction - Part B",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2026
+    },
+    {
+      "title": "Analysis of the 2027/2028 RPM Base Residual Auction - Part A",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2026
+    },
+    {
+      "title": "Analysis of the 2025/2026 RPM Base Residual Auction - Part G Revised",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2025
+    },
+    {
+      "title": "Analysis of the 2025/2026 RPM Base Residual Auction - Part A",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2024
+    },
+    {
+      "title": "Analysis of Replacement Capacity for RPM Commitments: June 1, 2007 to June 1, 2019",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2019
+    },
+    {
+      "title": "2020 PJM Generation Capacity and Funding Sources 2007/2008 through 2021/2022 Delivery Years",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2020
+    },
+    {
+      "title": "Executive Summary of the IMM Capacity Market Design Proposal: Sustainable Capacity Market (SCM)",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2023
+    },
+    {
+      "title": "IMM Complaint re Large Load Additions, Docket No. EL26-30",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2025
+    },
+    {
+      "title": "IMM Protest re Quadrennial Review VRR Curve, Docket No. ER26-455",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2025
+    },
+    {
+      "title": "Potential Impacts of the Creation of Virginia FRRs",
+      "author": "Monitoring Analytics, LLC",
+      "year": 2021
+    },
+    {
+      "title": "Third Triennial Review of PJM's Variable Resource Requirement Curve",
+      "author": "The Brattle Group",
+      "year": 2014
+    }
+  ],
+  "open_questions": [
+    "How sensitive is the $16.6 billion data center effect to the load forecast and to the assumed supply response? The section cites the figure without the calculation.",
+    "Did the 2026/2027 and 2027/2028 auctions clear at the collar's maximum price? The report gives that maximum only as approximately $325 per MW-day and the clearing prices as $329.17 and $333.44, and does not say so directly.",
+    "What does PJM do for the 2027/2028 delivery year if the 6,516.6 MW shortfall is not closed in later auctions? The report describes the Reliability Backstop Auction triggers but does not say whether they are close to being met.",
+    "How would demand resources perform as part of required reserves? The MMU says they significantly under performed in recent cold and hot weather events but gives no figures in this section.",
+    "How would an hourly, unit specific accreditation change cleared capacity and price? The MMU refers to its proposal but gives no estimate here.",
+    "Which Wagner 4 dates are right? Page 57 says the order ran initially through October 26, 2026, and was then extended to January 1, 2026, so at least one year looks doubtful and should be checked against the orders.",
+    "What notice period applies to deactivations now? Page 51 describes quarterly submission with about three to six months of notice, while page 54 says at least twelve months before the desired date."
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "doc_id": "lazard-2026-lcoe-plus",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "Lazard's 2026 US cost survey keeps unsubsidized onshore wind and utility solar lowest on new-build LCOE, but costs rose for them, for gas and for batteries, and most new plants cost more than running existing ones.",
+  "summary": "Lazard's July 2026 LCOE+ combines version 19.0 of its levelized cost of energy, an illustrative cost of firming analysis and version 11.0 of its levelized cost of storage. All figures are US project-level estimates.\n\nUnsubsidized onshore wind ($37 to $99/MWh) and utility solar ($40 to $98/MWh) remain the lowest-cost new generation on an LCOE basis, against $51 to $129/MWh for gas combined cycle. The ranges overlap. Costs rose year over year: average LCOE is up 18% for utility solar, 15% for combined cycle and 11% for onshore wind. Lazard points to capital costs, sustained interest rates, tariff pass-through and supply chain repricing. Combined cycle plants are called the lowest-cost dispatchable option in high-demand, low-cost-gas settings, but turbine supply is constrained, and market quotes for later plants run above the capital costs in the study.\n\nThe firming analysis prices the unaccredited part of a renewable project at each grid operator's own net cost of new entry. Lazard finds renewables still broadly cost-competitive with combined cycle after that charge, while noting that no firming charge or regional adjustment is applied to the gas plants.\n\nThe marginal cost of existing conventional plants is below the new-build LCOE of most technologies, which Lazard reads as a near-term case for optimizing the existing fleet. Storage costs reversed last year's decline: a four-hour 100 MW battery costs $210 to $292/MWh unsubsidized, with battery import tariffs curtailing access to low-cost Chinese cells.\n\nLazard states what the work is not: a forecast, a planning tool, a total system cost, or a recommendation on policy, investment or resource mix. Nuclear figures rest on Vogtle, and the coal and geothermal figures are older results adjusted for inflation.",
+  "why_it_matters": "This is a widely comparable, dated set of US cost ranges with its assumptions printed, so a reader can check which input drives a quoted figure. It also shows the limits of a single LCOE number: the ranges overlap, the gas high end assumes a 30% capacity factor, the firming adder depends on grid operator inputs that are not defined alike, and grid, interconnection and congestion costs are excluded.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "storage-flexibility",
+    "project-finance-development",
+    "capacity-adequacy",
+    "grid-fundamentals"
+  ],
+  "question": "What does one MWh from new US generation and storage projects cost in 2026 by technology, how do subsidies, fuel, carbon, capital cost and firming change the ranking, and how does new build compare with running existing plants?",
+  "method": "Illustrative project models solved for the $/MWh price that gives a levered equity return equal to the assumed cost of equity. LCOE assumes 60% debt at 8% and 40% equity at 12%; standalone storage assumes 20% debt at 8% and 80% equity at 12%. Inputs are low and high cases from Lazard estimates and public information. Firming cost multiplies the unaccredited share of nameplate capacity by the grid operator's net cost of new entry and spreads it over regional output, for MISO, CAISO, SPP, PJM, ERCOT and NYISO. Averages are the midpoint of low and high, not weighted by projects. All 44 pages were read. Several chart labels are scrambled in the extracted text, so numbers were taken from the assumption tables where possible.",
+  "findings": [
+    {
+      "text": "Lazard finds that unsubsidized renewable energy is still the most cost-competitive form of US new-build generation on a $/MWh basis in 2026, even though LCOEs rose year over year across all generation technologies because of higher capital costs, sustained interest rates, tariff pass-through and supply chain repricing.",
+      "kind": "opinion",
+      "page": 7,
+      "quote": "On a $/MWh basis, unsubsidized renewable energy remains the most cost-competitive form of new-build generation, though higher\ncapital costs, sustained interest rates, tariff pass-through and supply chain repricing have increased LCOEs year over year across all\ngeneration technologies",
+      "concepts": ["Levelized Cost of Energy"]
+    },
+    {
+      "text": "Unsubsidized 2026 US LCOE ranges for renewables: utility solar $40 to $98/MWh (average $69), onshore wind $37 to $99 (average $68), geothermal $67 to $111, offshore wind $105 to $167, and community and commercial solar $88 to $197. The last three start above gas combined cycle's low end of $51, so the lowest-cost claim rests on utility solar and onshore wind.",
+      "kind": "number",
+      "page": 26,
+      "quote": "LCOE  $/MWh  $88  –  $197  $40  –  $98  $67  –  $111  $37  –  $99  $105  –  $167",
+      "concepts": ["Levelized Cost of Energy"]
+    },
+    {
+      "text": "Unsubsidized 2026 US LCOE ranges for conventional plants: gas peaking $144 to $276/MWh, nuclear $175 to $255, coal $72 to $177 and gas combined cycle $51 to $129 (average $90). The combined cycle range assumes $3.45/MMBtu gas, $1,450 to $2,100/kW capital cost and a capacity factor of 90% in the low case but only 30% in the high case.",
+      "kind": "number",
+      "page": 28,
+      "quote": "LCOE  $/MWh  $144  –  $276  $175  –  $255  $72  –  $177  $51  –  $129",
+      "concepts": ["Levelized Cost of Energy", "Combined-Cycle Gas Turbine", "Capacity Factor"]
+    },
+    {
+      "text": "Lazard calls new gas combined cycle plants the lowest-cost dispatchable power where demand is high and gas is cheap, but says constrained turbine supply is stretching development timelines well beyond historical norms.",
+      "kind": "opinion",
+      "page": 4,
+      "quote": "offer the lowest-cost dispatchable power in high-demand and low-cost-gas environments; however, gas turbine supply is\n  constrained, extending development timelines well beyond historical norms.",
+      "concepts": ["Combined-Cycle Gas Turbine"]
+    },
+    {
+      "text": "Quotes for early-stage combined cycle projects entering service after 2028 run at $2,400 to $2,600/kW, above the $1,450 to $2,100/kW in the study. Lazard's illustrative high case with those quotes is about $107/MWh. It says further increases could appear in future studies, but also expects that some price normalization may occur.",
+      "kind": "number",
+      "page": 7,
+      "quote": "Illustrative high case reflects elevated capital costs ($2,400/kW – $2,600/kW) based on market quotes for CCGT projects in early stages of development with post-2028 COD.",
+      "concepts": ["Combined-Cycle Gas Turbine", "Levelized Cost of Energy"]
+    },
+    {
+      "text": "The US nuclear range of $175 to $255/MWh rests on public cost estimates for one project, Vogtle units 3 and 4. The high end reflects unit 3 and the low end unit 4, using suggestions from industry experts of about 30% savings between the two units.",
+      "kind": "fact",
+      "page": 7,
+      "quote": "High end of LCOE range reflects portion of total capital cost attributable to\n  Vogtle unit 3, while low end reflects costs attributed to Vogtle unit 4, based on suggestions from selected industry experts indicating a cost \"learning curve\" of ~30% cost savings between Vogtle units 3 and 4.",
+      "concepts": ["Learning Rate", "Levelized Cost of Energy"]
+    },
+    {
+      "text": "Lazard adds illustrative points for emerging firm supply, unsubsidized: about $71/MWh for announced nuclear restarts (Crane, Duane Arnold, Palisades) over 20 years and about $214/MWh for selected small modular reactors. It calls the reactor estimate highly illustrative and not directly comparable, since operation is expected in 2030 or later. In the quoted chart labels the footnote marks 7 and 8 are fused to the two prices.",
+      "kind": "number",
+      "page": 7,
+      "quote": "U.S. Nuclear 4  $316  $717  $175  $2148  $255",
+      "concepts": ["Nuclear Plant Restart", "Small Modular Reactor"]
+    },
+    {
+      "text": "Federal tax credits lower the ranges sharply for eligible projects: utility solar falls from $40 to $98/MWh unsubsidized to $16 to $81 with the production tax credit, and onshore wind from $37 to $99 to $11 to $81. The charted ranges span cases with and without a bonus adder and assume the owner has taxable income to use the credits.",
+      "kind": "number",
+      "page": 8,
+      "quote": "Solar PV—Utility  $40  $98\n  Solar PV—Utility (ITC)  $27  $83\n  Solar PV—Utility (PTC)  $16  $81",
+      "concepts": ["Production Tax Credit", "Investment Tax Credit", "Levelized Cost of Energy"]
+    },
+    {
+      "text": "Running existing, fully depreciated US plants costs $32 to $51/MWh for combined cycle, $34 to $69 for coal, $26 to $36 for nuclear (including decommissioning) and $52 to $122 for gas peaking. Lazard says this is below the new-build LCOE of most technologies and supports optimizing existing generation in the near term.",
+      "kind": "number",
+      "page": 29,
+      "quote": "LCOE  $/MWh  $52  –  $122  $26  –  $36  $34  –  $69  $32  –  $51",
+      "concepts": ["Short-Run Marginal Cost", "Levelized Cost of Energy"]
+    },
+    {
+      "text": "Average US LCOE rose from the 2025 to the 2026 edition by 15% for gas combined cycle, 18% for utility solar, 11% for onshore wind and 5% for gas peaking. Against 2009 the changes are +9%, -81%, -50% and -24%. The quote is the chart label for combined cycle, with the change since 2009 first and since 2025 second.",
+      "kind": "number",
+      "page": 13,
+      "quote": "Gas Combined Gas Combined\n  Cycle  Cycle\n  150  $135  9%  15%",
+      "concepts": ["Levelized Cost of Energy", "Combined-Cycle Gas Turbine"]
+    },
+    {
+      "text": "From 2021 to 2026 the unsubsidized LCOE range rose 70% for onshore wind (11% a year) and 85% for utility solar (12% a year), averaging the changes at the high and low ends. Both remain far below 2009, down 52% and 81% on the same measure.",
+      "kind": "number",
+      "page": 14,
+      "quote": "Wind—Onshore 2021 – 2026 Increase/CAGR: 70%1/11%2  Solar PV—Utility 2021 – 2026 Percentage Increase/CAGR: 85%1/12%2",
+      "concepts": ["Levelized Cost of Energy"]
+    },
+    {
+      "text": "Cost ranges for onshore wind and utility solar widened in 2026 because high-end costs rose faster than low-end costs. Lazard says this likely reflects that some developers mitigated supply chain and project-level cost pressure better than others.",
+      "kind": "opinion",
+      "page": 14,
+      "quote": "with high-end costs rising faster\nthan low-end costs—likely reflecting that some project developers have been better able to mitigate broader cost pressures across\nsupply chain and project-level economics than others",
+      "concepts": ["Levelized Cost of Energy"]
+    },
+    {
+      "text": "Levelized firming cost in $/MWh = nameplate kW x (1 - ELCC) x net CONE ($/kW-month) x 12, divided by nameplate MW x regional capacity factor x 8,760. The non-accredited share is assumed to be bought at the grid operator's net CONE. Miner's own check from the printed inputs, for standalone solar: about $37/MWh in PJM (12% ELCC, $5.50, 18% capacity factor) and about $60 in ERCOT (17%, $11.67, 22%).",
+      "kind": "mechanism",
+      "page": 16,
+      "quote": "Nameplate Capacity (kW) × (1 – ELCC (%)) × Net CONE ($/kW-month) × 12 Months",
+      "concepts": ["Levelized Firming Cost", "Effective Load Carrying Capability", "Net Cost of New Entry"]
+    },
+    {
+      "text": "The firming inputs are not defined alike across regions. PJM, MISO and NYISO subtract expected energy and ancillary revenues, ERCOT and SPP use gross CONE, and CAISO has no CONE, so Lazard uses its $7.34/kW-month backstop procurement offer cap. SPP accreditation values are from 2024. Regional firming costs therefore mix real differences with definitional ones (the last sentence is the miner's inference).",
+      "kind": "fact",
+      "page": 34,
+      "quote": "Unlike PJM, MISO and NYISO, where Net CONE explicitly subtracts expected energy and ancillary services revenues from Gross CONE, ERCOT and SPP use a Gross CONE\n  construct only. CAISO does not have a CONE construct.",
+      "concepts": ["Net Cost of New Entry", "Cost of New Entry", "Levelized Firming Cost"]
+    },
+    {
+      "text": "Lazard judges renewables broadly cost-competitive with the LCOE of combined cycle plants even after firming costs. It adds that the comparison applies no regional adjustment or offsetting firming charge to the gas plants, which also face fuel supply, pipeline deliverability and outage risk.",
+      "kind": "opinion",
+      "page": 4,
+      "quote": "Even after incorporating these firming costs, renewables remain broadly cost-competitive with the LCOE of CCGTs, and this\n  comparison is drawn without any regional adjustment or offsetting firming charge applied to the CCGTs themselves.",
+      "concepts": ["Levelized Firming Cost", "Combined-Cycle Gas Turbine"]
+    },
+    {
+      "text": "Thermal plants are not credited at full nameplate either. For the 2025/2026 planning year Lazard lists PJM class values of 78% for combined cycle, 63% for gas peaking, 79% for dual-fuel units, 83% for coal and 95% for nuclear, reflecting correlated forced outage risk in winter peak hours.",
+      "kind": "number",
+      "page": 35,
+      "quote": "PJM  Peaking: 63%  83%  95%",
+      "concepts": ["Capacity Accreditation", "Marginal Capacity Accreditation", "Forced Outage Rate"]
+    },
+    {
+      "text": "A 100 MW, four-hour standalone battery has an unsubsidized US levelized cost of $210 to $292/MWh in 2026, or $266 to $369/kW-year, and $148 to $209/MWh with the investment tax credit. The two-hour version is $215 to $414/MWh unsubsidized. Charging is assumed at $40/MWh with one cycle a day, 350 days a year.",
+      "kind": "number",
+      "page": 21,
+      "quote": "100 MW, 4-Hour  $210  $292\n  ($/MWh)\n  100 MW, 4-Hour (ITC)  $148  $209",
+      "concepts": ["Levelized Cost of Storage", "Battery Energy Storage System", "Investment Tax Credit"]
+    },
+    {
+      "text": "Storage costs rose in 2026 and reversed the previous year's decline. Lazard ties this to tariffs on lithium-ion battery imports, which curtailed access to low-cost Chinese cells, while foreign entity rules pushed supply toward Southeast Asian and domestic manufacturers. The midpoint is still within the range observed since 2020, toward its high end.",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "curtailed access to the low-cost Chinese cell supply that previously helped drive costs lower.",
+      "concepts": ["Levelized Cost of Storage", "Prohibited Foreign Entity"]
+    },
+    {
+      "text": "Fuel moves the gas range moderately: a 25% change either way in the $3.45/MMBtu base price turns the $51 to $129/MWh combined cycle range into $44 to $136. An illustrative carbon price of $20 to $60 per ton would turn it into $59 to $152 (p. 10).",
+      "kind": "number",
+      "page": 9,
+      "quote": "Assumes a fuel cost range for gas-fired generation resources of $2.59/MMBTU – $4.31/MMBTU (representing a sensitivity range of ± 25% of the $3.45/MMBTU used in the LCOE).",
+      "concepts": ["Combined-Cycle Gas Turbine", "Carbon Price", "Levelized Cost of Energy"]
+    },
+    {
+      "text": "LCOE is the constant $/MWh price at which a modeled project earns its assumed cost of equity after debt service and taxes. In the worked low case for onshore wind, 300 MW at $1,900/kW, a 55% capacity factor and $24.5/kW-year of fixed O&M over 30 years give $36.7/MWh.",
+      "kind": "mechanism",
+      "page": 25,
+      "quote": "solving for the $/MWh value that results in a levered IRR equal to the assumed cost of equity",
+      "concepts": ["Levelized Cost of Energy", "Capacity Factor", "Weighted Average Cost of Capital"]
+    },
+    {
+      "text": "Lazard's LCOE covers one illustrative project and leaves out costs that developers or customers still pay, including interconnection and network upgrades, congestion and balancing, reliability costs, off-site gas infrastructure, and transmission and distribution.",
+      "kind": "fact",
+      "page": 42,
+      "quote": "excludes\ncertain project- and geography-specific costs and system and grid-level costs that enable a functioning power grid and are ultimately paid\nby developers and/or end users",
+      "concepts": ["Levelized Cost of Energy", "Network Upgrade"]
+    },
+    {
+      "text": "Lazard expects wind, solar and storage to keep supplying the majority of near-term US capacity additions because they can be deployed relatively quickly. It gives no figure or date.",
+      "kind": "forecast",
+      "page": 4,
+      "quote": "Wind, solar and storage are expected to continue to account for the majority of near-term U.S. capacity\n  additions given their relatively short deployment timeline.",
+      "concepts": ["Levelized Cost of Energy"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "New build competes with running what exists",
+      "explanation": "Lazard sets the all-in cost of a new plant beside the marginal cost of a fully depreciated one. When new-build costs rise and existing plants run more, fixed costs are spread over more output and the existing plant's relative economics improve, subject to fuel prices."
+    },
+    {
+      "name": "Price the unaccredited megawatts",
+      "explanation": "To compare a variable resource with a firm one, take the share of nameplate that the grid operator does not count toward resource adequacy, buy it at the net cost of new entry, and spread that cost over the plant's own output. Lower accreditation, higher net CONE or a lower capacity factor each raise the adder."
+    },
+    {
+      "name": "Snapshot costs lag market quotes",
+      "explanation": "Lazard describes its figures as a snapshot of projects being built today. Quotes for later projects can already be higher, as with gas combined cycle in 2026, so a gap between study costs and quotes suggests higher-cost projects still in planning."
+    },
+    {
+      "name": "Project cost is not system cost",
+      "explanation": "An LCOE answers what one project must earn per MWh. It does not answer what the power system or the customer pays, which resource mix is best, or what a technology will cost later. Lazard lists these as things its report does not say."
+    }
+  ],
+  "limitations": [
+    "Lazard is an investment bank that describes itself as a leading advisor to clients in power and energy, and the report closes with its bankers' contacts. Figures are its own estimates plus public information, with no project list or sample size.",
+    "Ranges show low and high cases, and the averages are simple midpoints. They say nothing about how many projects sit near either end.",
+    "Coal and geothermal LCOEs are version 14.0 results adjusted for inflation because public data are limited, and coal excludes transportation and storage. They are not 2026 cost observations.",
+    "The firming analysis covers solar, wind and their hybrids only. It charges combined cycle plants nothing for accreditation below 100% and uses grid operator values for planning year 2025/2026 or equivalent.",
+    "The historical charts do not say whether the dollar values are nominal or real, and the storage method changed between versions 6.0 and 11.0.",
+    "The report says it is not a forecasting tool, and that tariff-related cost impacts, tax credit phase-outs, queue reform, congestion and curtailment, among others, are not examined.",
+    "In the supplied text the cost-of-capital chart (p. 11), the regional firming charts (pp. 17-18) and the storage history (p. 22) have scrambled labels. Their individual values were not used, apart from printed percentages and inputs."
+  ],
+  "implications": [
+    "Quote the full range with its year and subsidy basis. A single LCOE number hides the overlap between onshore wind, utility solar and gas combined cycle.",
+    "Check the capacity factor before comparing gas costs: part of the distance between the low and high combined cycle cases comes from assuming 90% against 30%.",
+    "Do not read regional firming costs as pure market differences, because the cost of new entry is measured net in some regions and gross in others.",
+    "Lazard argues that rising demand needs a diverse generation fleet and faster permitting and approval for grid infrastructure, while making no specific policy or investment recommendation."
+  ],
+  "concepts": [
+    "Levelized Cost of Energy",
+    "Levelized Cost of Storage",
+    "Levelized Firming Cost",
+    "Effective Load Carrying Capability",
+    "Net Cost of New Entry",
+    "Capacity Accreditation",
+    "Combined-Cycle Gas Turbine",
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Short-Run Marginal Cost",
+    "Nuclear Plant Restart",
+    "Small Modular Reactor",
+    "Battery Energy Storage System",
+    "Weighted Average Cost of Capital"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Lazard", "kind": "company" },
+    { "name": "Lazard LCOE+", "kind": "market" },
+    { "name": "One Big Beautiful Bill Act", "kind": "law" },
+    { "name": "Vogtle Units 3 and 4 Completion", "kind": "event" },
+    { "name": "Crane Clean Energy Center Restart", "kind": "event" },
+    { "name": "Duane Arnold Restart", "kind": "event" },
+    { "name": "Palisades Restart", "kind": "event" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "New York Independent System Operator", "kind": "market" }
+  ],
+  "references": [],
+  "open_questions": [
+    "Will combined cycle costs in later editions reach the $2,400 to $2,600/kW now being quoted, or will prices normalize as Lazard also expects?",
+    "How would the comparison change if combined cycle plants carried a firming charge based on their own accredited capacity, such as 78% in PJM?",
+    "How much of the regional difference in firming cost would remain if every region used the same definition of net cost of new entry?",
+    "Page 4 says new gas generation has a 15-year high LCOE, while page 13 shows the 2026 combined cycle average 9% above 2009. Is it the highest in the whole series?"
+  ]
+}

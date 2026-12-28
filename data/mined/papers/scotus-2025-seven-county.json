@@ -1,0 +1,337 @@
+{
+  "doc_id": "scotus-2025-seven-county",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "The Supreme Court held that courts must give agencies substantial deference on the scope and content of NEPA reviews, and that NEPA does not require study of separate upstream or downstream projects.",
+  "summary": "The case concerned an 88-mile railroad to carry crude oil out of Utah's Uinta Basin. The Surface Transportation Board prepared an environmental impact statement (EIS) that the Court puts at more than 3,600 pages, noted but did not fully analyze the effects of more oil drilling upstream and refining downstream, and approved the line in December 2021. The D.C. Circuit vacated the EIS and the approval in 2023, holding that those effects were reasonably foreseeable and needed more analysis.\n\nJustice Kavanaugh, writing for five justices, reversed on two grounds. First, the National Environmental Policy Act (NEPA) is purely procedural. What an EIS covers, and in how much detail, are fact-dependent choices for the agency, and courts should not micromanage them if they fall within a broad zone of reasonableness. A flawed EIS does not necessarily require vacating the approval. Second, NEPA's focus is the proposed action. Effects of the project itself can count even if they occur elsewhere or later, but effects of a separate project need not be studied, even if foreseeable, because that project breaks the causal chain. The Court added that the Board has no authority over oil drilling or refining.\n\nThe opinion also criticizes how NEPA litigation has worked, saying it has slowed infrastructure and led agencies to write ever longer reviews.\n\nJustice Sotomayor, joined by Justices Kagan and Jackson, agreed only with the result. She would rest it on precedent: the Board could not lawfully reject the railway because of what third parties do with the cargo, so it did not have to study those harms. Justice Gorsuch did not take part. The case was remanded.",
+  "why_it_matters": "The opinion sets how closely federal courts may review the environmental study behind a federal approval. It lists transmission lines, wind turbines and data centers among the projects it says have become fewer and more expensive, which is why it matters for energy permitting. As an inference from the holdings, it lowers two risks for permit holders: being faulted for not studying other projects, and losing an approval over a flawed study.",
+  "signal": 5,
+  "pillars": [
+    "federal-policy-tax",
+    "regulation-institutions",
+    "transmission-interconnection"
+  ],
+  "question": "Does NEPA require an agency to study the environmental effects of separate upstream and downstream projects, and how much deference do courts owe the agency's choices about what an EIS covers?",
+  "method": "Supreme Court opinion, No. 23-975, 605 U.S. 168, argued December 10, 2024 and decided May 29, 2025. The majority reasons from NEPA's text, administrative law and the Court's earlier NEPA cases, mainly Public Citizen, Vermont Yankee and Metropolitan Edison. Read in full: all 38 pages of the preliminary print, including the syllabus (not part of the opinion), the opinion and the concurrence in the judgment. Page numbers here are PDF pages; the U.S. Reports page is the PDF page plus 166 from page 2 on.",
+  "findings": [
+    {
+      "text": "Holding on review: courts should give agencies substantial deference on the depth, breadth, length, content and level of detail of an EIS, as long as those choices fall within a broad zone of reasonableness.",
+      "kind": "fact",
+      "page": 17,
+      "quote": "Courts should afford substantial deference and should not micromanage those agency choices",
+      "concepts": [
+        "NEPA Deference",
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "Holding on scope: if a project might lead to the building or greater use of a separate project, the agency need not consider the environmental effects of that separate project under NEPA.",
+      "kind": "fact",
+      "page": 21,
+      "quote": "the agency need not consider the environmental effects of that separate project",
+      "concepts": [
+        "NEPA Separate-Project Limit",
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "Foreseeability is not enough. The majority says a separate project breaks the chain of proximate causation, so a court may not use but-for causation or mere foreseeability to order an agency to study every project that might follow.",
+      "kind": "mechanism",
+      "page": 24,
+      "quote": "a court may not invoke but-for causation or mere foreseeability to order agency analysis",
+      "concepts": [
+        "NEPA Separate-Project Limit"
+      ]
+    },
+    {
+      "text": "Regulatory authority is a further reason. The Board approves railroad lines and does not regulate oil drilling, wells, leases or refineries, and the majority says agencies need not analyze the effects of projects over which they have no regulatory authority.",
+      "kind": "mechanism",
+      "page": 22,
+      "quote": "the agency cannot be considered a legally relevant `cause' of the effect",
+      "concepts": [
+        "NEPA Separate-Project Limit"
+      ]
+    },
+    {
+      "text": "Indirect effects are not excluded. Effects of the project itself can fall within NEPA even if they occur outside its territory or later in time; the examples given are run-off into a river that harms fish miles away and emissions that travel downwind.",
+      "kind": "fact",
+      "page": 21,
+      "quote": "Those so-called indirect effects can sometimes fall within NEPA",
+      "concepts": [
+        "Environmental Impact Statement",
+        "NEPA Separate-Project Limit"
+      ]
+    },
+    {
+      "text": "A gray area remains where projects are interrelated and close in time and place, such as housing built next to and together with a ski resort. The question is then whether they are one project within the agency's authority, and courts should accept the agency's line if it is reasonable and manageable.",
+      "kind": "fact",
+      "page": 24,
+      "quote": "There may be a gray area in defning the project at hand",
+      "concepts": [
+        "NEPA Separate-Project Limit",
+        "NEPA Deference"
+      ]
+    },
+    {
+      "text": "Remedy: even if an EIS falls short in some respects, a court does not necessarily have to vacate the approval, at least without reason to believe the agency might reject the project if it added more to the EIS. The test is whether the final decision was reasonable and reasonably explained.",
+      "kind": "fact",
+      "page": 19,
+      "quote": "may not necessarily require a court to vacate the agency's ultimate approval of a project",
+      "concepts": [
+        "NEPA Deference",
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "Denials are treated differently. When an agency rejects a project, the applicant may ordinarily still sue, for example by arguing that the agency weighed environmental consequences too heavily or had no authority under its statute to weigh them. The majority says NEPA does not change those inquiries.",
+      "kind": "fact",
+      "page": 19,
+      "quote": "NEPA does not alter those judicial inquiries",
+      "concepts": [
+        "NEPA Deference",
+        "Federal Permitting Nexus"
+      ]
+    },
+    {
+      "text": "NEPA imposes no substantive limits. It requires a report on significant effects and feasible alternatives; the agency may still decide that other values outweigh environmental costs, subject to its governing statute and other environmental laws.",
+      "kind": "fact",
+      "page": 7,
+      "quote": "NEPA is a procedural cross-check, not a substantive roadblock",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "The majority reconciles this deference with Loper Bright. What the statutory word \"detailed\" means is a legal question for courts, but which details a given EIS needs is a mainly factual choice that requires agency discretion.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "detailed enough in a particular case itself requires the exercise of agency discretion",
+      "concepts": [
+        "NEPA Deference"
+      ]
+    },
+    {
+      "text": "The Court notes that the 2023 BUILDER Act now caps an EIS at 150 pages and requires completion in 2 years or less, and says its analysis applies to NEPA as amended. The Board's EIS predates that law and ran to more than 3,600 pages by the majority's count.",
+      "kind": "fact",
+      "page": 15,
+      "quote": "The analysis in this opinion thus applies to NEPA as amended by the BUILDER Act",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "The majority's view is that overly intrusive review by some courts slowed or blocked many projects and led agencies to prepare ever longer reviews, which means fewer and more expensive railroads, wind turbines, transmission lines, data centers and other projects. The opinion states this without data.",
+      "kind": "opinion",
+      "page": 18,
+      "quote": "fewer and more expensive railroads, airports, wind turbines, transmission lines",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "Timeline of the case: application in 2020, draft EIS in October 2020, final EIS in August 2021, approval in December 2021, and vacated by the D.C. Circuit in 2023. When the Supreme Court ruled in May 2025, construction had not begun.",
+      "kind": "fact",
+      "page": 8,
+      "quote": "construction still has not begun even though the Board approved the project back in December 2021",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "The D.C. Circuit had held that effects of more oil drilling in the Uinta Basin and more refining on the Gulf Coast were reasonably foreseeable and needed fuller analysis, and it rejected the argument that they came from separate projects regulated by other agencies. The Supreme Court reversed that reading.",
+      "kind": "fact",
+      "page": 11,
+      "quote": "The court rejected the Board's argument that those effects would arise from other projects",
+      "concepts": [
+        "NEPA Separate-Project Limit"
+      ]
+    },
+    {
+      "text": "Three justices (Sotomayor, Kagan, Jackson) concurred only in the judgment, on narrower grounds: even a foreseeable effect is outside NEPA if the agency could not lawfully change or reject the proposed action because of it. They say the majority rests its analysis unnecessarily on policy.",
+      "kind": "opinion",
+      "page": 36,
+      "quote": "Even a foreseeable environmental effect is outside of NEPA's scope if the agency could not lawfully",
+      "concepts": [
+        "NEPA Separate-Project Limit"
+      ]
+    },
+    {
+      "text": "Under the concurrence, the duty scales with the statute: the more authority an agency has to consider and prevent environmental harm in its decision, the more it must study under NEPA, and the reverse. For this Board, the common carrier duty to carry any cargo on reasonable request was the clearest sign that its authority did not reach the oil industry's effects.",
+      "kind": "opinion",
+      "page": 34,
+      "quote": "The greater an agency's authority to consider and prevent environmental impacts in its decisionmaking process",
+      "concepts": [
+        "NEPA Separate-Project Limit"
+      ]
+    },
+    {
+      "text": "Facts on the other side, set out in the concurrence: the Board estimated that, depending on market conditions, added oil production could cause emissions equal to 0.04% to 0.1% of the global total, and Board member Oberman dissented, arguing the Board could deny approval by weighing the impacts of the oil development the railway was meant to stimulate.",
+      "kind": "number",
+      "page": 29,
+      "quote": "between 0.04 and 0.1 percent of the global total",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "The Court decided one part of the case. The D.C. Circuit had also found unexplained errors in the Board's analysis of the existing Union Pacific line and the Colorado River, and failures under statutes other than NEPA. Those rulings were not under review, and the case went back for further proceedings.",
+      "kind": "fact",
+      "page": 31,
+      "quote": "Petitioners asked this Court to review only one part of the",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Project at hand against projects in its wake",
+      "explanation": "Sort each environmental effect by its source. If the project under review causes it directly, even far away or later, it can belong in the study. If it comes from another project that might follow, the majority says NEPA does not require studying it."
+    },
+    {
+      "name": "Review the decision, not the document",
+      "explanation": "An EIS is one input to an agency decision. The court asks whether the final decision was reasonable and reasonably explained, so a gap in the document matters only as far as it could have changed the decision."
+    },
+    {
+      "name": "Study what the agency could act on (concurrence)",
+      "explanation": "Start from the agency's own statute. If the agency could not refuse or change the project because of an effect, information about that effect cannot help its decision and NEPA does not require it. A wider statute means a wider study."
+    }
+  ],
+  "limitations": [
+    "This is one railroad case. The opinion mentions transmission lines, wind turbines and data centers only as examples of affected projects and does not apply its test to any of them.",
+    "Five justices joined the opinion, three concurred only in the judgment and Justice Gorsuch did not take part.",
+    "The claims that NEPA litigation raises costs and reduces projects are the majority's characterization; no figures or studies are given.",
+    "Page counts differ: the majority says the EIS exceeded 3,600 pages, while the concurrence describes a 600-page report plus supporting appendixes and responses to comments.",
+    "The deference holding concerns the scope and contents of an EIS. The opinion does not remove judicial review of NEPA compliance, and it does not change substantive environmental laws.",
+    "The text read is a preliminary print, subject to formal revision. Its extraction drops some letter pairs (for example \"defning\"), which are kept in the quotes."
+  ],
+  "implications": [
+    "For a federally approved line or plant, challenges based on the effects of separate projects it may enable are weaker after this ruling; challenges to the study of the project's own effects remain possible, under deferential review.",
+    "A developer facing a NEPA suit can argue that a gap in the EIS should not void the approval unless it might have changed the agency's decision.",
+    "Under the concurrence's approach, the outcome depends on each agency's statute, so an agency with broader authority over downstream effects might have to study more. The majority also relies on lack of authority, but only as a further reason.",
+    "Deference can also favor an agency that studies more: the concurrence says the point applies equally when an agency finds an impact relevant. The majority separates what an agency should do as good practice from what a court may order."
+  ],
+  "concepts": [
+    "Environmental Impact Statement",
+    "NEPA Deference",
+    "NEPA Separate-Project Limit",
+    "Federal Permitting Nexus"
+  ],
+  "new_concepts": [
+    {
+      "name": "NEPA Deference",
+      "definition": "The rule that courts reviewing an environmental impact statement accept the agency's reasonable choices about its scope, detail and alternatives instead of substituting their own judgment.",
+      "aliases": [
+        "substantial deference under NEPA",
+        "judicial deference in NEPA cases"
+      ]
+    },
+    {
+      "name": "NEPA Separate-Project Limit",
+      "definition": "The rule that NEPA requires study of the effects of the proposed project itself, but not of other projects separate in time or place that it might lead to.",
+      "aliases": [
+        "separate project rule",
+        "upstream and downstream effects limit"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Seven County Infrastructure Coalition v. Eagle County",
+      "kind": "law"
+    },
+    {
+      "name": "US Supreme Court",
+      "kind": "organization"
+    },
+    {
+      "name": "National Environmental Policy Act",
+      "kind": "law"
+    },
+    {
+      "name": "Surface Transportation Board",
+      "kind": "agency"
+    },
+    {
+      "name": "US Court of Appeals for the D.C. Circuit",
+      "kind": "organization"
+    },
+    {
+      "name": "BUILDER Act",
+      "kind": "law"
+    },
+    {
+      "name": "Loper Bright Enterprises v. Raimondo",
+      "kind": "law"
+    },
+    {
+      "name": "Uinta Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Union Pacific",
+      "kind": "company"
+    },
+    {
+      "name": "Brett Kavanaugh",
+      "kind": "person"
+    },
+    {
+      "name": "Sonia Sotomayor",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "title": "Department of Transportation v. Public Citizen, 541 U.S. 752",
+      "author": null,
+      "year": 2004
+    },
+    {
+      "title": "Vermont Yankee Nuclear Power Corp. v. Natural Resources Defense Council, Inc., 435 U.S. 519",
+      "author": null,
+      "year": 1978
+    },
+    {
+      "title": "Metropolitan Edison Co. v. People Against Nuclear Energy, 460 U.S. 766",
+      "author": null,
+      "year": 1983
+    },
+    {
+      "title": "Robertson v. Methow Valley Citizens Council, 490 U.S. 332",
+      "author": null,
+      "year": 1989
+    },
+    {
+      "title": "Marsh v. Oregon Natural Resources Council, 490 U.S. 360",
+      "author": null,
+      "year": 1989
+    },
+    {
+      "title": "Loper Bright Enterprises v. Raimondo, 603 U.S. 369",
+      "author": null,
+      "year": 2024
+    },
+    {
+      "title": "Eagle County v. Surface Transportation Board, 82 F.4th 1152 (D.C. Circuit)",
+      "author": null,
+      "year": 2023
+    },
+    {
+      "title": "Sierra Club v. FERC, 867 F.3d 1357 (D.C. Circuit) (Sabal Trail)",
+      "author": null,
+      "year": 2017
+    },
+    {
+      "title": "The National Environmental Policy Act in the U.S. Supreme Court: A Reappraisal and a Peek Behind the Curtains",
+      "author": "R. Lazarus",
+      "year": 2012
+    }
+  ],
+  "open_questions": [
+    "How will lower courts treat the gray area of projects that are interrelated and close in time and place?",
+    "When would a flawed EIS still justify vacating an approval? The opinion says only that vacatur is not automatic.",
+    "Does the separate-project limit work the same way for an agency whose statute gives it more authority over upstream or downstream activity? The majority and the concurrence give different reasons.",
+    "What happened on remand to the D.C. Circuit's other findings, on the Union Pacific line, the Colorado River and non-NEPA statutes?"
+  ]
+}

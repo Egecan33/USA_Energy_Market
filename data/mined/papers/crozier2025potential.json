@@ -1,0 +1,307 @@
+{
+  "doc_id": "crozier2025potential",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "Data centers have technical ways to flex, but the authors judge that electricity price alone is unlikely to move AI centers: their break-even power price is one reached historically only in extreme events.",
+  "summary": "Crozier and Liska review research on whether data centers can provide grid flexibility, focusing on compute centers, where they see the fastest growth in power use. They list five mechanisms: using backup power systems for reserve services, rerouting jobs between sites, smarter job scheduling, lowering chip clock rates, and pre-cooling. Rerouting and scheduling dominate the academic literature. In the authors' own test, underclocking one A100 GPU cut power 40% for a 22% loss of raw performance.\n\nThe review's main argument is economic. A GPU rents for about $2 an hour, while average use on the Frontier supercomputer implies 0.32 kW per GPU, so power costs under $0.04 of that hour. The electricity price at which energy cost outweighs the job is $6,250 (printed per MW), a level they say has only been reached in extreme events such as the Texas blackout. Better scheduling may therefore raise total consumption, because centers would use it to run more jobs. A survey of owners in China also found general resistance; single respondents cited low sensitivity to power prices and the risk of committing backup power.\n\nBitcoin mining is more price sensitive, with a break-even of $790 on the same basis, but it mostly runs on specialized hardware in separate facilities, and the authors call it a controversial source of flexibility. They propose two incentives instead: dynamic prices that pay users for accepting non-ideal job conditions, and cheaper interconnection for new centers in return for contracted flexibility. Total potential remains very hard to estimate, they say, because few compute centers publish utilization or energy data.",
+  "why_it_matters": "The paper separates what a data center could do technically from what it would be paid to do. If its rough break-even holds, energy prices alone would rarely make a GPU center cut load, and the authors suggest interconnection terms might be a more promising lever.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth"
+  ],
+  "question": "What is known about the mechanisms, scale, cost and incentives for data centers to provide flexibility to the electric grid?",
+  "method": "Short literature review (6 pages, 26 references) plus two simple pieces of the authors' own evidence: an underclocking test on a single A100 GPU running the H-AMR astrophysics code, and a break-even electricity price computed from a $2 per hour GPU rental rate and average power use on the OLCF Frontier supercomputer. No market data, operator data or simulation of grid value.",
+  "findings": [
+    {
+      "text": "Crozier and Liska (2025) conclude that many mechanisms for data center flexibility have been proposed, but comparatively little is understood about the potential scale or cost.",
+      "kind": "opinion",
+      "page": 1,
+      "quote": "many researchers propose mechanisms for increasing data center flexibility, comparatively little is",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ]
+    },
+    {
+      "text": "Break-even calculation: a GPU rents for about $2 per hour (before discounts for large users) and draws an average of 0.32 kW, so at average energy prices electricity is less than $0.04 of that $2. The rental rate carries no citation; the power figure is an average implied by data from the OLCF Frontier supercomputer.",
+      "kind": "number",
+      "page": 5,
+      "quote": "On average a GPU is rented out at $2/hr (with potential",
+      "concepts": [
+        "Flexible Data Center",
+        "Data Center"
+      ]
+    },
+    {
+      "text": "The authors put the electricity price at which energy cost outweighs a GPU job at $6,250, printed as per MW. They say this level has historically been hit only during extreme events such as the Texas blackout. The arithmetic ($2 divided by 0.32 kW for one hour) gives $6,250 per MWh, so the printed unit appears to mean MWh.",
+      "kind": "number",
+      "page": 5,
+      "quote": "$6,250/MW– a price which has only historically been hit",
+      "concepts": [
+        "Flexible Data Center",
+        "Demand Response"
+      ]
+    },
+    {
+      "text": "From that break-even the authors infer that, with electricity price as the only incentive, data centers would almost always be better off taking more jobs than providing flexibility. They consider routine price-based energy arbitrage by data centers unlikely.",
+      "kind": "opinion",
+      "page": 5,
+      "quote": "would almost always be incentivized to take additional",
+      "concepts": [
+        "Flexible Data Center",
+        "Demand Response",
+        "Economic Demand Response"
+      ]
+    },
+    {
+      "text": "Better job scheduling can work against the grid: the algorithms that would allow load shifting also let a center use its own hardware more fully, which could raise total power consumption. Studies that count only the operator's direct costs leave out the opportunity cost of jobs not taken.",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "possibly increase the total power consumption",
+      "concepts": [
+        "Temporal Flexibility",
+        "Data Center Utilization",
+        "Flexible Data Center"
+      ]
+    },
+    {
+      "text": "Underclocking test by the authors: one A100 GPU running an astrophysics code used 40% less power at a 22% loss of raw performance. They argue clock-rate control could serve underused centers or cut power sharply in extreme events, but it is not used today because users submit fixed-duration jobs and expect consistent performance.",
+      "kind": "number",
+      "page": 3,
+      "quote": "a 40% drop in power consumption at a 22% drop in raw",
+      "concepts": [
+        "Flexible Data Center",
+        "Compute Clock-Rate Modulation"
+      ]
+    },
+    {
+      "text": "Using a data center's uninterruptible power supply for regulation or reserve service creates a conflict: the center must commit to put the grid service ahead of its own supply in an emergency. One respondent in a survey of owners in China said centers would be unwilling for this reason.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "service over local power supply in an emergency event",
+      "concepts": [
+        "Frequency Regulation",
+        "Operating Reserve",
+        "Flexible Data Center"
+      ]
+    },
+    {
+      "text": "Data centers spend 20% to 40% of their energy on cooling, by the authors' figure (no citation given). Several already cut power use in peak hours by pre-cooling a large volume of coolant.",
+      "kind": "number",
+      "page": 3,
+      "quote": "Data centers expend 20–40% of their energy on cooling",
+      "concepts": [
+        "Flexible Data Center",
+        "Temporal Flexibility"
+      ]
+    },
+    {
+      "text": "A survey of data center owners in China, as reported in the review, found them generally resistant to providing flexibility. One respondent said very few centers are sensitive to electricity price compared with the revenue from processing jobs. The reference printed for this survey is a paper on 5G networks, so the source could not be confirmed from the text.",
+      "kind": "fact",
+      "page": 4,
+      "quote": "In general, data center owners were resistant to",
+      "concepts": [
+        "Flexible Data Center",
+        "Demand Response"
+      ]
+    },
+    {
+      "text": "A 2024 preprint by Zhou and co-authors, based on computing traces from 14 high-performance computing sites, suggests AI-focused data centers may be better suited to flexibility than general-purpose clusters. It models maximum job delays of 10% or 20% and assumes any job could be delayed, so the review treats its estimate as an upper bound.",
+      "kind": "fact",
+      "page": 4,
+      "quote": "data centers may be especially well suited to provide",
+      "concepts": [
+        "Temporal Flexibility",
+        "Flexible Data Center",
+        "AI Training Workload"
+      ]
+    },
+    {
+      "text": "The two flexibility types split by center type. Internet data centers can reroute requests to other sites at very low cost but must compute almost instantly, so they cannot help with timing. Compute centers queue jobs and can delay them, but they aim to run near full capacity.",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "instantaneous tasks, and thus can’t help with the temporal",
+      "concepts": [
+        "Spatial Flexibility",
+        "Temporal Flexibility",
+        "Data Center Utilization"
+      ]
+    },
+    {
+      "text": "Bitcoin mining may be more price sensitive: at the Bitcoin value when the paper was written, energy cost exceeds revenue at $790, again printed per MW. The figure is for mining that now mostly runs on specialized chips in separate facilities, since GPU mining is rarely profitable.",
+      "kind": "number",
+      "page": 5,
+      "quote": "energy cost exceeds the revenue at $790/MW",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Demand Response"
+      ]
+    },
+    {
+      "text": "The authors call crypto mining a controversial source of flexibility: new mining sites add total load, coin prices are volatile, and they see a relative lack of societal benefit.",
+      "kind": "opinion",
+      "page": 6,
+      "quote": "benefit makes this a controversial source of flexibility",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Load Flexibility"
+      ]
+    },
+    {
+      "text": "Proposed incentive for centers, which the authors say are sensitive to often very high connection costs: discounted interconnection costs for new data centers in return for contracted flexibility, for example a set annual number of demand-reduction calls. The authors offer it as a possibly more promising avenue than electricity prices and give no cost or value estimate.",
+      "kind": "opinion",
+      "page": 6,
+      "quote": "to negotiate discounted interconnection costs for new data",
+      "concepts": [
+        "Large Load Interconnection",
+        "Flexible Data Center",
+        "Demand Response"
+      ]
+    },
+    {
+      "text": "Proposed incentive for users: dynamic job prices, where users state how much less they would pay to run on other hardware or node counts and centers post discounts for non-ideal terms. Today the usual reward is only a vague promise that a job may start sooner, so few users offer flexibility. The schedulers needed do not exist yet, the authors say.",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "that providing dynamic prices to users has the potential to",
+      "concepts": [
+        "Temporal Flexibility",
+        "Flexible Data Center"
+      ]
+    },
+    {
+      "text": "The review cites a Duke University study suggesting up to 76 GW of load could be added to the US system without more generation if a relatively small number of interruptions is accepted, and warns that this first-order figure should be read as an upper bound.",
+      "kind": "number",
+      "page": 2,
+      "quote": "number of interruptions, up to 76GW of load could be added",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Load Flexibility"
+      ]
+    },
+    {
+      "text": "The authors say total data center flexibility is very hard to estimate because very few compute centers share public information on utilization or energy demand, and the large number of users makes workload performance data difficult to gather.",
+      "kind": "opinion",
+      "page": 5,
+      "quote": "centers because very few compute data centers share public",
+      "concepts": [
+        "Flexible Data Center",
+        "Data Center Utilization"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Break-even power price of a compute job",
+      "explanation": "Divide the revenue of a running chip-hour by its energy use. Below that electricity price the center earns more by running the job than by cutting load. With the paper's inputs, $2 per GPU-hour and 0.32 kW give $6,250 per MWh (unit corrected by the miner from the printed per MW)."
+    },
+    {
+      "name": "Flexibility has to beat the opportunity cost of more jobs",
+      "explanation": "A center operator compares the payment for flexibility with the income from the jobs it could run instead, not only with the direct cost of shifting. Tools that make shifting possible also make fuller use of the hardware possible."
+    },
+    {
+      "name": "Location or time",
+      "explanation": "Ask which kind of flexibility a center can offer. Interactive services can move between sites but not in time. Queued compute can move in both, but the centers running it aim to stay near full capacity."
+    }
+  ],
+  "limitations": [
+    "The break-even price rests on one rental rate with no citation and one average power figure from the Frontier supercomputer, not on commercial AI data center data. The abstract calls this real energy usage data.",
+    "The comparison uses GPU power only as described; the text does not say whether cooling, networking or other facility load is included in the 0.32 kW.",
+    "Break-even prices are printed as $/MW. The authors' own inputs imply $/MWh; this extraction keeps the printed figures and flags the unit.",
+    "The references printed for the owner survey in China and for the backup-power mechanism (8 and 9) are 5G network papers, and reference 11 repeats reference 8. The survey evidence cannot be traced from this text.",
+    "The underclocking result comes from one GPU and one scientific code, H-AMR, on which co-author Liska is the lead author of the cited paper. It is not a test of AI training or inference.",
+    "The conclusion says internet data centers have \"a lot of latency\", while page 1 says their tasks need low latency. The meaning is probably tolerance for rerouting, but the text does not settle it.",
+    "The review does not describe how papers were searched or selected, and it gives no estimate of total flexible MW."
+  ],
+  "implications": [
+    "Studies that assume data centers respond to wholesale energy prices should state the revenue per MWh of the workload they model.",
+    "Demand-side programs for AI centers may work better when tied to connection terms than to energy prices, on the authors' reading.",
+    "Crypto mining response should be modelled separately from GPU center response, because the hardware, the facilities and the break-even price differ."
+  ],
+  "concepts": [
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Temporal Flexibility",
+    "Spatial Flexibility",
+    "Demand Response",
+    "Cryptocurrency Mining Load",
+    "Data Center Utilization",
+    "Large Load Interconnection",
+    "Compute Clock-Rate Modulation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Compute Clock-Rate Modulation",
+      "definition": "Lowering the clock rate and voltage of CPU or GPU cores so that a data center draws less power while its jobs run more slowly.",
+      "aliases": [
+        "underclocking",
+        "clock speed modulation",
+        "clock rate modulation"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Constance Crozier",
+      "kind": "person"
+    },
+    {
+      "name": "Matthew Liska",
+      "kind": "person"
+    },
+    {
+      "name": "Georgia Institute of Technology",
+      "kind": "organization"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "title": "AI-focused HPC data centers can provide more power grid flexibility and at lower cost",
+      "author": "Zhou Y, Paredes A, Essayeh C, Morstyn T",
+      "year": 2024
+    },
+    {
+      "title": "Rethinking load growth: assessing the potential for integration of large flexible loads in US power systems",
+      "author": "Norris T, Patiño-Echeverri D, Profeta T",
+      "year": 2025
+    },
+    {
+      "title": "An Econometric Analysis of Large Flexible Cryptocurrency-mining Consumers in Electricity Markets",
+      "author": "Majumder S, Aravena I, Xie L",
+      "year": 2024
+    },
+    {
+      "title": "Supporting power grids with demand response at Google data centers",
+      "author": "Mehra V, Hasegawa R",
+      "year": 2023
+    },
+    {
+      "title": "Energy dataset of frontier supercomputer for waste heat recovery",
+      "author": "Sun J, Gao Z, Grant D, et al.",
+      "year": 2024
+    },
+    {
+      "title": "Modeling and Analysis of Utilizing Cryptocurrency Mining for Demand Flexibility in Electric Energy Systems: A Synthetic Texas Grid Case Study",
+      "author": "Menati A, Lee K, Xie L",
+      "year": 2023
+    }
+  ],
+  "open_questions": [
+    "How large is the total flexible load of US compute data centers? The review says too little utilization and energy data is public to estimate it.",
+    "What interconnection discount, and how many contracted reduction calls a year, would make a new data center accept curtailment?",
+    "Which study is the China owner survey? The printed reference does not match, so the original needs to be found before it is cited.",
+    "Does the break-even change much with commercial AI power use, facility overhead and current rental rates in place of the Frontier average and $2 per hour?"
+  ]
+}

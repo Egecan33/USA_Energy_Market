@@ -1,0 +1,330 @@
+{
+  "doc_id": "chen2026electricity",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "A review of AI data center loads finds grid problems on three timescales (planning, short-term operation and real-time stability) and argues for flexibility, grid standards and fair cost allocation to host them.",
+  "summary": "Authors from Texas A&M and Harvard review what is known about AI data centers as electric loads. They first describe the hardware: racks that draw 30 to over 100 kW against 7 to 10 kW in ordinary data centers, uninterruptible power supply (UPS) systems with several operating modes, and cooling. They then compare load patterns. Training runs near peak for days or weeks with fast swings between computing and communication steps, fine-tuning is burstier, and inference is short, irregular and follows user activity.\n\nThe core of the paper sorts the grid problems by timescale. Over years, many regional grids need upgrades that often take 5 to 10 years before they can host large sites. Over hours to weeks, bursty load is hard to forecast, may need more reserves, and is expected to push up capacity and energy prices. Over seconds and less, power electronics can disconnect during voltage dips, and multiple sites could trip together. ERCOT work cited here shows a 2,700 MW loss of such load could push frequency to 60.4 Hz. The authors add their own simulations, in which fast swings may be smoothed or amplified on the way to the grid, depending partly on rectifier control settings. Cybersecurity, carbon and water are covered more briefly.\n\nThe solutions are grouped by actor. Grid operators can forecast jointly with data centers, build better dynamic models, set ride-through and ramp standards, and use contracts rather than prices alone for demand response. Data centers can shift work, combine storage types and use on-site resources. End users could accept slower answers for a discount, which the authors name AI Demand Response. The authors call cost allocation and risk sharing major barriers, and want rules that charge data centers for the costs they cause and reward verified flexibility.",
+  "why_it_matters": "It gathers the planning, market and stability effects of AI data centers in one place and lists what grid operators, data centers and users could each do. That makes it a useful map for large-load debates that often cover only one of these. It also states openly that public facility-level load data are still missing. Most figures are cited from other sources, so they should be traced before use.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "grid-fundamentals",
+    "transmission-interconnection",
+    "reliability-resilience"
+  ],
+  "question": "What are the electrical characteristics of AI data center loads, what problems do they create for power grids across planning, operating and real-time timescales, and what can grid operators, data centers and AI users do about them?",
+  "method": "Narrative literature review with 184 references; no search or selection method is described. The authors add a frequency analysis of open GPU power data and electromagnetic transient simulations in PSCAD, using one open-source data center model that Texas A&M and ERCOT developed, with one-minute measured GPU profiles as input, two rectifier control settings and no cooling load. The text used is arXiv version 6 of August 4, 2026, not the published Nexus article. All 28 pages were read.",
+  "findings": [
+    {
+      "text": "AI racks are far denser than ordinary ones: 30 kW to over 100 kW per rack against a typical 7 to 10 kW, with an average above 60 kW in dedicated AI facilities. NVIDIA's GB200 NVL72 server reaches about 120 kW per rack.",
+      "kind": "number",
+      "page": 3,
+      "quote": "uses 7-10 kilowatts (kW), an AI-capable rack can demand 30",
+      "concepts": ["Data Center", "Hyperscale Data Center"]
+    },
+    {
+      "text": "IT equipment typically takes 40% to 50% of a data center's electricity, cooling about 30% to 40% and other facilities the remaining 10% to 30%, according to a 2024 EPRI white paper. In AI data centers the IT share typically exceeds 60%. The split varies substantially with design, climate and use.",
+      "kind": "number",
+      "page": 6,
+      "quote": "typically accounts for 40-50% of total load. Cooling systems",
+      "concepts": ["Data Center", "Power Usage Effectiveness"]
+    },
+    {
+      "text": "EPRI's 2024 estimate, cited in the paper, gives inference about 60% of the AI energy footprint, training 30%, and model preparation and fine-tuning the remaining 10%. Other cited sources differ, with one putting inference at up to 90% of a model's lifecycle energy. The authors expect inference to take a growing and potentially dominant share.",
+      "kind": "number",
+      "page": 8,
+      "quote": "stage represents a dominant share of approximately 60% of",
+      "concepts": ["AI Inference Workload", "AI Training Workload"]
+    },
+    {
+      "text": "Large GPU clusters can swing by hundreds of megawatts within seconds. In training, the swings come from many GPUs working in step and alternating between a power-hungry computation phase and a lighter communication phase.",
+      "kind": "mechanism",
+      "page": 2,
+      "quote": "can produce power fluctuations of hundreds of megawatts",
+      "concepts": ["AI Training Workload", "Computational Load"]
+    },
+    {
+      "text": "Public data on AI power use come mainly from laboratory-scale tests and GPU-level measurements. Full-scale operating data from commercial AI data centers are not publicly available, which the authors name as a research gap.",
+      "kind": "fact",
+      "page": 9,
+      "quote": "consist of laboratory-scale experiments and GPU-level",
+      "concepts": ["Computational Load"]
+    },
+    {
+      "text": "The authors project a sustained rise in demand that many regional grids cannot host without extensive transmission and distribution upgrades. Those upgrades often take 5 to 10 years to plan, permit and build.",
+      "kind": "fact",
+      "page": 10,
+      "quote": "distribution upgrades, which often require 5-10 years for",
+      "concepts": ["Large Load Interconnection", "Resource Adequacy"]
+    },
+    {
+      "text": "Texas Senate Bill 6 (2025) set new interconnection terms for large loads such as data centers above 75 MW in ERCOT: disclosure of similar requests, reporting of on-site backup generation, a screening study fee of at least $100,000, proof of site control and a financial commitment to cover transmission infrastructure costs.",
+      "kind": "fact",
+      "page": 10,
+      "quote": "payment of a minimum $100k transmission screening study",
+      "concepts": ["Large Load Interconnection", "Load Interconnection Queue"]
+    },
+    {
+      "text": "PJM's capacity price for the 2026-2027 delivery year was $329.17/MW-day, more than ten times the $28.92/MW-day of 2024-2025. The paper names rapid data center growth as a major contributing factor, citing PJM and an IEEFA article. It gives no estimate of how much of the increase data centers caused.",
+      "kind": "number",
+      "page": 11,
+      "quote": "the 2026-2027 delivery year increased to $329.17/MW-day",
+      "concepts": ["Capacity Market", "Reliability Pricing Model"]
+    },
+    {
+      "text": "Large and fast load changes may mean that grid operators need to hold more spinning and non-spinning reserve, which increases operating costs. Accurate forecasting remains difficult because AI workloads have complex, non-cyclic patterns, and many predictors, such as job queue status, are visible only inside the data center.",
+      "kind": "mechanism",
+      "page": 11,
+      "quote": "may need to maintain elevated spinning and non-spinning",
+      "concepts": ["Operating Reserve", "Short-Term Load Forecast"]
+    },
+    {
+      "text": "Voltage sags can affect AI data centers more directly than frequency changes. For a constant computing load, lower grid voltage makes the converter draw more current, which can trip current limits and protection. In one example strategy the UPS stays on direct grid supply at 0.9 to 1.0 per unit voltage, switches to double conversion at 0.7 to 0.9, and moves to battery below 0.7.",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "the rectifier or upstream converter to draw higher current I,",
+      "concepts": ["Load Ride-Through", "Uninterruptible Power Supply Transfer"]
+    },
+    {
+      "text": "ERCOT event studies cited in the paper show that losing 2,700 MW of large electronic load at once can push system frequency up to 60.4 Hz. Conventional generators may fail to ride through at that level, potentially leading to cascading events. ERCOT has considered ride-through requirements for large data center and crypto-mining loads.",
+      "kind": "number",
+      "page": 11,
+      "quote": "2700 MW of such loads can drive system frequency up to 60.4",
+      "concepts": ["Large Load Loss Event", "Load Ride-Through", "Grid Frequency"]
+    },
+    {
+      "text": "In 2024 a protection system failure in Virginia's Data Center Alley caused 60 of more than 200 data centers to disconnect suddenly and move to on-site generators. The utility had to cut generation quickly to avoid cascading outages, according to the paper, which cites Reuters. It was not a cyberattack.",
+      "kind": "fact",
+      "page": 14,
+      "quote": "protection system failure caused 60 out of more than 200 data",
+      "concepts": ["Large Load Loss Event"]
+    },
+    {
+      "text": "In the authors' own simulations, grid-side power closely followed the IT load for slow changes. For fast changes the result depended on the rectifier's control settings: a low-damping controller may amplify swings and overshoot, while a high-damping one tends to smooth them. More damping can also slow the controller's response.",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "may amplify rapid power variations and produce transient",
+      "concepts": ["Computational Load", "Electromagnetic Transient Model"]
+    },
+    {
+      "text": "Price signals alone may not make AI data centers flexible. High sunk capital costs and lucrative workloads mean that delaying work can cost more than energy arbitrage saves, and deferred work may all return once prices fall and create a second peak. The authors see contracts, incentives and penalties for predefined flexibility as a promising direction.",
+      "kind": "opinion",
+      "page": 17,
+      "quote": "Moreover, AI data center operators can be relatively insensitive",
+      "concepts": ["Demand Response", "Flexible Data Center", "Price Responsive Demand"]
+    },
+    {
+      "text": "The authors argue that tariffs and market rules should follow cost causation. Operators and regulators may need to separate firm, inflexible load from load that can be interrupted or shifted, charge the first its share of new costs and pay the second for verified flexibility, without spreading AI infrastructure costs over existing customers who neither cause nor benefit from the growth. They call the detailed design an open problem.",
+      "kind": "opinion",
+      "page": 11,
+      "quote": "should avoid broadly socializing AI infrastructure costs",
+      "concepts": ["Cost Causation", "Large Load Tariff", "Load Flexibility"]
+    },
+    {
+      "text": "The paper proposes 'AI Demand Response', in which AI users accept bounded delays, smaller models or lower-tier hardware in return for discounts or credits, or face time-varying prices. The authors say it should not be applied uniformly, since many enterprise customers have strict service agreements. No test or size estimate is given.",
+      "kind": "opinion",
+      "page": 20,
+      "quote": "termed “AI Demand Response” (AI-DR), is proposed",
+      "concepts": ["AI Demand Response", "Demand Response", "Temporal Flexibility"]
+    },
+    {
+      "text": "If projected AI demand does not appear, some grid investments may become underused or stranded. If investment is delayed, grid limits may slow data centers and raise reliability risks. The authors call cost allocation and risk sharing major barriers, and suggest phased investment and adaptive planning.",
+      "kind": "opinion",
+      "page": 22,
+      "quote": "investments may become underutilized or stranded",
+      "concepts": ["Stranded Cost", "Speculative Load"]
+    },
+    {
+      "text": "US data centers used 176 TWh in 2023, or 4.4% of US electricity. The cited Berkeley Lab report projects a range of 325 to 580 TWh by 2028 depending on the growth scenario. Worldwide, the IEA counts about 415 TWh in 2024 and projects around 945 TWh by 2030.",
+      "kind": "forecast",
+      "page": 23,
+      "quote": "580 TWh by 2028, contingent upon various growth scenarios",
+      "concepts": ["Data Center", "Long-Term Load Forecast"]
+    },
+    {
+      "text": "A 100 MW data center in the US uses around 2 million liters of water a day on average, according to the IEA. A Phoenix case study cited in the paper found that cooling choices with better energy efficiency may use more water, so the two should be judged together.",
+      "kind": "number",
+      "page": 15,
+      "quote": "the U.S. consumes around 2 million liters of water per day",
+      "concepts": ["Data Center", "Power Usage Effectiveness", "Water Usage Effectiveness"]
+    },
+    {
+      "text": "Some flexibility is already contracted or tested. A 2025 press report cited in the paper puts Google's utility agreements at about 1 GW of data center demand response during grid stress, and a field trial in Phoenix cut the power of an AI cluster during peak events. Cited research finds that shifting AI work in time can lower operating costs by up to 12% and carbon emissions by about 10%.",
+      "kind": "number",
+      "page": 21,
+      "quote": "1 GW of data-center demand-response capacity during",
+      "concepts": ["Flexible Data Center", "Demand Response", "Temporal Flexibility"]
+    },
+    {
+      "text": "Yearly renewable power contracts and certificates can lower a data center's reported emissions, but they may not ensure carbon-free supply in every operating hour. The IEA puts emissions from data center electricity use at 180 million tons in 2024 and projects 300 million tons by 2035, worldwide.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "ensure that data centers are physically supplied by carbon-free",
+      "concepts": ["Hourly Matching", "Power Purchase Agreement"]
+    },
+    {
+      "text": "Cyber intrusions could turn into physical grid problems. Attackers who manipulate workload scheduling, battery or cooling controls, or demand response signals could create sudden load changes, and repeating load patterns could excite natural oscillations of the grid. The paper presents these as risks and cites no such attack.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "may translate into large and fast physical power disturbances,",
+      "concepts": ["Forced Oscillation", "Computational Load"]
+    },
+    {
+      "text": "Data centers can also worsen local power quality. Their switching power electronics inject harmonics that can add up across thousands of racks, and the paper names overheating, faster wear and electrical fires as risks for nearby equipment. It cites a 2024 Bloomberg analysis of sensors in more than 700,000 homes that found a strong correlation, with effects within 20 miles of major data center clusters.",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "proximity to data centers and declining power",
+      "concepts": [
+        "Computational Load",
+        "Data Center"
+      ]
+    },
+    {
+      "text": "Data center load is concentrated. Fifteen states, led by Virginia, Texas and California, held an estimated 80% of US data center load in 2023, according to the cited EPRI paper. The authors say this clustering intensifies local grid stress.",
+      "kind": "number",
+      "page": 10,
+      "quote": "an estimated 80% of the national data center load in 2023",
+      "concepts": [
+        "Data Center"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three timescales of one load",
+      "explanation": "Sort any data center question by timescale: years (planning and interconnection), hours to weeks (dispatch, reserves and prices), and sub-seconds to minutes (ride-through and stability). The paper describes different problems on each, and stresses that the three are interrelated."
+    },
+    {
+      "name": "Self-protection that adds up to a grid event",
+      "explanation": "A data center may disconnect during a grid disturbance to protect its own equipment. Where many sit in one region, a common disturbance could make several leave almost at once, and the sudden loss of load can cause large frequency and voltage swings. The paper's answers include ride-through requirements and staged reconnection."
+    },
+    {
+      "name": "Opportunity cost beats the power price",
+      "explanation": "When the equipment is a large sunk cost and the work is very profitable, a high power price may not be enough to delay it. Look for contracts that specify curtailable load, duration, ramp limits and recovery, instead of assuming a price response."
+    },
+    {
+      "name": "Match the storage type to the speed of the swing",
+      "explanation": "The authors sketch a hybrid setup: supercapacitors for milliseconds to seconds at the rack, flywheels for seconds to minutes at the cluster, and batteries for minutes to hours at the facility. It is offered as a potential configuration, without a cost comparison."
+    },
+    {
+      "name": "Build-time mismatch",
+      "explanation": "Data centers can often be planned and built within a few years, while transmission, substations and new generation may take substantially longer. Developers need power on time and utilities must show that investments are prudent, so uncertainty over real demand sits between them."
+    }
+  ],
+  "limitations": [
+    "This is a narrative review. The paper does not describe how sources were chosen, and it gives no confidence levels for the figures it repeats.",
+    "The energy figures for training GPT-3 and GPT-4 (1.29 GWh and over 50 GWh) are third-party estimates. A footnote on page 7 says OpenAI does not officially disclose them.",
+    "Several facts rest on news stories, vendor papers or company blogs, for example the UPS ride-through proposal from Eaton, the Google flexibility agreements and the per-rack power of NVIDIA servers.",
+    "The simulations use one data center model, one-minute GPU profiles, two control settings and no cooling load. They illustrate a mechanism and do not measure a real facility.",
+    "The PJM comparison is between 2024-2025 and 2026-2027 and leaves out the year between. The paper does not separate data center effects from other causes.",
+    "Interests: Le Xie is a member of PJM's Board of Managers, and a disclaimer says the views are the authors' own and not PJM's. The work was partly funded by Texas A&M's Consortium on AI and Large Flexible Load. Two of the authors helped develop the simulation model with ERCOT.",
+    "The registry points to the published article in Nexus. The text read here is the arXiv version, and the two were not compared."
+  ],
+  "implications": [
+    "Ask about ride-through settings, reconnection delay and ramp limits as separate items when reviewing a large-load connection, because hourly flexibility does not answer them.",
+    "Treat a data center's demand response promise as a contract question: which workloads can wait, for how long, and how the recovery is limited.",
+    "Go to the original source (EPRI, IEA, Berkeley Lab, ERCOT, PJM) before citing the figures collected here.",
+    "Facility-level load data would be worth seeking out, since the authors say public data stop at the GPU and laboratory level."
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Computational Load",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Power Usage Effectiveness",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Batch Study",
+    "Co-Location",
+    "Load Ride-Through",
+    "Large Load Loss Event",
+    "Uninterruptible Power Supply Transfer",
+    "Grid Frequency",
+    "Operating Reserve",
+    "Short-Term Load Forecast",
+    "Capacity Market",
+    "Demand Response",
+    "Flexible Data Center",
+    "Temporal Flexibility",
+    "Spatial Flexibility",
+    "Four Coincident Peak",
+    "Cost Causation",
+    "Large Load Tariff",
+    "Stranded Cost",
+    "Hourly Matching",
+    "AI Demand Response",
+    "Electromagnetic Transient Model",
+    "Forced Oscillation",
+    "Water Usage Effectiveness",
+    "Power Purchase Agreement",
+    "Resource Adequacy",
+    "Reliability Pricing Model",
+    "Load Flexibility"
+  ],
+  "new_concepts": [
+    {
+      "name": "AI Demand Response",
+      "definition": "A proposed scheme in which users of AI services accept delayed answers, smaller models or lower-tier hardware in exchange for discounts or credits, or respond to time-varying prices, so that computing demand follows grid conditions.",
+      "aliases": ["AI-DR"]
+    },
+    {
+      "name": "Electromagnetic Transient Model",
+      "definition": "A detailed time-domain simulation of voltage and current waveforms, used to study fast converter controls, protection and mode changes that slower grid models cannot represent.",
+      "aliases": ["EMT model", "EMT simulation"]
+    },
+    {
+      "name": "Forced Oscillation",
+      "definition": "A sustained power or frequency swing driven by a repeating outside source, such as a cyclic load, which grows worse when it matches a natural mode of the grid.",
+      "aliases": ["forced oscillations"]
+    },
+    {
+      "name": "Water Usage Effectiveness",
+      "definition": "A measure of the water a data center uses relative to the electricity used by its IT equipment, read alongside power usage effectiveness.",
+      "aliases": ["WUE"]
+    }
+  ],
+  "entities": [
+    { "name": "Texas A&M University", "kind": "organization" },
+    { "name": "Harvard University", "kind": "organization" },
+    { "name": "Xin Chen", "kind": "person" },
+    { "name": "Le Xie", "kind": "person" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "New York Independent System Operator", "kind": "market" },
+    { "name": "North American Electric Reliability Corporation", "kind": "organization" },
+    { "name": "Electric Power Research Institute", "kind": "organization" },
+    { "name": "International Energy Agency", "kind": "organization" },
+    { "name": "Energy Systems Integration Group", "kind": "organization" },
+    { "name": "Lawrence Berkeley National Laboratory", "kind": "organization" },
+    { "name": "Dominion Energy", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Microsoft", "kind": "company" },
+    { "name": "Amazon", "kind": "company" },
+    { "name": "Texas Senate Bill 6", "kind": "law" },
+    { "name": "Batch Zero", "kind": "event" }
+  ],
+  "references": [
+    { "title": "Powering intelligence: Analyzing Artificial Intelligence and data center energy consumption", "author": "J. Aljbour, T. Wilson and P. Patel (EPRI)", "year": 2024 },
+    { "title": "Energy and AI", "author": "International Energy Agency", "year": 2025 },
+    { "title": "2024 United States data center energy usage report", "author": "A. Shehabi et al.", "year": 2024 },
+    { "title": "Dynamic modeling of AI data center load in PSCAD", "author": "X. Wang et al. (Texas A&M University and ERCOT)", "year": 2026 },
+    { "title": "Measurement of generative AI workload power profiles for whole-facility data center infrastructure planning", "author": "R. Vercellino et al.", "year": 2026 },
+    { "title": "Power stabilization for AI training datacenters", "author": "E. Choukse et al.", "year": 2025 },
+    { "title": "Large electronic load (LEL) voltage ride-through overview", "author": "J. Billo (ERCOT)", "year": 2025 },
+    { "title": "Understanding the inception of 14.7 Hz oscillations emerging from a data center", "author": "C. Mishra et al.", "year": 2025 },
+    { "title": "Exploding AI power use: an opportunity to rethink grid planning and management", "author": "L. Lin et al.", "year": 2024 },
+    { "title": "The potential of data center energy demand to provide grid flexibility", "author": "C. Crozier and M. Liska", "year": 2025 },
+    { "title": "Large load modeling for dynamic studies: Current practices and recommendations", "author": "Energy Systems Integration Group", "year": 2026 },
+    { "title": "Virginia data center study: Electric infrastructure and customer rate impacts", "author": "K. Patel, K. Steinberger and A. Debenedictis (JLARC)", "year": 2024 },
+    { "title": "AI data centres as grid-interactive assets", "author": "P. Colangelo et al.", "year": 2026 }
+  ],
+  "open_questions": [
+    "How does a full commercial AI data center, with cooling and thousands of racks, look from the grid side? The authors say more study is needed on synchronized and unsynchronized racks.",
+    "How large would AI Demand Response be, and what discount would users ask for?",
+    "Which facility-level metrics should replace or supplement power usage effectiveness to show how friendly a data center is to the grid?",
+    "How much of PJM's capacity price increase is due to data centers? The paper names them as a major factor but does not quantify it.",
+    "The paper describes Amazon's 960 MW supply from a Pennsylvania nuclear plant from a 2024 article. Its later status should be checked before use.",
+    "Will inference-heavy sites be smoother in aggregate or more bursty? The paper says both effects are possible."
+  ]
+}

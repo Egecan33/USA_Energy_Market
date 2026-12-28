@@ -1,0 +1,382 @@
+{
+  "doc_id": "epa-2026-ipm-2025-reference-case",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "EPA's 2025 power sector baseline assumes US electricity load of 6,181 TWh in 2035, up 28 percent from 2028, after adding its own data center estimate and removing the vehicle rules.",
+  "summary": "This document lists what EPA changed in its Integrated Planning Model reference case since the 2023 version. It contains inputs, not model results.\n\nDemand is rebuilt from several sources. EPA starts from the Annual Energy Outlook 2025, scales it by region to NERC's 2024 demand, then swaps two pieces. Electric vehicle load is replaced with a case that assumes the vehicle rules are repealed. Data center load is replaced with EPA's own estimate, built on EPRI's state figures and grown in line with market forecasts. Load rises from 4,845 TWh in 2028 to 6,181 TWh in 2035 and 7,815 TWh in 2055.\n\nPolicy inputs reflect the One Big Beautiful Bill Act. For one class of planned units, solar counts only up to the end of 2027 and wind up to the end of 2028, while batteries have no cutoff. The earlier cost adder for future carbon rules on new fossil plants is gone.\n\nOn supply, EPA carries 1,182 GW of existing units and about 90 GW of planned units. A new combined cycle plant costs $714 to $758 per kW in 2030, in 2022 dollars, before regional factors. Extra charges apply once builds pass set volumes. Batteries count fully toward reserve margins up to regional limits, then for little or nothing.\n\nThe inputs are of mixed age. Natural gas assumptions date from the end of 2021, reserve margins from NERC's 2022 assessment and most renewable costs from NREL's 2023 data. EPA does not state its data center load separately, so one of its two major demand updates cannot be checked from this document.",
+  "why_it_matters": "EPA's reference case is a baseline: any result from it rests on these inputs. The document lets a reader see the key ones, such as the data center estimate, the solar and wind cutoffs, a 2030 combined cycle cost of $714 per kW and gas assumptions from 2021, before trusting an output.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "demand-load-growth",
+    "generation",
+    "federal-policy-tax",
+    "environmental-markets"
+  ],
+  "question": "Which assumptions on demand, policy, existing units, new plant cost and finance changed between EPA's 2023 and 2025 power sector reference cases?",
+  "method": "Documentation of inputs to the Integrated Planning Model, a power sector planning model with 67 US regions in the load table and seven run years from 2028 to 2055. Data come from EIA, NERC, FERC, EPRI, NREL and EPA. All 21 pages were read. The full 2023 documentation and the five large tables posted separately were not supplied. Growth rates, shares and regional sums marked as our arithmetic were computed from the tables.",
+  "findings": [
+    {
+      "text": "EPA's 2025 Reference Case assumes US net energy for load of 4,845 TWh in 2028, 5,266 in 2030, 6,181 in 2035 and 7,815 in 2055. That is 28 percent growth from 2028 to 2035 and 26 percent over the next 20 years (our arithmetic). These are model inputs, not results.",
+      "kind": "forecast",
+      "page": 2,
+      "quote": "2028                                       4,845\n          2030                                       5,266\n          2035                                       6,181",
+      "concepts": [
+        "Net Energy for Load",
+        "Long-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "The load path is built by substitution. EPA scales the AEO 2025 estimate for 2024 to NERC's 2024 demand in each region and grows it at AEO rates. It then removes the electric vehicle and data center load embedded in the AEO, scaled the same way, and adds its own projections for both.",
+      "kind": "mechanism",
+      "page": 2,
+      "quote": "the amount of data center demand embedded in the\n  AEO was removed and replaced by the Agency’s estimate of data center demand.",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Annual Energy Outlook",
+        "Data Center",
+        "Electric Vehicle Charging Load"
+      ]
+    },
+    {
+      "text": "EPA's data center estimate starts from EPRI's state-level estimate of historical demand and grows it in line with 'current market forecasts', which it does not name. It applies a load shape from a PJM 2024 load forecast supplement to reflect high expected utilization. The document does not give the resulting data center TWh or MW.",
+      "kind": "mechanism",
+      "page": 2,
+      "quote": "and grew this demand consistent with current market\n  forecasts.",
+      "concepts": [
+        "Data Center",
+        "Data Center Utilization",
+        "Long-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "EPA names two major demand updates that pull in opposite directions: repeal of its vehicle rules, which reduced transportation electricity demand, and higher data center demand. For vehicles it uses the 'No Action Case' from its analysis of those rules. It does not publish the size of either change.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "EPA incorporated two major updates within the demand projections for this model release, namely repeal\n  of the EPA vehicle rules (which reduced the demand for electricity from the transportation sector) and\n  higher levels of data center demand",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Data Center"
+      ]
+    },
+    {
+      "text": "Growth is concentrated. The PJM Dominion region rises from 160 TWh in 2028 to 212 in 2030 and 305 in 2035, then stays between 314 and 327 through 2055. It supplies about 11 percent of the national increase from 2028 to 2035 (our arithmetic), more than any other model region.",
+      "kind": "forecast",
+      "page": 3,
+      "quote": "PJM_Dom      160    212        305         324         320         314    327",
+      "concepts": [
+        "Net Energy for Load",
+        "Data Center"
+      ]
+    },
+    {
+      "text": "National summer peak demand is assumed at 885 GW in 2028, 1,075 GW in 2035 and 1,371 GW in 2055. Winter peaks are lower in every run year, at 789, 970 and 1,237 GW. The figures add up regional peaks that need not occur at the same time.",
+      "kind": "forecast",
+      "page": 4,
+      "quote": "2035                970                        848                          1,075                     908",
+      "concepts": [
+        "Peak Demand"
+      ]
+    },
+    {
+      "text": "Which planned renewable units count as committed depends partly on cutoffs EPA ties to the One Big Beautiful Bill Act and technology lead times: December 31, 2027 for solar and December 31, 2028 for onshore and offshore wind. The cutoffs apply to a subset of units with status code T. Battery storage has no cutoff.",
+      "kind": "fact",
+      "page": 7,
+      "quote": "Solar PV and Solar Thermal – December 31, 2027\n                            Onshore Wind and Offshore Wind – December 31, 2028\n                            Battery Storage – no year cutoff.",
+      "concepts": [
+        "Onshore Wind Power",
+        "Offshore Wind Power",
+        "Battery Energy Storage System"
+      ]
+    },
+    {
+      "text": "Planned and committed units total 89,777 MW with online years from 2025 to 2028. Solar is 41,967 MW, energy storage 22,064 MW, onshore wind 14,234 MW and offshore wind 3,714 MW. Gas is 7,782 MW, from combined cycle and combustion turbines. The existing fleet through 2024 is 1,182,002 MW.",
+      "kind": "number",
+      "page": 11,
+      "quote": "Subtotal                                                7,782\n Grand Total                                            89,777",
+      "concepts": [
+        "Monthly Electric Generator Inventory",
+        "Battery Energy Storage System"
+      ]
+    },
+    {
+      "text": "Scheduled retirements are limited to those in the April 2025 EIA Form 860M with a retirement year of 2030 or earlier. Retirements announced through other public sources are left out, so later closures must come from the model's own economics (the last step is our inference).",
+      "kind": "fact",
+      "page": 1,
+      "quote": "retirements with a retirement year of 2030 or earlier in EIA Form 860M are included.",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Monthly Electric Generator Inventory"
+      ]
+    },
+    {
+      "text": "Existing coal steam units must run at a capacity factor of at least 10 percent, and existing oil and gas steam units and coal-to-gas conversions at 2 percent, in regions without capacity markets. This is a constraint set by EPA, not a forecast of how the units will run.",
+      "kind": "fact",
+      "page": 1,
+      "quote": "Minimum capacity factor requirements of 10% are applied to existing coal steam units, and 2%",
+      "concepts": [
+        "Capacity Factor",
+        "Capacity Market"
+      ]
+    },
+    {
+      "text": "EPA no longer adds a cost to new non-peaking fossil units for future CO2 emissions. The 2023 case had carried that adder. The 45Q carbon capture credit is modeled only in the 2030 and 2035 run years.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "Cost adders for new non-peaking fossil units associated with future CO2 emissions are no\n longer applied.",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Combined-Cycle Gas Turbine"
+      ]
+    },
+    {
+      "text": "Natural gas inputs are older than the demand inputs. EPA uses gas assumptions as of the end of 2021, with LNG exports from AEO 2023, while load starts from AEO 2025.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "Natural gas assumptions as of the end of 2021 (with LNG export assumptions from AEO",
+      "concepts": [
+        "Annual Energy Outlook",
+        "Natural Gas Basis"
+      ]
+    },
+    {
+      "text": "Overnight capital costs for units in the 2030 vintage, in 2022 dollars per kW, are $758 for single-shaft and $714 for multi-shaft combined cycle, $670 for an industrial frame combustion turbine and $2,130 for combined cycle with 95 percent carbon capture. Combined cycle is first available in 2030, combustion turbines in 2028 and new nuclear in 2035, at $6,299 per kW for a large reactor and $7,544 for a small modular one.",
+      "kind": "number",
+      "page": 12,
+      "quote": "Capital (2022$/kW)                    758                 714                 2,130                   670",
+      "concepts": [
+        "Overnight Capital Cost",
+        "Combined-Cycle Gas Turbine",
+        "Combustion Turbine",
+        "Small Modular Reactor"
+      ]
+    },
+    {
+      "text": "Building a lot at once costs more in the model. For combined cycle and combustion turbines together there is no adder up to 91,596 MW in the 2028 run year. The next step, up to 157,013 MW, adds $308 per kW, and anything beyond adds $979. In 2030 the first two limits fall to 44,253 and 76,962 MW, with adders of $294 and $933 (2022 dollars).",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "Adder ($/kW)              -        308       979           -        294       933           -        273       867",
+      "concepts": [
+        "Short-Term Capital Cost Adder",
+        "Combined-Cycle Gas Turbine",
+        "Combustion Turbine"
+      ]
+    },
+    {
+      "text": "Solar cost splices two NREL cases: the 2028 cost comes from the advanced case of the 2023 Annual Technology Baseline, costs from 2035 come from the moderate case, and 2030 is interpolated. Solar falls from $1,065 per kW in 2028 to $856 in 2035, onshore wind from $1,206 to $1,102, and a four-hour battery from $960 to $823 (2022 dollars).",
+      "kind": "number",
+      "page": 14,
+      "quote": "The capital costs for solar PV units in 2028 are from the ATB 2023 advanced case, and the capital costs starting in 2035 are from the ATB 2023 moderate case.",
+      "concepts": [
+        "Overnight Capital Cost",
+        "Onshore Wind Power",
+        "Battery Energy Storage System"
+      ]
+    },
+    {
+      "text": "New batteries earn capacity credit in blocks. In every region the first two blocks count 100 percent toward the reserve margin. The third counts zero, except in four US regions at 5 to 9 percent. In the largest ERCOT region 5,226 MW plus 17,036 MW count in full and the next 4,285 MW count for nothing.",
+      "kind": "mechanism",
+      "page": 17,
+      "quote": "ERC_REST         5,226     17,036       4,285    NA      100%       100%         0%           0%",
+      "concepts": [
+        "Capacity Accreditation",
+        "Battery Energy Storage System",
+        "Planning Reserve Margin"
+      ]
+    },
+    {
+      "text": "State offshore wind mandates enter later than the laws require in several cases. Connecticut's 2,000 MW by 2030, Massachusetts's 4,000 MW by 2027 and Virginia's 5,200 MW by the end of 2032 all carry a model implementation year of 2035. New York's 9,000 MW by 2035 keeps its date.",
+      "kind": "fact",
+      "page": 4,
+      "quote": "Connecticut                   House Bill 7156                2,000 MW of offshore wind capacity by 2030             2035",
+      "concepts": [
+        "Offshore Wind Power"
+      ]
+    },
+    {
+      "text": "EPA caps fossil generation in nine states, and some limits fall steeply. Illinois drops from 127,323 GWh in 2045 to 14,707 in 2050, and California from 136,468 GWh in 2035 to 44,954 in 2045.",
+      "kind": "number",
+      "page": 5,
+      "quote": "Illinois               -           -           -         123,742    127,323        14,707        15,479",
+      "concepts": [
+        "Clean Energy Standard"
+      ]
+    },
+    {
+      "text": "New investment is annualized with real capital charge rates that blend 60 percent utility and 40 percent merchant finance. The blended rate is 8.39 percent for combined cycle, 8.17 for wind and solar, and 11.12 for energy storage. For combined cycle alone, a merchant developer's rate is 9.70 percent against 7.52 for a utility. Storage has a 15-year book life, against 30 years for combined cycle, solar and wind. Depreciation for solar, wind and storage is now 12-year straight line.",
+      "kind": "number",
+      "page": 19,
+      "quote": "Advanced Combined Cycle                                                                   8.39%",
+      "concepts": [
+        "Capital Charge Rate",
+        "Weighted Average Cost of Capital"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Swap one component of a public forecast",
+      "explanation": "EPA keeps the AEO total but replaces two parts. In symbols, for each region: load = r x (AEO total - AEO vehicles - AEO data centers) + EPA vehicles + EPA data centers, where r is NERC 2024 demand divided by AEO 2024 demand. The formula is our restatement of the steps on page 2. The method keeps everything else comparable, but the result is only as good as the replacement parts, and those are not published here."
+    },
+    {
+      "name": "Turn scarcity into steps",
+      "explanation": "The model cannot see a turbine queue or a crowded battery market directly, so it uses blocks. Capital cost rises after set volumes, and battery capacity credit drops after set volumes. When a result stops right at one of these volumes, check whether it has hit a block edge (our advice, based on Tables 4-13 and 4-31)."
+    },
+    {
+      "name": "A legal date and a modeled date are different things",
+      "explanation": "Several offshore wind mandates appear with their statutory year and a later implementation year side by side. Before reading a reference case as current law, compare those two columns."
+    },
+    {
+      "name": "Check the age of each input, not the age of the release",
+      "explanation": "A 2025 reference case can combine a 2025 load forecast, 2023 technology costs, 2022 reserve margins, 2021 gas assumptions and 2019 emissions data. Relative results depend on inputs that were set at different times."
+    }
+  ],
+  "limitations": [
+    "The document lists changes to inputs. It contains no model outputs, such as prices, builds, emissions or generation mix, so nothing here shows what the reference case projects beyond the assumed load.",
+    "It is incremental to the 2023 documentation, which was not supplied. How the capital cost steps, storage blocks and minimum capacity factors work in the model is not explained here, and region codes are not defined.",
+    "Data center and electric vehicle loads are not shown separately, and the market forecasts behind the data center growth are not named.",
+    "Reserve margins come from NERC's 2022 Long-Term Reliability Assessment, natural gas assumptions from the end of 2021, and emission control settings from 2021 EIA and 2019 emissions data.",
+    "Page 1 says the vehicle load reflects rules on the books, while page 2 says it reflects repeal of the vehicle rules through a No Action Case. The two statements are not reconciled.",
+    "The conventional technology cost table on page 12 is titled 'EPA 2023 Reference Case' although it sits in the 2025 document. Its combined cycle and coal values match the 2025-labeled table on page 18.",
+    "The wind example on page 16 prints a capital cost of $2,302,278 for 1,876 MW. At $1,227 per kW that is about $2.3 billion, so the figure appears to be in thousands of dollars (our arithmetic).",
+    "The mercury rates on page 6 are printed in lbs per MMBtu, including 0.57 for biomass, which looks doubtful beside the other pollutant rates in the same table. They were not used.",
+    "Costs are overnight costs in 2022 dollars before regional factors, and capital charge rates are real. They should not be compared directly with nominal contract prices.",
+    "Five large tables, including load curves, regional peak demand and wind profiles, are posted separately and were not read."
+  ],
+  "implications": [
+    "A user of any result from this case should ask how it changes with a different data center path, because that assumption is one of two major demand updates and its size is not disclosed (inference).",
+    "New gas plants look cheap to build in this case until the first volume step, so the model's response to load growth depends on both the base cost and the step limits (inference from Tables 4-12 and 4-13).",
+    "Finance assumptions affect technology ranking alongside capital cost: storage carries a higher annual charge per dollar invested than combined cycle, wind or solar (inference from Table 10-9).",
+    "Anyone comparing this case with the 2023 one should separate four changes: load, tax credit rules, the removed CO2 cost adder and technology costs."
+  ],
+  "concepts": [
+    "Capacity Expansion Model",
+    "Annual Energy Outlook",
+    "Net Energy for Load",
+    "Long-Term Load Forecast",
+    "Peak Demand",
+    "Data Center",
+    "Data Center Utilization",
+    "Electric Vehicle Charging Load",
+    "Overnight Capital Cost",
+    "Short-Term Capital Cost Adder",
+    "Capital Charge Rate",
+    "Weighted Average Cost of Capital",
+    "Combined-Cycle Gas Turbine",
+    "Combustion Turbine",
+    "Small Modular Reactor",
+    "Onshore Wind Power",
+    "Offshore Wind Power",
+    "Battery Energy Storage System",
+    "Carbon Capture and Storage",
+    "Capacity Accreditation",
+    "Capacity Factor",
+    "Capacity Market",
+    "Planning Reserve Margin",
+    "Planned Coal Retirement",
+    "Monthly Electric Generator Inventory",
+    "Annual Electric Generator Report",
+    "Renewable Portfolio Standard",
+    "Clean Energy Standard",
+    "Natural Gas Basis"
+  ],
+  "new_concepts": [
+    {
+      "name": "Short-Term Capital Cost Adder",
+      "definition": "An extra capital cost per kW that a planning model applies once new builds of a technology pass a set volume in a run year, to represent the cost of building quickly.",
+      "aliases": [
+        "short-term cost adder",
+        "capital cost adder step"
+      ]
+    },
+    {
+      "name": "Capital Charge Rate",
+      "definition": "The yearly share of a plant's capital cost that must be recovered to cover return, debt, taxes and depreciation. Multiplied by capital cost per kW, it gives an annual cost per kW.",
+      "aliases": [
+        "real capital charge rate",
+        "fixed charge rate"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Carbon Oxide Sequestration Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Mercury and Air Toxics Standards",
+      "kind": "law"
+    },
+    {
+      "name": "Cross-State Air Pollution Rule",
+      "kind": "law"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "title": "EPA's Power Sector Modeling Platform using IPM: 2023 Reference Case documentation",
+      "author": "U.S. Environmental Protection Agency",
+      "year": 2023
+    },
+    {
+      "title": "Annual Energy Outlook 2025",
+      "author": "U.S. Energy Information Administration",
+      "year": 2025
+    },
+    {
+      "title": "PJM 2024 Load Forecast Supplement",
+      "author": "PJM Interconnection",
+      "year": 2024
+    },
+    {
+      "title": "2022 Long-Term Reliability Assessment",
+      "author": "North American Electric Reliability Corporation",
+      "year": 2022
+    },
+    {
+      "title": "Annual Technology Baseline 2023",
+      "author": "National Renewable Energy Laboratory",
+      "year": 2023
+    },
+    {
+      "title": "EPRI product 3002028905 (state-level estimate of data center demand)",
+      "author": "Electric Power Research Institute",
+      "year": null
+    }
+  ],
+  "open_questions": [
+    "How many TWh of data center load does EPA assume by year and region, and which market forecasts set its growth?",
+    "How do overnight costs of $714 to $758 per kW for a 2030 combined cycle plant compare with recent contract prices for gas turbines?",
+    "How would results change if natural gas supply curves and LNG exports were updated from the 2021 and AEO 2023 vintages?",
+    "Is the short-term adder limit cumulative or per run year? The table in this document does not say.",
+    "What does the reference case project for builds, retirements, prices and emissions? Those outputs are not in this document."
+  ]
+}

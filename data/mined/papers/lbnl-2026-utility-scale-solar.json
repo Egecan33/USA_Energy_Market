@@ -1,0 +1,268 @@
+{
+  "doc_id": "lbnl-2026-utility-scale-solar",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "US solar plants over 5 MWac added 29 GWac in 2025 as generation cost rose to $61/MWh before tax credits, while average wholesale market value rose 32% to $41/MWh with wide regional gaps.",
+  "summary": "Berkeley Lab's yearly data review covers ground-mounted US solar plants above 5 MWac built through 2025. Additions slipped from 30 to 29 GWac. ERCOT added the most (8.7 GWac), followed by MISO (6.8 GWac), and the average new plant reached 127 MWac.\n\nCosts have stopped falling. Installed cost was $1.69/Wac in 2025, up 2% on the year, though still 72% below 2010. The levelized cost of energy (LCOE) rose from $57 to $61/MWh without tax credits and from $37 to $41/MWh with them. The authors name higher capital and financing costs and building in less sunny regions. Levelized power purchase agreement (PPA) prices for plants that came online in 2025 averaged $34/MWh, up 12%.\n\nWholesale energy and capacity value rose 32% to $41/MWh, which the report links to higher gas prices, load growth, more batteries and higher capacity value. For plants built in 2024, value exceeded cost by $3/MWh on national average after tax credits, and 13 of 25 balancing areas were positive.\n\nPlants with batteries cost $95/MWh without and $63/MWh with tax credits. Their modeled value reaches $79/MWh, which the authors call an upper bound based on perfect hindsight.\n\nThe report also raises performance questions. Output falls about 1.7% a year with age, and the median plant built in 2023 produced 88% of its modeled first-year output, which may reflect real underperformance, model error or both. Solar in interconnection queues fell 19% to about 773 GW.\n\nCost data for 2024 and 2025 are preliminary, and several figures differ between the executive summary and the detailed slides.",
+  "why_it_matters": "It puts cost, contract price and market value of US solar side by side, by region and mostly from project-level data. That shows where new solar paid for itself in 2025 (SPP led at $19/MWh of net value after tax credits) and where it did not (one Northeast market was $34/MWh short). The small national margin is reported after tax credits.",
+  "signal": 4,
+  "pillars": ["generation", "project-finance-development", "storage-flexibility", "transmission-interconnection"],
+  "question": "How did deployment, cost, performance, contract prices, market value and queue volumes of US utility-scale solar change through 2025, with and without batteries?",
+  "method": "Descriptive statistics from project-level records: 1,989 projects and 139 GWac for deployment, about 1,810 projects for cost, 636 PV-only PPAs, and 6,391 projects of 1 MW or more for market value. Sources are mainly EIA Forms 860 and 923, FERC filings, state filings and confidential EIA cost data. LCOE uses project cost and output with industry averages for operating cost, a 35-year life and a real cost of capital of 3.33% for 2025 plants. Market value multiplies modeled, bias-corrected hourly output by real-time prices and adds capacity value. Battery value comes from an optimization with perfect foresight. Costs and PPA prices are in real dollars. All 86 pages were read; most charts did not extract, so figures come from the slide text.",
+  "findings": [
+    {
+      "text": "US utility-scale solar (ground-mounted, above 5 MWac) added 29 GWac in 2025, down slightly from 30 GWac in 2024. ERCOT led with 8.7 GWac, ahead of MISO (6.8 GWac) and the non-ISO West (4.9 GWac).",
+      "kind": "number",
+      "page": 6,
+      "quote": "Utility-scale solar deployment in the United States fell slightly from 30 GWAC in 2024 to 29 GWAC in 2025",
+      "concepts": ["Utility-Scale Solar"]
+    },
+    {
+      "text": "Counting plants above 1 MWac, utility-scale solar made up nearly 50% of new US nameplate capacity in 2025 but about 7% of electricity generation (6.5% on page 21). The report warns that capacity is different from energy produced and from contribution to resource adequacy. EIA lists 135 GWac of planned solar additions by 2030.",
+      "kind": "number",
+      "page": 20,
+      "quote": "Nearly 50% of new U.S. electric nameplate generating capacity came from utility-scale solar in 2025",
+      "concepts": ["Utility-Scale Solar", "Capacity Factor", "Capacity Accreditation"]
+    },
+    {
+      "text": "The capacity-weighted installed cost of new solar was $1.69/Wac in 2025, up 2% from $1.65/Wac in 2024. Costs fell 73% from 2010 to 2022 and have been flat or slightly higher since, in real dollars. The 2024 and 2025 figures are preliminary.",
+      "kind": "number",
+      "page": 31,
+      "quote": "increased from $1.65/WAC in 2024 to $1.69/WAC in 2025",
+      "concepts": ["Utility-Scale Solar", "Solar Economies of Scale"]
+    },
+    {
+      "text": "Size matters for cost. In 2025, plants above 250 MWac cost $1.53/Wac on average against $2.10/Wac for plants under 20 MWac, about 27% less. This is a comparison of averages and does not control for region or other factors.",
+      "kind": "number",
+      "page": 33,
+      "quote": "Projects larger than 250 MWAC at $1.53/WAC cost substantially less",
+      "concepts": ["Solar Economies of Scale"]
+    },
+    {
+      "text": "Average LCOE without tax credits rose from $57/MWh for 2024 plants to $61/MWh for 2025 plants, and from $37 to $41/MWh with available credits. The authors attribute this to higher capital and financing costs and to lower expected output as more plants are built in less sunny regions.",
+      "kind": "number",
+      "page": 9,
+      "quote": "from $57 in 2024 to $61/MWh in 2025",
+      "concepts": ["Levelized Cost of Energy", "Investment Tax Credit", "Production Tax Credit"]
+    },
+    {
+      "text": "LCOE without tax credits is up 24% since its 2022 level of $49/MWh, after falling 81% between 2010 and 2022.",
+      "kind": "number",
+      "page": 46,
+      "quote": "has increased 24% since 2022 to $61/MWh",
+      "concepts": ["Levelized Cost of Energy"]
+    },
+    {
+      "text": "The production tax credit paid $30.1/MWh for ten years in 2025. Spread over an assumed 35-year plant life it lowers LCOE by about $16.4/MWh. Preliminary data suggest that about 40% of plants entering service since 2023 (246 of 607) gain more from it than from the investment tax credit, mainly the lower-cost, higher-output ones.",
+      "kind": "mechanism",
+      "page": 47,
+      "quote": "PTC is paid for 10 years ($30.1/MWh in 2025, adjusted for inflation)",
+      "concepts": ["Production Tax Credit", "Investment Tax Credit", "Levelized Cost of Energy", "Energy Community Bonus"]
+    },
+    {
+      "text": "PPAs for sampled plants that came online in 2025 had an average levelized price of $34/MWh, 12% above 2024, with a 25th to 75th percentile range of $27 to $47/MWh. NYISO was highest ($72/MWh) and the Southeast lowest ($26/MWh). The 2025 sample is 40 contracts, typically signed 1.5 to 4 years before operation.",
+      "kind": "number",
+      "page": 10,
+      "quote": "average levelized price of $34/MWh",
+      "concepts": ["Power Purchase Agreement"]
+    },
+    {
+      "text": "Since 2016, levelized PPA prices by start-up year have closely tracked, or sat slightly below, LCOE after tax credits. The authors read this as a sign that tax credits are passed through to buyers and that the PPA market is competitive.",
+      "kind": "opinion",
+      "page": 50,
+      "quote": "This suggests a pass-through of these tax credits and a competitive PPA market",
+      "concepts": ["Power Purchase Agreement", "Levelized Cost of Energy", "Investment Tax Credit", "Production Tax Credit"]
+    },
+    {
+      "text": "The average wholesale energy and capacity value of US solar rose from $31/MWh in 2024 to $41/MWh in 2025. The report cites rebounding gas prices, emerging load growth and battery deployment that eased negative prices. ERCOT was lowest at $23/MWh and SPP reached $62/MWh.",
+      "kind": "number",
+      "page": 11,
+      "quote": "value increased from $31/MWh in 2024 to $41/MWh in 2025",
+      "concepts": ["Market Value of Renewable Generation", "Negative Pricing"]
+    },
+    {
+      "text": "National average net value (market value minus LCOE) was $3/MWh for plants that started in 2024, after counting tax credits. It ranged from -$34/MWh in one Northeast market to $19/MWh in SPP, and 13 of 25 balancing areas were positive in 2025.",
+      "kind": "number",
+      "page": 64,
+      "quote": "is positive ($3/MWh) after accounting for tax credits",
+      "concepts": ["Market Value of Renewable Generation", "Levelized Cost of Energy"]
+    },
+    {
+      "text": "Solar's value factor, its average market value against a flat 24-hour block, was 82% nationally in 2025 at 9% penetration. It tends to fall as solar serves more load: 39% in the Imperial Irrigation District at 37% penetration against 168% in SPP at 1%. Large storage additions and accreditation changes improved it again in CAISO.",
+      "kind": "mechanism",
+      "page": 61,
+      "quote": "Without flexibility investments, solar’s value factor tends to fall as it serves a greater share of load",
+      "concepts": ["Value Factor", "Capacity Accreditation"]
+    },
+    {
+      "text": "Solar curtailment in 2025 was 6.9% in ERCOT, 3.8% in CAISO and 2.8% in SPP, although solar's penetration is far lower in ERCOT (13%) than in CAISO (33%). West Texas made up about half of modeled curtailed energy in ERCOT. Most other regions do not report curtailment yet.",
+      "kind": "number",
+      "page": 58,
+      "quote": "highest in ERCOT (6.9%) compared with CAISO (3.8%) and SPP (2.8%)",
+      "concepts": ["Renewable Curtailment"]
+    },
+    {
+      "text": "Plant output falls by an average of 1.7% a year with age: 1.5% for plants of 25 MWac or more and 1.8% for smaller ones. This is a whole-plant measure that includes equipment failures and soiling, and unmeasured curtailment may explain part of it.",
+      "kind": "number",
+      "page": 43,
+      "quote": "We find an annual degradation rate of 1.7%, with variation by project size",
+      "concepts": ["Solar Plant Degradation", "Capacity Factor"]
+    },
+    {
+      "text": "The median plant built in 2023 produced 88% of the output modeled for its first full year, a lower share than older plants reached. The authors say this could reflect real underperformance, worsening model accuracy, or both.",
+      "kind": "number",
+      "page": 42,
+      "quote": "the median 2023 project has a PI of 88%",
+      "concepts": ["Capacity Factor", "Utility-Scale Solar"]
+    },
+    {
+      "text": "New plants that combine solar and batteries had an average LCOE of $95/MWh without and $63/MWh with tax credits in 2025. Costs rose with battery size and duration. The average battery had 0.67 of the solar plant's capacity and lasted 3.4 hours.",
+      "kind": "number",
+      "page": 73,
+      "quote": "PV+battery projects had an LCOE of $95/MWh without and $63/MWh with tax credits",
+      "concepts": ["Hybrid Power Plant", "Levelized Cost of Energy", "Storage Duration"]
+    },
+    {
+      "text": "With idealized operation, adding batteries could raise the 2025 market value of co-located solar from $37 to $79/MWh, mostly through capacity value. The authors call this an upper bound: the model knows prices in advance, and actual revenue is expected to be lower.",
+      "kind": "number",
+      "page": 76,
+      "quote": "$37/MWh for standalone solar to $79/MWh for PV+battery projects",
+      "concepts": ["Hybrid Power Plant", "Market Value of Renewable Generation", "Ancillary Service"]
+    },
+    {
+      "text": "Solar capacity seeking interconnection fell 19% to 773 GW at the end of 2025, the second yearly decline in a row, with 126 GW of new entries. Of the solar in queues, 243 GW holds a draft or executed interconnection agreement, though the report notes many projects still withdraw after that.",
+      "kind": "number",
+      "page": 14,
+      "quote": "PV capacity seeking interconnection declined 19% to 773 GW",
+      "concepts": ["Interconnection Queue"]
+    },
+    {
+      "text": "Median operation and maintenance cost at utility-owned solar plants was about $11/kWac-year, or $7/MWh, in 2025 and has been stable since 2021. This covers plants of regulated utilities only and leaves out property tax, insurance, land royalties and overhead.",
+      "kind": "number",
+      "page": 36,
+      "quote": "have been stable since 2021 and were about $11/kWAC-year",
+      "concepts": ["Utility-Scale Solar"]
+    },
+    {
+      "text": "Concentrating solar thermal power has stalled in the US: the report knows of no new large-scale project under active development and no new PPA since 2011. California regulators rejected PG&E's proposal to end its contract with the Ivanpah plant, citing reliability; Ivanpah ran at a 20.4% capacity factor in 2025.",
+      "kind": "fact",
+      "page": 82,
+      "quote": "no new large-scale CSP projects are currently under active development in the U.S.",
+      "concepts": ["Concentrating Solar Power", "Capacity Factor"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Net value: value minus cost, by region",
+      "explanation": "Compare what a plant's output would cost to replace in the wholesale market (energy plus capacity) with its LCOE. A cheap region can still lose if its solar value is low, and a costly region can still win. State whether tax credits are included, because they can decide the sign."
+    },
+    {
+      "name": "Value factor separates shape from price level",
+      "explanation": "Divide solar's average value by the value of a flat 24-hour block in the same area. This removes changes in general price levels and leaves the effect of when and where solar produces. It tends to fall as solar's share grows, unless flexibility such as storage is added."
+    },
+    {
+      "name": "Technology gains against weaker sites",
+      "explanation": "Average capacity factors stopped rising after 2013 although trackers spread to 96% of new capacity. New plants moved to less sunny places, which offset the gain. A fleet average can stay flat while design improves."
+    },
+    {
+      "name": "Idealized value is a ceiling",
+      "explanation": "A battery model with perfect hindsight shows what a hybrid plant could earn at most as a price-taker. The gap to real revenue comes from forecast error, limited use of ancillary service markets and less flexible dispatch, so it should not be read as a revenue forecast."
+    }
+  ],
+  "limitations": [
+    "Cost estimates for 2024 and 2025 plants are preliminary, and LCOE for plants without reported output uses regional average capacity factors. The authors say findings may shift.",
+    "Battery cost trends conflict inside the report. The executive summary (page 4) says all-in battery cost increased to $413/kWh in 2025, while page 69 says it decreased from $463/kWh in 2024 to $412/kWh. No battery cost trend is given as a finding here for that reason.",
+    "The lowest regional net value of -$34/MWh is assigned to NYISO on page 11 and to ISO-NE on page 64.",
+    "New hybrid counts differ: 32 new plants plus 16 retrofits on page 22, but 32 plus 12 on page 66. Solar's share of new capacity is given as 47% on page 6 and 50% on pages 4 and 20, where page 20 counts plants above 1 MWac.",
+    "LCOE leaves out integration and wider transmission costs, and assumes a 35-year life, a 70/30 debt to equity ratio and a real cost of capital of 3.33%. It also uses last year's lower degradation rates; the authors say this year's rates would give slightly higher LCOE.",
+    "Market value is a modeled replacement cost at real-time prices, not project revenue. It leaves out renewable certificates and, for standalone solar, ancillary services.",
+    "PPA samples are small for recent years (40 contracts for 2025 plants). Contracts signed since 2024 are mostly with NV Energy or Public Service Company of New Mexico, or are NYSERDA certificate strike prices.",
+    "The report comments on no policy, so it does not say how changes to tax credits would affect these results. It is funded by the US Department of Energy."
+  ],
+  "implications": [
+    "Do not quote a national solar cost or value alone. In 2025, value ran from $23/MWh in ERCOT to $62/MWh in SPP among the organized markets, and LCOE without credits from $52/MWh in the non-ISO West to $84/MWh in PJM.",
+    "The national margin for 2024 plants ($3/MWh) is much smaller than the $20/MWh that tax credits took off their average LCOE ($57 against $37), so a change in credits or market prices could reverse it (inference).",
+    "PPA prices for plants starting in 2025 were mostly set years earlier and lag current offers. Use the offer indices from LevelTen and Trio alongside them.",
+    "When a hybrid project is justified by market value, ask what share of the idealized figure it is expected to earn.",
+    "Check output models for new plants against the lower first-year performance and the 1.5% to 1.8% yearly decline reported here."
+  ],
+  "concepts": [
+    "Utility-Scale Solar",
+    "Solar Economies of Scale",
+    "Solar Plant Degradation",
+    "Levelized Cost of Energy",
+    "Power Purchase Agreement",
+    "Market Value of Renewable Generation",
+    "Value Factor",
+    "Hybrid Power Plant",
+    "Renewable Curtailment",
+    "Capacity Factor",
+    "Capacity Accreditation",
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Energy Community Bonus",
+    "Interconnection Queue",
+    "Single-Axis Tracking",
+    "Inverter Loading Ratio",
+    "Negative Pricing",
+    "Storage Duration",
+    "Ancillary Service",
+    "Concentrating Solar Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Utility-Scale Solar",
+      "definition": "Large ground-mounted solar plants that sell to the bulk power system. Berkeley Lab draws the line at 5 MWac, while EIA-based totals often use 1 MWac.",
+      "aliases": ["utility-scale PV", "large-scale solar", "USS"]
+    },
+    {
+      "name": "Solar Economies of Scale",
+      "definition": "The fall in installed cost per unit of capacity as solar plants get larger.",
+      "aliases": ["solar scale economies"]
+    },
+    {
+      "name": "Solar Plant Degradation",
+      "definition": "The yearly decline in a whole solar plant's output with age, including module aging, equipment failures and soiling.",
+      "aliases": ["PV degradation", "solar degradation rate"]
+    },
+    {
+      "name": "Concentrating Solar Power",
+      "definition": "Solar plants that use mirrors to concentrate sunlight into heat, which then drives a turbine, in some cases with hours of thermal storage.",
+      "aliases": ["concentrating solar thermal power", "solar thermal power plant"]
+    }
+  ],
+  "entities": [
+    { "name": "Lawrence Berkeley National Laboratory", "kind": "organization" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "National Laboratory of the Rockies", "kind": "organization" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "New York Independent System Operator", "kind": "market" },
+    { "name": "ISO New England", "kind": "market" },
+    { "name": "LevelTen Energy", "kind": "company" },
+    { "name": "Trio", "kind": "company" },
+    { "name": "Pacific Gas and Electric", "kind": "company" },
+    { "name": "Joachim Seel", "kind": "person" },
+    { "name": "Julie Mulvaney Kemp", "kind": "person" }
+  ],
+  "references": [
+    { "title": "Queued Up: 2026 Edition Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025", "author": "Lawrence Berkeley National Laboratory", "year": 2026 },
+    { "title": "Identifying Barriers to Solar and Storage Hybrids", "author": "Seel et al.", "year": 2026 },
+    { "title": "Grid Value and Cost of Utility-Scale Wind and Solar: Potential Implications for Consumer Electricity Bills", "author": "Wiser et al.", "year": 2024 },
+    { "title": "System-level Performance and Degradation of 21 GW DC of Utility-Scale PV Plants in the United States", "author": "Bolinger et al.", "year": 2020 },
+    { "title": "Side-by-Side Comparison of Subhourly Clipping Models", "author": "M. J. Prilliman, J. M. F. Keith and W. B. Hobbs", "year": 2024 },
+    { "title": "Solar-to-Grid: Trends in System Impacts, Reliability, and Market Value in the United States with Data Through 2020", "author": "Lawrence Berkeley National Laboratory", "year": null }
+  ],
+  "open_questions": [
+    "Did battery costs at solar plants rise or fall in 2025? The executive summary and page 69 say opposite things; the data workbook should settle it.",
+    "Which market had the -$34/MWh net value, NYISO or ISO-NE?",
+    "How much of the weaker first-year performance of recent plants is real, and how much is model error or unreported curtailment?",
+    "What share of the $79/MWh idealized value do solar and battery plants actually earn?",
+    "Would solar's higher 2025 market value last if gas prices fell or solar's share kept growing?"
+  ]
+}

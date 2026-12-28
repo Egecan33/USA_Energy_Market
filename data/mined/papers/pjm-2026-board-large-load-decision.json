@@ -1,0 +1,224 @@
+{
+  "doc_id": "pjm-2026-board-large-load-decision",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "PJM's Board declines for now to restrict new large loads. It backs voluntary bring-your-own generation, earlier curtailment for load that brings none, and an accelerated backstop procurement, and asks whether to extend the price collar.",
+  "summary": "In this letter of January 16, 2026, the PJM Board of Managers closes the fast-track stakeholder process on large load additions, defined as 50 MW or more at one point of interconnection. It starts from the 2027/2028 capacity auction, which cleared short of the reliability requirement for the first time, 5.6% below the target reserve margin.\n\nThe Board chooses, for now, not to limit load growth through a load queue or other measures. Instead it directs staff to act on several fronts. Load forecasts get state review, checks for duplicate requests and a possible third-party review, in place for the 2027 forecast. Load that brings its own new generation can use an Expedited Interconnection Track, due by August 2026. Load growth that is not matched by new generation falls under \"connect and manage\": it would be curtailed before pre-emergency demand response is used, with rules due by the end of 2026. That load stays in the capacity market, because the Board says removing it would shift costs to existing consumers.\n\nPJM staff must also propose how to speed up and run a reliability backstop procurement, which the current tariff allows only after three short auctions in a row. The Board calls it a transitional measure and leaves price, term, quantity and cost allocation to be designed.\n\nThe letter questions the capacity market itself. A one-year commitment bought three years ahead has not produced enough bilateral contracting or price certainty for the investment needed, it says, and it orders a review of energy, reserve and capacity market incentives in the first half of 2026. On extending the price collar to the 2028/2029 and 2029/2030 auctions, the Board takes no position and asks for comments.",
+  "why_it_matters": "It sets PJM's direction on who carries the reliability risk of data center growth: load without matching new supply would be curtailed earlier, while still paying for capacity. It also puts on record the Board's view that a one-year commitment bought three years ahead may not, on its own, justify new investment.",
+  "signal": 4,
+  "pillars": ["capacity-adequacy", "demand-load-growth"],
+  "question": "After the Critical Issue Fast Path process, how will PJM integrate large load additions while its capacity auctions clear short of the reliability requirement?",
+  "method": "A decision letter, not a study. The Board reviewed proposals presented at Stage 4 of the stakeholder process and combined parts of several, crediting the sponsors. Appendices B and C reproduce features of the PJM staff proposal, and Appendix D lists questions on the price collar. No supporting analysis is included. All 14 pages were read.",
+  "findings": [
+    {
+      "text": "PJM's 2027/2028 Base Residual Auction cleared 5.6% short of the target reserve margin. The Board says this was the first time the RTO cleared short of its reliability requirement, and calls the trend unacceptable.",
+      "kind": "number",
+      "page": 1,
+      "quote": "The 2027/2028 BRA cleared 5.6% short of our target reserve margin",
+      "concepts": ["Base Residual Auction", "Planning Reserve Margin", "Reliability Requirement"]
+    },
+    {
+      "text": "In January 2026 the PJM Board was not, at that time, acting to restrict new load, whether through a dedicated load interconnection queue or other limits. It points to federal and state interest in connecting large loads quickly and to state jurisdiction over retail load.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "the Board is not taking action to restrict the interconnection of new load through the creation of a dedicated load interconnection queue or through other limiting measures",
+      "concepts": ["Large Load Interconnection", "Load Interconnection Queue", "Large Load"]
+    },
+    {
+      "text": "For the rules that follow from this process, the PJM Board proposes to define a large load addition as an individual addition of 50 MW or more at a single point of interconnection. Utilities and load-serving entities may ask for smaller loads to be considered case by case.",
+      "kind": "number",
+      "page": 2,
+      "quote": "individual additions of load at or above 50 MW at a single Point of Interconnection",
+      "concepts": ["Large Load", "Point of Interconnection"]
+    },
+    {
+      "text": "PJM's load forecast rules will ask transmission owners whether large load requests without an Electric Service Obligation or construction commitment duplicate requests made elsewhere. If the number of duplicate sites and megawatts, or a sufficient explanation, is not supplied, all such requests are removed from the forecast.",
+      "kind": "mechanism",
+      "page": 10,
+      "quote": "If the submitter does not provide the number of sites and megawatts, or further sufficient justification and explanation, then all such requests will be removed from the forecast.",
+      "concepts": ["Duplicate Load Request", "Load Adjustment", "Electric Service Obligation", "Long-Term Load Forecast"]
+    },
+    {
+      "text": "Without better data from the utility, PJM's large load forecast uses defaults: a three-year ramp and a historical utilization factor of typically 70%. For delivery years covered by a capacity auction in that forecast cycle, a load needs a construction commitment or electric service contract plus a verifiable financial commitment to be considered. Loads due later, but within eight years, need project milestones if they lack a construction commitment, and may be derated.",
+      "kind": "mechanism",
+      "page": 11,
+      "quote": "PJM uses default historical factor (typically 70%) unless EDC/LSE provides supporting data",
+      "concepts": ["Data Center Utilization", "Load Adjustment", "Long-Term Load Forecast"]
+    },
+    {
+      "text": "PJM's Board supports voluntary Bring Your Own New Generation, in which load-serving entities, large loads or states add new generation to offset load additions, measured by ELCC. PJM deals with load-serving entities, so states decide how such frameworks apply to individual retail customers. The Board encourages this route but does not require it.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "bring their own incremental generation to the system to offset, on an ELCC-measured basis, their load additions",
+      "concepts": ["Bring Your Own Generation", "Effective Load Carrying Capability", "Load-Serving Entity"]
+    },
+    {
+      "text": "The Expedited Interconnection Track in the PJM staff proposal takes projects above 250 MW UCAP of any fuel type, including storage, backed by evidence that the state will expedite permitting and siting. Generation contracted with a load must have an accredited capacity value at least equal to that load. Generation without such a contract is also eligible, but with higher readiness deposits. It caps applications at 10 projects a year, takes them in order of receipt and gives a time frame of 10 months from application. Projects must operate within three years of applying, though milestones can be extended under existing procedures.",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "requests must be for large scale generation greater than 250 MW (UCAP)",
+      "concepts": ["Expedited Interconnection Track", "Unforced Capacity", "Generator Interconnection"]
+    },
+    {
+      "text": "Projects on PJM's proposed expedited track pay a $500,000 nonrefundable study deposit and a readiness deposit of $10,000 per MW if paired with load or $20,000 per MW if not. Each pays all of its own network upgrade costs, with no sharing, and must show three years of control over the whole site when it applies.",
+      "kind": "number",
+      "page": 13,
+      "quote": "EIT resources are responsible for 100% of all identified required network upgrades",
+      "concepts": ["Expedited Interconnection Track", "Commercial Readiness Deposit", "Network Upgrade", "Site Control"]
+    },
+    {
+      "text": "Under PJM's planned connect-and-manage approach, load growth not offset by new generation would be curtailed before pre-emergency demand response is deployed. The Board says this protects demand response from heavy use and gives new load a reason to secure capacity or offer flexibility. It finds it reasonable for data centers to use backup generators or cut demand for a limited number of hours a year. The approach follows proposals from the PJM Legislators Collaborative with NRDC and from the Joint Consumer Advocates.",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "the incremental demand associated with such load growth would be subject to curtailment prior to the deployment of pre-emergency Demand Response",
+      "concepts": ["Connect and Manage", "Demand Response", "Pre-Emergency Load Management Reduction", "Load Flexibility"]
+    },
+    {
+      "text": "PJM can set how much load must be cut, but it cannot order individual retail customers to curtail. Transmission owners, and load-serving entities with direct customer relationships, choose which loads. PJM will set an allocation framework and intends to explore basing shares on each party's contribution to the reserve shortfall.",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "PJM does not have authority to direct individual retail loads to curtail demand",
+      "concepts": ["Firm Load Shed", "Connect and Manage", "Load-Serving Entity"]
+    },
+    {
+      "text": "Connect-and-manage load stays in PJM's capacity market. The Board argues that the system is expected to tighten so much that taking this load out would be unlikely to bring prices below point A on the demand curve, and would instead let large new loads avoid capacity costs and shift them to existing consumers. It reserves the right to revisit this when designing the backstop.",
+      "kind": "opinion",
+      "page": 5,
+      "quote": "Removing such load from the market would instead result in large new loads avoiding capacity costs altogether, with those costs shifted to existing consumers.",
+      "concepts": ["Connect and Manage", "Capacity Market", "Cost Shifting", "Variable Resource Requirement Curve"]
+    },
+    {
+      "text": "PJM's tariff at the time allowed a backstop capacity procurement only after three consecutive auctions clear short. The Board directs staff to propose how to accelerate and run one, with awards specifying price, term and quantity and volume set to the full reliability requirement. It says the existing rules lack detail, does not want PJM to be a long-term buyer, and asks for further study of ideas from Constellation, Talen, CPower, Google, Amazon and Microsoft.",
+      "kind": "fact",
+      "page": 5,
+      "quote": "if the system clears short of the reliability requirement for three consecutive capacity auctions",
+      "concepts": ["Reliability Backstop Auction", "Reliability Requirement", "Capacity Market"]
+    },
+    {
+      "text": "On who pays for a PJM backstop procurement, the Board gives no final answer. Staff are to consider assigning costs to load-serving entities that are short because of load growth in their areas. Those entities could then pass the costs to new loads under state law.",
+      "kind": "mechanism",
+      "page": 6,
+      "quote": "including consideration of mechanisms that assign costs to those LSEs that are short as a result of incremental load growth within their service areas",
+      "concepts": ["Cost Causation", "Reliability Backstop Auction", "Load-Serving Entity"]
+    },
+    {
+      "text": "PJM's Board says the one-year capacity commitment bought three years ahead has not produced enough bilateral contracting or price certainty for the new investment needed. Its evidence is the large amount of new resources with signed interconnection agreements that are not moving quickly to construction despite historically high capacity prices.",
+      "kind": "opinion",
+      "page": 6,
+      "quote": "the current framework of a one-year capacity commitment procured three years forward has not produced a sufficient level of bilateral contracting or price certainty",
+      "concepts": ["Capacity Market", "Reliability Pricing Model", "Bilateral Capacity Contract"]
+    },
+    {
+      "text": "The Board took no position in January 2026 on extending PJM's capacity price collar, a $325 cap and $175 floor adjusted for ELCC changes, to the 2028/2029 and 2029/2030 auctions. It says a collar may hide the clearing price and weaken entry signals, but also that there are legitimate questions about whether the market alone can bring new supply without longer-term contracts. Comments were due before January 30, 2026.",
+      "kind": "number",
+      "page": 14,
+      "quote": "The existing price collar includes a price cap of $325 and a price floor of $175 adjusted for ELCC changes before each auction.",
+      "concepts": ["Capacity Market", "Base Residual Auction", "Effective Load Carrying Capability"]
+    },
+    {
+      "text": "The PJM Board points to state-led work on new supply as important, including a joint proposal to support bring-your-own generation from the governors of Pennsylvania, Virginia, New Jersey and Maryland with the Data Center Coalition, Exelon and PPL. It notes that PJM cannot carry out such measures directly because they fall outside FERC's jurisdiction.",
+      "kind": "fact",
+      "page": 4,
+      "quote": "fall outside the jurisdiction of FERC and are not actions that PJM can implement directly",
+      "concepts": ["Bring Your Own Generation", "Resource Adequacy Jurisdiction"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Bring supply or accept earlier curtailment",
+      "explanation": "The Board does not ration access to the grid. It sorts load growth by whether new accredited generation comes with it. Growth that is matched reduces its curtailment risk, and growth that is not matched connects but stands ahead of demand response in the order of cuts."
+    },
+    {
+      "name": "PJM sets the quantity, others pick the customers",
+      "explanation": "PJM's authority reaches load-serving entities and transmission owners, not retail customers. It can size a load cut, allocate it and assign wholesale costs. States, transmission owners and load-serving entities decide which customers are cut and who bears the cost at retail."
+    },
+    {
+      "name": "Signal length against asset life",
+      "explanation": "A price for one delivery year, set three years ahead, is short compared with the life of a power plant. The Board's view is that it was meant to inform bilateral contracts, and that without those contracts it may not provide revenue stable enough to justify new investment."
+    }
+  ],
+  "limitations": [
+    "The Board calls its capacity market actions interim measures that may be refined or revisited, so this letter is a snapshot of January 2026.",
+    "The letter states directions, not final rules. Several items still need stakeholder review, tariff language and any required FERC filing, and the letter does not show what was later filed or approved.",
+    "The Board gives no analysis behind its main judgments, including the claim that removing connect-and-manage load would not lower prices below point A. The amount of load or cost affected is not quantified.",
+    "PJM's Board is assessing a market that PJM itself runs, and the signatory is both Board chair and interim chief executive. Several elements come from interested parties, among them generators, data center companies and consumer advocates.",
+    "The price collar figures of $325 and $175 are printed without a unit.",
+    "Appendix C reproduces the staff proposal for the expedited track. The Board says language changes may still be reviewed with stakeholders, so terms such as the 250 MW threshold and the deposits could change.",
+    "The competing proposals and the letters listed in Appendix A are not reproduced, so the arguments against the Board's choices cannot be weighed from this document."
+  ],
+  "implications": [
+    "Miner's inference: for a large load in PJM, the value of contracting new generation now includes a better place in the curtailment order as well as an energy or capacity hedge.",
+    "Miner's inference: the expedited track suits a small number of large projects that are already well advanced, given the 250 MW floor, the 10-project cap, full site control and the three-year deadline.",
+    "Miner's inference: stricter checks on duplicate and uncommitted requests could lower forecast load, and with it the capacity PJM buys, without any change in real demand.",
+    "Miner's inference: a backstop procurement and a price collar both reduce the role of the auction price, so a view on PJM capacity prices should cover these decisions as well as supply and demand."
+  ],
+  "concepts": [
+    "Large Load",
+    "Bring Your Own Generation",
+    "Expedited Interconnection Track",
+    "Connect and Manage",
+    "Demand Response",
+    "Pre-Emergency Load Management Reduction",
+    "Reliability Backstop Auction",
+    "Capacity Market",
+    "Reliability Pricing Model",
+    "Base Residual Auction",
+    "Reliability Requirement",
+    "Planning Reserve Margin",
+    "Variable Resource Requirement Curve",
+    "Effective Load Carrying Capability",
+    "Long-Term Load Forecast",
+    "Load Adjustment",
+    "Duplicate Load Request",
+    "Cost Causation",
+    "Cost Shifting",
+    "Bilateral Capacity Contract",
+    "Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bring Your Own Generation",
+      "definition": "An arrangement in which a new large load, or the entity serving it, adds new generation to the grid to offset its demand, often in return for faster connection or lower curtailment risk.",
+      "aliases": ["BYOG", "BYONG", "Bring Your Own New Generation"]
+    }
+  ],
+  "entities": [
+    { "name": "PJM Board of Managers", "kind": "organization" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "David Mills", "kind": "person" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "Monitoring Analytics", "kind": "company" },
+    { "name": "2027-2028 Base Residual Auction", "kind": "event" },
+    { "name": "2028-2029 Base Residual Auction", "kind": "event" },
+    { "name": "2029-2030 Base Residual Auction", "kind": "event" },
+    { "name": "PJM Capacity Price Collar", "kind": "law" },
+    { "name": "Reliability Backstop Procurement", "kind": "law" },
+    { "name": "PJM Load Analysis Subcommittee", "kind": "organization" },
+    { "name": "Federal Power Act Section 205", "kind": "law" },
+    { "name": "Data Center Coalition", "kind": "organization" },
+    { "name": "Natural Resources Defense Council", "kind": "organization" },
+    { "name": "Exelon", "kind": "company" },
+    { "name": "PPL Corporation", "kind": "company" },
+    { "name": "Constellation Energy", "kind": "company" },
+    { "name": "Talen Energy", "kind": "company" },
+    { "name": "CPower Energy", "kind": "company" },
+    { "name": "Google", "kind": "company" },
+    { "name": "Amazon", "kind": "company" },
+    { "name": "Microsoft", "kind": "company" },
+    { "name": "Pennsylvania Public Utility Commission", "kind": "agency" }
+  ],
+  "references": [
+    { "title": "State Frameworks Are Critical To Addressing PJM Affordability", "author": "Asim Z. Haque", "year": null },
+    { "title": "PJM Manual 34, Section 8.6.4", "author": "PJM Interconnection", "year": null },
+    { "title": "PJM Board Letter Regarding Implementation of Critical Issue Fast Path Process for Large Load Additions", "author": "PJM Board of Managers", "year": null },
+    { "title": "Several Governors' Letter Regarding Critical Issue Fast Path - Large Load Additions", "author": null, "year": null },
+    { "title": "PJM Legislators' Collaborative Letter Regarding Critical Issue Fast Path - Large Load Additions", "author": "PJM Legislators' Collaborative", "year": null }
+  ],
+  "open_questions": [
+    "How will curtailment be allocated among load-serving entities, and will states and transmission owners apply it to the large loads that caused the shortfall?",
+    "Who will pay for the backstop procurement, for how long, and at what volume?",
+    "Will the price collar be extended, and at what level?",
+    "What will the 2026 review of energy, reserve and capacity market incentives recommend, and will PJM move away from a one-year commitment?",
+    "How much forecast load will be removed or derated under the new checks on duplicate and uncommitted requests?"
+  ]
+}

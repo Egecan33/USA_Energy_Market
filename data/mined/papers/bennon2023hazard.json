@@ -1,0 +1,379 @@
+{
+  "doc_id": "bennon2023hazard",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "In 1,269 federal environmental impact statements, mostly decided in 2010-2018, privately backed projects finished faster, while construction, restrictive-state and permitting-dashboard projects took longer; the evidence is descriptive.",
+  "summary": "The paper measures how long federal agencies take to complete environmental impact statements (EISs) under the National Environmental Policy Act, from Notice of Intent to Record of Decision. It uses 1,269 EISs collected by the Council on Environmental Quality, 1,161 of them with a Record of Decision dated between January 2010 and June 2018. Among completed cases the mean was about 4.5 years and the median 3.6 years.\n\nA Cox proportional hazards model relates duration to five yes-or-no traits. Privately backed projects had almost twice the completion rate of others, an advantage that shows up while the draft and final statements are written, not in the final step to a decision. Construction projects were slower in every phase. Projects in five states with restrictive environmental laws were slower, mainly between the final statement and the decision, even after controlling for how the state voted in 2016. Projects on the federal permitting dashboard, a tool meant to speed reviews, were slower, but there were only 29 and the authors say selection of large projects may explain it. A supplemental statement had no significant effect overall.\n\nIn a subset of 556 EISs, longer documents went with longer permitting, including the phase after the document was finished, so very long \"defensive\" statements do not appear to shorten the last phase. Two side analyses follow. Decisions rose about 83% per week between the 2016 election and the inauguration. Under the 2009 stimulus, agencies largely picked projects whose EIS was already complete, which the authors argue may favor projects with low expected returns.\n\nThe authors call the study descriptive and note that a Record of Decision does not mean construction starts.",
+  "why_it_matters": "It puts measured durations behind a debate that, the authors say, has little empirical basis. The authors suggest that permit time may depend less on project complexity than on conflict among stakeholders. The results also call for caution about two remedies: dashboard projects were not faster, and the authors say it is unclear whether shorter documents would cut permitting time.",
+  "signal": 4,
+  "pillars": [
+    "federal-policy-tax",
+    "transmission-interconnection",
+    "regulation-institutions"
+  ],
+  "question": "How long do federal environmental impact statements take from Notice of Intent to Record of Decision, and which project traits are associated with faster or slower completion?",
+  "method": "Descriptive survival analysis of 1,269 EISs with a completed final EIS, collected by the Council on Environmental Quality; 108 lacked a Record of Decision and are treated as right-censored. Cox proportional hazards regressions, for the whole process and by phase, use five categorical variables coded by the authors: construction, private backing, restrictive state (California, Massachusetts, Minnesota, New York, Washington), federal permitting dashboard, and supplemental EIS. Added tests cover page counts (556 EISs), state political lean (1,091 observations), and a negative binomial regression of decisions per week. Schoenfeld residuals did not reject proportional hazards. There is no causal identification.",
+  "findings": [
+    {
+      "text": "For the 1,161 EISs with a Record of Decision, the mean time from Notice of Intent to decision was about 4.5 years, the median 3.6 years and the standard deviation 3.1 years, with a range of 0.29 to 24.21 years. The mean for all 1,269 permits, including unfinished ones, was 4.90 years (pp.8-10).",
+      "kind": "number",
+      "page": 8,
+      "quote": "the mean completion time was 4.5 years, and the median was 3.6 years",
+      "concepts": [
+        "Environmental Impact Statement",
+        "Record of Decision"
+      ]
+    },
+    {
+      "text": "Most of the time goes into drafting. On average the draft EIS took 2.6 years, the step from draft to final EIS 1.5 years, and the step from final EIS to Record of Decision 0.43 years.",
+      "kind": "number",
+      "page": 9,
+      "quote": "the average time to complete a Draft EIS was 2.6 years",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "Privately backed projects had a hazard ratio of 199% (coefficient 0.689): almost twice the chance of completing an EIS in a given period, relative to other permits. Their mean was 3.66 years, against 4.90 for all permits on the same basis. The effect is significant for the draft and final EIS phases but not from final EIS to decision, so the gain is in document preparation.",
+      "kind": "number",
+      "page": 14,
+      "quote": "those projects have almost twice the probability of completing an EIS in a given time period relative to the other permits in our dataset",
+      "concepts": [
+        "Environmental Impact Statement",
+        "Cox Proportional Hazards Model"
+      ]
+    },
+    {
+      "text": "Private projects are about 15% of the data, mostly energy projects or license renewals. The authors had expected energy permits such as power plants, transmission lines and pipelines to take longer, and their estimates did not support that. The sample does not report transmission lines separately (pp.9, 16).",
+      "kind": "fact",
+      "page": 9,
+      "quote": "Those constitute about 15% of the data set, mostly for energy-sector projects or license renewals.",
+      "concepts": [
+        "Environmental Impact Statement",
+        "Federal Permitting Nexus"
+      ]
+    },
+    {
+      "text": "Construction projects had a hazard ratio of 72% (coefficient -0.330) and a mean of 5.21 years over all permits. Construction is the only trait significant in every phase. Department of Transportation EISs, almost all major public works, averaged 7.15 years. The authors suggest, without testing it, that more stakeholder engagement, opposition and litigation risk drive this, not necessarily greater environmental impact (pp.10-16).",
+      "kind": "number",
+      "page": 15,
+      "quote": "Only construction was significant, with a negative coefficient, for each phase of the permitting process",
+      "concepts": [
+        "Environmental Impact Statement",
+        "Cox Proportional Hazards Model"
+      ]
+    },
+    {
+      "text": "Projects in the five restrictive states had a hazard ratio of 87% (coefficient -0.140). By phase, the effect is significant only between the final EIS and the decision. It holds when the state's 2016 presidential vote is added (-0.230), so the authors point to state environmental law, not politics. The link must be indirect, because federal permits follow NEPA and not state law (pp.13-17, 27).",
+      "kind": "number",
+      "page": 15,
+      "quote": "They instead are negative and significant only between the completion of the final EIS and the ROD.",
+      "concepts": [
+        "Environmental Impact Statement",
+        "Record of Decision"
+      ]
+    },
+    {
+      "text": "Projects on the federal permitting dashboard, created under the FAST-41 law of 2015 to improve coordination, took longer (coefficient -0.455). Only 29 of the 1,269 permits were on it, and the authors say the result may reflect selection, if very large projects or ones affecting many stakeholders were chosen for it.",
+      "kind": "number",
+      "page": 18,
+      "quote": "due to selection bias if projects included in the federal permitting dashboard are selected because they are very large, impact multiple stakeholders",
+      "concepts": [
+        "Federal Permitting Dashboard",
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "The authors expected projects crossing several states to take longer because of coordination, and found no such relationship. They read this as a sign that permit time may depend less on the complexity of a project or its stakeholder network than on conflict between stakeholder groups. The coefficient for this test is not reported.",
+      "kind": "opinion",
+      "page": 17,
+      "quote": "we did not find a relationship between mutli-state projects and longer permit durations",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "A supplemental EIS had no statistically significant effect on total duration. It went with a shorter drafting phase and a longer final phase, but only 30 permits had one.",
+      "kind": "number",
+      "page": 18,
+      "quote": "did not have a statistically significant impact on overall permit duration, although it was significant in several phases",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "Final EISs in the 556-case page-count subset averaged 673 pages in the main body and 1,693 with appendices, against a 150-page main-body limit in the council's 1978 guidance. More pages went with longer total time and a longer final phase, so \"defensive\" length does not appear to speed the end of the process. The authors add that length may still reduce later litigation, and that it is not clear a shorter document would cut time for a given project (pp.19-21, 26-27).",
+      "kind": "number",
+      "page": 21,
+      "quote": "EIS’s that have very high page counts are not effective in reducing permitting times in the later phases of the process",
+      "concepts": [
+        "Defensive Environmental Review",
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "Once total page count is added to the model, construction and restrictive-state effects lose significance, while private backing (0.473) and the dashboard (-0.611) keep theirs. The authors say this is because the traits are correlated with longer documents; private projects finish faster regardless of page count (pp.21-22).",
+      "kind": "number",
+      "page": 21,
+      "quote": "Several categorical variables lose significance when total page counts are included.",
+      "concepts": [
+        "Cox Proportional Hazards Model",
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "EISs are the rare, heavy end of NEPA review: agencies prepare about 170 a year, against about 10,000 environmental assessments and 100,000 categorical exclusions. The paper cites 1,776 EISs in 1976 and 577 in 1984, and its own data hold 120-167 a year (pp.3, 5).",
+      "kind": "number",
+      "page": 5,
+      "quote": "Agencies prepare approximately 170 EISs, 10,000 EAs, and apply categorical exclusions to approximately 100,000 CEs to federal actions annually.",
+      "concepts": [
+        "Environmental Impact Statement",
+        "Categorical Exclusion",
+        "Environmental Assessment"
+      ]
+    },
+    {
+      "text": "A 2014 Government Accountability Office study found that most agencies did not track what NEPA reviews cost them directly. One exception: the Department of Energy reported $220 million in contractor costs for 38 EISs in 2003-2012. The authors judge that such direct costs are likely small next to the indirect cost of delay and uncertainty, which they do not measure (pp.4, 18).",
+      "kind": "number",
+      "page": 4,
+      "quote": "it spent $220 million in contractor costs on 38 EISs between 2003 and 2012",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "Decisions averaged 2.94 a week. The expected number was about 83% higher per week between the 2016 election and the inauguration, and 31% lower afterward. The 55 projects decided in the transition had spent nearly 5.8 years in permitting on average. The authors decline to conclude that the Trump administration was slower overall, because the data cover less than 1.5 years of it and hold only one presidential transition (pp.22-24, 27).",
+      "kind": "number",
+      "page": 23,
+      "quote": "show an increase in the expected number of RODs of approximately 83%",
+      "concepts": [
+        "Record of Decision"
+      ]
+    },
+    {
+      "text": "The 2009 stimulus appears not to have sped up EISs. The final report in November 2011 listed 841 complete and 18 pending, but the authors see evidence that very few were completed under the program: projects that already had an EIS were selected. The authors argue this is a possible adverse selection problem: governments had passed over those projects before, so they were more likely to have lower expected returns (pp.25-28).",
+      "kind": "opinion",
+      "page": 26,
+      "quote": "For projects requiring an EIS, “shovel ready” essentially meant “NEPA compliant.”",
+      "concepts": [
+        "Environmental Impact Statement"
+      ]
+    },
+    {
+      "text": "A Record of Decision is not the end of a project's risk. It can select the no-build option, and lawsuits, budgets or politics can delay the action afterward. The US 70 Havelock Bypass in North Carolina spent about 24 years in permitting, was sued 13 days after its decision and could proceed only after a settlement 16 months later. Delay inside the EIS window can also come from other permits, funding or politics, so EIS duration is not a measure of NEPA alone (pp.6-8, 10, 24-25).",
+      "kind": "mechanism",
+      "page": 8,
+      "quote": "does not automatically mean that the action may proceed",
+      "concepts": [
+        "Record of Decision",
+        "Environmental Impact Statement"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Conflict over complexity",
+      "explanation": "The authors' reading of the multi-state result: permit time may be driven less by how complex a project or its stakeholder network is and more by conflict between stakeholder groups. Projects spanning several states were not slower, while construction projects, which attract more opposition, were."
+    },
+    {
+      "name": "Concentrated interest speeds the paperwork",
+      "explanation": "A private sponsor bears the cost of delay directly, while delay on public projects is borne mainly by taxpayers. The authors expected this to speed permits and found faster drafting, but no significant gain in the last step from final statement to decision."
+    },
+    {
+      "name": "Defensive documentation",
+      "explanation": "The threat of a court challenge leads agencies to add pages that cover every possible topic. In these data longer documents went with longer total time and a longer final phase. High page counts may be a sign of conflict, not only a cause of delay."
+    },
+    {
+      "name": "Shovel-ready selection",
+      "explanation": "If money must be spent fast and new permits are slow, funds go to projects that already hold permits but that nobody chose to fund before. Speed of approval then selects for lower expected value."
+    },
+    {
+      "name": "Hazard ratio is not average duration",
+      "explanation": "A hazard ratio compares the chance of finishing in a given period among cases still open. With unfinished cases in the data it does not convert directly into a difference in average years: 199% for private projects goes with a mean of 3.66 years, not half the overall mean."
+    }
+  ],
+  "limitations": [
+    "The study is descriptive. It has no measure of a project's environmental impact, size or opposition, so the associations may reflect what kinds of projects fall in each group.",
+    "The model explains little of the variation in duration: the reported R-squared is 0.061 for the full process.",
+    "Data cover only EISs, less than 1% of federal permitting actions, completed in 2010-2018. The authors cannot study trends beyond that window. The paper mentions later reform laws and rule changes but does not evaluate them.",
+    "The dashboard (29 cases) and supplemental EIS (30 cases) results rest on few observations, and the authors' outlier test shows them to be more sensitive to single cases.",
+    "The text compares private (3.66 years) and construction (5.21 years) averages, which include unfinished permits, with the 4.47-year average for completed permits only. The like-for-like average is 4.90 years (Tables 1 and 2).",
+    "Page-count averages differ inside the paper: 661 pages plus 1,042 of appendices on p.3, against 673 plus 1,020 on pp.9 and 19. Table 2 lists 191 private projects and Table 3 lists 190.",
+    "The authors had litigation data but did not use it in the regressions because it is self-reported, so explanations based on litigation are conjecture."
+  ],
+  "implications": [
+    "For schedules, the 3.6-year median and the long tail matter as well as the 4.5-year mean, and the clock used here stops at the decision, before lawsuits or construction.",
+    "Crossing state lines was not associated with longer federal review in these data, which bears on interstate infrastructure, but the paper does not test transmission lines on their own.",
+    "The dashboard result should not be read as an effect of the program, since the authors name selection as a likely reason.",
+    "Page limits are not shown to save time: the authors say it is unclear that fewer pages would shorten a given review."
+  ],
+  "concepts": [
+    "Environmental Impact Statement",
+    "Record of Decision",
+    "Cox Proportional Hazards Model",
+    "Federal Permitting Dashboard",
+    "Defensive Environmental Review",
+    "Categorical Exclusion",
+    "Environmental Assessment",
+    "Federal Permitting Nexus",
+    "Project Certainty"
+  ],
+  "new_concepts": [
+    {
+      "name": "Record of Decision",
+      "definition": "The document that closes a federal environmental impact statement process, stating the alternative the agency selected, which may be no action. It does not prevent later litigation or guarantee construction.",
+      "aliases": [
+        "NEPA Record of Decision"
+      ]
+    },
+    {
+      "name": "Cox Proportional Hazards Model",
+      "definition": "A survival analysis method that estimates how traits change the chance of an event, such as permit completion, in a given period among cases still open. It handles unfinished cases and needs no assumed baseline shape.",
+      "aliases": [
+        "Cox regression",
+        "hazard analysis",
+        "proportional hazards model"
+      ]
+    },
+    {
+      "name": "Federal Permitting Dashboard",
+      "definition": "A federal tracking resource created under the 2015 FAST-41 law to improve coordination and accountability in environmental reviews of large or complex infrastructure projects.",
+      "aliases": [
+        "permitting dashboard",
+        "FAST-41 dashboard"
+      ]
+    },
+    {
+      "name": "Defensive Environmental Review",
+      "definition": "Expanding an environmental study to cover every possible topic so that it can withstand an expected court challenge.",
+      "aliases": [
+        "litigation proofing",
+        "defensive EIS"
+      ]
+    },
+    {
+      "name": "Categorical Exclusion",
+      "definition": "The lightest level of NEPA review, for types of federal action expected to have no significant environmental effect, so that no further assessment is needed.",
+      "aliases": [
+        "CatEx",
+        "NEPA categorical exclusion"
+      ]
+    },
+    {
+      "name": "Environmental Assessment",
+      "definition": "The middle level of NEPA review, used when impacts are uncertain. It ends in a finding of no significant impact or leads to a full environmental impact statement.",
+      "aliases": [
+        "NEPA environmental assessment",
+        "finding of no significant impact"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Michael Bennon",
+      "kind": "person"
+    },
+    {
+      "name": "Daniel De La Hormaza",
+      "kind": "person"
+    },
+    {
+      "name": "R. Richard Geddes",
+      "kind": "person"
+    },
+    {
+      "name": "National Environmental Policy Act",
+      "kind": "law"
+    },
+    {
+      "name": "Council on Environmental Quality",
+      "kind": "agency"
+    },
+    {
+      "name": "Government Accountability Office",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Interior",
+      "kind": "agency"
+    },
+    {
+      "name": "Bureau of Land Management",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Agriculture",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Defense",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Transportation",
+      "kind": "agency"
+    },
+    {
+      "name": "Fixing America's Surface Transportation Act",
+      "kind": "law"
+    },
+    {
+      "name": "American Recovery and Reinvestment Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "Environmental Impact Statement Timelines (2010-2017)",
+      "author": "Council on Environmental Quality",
+      "year": 2018
+    },
+    {
+      "title": "How long does it take to prepare an environmental impact statement?",
+      "author": "P. DeWitt and C. A. DeWitt",
+      "year": 2008
+    },
+    {
+      "title": "Infrastructure costs",
+      "author": "L. Brooks and Z. Liscow",
+      "year": 2019
+    },
+    {
+      "title": "Little information exists on NEPA analyses",
+      "author": "Government Accountability Office",
+      "year": 2014
+    },
+    {
+      "title": "Presidential and Judicial Politics in Environmental Litigation",
+      "author": "D. E. Adelman and R. L. Glicksman",
+      "year": 2018
+    },
+    {
+      "title": "Achieving the 150-page environmental impact statement (and the 15-page environmental assessment)",
+      "author": "S. Smillie and L. Swartz",
+      "year": 1997
+    },
+    {
+      "title": "Environmental and social risks: defensive national environmental policy act in the US forest service",
+      "author": "M. J. Mortimer and others",
+      "year": 2011
+    },
+    {
+      "title": "Has NEPA become a dead issue? Preliminary results of a comprehensive study of NEPA litigation",
+      "author": "P. G. Kent and J. A. Pendergrass",
+      "year": 1986
+    },
+    {
+      "title": "Regression models and life-tables",
+      "author": "D. R. Cox",
+      "year": 1972
+    }
+  ],
+  "open_questions": [
+    "How often litigation or stakeholder engagement occurs for construction permits, and whether it explains their longer durations; the authors ask for more research on this (p.16).",
+    "Why projects in restrictive states slow down only after the final EIS: larger opposition, litigation threat, or state reviews of part of the project (p.17)?",
+    "Would shorter documents reduce permitting time for the same project, or only raise litigation risk later (pp.26-27)?",
+    "Do spikes in decisions occur at other presidential transitions? The data contain only one (p.27).",
+    "What does a year of delay cost? The paper says longer permits cannot be tied to a specific rate of cost increase (p.18)."
+  ]
+}

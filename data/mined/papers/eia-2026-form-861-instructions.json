@@ -1,0 +1,332 @@
+{
+  "doc_id": "eia-2026-form-861-instructions",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "EIA-861 defines what US electricity sales, revenue, customer, reliability and efficiency data mean: full-service, energy-only and delivery-only sales sit in separate parts that must not simply be added.",
+  "summary": "These are EIA's filing instructions for Form EIA-861, the Annual Electric Power Industry Report. The form is mandatory for utilities, power marketers, energy service providers, efficiency program administrators, transmission entities and third-party solar owners. Each operating company reports for itself, not through its holding company, by April 30 after the end of the year.\n\nMost of the value lies in the definitions. Sales to ultimate customers are split four ways: Part A for bundled service, Part B for energy only, Part C for delivery only and Part D for bundled sales by retail providers, typically in Texas. Total sales equal Parts A, B and D; Part C repeats energy that another company supplied. Revenue is gross, including taxes, fees and fuel adjustments, and includes unbilled revenue. Customer counts are the average of 12 month-end counts. Data centers and crypto mining belong to the commercial sector, irrigation to the industrial one.\n\nOther schedules carry similar traps. Total losses are a balancing item. Reliability indices come in versions with and without major events and by different methods. Efficiency savings are gross, annualized and limited to new participants, and ten named state or regional administrators report in place of the utilities. Demand response has a potential and an actual figure. Solar net metering capacity may be entered in AC or DC.\n\nThe opening pages set disclosure terms: some power marketer data are protected for nine months after the reporting year, contact details are protected, and other data may be released by company.",
+  "why_it_matters": "Average prices, retail choice shares, reliability rankings and efficiency savings built on EIA-861 depend on these definitions. Adding all four sales parts double counts energy, and comparing reliability or solar figures without checking the method or the unit can mislead.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "retail-affordability",
+    "reliability-resilience",
+    "demand-load-growth"
+  ],
+  "question": "Who must file Form EIA-861, and exactly how are electricity sales, revenue, customers, losses, reliability, demand-side programs, meters and distributed generation defined, reported and disclosed?",
+  "method": "Read all 20 pages of the instructions. The document is a reporting manual with no data or results. Findings describe what respondents are told to report, not how accurately they do it.",
+  "findings": [
+    {
+      "text": "Form EIA-861 is mandatory for electric power industry entities, including utilities, demand-side program managers, wholesale power marketers, energy service providers, power producers, transmission owners and operators, and third-party owners of solar. Data are collected per operating company, not per holding company, and are due by April 30 after the end of the calendar year. Failure to respond may bring a civil penalty of up to $13,273 a day for each violation (p.2).",
+      "kind": "fact",
+      "page": 1,
+      "quote": "Responses are collected at the operating company level (not at the holding company level).",
+      "concepts": [
+        "Annual Electric Power Industry Report"
+      ]
+    },
+    {
+      "text": "Sales to ultimate customers are split by service type. Part A is energy plus delivery from one utility. Part B is energy only, with another utility delivering (p.11). Part C is delivery only, with another company supplying the energy (p.12). Part D is bundled service from energy service providers and power marketers, and EIA says typically only Texas providers file it (p.12). Total retail megawatthours equal Parts A, B and D; Part C is left out of that sum.",
+      "kind": "mechanism",
+      "page": 7,
+      "quote": "should be equal to the total megawatt hours reported on Schedule 4, Parts A, B and D, when summed for all\nreported states",
+      "concepts": [
+        "Sales to Ultimate Customers",
+        "Retail Choice",
+        "Competitive Retail Supplier"
+      ]
+    },
+    {
+      "text": "Delivery revenue from customers who buy energy elsewhere is kept apart from full-service revenue. It covers the cost of delivery and excludes the charge for electric energy, and it must equal the Part C total. So for a customer with a competitive supplier, the supplier's Part B revenue alone leaves out delivery, and the utility's Part C revenue alone leaves out energy.",
+      "kind": "mechanism",
+      "page": 8,
+      "quote": "This electric\noperating revenue does not include the charges for electric energy but does include the revenue required to cover power\ndelivery.",
+      "concepts": [
+        "Delivery Charge",
+        "Average Retail Price",
+        "Retail Choice"
+      ]
+    },
+    {
+      "text": "Revenue from ultimate customers is gross. It includes state and local income taxes, energy and demand charges, customer service charges, environmental surcharges, franchise fees and fuel adjustments, plus all unbilled revenue from power sold in the period. Deferred charges, credits and adjustments from earlier periods go to a separate line. An average price calculated from this data is therefore an all-in figure, not an energy rate.",
+      "kind": "mechanism",
+      "page": 7,
+      "quote": "Revenue entered on line 1 is gross revenue and includes the revenue from\nstate and local income taxes, energy or demand charges, customer service charges, environmental surcharges, franchise fees,\nfuel adjustments and other miscellaneous charges",
+      "concepts": [
+        "Average Retail Price",
+        "Sales to Ultimate Customers"
+      ]
+    },
+    {
+      "text": "The commercial sector includes crypto mining and data centers, along with street lighting, municipalities, and schools and health institutions. The industrial sector covers manufacturing, construction, mining, irrigation, fishing and forestry. Transportation means electrically powered rail. Non-transportation customers once listed under 'Other', such as street lighting, now belong to commercial (p.10).",
+      "kind": "fact",
+      "page": 11,
+      "quote": "crypto mining and data centers",
+      "concepts": [
+        "Data Center",
+        "Cryptocurrency Mining Load",
+        "Sales to Ultimate Customers"
+      ]
+    },
+    {
+      "text": "Customer numbers are the average of the 12 close-of-month counts, even for a company that started or stopped during the year. Each meter counts as a customer when businesses or households buy through one group representative, street lighting counts as one customer per community, and residential accounts are not counted twice for extra meters such as water heating (p.12).",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "For number of customers, enter the average of the 12 close-of-month customer accounts.",
+      "concepts": [
+        "Sales to Ultimate Customers",
+        "Annual Electric Power Industry Report"
+      ]
+    },
+    {
+      "text": "Total energy losses are a residual, not a measurement: total sources minus retail sales, sales for resale, energy furnished free and energy the utility used itself. The line therefore mixes transmission losses, distribution losses and energy that is simply unaccounted for.",
+      "kind": "mechanism",
+      "page": 7,
+      "quote": "This is the difference between line 10, \"Total Sources,\" and the sum of lines 11, 12, 13, and 14.",
+      "concepts": [
+        "Annual Electric Power Industry Report"
+      ]
+    },
+    {
+      "text": "Peak demand is each utility's own highest 60-minute load, based on net energy for the system, which includes wholesale requirements customers and delivery losses. Summer means June through September. Winter means January through March plus the previous December, so a reported winter peak can fall in the calendar year before the reporting year.",
+      "kind": "fact",
+      "page": 6,
+      "quote": "For winter, enter the maximum hourly winter load (for months of\nJanuary through March, and the previous December)",
+      "concepts": [
+        "Peak Demand",
+        "Non-Coincident Peak"
+      ]
+    },
+    {
+      "text": "SAIFI is customers interrupted divided by customers served, and SAIDI is customer-minutes interrupted divided by customers served, counting only interruptions over 5 minutes. Utilities that follow IEEE 1366 file Part B; those using another method file Part C and state their own cutoff for momentary outages (p.10); some calculate neither. Values can be given with and without major events; Part B also has a version without events caused by loss of high-voltage supply.",
+      "kind": "mechanism",
+      "page": 9,
+      "quote": "SAIDI = [Sum of customer minutes interrupted over the year] / [Total number of customers served]",
+      "concepts": [
+        "System Average Interruption Duration Index",
+        "System Average Interruption Frequency Index",
+        "Major Event Day",
+        "Distribution Reliability"
+      ]
+    },
+    {
+      "text": "Energy efficiency savings are adjusted gross savings at the customer meter: they count the change caused by program actions regardless of why customers took part, and leave out transmission and distribution savings. The effects of government-mandated standards, prices, weather and business cycles should be excluded as far as possible.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "Adjusted Gross Savings is the change in energy consumption and or demand that results directly from\n         program-related actions taken by participants in an efficiency program regardless of why they participated.",
+      "concepts": [
+        "Adjusted Gross Savings",
+        "Annual Electric Power Industry Report"
+      ]
+    },
+    {
+      "text": "Annual efficiency savings cover only new participants and new programs of the reporting year, and are annualized as if everyone had joined on January 1. Life-cycle energy savings are a lump sum over the program's life, but life-cycle peak savings are an average. Costs can also look front-loaded: in EIA's example, $10,000 of start-up cost and $5,000 a year for ten years give $15,000 of reporting-year cost and $60,000 of life-cycle cost.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "they should be reported as if the\nparticipants were in the program starting on Jan 1 of the reporting year and continued in the program for a full year",
+      "concepts": [
+        "Annual Electric Power Industry Report",
+        "Adjusted Gross Savings"
+      ]
+    },
+    {
+      "text": "In some places the utility does not report efficiency savings, because a nonutility administrator does. EIA lists ten, among them NYSERDA, Energy Trust of Oregon, Efficiency Maine Trust, Focus on Energy in Wisconsin and the NJ Clean Energy Program. A utility with no Schedule 6A savings may therefore still have customers in an active program.",
+      "kind": "fact",
+      "page": 13,
+      "quote": "If your nonutility DSM Administrator is listed above, you do not report in Schedule 6A.",
+      "concepts": [
+        "Annual Electric Power Industry Report"
+      ]
+    },
+    {
+      "text": "Demand response carries two peak figures. Potential savings assume that all demand response is called at the system peak hour. Actual savings are what was achieved, measured at the company's annual system peak hour. Dynamic pricing customers are counted if they are enrolled and billed that way, whether or not they actively take part.",
+      "kind": "fact",
+      "page": 16,
+      "quote": "Potential peak demand savings refers to the total demand savings that could occur at the time of the system peak hour\nassuming all demand response is called.",
+      "concepts": [
+        "Demand Response",
+        "Dynamic Pricing",
+        "Time-of-Use Rate"
+      ]
+    },
+    {
+      "text": "The form separates meter types by what they record. An advanced (AMI) meter must record usage at least hourly and send it to the utility at least daily. Automated reading (AMR) meters send billing data one way, usually as monthly totals, and standard meters are read by hand. A count of all 'smart' meters should therefore not include AMR.",
+      "kind": "fact",
+      "page": 17,
+      "quote": "Meters that measure and record usage data at a minimum, in hourly intervals and\nprovide usage data at least daily to energy companies",
+      "concepts": [
+        "Advanced Metering Infrastructure"
+      ]
+    },
+    {
+      "text": "Solar net metering capacity may be reported in AC or DC megawatts, while wind and other technologies use AC. Installations are counted as of December 31 (p.19). Ordinary net metering, virtual net metering below 1 MW and virtual net metering of 1 MW or more are separate groups that add up to the total, and virtual capacity goes to the customer class that holds the agreement, not to where the panels stand (p.19).",
+      "kind": "fact",
+      "page": 18,
+      "quote": "Capacity for PV solar should be reported in MW AC or in DC.",
+      "concepts": [
+        "Net Energy Metering",
+        "Virtual Net Metering",
+        "Behind-the-Meter Solar"
+      ]
+    },
+    {
+      "text": "Schedule 7B covers generators below 1 MW at or near customer sites that are not net metered. Grid-connected plants of 1 MW or more that meet the Form EIA-860 criteria belong there instead, and net-metered units stay in Schedule 7A. Best estimates are allowed, and backup-only capacity has its own line.",
+      "kind": "fact",
+      "page": 19,
+      "quote": "Schedule 7, Part B is intended to collect information about generators that are NOT reported on Form EIA-860",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Annual Electric Generator Report"
+      ]
+    },
+    {
+      "text": "For power marketers, Schedule 2 Parts B to D (which include energy sources, disposition and revenue) and Schedule 3 are protected in identifiable form for nine months after the reporting year, as far as they qualify for exemption. Survey contact details are also protected. All other information may be published by company. EIA does not apply disclosure limits to aggregates, so a total dominated by one or two respondents can reveal their figures.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "will be protected and not publicly released in identifiable form for nine (9) months after the end of the reporting year",
+      "concepts": [
+        "Data Vintage",
+        "Competitive Retail Supplier"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Count energy once, count the bill in two parts",
+      "explanation": "For megawatthours, use Parts A, B and D; Part C repeats energy that another company sold. For the full cost to a customer with a competitive supplier, the energy revenue in Part B and the delivery revenue in Part C belong together. The first rule is stated in the form; the second follows from its definitions."
+    },
+    {
+      "name": "Ask who reports before reading a zero",
+      "explanation": "A blank or zero can mean that someone else files the data: a nonutility administrator for efficiency, the retail supplier for energy sales, the utility for delivery, or Form EIA-860 for generators of 1 MW and more."
+    },
+    {
+      "name": "Same label, different method",
+      "explanation": "Reliability indices may or may not follow IEEE 1366, may include or exclude major events, and may leave out supply-side events. Solar capacity may be AC or DC. Compare utilities only after matching the method fields."
+    }
+  ],
+  "limitations": [
+    "All 20 pages were read. The form itself, its line layout, the online glossary and the FAQ are separate and were not part of the text.",
+    "The text carries an expiration date of July 31, 2029 but does not say which reporting year these instructions first apply to; the registry lists 2026.",
+    "The document shows what EIA asks for, not data quality. Respondents may estimate where exact data are unavailable (p.3).",
+    "Some passages look dated or unfinished: the list of NERC Regional Entities includes FRCC and SPP, the ISO list says 'Midwest ISO', and one instruction ends in 'question?' (p.13).",
+    "The disclosure paragraph protects 'Schedule 3' for power marketers, yet Schedule 3 covers distribution systems and reliability, while sales by state are in Schedule 4. Which one is meant is unclear from the text."
+  ],
+  "implications": [
+    "Use Parts A, B and D for state or utility sales totals, and keep Part C for delivery revenue and for measuring retail choice.",
+    "To track data center demand, EIA-861 sector data can only show growth in the commercial class; the instructions ask for no separate data center line.",
+    "Before ranking utilities on SAIDI or SAIFI, filter by IEEE method and by treatment of major event days.",
+    "Do not subtract EIA-861 efficiency savings from load as if they were net effects; they are gross, annualized and cover new participants only.",
+    "Check whether solar net metering capacity is AC or DC before adding utilities together."
+  ],
+  "concepts": [
+    "Annual Electric Power Industry Report",
+    "Sales to Ultimate Customers",
+    "Average Retail Price",
+    "Retail Choice",
+    "Competitive Retail Supplier",
+    "Delivery Charge",
+    "Revenue Decoupling",
+    "System Average Interruption Duration Index",
+    "System Average Interruption Frequency Index",
+    "Major Event Day",
+    "Distribution Reliability",
+    "Demand Response",
+    "Dynamic Pricing",
+    "Time-of-Use Rate",
+    "Critical Peak Pricing",
+    "Peak Time Rebate",
+    "Advanced Metering Infrastructure",
+    "Direct Load Control",
+    "Net Energy Metering",
+    "Virtual Net Metering",
+    "Third-Party-Owned Solar",
+    "Data Center",
+    "Cryptocurrency Mining Load",
+    "Adjusted Gross Savings",
+    "Annual Electric Generator Report"
+  ],
+  "new_concepts": [
+    {
+      "name": "Adjusted Gross Savings",
+      "definition": "The change in energy use or demand that results directly from program-related actions by participants in an efficiency program, regardless of why they participated. EIA-861 asks for savings on this basis, at the customer meter.",
+      "aliases": [
+        "adjusted gross energy savings"
+      ]
+    },
+    {
+      "name": "Virtual Net Metering",
+      "definition": "A billing arrangement that gives several customers net metering credit from a shared onsite or remote renewable system as if it were behind each customer's own meter.",
+      "aliases": [
+        "virtual net energy metering",
+        "VNM"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Information and Regulatory Affairs",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "New York State Energy Research and Development Authority",
+      "kind": "agency"
+    },
+    {
+      "name": "Freedom of Information Act",
+      "kind": "law"
+    },
+    {
+      "name": "Trade Secrets Act",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Energy Administration Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "Form EIA-861M, Monthly Electric Sales and Revenue Report with State Distributions",
+      "author": "U.S. Energy Information Administration",
+      "year": null
+    },
+    {
+      "title": "Form EIA-860, Annual Electric Generator Report",
+      "author": "U.S. Energy Information Administration",
+      "year": null
+    },
+    {
+      "title": "IEEE 1366-2003",
+      "author": "IEEE",
+      "year": 2003
+    },
+    {
+      "title": "IEEE 1366-2012",
+      "author": "IEEE",
+      "year": 2012
+    },
+    {
+      "title": "Uniform System of Accounts for Public Utilities and Licensees (18 CFR Part 101)",
+      "author": null,
+      "year": null
+    }
+  ],
+  "open_questions": [
+    "Which reporting year do these instructions first cover, and what changed from the previous version?",
+    "Do the published EIA-861 files show whether each solar capacity figure is AC or DC?",
+    "How large is the share of utilities, or of customers, whose reliability data do not follow IEEE 1366?",
+    "Does the nine-month protection for power marketers cover Schedule 3, as written, or the sales data in Schedule 4?",
+    "Is the list of Regional Entities (with FRCC and SPP) current? Check it against NERC's own list before using the field."
+  ]
+}

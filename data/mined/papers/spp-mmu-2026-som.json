@@ -1,0 +1,515 @@
+{
+  "doc_id": "spp-mmu-2026-som",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "SPP's market monitor calls 2025 outcomes workably competitive, but finds that market prices alone rarely support new plants and that incentives to keep accredited capacity available and to clear wind day-ahead are weak.",
+  "summary": "The SPP Market Monitoring Unit's annual report reviews the Integrated Marketplace in calendar 2025 and names three dominant themes: rising gas prices, load growth and resource adequacy concerns. Panhandle Eastern gas averaged $2.97/MMBtu, up 50% from 2024, while day-ahead power rose 13% to $34.40/MWh and real-time power 16% to $32.78/MWh. Energy consumption rose 3%, which the monitor attributes mostly to load growth rather than weather.\n\nThe monitor judges outcomes workably competitive: the market was unconcentrated in 98% of hours, offer mitigation was rare and the output gap was 0.05%. Its concerns are mainly about design. Wind clears day-ahead well below what it later produces, virtual supply offsets only part of the gap, and virtual offers carry most real-time make-whole charges. Much of the ramp product clears behind binding constraints, where it often cannot be used. Make-whole payments were flat at $257 million, but revenue neutrality uplift rose 78% to $290 million. Net congestion payments fell to $1.6 billion. Load-serving entities as a group were over-hedged, yet transmission congestion rights were only 85% funded, which the report blames primarily on outages missing from the auction models.\n\nOn adequacy, the monitor says the tariff lacks appropriate incentives for resources to stay available at their accredited level, and that correlated outages of conventional plants are only partly addressed. In its simplified net revenue test, none of five hypothetical new technologies recovered its entry cost market-wide; gas plants in the SPS zone did, with gas at about $0.64/MMBtu. The three new recommendations are to make more existing capacity available, to give large and other non-conforming loads strong incentives to forecast accurately and make sure they are registered, and to remove self-commitment for demand response.",
+  "why_it_matters": "It is the SPP monitor's own yearly account of prices, congestion, uplift, scarcity and market power, with the calculations behind them. It shows which SPP rules the monitor thinks send weak signals: market revenue covered new entry only for gas plants in one zone, accredited capacity has no real-time offer duty tied to its accredited value, and virtual supply that could narrow the wind gap pays most real-time make-whole charges. The data cover the footprint before the April 1, 2026 expansion into the Western Interconnection.",
+  "signal": 4,
+  "pillars": [
+    "regional-markets",
+    "wholesale-design",
+    "capacity-adequacy",
+    "trading-risk",
+    "transmission-interconnection"
+  ],
+  "question": "How did SPP's Integrated Marketplace perform in 2025 on prices, uplift, congestion, capacity availability and competition, and which market rules does its monitor want changed?",
+  "method": "Descriptive annual review by SPP's independent market monitor, using SPP offer, dispatch, settlement, outage and congestion data for calendar 2025, mostly compared with 2023 and 2024. Competition is assessed with hourly market share and HHI on actual generation, pivotal supplier frequency in five reserve zones, offer markup (market offer minus mitigated offer, weighted by cleared MW), mitigation frequency, output gap (conduct threshold of 17.5% in frequently constrained areas and 25% elsewhere) and unoffered economic capacity. New-entry economics come from a simplified model: a hypothetical plant runs when the day-ahead price exceeds its short-run marginal cost, with EIA cost assumptions inflated by 5.5% and a 12.6% capital recovery factor. There is no causal identification; explanations are the monitor's reading and are often worded as likely.",
+  "findings": [
+    {
+      "text": "SPP's average hourly day-ahead price rose 13% to $34.40/MWh in 2025 from $30.43 in 2024, and the real-time price rose 16% to $32.78/MWh from $28.34. Gas at Panhandle Eastern rose 50%, from $1.98 to $2.97/MMBtu. The monitor attributes much of the power price increase to gas, but says the correlation is not one-to-one and has weakened slightly in recent years. Real-time price volatility rose 31% while day-ahead volatility fell 21%.",
+      "kind": "number",
+      "page": 14,
+      "quote": "price increased by 13% from $30.43/MWh in 2024 to $34.40/MWh in 2025",
+      "concepts": [
+        "Day-Ahead Market",
+        "Price Formation"
+      ]
+    },
+    {
+      "text": "The implied heat rate, which is the power price net of variable O&M divided by the gas price, averaged over 11,000 Btu/kWh in SPP in 2025 (real-time prices), down more than 23% from over 14,400 in 2024. A gas unit earns a margin only if its actual heat rate is below this level, and the monitor says certain gas resources would be unprofitable at 2025 power and gas prices.",
+      "kind": "number",
+      "page": 58,
+      "quote": "2025 averaged of over 11,000 Btu/KWh, compared to a 2024 average of over 14,400 Btu/KWh",
+      "concepts": [
+        "Implied Heat Rate",
+        "Heat Rate"
+      ]
+    },
+    {
+      "text": "SPP energy consumption rose 3% in 2025, to 285,997 GWh, while the combined impact of heating and cooling degree days fell 1%, so the monitor attributes most of the increase to load growth. The five-minute peak grew far less: 54,850 MW on July 29, 0.2% above 2024 and below the 2023 record of 56,139 MW.",
+      "kind": "number",
+      "page": 38,
+      "quote": "Most of this increase can be attributed to load growth rather than factors such as weather",
+      "concepts": [
+        "Load Growth"
+      ]
+    },
+    {
+      "text": "Coal's share of SPP generation rose to 29% in 2025 from 25% in 2024, likely because of higher gas prices, while wind stayed the largest source at 36.7%, down from 37.9%. At year-end 2025 nameplate capacity was 106,291 MW: 36% gas, 34% wind, 21% coal and 2% solar. Solar more than doubled to 2,114 MW.",
+      "kind": "number",
+      "page": 17,
+      "quote": "generation increased in 2025, representing 29% of total generation, up from 25% in 2024, likely due to the rise in gas prices",
+      "concepts": [
+        "Onshore Wind Power"
+      ]
+    },
+    {
+      "text": "Gas projects in SPP's interconnection queue rose from 14 GW at the end of 2024 to over 35 GW at the end of 2025, almost 9 GW of the increase coming through the expedited resource adequacy study (ERAS). Renewable, storage and hybrid projects were still nearly 114 GW of nearly 149 GW (76%, down from 89%). Of more than 35 GW with executed, on-schedule agreements, 40% was solar, 34% wind and 16% storage, so the near-term additions are mostly not gas.",
+      "kind": "number",
+      "page": 54,
+      "quote": "rising from 14 GW at the end of 2024 to over 35 GW at the end of 2025",
+      "concepts": [
+        "Interconnection Queue",
+        "Expedited Resource Addition Study"
+      ]
+    },
+    {
+      "text": "Real-time wind output in SPP averaged 2,945 MW more than was cleared day-ahead in 2025, or 72% of the 4,095 MW of incremental real-time generation. Net virtual supply of 1,634 MW offset 40% of the total difference, down from 2,802 MW (63%) in 2024, so the net extra real-time supply rose to 2,461 MW from 1,625 MW even though the wind gap shrank from 3,155 MW (p. 139). Participants offered 89% of forecast wind day-ahead and 86% of the offered wind cleared; almost all of the uncleared wind carried higher offers day-ahead than in real time. The monitor says this under-clearing can suppress real-time prices and has recommended a fix since 2017.",
+      "kind": "number",
+      "page": 138,
+      "quote": "Wind generation made up 72% of the 4,095 MW of incremental real-time generation in 2025",
+      "concepts": [
+        "Day-Ahead Market",
+        "Virtual Bidding",
+        "Price Convergence"
+      ]
+    },
+    {
+      "text": "SPP spreads real-time make-whole costs over deviations from day-ahead positions, and the full quantity of every virtual offer counts as a deviation. Virtual offers therefore paid 58% of these costs in 2025, up from 53% in 2024. The monitor says this adds a premium to virtual trades, weakens the incentive to change behavior for those causing the cost, and likely contributes to the lack of price convergence. Average absolute day-ahead to real-time divergence was $15.43/MWh in 2025, up from $13.82.",
+      "kind": "mechanism",
+      "page": 154,
+      "quote": "virtual offers alone paid 58% of all real-time make-whole payments in 2025, up from 53% in 2024",
+      "concepts": [
+        "Uplift",
+        "Uplift Deviation Rate",
+        "Increment Offer",
+        "Cost Causation",
+        "Price Convergence"
+      ]
+    },
+    {
+      "text": "Virtual trades in SPP made $261.2 million before charges and $123.3 million after them in 2025, up from $209.0 million and $99.0 million in 2024, or $1.29 per cleared MW after fees. The largest charge was real-time make-whole cost at $75.2 million, followed by revenue neutrality uplift at $46.0 million. Eight participants took just over 40% of net profits.",
+      "kind": "number",
+      "page": 79,
+      "quote": "the net virtual trading profits for 2025 were $123.3 million",
+      "concepts": [
+        "Virtual Bidding",
+        "Uplift",
+        "Revenue Neutrality Uplift"
+      ]
+    },
+    {
+      "text": "SPP make-whole payments were flat at $257 million in 2025, 54% of them for reliability unit commitments, but their causes shifted toward operator action. Manual commitments for capacity were 30.8% of real-time payments (27.6% in 2024) and manual commitments for transmission 27.4% (19.0%), while intra-day RUC fell to 15.5% from 27.7%. Voltage support reached 13.7% of day-ahead payments (6.5%). Ten market participants received 80% of all make-whole payments. For scale, make-whole payments, operating reserves and demand response together were about 3% of the $33.85/MWh all-in price.",
+      "kind": "number",
+      "page": 151,
+      "quote": "nearly 31% of the real-time make-whole payments were paid to resources committed manually for capacity needs",
+      "concepts": [
+        "Uplift",
+        "Reliability Unit Commitment"
+      ]
+    },
+    {
+      "text": "Revenue neutrality uplift, which collects or refunds the gap between SPP's real-time settlement payments and receipts, rose 78% to $290 million in 2025 from $163 million in 2024. The revenue inadequacy components, which now include real-time congestion, rose 40% to $360 million, while the offset from market-to-market settlements with MISO fell 24% to $86 million. About 73% of the real-time congestion uplift, $258 million, was charged to load-serving entities.",
+      "kind": "number",
+      "page": 156,
+      "quote": "Total monthly revenue neutrality uplift for 2025 was $290 million, up 78% from $163 million in 2024",
+      "concepts": [
+        "Revenue Neutrality Uplift",
+        "Market-to-Market Coordination",
+        "Balancing Congestion"
+      ]
+    },
+    {
+      "text": "Net congestion payments in SPP fell to $1.61 billion in 2025 from $1.88 billion in 2024. The report puts load-serving entities' hedge revenue at 158% of their congestion cost in aggregate and that of other entities at 55%, but 20% of load-serving participants held portfolios that did not cover their day-ahead congestion. Load-serving entities earned $7.00 per TCR MW against $0.18 for the others, mainly because most of their rights come from long-term rights and self-converted ARRs without direct cost; these profits leave out what they pay for the underlying transmission service.",
+      "kind": "number",
+      "page": 164,
+      "quote": "load-serving entities were over-hedged with TCR and ARR funding at 158% of their total congestion cost",
+      "concepts": [
+        "Transmission Congestion Right",
+        "Auction Revenue Right",
+        "Transmission Congestion"
+      ]
+    },
+    {
+      "text": "SPP transmission congestion rights were funded at 85% in calendar 2025 (83% in 2024), below the 90% to 100% target, with a shortfall of $358 million; auction revenue rights were 128% funded, a $333 million surplus. The report blames mainly outages that are in the day-ahead market but not in the auction models, which take only outages of at least five days reported 45 days before the month. After SPP lengthened the notice rule in August 2024, about 68% of planned outages of five days or more met that lead time, against 58% before. The monitor says later changes, which allow \"late\" planned outages that need not meet the 45-day deadline, nullified the benefits of the new requirement, so it keeps its recommendation open as a high priority (p. 30).",
+      "kind": "mechanism",
+      "page": 194,
+      "quote": "the 2025 underfunding is primarily the result of transmission outages in the day-ahead market that were not included in the transmission congestion hedging models",
+      "concepts": [
+        "Transmission Congestion Right",
+        "Revenue Adequacy",
+        "Auction Revenue Right",
+        "Simultaneous Feasibility Test"
+      ]
+    },
+    {
+      "text": "Seven of SPP's top ten constraints by shadow price in 2025 were in Oklahoma. The highest was Osage-Webber Tap 138 kV in northern Oklahoma, at $75.47/MWh real-time and $63.24/MWh day-ahead, after high prices in October and November raised its average. Three of the ten have no relief project identified.",
+      "kind": "number",
+      "page": 172,
+      "quote": "Seven of the top ten constraints in 2025 were in Oklahoma",
+      "concepts": [
+        "Transmission Congestion",
+        "Shadow Price"
+      ]
+    },
+    {
+      "text": "SPP's 2025 transmission expansion plan contains issued upgrades with an estimated cost of $14.1 billion, driven heavily by its Integrated Transmission Plan, which responds to projected load growth and includes a proposed 765 kV backbone. In 2025 itself, 155 upgrades costing $1.1 billion were completed, against 43 costing almost $162 million in 2024.",
+      "kind": "number",
+      "page": 170,
+      "quote": "with an estimated cost of $14.1 billion, heavily driven by ITP projects",
+      "concepts": [
+        "Regional Transmission Planning",
+        "765-Kilovolt Transmission",
+        "Load Growth"
+      ]
+    },
+    {
+      "text": "A 2025 study by the monitor found that on average roughly 10% of SPP's rated conventional capacity (6,000 MW) is not available for economic commitment, and estimates that in total 8,000 to 9,000 MW may exist but be unavailable to the market at any given time. It concludes that most of this reflects participants' choices about how much to offer. The monitor recommends that SPP consider tariff language requiring all available capacity to be offered economically.",
+      "kind": "number",
+      "page": 23,
+      "quote": "roughly 10% (6,000 MW) of rated conventional capacity is not available for economic commitment",
+      "concepts": [
+        "Physical Withholding",
+        "Resource Adequacy",
+        "Capacity Must-Offer Requirement"
+      ]
+    },
+    {
+      "text": "SPP does not tie its real-time must-offer requirement to accredited value, so accredited resources need not offer their full accredited capacity. In the three months of each season when availability is expected, average availability was 80% of accredited capacity in winter 2024-25 and 89% in summer 2025 counting emergency maximums, and 74% and 82% counting only economic maximums.",
+      "kind": "mechanism",
+      "page": 97,
+      "quote": "there is no link between the real-time must offer requirement and accreditation value",
+      "concepts": [
+        "Capacity Accreditation",
+        "Capacity Must-Offer Requirement",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "The monitor finds that same-fuel forced outages coincide in both seasons in SPP. Coal had the largest share of its capacity on forced outage at the same time, 12% in winter and 8% in summer; for gas the median was 10% in winter against 4% in summer. It wants correlated outages built into conventional accreditation in place of the fuel assurance policy, which covers only incremental fuel-related forced outages in winter.",
+      "kind": "number",
+      "page": 103,
+      "quote": "correlated outages among conventional resources do have a significant impact on availability in both the winter and summer",
+      "concepts": [
+        "Correlated Failure",
+        "Capacity Accreditation",
+        "Forced Outage Rate"
+      ]
+    },
+    {
+      "text": "SPP's ramp product takes no offers and clears on opportunity cost without considering congestion. A resource behind a constraint whose local price is below its cost has a negative opportunity cost, which the engine counts as zero, so its ramp can clear as if it were free although deploying it is often too expensive. Variable energy resources cleared 48% of day-ahead and 34% of real-time ramp-up in 2025, and ramp-up was scarce in 475 intervals a month on average (489 in 2024).",
+      "kind": "mechanism",
+      "page": 112,
+      "quote": "The market-clearing engine considers all negative opportunity cost to have $0/MWh opportunity costs",
+      "concepts": [
+        "Ramp Capability Product",
+        "Transmission Congestion",
+        "Scarcity Pricing"
+      ]
+    },
+    {
+      "text": "Real-time reserve scarcity in SPP was about as frequent in 2025 as in 2024 but more expensive. Average scarcity prices rose to $282/MW for regulation-up (from $189), $215/MW for regulation-down (from $159) and $546/MW for contingency reserve (from $410). The chance that a regulation-up shortage exceeded half of the requirement rose to 17% from 9%. There was no day-ahead scarcity in these products.",
+      "kind": "number",
+      "page": 107,
+      "quote": "average real-time scarcity prices for these three products increased",
+      "concepts": [
+        "Scarcity Pricing",
+        "Frequency Regulation",
+        "Contingency Reserve"
+      ]
+    },
+    {
+      "text": "About a third of the energy produced in SPP in 2025 came from self-committed resources, which the day-ahead market did not select economically (all output of a self-committed unit is counted). More than half of it was nuclear and coal. The clearing engine treats these units as price insensitive at their minimum output, which shifts the supply curve to the right and lowers the marginal energy price. Long-lead units may also look uneconomic to an optimization limited to 48 hours.",
+      "kind": "mechanism",
+      "page": 85,
+      "quote": "about a third of the energy produced was from self-committed resources",
+      "concepts": [
+        "Self-Commitment",
+        "Price Formation",
+        "Security-Constrained Unit Commitment"
+      ]
+    },
+    {
+      "text": "In the monitor's market-wide test for 2025, no hypothetical new plant earned enough from SPP's market to cover its annual revenue requirement ($/MW-year): combined-cycle $93,018 against $132,538, combustion turbine $50,847 against $112,147, wind (credited for production tax incentives) $182,169 against $250,811, solar with storage $48,934 against $305,671 and coal $43,132 against $741,496. Coal alone also failed to cover fixed O&M. The exception by zone was SPS, where combined-cycle ($238,558) and combustion turbine ($224,041) revenue covered entry cost with gas at around $0.64/MMBtu.",
+      "kind": "number",
+      "page": 161,
+      "quote": "In 2025 the trend of insufficient revenues to meet the cost of new entry requirements recurred across all major capacity types on a regional basis",
+      "concepts": [
+        "Generator Net Revenue",
+        "Cost of New Entry",
+        "Missing Money"
+      ]
+    },
+    {
+      "text": "Negative prices became less frequent in SPP in 2025: 12.7% of real-time intervals, down from 15.2% in 2024, and 7.6% of day-ahead intervals, down from 9.9%. The monitor attributes most of the drop to lower congestion. Average hourly wind and solar curtailments also fell, to 1,382 MW from 1,483 MW.",
+      "kind": "number",
+      "page": 127,
+      "quote": "negative price intervals was 12.7% of all intervals in 2025, down from 15.2% in 2024",
+      "concepts": [
+        "Negative Pricing",
+        "Renewable Curtailment"
+      ]
+    },
+    {
+      "text": "The monitor concludes that SPP outcomes were workably competitive in 2025. HHI was below 1,000 in 98% of hours, the output gap was 0.05% (0.14% in 2024) and mitigation stayed below 0.75% for energy, no-load and operating reserves; start-up offers were mitigated 2.3% of the time. Local exposure remains: at least one supplier was pivotal in all or nearly all hours in the New Mexico and West Texas zone and in the Iowa, Dakotas and Montana zone, and the largest supplier exceeded a 20% share in 19% of hours, up from 14%.",
+      "kind": "number",
+      "page": 202,
+      "quote": "The SPP market was unconcentrated in 98% of hours in 2025",
+      "concepts": [
+        "Herfindahl-Hirschman Index",
+        "Pivotal Supplier",
+        "Output Gap",
+        "Market Power Mitigation"
+      ]
+    },
+    {
+      "text": "Marginal resources in SPP offered on average below their mitigated, cost-based offers in 2025, by about $5.94/MWh off-peak and $3.15/MWh on-peak. Wind averaged a markup of minus $37.81/MWh while coal averaged plus $5.81/MWh. One wind unit that offered at minus $500 against a $0 mitigated offer lowered the August figures. The monitor expects the negative markups will likely continue, which may pressure the economic viability of older generators.",
+      "kind": "number",
+      "page": 207,
+      "quote": "the trend in negative offer-price markups will likely continue, which may pressure the economic viability of older generating resources",
+      "concepts": [
+        "Price-Cost Markup",
+        "Production Tax Credit"
+      ]
+    },
+    {
+      "text": "SPP gives large and other non-conforming loads no adequate incentive to submit accurate forecasts. In the monitor's example, a load clears 100 MW day-ahead but forecasts 200 MW for a reliability study, which commits extra generation and may create make-whole payments. The load then uses 100 MW and pays no make-whole charge, because it did not deviate from its day-ahead position.",
+      "kind": "mechanism",
+      "page": 24,
+      "quote": "there are no adequate incentives for these large loads to submit load forecasts that are accurate",
+      "concepts": [
+        "High Impact Large Load",
+        "Large Load",
+        "Cost Causation",
+        "Reliability Unit Commitment"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Implied heat rate as a break-even",
+      "explanation": "Subtract variable O&M from the power price and divide by the gas price. A gas unit whose actual heat rate is below the result covers its variable cost; one above it does not. The report's example: $24/MWh power and $3/MMBtu gas imply 8 MMBtu/MWh, or 8,000 Btu/kWh."
+    },
+    {
+      "name": "Net revenue test for new entry",
+      "explanation": "Dispatch a hypothetical plant whenever the day-ahead price exceeds its short-run marginal cost, add up the margins for a year, and compare them with two hurdles: the annual revenue requirement (construction cost annualized with a capital recovery factor, plus fixed O&M) and fixed O&M alone. Failing the first means the market does not signal new entry; failing the second means it does not support ongoing maintenance. It is a test of a generic plant, not of any specific existing one."
+    },
+    {
+      "name": "Weather or growth",
+      "explanation": "Compare the change in average load with the change in degree-day impact, weighting a cooling degree day 4.2 times a heating degree day as the report's regression analysis suggests. Load up with degree days down points to growth. The load duration curve is a second check: a shift of the whole curve indicates growth, a change only at the extremes indicates short-term events."
+    },
+    {
+      "name": "Free ramp behind a constraint",
+      "explanation": "When a reserve product clears on opportunity cost and ignores congestion, resources trapped behind a constraint look costless, because their negative opportunity cost is set to zero. They can clear, the requirement appears met and the price stays low, but the capability is often too expensive to deploy when it is needed."
+    },
+    {
+      "name": "Uplift allocation as a premium on arbitrage",
+      "explanation": "If uplift is charged on deviations and all of a virtual offer counts as a deviation, the trade that could close a day-ahead gap pays for costs caused elsewhere. The parties that cause the cost see a weaker signal, and the gap persists."
+    },
+    {
+      "name": "Congestion right funding follows model alignment",
+      "explanation": "Rights are sold on an auction model of the network and paid from day-ahead congestion rent. An outage that is in the day-ahead market but not in the auction model cuts day-ahead capacity below what was sold, so the rent falls short of the payments due."
+    },
+    {
+      "name": "Output gap",
+      "explanation": "Take the output that would be economic at the clearing price and subtract the greater of what the resource offered and what it produced, counting only offers that exceed the mitigated offer by more than a conduct threshold. The remainder, as a share of reference capacity, is an indicator of possible economic withholding, not proof of it."
+    },
+    {
+      "name": "Structure shows potential, behavior shows exercise",
+      "explanation": "Market share, HHI and pivotal supplier counts show whether market power could exist, without regard to its use. Markups, mitigation, output gap and unoffered capacity look for its use. Market-wide concentration can be low while a supplier in a constrained area is always pivotal, so neither share nor HHI is sufficient alone."
+    }
+  ],
+  "limitations": [
+    "All 220 pages of extracted text were read, but the charts carry no values in the text, so monthly, zonal and per-participant figures shown only in charts are not captured.",
+    "The report is descriptive. It gives reasons for price, outage and uplift changes without testing them, and often words them as likely; it says for instance that it is unclear why the mix of forced and maintenance outages changed.",
+    "The report contradicts itself on outages. The key observations say total outages and derates fell 20% while forced ones rose 31% and maintenance ones fell 4% (page 14, under a heading that says outages increased); chapter 3 says outaged capacity fell roughly 16%, driven by a 26% decrease in forced outages (page 99). No outage trend is given as a finding here for that reason.",
+    "Real-time energy mitigation is given as 0.55% for 2025 on page 16 and 0.05% on pages 21 and 211; the text also calls it both slightly higher and marginally lower than before.",
+    "The net revenue model leaves out start-up time, minimum down time and ramp limits, assumes the plant is always available, and uses daily average prices and one gas hub per region. Its costs are EIA assumptions based on 2024 values raised by a flat 5.5%, and it leaves out individual contracts and supply adequacy penalties.",
+    "Concentration is measured by market participant and by actual generation rather than owned capacity. The monitor says the conclusion is subject to an affiliate mapping that does not yet exist.",
+    "The components of revenue neutrality uplift were redefined on October 16, 2024 (RR 596), and the report does not say whether earlier figures were restated, so the 2024 to 2025 change by component should be read with care.",
+    "The recommendations are the monitor's own positions, several repeated for years. The report gives little of the opposing view of SPP or its stakeholders, and the estimate of unavailable capacity comes from the monitor's own white paper.",
+    "Prices and costs are nominal, and the data cover the footprint before the April 1, 2026 western expansion."
+  ],
+  "implications": [
+    "The monitor recommends that SPP consider requiring resources to offer all available capacity economically, limiting reliability status to a defined list of circumstances, and stating that net generating capability reflects physical limits and not economics (2025.1).",
+    "The monitor recommends strong incentives for accurate load forecasts and proper registration of non-conforming loads, which it says will matter more as high impact large loads connect (2025.2).",
+    "The monitor recommends that demand response resources lose the self-commitment status, because it could allow payment for opportunity costs that are not actually incurred (2025.3).",
+    "Older issues it still ranks high include disclosure of affiliates (RR 766 is in the stakeholder process), under-scheduled wind (open since 2017) and the limited day-ahead must-offer rule, under which penalties totaled only $16,269 in 2025.",
+    "For adequacy, it wants a market incentive for accredited capacity to be available every day, a resource adequacy requirement for all four seasons, and an overhaul of outage coordination first.",
+    "The monitor expects the market to keep signaling the retirement of some coal generation without signaling long-term investment in other new generation; it says other revenue streams, or paying for reliability commitments through market prices instead of make-whole payments, could change that.",
+    "For virtual traders and wind owners, the monitor suggests either stronger incentives for wind to clear day-ahead or lower barriers for virtual transactions."
+  ],
+  "concepts": [
+    "Independent Market Monitor",
+    "Day-Ahead Market",
+    "Virtual Bidding",
+    "Price Convergence",
+    "Uplift",
+    "Revenue Neutrality Uplift",
+    "Reliability Unit Commitment",
+    "Self-Commitment",
+    "Transmission Congestion",
+    "Transmission Congestion Right",
+    "Auction Revenue Right",
+    "Revenue Adequacy",
+    "Market-to-Market Coordination",
+    "Ramp Capability Product",
+    "Scarcity Pricing",
+    "Negative Pricing",
+    "Implied Heat Rate",
+    "Generator Net Revenue",
+    "Cost of New Entry",
+    "Resource Adequacy",
+    "Capacity Accreditation",
+    "Correlated Failure",
+    "Capacity Must-Offer Requirement",
+    "Sufficiency Valuation Curve",
+    "Interconnection Queue",
+    "High Impact Large Load",
+    "Herfindahl-Hirschman Index",
+    "Pivotal Supplier",
+    "Market Power Mitigation",
+    "Frequently Constrained Area",
+    "Output Gap",
+    "Economic Withholding",
+    "Physical Withholding"
+  ],
+  "new_concepts": [
+    {
+      "name": "Self-Commitment",
+      "definition": "A generator commits itself to run instead of letting the market's unit commitment decide. It runs at its economic minimum as a price taker unless it is dispatched up, which shifts the supply curve and can lower the marginal energy price.",
+      "aliases": [
+        "self-committed resource",
+        "self-commit",
+        "self-scheduling of generation"
+      ]
+    },
+    {
+      "name": "Output Gap",
+      "definition": "A market monitoring measure of possible economic withholding: the output that would be economic at the clearing price but was not produced because the offer exceeded the mitigated offer by more than a conduct threshold, usually shown as a share of reference capacity.",
+      "aliases": [
+        "economic withholding output gap"
+      ]
+    },
+    {
+      "name": "Frequently Constrained Area",
+      "definition": "An SPP area that is often import-constrained, so that a few suppliers can be pivotal. The monitor reviews the list at least annually, and stricter market power mitigation thresholds apply there.",
+      "aliases": [
+        "FCA designation",
+        "frequently constrained areas"
+      ]
+    },
+    {
+      "name": "Sufficiency Valuation Curve",
+      "definition": "SPP's alternative to the standard capacity deficiency payment when a shortfall comes from a sudden, significant change in the planning reserve margin. It values the region's excess accredited capacity from CONE, net CONE and the regional surplus, and pays the proceeds to those holding the excess.",
+      "aliases": [
+        "SVC"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "SPP Market Monitoring Unit",
+      "kind": "organization"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Evergy",
+      "kind": "company"
+    },
+    {
+      "name": "Southwestern Public Service Company",
+      "kind": "company"
+    },
+    {
+      "name": "Panhandle Eastern",
+      "kind": "market"
+    },
+    {
+      "name": "Waha Hub",
+      "kind": "market"
+    },
+    {
+      "name": "SPP Western Expansion",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "title": "Unavailable Generation Capacity in SPP Markets: Causes and Impacts",
+      "author": "SPP Market Monitoring Unit",
+      "year": 2025
+    },
+    {
+      "title": "Self-committing in SPP markets: Overview, impacts, and recommendations",
+      "author": "SPP Market Monitoring Unit",
+      "year": 2019
+    },
+    {
+      "title": "Virtual activity during the 2021 winter weather event: An analysis",
+      "author": "SPP Market Monitoring Unit",
+      "year": 2022
+    },
+    {
+      "title": "Frequently Constrained Area Report 2024",
+      "author": "SPP Market Monitoring Unit",
+      "year": null
+    },
+    {
+      "title": "2017 SPP Annual State of the Market Report",
+      "author": "SPP Market Monitoring Unit",
+      "year": null
+    },
+    {
+      "title": "2025 Transmission Expansion Plan Report",
+      "author": "Southwest Power Pool",
+      "year": 2025
+    },
+    {
+      "title": "Cost and Performance Characteristics of New Generating Technologies, Assumptions to the Annual Energy Outlook 2025",
+      "author": "Energy Information Administration",
+      "year": 2025
+    },
+    {
+      "title": "Assessment of the Market Monitoring Metrics for the SPP Energy Imbalance Service (EIS) Market",
+      "author": "Potomac Economics",
+      "year": 2010
+    },
+    {
+      "title": "2016 State of the Market Report for the New York ISO Markets",
+      "author": "Potomac Economics",
+      "year": 2017
+    },
+    {
+      "title": "Inquiry Concerning the Commission's Merger Policy Under the Federal Power Act: Policy Statement, Order No. 592",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 1996
+    }
+  ],
+  "open_questions": [
+    "Did forced outages rise 31% (page 14) or fall 26% (page 99) from 2024 to 2025? The conflict should be checked against SPP outage data or a corrected report before either figure is used.",
+    "Was real-time energy mitigation 0.55% or 0.05% of resource hours in 2025? Chapter 6 supports 0.05%.",
+    "Page 81 says fees on virtual offers are higher than on virtual bids, yet gives $2.58 per MW for offers and $3.54 for bids. Are the two figures swapped?",
+    "How is the 158% hedge ratio for load-serving entities calculated? The table on page 187 shows $1,847 million of net TCR and ARR revenue against $1,180 million of day-ahead and $1,120 million of net congestion cost, and the report does not show the step. It also gives the largest single under-hedge as $67 million (page 19) but the bottom five participants together as $52 million (page 189).",
+    "Has performance-based accreditation really improved availability, or has it moved outages from the forced to the planned and maintenance categories? The report raises both possibilities.",
+    "How long will the SPS result last, given that it rests on gas at around $0.64/MMBtu?",
+    "Why is more capacity being dispatched down to its economic minimum in real time, 725 MW on average in 2025 against 650 MW in 2023? The monitor names higher minimum limits and renewable uncertainty as possible causes and asks SPP to study it.",
+    "What multi-day commitment design will SPP propose after FERC rejected RR 612, and would it reduce self-commitment?"
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "doc_id": "monitoring-analytics-2026-bra-2028-2029-part-a",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "PJM's market monitor estimates that data center load added $6.3 billion to 2028/2029 capacity auction revenues and $29.4 billion over four auctions, with the negotiated price cap limiting the increase.",
+  "summary": "PJM's Independent Market Monitor (IMM) reruns the 2028/2029 Base Residual Auction, held from June 30 to July 7, 2026, with different load and demand-curve inputs. Offers and everything else stay the same, so each rerun isolates the effect of the change.\n\nThe first result is about load. PJM's 2026 forecast put 21,470 MW of data center load into the 2028 peak, of which 5,034 MW exists already. Without any of it, auction revenues would have been $10.14 billion instead of $16.41 billion, so data centers added $6.27 billion, or 61.8 percent. Added to the IMM's estimates for the three earlier auctions, the total is $29.37 billion.\n\nThe second result is about price limits. The agreement between Governor Shapiro of Pennsylvania and PJM set a $325.00/MW-day maximum and a $175.00/MW-day minimum. With the alternate demand curve that would have applied otherwise, revenues would have been $29.72 billion. The agreement cut 2028/2029 revenues by 44.8 percent, and the last three auctions by a combined $26.40 billion. The minimum price works the other way: it keeps the no-data-center price high, which shrinks the measured data center effect. Under the alternate curve that effect would have been $22.38 billion.\n\nThe auction again cleared short, 6,831.3 MW of unforced capacity (UCAP) below the reliability requirement, with a 14.4 percent reserve margin against a 20.0 percent target. The IMM says there would have been no shortfall without the forecast data center load.\n\nIts conclusion is that current capacity conditions are not organic supply and demand. It recommends that new data centers bring their own new generation, and it warns that costs to other customers will grow if the 2029/2030 auction runs in December 2026 before the Reliability Backstop Procurement. The IMM stresses that these are estimates, not forecasts of any future auction.",
+  "why_it_matters": "It gives a dollar estimate, from the body that monitors the market, of how forecast data center load reaches other PJM customers through capacity prices. It also shows how much the answer depends on the demand curve: the same load adds $6.27 billion under the actual curve and $22.38 billion under the alternate one. With the 2029/2030 auction scheduled for December 9 to 15, 2026, both the size of the load forecast and the price limits remain live questions.",
+  "signal": 5,
+  "pillars": [
+    "capacity-adequacy",
+    "retail-affordability",
+    "demand-load-growth",
+    "regional-markets"
+  ],
+  "question": "How much of the 2028/2029 PJM capacity auction result comes from existing and forecast data center load, and how much did the negotiated maximum and minimum prices change it?",
+  "method": "All 27 pages read. Counterfactual reruns of the auction by the Independent Market Monitor. It takes the actual offers and parameters of the 2028/2029 auction and changes one or two inputs: the demand curve (actual curve with cap and floor, the alternate tariff curve, or the IMM's own proposed curve) and the peak load forecast (as used, without 16,436 MW of above-embedded data center load, or without all 21,470 MW). The load removed is spread over delivery areas as PJM located it. Eight scenarios are compared by total revenue and cleared MW. There is no behavioural response: offers do not change when load or price limits change. The IMM says scenario results are not strictly additive and calls them estimates that are correct as to direction and order of magnitude.",
+  "findings": [
+    {
+      "text": "Total 2028/2029 Base Residual Auction revenues were $16,407,949,025. The IMM estimates they would have been $10,140,129,902 without the 21,470 MW of existing and forecast data center load, so that load added $6,267,819,123: 61.8 percent on top of the no-data-center result, or 38.2 percent of the actual total (Scenario 4).",
+      "kind": "number",
+      "page": 6,
+      "quote": "forecast for 2028 resulted in an increase of $6,267,819,123, or 61.8 percent, in capacity\nmarket revenues",
+      "concepts": [
+        "Base Residual Auction",
+        "Data Center",
+        "Large Load Rate Impact"
+      ]
+    },
+    {
+      "text": "Across the last four auctions the IMM attributes $29,368,774,465 of extra cost to data center load: $9.33 billion for 2025/2026, $7.27 billion for 2026/2027, $6.50 billion for 2027/2028 and $6.27 billion for 2028/2029. The effect was smaller in the last two because prices without data centers were already higher, after a higher reliability requirement for the MAAC delivery area.",
+      "kind": "number",
+      "page": 4,
+      "quote": "as a result of data center load in the last four BRAs was $29,368,774,465.",
+      "concepts": [
+        "Base Residual Auction",
+        "Large Load Rate Impact",
+        "Cost Shifting",
+        "Locational Deliverability Area"
+      ]
+    },
+    {
+      "text": "Most of the effect comes from forecast growth, not from load already connected. Leaving out only the 16,436 MW of forecast growth (new sites plus growth at existing ones) lowers revenues to $10,675,483,688, so forecast load alone added $5,732,465,337 or 53.7 percent (Scenario 3). Removing the existing 5,034 MW as well changes little more, because the minimum price stops the clearing price from falling further.",
+      "kind": "number",
+      "page": 8,
+      "quote": "the inclusion of forecast data center load increased total\nrevenues by $5,732,465,337 or 53.7 percent (Scenario 3).",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Data Center",
+        "Embedded Load"
+      ]
+    },
+    {
+      "text": "The agreement between Governor Shapiro and PJM cut 2028/2029 auction revenues by $13,314,277,218, or 44.8 percent, against the alternate demand curve that would have applied without it. Over the 2026/2027, 2027/2028 and 2028/2029 auctions the reduction adds up to $26,397,465,049, or 35.0 percent.",
+      "kind": "number",
+      "page": 3,
+      "quote": "The Agreement resulted in a reduction of 2028/2029 BRA revenues of $13,314,277,218, or\n44.8 percent, compared to the revenues that would have resulted from the alternate VRR\ncurve",
+      "concepts": [
+        "Variable Resource Requirement Curve",
+        "PJM Capacity Price Collar"
+      ]
+    },
+    {
+      "text": "The price limits changed the bill far more than the volume bought. With the alternate curve the auction would have cleared 138,394.6 MW UCAP, only 76.8 MW (0.1 percent) more than the actual 138,317.8 MW, while revenues would have been $13.3 billion higher. The report gives both figures in separate tables; putting them side by side is the miner's step.",
+      "kind": "number",
+      "page": 27,
+      "quote": "Alternate VRR Curve                                        138,394.6               (76.8)        (0.1%)           0.1%",
+      "concepts": [
+        "Variable Resource Requirement Curve",
+        "Unforced Capacity",
+        "Scarcity Pricing"
+      ]
+    },
+    {
+      "text": "How the curves are set. On the alternate curve the maximum price is the greater of 1.15 x gross CONE minus 0.75 x net energy and ancillary service revenue, or 0.2 x net CONE. It applies up to 99.0 percent of the reliability requirement, drops to half at 101.5 percent and to zero at 106.0 percent. For the RTO that maximum is $554.72/MW-day. The agreement replaces it with a $325.00/MW-day maximum ($256.75 in ICAP terms divided by a 0.79 accreditation for a dual-fuel combustion turbine) and a $175.00/MW-day minimum.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "maximum price on the VRR curve was the greater of 1.15 times Gross CONE minus 0.75\ntimes Net Energy and Ancillary Service Revenue offset (E&AS) or 0.2 times Net CONE",
+      "concepts": [
+        "Variable Resource Requirement Curve",
+        "Cost of New Entry",
+        "Net Cost of New Entry",
+        "Reference Resource",
+        "PJM Capacity Price Collar"
+      ]
+    },
+    {
+      "text": "Under the alternate curve, the same 21,470 MW of data center load would have raised revenues by $22,376,528,315, or 304.6 percent, from $7,345,697,928 to $29,722,226,243 (Scenario 6 against Scenario 1). The actual curve with its cap and floor therefore reduced the data center effect by $16,108,709,192.",
+      "kind": "number",
+      "page": 7,
+      "quote": "$22,376,528,315 or a 304.6 percent, increase in capacity market revenues for the 2028/2029\nRPM BRA",
+      "concepts": [
+        "Variable Resource Requirement Curve",
+        "Large Load Rate Impact"
+      ]
+    },
+    {
+      "text": "The minimum price shrinks the measured data center effect. Without data center load the price would have fallen below the $175.00/MW-day minimum, so the floor props up the comparison case and narrows the gap by $2,794,431,974 (Scenario 4 minus Scenario 6). The IMM says no economic or logical rationale was presented for the minimum price.",
+      "kind": "mechanism",
+      "page": 7,
+      "quote": "The minimum price reduced the impact of the\ntotal of existing and forecast data center (embedded and above embedded) on the RPM\nrevenues for the 2028/2029 BRA by $2,794,431,974",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Variable Resource Requirement Curve"
+      ]
+    },
+    {
+      "text": "The auction cleared 6,831.3 MW UCAP short of PJM's reliability requirement, the third auction in a row to clear short, after 208.7 MW in 2026/2027 and 6,516.6 MW in 2027/2028. On an installed capacity (ICAP) basis the cleared reserve margin was 14.4 percent against a 20.0 percent installed reserve margin. The IMM blames existing and forecast data center demand for all three shortfalls and says there would have been none without the forecast data center load.",
+      "kind": "number",
+      "page": 3,
+      "quote": "2026 cleared 6,831.3 MW (UCAP) short of PJM’s UCAP reliability requirement, or 8,716.1\nMW (ICAP) less than the IRM ICAP which is 5.6 percent less than the IRM",
+      "concepts": [
+        "Reliability Requirement",
+        "Planning Reserve Margin",
+        "Unforced Capacity",
+        "Data Center"
+      ]
+    },
+    {
+      "text": "The report shows how the requirement is built. Forecast pool requirement (FPR) = (1 + installed reserve margin) x pool-wide accredited UCAP factor, here 1.20 x 78.34% = 0.9401. Requirement in UCAP = FPR x RPM peak load, here 0.9401 x 154,397.5 MW = 145,149.1 MW. Cleared UCAP was 138,317.8 MW, which leaves the 6,831.3 MW shortfall. RPM peak load is the 165,953.5 MW forecast less 11,556.0 MW of fixed resource requirement (FRR) load.",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "Forecast pool requirement (FPR)                            0.9260                  0.9401 F=(1+D)*E",
+      "concepts": [
+        "Forecast Pool Requirement",
+        "Pool-Wide Accredited UCAP Factor",
+        "Reliability Requirement",
+        "Fixed Resource Requirement"
+      ]
+    },
+    {
+      "text": "Data center load in the auction forecast rose in each of the last four auctions: 7,927 MW for 2025/2026, 11,993 MW for 2026/2027, 17,071 MW for 2027/2028 and 21,470 MW for 2028/2029. PJM's 2028 summer peak forecast is 165,567 MW, lower than the 169,981 MW in the 2025 forecast report but well above the 152,689 MW in the 2022 one.",
+      "kind": "number",
+      "page": 14,
+      "quote": "2028/2029 RPM BRA (Based on 2026 Load Forecast)                            16,436                     21,470",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Adjustment",
+        "Data Center"
+      ]
+    },
+    {
+      "text": "Actual load has begun to move. PJM's summer peak excluding exports averaged 144,802 MW from 2009 through 2024 and stayed under 150,000 MW from 2014 through 2024. It then reached 156,256 MW in June 2025 and 158,005 MW on July 2, 2026 (data through July), which is 1.04 percent above the 156,373 MW forecast for 2026.",
+      "kind": "number",
+      "page": 11,
+      "quote": "2026 was 158,005 MW, 1.04 percent higher than the projected peak load of 156,373 MW.",
+      "concepts": [
+        "Peak Demand",
+        "Long-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "The IMM's own proposed demand curve would also have cost more than the actual auction: $27,889,570,368, which is $11,481,621,343 or 70.0 percent higher (Scenario 2). Its maximum price is the lower of gross cost of new entry (CONE) and 1.5 times net CONE, $488.54/MW-day for the RTO, against the $325.00 cap. The IMM notes that its maximum was meant for a market without the distortion from data center load.",
+      "kind": "number",
+      "page": 21,
+      "quote": "RPM Base Residual Auction would have been $27,889,570,368, an increase of\n$11,481,621,343, or 70.0 percent, compared to the actual auction results (Scenario 2).",
+      "concepts": [
+        "Variable Resource Requirement Curve",
+        "Net Cost of New Entry",
+        "Cost of New Entry"
+      ]
+    },
+    {
+      "text": "The IMM rejects the view that the results are just supply and demand. It says current conditions are almost entirely the result of large data center additions, not organic growth. It adds that the extreme uncertainty of those load forecasts raises questions about the meaning of clearing a capacity auction on them.",
+      "kind": "opinion",
+      "page": 8,
+      "quote": "It is misleading to assert that the capacity market results are simply just a reflection of\nsupply and demand.",
+      "concepts": [
+        "Speculative Load",
+        "Long-Term Load Forecast",
+        "Capacity Market"
+      ]
+    },
+    {
+      "text": "The IMM recommends requiring new data center load to bring its own new generation. It says this would limit or eliminate the effect of the uncertain forecast on other customers, though the effect of data centers already on the system would remain unless addressed separately.",
+      "kind": "opinion",
+      "page": 9,
+      "quote": "If the MMU’s recommendation to require new data center load to bring their own new\ngeneration were adopted, the impact of the uncertain forecast of data center load on other\ncustomers would be limited or eliminated",
+      "concepts": [
+        "Bring Your Own New Generation",
+        "Cost Shifting",
+        "Large Load"
+      ]
+    },
+    {
+      "text": "The IMM expects a further significant data center impact, at about the level of the last four auctions, from the 2029/2030 auction scheduled for December 9 to 15, 2026. Its reasons are that the cap and floor still apply and that the Reliability Backstop Procurement is scheduled after the auction. The actual impact will also depend on whether PJM removes some data center load from the forecast. The impact should grow in later auctions if the price limits are not extended.",
+      "kind": "forecast",
+      "page": 6,
+      "quote": "An additional significant impact of approximately the\nsame level as the last four BRAs is expected to result from the 2029/2030 BRA",
+      "concepts": [
+        "Base Residual Auction",
+        "Reliability Backstop Procurement"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Rerun the auction, change one input",
+      "explanation": "To say what something cost, keep the offers and rules, change one input and clear the auction again. The difference in revenue is the estimate. It isolates the input cleanly, but it assumes sellers would have offered the same way, and results from separate reruns do not simply add up."
+    },
+    {
+      "name": "A floor hides the counterfactual",
+      "explanation": "When a price floor props up the case without the new load, the gap between the two cases shrinks. A small measured impact can therefore come from the floor and not from a small cause. The IMM measures this by repeating the comparison on a curve with no floor."
+    },
+    {
+      "name": "Check the base of the percentage",
+      "explanation": "The same $6.27 billion is 61.8 percent of the result without data centers and 38.2 percent of the actual result. The report always gives both, and quoting one without its base misleads."
+    },
+    {
+      "name": "Organic growth against step-change load",
+      "explanation": "The IMM argues that slow growth would also have tightened the market in time, but slowly enough for new entry and queue improvements to respond, so prices would rise and not jump to the maximum. In its view the speed and uncertainty of data center load make this case different."
+    }
+  ],
+  "limitations": [
+    "Counterfactuals hold offers and all other parameters constant, so they do not show how sellers, demand response or retirements would have reacted. The IMM says the figures are estimates, correct as to direction and order of magnitude, and not additive across scenarios.",
+    "The IMM argues a position here as well as measuring. It recommends the bring-your-own-generation rule, cites its own FERC complaint (Docket EL26-30-000), protested PJM's proposed demand curve (ER26-455) and compares results with its own proposed curve.",
+    "The four-auction total combines estimates from four separate IMM reports, and the price limits differ: the defined minimum price was first used in the 2026/2027 auction.",
+    "Table 1 has a total that looks wrong: the above-embedded column shows $21,258,681,955, which equals the sum of the first three years only. Adding the 2028/2029 row gives $26,991,147,292 (miner's sum). The all-data-center total of $29,368,774,465 does add up.",
+    "Page 7 says the $325.00 cap is below the IMM's $488.54 level by $163.54, or 50.0 percent. The difference is about 33 percent of $488.54 and about 50 percent of $325.00 (miner's arithmetic), so the base is unclear.",
+    "Page 2 calls $554.73 the Rest of RTO maximum price in the 2028/2029 auction. The tables show that figure ($554.72) as the maximum of the alternate curve, while the actual curve was capped at $325.00.",
+    "The phrase that the 2029/2030 impact will be about the same level as the last four auctions does not say whether it means a typical single year or the total. The report gives no dollar figure.",
+    "This is Part A of a multipart report. It covers data center load and the demand curve only, and says little about supply-side causes such as retirements or accreditation."
+  ],
+  "implications": [
+    "When citing the IMM figures, state the curve and the base: $6.27 billion is for the actual curve with cap and floor, $22.38 billion for the alternate curve.",
+    "The size of the load forecast is worth billions of dollars to buyers, so changes to how PJM counts data center load, or takes it out through the backstop procurement or bilateral contracts, matter directly for the next auction.",
+    "If the cap and floor are not extended past the 2029/2030 auction, the IMM expects the data center impact on capacity costs to increase.",
+    "A bring-your-own-generation rule would address forecast load only. The IMM says the effect of embedded data center load would need its own remedy."
+  ],
+  "concepts": [
+    "Base Residual Auction",
+    "Reliability Pricing Model",
+    "Variable Resource Requirement Curve",
+    "PJM Capacity Price Collar",
+    "Data Center",
+    "Long-Term Load Forecast",
+    "Load Adjustment",
+    "Reliability Requirement",
+    "Planning Reserve Margin",
+    "Large Load Rate Impact",
+    "Cost Shifting",
+    "Net Cost of New Entry",
+    "Bring Your Own New Generation",
+    "Embedded Load"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bring Your Own New Generation",
+      "definition": "A rule that a new large load, such as a data center, must secure matching new generation capacity, so that its demand does not raise capacity costs for other customers.",
+      "aliases": [
+        "bring your own generation",
+        "BYOG"
+      ]
+    },
+    {
+      "name": "Embedded Load",
+      "definition": "In the IMM's PJM auction reports, large load that already exists at the time of the load forecast. Above-embedded load is the forecast increase, both growth at existing data centers and new data centers.",
+      "aliases": [
+        "embedded data center load",
+        "above embedded load",
+        "above embedded data center load"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Capacity Price Collar",
+      "kind": "law"
+    },
+    {
+      "name": "PJM Capacity Price Collar Extension",
+      "kind": "law"
+    },
+    {
+      "name": "Reliability Backstop Procurement",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "Analysis of the 2025/2026 RPM Base Residual Auction - Part G Revised",
+      "author": "Monitoring Analytics",
+      "year": 2025
+    },
+    {
+      "title": "Analysis of the 2026/2027 RPM Base Residual Auction - Part A",
+      "author": "Monitoring Analytics",
+      "year": 2025
+    },
+    {
+      "title": "Analysis of the 2027/2028 RPM Base Residual Auction - Part A",
+      "author": "Monitoring Analytics",
+      "year": 2026
+    },
+    {
+      "title": "2028/2029 Base Residual Auction Report",
+      "author": "PJM",
+      "year": 2026
+    },
+    {
+      "title": "2026 PJM Long-Term Load Forecast Report",
+      "author": "PJM",
+      "year": 2026
+    },
+    {
+      "title": "Complaint of the Independent Market Monitor for PJM, Docket No. EL26-30-000",
+      "author": "Independent Market Monitor for PJM",
+      "year": 2025
+    }
+  ],
+  "open_questions": [
+    "How much data center load will PJM take out of the 2029/2030 forecast on the basis of the backstop procurement and bilateral contracts, and will matching capacity be added?",
+    "Will the maximum and minimum prices be extended beyond the 2029/2030 auction?",
+    "How would sellers have changed their offers under the alternate curve or with less load? The reruns hold offers constant.",
+    "Is the above-embedded total in Table 1 ($21.26 billion) an error, given that it matches the first three years only?",
+    "How should the cost of data centers already on the system be handled, which the bring-your-own-generation recommendation leaves in place?"
+  ]
+}

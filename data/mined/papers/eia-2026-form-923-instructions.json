@@ -1,0 +1,232 @@
+{
+  "doc_id": "eia-2026-form-923-instructions",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "EIA-923 defines what US power plant generation, fuel, stock and fuel cost data mean: only a sample of plants reports monthly, the rest report once a year, and some cost fields are protected.",
+  "summary": "These are EIA's filing instructions for Form EIA-923, the Power Plant Operations Report. The form is mandatory for grid-connected power and combined heat and power plants of 1 MW or more at a site. A sample of plants files generation, fuel, purchase and stock schedules every month, by the end of the following month. All other plants file once a year, about 45 days after the form opens, which EIA aims to do on the first business day of January.\n\nThe instructions fix the definitions users depend on. Net generation is gross generation minus station use, can be negative, and is not the same as power sold to the grid. Fuel heat content is reported on the higher heating value. Steam plants report fuel by boiler and output by generator; combined cycle plants report combustion turbine fuel and duct firing separately; simple cycle turbines, engines and storage are grouped by type at the plant. Storage reports the electricity it consumes in megawatthours.\n\nFuel purchase and stock schedules apply only above size thresholds: 50 MW of coal capacity, or 200 MW of gas, petroleum or hydrogen capacity. Delivered cost includes transport, commodity cost does not, and one year separates contract from spot purchases.\n\nOther schedules cover nonutility sales, environmental controls and cooling water, some of which may be estimated. The closing pages explain disclosure. Commodity costs for all plants and delivered fuel costs at nonutility plants are protected to the extent they qualify for exemption, and stock data are protected for three months. Everything else is public in company identifiable form.",
+  "why_it_matters": "Anyone computing heat rates, fuel costs, storage losses or plant output from EIA-923 needs these definitions. They show why recent months cover only a sample of plants, why fuel cost data are missing for many plants, and why net generation differs from sales.",
+  "signal": 3,
+  "pillars": ["data-analytics", "generation", "coal-nuclear-fuel", "natural-gas"],
+  "question": "Which US power plants must report operations on Form EIA-923, how often, and exactly how are generation, fuel, stocks, costs, emissions controls and cooling water defined and disclosed?",
+  "method": "Read all 41 pages of the instructions, including code tables, the cooling water appendix and the disclosure notes. The document is a reporting manual with no data or results. Findings describe what respondents are told to report, not how accurately they do it.",
+  "findings": [
+    {
+      "text": "Form EIA-923 is mandatory for US electric power and combined heat and power plants with at least 1 MW of total generator nameplate capacity at a single site that are connected to the grid and can draw power from it or deliver power to it. Failure to respond may bring a civil penalty of up to $13,273 a day for each violation (page 40).",
+      "kind": "fact",
+      "page": 1,
+      "quote": "Have a total generator nameplate capacity (sum for generators at a single site) of 1 megawatt (MW) or greater",
+      "concepts": ["Power Plant Operations Report", "Installed Capacity Rating"]
+    },
+    {
+      "text": "Only a sample of plants reports each month. Monthly respondents file Schedules 1 through 4B and Schedule 9 by the last day of the following month, so July data are due August 31. Plants outside the sample file all applicable schedules once a year, about 45 days after the online form opens, which EIA tries to do on the first business day of January.",
+      "kind": "fact",
+      "page": 1,
+      "quote": "To lessen the reporting burden, a sample of plants is collected on a monthly basis.",
+      "concepts": ["Power Plant Operations Report", "Data Vintage"]
+    },
+    {
+      "text": "What an annual filing contains depends on technology. Annual respondents with wind, solar, nuclear, conventional hydro or geothermal sources give values for each month, as do those with fuel cells, pumped storage, compressed air, batteries or flywheels (page 13). Other annual respondents on Schedules 3B and 3D, such as gas turbine or engine plants, report one calendar year total. Steam and combined cycle plants report each month, unless they have less than 10 MW of steam-electric capacity.",
+      "kind": "fact",
+      "page": 16,
+      "quote": "Annual respondents with plants that have one or more wind, solar, nuclear, conventional hydroelectric or geothermal energy sources report operational data for all prime movers and energy source types for each month.",
+      "concepts": ["Power Plant Operations Report", "Net Generation"]
+    },
+    {
+      "text": "Net generation on Form EIA-923 is gross generation minus the plant's own station use, in megawatthours, and is reported as negative when station use exceeds output in a month. It is not power sold to the grid net of on-site direct use. Industrial and commercial combined heat and power plants may leave it blank when station use cannot be separated from direct use.",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "net generation is not defined as electric power sold to the grid (net of direct use), but as gross generation minus station use.",
+      "concepts": ["Net Generation", "Station Use", "Combined Heat and Power"]
+    },
+    {
+      "text": "Storage is reported like a fuel-using technology. Pumped storage, compressed air, batteries and flywheels report the electricity they consume in megawatthours in the fuel quantity field, with heat content left blank, and also report gross and net generation. All units of one type at a plant are combined into one figure.",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "Report the energy consumed for pumping water, compressing air, or other energy storage technologies in megawatthours.",
+      "concepts": ["Battery Energy Storage System", "Pumped Storage Hydropower", "Round-Trip Efficiency"]
+    },
+    {
+      "text": "Combined cycle plants report fuel burned in each combustion turbine and any duct firing for the steam part, and output for each generator. A steam turbine without supplementary firing lists waste heat as its energy source and leaves the fuel quantity blank, so its output appears with no fuel beside it.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "Non-supplementary fired steam turbines (CA) should leave the quantity blank.",
+      "concepts": ["Combined-Cycle Gas Turbine", "Heat Rate"]
+    },
+    {
+      "text": "The level of detail differs by plant type. Steam plants report fuel for each boiler and output for each generator. Single-cycle gas turbines, internal combustion engines, fuel cells and storage are grouped by prime mover type, so individual units at such plants cannot be told apart in this form.",
+      "kind": "fact",
+      "page": 13,
+      "quote": "Group all generators of one type together. Do not report for each individual generator.",
+      "concepts": ["Power Plant Operations Report", "Peaking Power Plant"]
+    },
+    {
+      "text": "Fuel heat content must be reported on the gross or higher heating value, as burned where possible, to the nearest 0.001 MMBtu per physical unit. The higher heating value exceeds the lower one by the latent heat of vaporization of water. If an as-burned value is not available, the supplier's as-received figure is used.",
+      "kind": "mechanism",
+      "page": 11,
+      "quote": "Report the heat content of the fuel as the gross or “higher heating value” (rather than the net or lower heating value).",
+      "concepts": ["Heat Content", "Heat Rate"]
+    },
+    {
+      "text": "Total efficiency of a combined heat and power plant is calculated as energy outputs in Btu, meaning gross generation plus useful thermal output, divided by the Btu of all fuels consumed. Plants report an annual average, and net generation may stand in if gross generation is not available.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "apply the following formula by dividing the sum of the energy outputs in Btu, including gross generation and useful thermal output, by the sum of the energy inputs",
+      "concepts": ["Combined Heat and Power", "Heat Rate"]
+    },
+    {
+      "text": "Fuel purchase cost and quality (Schedule 2) is collected only from plants with at least 50 MW of coal-fired nameplate capacity, or at least 200 MW fueled by any mix of natural gas, petroleum coke, distillate, residual oil or hydrogen, and from fuel terminals that report on behalf of such plants. The same thresholds apply to end-of-period fuel stocks (Schedule 4A), which leave out natural gas, waste coal and biomass (page 17).",
+      "kind": "fact",
+      "page": 3,
+      "quote": "Plants where the total generator nameplate capacity with a Primary Fuel of coal is 50 megawatts or greater",
+      "concepts": ["Delivered Coal Price", "Coal Stockpile", "Power Plant Operations Report"]
+    },
+    {
+      "text": "Total delivered cost and commodity cost are separate fields, both in cents per MMBtu. Delivered cost covers all costs of buying and delivering the fuel to the plant; for natural gas that includes pipeline losses, reservation charges, balancing and outside distribution costs, which EIA warns can skew the unit cost. Commodity cost is the price at the point of first loading, without transport. Coal unloading costs are excluded from both.",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "include the following pipeline charges: fuel losses, transportation reservation charges, balancing costs, and distribution system costs outside of the plant.",
+      "concepts": ["Delivered Coal Price", "Coal Transportation Cost"]
+    },
+    {
+      "text": "Form EIA-923 draws the line between contract and spot fuel at one year: a purchase order or contract of one year or longer is a contract purchase, and anything shorter is spot. Fuel received under a tolling agreement, defined as bartering fuel for generation, has its own code. Gas supply and transport contracts are also coded as firm or interruptible (page 9).",
+      "kind": "fact",
+      "page": 4,
+      "quote": "Contracts with a shorter term are considered spot purchases",
+      "concepts": ["Coal Supply Agreement", "Tolling Agreement", "Firm Fuel"]
+    },
+    {
+      "text": "Some EIA-923 fields are protected from public release, to the extent they meet the exemption criteria: total delivered cost at nonutility plants, commodity cost for all plants, and survey contact details. Fuel stock figures are protected until three months after collection. All other information is public and may be released in company identifiable form. EIA applies no data protection to published aggregates, so some could reveal a dominant respondent (page 41).",
+      "kind": "fact",
+      "page": 40,
+      "quote": "received at nonutility power plants and “Commodity Cost” information for all plants in SCHEDULE 2.",
+      "concepts": ["Independent Power Producer", "Delivered Coal Price", "Coal Stockpile"]
+    },
+    {
+      "text": "Nonutility plants report a yearly balance of electricity: gross generation plus incoming power equals station use, direct use, retail sales, sales for resale and other outflows. The matching wholesale revenue (Schedule 7A) leaves out capacity payments, renewable energy credits and other ancillary revenue, so it understates what a plant earns in total (the last point is the miner's inference).",
+      "kind": "fact",
+      "page": 19,
+      "quote": "should not include revenue from capacity payments, renewable energy credits, or other ancillary revenue streams.",
+      "concepts": ["Independent Power Producer", "Station Use", "Net Generation"]
+    },
+    {
+      "text": "Environmental reporting (Schedule 8) starts at 10 MW of steam turbine capacity. Plants from 10 MW to under 100 MW report only air emissions controls, while plants of 100 MW or more also report combustion by-products, related costs and monthly cooling water use. Estimated values are allowed where actual by-product or cooling data are not available.",
+      "kind": "fact",
+      "page": 20,
+      "quote": "Plants with steam-electric capacity less than 100 megawatts but greater than or equal to 10 megawatts report only Schedule 8 Part C.",
+      "concepts": ["Power Plant Operations Report", "Selective Catalytic Reduction", "Continuous Emissions Monitoring System"]
+    },
+    {
+      "text": "Corrections go into the month they belong to, never into the current month, so past EIA-923 values can change after they are first filed. Respondents may also override a failed validation check if they explain the anomaly; EIA reviews each comment and follows up when it is not sufficient.",
+      "kind": "mechanism",
+      "page": 2,
+      "quote": "Revisions or adjustments to data should be made only to the survey month(s) to which they pertain",
+      "concepts": ["Data Vintage"]
+    },
+    {
+      "text": "Boiler, generator, cooling system and control equipment IDs must match those on Form EIA-860, which makes the two forms joinable at the unit level where EIA-923 reports units. Schedule 9 also asks plants to list generating units planned for retirement within the next twelve months (page 29).",
+      "kind": "fact",
+      "page": 12,
+      "quote": "Generator IDs must match those reported on the Form EIA-860.",
+      "concepts": ["Annual Electric Generator Report", "Plant Crosswalk"]
+    },
+    {
+      "text": "The form has changed over time in ways that can break a series. Cooling water flow is now reported in gallons per minute but was in cubic feet per second in earlier years (1 CFS is 448.8 GPM). Former Schedules 5A to 5C were folded into 3A to 3D, and Schedule 7B took over retail sales data once collected on Form EIA-861U (pages 18 and 20).",
+      "kind": "fact",
+      "page": 27,
+      "quote": "Please note that water flow rate data in previous years were reported in cubic feet per second (CFS).",
+      "concepts": ["Series Break", "Annual Electric Power Industry Report"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask who reported before trusting the month",
+      "explanation": "A plant's month in EIA-923 can be a monthly filing, a monthly value supplied once a year, or only a yearly total, depending on whether it is in the sample and on its technology. Check the respondent type and technology before comparing recent months or individual plants."
+    },
+    {
+      "name": "From gross generation to sales",
+      "explanation": "Start with gross generation at the generator terminal, subtract station use to get net generation, then subtract direct use at industrial and commercial sites to approach what is available for sale. Using net generation as sales overstates grid deliveries at plants with on-site load."
+    },
+    {
+      "name": "Storage as a consumer and a producer",
+      "explanation": "Because storage reports megawatthours consumed and megawatthours generated, their ratio over a long enough period gives an approximate round-trip efficiency. This use is the miner's inference; the instructions only define the two fields."
+    },
+    {
+      "name": "Delivered cost against commodity cost",
+      "explanation": "The difference between the two cost fields approximates transport and related charges. For gas it can be large when fixed reservation fees are spread over few MMBtu, which is why EIA asks for an explanation of prices outside the expected range. The subtraction is the miner's inference."
+    }
+  ],
+  "limitations": [
+    "These are instructions to respondents. They do not describe how the monthly sample is chosen, how EIA estimates plants that are not in it, or when data are published.",
+    "The text shows an OMB approval expiring July 31, 2029 but no edition date, and it does not list what changed from the previous version beyond a few notes.",
+    "Several fields may be estimated by the respondent, including coal allocation in blends, by-products, removal efficiencies and cooling water flows, so precision in the published data can be overstated.",
+    "The formula images for CHP efficiency and annual operating factor and the cooling system drawings did not extract; only their written descriptions are captured.",
+    "The list of items that make up total disposition on Schedule 6 leaves out power provided under tolling agreements, although that is a separate line; the text does not explain this."
+  ],
+  "implications": [
+    "Compute combined cycle heat rates from the whole block, adding turbine fuel and duct firing against all generators, never from the steam turbine line.",
+    "When comparing EIA-923 heat rates with manufacturer or foreign figures, check that both use the higher heating value.",
+    "Missing fuel cost for a plant does not mean it bought no fuel: it may be under the 50 MW or 200 MW threshold, a nonutility with protected cost, or an annual respondent.",
+    "Store the retrieval date with EIA-923 data, because respondents revise past months in place.",
+    "Do not read Schedule 7A revenue as total plant revenue in markets with capacity, renewable credit or ancillary payments."
+  ],
+  "concepts": [
+    "Power Plant Operations Report",
+    "Annual Electric Generator Report",
+    "Annual Electric Power Industry Report",
+    "Net Generation",
+    "Station Use",
+    "Combined Heat and Power",
+    "Heat Content",
+    "Heat Rate",
+    "Combined-Cycle Gas Turbine",
+    "Peaking Power Plant",
+    "Battery Energy Storage System",
+    "Pumped Storage Hydropower",
+    "Round-Trip Efficiency",
+    "Delivered Coal Price",
+    "Coal Transportation Cost",
+    "Coal Stockpile",
+    "Coal Supply Agreement",
+    "Tolling Agreement",
+    "Firm Fuel",
+    "Independent Power Producer",
+    "Installed Capacity Rating",
+    "Data Vintage",
+    "Series Break",
+    "Plant Crosswalk",
+    "Continuous Emissions Monitoring System",
+    "Selective Catalytic Reduction"
+  ],
+  "new_concepts": [
+    {
+      "name": "Station Use",
+      "definition": "Electricity used to operate and maintain a power plant itself, such as auxiliary equipment load. Subtracting it from gross generation gives net generation, which can be negative when station use exceeds output.",
+      "aliases": ["parasitic station load", "station service", "auxiliary load"]
+    },
+    {
+      "name": "Combined Heat and Power",
+      "definition": "A plant that produces electric power and another form of useful thermal output, such as process steam or district heat, from a common source. Its total efficiency counts both outputs against all fuel consumed.",
+      "aliases": ["CHP", "cogeneration"]
+    }
+  ],
+  "entities": [
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "Office of Information and Regulatory Affairs", "kind": "agency" },
+    { "name": "Mine Safety and Health Administration", "kind": "agency" },
+    { "name": "Freedom of Information Act", "kind": "law" },
+    { "name": "Trade Secrets Act", "kind": "law" },
+    { "name": "Federal Energy Administration Act", "kind": "law" }
+  ],
+  "references": [
+    { "title": "Form EIA-860, Annual Electric Generator Report", "author": "U.S. Energy Information Administration", "year": null },
+    { "title": "Form EIA-861U (no longer required)", "author": "U.S. Energy Information Administration", "year": null },
+    { "title": "IRS Notice 2010-54 (definition of refined coal)", "author": "Internal Revenue Service", "year": 2010 },
+    { "title": "EIA Glossary", "author": "U.S. Energy Information Administration", "year": null }
+  ],
+  "open_questions": [
+    "How does EIA select the monthly sample, and how does it estimate the plants outside it until their annual filings arrive?",
+    "How should hedged fuel be read? The instructions say to report the supply contract and not the hedge, but also to report cost net of gains and losses as a result of the contract.",
+    "How much do published monthly values change once annual respondents file and past months are revised?",
+    "How many plants fall under the 50 MW coal and 200 MW gas, petroleum and hydrogen thresholds, and how much fuel cost information is lost as a result?"
+  ]
+}

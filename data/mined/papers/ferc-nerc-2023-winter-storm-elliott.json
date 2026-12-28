@@ -1,0 +1,488 @@
+{
+  "doc_id": "ferc-nerc-2023-winter-storm-elliott",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "Elliott knocked out 90,500 MW of Eastern Interconnection generation at once through freezing, mechanical and fuel failures; neighbours ran short together and over 5,400 MW of firm load was shed.",
+  "summary": "This joint FERC, NERC and Regional Entity staff report reconstructs the cold of December 21 to 26, 2022 in the US part of the Eastern Interconnection and asks why grid operators ran short. Some 1,702 generating units had 3,565 unplanned outages, derates or failures to start. The peak coincident loss was 90,500 MW. With units already out, over 127,000 MW was unavailable, 18 percent of anticipated winter resources.\n\nBy MW, three causes explain 96 percent: mechanical/electrical issues (41), freezing (31) and fuel (24), most of the last being natural gas. The staff stresses that over 75 percent of freezing failures came at temperatures above the units' own documented limits, and it judges that a material part of the mechanical failures was also linked to the cold. The gas chain was failing at the same time. Wellheads froze, Marcellus and Utica output fell, pipelines drew down line pack and Con Edison declared a gas system emergency.\n\nThe core balancing authorities had each expected to have enough. Most underforecast load, and several counted on imports. Neighbours then ran short within hours of one another and curtailed exports. TVA, LG&E/KU, two Duke utilities, Dominion Energy South Carolina and Santee Cooper shed firm load, over 5,400 MW when each one's maximum is added up. PJM and Southern avoided it. Frequency fell to 59.936 Hz; the staff is concerned that the interconnection was at risk of instability and asks for a study.\n\nThe eleven recommendations cover finishing and monitoring the cold-weather standards, studies of mechanical failures and blackstart units, reliability rules for gas infrastructure, better gas-electric communication, a study of gas infrastructure needs, and better load forecasts, advance commitment and joint regional assessments. Reports on four earlier cold events also made recommendations, and the staff says some key drivers remain unaddressed. Much of the upstream gas evidence rests on partial answers from producers outside FERC's jurisdiction.",
+  "why_it_matters": "The report documents cases where cold-weather plans, firm gas contracts and expected power imports each fell short in the same cold front. It is the staff's evidence for enforceable generator winterization standards, reliability rules for gas infrastructure, multi-day unit commitment and reserve studies that assume neighbours are short together.",
+  "signal": 5,
+  "pillars": [
+    "reliability-resilience",
+    "natural-gas",
+    "regional-markets",
+    "generation",
+    "regulation-institutions"
+  ],
+  "question": "Why did so much generation and natural gas supply in the US Eastern Interconnection fail during Winter Storm Elliott in December 2022, how did grid and pipeline operators respond, and what should change?",
+  "method": "Event inquiry by a team of over 50 experts from FERC, NERC, the six Regional Entities and NOAA. It combines outage, temperature and fuel-contract data requested from generator owners and operators; operational data and accounts from balancing authorities and reliability coordinators; and data requests to a sample of gas companies (10 responding producers, 2 gathering operators, 26 processing plants, 15 interstate pipelines). S&P Global and EIA data cover gas flows, prices and storage. Causes are the ones owners reported, grouped by the team and compared with temperature and documented operating limits. It is descriptive and correlational, with no statistical identification. Read in full: all extracted text of the 168 pages, including footnotes. Page numbers are those of the PDF text.",
+  "findings": [
+    {
+      "text": "At the worst point of Elliott, 90,500 MW of unplanned outages, derates and failures to start that began during the event (December 21 to 26, 2022) overlapped in the US part of the Eastern Interconnection, 13 percent of winter 2022-23 anticipated resources. Adding generation already out of service, the staff estimates over 127,000 MW unavailable at about 10 a.m. EST on December 24, or 18 percent (pp.6, 8, 57-58). That exceeded the worst-case low-generation condition in NERC's 2022-23 Winter Reliability Assessment by 32,500 MW (p.14). The Uri peak in 2021 was 65,622 MW, but Uri lasted 13 days against six (pp.8, 94).",
+      "kind": "number",
+      "page": 95,
+      "quote": "unplanned generation loss totaling 90,500 MW",
+      "concepts": [
+        "Forced Outage Rate",
+        "Correlated Failure",
+        "Bulk Electric System"
+      ]
+    },
+    {
+      "text": "Three causes account for 96 percent of the MW lost: mechanical/electrical issues 41 percent, freezing 31 percent and fuel 24 percent. Natural gas fuel issues alone were 20 percent (pp.19, 92). Gas-fired units were 47 percent of the loss by number of outages and 63 percent by MW, against nearly 42 percent of installed capacity in the core entities' footprints (pp.28-29, 92). Of the 1,702 affected units, 21 percent were wind, 12 percent coal, 3 percent solar and 0.4 percent nuclear (p.19).",
+      "kind": "number",
+      "page": 19,
+      "quote": "(31 percent), Fuel Issues (24 percent) and Mechanical/",
+      "concepts": [
+        "Forced Outage Rate",
+        "Correlated Failure",
+        "Gas-Electric Coordination"
+      ]
+    },
+    {
+      "text": "Most freezing failures happened above the temperature the unit was documented to handle. Freezing caused 1,030 separate outages, derates or failed starts and 110,962 MW of loss summed over the event (pp.98-99). Among units that supplied usable data, over 63,000 MW, which the report equates with over 75 percent, failed above their documented operating temperature (p.101). The test uses the highest of up to three documented temperatures per unit; a lower one would have raised the share (p.20). Frozen transmitters, sensing lines and other instruments made up about 42 percent of freezing losses (p.99).",
+      "kind": "number",
+      "page": 101,
+      "quote": "over 63,000 MW (over 75 percent) of generation had",
+      "concepts": [
+        "Cold Weather Operating Limit",
+        "Generator Cold Weather Critical Component",
+        "Forced Outage Rate"
+      ]
+    },
+    {
+      "text": "Mechanical/electrical issues were the largest cause, with 1,418 outages, derates or failed starts and 150,569 MW summed over the event (pp.95, 98). Over 80 percent of those MW were lost once units were in below-freezing temperatures. Counting only units that reported temperatures, 87 percent of the losses came above the documented operating temperature (pp.95, 98). The staff calls it reasonable to conclude that a material portion was causally connected to the extreme cold, for example through thicker oil and shrinking parts. It also says the relationship has not been fully explored or understood, and recommends a technical review (pp.97-98, 135-136).",
+      "kind": "number",
+      "page": 98,
+      "quote": "generation losses due to Mechanical/Electrical Issues (87",
+      "concepts": [
+        "Forced Outage Rate",
+        "Cold Weather Operating Limit",
+        "Correlated Failure"
+      ]
+    },
+    {
+      "text": "Preparedness plans on paper did not prevent the failures. Owners said over 90 percent of generators with an outage, derate or failed start had a cold weather plan in effect during the event (p.36), and nearly two-thirds of units that provided data had begun improvements after the 2021 report, yet 111,000 MW was still lost to freezing (p.132). Of owners with a pre-winter checklist, 60 percent did not run a pre-event one (p.40). EOP-011-2 took effect on April 1, 2023, after the storm; the first EOP-012-1 requirements were due on October 1, 2024, and the extreme cold standards would not be fully effective until May 2028 (pp.99-100, 132-133).",
+      "kind": "fact",
+      "page": 133,
+      "quote": "effective until May 2028, and that generating units",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Generator Cold Weather Critical Component",
+        "Cold Weather Operating Limit"
+      ]
+    },
+    {
+      "text": "Fuel issues cost a cumulative 86,000 MW, of which 71,423 MW (83 percent) was gas-fired (pp.107-108). Owners attributed about 24,000 MW of gas losses to market issues and price restrictions, 16,500 MW to failed firm supply or curtailed firm pipeline service, 14,000 MW to interrupted interruptible service and nearly 7,500 MW to low delivery pressure (pp.108-109). The staff calls the firm-above-interruptible result somewhat paradoxical and says a cross-check of contracts supported it. In its table for December 23 and 24 alone the order is the other way round: 11,753 MW interruptible against 9,057 MW for the two firm categories (sums made for this extraction from p.86).",
+      "kind": "number",
+      "page": 108,
+      "quote": "curtailments (16,500 MW of cumulative generation",
+      "concepts": [
+        "Firm Transportation",
+        "Interruptible Transportation",
+        "Firm Fuel",
+        "Gas-Electric Coordination"
+      ]
+    },
+    {
+      "text": "Firm pipeline capacity often came without equally firm gas. Of 61 power plants with at least 75 percent of their fuel requirement under firm transportation, only 25 also had at least 75 percent of the fuel for winter peak operation under firm supply contracts (pp.109-110). Plants in the sample were nearly evenly split between those with no firm transportation at all and those with over 75 percent firm coverage. The sample is 155 plants with usable answers, out of slightly over 200 that provided most of the information.",
+      "kind": "number",
+      "page": 109,
+      "quote": "firm transportation, only 25 reported also having at",
+      "concepts": [
+        "Firm Transportation",
+        "Firm Fuel"
+      ]
+    },
+    {
+      "text": "Lower 48 dry gas production fell to 82.5 Bcf on December 24, 2022, down 16.1 Bcf/d or 16 percent from December 21, according to EIA; S&P data elsewhere in the report give a low of 82.9 Bcf/d and 18 percent (pp.10, 53). Against their December 19 maxima, Marcellus output was down 23 percent on December 24 and Utica output 54 percent on December 26 (p.53). Of ten responding producers, all but one named freeze-offs as a primary cause, seven named downstream outages as a significant driver and five named poor roads (pp.115-116).",
+      "kind": "number",
+      "page": 10,
+      "quote": "to a low of 82.5 Bcf on December 24, a 16 percent decrease",
+      "concepts": [
+        "Dry Natural Gas Production",
+        "Freeze-Off"
+      ]
+    },
+    {
+      "text": "Gas entering the pipelines fell as demand rose. The supply shortfall peaked at 7.1 Bcf on December 24, average line pack on the 15 surveyed interstate pipelines dropped throughout that day, some customers took more gas than they had supplied or confirmed, and multiple shippers had nominations cut (p.78). Demand on December 23 was 162.5 Bcf, including a record 141 Bcf of estimated lower 48 consumption; the measure leaves out gas that failed generators would have burned (pp.113-114). Between December 15-20 and December 21-26, residential and commercial use in the Northeast, Midwest and Southeast rose 46.5 percent and power burn 15.8 percent, while LNG feedgas fell 19.8 percent (p.114). Storage supplied 235 Bcf nationwide during the event, 55.5 percent more than in the five days before (p.84).",
+      "kind": "number",
+      "page": 78,
+      "quote": "Supply shortfalls peaked on December 24 at 7.1 Bcf",
+      "concepts": [
+        "Line Pack",
+        "Gas Nomination",
+        "Power Burn",
+        "Feedgas"
+      ]
+    },
+    {
+      "text": "Con Edison's gas system came close to failing although it had contracted for more pipeline capacity and gas than its customers needed on December 24, 2022 (p.87). Average inlet pressure from the five pipelines serving it fell from 806 psig at the start of December 23 to 441 psig at 2 p.m. on December 24 (p.88). Average temperatures on the two days were 17 and 15 degrees F, against a design day based on a zero-degree temperature variable (p.87). Con Edison ran its LNG plant, ordered electric and steam generating stations to stop using gas and appealed for conservation; pressures recovered from Christmas Day (pp.88-89). It estimated that restoring service after a complete loss would have taken months (p.13).",
+      "kind": "fact",
+      "page": 87,
+      "quote": "Con Edison had contracted for more interstate pipeline capacity and natural gas commodity than required to meet customer demand on December 24.",
+      "concepts": [
+        "Local Distribution Company",
+        "Citygate",
+        "Line Pack",
+        "Design Day"
+      ]
+    },
+    {
+      "text": "The 'over 5,400 MW' of firm load shed adds up each operator's maximum order, reached at different times on December 23 and 24, 2022: TVA over 3,000 MW, Duke Energy Carolinas 1,000, Duke Energy Progress 961, LG&E/KU 317, Dominion Energy South Carolina 94.7 and Santee Cooper 86.4 (p.15). It was the largest controlled firm load shed recorded in the Eastern Interconnection's history; Uri reached 23,418 MW across ERCOT, SPP and MISO South (pp.7, 15). It lasted from 9 minutes at Dominion Energy South Carolina to 7 hours at TVA (p.15), and was the first firm load shed TVA had ever ordered (p.65). A separate 29 MW was shed locally in SPP's footprint for low voltage (pp.10, 62).",
+      "kind": "number",
+      "page": 15,
+      "quote": "Total of entities’ maximum load shed ordered, which occurred on December 23 and 24, 2022 at different times.",
+      "concepts": [
+        "Firm Load Shed",
+        "Energy Emergency Alert",
+        "Balancing Authority"
+      ]
+    },
+    {
+      "text": "Imports failed as a backstop because neighbours were short at the same time. Before winter, without demand response, projected reserve margins at a 90/10 peak were already negative for Santee Cooper (-12.4 percent), Duke Energy Progress (-6.8) and TVA (-3.7) (pp.32-33), and several core operators counted on purchases (pp.125-126). Most then hit their worst outages and winter peaks within several hours of one another (p.126). The staff says curtailed imports contributed to load shedding where operators had relied on them (p.150). In the 2018 and 2021 events, distant areas still had reserves to send, within transmission limits (p.126).",
+      "kind": "mechanism",
+      "page": 126,
+      "quote": "most of the directly-neighboring BAs found themselves simultaneously experiencing Energy Emergencies and did not have energy to share with their neighbors.",
+      "concepts": [
+        "Balancing Authority",
+        "Energy Emergency Alert",
+        "Planning Reserve Margin",
+        "90/10 Peak Forecast",
+        "Correlated Failure"
+      ]
+    },
+    {
+      "text": "The eight core balancing authorities underforecast the peaks. Only 8 of 64 forecasts made one to four days ahead were too high, and the mean absolute percentage error was about 11.25 percent for December 23 and 8.51 percent for December 24 (p.124). Many aim for about three percent (p.41). Actual peaks here are estimates without load management where operators used it (p.42). Most models train on only three years of data and had few cold holiday weekends to learn from (pp.43, 124). The staff adds that accurate load forecasts alone could not have overcome the outages many operators faced (p.149).",
+      "kind": "number",
+      "page": 124,
+      "quote": "23 was approximately 11.25 percent and the MAPE for all",
+      "concepts": [
+        "Short-Term Load Forecast",
+        "Mean Absolute Percentage Error",
+        "Winter Peaking"
+      ]
+    },
+    {
+      "text": "PJM went into December 23, 2022 expecting about 158,000 MW of available generation for a forecast load of 127,000 MW (p.140). For the December 24 morning peak about 57,000 MW was unavailable, including about 46,000 MW of forced outages, over 24 percent of the fleet (p.72); some 70 percent of the forced outages were gas-fired (p.140). A call on over 1,000 MW of synchronized reserves brought 169 MW, 16.8 percent, against a usual 50 to 70 percent (p.71). Load management first estimated at 7,400 MW proved to be about 3,500 MW, a total that adds December 23 and 24 (p.72). PJM shed no firm load and still had steps left, such as a voltage reduction worth about 1,700 MW (p.12). At PJM's request, DOE issued a section 202(c) order on December 24 lifting emissions-related limits until noon on December 26 (p.71).",
+      "kind": "number",
+      "page": 140,
+      "quote": "approximately 158,000 MW of available generation to",
+      "concepts": [
+        "Forced Outage Rate",
+        "Synchronized Reserve",
+        "Demand Response",
+        "Voltage Reduction Action"
+      ]
+    },
+    {
+      "text": "The staff is concerned about the stability of the whole interconnection. One-minute average frequency fell below 59.95 Hz four times and reached 59.936 Hz at about 4:25 a.m. on December 24, 2022 (pp.14, 128, 152). Potential responsive capacity, online and offline, was within 15,000 to 20,000 MW of combined load at the worst points (p.152). From what it calls a limited review, the staff says the Eastern Interconnection appears to have been at risk of potential instability. It recommends a study of dynamic stability, inertia and how close the system came to underfrequency load shedding (pp.128, 152).",
+      "kind": "opinion",
+      "page": 128,
+      "quote": "Eastern Interconnection appears to have been at risk of",
+      "concepts": [
+        "Grid Frequency",
+        "Area Control Error",
+        "Inertia",
+        "Underfrequency Load Shedding"
+      ]
+    },
+    {
+      "text": "Units meant to restart the grid after a blackout failed too. Some 155 blackstart-designated units totalling over 19,000 MW had outages, derates or failed starts; 119 were gas-fuelled, with just under 75 percent of the MW (pp.20, 136). Reported causes were mechanical/electrical (7,737 MW), fuel (6,717 MW) and freezing (3,565 MW). Fuel issues took 5,060 MW of gas-only blackstart units but 920 MW of gas/oil units (p.107). Of the 248-plus events, 23 percent were failures to start (p.107).",
+      "kind": "number",
+      "page": 136,
+      "quote": "Over 19,000 MW of blackstart designated generating units",
+      "concepts": [
+        "Black Start Service",
+        "Blackstart Resource",
+        "Dual-Fuel Capability"
+      ]
+    },
+    {
+      "text": "Fuel switching mostly worked at first where owners tried it, but only about a fifth of capable units tried. About 259 units with 34,518 MW could use a second fuel. About 53 of them, 15,405 MW, attempted to switch; 88 percent, 12,567 MW, were initially successful, and roughly 12 percent, 2,749 MW, failed to switch or had outages on the alternate fuel (p.52). The report does not say why the other units did not try or whether they needed to. The percentages appear to count units, since 12,567 MW is about 82 percent of 15,405 MW (calculation made for this extraction).",
+      "kind": "number",
+      "page": 52,
+      "quote": "The majority, 88 percent, representing 12,567 MW, were initially successful in switching fuel types.",
+      "concepts": [
+        "Dual-Fuel Capability",
+        "Firm Fuel"
+      ]
+    },
+    {
+      "text": "Units that had sat idle failed more often in PJM. PJM noted that 70.5 percent of units that had not run for four weeks or more before the event had an outage, against 45.5 percent of units that had run within four weeks (p.149). The staff uses this to support testing units and committing some of them before the coldest hours, even when they are not needed for load. The figures are PJM's and show an association; the report gives no control for unit type or age.",
+      "kind": "number",
+      "page": 149,
+      "quote": "it is most needed. PJM noted that 70.5 percent of units",
+      "concepts": [
+        "Pre-Operational Warming",
+        "Forced Outage Rate",
+        "Advance Commitment"
+      ]
+    },
+    {
+      "text": "Few gas facilities were designated as critical loads with their power supplier. That was so for 4 of 15 interstate pipelines, 25 percent of 26 processing plants and none of the 10 producers that answered (pp.120, 123, 143). Elliott did not test the gap hard: few gas facilities were hit by power outages compared with Uri, because far less load was shed, and only one of 53 reported pipeline power losses affected shippers (pp.123, 143). Some pipelines said they saw no need to designate facilities or preferred to talk to power providers during load shedding (p.123).",
+      "kind": "fact",
+      "page": 123,
+      "quote": "Of the 15 pipelines that provided data, only four have",
+      "concepts": [
+        "Critical Gas Load Designation",
+        "Gas-Electric Coordination",
+        "Firm Load Shed"
+      ]
+    },
+    {
+      "text": "The staff argues that gas infrastructure needs binding reliability rules. It says no regulatory entity is tasked with ensuring the reliability of the gas fuel supply the grid relies on (p.139), and quotes its 2021 report that gas reliability rests largely on voluntary efforts (p.138). It asks Congress, state legislatures or regulators to set rules on cold-weather preparation, regional gas communications coordinators and critical facilities (pp.138-143). Additional or exclusive authority for a single federal agency is one option it says Congress could consider (p.139). It adds that force majeure terms covering freezing discourage gas companies from taking steps to keep gas available in extreme cold (pp.121-122).",
+      "kind": "opinion",
+      "page": 138,
+      "quote": "system rests largely on voluntary efforts",
+      "concepts": [
+        "Mandatory Reliability Standard",
+        "Gas-Electric Coordination",
+        "Pipeline Force Majeure",
+        "Reliability Coordinator"
+      ]
+    },
+    {
+      "text": "Wind and solar played a small part in the worst-hit area and a volatile one further west. They were 1.12 and 1.94 percent of installed capacity in the core event area (p.130). SPP wind produced 17,900 MW on December 22, 2022, above accredited capacity and in step with high load, then slid to 2,700 MW by 6 p.m. on December 24 (p.131). Freezing caused 53 percent of lost wind MW (p.99), while high-wind shutdowns cost under 1,000 MW (p.107). The staff says that without storage such swings increase the demand for dispatchable generation that can ramp (p.131).",
+      "kind": "number",
+      "page": 131,
+      "quote": "capacity on December 22 at 17,900 MW, coinciding with",
+      "concepts": [
+        "Capacity Accreditation",
+        "Forced Outage Rate"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Five different outage totals",
+      "explanation": "The report's MW figures answer different questions. 90,500 MW is the peak of overlapping losses that began in the event. 127,000 MW adds units already out. Over 371,000 MW sums every loss across the six days (p.46). The cause totals (150,569 MW mechanical/electrical, 110,962 MW freezing, 86,000 MW fuel) belong with that cumulative sum, not with the peak. The 5,400 MW of load shed is a sum of maxima at different hours."
+    },
+    {
+      "name": "Neighbours fail in the same cold front",
+      "explanation": "An import plan needs both spare generation next door and transmission to deliver it (p.126). A wide, fast front removes the first: load peaks and outages arrive in adjacent areas within hours. The staff therefore wants assessments to assume simultaneous peaks and outages across regions, and buyers to ask how firm a firm power purchase is, since a seller in an emergency may curtail exports that are not backed by capacity outside its own native-load count (p.151)."
+    },
+    {
+      "name": "Compare failure temperature with the documented limit",
+      "explanation": "Plot the ambient temperature at each outage against the unit's documented operating temperature. Outages colder than the limit fall outside what the owner documented. Outages warmer than the limit point to protection that did not work or a limit that is inaccurate or outdated after modifications (pp.102, 134). The staff warns owners not to simply raise the documented limit without testing whether better protection would let the unit run colder (p.134)."
+    },
+    {
+      "name": "Line pack as a short buffer",
+      "explanation": "Pipelines assume roughly even hourly flows over the gas day and use stored line pack to cover peaks (pp.74-75). When receipts fall below nominations while customers take more than confirmed, the pipeline is in a draft condition: line pack drops, then pressure. In Elliott pipelines responded with notices, operational flow orders, storage withdrawals and nomination cuts, and Con Edison, near the end of several pipelines, was hit disproportionately (pp.78, 88). The label is this extraction's; the mechanism is the report's."
+    },
+    {
+      "name": "Penalty and price spiral",
+      "explanation": "Pipelines may set operational flow order penalties as a multiple of the gas market price. In scarcity a short shipper bids up gas to avoid the penalty, which raises the price and so the penalty (p.55). Transco Zone 5 prices rose more than eight-fold for trading on December 23 against December 21, 2022. The mechanism comes from traders in earlier events; the team did not interview traders about Elliott."
+    },
+    {
+      "name": "Winter load has no ceiling like summer load",
+      "explanation": "TVA and Southern told the team that winter peaks do not saturate the way air-conditioning load does, because backup and resistance heating adds load non-linearly as it gets colder (p.32). The report cites hourly demand of heat-pump homes at up to four times the 32-degree level once temperatures reach minus 10 degrees F (p.124). A rapid drop makes heating run constantly, and several operators saw abnormally high overnight valleys (pp.124, 150)."
+    },
+    {
+      "name": "Commit on the uncertainty range, not the point forecast",
+      "explanation": "SPP's uncertainty team groups past errors in load, wind and outage forecasts by weather, applies them to each hour of the next seven days and shows operators 50/50, 90/10 and 99.5 percent cases (p.148). Gaps that appear even in the 50/50 case are the more likely ones. SPP then commits long-lead units, and some gas units early enough to buy fuel. The staff asks balancing authorities to consider such steps with a way to pay units' commitment and fuel costs even if they are not dispatched (p.147)."
+    },
+    {
+      "name": "The second cold spell shows what preparation can do",
+      "explanation": "ERCOT shed load in early February 2011 but not on February 10, when repairs were still in place. PJM's forced outage rate fell from 22 percent in the 2014 Polar Vortex to 13.4 percent in February 2015 despite a record winter peak, which NERC credited to owners' steps (pp.104-105). In Elliott it was worse than in the Polar Vortex again, 24 percent against 22 (p.106). The staff draws a lesson about consistency and attention to detail; it notes that weather differences also played a role in 2011."
+    }
+  ],
+  "limitations": [
+    "This is a staff report; it does not speak for the Commission, NERC or the Regional Entities (p.6).",
+    "Causes are reported by generator owners and operators and grouped by the team. The link between cold and mechanical/electrical failures is an inference from correlation and narratives, not an established share.",
+    "The 75 and 87 percent figures cover only units that supplied outage, ambient temperature and operating limit data. The report applies the 75 percent variously to failures, units and MW (pp.20, 101, 133), and 63,000 MW is about 57 percent of the 110,962 MW freezing total (calculation made for this extraction).",
+    "Gas evidence is thin upstream. The team approached 12 large producers in Pennsylvania, Ohio and West Virginia; 10 responded and 8 gave decline estimates. For December 23 to 26 the table shows a stated cause for only 38 to 53 percent of the reported decline; the text describes the same range as a share of producers (p.115).",
+    "Generating units outside the BES definition, the Florida peninsula and Canada are outside the outage data, so the 127,000 MW total is an estimate (pp.6, 58, 127).",
+    "The report gives no estimate of Elliott's economic cost or deaths and no cost for its own recommendations. Its cost and mortality figures are for Uri.",
+    "Many charts are images that did not survive text extraction. Unread are the values in Figures 19-21, 37-39, 67-73 and 85-86, the outage breakdowns by fuel in Appendix C, the Texas-Louisiana-Mississippi processing data in Appendix D and the progress table on the 2021 recommendations in Appendix E.",
+    "The report was finished in October 2023, so its status of standards, dockets and studies is as of that date."
+  ],
+  "implications": [
+    "Generators (staff recommendations, not decisions): finish the remaining 2021 standards revisions; NERC and the Regional Entities to verify the highest-risk units (by Q4 2023, implemented by Q3 2024); owners to assess freeze protection, consider design reviews, test active systems, report temperature limits in real time and be ready before the first freeze date, by Q4 2025 at the latest (pp.132-135).",
+    "Studies proposed for a Q1 2024 start: root causes of cold-related mechanical/electrical failures, readiness of blackstart units outside ERCOT, Eastern Interconnection stability on December 23-24, and whether more gas infrastructure such as interstate pipelines and storage is needed, including its cost (pp.135-136, 145-146, 152).",
+    "Gas: Congress, states or regulators to set reliability rules; NAESB to convene gas and grid entities on communication by Q2 2024; FERC to consider one-time reports from jurisdictional gas entities on extreme cold vulnerabilities (pp.138-145).",
+    "Grid operations: balancing authorities to consider multi-day risk assessment and advance commitment and to share load forecasting practices, both with a Q4 2023 target; planners and load-serving entities to sponsor joint regional assessments of extreme cold, starting in Q4 2024 (pp.147-151).",
+    "Better gas information might have changed decisions during the event. The staff says PJM could have dispatched long-lead-time units had it known how many gas units were likely to fail, and Con Edison would have started its LNG plant earlier (p.142).",
+    "Follow-up by the affected entities, as of October 2023: TVA has committed to adding 10,000 to 14,000 MW by 2030 and was building 3,800 MW; PJM had filed proposed capacity market changes, including risk modeling and accreditation (ER24-98, ER24-99) (p.90).",
+    "South Carolina's Office of Regulatory Staff blamed Duke's outages on underforecast demand, plant failures, curtailed purchases, failures of contracted generation and a failed software tool for rotating the outages. Duke disputed several findings, including that it had not responded to supply risk (pp.90-91)."
+  ],
+  "concepts": [
+    "Forced Outage Rate",
+    "Correlated Failure",
+    "Firm Load Shed",
+    "Energy Emergency Alert",
+    "Cold Weather Operating Limit",
+    "Generator Cold Weather Critical Component",
+    "Mandatory Reliability Standard",
+    "Gas-Electric Coordination",
+    "Freeze-Off",
+    "Dry Natural Gas Production",
+    "Firm Transportation",
+    "Interruptible Transportation",
+    "Firm Fuel",
+    "Line Pack",
+    "Operational Flow Order",
+    "Pipeline Force Majeure",
+    "Gas Nomination",
+    "Power Burn",
+    "Feedgas",
+    "Local Distribution Company",
+    "Citygate",
+    "Design Day",
+    "Balancing Authority",
+    "Reliability Coordinator",
+    "Reserve Sharing Group",
+    "Planning Reserve Margin",
+    "90/10 Peak Forecast",
+    "Winter Peaking",
+    "Short-Term Load Forecast",
+    "Mean Absolute Percentage Error",
+    "Synchronized Reserve",
+    "Demand Response",
+    "Voltage Reduction Action",
+    "Grid Frequency",
+    "Area Control Error",
+    "Inertia",
+    "Underfrequency Load Shedding",
+    "Black Start Service",
+    "Dual-Fuel Capability",
+    "Advance Commitment",
+    "Pre-Operational Warming",
+    "Critical Gas Load Designation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Design Day",
+      "definition": "The extreme cold day, with its expected peak gas demand, that a local distribution company uses to size its pipeline, storage and supply commitments.",
+      "aliases": [
+        "design day demand",
+        "peak design day"
+      ]
+    },
+    {
+      "name": "Reserve Sharing Group",
+      "definition": "Balancing authorities that pool contingency reserves so that a member losing generation can call on the others for energy.",
+      "aliases": [
+        "reserve sharing",
+        "contingency reserve sharing group"
+      ]
+    },
+    {
+      "name": "Critical Gas Load Designation",
+      "definition": "Registering natural gas production, processing or pipeline facilities with their electric provider as critical loads, so that they get priority treatment during firm load shed.",
+      "aliases": [
+        "critical natural gas infrastructure load",
+        "critical gas facility designation"
+      ]
+    },
+    {
+      "name": "Pre-Operational Warming",
+      "definition": "Starting and running generating units before the coldest temperatures arrive, even when load does not need them, to avoid cold starts and expose failures early.",
+      "aliases": [
+        "pre-warming",
+        "preoperational warming"
+      ]
+    }
+  ],
+  "entities": [
+    { "name": "Winter Storm Elliott", "kind": "event" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "North American Electric Reliability Corporation", "kind": "organization" },
+    { "name": "Eastern Interconnection", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Tennessee Valley Authority", "kind": "agency" },
+    { "name": "Duke Energy Carolinas", "kind": "company" },
+    { "name": "Duke Energy Progress", "kind": "company" },
+    { "name": "Louisville Gas and Electric and Kentucky Utilities", "kind": "company" },
+    { "name": "Dominion Energy South Carolina", "kind": "company" },
+    { "name": "Santee Cooper", "kind": "company" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "ISO New England", "kind": "market" },
+    { "name": "New York Independent System Operator", "kind": "market" },
+    { "name": "Northeast Power Coordinating Council", "kind": "organization" },
+    { "name": "Consolidated Edison", "kind": "company" },
+    { "name": "Appalachian Basin", "kind": "market" },
+    { "name": "North American Energy Standards Board", "kind": "organization" },
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "S&P Global Commodity Insights", "kind": "company" },
+    { "name": "EOP-011", "kind": "law" },
+    { "name": "EOP-012", "kind": "law" },
+    { "name": "Federal Power Act Section 202(c)", "kind": "law" },
+    { "name": "Winter Storm Uri", "kind": "event" },
+    { "name": "2014 Polar Vortex", "kind": "event" }
+  ],
+  "references": [
+    {
+      "title": "The February 2021 Cold Weather Outages in Texas and the South Central United States",
+      "author": "FERC, NERC and Regional Entity Staff",
+      "year": 2021
+    },
+    {
+      "title": "South Central United States Cold Weather Bulk Electric System Event of January 17, 2018",
+      "author": "FERC and NERC Staff",
+      "year": 2019
+    },
+    {
+      "title": "Polar Vortex Review",
+      "author": "NERC",
+      "year": 2014
+    },
+    {
+      "title": "Report on Outages and Curtailments During the Southwest Cold Weather Event of February 1-5, 2011: Causes and Recommendations",
+      "author": null,
+      "year": 2011
+    },
+    {
+      "title": "2022-2023 Winter Reliability Assessment",
+      "author": "NERC",
+      "year": 2022
+    },
+    {
+      "title": "2015 Winter Review",
+      "author": "NERC",
+      "year": 2015
+    },
+    {
+      "title": "Gas Electric Harmonization Forum Report",
+      "author": "North American Energy Standards Board",
+      "year": 2023
+    },
+    {
+      "title": "Winter Storm Elliott Event Analysis and Recommendation Report",
+      "author": "PJM",
+      "year": 2023
+    },
+    {
+      "title": "Review of SPP's Response to the Dec. 2022 Winter Storm",
+      "author": "Southwest Power Pool",
+      "year": 2023
+    },
+    {
+      "title": "Tennessee Valley Authority After Action Report",
+      "author": "Tennessee Valley Authority",
+      "year": null
+    },
+    {
+      "title": "Inspection and Examination Report of Duke Energy Carolinas, LLC and Duke Energy Progress, LLC: December 2022 Winter Storm Outages and Blackouts",
+      "author": "South Carolina Office of Regulatory Staff",
+      "year": 2023
+    },
+    {
+      "title": "The Future of Electric Power in the United States",
+      "author": "National Academies",
+      "year": 2021
+    }
+  ],
+  "open_questions": [
+    "How close did the Eastern Interconnection come to underfrequency load shedding or instability on December 23 and 24, 2022? The staff leaves this to a proposed study.",
+    "What share of the mechanical/electrical failures was caused by the cold rather than merely coinciding with it, and does it need a further reliability standard?",
+    "Is more pipeline or storage capacity needed to serve gas-fired generation and local gas utilities in the same cold spell, where, and at what cost?",
+    "Did failed firm service really cost more generation than interruptible cuts? The event totals say so (16,500 against 14,000 MW, pp.108-109), but the table for December 23 and 24 shows the opposite order (p.86).",
+    "How many force majeures did the pipelines declare? The text gives 14 declarations and then seven affecting 156 firm shippers (p.56), but eight affecting the same 156 later (p.121) and three plus five on p.78.",
+    "Was over 5,400 MW ever shed at one time? Page 14 ties the figure to the morning of December 24, while p.15 calls it a sum of maxima at different times, and LG&E/KU shed its load on the evening of December 23 (p.66).",
+    "Is the producer table right for December 24? It repeats the December 25 volumes exactly but shows 38 rather than 43 percent of the decline explained (p.115).",
+    "When did SPP wind bottom out? The report says 20 hours after the December 22 peak load but dates the low to 6 p.m. on December 24, about two days later (p.131).",
+    "Why did about 200 of the 259 fuel-switching-capable units not attempt to switch?"
+  ]
+}

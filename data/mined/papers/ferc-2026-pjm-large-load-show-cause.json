@@ -1,0 +1,542 @@
+{
+  "doc_id": "ferc-2026-pjm-large-load-show-cause",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "FERC preliminarily finds PJM's tariff appears unjust without large-load rules and gives PJM and its transmission owners 60 days to defend it or say what changes would fix studies, cost recovery, flexible service and nearby generation.",
+  "summary": "Issued June 18, 2026, as one of six orders to the FERC-jurisdictional RTOs and ISOs, this order opens a Section 206 proceeding on PJM and its transmission owners. Its findings are preliminary: PJM's tariff \"appears to be\" unjust and unreasonable because it lacks clear provisions for large loads that are not co-located with generation. Terms for co-located load sit in a separate PJM docket. Within 60 days the respondents must either defend the tariff or explain what changes would cure the concerns. FERC strongly encourages Section 205 filings and will consider pausing the case for up to 90 days.\n\nThe concerns fall into four groups. The first is studies and operations: a large-load definition, an application process with a non-refundable fee and escalating readiness tests, evaluation of alternative transmission technologies, results within 60-90 days, and data, telemetry and remote-disconnect duties. The second is cost shifting: public data on the upgrades large loads require, and a pro forma agreement under which the Eligible Customer owes a secured minimum contribution even if the load falls short. The third is interim non-firm and contract demand transmission service for flexible loads. The fourth is interconnection tailored to generators that limit output to match a nearby or large co-located load.\n\nFERC claims exclusive authority over the transmission study process and leaves retail sales, supplier choice and siting to the states. It also orders a 30-day report on how PJM will ensure adequate generation, concerned that current efforts may fall short. All five commissioners concur separately. Swett defends individual orders over a rulemaking. Chang warns that agreements untethered from actual cost may not protect customers and that the new services run the system tighter. LaCerte says FERC will dictate solutions if PJM's response is insufficient.",
+  "why_it_matters": "The order lists what a replacement PJM tariff for large loads could contain: a study deadline, financial security, remote disconnection, curtailable service and faster interconnection for generation serving nearby load. None of it is in force yet. The findings are preliminary, PJM may defend its tariff or file its own version, and FERC says existing commercial arrangements should see minimal disruption.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "regional-markets"
+  ],
+  "question": "Does PJM's Open Access Transmission Tariff remain just and reasonable without specific provisions for large loads, and if not, what should a replacement contain?",
+  "method": "A FERC order under Federal Power Act section 206 making preliminary findings, with briefing questions and five concurrences. The record is comments filed on the Energy Secretary's October 2025 advance notice of proposed rulemaking (Docket RM26-4), the federal-state collaborative with NARUC, PJM's tariff, manuals and letters, and earlier FERC orders on PJM co-location and SPP large loads. There is no hearing record, model or cost estimate. All 114 pages were read, including the concurrences.",
+  "findings": [
+    {
+      "text": "FERC directs PJM and its transmission owners, within 60 days of June 18, 2026, to either show cause why the tariff remains just and reasonable, or explain what changes would remedy the concerns if FERC finds it is not. The four topics are (a) application, study and operating rules for large loads, (b) upgrade cost transparency and cost recovery agreements, (c) services for flexible large loads, and (d) service for generators serving electrically proximate or co-located load.",
+      "kind": "fact",
+      "page": 7,
+      "quote": "show cause as to why the Tariff remains just and reasonable and not unduly discriminatory or preferential without provisions addressing",
+      "concepts": [
+        "Section 206 Show-Cause Proceeding",
+        "Just and Reasonable Standard",
+        "Large Load Interconnection",
+        "Open Access Transmission Tariff"
+      ]
+    },
+    {
+      "text": "FERC says it appears reasonable to define a large load as a new commercial or industrial customer at a single site, behind one or more points of interconnection, with a peak load of 50 MW or more, connected above 69 kV and not part of a co-location arrangement. PJM may propose its own definition. SPP's high impact large load category is wider: it also covers load increases, and loads of 10 MW or more at 69 kV or below (pp.15-16).",
+      "kind": "fact",
+      "page": 40,
+      "quote": "has a peak load of 50 MW or greater, interconnects to the transmission system at a voltage level of greater than 69 kV, and is not part of a co-location arrangement",
+      "concepts": [
+        "Large Load",
+        "High Impact Large Load",
+        "Co-Location"
+      ]
+    },
+    {
+      "text": "To deter speculative or duplicate requests, FERC asks whether the tariff can stand without rolling applications, a non-refundable fee, readiness requirements that rise at each study phase, and disclosure of substantially similar pending requests for the same customer. It also asks about a study deadline of no more than 60-90 calendar days, ending in a report with a non-binding good-faith estimate of cost and construction time (pp.40, 43-44).",
+      "kind": "fact",
+      "page": 40,
+      "quote": "a non-refundable application fee and sufficient readiness requirements that escalate at distinct phases of the study process to deter duplicative or speculative requests",
+      "concepts": [
+        "Speculative Load",
+        "Large Load Interconnection",
+        "Load Interconnection Queue"
+      ]
+    },
+    {
+      "text": "FERC asks whether PJM should evaluate alternative transmission technologies (such as dynamic line ratings, advanced conductors and power flow control) in every large-load study without a customer request, and explain in the study report why they are infeasible, or not cheaper or faster, when a traditional upgrade is chosen. It does not require their use.",
+      "kind": "fact",
+      "page": 43,
+      "quote": "We underscore that we are not mandating the use of alternative transmission technologies.",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Dynamic Line Rating",
+        "Network Upgrade"
+      ]
+    },
+    {
+      "text": "FERC is concerned that the tariff does not require transmission customers serving large loads to provide hourly forecasts and telemetry, pay for monitoring equipment such as phasor measurement units, enable remote disconnection at their own cost, or meet ramp-rate and ride-through requirements. It wants such terms written into pro forma service agreement provisions so PJM can enforce them (pp.44-45).",
+      "kind": "opinion",
+      "page": 45,
+      "quote": "the Tariff does not require the transmission customer to enable PJM to remotely disconnect large loads when necessary to maintain reliability of the transmission system",
+      "concepts": [
+        "Load Ride-Through",
+        "Large Load",
+        "Computational Load"
+      ]
+    },
+    {
+      "text": "On jurisdiction, FERC claims exclusive authority over interstate transmission service to Eligible Customers on behalf of large loads and over the study process, because studies determine upgrade costs that enter transmission rates. It says states keep authority over retail sale terms, which entities may sell to large loads, and siting and construction (pp.32-34). It says it need not address its jurisdiction over other aspects of adding large loads now.",
+      "kind": "fact",
+      "page": 32,
+      "quote": "the Commission has exclusive jurisdiction over the rates, terms, and conditions of interstate transmission service to Eligible Customers on behalf of large loads",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Affecting Jurisdiction",
+        "Cooperative Federalism",
+        "Eligible Customer"
+      ]
+    },
+    {
+      "text": "Upgrades that a PJM transmission owner's local planning finds necessary for load additions become Supplemental Projects, whose costs go to that owner's zone and get no region-wide allocation. Network customers then pay the zonal rate times their coincident peak demand. Regional facilities that address reliability are instead split 50% by load-ratio share and 50% by solution-based distribution factor (DFAX), and lower voltage facilities go entirely by DFAX. By contrast, a customer in PJM's New Services Queue must pay 100% of the minimum upgrades its request needs (pp.22-25).",
+      "kind": "mechanism",
+      "page": 24,
+      "quote": "Supplemental Project costs are allocated to the local transmission owner’s zone pursuant to individual transmission owner cost allocation frameworks",
+      "concepts": [
+        "Supplemental Transmission Project",
+        "Transmission Cost Allocation",
+        "Load-Ratio Share",
+        "Solution-Based Distribution Factor Allocation",
+        "Regional Transmission Expansion Plan"
+      ]
+    },
+    {
+      "text": "The cost-shift mechanism: the cost of upgrades built for a large load enters the transmission owner's revenue requirement. If the load then runs below plan or never appears, the Eligible Customer takes less service and other transmission customers may see higher rates for upgrades they neither caused nor benefit from commensurately. FERC says those costs may then pass through to residential customers, among others.",
+      "kind": "mechanism",
+      "page": 53,
+      "quote": "fails to materialize at all, other transmission customers may see an increase in transmission rates",
+      "concepts": [
+        "Cost Shifting",
+        "Annual Transmission Revenue Requirement",
+        "Stranded Cost",
+        "Cost Causation"
+      ]
+    },
+    {
+      "text": "FERC preliminarily finds it necessary for PJM, the transmission owner and the Eligible Customer to sign a cost recovery agreement with a minimum contribution to the owner's revenue requirement, based on the MW of transmission service requested and backed by credit support. Security a large load already posted under a retail agreement could count. FERC says other methods may also be just and reasonable, for example ones that handle the timing gap between upgrade costs and load ramp (pp.53-55).",
+      "kind": "fact",
+      "page": 54,
+      "quote": "the minimum contribution required pursuant to such an agreement should be based on the level of jurisdictional transmission service (in MW) requested",
+      "concepts": [
+        "Cost Recovery Agreement",
+        "Collateral Requirement",
+        "Eligible Customer",
+        "Minimum Billing Demand"
+      ]
+    },
+    {
+      "text": "FERC does not find that agreements signed directly between a transmission owner and a large load are necessary, but it finds that where such an agreement guarantees contributions to the owner's transmission revenue requirement, it should be filed with the Commission, whether voluntary or required by state law. It asks for briefing on whether such an agreement could replace the Eligible Customer's.",
+      "kind": "fact",
+      "page": 54,
+      "quote": "we find that such an agreement should be filed with the Commission",
+      "concepts": [
+        "Cost Recovery Agreement",
+        "Transmission Security Agreement",
+        "Large Load Tariff"
+      ]
+    },
+    {
+      "text": "FERC asks whether PJM should post, in one searchable place, aggregate proposed large-load additions by transmission zone, the upgrades planned for each request by equipment type, and their cost estimates. The concern covers only upgrades from local transmission planning. A stated purpose is to let state regulators allocate those costs to the right retail customers (pp.47-51).",
+      "kind": "fact",
+      "page": 51,
+      "quote": "the aggregate amounts of proposed large load additions in PJM’s footprint, including the aggregate amounts in each transmission pricing zone",
+      "concepts": [
+        "Supplemental Transmission Project",
+        "Cost Causation",
+        "Network Upgrade",
+        "Large Load Rate Impact"
+      ]
+    },
+    {
+      "text": "Commissioner See reads the orders as keeping FERC's policy of rolling most network upgrade costs, including those for large loads, into the average rate most transmission customers pay. She adds that the policy works for ratepayers only so long as FERC stays committed to technologies that keep those costs responsible, and says direct assignment in appropriate cases may help states (pp.99-100).",
+      "kind": "opinion",
+      "page": 100,
+      "quote": "supports continuing the Commission’s policy to roll most network upgrade costs—including those in the large load space—into the embedded-cost rate most transmission customers pay",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Network Upgrade",
+        "Grid-Enhancing Technology"
+      ]
+    },
+    {
+      "text": "FERC preliminarily finds that flexible large loads that are not co-located should have access to the services it created for co-located load in PJM: interim non-firm network service while upgrades are built, and permanent firm and non-firm contract demand service up to a set MW level. It has found it reasonable to require customers on these services to have controls or protection systems that hold withdrawals to the approved level (pp.56-58).",
+      "kind": "fact",
+      "page": 57,
+      "quote": "permanent firm and non-firm contract demand transmission services (transmission service up to a specified MW quantity, i.e., the contract level, on a firm or non-firm basis)",
+      "concepts": [
+        "Interim Network Integration Transmission Service",
+        "Contract Demand",
+        "Non-Firm Transmission Service",
+        "Load Flexibility",
+        "Remedial Action Scheme"
+      ]
+    },
+    {
+      "text": "FERC is concerned that PJM has no interconnection process for a generator that commits to limit output to the hourly forecast of an electrically proximate load (for example, no more than two substations away) or of a co-located load of 50 MW or more. It names three possible routes: a new study process with interim service; use of an existing generator's interconnection rights with no added net injection; or a no-injection service behind a new shared point. It does not expect a copy of SPP's process (pp.62-67).",
+      "kind": "fact",
+      "page": 65,
+      "quote": "to limit the generating facility’s output to match the hourly forecast of an electrically proximate large load or large co-located load",
+      "concepts": [
+        "Electrically Proximate Large Load",
+        "High Impact Large Load Generation Assessment",
+        "Energy Resource Interconnection Service",
+        "Co-Location"
+      ]
+    },
+    {
+      "text": "The order cites PJM's forecast of 32 GW of peak load growth from 2024 to 2030, 30 GW of it from data centers. The source is a PJM Board letter of August 2025; a footnote says PJM's January 2026 forecast cut the 2030 peak by 875 MW, while still showing significant growth over 20 years.",
+      "kind": "forecast",
+      "page": 10,
+      "quote": "PJM’s load forecast predicts peak load growth of 32 gigawatts (GW) from 2024 to 2030, 30 GW of which is projected to be from data centers.",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Data Center"
+      ]
+    },
+    {
+      "text": "Utilities gave FERC their own load forecasts. AES Ohio expects over 6.3 GW of new load by 2032, nearly tripling its current peak. Exelon said ComEd's latest large load adjustment request to PJM included 11 GW of expected added demand by 2040, 6 GW more than its request a year earlier.",
+      "kind": "forecast",
+      "page": 10,
+      "quote": "AES Ohio currently forecasts over 6.3 GW of new load by 2032, which will nearly triple AES Ohio’s current peak",
+      "concepts": [
+        "Load Adjustment",
+        "Long-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "Buckeye Power, which argues that infrastructure costs driven by data centers will be borne by all transmission customers, told FERC that about 10 GW of load growth in the Dominion zone, driven largely by data centers, led to about $12 billion of transmission investment across PJM. FERC repeats this as a commenter's claim and does not test it.",
+      "kind": "number",
+      "page": 11,
+      "quote": "load growth of approximately 10 GW driven largely by data centers in the Dominion Zone of PJM resulted in approximately $12 billion in transmission investment across PJM",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Data Center",
+        "Cost Shifting"
+      ]
+    },
+    {
+      "text": "FERC orders PJM to report within 30 days on the status and filing schedule of its proposals to keep supply adequate for large loads, including voluntary bring-your-own generation, a connect-and-manage framework for large loads without matching new capacity, and a reliability backstop procurement. It welcomes these efforts but fears they may not be enough (pp.67-69).",
+      "kind": "opinion",
+      "page": 68,
+      "quote": "we remain concerned that these efforts may fall short in light of generator retirements and tightening supply conditions",
+      "concepts": [
+        "Resource Adequacy",
+        "Connect and Manage",
+        "Reliability Backstop Auction",
+        "Expedited Interconnection Track"
+      ]
+    },
+    {
+      "text": "PJM's supply reforms were still in progress when the order issued. On January 16, 2026 its Board set out its plan, and the governors of its 13 states, after meeting the White House National Energy Dominance Council, issued principles. These called for 15-year price certainty for new capacity bought in a backstop auction, with the cost charged to load serving entities whose new data centers have neither procured their own new capacity nor agreed to be curtailable. FERC has since accepted a longer capacity price collar, for 2028/2029 and 2029/2030 (April 28), and an expedited interconnection track (June 9). PJM expected a proposal by the end of June and aimed to buy any shortfall from the upcoming capacity auction in a central procurement in September 2026 (pp.26-27).",
+      "kind": "forecast",
+      "page": 27,
+      "quote": "any shortfall resulting from the upcoming Base Residual Auction through a centralized procurement in September",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Connect and Manage",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "FERC strongly encourages Section 205 filings in answer. It will consider a pause of up to 90 days if asked within 45 days, but not reflexively, and disfavors extensions. The refund effective date is the date the notice is published in the Federal Register, the earliest the statute allows. Tariff changes should be prospective, with time to finish agreements that are nearing completion (pp.8, 29-30).",
+      "kind": "fact",
+      "page": 30,
+      "quote": "we will look with great disfavor toward requests to extend the abeyance period",
+      "concepts": [
+        "Section 205 Filing Right",
+        "Abeyance",
+        "Refund Effective Date"
+      ]
+    },
+    {
+      "text": "SPP is the order's main precedent. FERC accepted its high impact large load study process and its generation assessment process on January 14, 2026, and on June 5, 2026 its conditional service, an as-available, interruptible transmission service with a seven-year limit meant to push customers toward firm service (pp.15-18).",
+      "kind": "fact",
+      "page": 18,
+      "quote": "CHILLS has a maximum term of seven years, which is intended to incentivize transmission customers seeking CHILLS to obtain the designated resources",
+      "concepts": [
+        "Conditional High Impact Large Load Service",
+        "High Impact Large Load",
+        "High Impact Large Load Generation Assessment",
+        "Non-Firm Transmission Service"
+      ]
+    },
+    {
+      "text": "Chairman Swett explains the choice of six individual orders over a rule: they fit regional differences and should be faster. Compliance with Order No. 2023, begun with a 2021 advance notice, was still not fully complete in June 2026. She says the six markets cover nearly two-thirds of load subject to FERC-jurisdictional rates, and that a future rulemaking is not foreclosed (pp.85-87).",
+      "kind": "opinion",
+      "page": 87,
+      "quote": "The six markets together cover nearly two-thirds of load",
+      "concepts": [
+        "Section 206 Show-Cause Proceeding",
+        "Large Load Interconnection"
+      ]
+    },
+    {
+      "text": "Commissioner Chang raises the main cautions. Agreements that provide revenue contributions unconnected to the actual cost each load causes may not protect other customers, so she wants more options than one pre-defined solution. She calls the new services a fundamental shift from the Order No. 888 models that means running the system \"tighter\", and warns against changes that create unforeseen reliability risks (pp.105-107).",
+      "kind": "opinion",
+      "page": 105,
+      "quote": "untethered from any assessment of the actual cost of providing transmission service induced by individual large loads may be insufficient to adequately protect other customers",
+      "concepts": [
+        "Cost Recovery Agreement",
+        "Cost Causation",
+        "Contract Demand",
+        "Operating Reliability"
+      ]
+    },
+    {
+      "text": "Commissioner LaCerte tells PJM that if the tariff is found unjust and its filings do not sufficiently address the concerns, FERC will write the solution itself. He says the Commission has so far restrained itself from asserting its full transmission jurisdiction, and that it benefits everyone for PJM to design its own approach (pp.113-114).",
+      "kind": "opinion",
+      "page": 114,
+      "quote": "will result in the Commission dictating the solutions for you",
+      "concepts": [
+        "Section 206 Show-Cause Proceeding",
+        "Section 205 Filing Right",
+        "Federal-State Jurisdictional Divide"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Match output to load and the grid sees little",
+      "explanation": "When a generator limits its output to the demand of a load close by, the wider grid sees roughly what it would if both sat at one substation. FERC reasons that only local impacts then need study, which may cut upgrades and speed interconnection without literal co-location (p.63, note 218)."
+    },
+    {
+      "name": "Minimum contribution against forecast risk",
+      "explanation": "An upgrade is sized on requested MW, but it is paid for through rates based on use. A minimum contribution tied to the requested MW and backed by security puts the risk of the gap on the customer who made the request instead of on other transmission customers (pp.52-55)."
+    },
+    {
+      "name": "Service that matches use",
+      "explanation": "A customer able to cap its withdrawals should be able to buy a service that reflects that, so charges line up with use and the grid is not built for demand it will not see. The promise needs hardware behind it: FERC pairs these services with controls or protection systems (pp.56-58)."
+    },
+    {
+      "name": "Rising cost of staying in the study line",
+      "explanation": "Requests that must show more commitment at each study phase are more likely to be real. Commissioner Rosner says current rules let data centers shop the same project to several utilities, which wastes study time and can double count load in forecasts (pp.38, 92)."
+    },
+    {
+      "name": "Individual orders versus one rule",
+      "explanation": "Swett's comparison: a rule means a proposal, a final rule, rehearing and rounds of compliance filings, and regional variations would still have to be accommodated. Separate show-cause orders let each market answer first and keep its own allocation of roles (pp.85-87)."
+    }
+  ],
+  "limitations": [
+    "All findings against the tariff are preliminary. The text ends on June 18, 2026 and does not show how PJM or its transmission owners answered.",
+    "The factual record is mostly comments on a federal rulemaking notice from parties with a stake: utilities, data center companies, generators, cooperatives and consumer advocates. FERC reports their figures without testing them.",
+    "The order gives no estimate of how much cost has shifted between customers or how much its options would save.",
+    "It covers large loads that are not co-located. The rates and terms for the new co-location services are in a separate order of the same day (195 FERC ¶ 61,209), which is cited but not included.",
+    "The transparency concern covers only upgrades from local transmission planning, not regional projects that large loads may also trigger (p.50, note 166).",
+    "Figures 1 and 2 of Commissioner Rosner's concurrence are images with no text in the extraction (pp.95-96)."
+  ],
+  "implications": [
+    "Treat 50 MW, 69 kV, 60-90 days and two substations as FERC's suggestions for PJM, not as rules in force.",
+    "The duties would fall on Eligible Customers, which can be utilities, power marketers or, where state law or a voluntary utility offer allows, the large load itself. FERC has not said that a direct agreement between a data center and a transmission owner would satisfy the proposed requirement; it asks for briefing on that.",
+    "The dated items to follow in Docket EL26-67 are PJM's 30-day adequacy report, any pause request within 45 days, the 60-day response and stakeholder replies 30 days after it.",
+    "State regulators are asked to say whether the proposed cost data is granular enough for their own rate decisions."
+  ],
+  "concepts": [
+    "Large Load",
+    "Large Load Interconnection",
+    "Section 206 Show-Cause Proceeding",
+    "Section 205 Filing Right",
+    "Just and Reasonable Standard",
+    "Eligible Customer",
+    "Cost Recovery Agreement",
+    "Cost Shifting",
+    "Speculative Load",
+    "Network Upgrade",
+    "Supplemental Transmission Project",
+    "Grid-Enhancing Technology",
+    "Interim Network Integration Transmission Service",
+    "Contract Demand",
+    "Non-Firm Transmission Service",
+    "Load Flexibility",
+    "Electrically Proximate Large Load",
+    "High Impact Large Load",
+    "High Impact Large Load Generation Assessment",
+    "Conditional High Impact Large Load Service",
+    "Co-Location",
+    "Federal-State Jurisdictional Divide",
+    "Resource Adequacy",
+    "Connect and Manage"
+  ],
+  "new_concepts": [
+    {
+      "name": "Electrically Proximate Large Load",
+      "definition": "A large load close enough to a generator on the grid that the pair affects the transmission system much as if both were at one substation, for example no more than two substations apart.",
+      "aliases": [
+        "electrically proximate load",
+        "electrically proximate large loads"
+      ]
+    },
+    {
+      "name": "High Impact Large Load Generation Assessment",
+      "definition": "SPP's separate serial interconnection process for generators that serve only a designated high impact large load no more than two substations away. It grants interconnection service limited to that load.",
+      "aliases": [
+        "HILLGA",
+        "load limited resource interconnection service"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Large Load Show-Cause Orders",
+      "kind": "law"
+    },
+    {
+      "name": "Large Load Interconnection Rulemaking",
+      "kind": "law"
+    },
+    {
+      "name": "FERC PJM Co-Location Order",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act Section 206",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act Section 205",
+      "kind": "law"
+    },
+    {
+      "name": "Department of Energy Organization Act",
+      "kind": "law"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Board of Managers",
+      "kind": "organization"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "National Association of Regulatory Utility Commissioners",
+      "kind": "organization"
+    },
+    {
+      "name": "Buckeye Power",
+      "kind": "company"
+    },
+    {
+      "name": "Transmission Access Policy Study Group",
+      "kind": "organization"
+    },
+    {
+      "name": "Laura Swett",
+      "kind": "person"
+    },
+    {
+      "name": "David Rosner",
+      "kind": "person"
+    },
+    {
+      "name": "Lindsay See",
+      "kind": "person"
+    },
+    {
+      "name": "Judy Chang",
+      "kind": "person"
+    },
+    {
+      "name": "David LaCerte",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Ratepayer Protection Pledge",
+      "kind": "law"
+    },
+    {
+      "name": "New York v. FERC",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "Interconnection of Large Loads to the Interstate Transmission System, Advance Notice of Proposed Rulemaking, Docket No. RM26-4-000",
+      "author": "U.S. Secretary of Energy",
+      "year": 2025
+    },
+    {
+      "title": "PJM Interconnection, L.L.C., 193 FERC ¶ 61,217 (PJM Co-Location Order)",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2025
+    },
+    {
+      "title": "PJM Interconnection, L.L.C., 195 FERC ¶ 61,209 (PJM Co-Location Rehearing Order)",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2026
+    },
+    {
+      "title": "Southwest Power Pool, Inc., 194 FERC ¶ 61,031 (SPP HILL Order)",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2026
+    },
+    {
+      "title": "Southwest Power Pool, Inc., 195 FERC ¶ 61,196 (SPP CHILLS Order)",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2026
+    },
+    {
+      "title": "Characteristics and Risks of Emerging Large Loads",
+      "author": "North American Electric Reliability Corporation",
+      "year": 2025
+    },
+    {
+      "title": "Assessment of Gaps in Existing Practices, Requirements, and Reliability Standards for Emerging Large Loads",
+      "author": "North American Electric Reliability Corporation",
+      "year": 2026
+    },
+    {
+      "title": "Board Decisional Letter on Critical Issue Fast Path - Large Load Additions",
+      "author": "PJM Board of Managers",
+      "year": 2026
+    },
+    {
+      "title": "Statement of Principles Regarding PJM",
+      "author": "U.S. Department of Energy",
+      "year": 2026
+    },
+    {
+      "title": "Powering Reliability Through Market Design: Addressing Rising Demand and Constrained Supply, and Stimulating Investment to Support Durable Reliability",
+      "author": "PJM Interconnection",
+      "year": 2026
+    },
+    {
+      "title": "Historical and Modern Large Loads: Characteristics, Context, and Industry Action to Meet Grid and Customer Needs",
+      "author": "Energy Systems Integration Group",
+      "year": 2026
+    },
+    {
+      "title": "How Will Data Centers Pay for Power?",
+      "author": "Travis Kavulla",
+      "year": 2026
+    },
+    {
+      "title": "Federal Transmission Pricing Vol. 2, Options for Ensuring Affordability in an Era of High Load Growth",
+      "author": "Grid Strategies",
+      "year": 2026
+    }
+  ],
+  "open_questions": [
+    "What minimum level of cost recovery and financial security should an Eligible Customer owe, and what agreement structure prevents unjust cost shifts (p.69)?",
+    "How should regional and local transmission planners account for flexible loads that may choose the new services, given uncertainty about their type, location and quantity (p.69)?",
+    "May generators serving electrically proximate or large co-located load take part in PJM's energy, ancillary services and capacity markets, with what limits, and would they be accredited like other generators (p.70)?",
+    "What implementation period would protect existing agreements between large loads, Eligible Customers and transmission owners (p.69)?",
+    "Could an agreement between a transmission owner and the large load itself substitute for the Eligible Customer's cost recovery agreement (p.54)?",
+    "Is the two-substation example right for PJM? FERC says the features of its system may warrant a narrower definition (p.65, note 226)."
+  ]
+}

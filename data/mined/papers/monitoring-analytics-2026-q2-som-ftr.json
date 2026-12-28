@@ -1,0 +1,453 @@
+{
+  "doc_id": "monitoring-analytics-2026-q2-som-ftr",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "PJM's market monitor finds load recovered only 55.7 percent of the congestion it paid in 2025/2026, while FTR holders received 100 percent of target allocations, and blames rights assigned by contract path.",
+  "summary": "Monitoring Analytics, PJM's independent market monitor (MMU), argues that congestion belongs to load, because load pays more for energy than generation receives, and that the current FTR and ARR design does not return it. The section covers the 2025/2026 planning period (June 2025 through May 2026) plus auctions held for later periods.\n\nThe MMU's core claim is about definitions. FTRs pay target allocations, a day-ahead congestion price difference times contract MW, while actual congestion depends on market flow in both the day-ahead and balancing markets. ARRs are assigned to load along historical generation to load paths, which the MMU calls a fiction in a network.\n\nThe results for 2025/2026 are split. Day-ahead congestion rose 126.6 percent to $5,652.3 million, FTRs were paid 100.0 percent of target allocations, and FTR buyers made $2.2 billion in profits, $1.6 billion of it at financial entities. ARRs and self scheduled FTRs returned 55.7 percent of total congestion to load, leaving a $2.2 billion shortfall, the largest in a single planning period since 2011/2012. The cumulative return since then is 65.7 percent, although single years ranged from 31.6 to 141.8 percent.\n\nThe MMU also documents the first month with an ARR deficiency (July 2025), a $462.4 million reduction in target allocations from fast start pricing, and Long Term FTRs sold well below annual auction prices. The 2026/2027 Annual FTR Auction raised $3,755.8 million, up 98.2 percent.\n\nIt rates the auction results partially competitive and the design flawed, and recommends replacing ARRs and FTRs with rights to actual congestion held by the load that paid it. It also wants Long Term FTRs, bilateral FTR trades, generator to generator paths and incremental ARRs (IARRs) eliminated. Most of its recommendations are marked not adopted. The report does not set out the arguments of those who defend the current design.",
+  "why_it_matters": "The report separates two measures that are easy to confuse. In 2025/2026 the FTR payout ratio was 100.0 percent, yet by the MMU's measure load recovered 55.7 percent of the congestion it paid. It also shows how much the choice between holding ARRs and self scheduling them mattered that year (39.0 percent against 83.6 percent of congestion in the MMU's all-or-nothing cases), and how sharply annual auction revenue rose for 2026/2027 after a year of high congestion.",
+  "signal": 4,
+  "pillars": [
+    "trading-risk",
+    "regional-markets",
+    "wholesale-design"
+  ],
+  "question": "How did PJM's FTR and ARR markets perform in the 2025/2026 planning period and the first half of 2026, and does the design return congestion revenue to the load that pays it?",
+  "method": "Read all 80 extracted pages. The MMU reviews PJM auction, settlement, credit and forfeiture data for market structure (ownership shares, HHI), participant behavior and performance (prices, revenue, profits, payout ratios). Its main test divides ARR credits plus self scheduled FTR credits, net of balancing congestion and market to market charges and including end of period surplus, by total congestion as the MMU calculates it, by zone and by planning period since 2011/2012. Counterfactuals recompute the offset if all ARRs were held or all were self scheduled, and revalue Long Term FTR MW at annual auction prices. This is descriptive accounting by a market monitor, not a causal study. The focus period is June 1, 2025 through June 30, 2026.",
+  "findings": [
+    {
+      "text": "The MMU concludes that PJM's FTR auction results were partially competitive in the first six months of 2026. It rates market structure competitive, participant behavior and performance partially competitive, and market design flawed (Table 13-1, p.5). Its main reason is not concentration, since ownership of obligations is mostly unconcentrated, but that ARR holders cannot set a sale price and may have to return part of the auction revenue to buyers. Financial entities held 89.2 percent of FTR MW in the 2025/2026 planning period (p.32) and bought 96.6 percent of the FTRs in the monthly auctions (p.31).",
+      "kind": "opinion",
+      "page": 4,
+      "quote": "FTR auction market results were partially competitive in the first six months",
+      "concepts": [
+        "Financial Transmission Right",
+        "Independent Market Monitor",
+        "Herfindahl-Hirschman Index",
+        "FTR Auction"
+      ]
+    },
+    {
+      "text": "In the 2025/2026 planning period, ARRs and self scheduled FTRs offset 55.7 percent of the total congestion paid by PJM load, by the MMU's calculation: about $2.7 billion returned against $4.9 billion paid. The $2.2 billion shortfall is up from $0.9 billion in 2024/2025 and is the largest for a single planning period in the MMU's series, which starts in 2011/2012 (pp.69-71).",
+      "kind": "number",
+      "page": 69,
+      "quote": "Total ARR and self scheduled FTR revenue offset only 55.7 percent of total",
+      "concepts": [
+        "Congestion Offset",
+        "Auction Revenue Right",
+        "Self-Scheduled FTR",
+        "Congestion Revenue"
+      ]
+    },
+    {
+      "text": "From the 2011/2012 through the 2025/2026 planning period, load recovered 65.7 percent of congestion under the rules in force each year, a cumulative shortfall of $7.1 billion (pp.4, 71). The yearly result is far from uniform: the effective offset was 31.6 percent in 2021/2022 and 141.8 percent in 2019/2020, and it was above 100 percent in four of the fifteen planning periods (2011/2012, 2012/2013, 2016/2017 and 2019/2020; Table 13-50, p.70).",
+      "kind": "number",
+      "page": 4,
+      "quote": "Only 65.7 percent of congestion revenue was",
+      "concepts": [
+        "Congestion Offset",
+        "Auction Revenue Right",
+        "Congestion Revenue"
+      ]
+    },
+    {
+      "text": "An FTR's target allocation is its MW times the day-ahead congestion price (CLMP) difference between sink and source. It is the maximum payout, not a guaranteed one (p.25). Congestion, as the MMU defines it, is the congestion price difference across a path times the market flow on that path, counting both day-ahead and balancing results (p.3). Because contract MW differ from actual flows and balancing is left out, the two totals need not match. The MMU says this mismatch is what creates so called underfunding, and that rights to congestion itself could never be revenue inadequate.",
+      "kind": "mechanism",
+      "page": 25,
+      "quote": "difference in day-ahead congestion prices is not congestion. Target allocations",
+      "concepts": [
+        "Target Allocation",
+        "Congestion Revenue",
+        "Marginal Congestion Component",
+        "Revenue Adequacy",
+        "Contract Path Allocation"
+      ]
+    },
+    {
+      "text": "PJM day-ahead congestion rose 126.6 percent, from $2,494.9 million in the 2024/2025 planning period to $5,652.3 million in 2025/2026, while FTR target allocations rose 87.8 percent, from $2,732.4 million to $5,130.4 million (p.61). FTRs were therefore paid 100.0 percent of target allocations, after 98.8 percent in 2024/2025 (p.66). January 2026 alone brought $1,359.7 million of FTR revenues against $996.0 million of target allocations (Table 13-48, p.65; revenues there include surplus auction revenue).",
+      "kind": "number",
+      "page": 61,
+      "quote": "million, 126.6 percent, from $2,494.9 million in the 2024/2025 planning",
+      "concepts": [
+        "Transmission Congestion",
+        "Target Allocation",
+        "FTR Payout Ratio",
+        "Revenue Adequacy"
+      ]
+    },
+    {
+      "text": "PJM's monthly settlement moved $117.7 million of 2025/2026 FTR auction revenue from ARR holders to FTR holders in months when congestion fell short of target allocations. That was a transfer within the year, not a final loss: congestion covered target allocations over the full planning period, so the report says all $117.7 million goes back to ARR holders. They received $762.0 million of surplus at year end, $522.1 million from congestion and $239.9 million from auction revenue (pp.8, 64). In 2024/2025 the entire $196.2 million auction surplus went to FTR holders and none came back (pp.6, 61).",
+      "kind": "mechanism",
+      "page": 61,
+      "quote": "million will be returned to ARR holders for the 2025/2026 planning period.",
+      "concepts": [
+        "Auction Revenue Right",
+        "FTR Payout Ratio",
+        "Revenue Adequacy",
+        "Target Allocation"
+      ]
+    },
+    {
+      "text": "Under a FERC order of September 15, 2016, balancing congestion and market to market payments have been charged to load instead of FTR holders since the 2017/2018 planning period. The MMU says this cut the 2017/2018 offset to 49.5 percent from the 58.0 percent the prior rules would have given, a $101.4 million difference (p.11). The charge to load was $777.8 million in 2025/2026 (p.72). Since 2018/2019, surplus left at year end goes to ARR holders. Table 13-50 (p.70) shows that with this surplus the 2025/2026 offset was 55.7 percent, close to the 56.0 percent under the pre 2017/2018 rules, whereas in 2024/2025 the gap was 55.8 against 73.7 percent.",
+      "kind": "mechanism",
+      "page": 11,
+      "quote": "only 49.5 percent of total congestion costs for the 2017/2018 planning period",
+      "concepts": [
+        "Balancing Congestion",
+        "Market-to-Market Coordination",
+        "Congestion Offset",
+        "Cost Shifting"
+      ]
+    },
+    {
+      "text": "The MMU calculates that self scheduling every allocated ARR as an FTR would have offset 83.6 percent of 2025/2026 congestion (p.75), against 39.0 percent if every ARR had been held (p.73) and 55.7 percent as it happened. ARR holders self scheduled 25.9 percent of eligible ARRs that year (p.6). The better choice changes by year: in 2023/2024 holding ARRs would have returned 108.4 percent and self scheduling 82.4 percent (Tables 13-53 and 13-54). Self scheduled FTRs returned $1.6 billion in 2025/2026, of which one holder received 58.5 percent; held as ARRs they would have earned $751.6 million (p.46).",
+      "kind": "number",
+      "page": 75,
+      "quote": "ARR Target Allocations would have offset 83.6 percent of the congestion paid by load.",
+      "concepts": [
+        "Self-Scheduled FTR",
+        "Auction Revenue Right",
+        "Congestion Offset"
+      ]
+    },
+    {
+      "text": "Congestion returned to load varies widely by zone. In 2025/2026, BGE load recovered 135.1 percent of the congestion it paid and DUKE load 194.1 percent, most of it from the surplus allocation, while ACEC (-9.4 percent) and PECO (-8.5 percent) came out negative because balancing congestion and market to market charges exceeded their ARR and FTR credits (pp.72-73). The table also shows negative offsets for EXT (-22.0 percent, the lowest), OVEC (-12.3 percent), JCPLC (-4.3 percent) and EKPC (-3.2 percent). The MMU attributes the spread to where each zone's path based ARRs sit relative to the congestion its load pays, and describes the result as cross subsidies among ARR holders.",
+      "kind": "number",
+      "page": 72,
+      "quote": "BGE $212.8 $25.2 ($29.3) $89.1 $297.7 $249.7 ($23.2) ($6.1) $220.4 135.1%",
+      "concepts": [
+        "Congestion Offset",
+        "Auction Revenue Right",
+        "Cost Shifting",
+        "Contract Path Allocation"
+      ]
+    },
+    {
+      "text": "ARR paths do not match where congestion arises. In the 2025/2026 planning period, 90.0 percent of the congestion paid by PJM load came from constraints outside the load's own zone, but only 21.4 percent of ARR MW had a source outside the zone (20.3 percent for 2026/2027). The MMU says this makes it impossible for load to match its ARRs to the actual sources of its congestion (p.76).",
+      "kind": "number",
+      "page": 76,
+      "quote": "period, 90.0 percent of congestion resulted from constraints that are outside",
+      "concepts": [
+        "Auction Revenue Right",
+        "Transmission Congestion",
+        "Contract Path Allocation"
+      ]
+    },
+    {
+      "text": "Profits on purchased FTRs were $2.2 billion in the 2025/2026 planning period, up from $897.3 million in 2024/2025. Financial entities made $1.6 billion of it (72.6 percent) and physical entities $595.3 million (pp.45-46). By parent company, the largest winner was a physical participant, Constellation Energy Generation, at $343.4 million (p.49). The MMU says persistent profits for financial entities raise questions about competitiveness, since competition should push profits toward zero. The record has exceptions: financial entities as a group lost money in 2016/2017, and in 2019/2020 once GreenHat's losses are counted (pp.45, 47). Profits exclude bilateral deals and self scheduled FTRs.",
+      "kind": "number",
+      "page": 45,
+      "quote": "received $1.6 billion in profits, almost double the $854.8 million in profits in the 2024/2025 planning period.",
+      "concepts": [
+        "Financial Transmission Right",
+        "FTR Auction",
+        "Target Allocation"
+      ]
+    },
+    {
+      "text": "Generator to generator FTRs earned $729.5 million in 2025/2026, 33.6 percent of all FTR profits (p.49), and made up 58.1 percent of cleared buy and self scheduled MW in the 2026/2027 Annual FTR Auction (p.37). Their profit per MWh was below average, $0.21 against $0.31 for the market (p.50), which suggests that volume drives the total. The MMU argues that such paths do not deliver power to load, are a speculative opportunity, and should be eliminated.",
+      "kind": "number",
+      "page": 49,
+      "quote": "to generator FTRs were the largest, $729.5 million in the 2025/2026 planning period",
+      "concepts": [
+        "Financial Transmission Right",
+        "FTR Auction"
+      ]
+    },
+    {
+      "text": "Long Term FTRs sell at a substantial discount to the same FTRs in the annual auction. The MMU estimates that Long Term FTRs effective in 2026/2027 would have brought $708.5 million more at annual auction prices, and $2,006.6 million more over 2014/2015 through 2026/2027 (Table 13-42). It objects that capability sold for years two and three is never offered to load as ARRs (p.27), and recommends ending the product or supplying it only from counter flow offers. The figure revalues the MW sold at annual clearing prices; the report does not say how prices would have changed.",
+      "kind": "number",
+      "page": 54,
+      "quote": "2026/2027 $325,853,448 $216,736,617 $165,863,778 NA $708,453,843",
+      "concepts": [
+        "FTR Auction",
+        "Auction Revenue Right",
+        "Counter Flow FTR"
+      ]
+    },
+    {
+      "text": "The 2026/2027 Annual FTR Auction generated $3,755.8 million of net revenue, up 98.2 percent from $1,895.3 million a year earlier. That total includes $1,874.4 million of self scheduled bids (Table 13-41); revenue from buy bids alone rose 67.9 percent to $2,121.1 million, and buy bid revenue per cleared MW rose 75.1 percent to $1,709 (p.43). Cleared buy bids slipped 4.1 percent to 1,241,435 MW and buy bids submitted fell 34.3 percent (p.35). The MMU notes that the two annual auctions with the largest gains in buy bid revenue, for 2022/2023 and 2026/2027, each followed a planning period with record congestion.",
+      "kind": "number",
+      "page": 53,
+      "quote": "period generated $3,755.8 million, up 98.2 percent from $1,895.3 million in the 2025/2026 Annual FTR Auction.",
+      "concepts": [
+        "FTR Auction",
+        "Self-Scheduled FTR",
+        "Transmission Congestion"
+      ]
+    },
+    {
+      "text": "July 2025 was the first month in the history of PJM's ARR market in which auction revenue did not cover ARR target allocations, by $229,526. Residual ARR target allocations for the month were $23.2 million, while monthly auctions brought in only $5.0 million for FTRs effective in July (p.57). PJM's monthly auctions do not take Residual ARR obligations into account when they clear. The MMU says there would have been no deficiency had PJM sold fewer counter flow FTRs for July. Year end congestion revenue covered the gap (pp.6, 23).",
+      "kind": "mechanism",
+      "page": 23,
+      "quote": "ARR market. In July 2025 there was a $229,526 deficiency for ARR holders.",
+      "concepts": [
+        "Residual ARR",
+        "Auction Revenue Right",
+        "Counter Flow FTR",
+        "FTR Auction"
+      ]
+    },
+    {
+      "text": "Fast start pricing gives PJM two sets of prices, a dispatch run and a pricing run, and FTRs settle on the pricing run. For the 2025/2026 planning period, target allocations were $462.4 million (9.0 percent) lower in the pricing run than in the dispatch run. That is most of the $508 million cumulative reduction since fast start pricing began on September 1, 2021; in 2022/2023 the total effect was slightly positive (Table 13-45, p.59).",
+      "kind": "number",
+      "page": 59,
+      "quote": "of which $462 million occurred in the 2025/2026 planning year.",
+      "concepts": [
+        "Fast-Start Pricing",
+        "Pricing Run",
+        "Target Allocation"
+      ]
+    },
+    {
+      "text": "PJM's choice of modeled outages and limits sets how many ARRs and FTRs exist, and selling fewer makes full funding more likely. The MMU says PJM used this for 2014/2015 through 2016/2017, at the cost of Stage 1B and Stage 2 ARRs (p.63). Stage 1A ARRs cannot be prorated, so PJM instead raises modeled limits: for 2026/2027 it went above actual line limits on 99 constraint and contingency pairs, by 8,988 MW in total, down 64.8 percent from 2025/2026. That has to be made up with less capability elsewhere in the model if PJM is to meet its goal of full funding (p.17).",
+      "kind": "mechanism",
+      "page": 63,
+      "quote": "energy market. As a result, the fewer FTRs sold, the higher the probability that",
+      "concepts": [
+        "Simultaneous Feasibility Test",
+        "Revenue Adequacy",
+        "Stage 1A ARR",
+        "Auction Revenue Right"
+      ]
+    },
+    {
+      "text": "PJM recorded four payment defaults and two collateral defaults in the first six months of 2026; each payment default was promptly cured (p.77). Default costs are socialized to all market participants, not only those in the FTR market. Under the method used for GreenHat, a defaulted portfolio stays in place and settles at day-ahead prices, leaving members with a charge unknown until the FTRs settle. The MMU recommends canceling the defaulted FTRs instead, which it says would keep the losses inside the ARR/FTR market (p.78).",
+      "kind": "fact",
+      "page": 77,
+      "quote": "There were four payment defaults and two collateral defaults in the first six",
+      "concepts": [
+        "Default Socialization",
+        "Counterparty Credit Risk",
+        "Collateral Requirement"
+      ]
+    },
+    {
+      "text": "PJM's FTR margin model (HSIM) must use a 99 percent confidence level under a September 21, 2023 FERC order; PJM had proposed 97 percent. Separately, a joint MMU and PJM package would raise minimum tangible net worth from $1 million to $2 million for FTR participants and from $500,000 to $1 million for others, with later annual increases. PJM's Members Committee approved it on January 22, 2026, but it still needed FERC approval when the report was written, and would start on the first December 31 after that approval (p.77).",
+      "kind": "fact",
+      "page": 77,
+      "quote": "increase from $1,000,000 to $2,000,000 for FTR participants and from",
+      "concepts": [
+        "Historical Simulation Initial Margin",
+        "Collateral Requirement",
+        "Counterparty Credit Risk"
+      ]
+    },
+    {
+      "text": "PJM's FTR forfeiture rule removes the gain when a participant's net virtual portfolio affects a constraint by the greater of 0.1 MW or 10 percent of its limit and raises the value of that participant's FTR. Only FTR profit in the affected hours is lost (target allocation minus the FTR's hourly cost), not virtual profits, and no finding of manipulation is made. A constraint based calculation has applied since February 1, 2022. Forfeitures were $6.7 million in 2025/2026, up 67.2 percent (p.80). The MMU says the rule is less effective than intended because it applies only when day-ahead congestion on the path exceeds real-time congestion.",
+      "kind": "mechanism",
+      "page": 79,
+      "quote": "in forfeiting only FTR profits and only in the specific hours for which the",
+      "concepts": [
+        "FTR Forfeiture Rule",
+        "Virtual Bidding",
+        "Cross-Product Manipulation"
+      ]
+    },
+    {
+      "text": "The MMU proposes replacing ARRs and FTRs with a congestion revenue right (CRR), defined as the right to the actual congestion, day-ahead plus balancing, paid by load at a bus, zone or aggregate. The load serving entity could keep it or sell a share at auction with its own reservation price; a buyer of 50 percent would receive 50 percent of the congestion credited to that location. The MMU says this would end revenue shortfalls and cross subsidies, and that point to point FTRs could survive as a separate, self funded product (pp.12-13). First made in 2015, the recommendation is marked not adopted (p.9).",
+      "kind": "opinion",
+      "page": 13,
+      "quote": "A CRR is the right to actual, realized network related congestion that is paid",
+      "concepts": [
+        "Congestion Revenue",
+        "Financial Transmission Right",
+        "Auction Revenue Right"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Funded is not the same as returned",
+      "explanation": "The FTR payout ratio compares day-ahead congestion revenue, and surplus where needed, with target allocations. The congestion offset compares what load gets back with what load paid. In 2025/2026 the first was 100.0 percent and the second 55.7 percent. The MMU adds that ARRs can be fully funded while returning only half of congestion to load, or even less."
+    },
+    {
+      "name": "Contract path against network flow",
+      "explanation": "A right written on a generation to load path pays the price spread between two points. The congestion a load pays depends on the constraints that actual flows run into. In the MMU's account, assigning rights by path is why some loads receive more than they paid and others less."
+    },
+    {
+      "name": "A market needs a seller who can say no",
+      "explanation": "The MMU's test for whether the FTR auction is really a market is whether the owner of the right can set a price, decide how much to sell and keep the proceeds. It says load can do none of these in PJM's design, beyond self scheduling the ARRs it was allocated. That is why its rating stays at partially competitive even though bidding is mostly unconcentrated."
+    },
+    {
+      "name": "Hold the ARR or self schedule it",
+      "explanation": "Holding an ARR pays a value fixed by annual auction prices; self scheduling swaps it for the FTR's variable target allocation. Holding does relatively better when auction prices are high compared with the congestion that follows, and self scheduling does better when congestion turns out higher than prices implied, as in 2025/2026."
+    },
+    {
+      "name": "Fund the rights by selling fewer of them",
+      "explanation": "Actual day-ahead congestion comes from the energy market, not from the FTR auction model. Modeling more outages or tighter limits therefore improves the payout ratio by shrinking the number of rights, and the cost lands on load as fewer ARRs."
+    }
+  ],
+  "limitations": [
+    "The author is an advocate in this debate. The MMU has filed protests and comments at FERC on several of these rules, and most of the section argues for its own redesign. It says some market participants strongly defend the current design but does not set out their arguments.",
+    "The offset depends on the MMU's own definition and calculation of total congestion (day-ahead plus balancing, including market to market payments). The report states the principle that all of it belongs to load rather than testing it.",
+    "The counterfactuals are static. The self scheduling case assumes the same payout ratio and surplus allocation as occurred, and the Long Term FTR estimate revalues MW sold at annual auction prices.",
+    "Profit figures leave out bilateral transactions, small later adjustments and any offsetting positions on other platforms such as ICE or Nodal Exchange. Since early 2025 the MMU classifies participants as physical or financial by account rather than by organization, so ownership shares are not directly comparable with older reports.",
+    "The MMU found missing and erroneous distribution factors and shadow prices, mainly in the pricing run. It corrected them where possible and puts the remaining effect at 0.2 percent of target allocations in the affected month; several tables, including the offset tables, carry this warning.",
+    "Several figures conflict inside the report. ARR target allocations for 2025/2026 are $1,885.5 million on pages 6, 64 and 65 but $1,918.1 million on pages 23 and 74. Net revenue of the 2025/2026 Annual FTR Auction is $1,875.3 million on page 8 but $1,895.3 million on pages 53 and 65. Self scheduled MW for 2026/2027 is 62,496 in the text on page 36 but 32,496 in Table 13-23.",
+    "Zonal offsets for DOM, DPL, DUKE and DUQ in Table 13-52 look doubtful, because their surplus allocations do not match Tables 13-53 and 13-54 (DUKE $253.9 million against $17.0 million). They are left out of the findings.",
+    "All 80 pages of extracted text were read, but the charts carry little usable data in the text, so findings rest on the prose and the tables."
+  ],
+  "implications": [
+    "A full FTR payout ratio should not be read as evidence that load was made whole; the two measures were far apart in 2025/2026.",
+    "For load serving entities, the choice between holding and self scheduling ARRs had a large effect in 2025/2026, but the MMU's own tables show the better choice reversed between 2023/2024 and 2025/2026.",
+    "Load's 2026/2027 offset will depend on how realized congestion compares with much higher annual auction prices. This is an inference from the report's explanation of how offsets move, not a forecast it makes.",
+    "FTR participants face a higher minimum tangible net worth requirement if FERC approves the package PJM members endorsed in January 2026.",
+    "Fast start pricing had become a material settlement factor for FTR holders by 2025/2026, when it lowered target allocations by 9.0 percent compared with the dispatch run."
+  ],
+  "concepts": [
+    "Financial Transmission Right",
+    "Auction Revenue Right",
+    "FTR Auction",
+    "Target Allocation",
+    "Congestion Revenue",
+    "Transmission Congestion",
+    "Revenue Adequacy",
+    "FTR Payout Ratio",
+    "Self-Scheduled FTR",
+    "Balancing Congestion",
+    "Locational Marginal Pricing",
+    "Fast-Start Pricing",
+    "Pricing Run",
+    "Simultaneous Feasibility Test",
+    "FTR Forfeiture Rule",
+    "Historical Simulation Initial Margin",
+    "Default Socialization",
+    "Independent Market Monitor",
+    "Congestion Offset",
+    "Counter Flow FTR",
+    "Residual ARR",
+    "Stage 1A ARR",
+    "Contract Path Allocation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Congestion Offset",
+      "definition": "The share of the congestion paid by load that comes back to it through ARR credits, self scheduled FTR credits and surplus, net of balancing congestion and market to market charges.",
+      "aliases": [
+        "ARR offset",
+        "ARR congestion offset",
+        "offset to congestion"
+      ]
+    },
+    {
+      "name": "Counter Flow FTR",
+      "definition": "An FTR whose holder is paid the auction price to take the position and then owes the target allocation, because the path runs against the expected direction of congestion.",
+      "aliases": [
+        "counterflow FTR",
+        "counter flow position",
+        "counter flow FTRs"
+      ]
+    },
+    {
+      "name": "Residual ARR",
+      "definition": "A PJM auction revenue right for a single month, given to holders whose Stage 1B ARRs were prorated when capability modeled as out of service becomes available. It is valued at monthly auction prices and cannot be self scheduled.",
+      "aliases": [
+        "Residual ARRs",
+        "residual auction revenue right"
+      ]
+    },
+    {
+      "name": "Stage 1A ARR",
+      "definition": "The first tier of PJM's annual ARR allocation, based on historical generation to load paths and allocated up to 60 percent of network service peak load. It cannot be prorated even when the model shows it to be infeasible.",
+      "aliases": [
+        "Stage 1A ARRs",
+        "Stage 1A rights",
+        "Stage 1A overallocation"
+      ]
+    },
+    {
+      "name": "Contract Path Allocation",
+      "definition": "Assigning congestion rights by assumed generation to load paths rather than by the congestion that load pays on actual network flows.",
+      "aliases": [
+        "path based ARR allocation",
+        "generation to load contract path",
+        "path based congestion rights"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "2026/27 PJM Annual FTR Auction",
+      "kind": "event"
+    },
+    {
+      "name": "GreenHat Default",
+      "kind": "event"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "FERC Order 681",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 741",
+      "kind": "law"
+    },
+    {
+      "name": "XO Energy v. FERC",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "PJM Manual 6: Financial Transmission Rights, Rev. 34",
+      "author": "PJM Interconnection",
+      "year": 2025
+    },
+    {
+      "title": "Constraint Based Congestion Calculations",
+      "author": "PJM ARR FTR Market Task Force",
+      "year": 2020
+    },
+    {
+      "title": "2020 PJM Generation Capacity and Funding Sources: 2007/2008 through 2021/2022",
+      "author": "Monitoring Analytics",
+      "year": 2020
+    },
+    {
+      "title": "PJM Incremental Auction Revenue Rights Model Development and Analysis",
+      "author": "PJM Interconnection",
+      "year": 2017
+    },
+    {
+      "title": "2020 Annual State of the Market Report for PJM, Volume 2, Section 11: Congestion and Marginal Losses",
+      "author": "Monitoring Analytics",
+      "year": 2020
+    },
+    {
+      "title": "2022 Annual State of the Market Report for PJM, Volume 2, Section 12: Transmission Facility Outages",
+      "author": "Monitoring Analytics",
+      "year": 2022
+    },
+    {
+      "title": "Long-Term Firm Transmission Rights in Organized Electricity Markets, Order No. 681, 116 FERC ¶ 61,077",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2006
+    }
+  ],
+  "open_questions": [
+    "Why have FTRs stayed profitable for financial entities in most planning periods? The MMU says it is not clear in a competitive market, and the report does not test explanations.",
+    "Which ARR target allocation total for 2025/2026 is correct, $1,885.5 million or $1,918.1 million, and does the reported offset change with it?",
+    "What are the correct surplus allocations and offsets for DOM, DPL, DUKE and DUQ, given that Table 13-52 disagrees with Tables 13-53 and 13-54?",
+    "Page 73 says self scheduling all ARRs would have offset 55.7 percent of 2025/2026 congestion, while pages 6 and 75 say 83.6 percent. Is the page 73 figure an error?",
+    "Page 67 reports $9,523.3 million of target allocations not funded by actual congestion, more than all net target allocations for the year ($5,130.4 million). Is that a typing error or a gross measure?",
+    "How much of the Long Term FTR discount would remain if the capability sold for years two and three moved into the annual auction?",
+    "Will FERC approve the higher minimum credit requirements, and when would they take effect?",
+    "How were the two collateral defaults in the first half of 2026 resolved? The report says only that the payment defaults were cured."
+  ]
+}

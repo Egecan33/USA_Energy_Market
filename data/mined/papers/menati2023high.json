@@ -1,0 +1,321 @@
+{
+  "doc_id": "menati2023high",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "Simulations on a synthetic Texas grid suggest a crypto mine's location can bring its per-MWh carbon footprint below half the system average, and that flexible operation can offset its reliability and price effects.",
+  "summary": "The authors, mostly at Texas A&M with one co-author from ERCOT, ask how cryptocurrency mining affects carbon emissions, reliability and prices on the Texas grid. They argue that earlier studies relied on aggregate monthly or regional data. They combine ERCOT measurements of twenty large flexible loads with a synthetic 2,000-bus Texas model.\n\nIn the real data, mining load moved strongly against prices and net load from July 7 to 21, 2022, but hardly at all over the whole period from January 2021 to October 2022. The authors cannot tell whether miners were following demand response orders or reacting to prices.\n\nIn the simulations, mines at low-price locations could have a per-MWh footprint below 50% of the system average, while mines placed near wind and solar came out close to the average. The explanation offered is that local prices and local emissions both depend on which generators respond to added load, so price is a better guide than distance to renewables.\n\nOn reliability, 10 GW of inflexible mining leaves nearly 25 hours a year of lost load in the current system and nearly 200 in a future scenario with 20% more load and twice the renewables. Full flexibility, or possibly even partial flexibility, could offset the added risk.\n\nOn prices, constant mining load could raise prices significantly, while mines that run only below $40/MWh left them almost unchanged in the case shown. The authors conclude that policymakers should bring large miners into wholesale markets and require demand response from them.",
+  "why_it_matters": "It gives a quantified case for judging a large flexible load by where it connects and in which hours it can switch off, instead of by its annual energy use. The results come from a synthetic grid over one summer, so they show direction and mechanism, not ERCOT forecasts.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "environmental-markets",
+    "reliability-resilience",
+    "wholesale-design"
+  ],
+  "question": "How do the location and flexibility of cryptocurrency mining loads change their effect on carbon emissions, reliability and electricity prices in the Texas grid?",
+  "method": "Correlations use ERCOT SCADA data for twenty large flexible loads at 5-minute intervals, aggregated by county. Carbon and price results come from alternating unit commitment and economic dispatch on a calibrated synthetic 2,000-bus Texas grid for June 28 to August 27, 2020, with mines added at chosen buses either as constant load or as load that stops above $40/MWh. The carbon footprint of mining is the change in system-wide life-cycle emissions divided by mining energy. Reliability uses 10,000 Monte Carlo runs of random generator failures for the current system and two future scenarios.",
+  "findings": [
+    {
+      "text": "In ERCOT data, total mining load had a correlation of -0.517 with the system-wide average LMP during July 7 to 21, 2022, but only -0.042 over January 1, 2021 to October 19, 2022.",
+      "kind": "number",
+      "page": 2,
+      "quote": "Total mining load and system-wide -0.042 -0.517 average LMP",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Locational Marginal Pricing"
+      ]
+    },
+    {
+      "text": "Mining load had a correlation of -0.757 with system-wide net load during July 7 to 21, 2022, against 0.0667 over the whole period from January 1, 2021 to October 19, 2022. Non-mining load in the same two weeks had correlations of 0.971 with net load and 0.378 with average LMP.",
+      "kind": "number",
+      "page": 2,
+      "quote": "Total mining load and system-wide net 0.0667 -0.757",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Load Flexibility"
+      ]
+    },
+    {
+      "text": "The data do not show why miners cut load at peak times. The authors say it is hard to separate mandatory demand response orders from voluntary reactions to high prices, though they still treat the loads as proven to be highly flexible.",
+      "kind": "opinion",
+      "page": 1,
+      "quote": "it is difficult to deduce whether the root cause is mandatory demand response orders or spontaneous responses to high LMP",
+      "concepts": [
+        "Demand Response",
+        "Cryptocurrency Mining Load"
+      ]
+    },
+    {
+      "text": "In the simulated Texas grid, mining added at low-LMP locations could have a per-unit carbon footprint below 50% of the system average. The paper's summary table says the effect of flexibility on per-MWh emissions is not significant, which leaves location as the factor that matters for this result.",
+      "kind": "number",
+      "page": 2,
+      "quote": "adding new cryptocurrency mining loads in low LMP locations, such as Loc-B, could potentially lead to a per-unit carbon footprint below 50% of the system average",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Locational Marginal Pricing",
+        "Locational Marginal Emissions"
+      ]
+    },
+    {
+      "text": "Being near wind or solar did not make simulated mines low-carbon. Loads placed at two sets of close-to-renewable buses had per-MWh footprints close to the system average, because prices at those buses were also close to the average.",
+      "kind": "mechanism",
+      "page": 2,
+      "quote": "new loads in close-to-renewable locations, such as Loc-A1 and Loc-A2, can lead to per-MWh carbon footprints close to the system average",
+      "concepts": [
+        "Locational Marginal Emissions",
+        "Cryptocurrency Mining Load"
+      ]
+    },
+    {
+      "text": "Local price can signal local emissions. LMP at a bus is a weighted sum of the marginal costs of the generators that respond to added load there, and added emissions use the same weights. In the model, a generator's marginal cost is strongly correlated with its life-cycle emissions per MWh, so a low LMP points to a low added footprint.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "the LMP at a bus serves as a reliable indicator of local per-unit carbon emission",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Locational Marginal Emissions"
+      ]
+    },
+    {
+      "text": "The paper measures a mine's carbon footprint as the difference in total system emissions with and without the mine. Emissions are each generator's output (MWh) times a life-cycle factor for its type, summed over all hours, and the result is divided by the mine's MWh to give a per-unit figure. This replaces the usual method of applying the average generation mix.",
+      "kind": "mechanism",
+      "page": 7,
+      "quote": "We define the carbon footprint of cryptocurrency mining loads Cm as the difference between the system-wide total carbon emission of the base system C and that of the system with mining loads",
+      "concepts": [
+        "Locational Marginal Emissions",
+        "Security-Constrained Economic Dispatch"
+      ]
+    },
+    {
+      "text": "With 10 GW of added inflexible mining load, the simulated current system has nearly 25 hours a year of lost load and 47 GWh a year of energy not served. The authors infer that at most 25 hours a year of halted mining would avoid the harm, without major economic loss.",
+      "kind": "number",
+      "page": 4,
+      "quote": "for a system with 10 GW of added mining load, the LOLH and EENS are nearly 25 hours and 47 GWh per year, respectively",
+      "concepts": [
+        "Loss of Load Hours",
+        "Expected Unserved Energy",
+        "Cryptocurrency Mining Load"
+      ]
+    },
+    {
+      "text": "In future scenario 2, with 20% more base load and 100% more renewable capacity than today's synthetic grid, lost-load hours with 10 GW of inflexible mining rise to nearly 200 a year. The authors call that critical for reliability, but for a miner it means stopping about 200 hours a year on average.",
+      "kind": "forecast",
+      "page": 4,
+      "quote": "In a future scenario (Fig. 3-a.3), this number increases to nearly 200 hours",
+      "concepts": [
+        "Loss of Load Hours",
+        "Load Flexibility"
+      ]
+    },
+    {
+      "text": "Mining that can shut down could remove its own reliability cost in the simulations. The authors say full flexibility, and even partial flexibility, could potentially offset the harm from new mining load. The partial case tested is flexibility between 2 and 8 p.m.",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "complete or even partial flexibility, could potentially mitigate reliability incidents and completely offset the adverse impact of new mining loads",
+      "concepts": [
+        "Load Flexibility",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "Simulated mines that run only when the LMP at their bus is below $40/MWh leave county-level prices almost the same as with no mines, in the instance the paper shows. Constant mining load at the same locations changes prices significantly.",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "almost identical that there only is negligible difference in LMPs whereas there are significant changes in Fig. 4-b",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Economic Demand Response",
+        "Transmission Congestion"
+      ]
+    },
+    {
+      "text": "Over 61 simulated summer days in 2020, with 100 MW or 600 MW of mining added at selected locations, average hourly LMPs could rise significantly when the mines ran constantly and may not do so when they were price-responsive.",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "LMPs could become significantly higher when constant mining loads are added to the synthetic Texas grid, however, LMPs may not become significantly higher when the loads are price-responsive",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Cryptocurrency Mining Load"
+      ]
+    },
+    {
+      "text": "The price disruption is not specific to crypto. The authors say any load growth would cause the same effect and that they single out mining because it is growing at an unprecedented pace.",
+      "kind": "opinion",
+      "page": 5,
+      "quote": "any types of load growth will lead to the same disruptions",
+      "concepts": [
+        "Large Load",
+        "Cryptocurrency Mining Load"
+      ]
+    },
+    {
+      "text": "Mining loads install large amounts of demand quickly, which makes it hard to finish conventional planning studies in time or to attract new generators to cover the load. The authors offer flexibility as the way to close the resulting generation gap.",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "it is difficult to perform conventional planning studies on time",
+      "concepts": [
+        "Large Load",
+        "Load Flexibility",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "Citing outside sources, the paper says the US share of the global hash rate rose from nearly 4% to 37% between 2019 and 2022, and power use from 300 MW to 5.7 GW. Texas had more than 1.5 GW of mining operating and was expected to attract nearly 2 GW more a year, a figure cited to the Texas Blockchain Council.",
+      "kind": "number",
+      "page": 1,
+      "quote": "increased notably from nearly 4 percent to 37 percent, and its power consumption increased from 300 MW to 5.7 GW",
+      "concepts": [
+        "Cryptocurrency Mining Load"
+      ]
+    },
+    {
+      "text": "The authors recommend that policymakers help large mining facilities take part in wholesale markets and require them to provide mandatory demand response.",
+      "kind": "opinion",
+      "page": 1,
+      "quote": "policymakers to facilitate the participation of large mining facilities in wholesale markets and require them to provide mandatory demand response",
+      "concepts": [
+        "Demand Response",
+        "Large Load"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask which generators respond, not which are nearby",
+      "explanation": "In a meshed grid, the emissions from a new load depend on the generators that raise output to serve it, wherever they are. That is why mines next to wind and solar in this model came out near the system average, while mines at low-price buses could come out below half of it."
+    },
+    {
+      "name": "Count the hours a flexible load must be off",
+      "explanation": "The paper turns a reliability problem into an hours budget. Lost-load hours with 10 GW of inflexible mining (nearly 25 a year now, nearly 200 in the high-renewables scenario) become the average number of hours a miner would have to stop. The same number looks critical to a grid operator and small to a miner."
+    },
+    {
+      "name": "Two forms of load flexibility",
+      "explanation": "Price-responsive load stops when the local price passes a threshold set by the miner's break-even price or a demand response contract. Command-following load stops when the grid operator orders it, and depending on its obligation it may decide not to comply. The first protects the miner's margin, while the second depends on the terms of the obligation."
+    }
+  ],
+  "limitations": [
+    "The text read is the arXiv version of April 14, 2023, not the journal article in Advances in Applied Energy. All page numbers refer to the arXiv version.",
+    "Carbon, price and reliability results come from a synthetic Texas grid, not from ERCOT's network or market. The price and carbon runs cover one summer, June 28 to August 27, 2020. The paper excludes a small share of days with no feasible solution and cuts load by 4% on four days to get one.",
+    "The dispatch model uses the same perfect forecast of load and renewables in both stages and commits generators as if mining never switches off. The commitment stage therefore already covers the full mining load, which may help keep prices calm in the price-responsive case.",
+    "The $40/MWh response is described as a reaction to real-time LMP, but Algorithm 1 as extracted sets mining load from the prices of the earlier commitment run. The two descriptions do not match. Load that follows operator commands is defined in the paper but not used in these dispatch runs.",
+    "Reliability runs use generator failure and repair rates from the 1979 IEEE Reliability Test System and give renewable units no failure rate. The paper does not mention transmission outages in this test.",
+    "The claim of no major economic loss counts hours off. The paper does not calculate miners' lost revenue, and it assumes the load is off in exactly the hours that matter.",
+    "The size of the carbon effect is worded in different ways: the abstract says footprints vary by as much as 50% of the system average, while the body says they can fall below 50% of it. Values in Figures 2, 3 and 6 are not readable in the extracted text.",
+    "One co-author works at ERCOT, which supplied the data. The county data are limited to twenty large flexible loads, and many sites were still expanding, so capacity was far above measured demand."
+  ],
+  "implications": [
+    "A carbon claim for a large load should rest on how the system responds at its bus. Nearness to a wind or solar plant is not enough evidence in this model.",
+    "A planning study for a flexible load should test which hours it can be off and who can order it off, because the reliability result depends on that and not on annual energy.",
+    "The case for mandatory demand response rests on simulated full flexibility. The observed data show strong flexibility in one July fortnight and almost no correlation over the longer period.",
+    "The reasoning may extend to other large loads only if they can stop as easily as miners. The paper itself models each mine as fully on or fully off."
+  ],
+  "concepts": [
+    "Cryptocurrency Mining Load",
+    "Load Flexibility",
+    "Demand Response",
+    "Economic Demand Response",
+    "Large Load",
+    "Locational Marginal Pricing",
+    "Transmission Congestion",
+    "Loss of Load Hours",
+    "Expected Unserved Energy",
+    "Resource Adequacy",
+    "Security-Constrained Unit Commitment",
+    "Security-Constrained Economic Dispatch",
+    "Locational Marginal Emissions"
+  ],
+  "new_concepts": [
+    {
+      "name": "Locational Marginal Emissions",
+      "definition": "The change in system-wide emissions caused by adding load at a given point on the grid, per MWh of that load. It depends on which generators respond to the added load, not on which plants are nearby.",
+      "aliases": [
+        "locational marginal emission",
+        "per-unit carbon footprint of added load"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Texas A&M University",
+      "kind": "organization"
+    },
+    {
+      "name": "Texas Blockchain Council",
+      "kind": "organization"
+    },
+    {
+      "name": "Ali Menati",
+      "kind": "person"
+    },
+    {
+      "name": "Xiangtian Zheng",
+      "kind": "person"
+    },
+    {
+      "name": "Le Xie",
+      "kind": "person"
+    },
+    {
+      "name": "Pengwei Du",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "title": "Climate and energy implications of crypto-assets in the United States",
+      "author": "White House",
+      "year": 2022
+    },
+    {
+      "title": "Cambridge bitcoin electricity consumption index",
+      "author": "The Cambridge Centre for Alternative Finance",
+      "year": 2022
+    },
+    {
+      "title": "Making Texas a leader in blockchain innovation",
+      "author": "Texas Blockchain Council",
+      "year": 2022
+    },
+    {
+      "title": "Impact of large flexible data center operations on the future of ERCOT",
+      "author": "J. Rhodes, T. Deetjen and C. Smith",
+      "year": 2021
+    },
+    {
+      "title": "US test system with high spatial and temporal resolution for renewable integration studies",
+      "author": "Y. Xu et al.",
+      "year": 2020
+    },
+    {
+      "title": "Targeted demand response for mitigating price volatility and enhancing grid reliability in synthetic Texas electricity markets",
+      "author": "K. Lee et al.",
+      "year": 2022
+    },
+    {
+      "title": "How much demand flexibility could have spared Texas from the 2021 outage?",
+      "author": "D. Wu et al.",
+      "year": 2022
+    },
+    {
+      "title": "Report on the capacity, demand and reserves (CDR) in the ERCOT region, 2023-2032",
+      "author": "Electric Reliability Council of Texas",
+      "year": 2022
+    },
+    {
+      "title": "The carbon footprint of bitcoin",
+      "author": "C. Stoll, L. Klaaßen and U. Gallersdörfer",
+      "year": 2019
+    }
+  ],
+  "open_questions": [
+    "How much of the July 2022 drop in mining load came from demand response obligations, and how much from miners' own reaction to prices?",
+    "What would co-locating mines with renewable generation do to these results? The authors leave this to future work.",
+    "Equation 2c as extracted takes base emissions minus emissions with mining, which gives a negative number when mining adds emissions. Is the sign convention reversed in the published version?",
+    "The paper cites planned renewable growth from 17,000 MW to nearly 41,500 MW by 2030, which is more than double, yet its larger scenario adds only 100%. How would the results change with the full increase?",
+    "Would the reliability result hold if miners misjudged the critical hours or chose not to follow an order?"
+  ]
+}

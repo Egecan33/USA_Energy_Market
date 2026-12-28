@@ -1,0 +1,345 @@
+{
+  "doc_id": "doe-2024-national-transmission-planning-study",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "DOE's least-cost modeling expands US transmission to 2.1 to 2.6 times its 2020 size by 2050 under mid-2023 policies, assuming regulatory and institutional barriers to interregional lines are overcome.",
+  "summary": "This is the executive summary of a multiyear study by DOE's Grid Deployment Office with two national laboratories, NREL and PNNL. It asks what transmission the contiguous United States would build under least-cost planning if regions could coordinate. A capacity expansion model runs 96 scenarios to 2050. Three accelerated transmission frameworks (AC, point-to-point HVDC and multiterminal HVDC) are compared with a Limited framework, which holds expansion to the recent maximum rate and allows no new interregional lines. A few cases are then tested in nodal, power flow and stress models for 2035.\n\nUnder policies enacted by June 2023 and mid demand growth, the least-cost system expands total transmission to 2.1 to 2.6 times its 2020 size by 2050, and interregional transmission grows 1.9 to 3.5 times. In a separate set of scenarios with a 90 percent emissions cut by 2035, total transmission reaches 2.4 to 3.5 times 2020, and accelerated expansion saves $270 to $490 billion in present value through 2050 against the Limited framework, or about $1.60 to $1.80 per dollar of transmission. In those scenarios, letting regions share resources for adequacy lowers costs by $170 to $380 billion.\n\nAll modeled systems meet the study's reliability target. The Western stress tests are more mixed: more transmission reduced shortages in six of eight cases, while in two California did better with more local dispatchable resources.\n\nThe authors make no judgment on which scenario is likely, and say the benefits assume coordination beyond current practice. Siting, supply chains, grid-enhancing technologies and demand-side alternatives were left out or not studied in depth, and the portfolios are illustrations, not proposed routes.",
+  "why_it_matters": "It gives a DOE estimate of how much interregional transmission a least-cost US system would build and what that could save. The savings are measured against a case with no new interregional lines and assume full coordination between regions, which the authors themselves call optimistic. Policy inputs stop at June 2023.",
+  "signal": 4,
+  "pillars": [
+    "grid-fundamentals",
+    "transmission-interconnection",
+    "capacity-adequacy",
+    "reliability-resilience"
+  ],
+  "question": "How much regional and interregional transmission would a least-cost, reliable US power system build through 2050 under different policy, demand and technology assumptions, and what costs, emissions and reliability effects follow?",
+  "method": "Read all 37 pages of the executive summary; the six chapters behind it are separate documents and were not read here. The study links capacity expansion and resource adequacy modeling of 96 scenarios to 2050 with nodal production cost modeling and, for the Western Interconnection, AC power flow and extreme-event stress analysis for 2035. Transmission frameworks are Limited, AC, point-to-point HVDC and multiterminal HVDC. Policy cases are current policies enacted by June 2023 (with the Inflation Reduction Act, without the final Clean Air Act section 111 standards) and a 90 percent power sector CO2 cut from 2005 levels by 2035 with full decarbonization by 2045. Demand grows 0.9, 2.0 or 2.7 percent a year from 2021 to 2050. Savings are present values for 2022 to 2050 at a 1.7 percent real discount rate and include federal tax credits. These are model results, not forecasts.",
+  "findings": [
+    {
+      "text": "Under current policies (enacted by June 2023) and demand growth of 2.0% a year, the modeled least-cost system for the contiguous United States expands total transmission to 2.1 to 2.6 times its 2020 size by 2050, and interregional transmission grows 1.9 to 3.5 times. The study finds this cost-effective even without new emissions policies.",
+      "kind": "number",
+      "page": 17,
+      "quote": "The total transmission system of the contiguous United States expands to 2.1 to\n2.6 times the size the 2020 system by 2050",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Capacity Expansion Model"
+      ]
+    },
+    {
+      "text": "Savings are measured against a restrictive reference case. The Limited framework holds annual transmission expansion to the recent maximum rate and allows no new interregional builds. The three accelerated frameworks (AC, point-to-point HVDC, multiterminal HVDC) relax this.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "constrains the annual rate of transmission expansion to the recent\nmaximum rate and does not allow new interregional transmission builds",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Interregional Transmission Planning"
+      ]
+    },
+    {
+      "text": "In the central scenarios with a 90% emissions cut by 2035 and mid demand growth, accelerated transmission saves $270 to $490 billion through 2050 compared with the Limited framework. The figure is a present value for 2022 to 2050 at a 1.7% real discount rate, net of all capital, operating and fuel costs for generation, storage and transmission. Most savings through 2035 are avoided fuel; later they come mainly from lower capital needs.",
+      "kind": "number",
+      "page": 19,
+      "quote": "savings of $270 to $490 billion through 2050",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Transmission Benefit-Cost Ratio"
+      ]
+    },
+    {
+      "text": "Each additional dollar of transmission saves about $1.60 to $1.80 in the central decarbonization scenarios: a benefit-to-cost ratio of 1.6 for AC, 1.7 for point-to-point HVDC and 1.8 for multiterminal HVDC. The ratio stays at 1.5 or higher across all sensitivity cases and exceeds 2.0 in many.",
+      "kind": "number",
+      "page": 20,
+      "quote": "the benefit-to-cost ratio is 1.6 for the AC\nframework, 1.7 for P2P, and 1.8 for MT",
+      "concepts": [
+        "Transmission Benefit-Cost Ratio",
+        "High-Voltage Direct Current Transmission"
+      ]
+    },
+    {
+      "text": "Sharing resource adequacy between regions lowers modeled system costs through 2050 by $170 to $380 billion in the emissions-limited scenarios; when each region must meet adequacy with its own resources, 40% to 60% less interregional capacity is built. Under current policies the reduction is about $100 to $300 billion.",
+      "kind": "number",
+      "page": 23,
+      "quote": "40%–60% less interregional transmission capacity is\nadded",
+      "concepts": [
+        "Resource Adequacy",
+        "Interregional Transmission Planning"
+      ]
+    },
+    {
+      "text": "With emissions limits, total transmission reaches 2.4 to 3.5 times the 2020 system by 2050 and aggregate interregional transfer capacity 2.6 to 4.6 times. For many regions, transfer capacity exceeds 30% of peak demand, and in the central part of the country it passes 100%.",
+      "kind": "number",
+      "page": 22,
+      "quote": "interregional transfer capacity increases to 2.6 to 4.6\ntimes the 2020 capacity by 2050",
+      "concepts": [
+        "Interregional Transmission Planning"
+      ]
+    },
+    {
+      "text": "When HVDC options are allowed in the emissions-limited cases, capacity across the seams between the three US interconnections grows from about 2 GW today to more than about 40 GW by 2035.",
+      "kind": "number",
+      "page": 22,
+      "quote": "seam-crossing capacity is developed by 2035 across the three interconnection seams\nfor the P2P and MT frameworks compared with about 2 GW today",
+      "concepts": [
+        "High-Voltage Direct Current Transmission",
+        "Direct Current Tie",
+        "Interconnection"
+      ]
+    },
+    {
+      "text": "HVDC, including multiterminal converters, gives the largest consumer benefits of the options studied, but it does not replace AC. The study says AC expansion remains the best solution for a large portion of additions, and that large interregional HVDC lines also need stronger regional AC networks where they connect.",
+      "kind": "mechanism",
+      "page": 22,
+      "quote": "AC network expansion will continue\nto be the best solution for a large portion of transmission additions",
+      "concepts": [
+        "High-Voltage Direct Current Transmission"
+      ]
+    },
+    {
+      "text": "Under current policies and mid demand, accelerating transmission beyond historical rates cuts cumulative power system CO2 by 10 to 11 billion metric tons (43% to 48%) through 2050 compared with the Limited case, by enabling more wind and solar. The power sector still does not fully decarbonize without new policies.",
+      "kind": "number",
+      "page": 18,
+      "quote": "emissions by 10 to 11 billion metric tons (43% to 48%) through 2050",
+      "concepts": [
+        "Capacity Expansion Model"
+      ]
+    },
+    {
+      "text": "Results scale with demand. With high growth of 2.7% a year, total transmission under current policies reaches 2.5 to 3.3 times the 2020 system by 2050. In the emissions-limited cases, high demand raises estimated net savings to $710 to $970 billion.",
+      "kind": "number",
+      "page": 20,
+      "quote": "estimated net savings from accelerated transmission range from $710–970 billion",
+      "concepts": [
+        "Load Growth",
+        "Capacity Expansion Model"
+      ]
+    },
+    {
+      "text": "More transmission means more exchange between regions. In the 2035 simulations with 90% lower emissions, 19% of energy consumed flows over interregional lines in the Limited case, 28% in the AC case and 30% in the multiterminal HVDC case. In the accelerated cases, exports from MISO, SPP and WestConnect are often much larger than those regions' own load.",
+      "kind": "number",
+      "page": 24,
+      "quote": "19% of the total energy consumed in the Limited scenario flows over\ninterregional transmission lines; that number increases to 28% in AC and 30%",
+      "concepts": [
+        "Production Cost Model",
+        "Interregional Transmission Planning"
+      ]
+    },
+    {
+      "text": "When transmission growth is constrained, the model builds higher-cost portfolios with more nuclear, hydrogen and carbon capture, especially when emissions are limited. Renewable shares in 2050 are about 20 percentage points lower in the Limited framework than in the other frameworks of the central decarbonization scenarios.",
+      "kind": "mechanism",
+      "page": 23,
+      "quote": "about 20 percentage points lower in the Limited\nframework than in the other frameworks",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Carbon Capture and Storage"
+      ]
+    },
+    {
+      "text": "All 96 modeled systems keep expected unserved energy below 10 parts per million of annual demand, which the study equates to about 5 minutes of interruption a year for a typical customer. Planners who use this metric apply thresholds of 10 to 30 ppm. With central decarbonization assumptions the median is below 1 ppm, estimated with seven years of weather conditions.",
+      "kind": "number",
+      "page": 23,
+      "quote": "less than 10 parts per million (ppm); this level of reliability is approximately equivalent to\nabout 5 minutes per year",
+      "concepts": [
+        "Normalized Expected Unserved Energy",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "More transmission did not help in every stress case. For Western heatwaves combined with Pacific Northwest drought, unserved energy rose less with the AC build-out in six of eight scenarios. In the other two, California had less unserved energy in the Limited framework, because that case had more local dispatchable resources such as batteries and gas. The authors ask for more work, including event probabilities.",
+      "kind": "fact",
+      "page": 26,
+      "quote": "observed lower amounts of unserved energy in California in the Limited framework\ncompared to the AC framework",
+      "concepts": [
+        "Expected Unserved Energy",
+        "Interregional Transmission Planning"
+      ]
+    },
+    {
+      "text": "High Opportunity Transmission interfaces mark where expansion is robust. The capacity of each is the expansion between subregions that occurs in 75% of sensitivity cases by 2035, all with 90% emissions reductions and mid demand. The study offers them as a starting point for further study by planners and developers.",
+      "kind": "mechanism",
+      "page": 28,
+      "quote": "occurs in 75% of the sensitivity cases (with 90% emissions reductions and Mid-Demand\nassumptions) by 2035",
+      "concepts": [
+        "High Opportunity Transmission Interface",
+        "Interregional Transmission Planning"
+      ]
+    },
+    {
+      "text": "The savings assume regions fully coordinate planning and use of transmission, which goes beyond current practice. The study calls complete coordination optimistic, given existing difficulties in using interregional lines, and says those difficulties would likely grow with more interregional transmission.",
+      "kind": "opinion",
+      "page": 34,
+      "quote": "complete coordination is optimistic given the challenges with coordinating\n    the use of existing interregional transmission",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Market Seam"
+      ]
+    },
+    {
+      "text": "The study makes no judgment on the relative likelihood of its scenarios. They test the role of transmission across a wide range of futures and do not predict one.",
+      "kind": "fact",
+      "page": 17,
+      "quote": "no\njudgment about the relative likelihood of different scenarios or assumptions",
+      "concepts": [
+        "Capacity Expansion Model"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Value against a constrained world",
+      "explanation": "The study isolates the value of transmission by comparing least-cost systems that may build interregional lines with one that may not. The saving is the cost of the constraint, so the choice of reference case matters as much as the result (page 15)."
+    },
+    {
+      "name": "Sharing across weather systems",
+      "explanation": "When one part of the grid is short, another is likely to have spare capacity. Lines that span distances larger than weather systems let regions share that capacity and smooth renewable output, which lowers the cost of meeting adequacy targets (pages 9 and 18)."
+    },
+    {
+      "name": "From zones to nodes",
+      "explanation": "A zonal model picks how much capacity to add between regions. A nodal model then turns it into specific lines, and power flow and stress models test whether the network holds. Each step adds realism to fewer scenarios (pages 14 to 16)."
+    },
+    {
+      "name": "Robust interfaces, not favorite lines",
+      "explanation": "Instead of trusting one optimum, look for the interfaces that expand in most sensitivity cases. High Opportunity Transmission applies this with a 75% rule (page 28)."
+    }
+  ],
+  "limitations": [
+    "The registry document is only the executive summary. Methods, input data and full results sit in six chapters that were not read here, and most chart values do not appear in the extracted text.",
+    "The headline savings of $270 to $490 billion and the $1.60 to $1.80 ratio belong to scenarios with a 90 percent emissions cut by 2035. They are not current-policy results.",
+    "Policy inputs stop at June 2023 and include the Inflation Reduction Act but not the final Clean Air Act section 111 standards. Present values include federal tax credits.",
+    "The reference case allows no new interregional transmission, so part of the measured value reflects how strict that case is (miner's inference).",
+    "The date for full decarbonization is inconsistent: the finding headings on pages 10 and 19 say 100 percent by 2050, while pages 16, 19 and 21 describe 2045 in the modeled scenarios.",
+    "Siting and routing, supply chains (above all HVDC), grid-enhancing technologies, reconductoring, demand-side options and other nonwires solutions were not studied in detail. The authors expect large-scale expansion would likely still be needed with nonwires solutions (pages 33 to 35).",
+    "Costs and savings are national. The analysis of who gains and who pays is limited (page 34).",
+    "Power flow and stress tests cover the Western Interconnection only, with heat and drought events and no cold snaps. The authors list reactive power, dynamic and ride-through studies as future work.",
+    "The study was led by a DOE office that intends to keep leading national-scale grid planning, and it describes transmission as serving national energy objectives."
+  ],
+  "implications": [
+    "Quote the policy case with every number: 2.1 to 2.6 times is current policy, 2.4 to 3.5 times is the 90 percent emissions case.",
+    "Interregional resource adequacy sharing is where rules matter most in this study. Without it, 40 to 60 percent less interregional capacity gets built in the model.",
+    "Developers can use the High Opportunity Transmission interfaces as a screen, but the portfolios are not routes and carry no siting review.",
+    "Local dispatchable resources still count. In the two California stress cases, lower imports from the drought-hit Pacific Northwest left the system with more lines worse off than the one with more local resources.",
+    "The high-demand cases, at 2.7 percent growth a year, are the ones to check against current load forecasts, since both expansion and savings scale with demand."
+  ],
+  "concepts": [
+    "Interregional Transmission Planning",
+    "Capacity Expansion Model",
+    "Production Cost Model",
+    "Zonal Model",
+    "Nodal Model",
+    "Power Flow Model",
+    "High-Voltage Direct Current Transmission",
+    "Direct Current Tie",
+    "Resource Adequacy",
+    "Normalized Expected Unserved Energy",
+    "Expected Unserved Energy",
+    "Transmission Benefit-Cost Ratio",
+    "National Transmission Needs Study",
+    "Primary Frequency Response",
+    "Load Growth",
+    "Electrification",
+    "Market Seam",
+    "Grid-Enhancing Technology",
+    "High Opportunity Transmission Interface"
+  ],
+  "new_concepts": [
+    {
+      "name": "High Opportunity Transmission Interface",
+      "definition": "In the National Transmission Planning Study, a boundary between subregions where transmission expands in 75 percent of sensitivity cases by 2035, used to flag candidates for further study.",
+      "aliases": [
+        "HOT interface",
+        "High Opportunity Transmission",
+        "HOT interfaces"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Grid Deployment Office",
+      "kind": "agency"
+    },
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "Pacific Northwest National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Western Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Eastern Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Western Electricity Coordinating Council",
+      "kind": "organization"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1000",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "National Transmission Needs Study",
+      "author": "U.S. Department of Energy",
+      "year": 2023
+    },
+    {
+      "title": "Barriers and Solutions To Increase the System Value of Interregional Transmission",
+      "author": "C. Simeone and A. Rose, National Renewable Energy Laboratory",
+      "year": 2024
+    },
+    {
+      "title": "Queued Up: 2024 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2023",
+      "author": "J. Rand et al., Lawrence Berkeley National Laboratory",
+      "year": 2024
+    },
+    {
+      "title": "Transmission Planning and Cost Allocation by Transmission Owning and Operating Public Utilities (Order No. 1000)",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2011
+    },
+    {
+      "title": "Interregional Renewable Energy Zones",
+      "author": null,
+      "year": null
+    },
+    {
+      "title": "Western Interconnection Baseline Study",
+      "author": null,
+      "year": null
+    },
+    {
+      "title": "Electric Power Monthly",
+      "author": "U.S. Energy Information Administration",
+      "year": 2024
+    }
+  ],
+  "open_questions": [
+    "What would the current-policy results look like with policy changes after June 2023 and with current load forecasts?",
+    "How much of the benefit remains if regions coordinate only partly, as they do today?",
+    "Which regions and customer groups would pay more, given that the analysis reports mainly national totals?",
+    "How far could reconductoring, grid-enhancing technologies and demand flexibility reduce the modeled need for new lines?",
+    "What happens to the resilience case once event probabilities and cold snaps are included?",
+    "Is full decarbonization reached in 2045 or 2050 in the central scenarios? The text gives both dates."
+  ]
+}

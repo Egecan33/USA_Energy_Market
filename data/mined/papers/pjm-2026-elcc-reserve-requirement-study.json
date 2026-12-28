@@ -1,0 +1,241 @@
+{
+  "doc_id": "pjm-2026-elcc-reserve-requirement-study",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "PJM's 2026 study sets reserve margins of 20.0% for 2028/29 and 20.4% for 2029/30, with modeled risk concentrated in winter: one January 2014 outage pattern drives 38% to 45% of loss-of-load hours.",
+  "summary": "PJM's annual study turns a one-day-in-ten-years reliability criterion into the numbers its capacity auctions use. For 2028/2029 it reports an Installed Reserve Margin (IRM) of 20.0% and a Forecast Pool Requirement (FPR) of 0.9401; for 2029/2030, 20.4% and 0.9232. PJM staff recommended these values and the PJM Board approved them. Results for other delivery years are informational.\n\nThe model simulates supply and demand hour by hour without internal transmission constraints. It combines 416 load scenarios, built from 32 weather years, with 100 resource performance draws each. A median peak load is adjusted until loss of load averages 0.1 days a year. The IRM follows from that solved load, less an administratively set 1.5% for help from neighbors. A second set of runs adds 100 MW of each resource class and compares the drop in unserved energy with the drop from 100 MW of perfect capacity; the ratio is the class rating.\n\nWinter holds 90.2% of expected unserved energy in 2028/2029 and 96.3% in 2029/2030. The reason PJM gives is the outage pattern of very cold days, above all January 7, 2014, not higher winter load. Ratings move with the winter share: wind gains from it, while gas and storage lose. In 2029/2030, 4-hour storage is rated 57%, gas combustion turbines 59% and nuclear 96%.\n\nThe informational projection shows accredited capacity falling short of the requirement in every year from 2028/2029, by 30,738 MW in 2036/2037, under a vendor's forecast of additions and retirements. Sensitivities show how much rests on single assumptions: holding new large loads flat through 2029/2030 lifts the 4-hour storage rating from 57% to 66%.",
+  "why_it_matters": "The FPR is a key input to the Reliability Requirement in PJM's 2028/2029 and 2029/2030 auctions, and the class ratings set how much accredited capacity each resource type carries. The report also shows how far those ratings move with a few cold days, the timing of large load additions and the resource mix.",
+  "signal": 4,
+  "pillars": [
+    "capacity-adequacy",
+    "reliability-resilience",
+    "regional-markets",
+    "storage-flexibility"
+  ],
+  "question": "How much installed and accredited capacity does PJM need in each delivery year to keep loss of load at one day in ten years, and how much does each resource class contribute to that?",
+  "method": "Probabilistic hourly simulation of the PJM footprint in PJM's own loss-of-load model. Load side: hourly shapes from the 2026 PJM Load Forecast using weather from June 1993 to May 2025, each year shifted by up to six days either way (32 x 13 = 416 scenarios), with a random daily error (standard deviation 1.1%). Resource side: outages, derates and variable output drawn from historical days since June 2012 in the same temperature-humidity bin, 100 draws per load scenario; storage and demand response are dispatched after other resources. All scenarios have equal weight. Class ratings come from marginal 100 MW runs against perfect capacity. Portfolios for 2028/2029 and 2029/2030 use auction-related notices and announced deactivations; later years use a vendor's forecast.",
+  "findings": [
+    {
+      "text": "PJM staff recommended and the PJM Board approved an FPR of 0.9401 for the 2028/2029 Delivery Year and 0.9232 for 2029/2030, with IRMs of 20.0% and 20.4%. For comparison, Table 4 (p.11) lists 17.8% for the 2025/2026 Base Residual Auction, 19.1% for 2026/2027 (18.6% at its third incremental auction) and 20.0% for 2027/2028.",
+      "kind": "number",
+      "page": 5,
+      "quote": "FPR values equal to 0.9401 for the 2028/2029 Delivery\n    Year and 0.9232 for the 2029/2030 Delivery Year",
+      "concepts": ["Forecast Pool Requirement", "Planning Reserve Margin", "Base Residual Auction"]
+    },
+    {
+      "text": "The FPR restates the reserve margin in accredited terms: FPR = (1 + IRM) x pool-wide average Accredited UCAP Factor, so 1.200 x 0.7834 = 0.9401 for 2028/2029 and 1.204 x 0.7668 = 0.9232 for 2029/2030. The factor is total accredited UCAP divided by total ICAP in the portfolio (p.42). The IRM itself is total ICAP divided by the 50/50 solved peak load, minus 1, minus the Capacity Benefit of Ties (p.38); the 2028/2029 inputs are 196,871 MW, 162,063 MW and 1.5% (p.43).",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "FPR = (1 + IRM) * (Pool-wide Average Accredited UCAP Factor)",
+      "concepts": ["Forecast Pool Requirement", "Planning Reserve Margin", "Pool-Wide Accredited UCAP Factor", "Capacity Benefit of Ties"]
+    },
+    {
+      "text": "PJM warns against reading the FPR on its own: it can rise simply because the resource mix earns more accreditation. The FPR rose 0.0141 from 2027/2028 to 2028/2029, yet PJM's illustrative 2028/2029 supply balance barely moves when the new parameters replace the old ones, from -1,390 MW to -1,421 MW of accredited capacity (Table 1, p.8).",
+      "kind": "mechanism",
+      "page": 7,
+      "quote": "an increased FPR does not\n    necessarily mean the supply/demand balance in the system is tighter if Total Accredited UCAP is increasing\n    commensurately",
+      "concepts": ["Forecast Pool Requirement", "Accredited Unforced Capacity", "Reliability Requirement"]
+    },
+    {
+      "text": "The projection shows enough capacity to meet the criterion only in 2027/2028 (a 1,059 MW UCAP surplus). The UCAP shortfall is 1,416 MW in 2028/2029, 2,693 MW in 2029/2030, 11,560 MW in 2030/2031 and 30,738 MW in 2036/2037, while the median peak forecast grows from 165,567 MW (2028/2029) to 222,106 MW (2036/2037) and the IRM reaches 26.4%. Years from 2030/2031 rest on a vendor's forecast of additions and retirements and are informational. A footnote adds that actual auction surplus can be lower than shown, because offers are capped at Capacity Interconnection Rights (p.13).",
+      "kind": "forecast",
+      "page": 14,
+      "quote": "For the rest of the Delivery Years, the ICAP\n    Surplus and UCAP Surplus values are negative given the consistently increasing Forecasted Peak Load Values\n    as well as the consistently increasing IRM values.",
+      "concepts": ["Resource Adequacy", "Planning Reserve Margin", "Unforced Capacity", "50/50 Peak Forecast"]
+    },
+    {
+      "text": "The 2028/2029 IRM equals the 2027/2028 value of 20.0% because two changes cancel. The new load shapes, with lower extreme winter loads relative to the annual peak, cut the IRM by 0.4 points. The new resource portfolio adds about 0.4 points back, because it drops highly accredited coal and gas and adds solar and 4-hour storage with relatively low accreditation. PJM notes that the size of each step depends on the order in which the changes are added. The rise to 20.4% for 2029/2030 comes from the load side: that year's load shapes have higher extreme winter loads relative to the annual peak (p.7).",
+      "kind": "mechanism",
+      "page": 6,
+      "quote": "excludes announced deactivations\n    from resources with relatively high accreditation (coal and gas) while the additions are from resources with\n    relatively low accreditation (solar and 4-hr storage)",
+      "concepts": ["Planning Reserve Margin", "Capacity Accreditation", "Winter Risk Share"]
+    },
+    {
+      "text": "A class rating is a ratio of marginal benefits. PJM reruns the model with 100 MW more of a class and with 100 MW of perfect capacity (no outages), then divides the two reductions in expected unserved energy, both measured from the one-in-ten case. In 2028/2029, 4-hour storage cuts unserved energy by 24.36 MWh a year against 40.99 for perfect capacity, which gives 59%; onshore wind cuts it by 14.08, which gives 34%.",
+      "kind": "mechanism",
+      "page": 43,
+      "quote": "The ratings for each ELCC Class are calculated by dividing the corresponding EUE\nreduction by the EUE reduction generated by adding an incremental quantity of Perfect Capacity",
+      "concepts": ["ELCC Class Rating", "Marginal Capacity Accreditation", "Expected Unserved Energy", "Perfect Capacity"]
+    },
+    {
+      "text": "Class ratings move by several points from year to year (Table 3, for 2027/2028, 2028/2029 and 2029/2030): gas combined cycle 74%, 78%, 75%; gas combustion turbine 61%, 67%, 59%; dual-fuel combustion turbine 77%, 79%, 76%; coal 83%, 85%, 84%; nuclear 95%, 96%, 96%; 4-hour storage 58%, 59%, 57%; onshore wind 41%, 34%, 37%; tracking solar 8%, 10%, 7%; demand resources 92%, 91%, 90%. PJM links most changes to the winter risk share and attributes the lower 2029/2030 gas combustion turbine rating to changes in class membership (p.54).",
+      "kind": "number",
+      "page": 10,
+      "quote": "Gas Combined Cycle                                                    74%          78% (+4%)    75% (-3%)\n       Gas Combustion Turbine                                                61%          67% (+6%)    59% (-8%)",
+      "concepts": ["ELCC Class Rating", "Effective Load Carrying Capability", "Winter Risk Share"]
+    },
+    {
+      "text": "Modeled risk sits mostly in winter. Winter's share of loss-of-load expectation is 60.5% in 2028/2029 and 77.9% in 2029/2030; of loss-of-load hours, 76.6% and 89.4%; and of expected unserved energy, 90.2% and 96.3%. Annual unserved energy at the criterion is 1,793.5 MWh and 2,183.7 MWh. PJM's winter season here is November through April (p.19).",
+      "kind": "number",
+      "page": 44,
+      "quote": "1,793.5          9.8%              90.2%          2,183.7            3.7%               96.3%",
+      "concepts": ["Winter Risk Share", "Expected Unserved Energy", "Loss of Load Expectation", "Loss of Load Hours"]
+    },
+    {
+      "text": "A few historical days carry much of the result. The outage pattern of January 7, 2014 (the Polar Vortex) accounts for 38.4% of modeled loss-of-load hours in 2028/2029 and 45.1% in 2029/2030; December 24, 2022 adds 12.9% and 14.4%. The 2014 pattern can only be drawn on days in the coldest weather bin, which holds 18 days since 1993 and seven usable performance days since 2012, each with a one-in-seven chance. The 2014 pattern matters because of its high volume of forced outages, not because it is drawn often.",
+      "kind": "mechanism",
+      "page": 50,
+      "quote": "The fact that the contribution of the 2014-01-07 in the 2028/2029 run is 38.4%\nmeans that the loss of load events that the model identifies for 2028/2029 are driven by the few times the 2014-01-07\nperformance pattern is simulated",
+      "concepts": ["Correlated Failure", "Loss of Load Hours", "Forced Outage Rate"]
+    },
+    {
+      "text": "PJM explains the winter tilt mainly by supply, not load. On modeled days in the coldest bin, availability of Unlimited Resources (the class group that includes gas, coal and nuclear) at 7 a.m. ranges from 77% to 97%, against 92% to 98% at 6 p.m. on days in the hottest bin. In PJM's illustrative 2029/2030 comparison, a winter hour with a lower load (174,847 MW) has a deeper deficit before storage and demand response (-38,240 MW) than a summer hour with a load of 184,838 MW (-23,674 MW) (p.49).",
+      "kind": "mechanism",
+      "page": 46,
+      "quote": "The availability rates at 7 a.m., to be used\nin days in the coldest bin, range from 77% to 97%",
+      "concepts": ["Forced Outage Rate", "Correlated Failure", "Winter Risk Share"]
+    },
+    {
+      "text": "Winter shortfalls in the model are longer and larger than summer ones. The longest modeled winter event lasts 18 hours in 2028/2029 against 6 in summer (17 against 5 in 2029/2030), and the largest day of unserved energy is about 8 times the summer maximum in 2028/2029 (264,585 MWh against 33,740 MWh) and about 11 times in 2029/2030. These are maxima across simulated scenarios, not expected events. PJM says the difference affects accreditation, especially for limited-duration resources.",
+      "kind": "number",
+      "page": 52,
+      "quote": "the maximum duration of an event in\nwinter is three times worse than in summer (18 hours vs 6 hours in 2028/2029, 17 hours vs 5 hours in 2029/2030)",
+      "concepts": ["Loss of Load Hours", "Expected Unserved Energy", "Storage Duration"]
+    },
+    {
+      "text": "Accreditation does not depend only on output during loss-of-load hours. About 15.8% (2028/2029) and 17.5% (2029/2030) of it comes from other hours on energy-constrained days, when extra supply lets storage recharge or delays its use. PJM shows that a class rating can be approximated as 0.8420 x performance in loss-of-load hours + 0.1580 x performance in those other hours for 2028/2029. For 4-hour storage that is 71.57% and -5.39%, which gives 59%: the negative second term is recharging (p.57).",
+      "kind": "mechanism",
+      "page": 55,
+      "quote": "only 84.20% (in 2028/2029) and 82.51% (in 2029/2030) of the accreditation that a class or\nresource receives depends on modeled performance during the loss of load hours",
+      "concepts": ["ELCC Class Rating", "State of Charge", "Battery Energy Storage System", "Energy-Constrained Hours"]
+    },
+    {
+      "text": "PJM's informational runs to 2042/2043 show storage ratings dropping through the whole period, wind ratings falling significantly as risk shifts to cold days with weak wind, demand response falling until 2036, and solar staying low and stable. Gas ratings dip first and then recover, most of all combustion turbines. The winter share of loss-of-load hours rises until 2032 and then gradually declines, while a fall risk that was negligible until 2032 grows (p.62; the seasons there are three months each, unlike the six-month winter and summer used for 2028/2029 and 2029/2030). Coal ratings fall throughout, and nuclear, steam and diesel ratings fall after 2036, because planned and maintenance outages meet the growing fall risk (p.68). The extension beyond 2036/2037 was run because of requirements under PJM's proposed Reliability Backstop Procurement (p.60).",
+      "kind": "forecast",
+      "page": 66,
+      "quote": "the ratings for the storage classes drop consistently throughout the study period due to\nincreasing winter risk",
+      "concepts": ["ELCC Class Rating", "Battery Energy Storage System", "Winter Risk Share", "Demand Response"]
+    },
+    {
+      "text": "The timing of large load additions moves the results. In the 2029/2030 base case, new large loads are added during the delivery year, so winter carries more of them than the preceding summer. Holding them constant through the year lowers the IRM from 20.4% to 19.5% and raises the 4-hour storage rating from 57% to 66%, while winter's share of unserved energy falls from 96.3% to 89.3%. The FPR rises from 0.9232 to 0.9360 because accreditation improves. This is a sensitivity, not a PJM parameter.",
+      "kind": "number",
+      "page": 83,
+      "quote": "Capacity Storage Resource (4-hr)      57%            66%           +9%",
+      "concepts": ["Large Load", "Winter Risk Share", "ELCC Class Rating", "Planning Reserve Margin"]
+    },
+    {
+      "text": "One extreme winter has a similar weight. Removing the 1993/1994 weather year from the 2029/2030 load scenarios lowers the IRM from 20.4% to 19.5%, cuts annual unserved energy at the criterion from 2,183.7 to 1,406.2 MWh and lifts the 4-hour storage rating from 57% to 66% and gas combustion turbines from 59% to 64%, while offshore wind falls from 65% to 58% (pp.83-84).",
+      "kind": "number",
+      "page": 83,
+      "quote": "the IRM decreases due to removing load scenarios that drive risk in the base 2029/30 case",
+      "concepts": ["Planning Reserve Margin", "ELCC Class Rating", "Winter Risk Share"]
+    },
+    {
+      "text": "PJM reran two auctions with only the resources that cleared or sat in a fixed resource requirement plan. For 2027/2028 this removes about 6,000 MW of ICAP and lowers the IRM from 20.0% to 19.4%, with the FPR nearly unchanged (0.9260 to 0.9268). For 2028/2029 it removes about 3,700 MW and lowers the IRM to 19.5% and the FPR from 0.9401 to 0.9345 (p.86). In both cases winter risk rises and storage ratings fall by one to three points.",
+      "kind": "number",
+      "page": 85,
+      "quote": "the updated resource portfolio resulted in a decrease of generation in the model of ~6,000 MW ICAP\nwith about 52% of that from Unlimited Resources and 44% from Variable Resources",
+      "concepts": ["Base Residual Auction", "Planning Reserve Margin", "ELCC Class Rating"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Solve for the load, not the capacity",
+      "explanation": "PJM fixes the resource portfolio and searches for the median peak load it can serve at 0.1 loss-of-load days a year. The reserve margin is then read off as portfolio ICAP over solved load, minus 1, minus the 1.5% ties benefit. So the IRM describes a given portfolio against a given load shape; change either one and the margin changes."
+    },
+    {
+      "name": "Read IRM, FPR and accreditation together",
+      "explanation": "When resources earn lower ratings, the FPR falls too, so requirement and accredited supply move in the same direction. PJM's tightness measure is total accredited UCAP minus the requirement (peak load x FPR). Only that difference shows whether the system got tighter; the FPR alone does not."
+    },
+    {
+      "name": "Marginal rating against perfect capacity",
+      "explanation": "Rating = reduction in unserved energy from 100 MW of the class / reduction from 100 MW with no outages. A resource scores high if it is available in the hours that still fall short after everything else has run. Its score therefore depends on the rest of the portfolio, and it can change without any change in the resource itself."
+    },
+    {
+      "name": "Two ways to earn accreditation",
+      "explanation": "Output during loss-of-load hours cuts unserved energy directly. Output in the hours before cuts it indirectly, because it lets storage recharge or stay in reserve. PJM's example is a multi-day polar vortex: power at 2 to 5 a.m. refills storage for the second day. Storage and demand response cannot charge other storage in the model, so they earn less from those hours."
+    },
+    {
+      "name": "Rare draw, large effect",
+      "explanation": "PJM separates how often a historical outage pattern is drawn from how much loss of load it causes. The worst cold day (2014-01-07) and the worst hot day (2012-07-18) are expected to be drawn about equally often (2.57 against 2.7 times), yet they produce 38.4% and 1.8% of 2028/2029 loss-of-load hours."
+    }
+  ],
+  "limitations": [
+    "All 91 pages were read. Figures 1 to 42 are images that did not extract, so class ratings by year after 2029/2030, seasonal shares by year and the indicative ratings for longer-duration storage and hybrids are described in words only.",
+    "The model has no internal transmission constraints and does not model neighboring areas; their help is a fixed 1.5% of peak load. PJM says the IRM would be 1.5 points higher with that value at zero (p.37).",
+    "Outage behavior in extreme cold rests on seven historical days since June 2012. PJM merged several sparse weather bins to get even that sample (p.20).",
+    "Performance is drawn from history since 2012. The report does not discuss whether plants have since changed their cold-weather preparation, or any adjustment for that.",
+    "Results after 2029/2030 depend on an unnamed vendor's forecast of additions and retirements (the portfolios are available from PJM on request, p.17) and are informational only.",
+    "PJM is the author, the market operator and the user of these parameters. The report is a primary source for the parameters, not an outside test of the method.",
+    "The text has internal mismatches: 416 load scenarios in the body but 403 in the Appendix I pseudo-code; a 2028/2029 dual-fuel combustion turbine rating of 79% in Tables 3 and 25 but 76% in Table 33; and a 'five-year' outage window for limited-duration resources dated October 2019 to September 2025 (p.26)."
+  ],
+  "implications": [
+    "Use 0.9401 and 0.9232 as the requirement multipliers for the 2028/2029 and 2029/2030 auctions, applied to the forecast peak load.",
+    "Model storage revenue in PJM with a rating that can fall over time; PJM's own informational path points down for all storage durations.",
+    "Track how PJM phases new large loads within a delivery year, since the sensitivity shows a nine-point swing in the 4-hour storage rating.",
+    "Do not compare FPR values between years without also comparing the pool-wide accredited UCAP factor and the peak load forecast.",
+    "Treat the projected deficits after 2029/2030 as one vendor-based scenario with a rising load forecast, not as a prediction of auction results."
+  ],
+  "concepts": [
+    "Reserve Requirement Study",
+    "Effective Load Carrying Capability",
+    "ELCC Class Rating",
+    "Marginal Capacity Accreditation",
+    "Planning Reserve Margin",
+    "Forecast Pool Requirement",
+    "Pool-Wide Accredited UCAP Factor",
+    "Accredited Unforced Capacity",
+    "Capacity Benefit of Ties",
+    "Loss of Load Expectation",
+    "Loss of Load Hours",
+    "Expected Unserved Energy",
+    "One-Day-in-Ten-Years Criterion",
+    "Winter Risk Share",
+    "Correlated Failure",
+    "Base Residual Auction",
+    "Capacity Interconnection Right",
+    "Equivalent Forced Outage Rate Demand",
+    "Large Load",
+    "Demand Response",
+    "Perfect Capacity",
+    "Energy-Constrained Hours",
+    "Resource Performance Adjustment"
+  ],
+  "new_concepts": [
+    {
+      "name": "Perfect Capacity",
+      "definition": "A hypothetical resource with no outages that delivers its full output whenever needed. PJM uses 100 MW of it as the yardstick for marginal accreditation: a class rating is the class's reduction in unserved energy divided by the reduction from perfect capacity.",
+      "aliases": ["perfect capacity benchmark", "perfect capacity run"]
+    },
+    {
+      "name": "Energy-Constrained Hours",
+      "definition": "Hours without loss of load, on days when the system is short of energy, in which extra supply lets storage recharge or delays its discharge and so reduces unserved energy later. They count toward accreditation in PJM's ELCC model.",
+      "aliases": ["non-loss of load hours", "energy-constrained periods"]
+    },
+    {
+      "name": "Resource Performance Adjustment",
+      "definition": "The factor PJM uses to share a class's accreditation among its members: a resource's risk-weighted average availability in modeled loss-of-load hours divided by the class average.",
+      "aliases": ["ELCC Resource Performance Adjustment", "performance adjustment factor"]
+    }
+  ],
+  "entities": [
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "PJM Board of Managers", "kind": "organization" },
+    { "name": "ReliabilityFirst", "kind": "organization" },
+    { "name": "North American Electric Reliability Corporation", "kind": "organization" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "BAL-502-RFC-03", "kind": "law" },
+    { "name": "PJM Reliability Assurance Agreement", "kind": "law" },
+    { "name": "Reliability Backstop Procurement", "kind": "law" },
+    { "name": "2027-2028 Base Residual Auction", "kind": "event" },
+    { "name": "2028-2029 Base Residual Auction", "kind": "event" },
+    { "name": "2029-2030 Base Residual Auction", "kind": "event" },
+    { "name": "2014 Polar Vortex", "kind": "event" },
+    { "name": "Winter Storm Elliott", "kind": "event" }
+  ],
+  "references": [
+    { "title": "2026 PJM Load Forecast Report", "author": "PJM Interconnection", "year": 2026 },
+    { "title": "2026 PJM Long-Term Load Forecast Supplement", "author": "PJM Interconnection", "year": 2026 },
+    { "title": "2025 PJM ELCC/RRS Report", "author": "PJM Interconnection", "year": 2025 },
+    { "title": "PJM Manual 14B: PJM Region Transmission Planning Process", "author": "PJM Interconnection", "year": null },
+    { "title": "BAL-502-RFC-03, Planning Resource Adequacy Analysis, Assessment and Documentation", "author": "ReliabilityFirst", "year": null }
+  ],
+  "open_questions": [
+    "How would the ratings of gas and storage change if the January 2014 outage pattern carried less weight in the performance sample?",
+    "The report ties the steady fall in storage ratings to increasing winter risk, but also shows the winter share of loss-of-load hours declining after 2032. How much of the later fall comes from storage's inability to charge other storage in the model?",
+    "Which vendor forecast of additions and retirements sits behind the post-2029/2030 portfolios, and how do the projected deficits change under another one?",
+    "Should new large loads be treated as constant or as added through the delivery year when PJM sets parameters, given the nine-point effect on 4-hour storage?",
+    "Is a fixed 1.5% ties benefit still sound for winter events that hit neighboring regions at the same time?",
+    "Which 2028/2029 dual-fuel combustion turbine rating is right: 79% (Tables 3 and 25) or 76% (Table 33)? The first two agree and appear to be the official values."
+  ]
+}
