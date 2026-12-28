@@ -6,102 +6,175 @@ date: '2024-01-17'
 duration_min: 88
 episode_url: https://www.texasenergyandpower.com/p/the-energy-capital-podcast-episode-f5d
 transcript: '[[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)]]'
-status: seed
+guests:
+- Will McAdams
+pillars:
+- regional-markets
+- wholesale-design
+- storage-flexibility
+- reliability-resilience
+- regulation-institutions
+tags:
+- pillar/regional-markets
+- pillar/wholesale-design
+- pillar/storage-flexibility
+- pillar/reliability-resilience
+- pillar/regulation-institutions
+signal: 4
+sources:
+- '[[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2024-01-17 · [Listen](https://www.texasenergyandpower.com/p/the-energy-capital-podcast-episode-f5d) · [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)|Transcript]]
+> Former Texas regulator Will McAdams argues that small, aggregated resources near load, backed by a fair split of distribution costs, will do more for [[Electric Reliability Council of Texas|ERCOT]] reliability than a capacity payment to large plants.
 
-For the inaugural episode of the Energy Capital Podcast, I spoke to Will McAdams, the former Commissioner of the [[Public Utility Commission of Texas]] ([[Public Utility Commission|PUC]]) who left the Commission just a few weeks ago.
+[[Energy Capital Podcast]] · 2024-01-17 · Guests: [[Will McAdams]] (Former commissioner, [[Public Utility Commission of Texas]]) · [Listen](https://www.texasenergyandpower.com/p/the-energy-capital-podcast-episode-f5d) · [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)|Transcript]]
 
-We spoke about his appointment to the PUC in the immediate aftermath of [[Winter Storm Uri]] and the challenges he faced during that tumultuous period. He told me what he was proudest of from his time on the Commission, including his efforts to wintererize power plants and “hold the line” to ensure a stringent standard was adopted, a stance that likely paid big dividends over the last few days during Winter Storm Heather.
+## Summary
 
-We had a great conversation about distributed energy resources (DERs) and how they are likely a major part of the future of the grid. Commissioner McAdams led the effort to create a [[Virtual Power Plant]] pilot, allowing small customers to get paid for injecting storage to the grid and, eventually, for reducing their use.
+Will McAdams, who joined the Texas commission weeks after [[Winter Storm Uri]] and left at the end of 2023, looks back with Doug Lewin. He rejects the view that Uri was a market failure and calls it a chain of failures: fast [[Electrification|electrification]] of industry, critical loads that nobody tracked, frozen wind turbines and then curtailment. He is proudest of the weatherization standard, which made generators bear the cost and counts wind chill, and of the [[Virtual Power Plant|virtual power plant]] pilot, which lets sites under 1 MW sell into [[Ancillary Service|ancillary services]]. He regrets not settling who pays for the distribution grid. Costs now stay with small customers in each utility area while industrial users connect at transmission and pay nothing for it, although future upgrades will serve the whole system, so he would spread them. He expects more volatility before the system improves, since most customers invest only after they see high prices. On energy efficiency he blames a restrictive statute and wants state funds tied to a commission goal, warning that many heat pumps sold in stores act like strip heaters in the cold. On market design he helped stop a Texas [[Capacity Market|capacity market]] in 2013 and still doubts that capacity payments build new plants, citing [[PJM Interconnection|PJM]], where cheap shale gas did more. He sees the [[Performance Credit Mechanism]] as an adder with a $1 billion cap that sits on top of ancillary services, close to his own dispatchable [[Investment Tax Credit|energy credit]] idea. Large forecast errors in [[Winter Storm Elliott]] make him trust markets over central control. In ten to twenty years he expects regional islands of local supply joined by large transmission.
 
-He talked about the difficulties in the first few months on the job, after all three commissioners had resigned following Uri. He also reflected on his own possible responsibility for Uri, something I’ve rarely heard in the last three years.
+## Why It Matters
 
-We went in-depth into the evolution of energy markets and how they might need to change to provide higher reliability at lower cost. That discussion included his views on the [[Energy-Only Market|energy-only market]], the large volume of [[Ancillary Service|ancillary services]] in recent years, and the controversial [[Performance Credit Mechanism]] (PCM).
+It is a first-hand account of the choices behind [[Electric Reliability Council of Texas|ERCOT]]'s design after Uri: weatherization, the [[Aggregate Distributed Energy Resource|ADER pilot]] and a capped performance credit. The point on distribution cost allocation has gained weight as load grows, because it decides whether households alone pay for a grid that everyone uses. The interview predates the [[Large Load|large load]] surge, so its forecasts can now be checked.
 
-We also talked, of course, about energy efficiency, renewable energy, [[Battery Energy Storage System|battery storage]], [[Demand Response|demand response]], and much, much more. (We discussed IRA incentives, if you’re interested in learning about which incentives you can access to upgrade your home, see this calculator. If you don’t qualify for tax credits, see this article for information on when additional incentives may become available, hopefully later this year.)
+## Episode Map
 
-Time stamps and a transcript are below.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0004|¶4]] **Into the commission after Uri:** A former Senate energy staffer is confirmed in April 2021 to an agency with no sitting commissioners.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0010|¶10]] **What caused Uri:** McAdams describes a cascade of [[Load Growth|load growth]], untracked critical loads and frozen generation rather than a market failure.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0013|¶13]] **Weatherization and the pilot:** The two achievements he values most are a strict winter standard and dispatch from aggregated small resources.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0016|¶16]] **Who pays for distribution:** Local customers carry distribution cost alone, and he wants it shared with industrial users because the benefits are shared.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0030|¶30]] **A distribution system operator:** Coordination of millions of devices will be needed, but utilities must give up some control and the market is not ready.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0036|¶36]] **How the [[Virtual Power Plant|virtual power plant]] pilot works:** Sites under 1 MW are pooled to sell [[Ancillary Service|ancillary services]], first by injecting power and later by cutting demand.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0052|¶52]] **Winter load and energy efficiency:** Resistance heat drives winter peaks, while a restrictive statute limits what the commission can do.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0070|¶70]] **Energy-only, capacity and the performance credit:** Capacity payments keep old plants but build few new ones, and the capped credit is one more adder.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0091|¶91]] **Forecast errors and faith in markets:** Wide [[Long-Term Load Forecast|load forecast]] misses in [[Winter Storm Elliott|Elliott]] argue against central control, by people or by AI.
+- [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0106|¶106]] **Priorities and the future grid:** He would scale virtual power plants, share distribution cost, and expects linked regional islands.
 
-Thank you for being a subscriber. Please consider becoming a paid subscriber. I’ll have a subscriber-only chat during the upcoming PUC meeting this Thursday and you’ll have full access to the archives as well as subscriber-only events. And some podcast episodes will be for paid subscribers only.
+## Key Claims
 
-If you like the episode, and I think you will, please don’t forget to recommend, like, and share the Texas Energy and Power Newsletter.
+- McAdams says [[Winter Storm Uri]] was not a market failure but a confluence of events: industrial [[Electrification|electrification]] raised load, critical loads were not tracked, wind froze, and curtailments spread the failure. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0011|Energy Capital Podcast ¶11]]; opinion, medium confidence)
+  > it was a confluence of events. It was not a market failure
+- Before Uri, neither the Texas commission nor [[Electric Reliability Council of Texas|ERCOT]] tracked how critical some newly electrified loads were, so power cuts disabled key systems and deepened the collapse. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0011|Energy Capital Podcast ¶11]]; mechanism, medium confidence)
+  > the [[Public Utility Commission|PUC]] and ERCOT were not tracking the criticality of the electrons being diverted to those loads
+- After Uri, Texas made generators bear the cost of weatherization as a cost of doing business and set a strict standard that counts wind chill, which [[North American Electric Reliability Corporation|NERC]] was studying as a model. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0013|Energy Capital Podcast ¶13]]; fact, high confidence)
+  > These costs will be borne by the resources that support the system
+- Texas distribution costs are paid only by the customers in each utility's area, while large industrial users that connect at transmission level through their own substations pay none of them. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0025|Energy Capital Podcast ¶25]]; fact, high confidence)
+  > They bypass that by building their own substations and interconnecting right there at transmission
+- Distribution upgrades should be paid by all ERCOT customers, as transmission is, because resources on the distribution grid will lower wholesale cost and support reliability for everyone, and small customers alone could face a crushing cost. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0016|Energy Capital Podcast ¶16]]; opinion, medium confidence)
+  > those costs need to be borne by the system as a whole because ultimately that will help spread the cost across a greater pool of consumers
+- Rising [[Transmission Congestion|transmission congestion]] in ERCOT signals through nodal prices that more resources are needed near load, which small distributed resources can supply. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0027|Energy Capital Podcast ¶27]]; mechanism, high confidence)
+  > that sends a [[Signal Energy|signal]] that there needs to be more resources closer to the loads
+- ERCOT's planners agree that a distribution system operator will be needed to coordinate vehicles and batteries, but they do not want the role, and utilities would have to give up some authority to whoever takes it. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0031|Energy Capital Podcast ¶31]]; fact, high confidence)
+  > we believe ultimately something like that is needed. We don't want to do it
+- ERCOT's aggregated [[Distributed Energy Resource|distributed resource]] pilot pools sites below 1 MW and lets them sell [[Ancillary Service|ancillary services]], which gives retail providers a business case to build control systems and gives owners a way to recover battery costs. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0038|Energy Capital Podcast ¶38]]; mechanism, high confidence)
+  > bid into the ERCOT energy markets, namely ancillary markets
+- Aggregated home batteries suit ERCOT's [[ERCOT Contingency Reserve Service|contingency reserve service]], opened to them in December 2023, because they can dispatch almost at once and the service rewards flexibility. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0038|Energy Capital Podcast ¶38]]; mechanism, medium confidence)
+  > they are perfect to meet that need because they can dispatch almost instantaneously
+- McAdams expects price volatility, not policy, to bring customers to invest in flexible resources, because few will act on a hypothetical risk. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0046|Energy Capital Podcast ¶46]]; opinion, medium confidence)
+  > cost volatility will drive consumers and the market to answer this question
+- Estimates of what ERCOT demand would have been during Winter Storm Uri range from 77 GW by ERCOT to 82 GW by Texas A&M and 87 GW by a University of Texas team, driven by inefficient heating and poorly insulated homes. (Doug Lewin, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0056|Energy Capital Podcast ¶56]]; number, medium confidence)
+  > This team of researchers at UT believes it was 87 gigawatts during Uri
+- Texas energy efficiency programs barely changed after Uri because the state utility law tightly limits what the commission can require, so stronger targets need action by the legislature. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0057|Energy Capital Podcast ¶57]]; mechanism, high confidence)
+  > the conditions upon which the PUC can set energy efficiency standards are pretty restrictive
+- McAdams says 90% of heat pumps sold at large home stores are not variable-speed units and behave like strip heaters in severe cold, which raises winter peaks and the risk of long rotating outages. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0064|Energy Capital Podcast ¶64]]; number, low confidence)
+  > 90% of the heat pumps that you will find in Home Depot or Lowe's are not variable cycle heat pumps
+- Capacity payments are good at keeping existing plants open but may not pay enough to build new ones; in [[PJM Interconnection|PJM]] new gas plants followed cheap [[Appalachian Basin|Marcellus]] shale gas, and about as much capacity retired as was built. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0071|Energy Capital Podcast ¶71]]; opinion, medium confidence)
+  > it is excellent for propping up previously installed plants
+- ERCOT's [[Performance Credit Mechanism]] would not replace ancillary services: ERCOT told McAdams it would need a similar volume of them even with the credit in place, to cover wind drops, solar ramps and the largest single outage. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0074|Energy Capital Podcast ¶74]]; fact, high confidence)
+  > if we had PCM tomorrow, would you still need that amount, or the suite, of ancillary services that we're developing
+- The $1 billion annual cap makes the Performance Credit Mechanism one more adder on top of ancillary services and the [[Scarcity Pricing|scarcity price]] curve, paid to resources that perform in high-risk hours instead of a full [[Capacity Market|capacity market]]. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0076|Energy Capital Podcast ¶76]]; mechanism, medium confidence)
+  > a 1 billion dollar cap essentially makes PCM live with the ancillaries which it was gonna have to anyway
+- McAdams regards the Performance Credit Mechanism as close to his 2021 idea of dispatchable energy credits, but capped at $1 billion and open to every resource that performs, [[Demand Response|demand response]] included. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0080|Energy Capital Podcast ¶80]]; opinion, medium confidence)
+  > PCM is a deck, ultimately, with a one billion dollar cap for all resources that perform
+- Grid operators and utilities hit by [[Winter Storm Elliott]] missed their load forecasts by 10% to 35%, and the [[Tennessee Valley Authority]] cut load for the first time in 60 years; Lewin puts ERCOT's miss at 23%. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0091|Energy Capital Podcast ¶91]]; number, medium confidence)
+  > Tennessee Valley Authority went into [[Firm Load Shed|load shed]] for the first time in 60 years
 
-I look forward to your feedback on the episode.
+## Numbers
 
-Time stamps:
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Estimated [[Electric Reliability Council of Texas\|ERCOT]] demand during [[Winter Storm Uri]], ERCOT | 77 | GW | 2021-02 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0056\|Energy Capital Podcast ¶56]] |
+| Estimated ERCOT demand during Winter Storm Uri, University of Texas team | 87 | GW | 2021-02 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0056\|Energy Capital Podcast ¶56]] |
+| Texas homes with electric resistance heat | 3.5 | million homes | 2024-01 | Texas | Doug Lewin | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0054\|Energy Capital Podcast ¶54]] |
+| Electric vehicles on Texas roads | about 250,000 | vehicles | 2024-01 | Texas | Doug Lewin | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0030\|Energy Capital Podcast ¶30]] |
+| Conservation calls by ERCOT in summer 2023 | 11 | calls | 2023 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0043\|Energy Capital Podcast ¶43]] |
+| Annual net cost cap on the [[Performance Credit Mechanism]] | 1 | $ billion | 2023 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0073\|Energy Capital Podcast ¶73]] |
+| Federal home energy rebate funds for Texas over five years | 690 | $ million | 2024-01 | Texas | Doug Lewin | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0063\|Energy Capital Podcast ¶63]] |
+| Range of [[Long-Term Load Forecast\|load forecast]] misses in [[Winter Storm Elliott]] | 10 to 35 | percent | 2022-12 | United States | Will McAdams | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0091\|Energy Capital Podcast ¶91]] |
+| ERCOT load forecast miss in Winter Storm Elliott | 23 | percent | 2022-12 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0092\|Energy Capital Podcast ¶92]] |
+| Solar capacity in ERCOT | about 22 | GW | 2024-01 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0094\|Energy Capital Podcast ¶94]] |
 
-2:30: McAdams’ background and path to being a Commissioner
+## Mental Models
 
-6:00: The first days and months at the Commission after Winter Storm Uri
+- **Capacity as a dial:** No market is purely energy-only or purely capacity-based, since reserves already buy some capacity. The design question is how far to turn the dial: enough to have supply in the riskiest hours, but not so far that old, unreliable plants are paid to stay. (Doug Lewin, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0082|Energy Capital Podcast ¶82]])
+- **Volatility as teacher:** Warnings about future scarcity move few investors. Visible price spikes do, so a volatile period can be the step that brings in the small resources that later calm the market. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0046|Energy Capital Podcast ¶46]])
+- **Slope of [[Load Growth|load growth]]:** Energy efficiency does not remove the climb in demand but makes it less steep, so that planning and construction can keep pace and wholesale costs do not jump. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0057|Energy Capital Podcast ¶57]])
 
-10:38: Diagnosing why Uri happened
+## Predictions
 
-14:50: What McAdams is most proud of from his time at the Commission: strong winterization standards for power plants
+- [ ] Over the next 10 to 20 years, US grids will be planned more as regional islands with local supply, linked by large transmission lines, before a later phase of integration. **Deadline:** 2044. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0109|Energy Capital Podcast ¶109]])
+  > I think the grid planners start behaving more on an islanded basis
+- [ ] Consumer electricity costs in Texas will rise in the near term, as they did after [[Electricity Restructuring|deregulation]], before local resources bring them down. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0109|Energy Capital Podcast ¶109]])
+  > in the near term, costs will go up. They will go up just like they did when deregulation happened
+- [ ] [[Electric Reliability Council of Texas|ERCOT]]'s distribution system will be upgraded dramatically over 40 years as vehicles, batteries and electric heating spread. (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0016|Energy Capital Podcast ¶16]])
+  > the distribution system is going to be upgraded in a dramatic way over the next 40 years
 
-18:00: What he wishes he had more time to work on: cost allocation for distribution infrastructure costs
+## Disagreements
 
-23:10: The need for distribution resource planning and the potential for a Distribution System Operator (DSO) model; discussion of the PUC’s award-winning virtual power plant (VPP) pilot
+- **Whether Uri proved the Texas market design wrong:** The collapse came from many failures at once and was not caused by the market design. Against: Critics who describe [[Winter Storm Uri]] as a market failure (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0011|Energy Capital Podcast ¶11]])
+- **Large plants or small resources as the route to reliability:** Many small resources close to consumers, dispatched together, beat a fleet of large plants that leads to overbuilding. Against: Those who would rely on big transmission-level plants and a full [[Capacity Market|capacity construct]] (Will McAdams, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0072|Energy Capital Podcast ¶72]])
+- **Whether frequent conservation calls are inevitable:** Coordinated, paid devices offer a different future in which customers do not hear emergency appeals each summer. Against: [[Electric Reliability Council of Texas|ERCOT]]'s chief operating officer Woody Rickerson, who said such calls were the future (Doug Lewin, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0045|Energy Capital Podcast ¶45]])
 
-30:25 Deeper dive into the VPP pilot and the Aggregated [[Distributed Energy Resource]] ([[Aggregate Distributed Energy Resource|ADER]]) Task Force, and the potential for Texans to earn revenue for their DERs
+## Concepts
 
-36:00: Potential of demand reductions to contribute to VPPs
+- [[Energy-Only Market]]
+- [[Performance Credit Mechanism]]
+- [[Capacity Market]]
+- [[Ancillary Service]]
+- [[ERCOT Contingency Reserve Service]]
+- [[Real-Time Co-Optimization]]
+- [[Operating Reserve Demand Curve]]
+- [[Aggregate Distributed Energy Resource]]
+- [[Virtual Power Plant]]
+- [[Distributed Energy Resource]]
+- [[Demand Response]]
+- [[Transmission Congestion]]
+- [[Postage Stamp Allocation]]
+- [[Winter Storm Uri]]
+- [[Winter Storm Elliott]]
+- [[Winter Peaking]]
+- [[Short-Term Load Forecast]]
+- [[Load Growth]]
 
-40:25: Are conservation calls inevitable?
+## Entities
 
-45:15: The challenge of winter reliability and how energy efficiency can help
+- [[Public Utility Commission of Texas]] (agency)
+- [[Electric Reliability Council of Texas]] (market)
+- [[Southwest Power Pool]] (market)
+- [[PJM Interconnection]] (market)
+- Will McAdams (person)
+- Doug Lewin (person)
+- Woody Rickerson (person)
+- [[North American Electric Reliability Corporation]] (organization)
+- [[Tennessee Valley Authority]] (organization)
+- [[CenterPoint Energy]] (company)
+- [[Winter Storm Uri]] (event)
+- [[Winter Storm Elliott]] (event)
+- Texas Senate Bill 1699 (law)
+- [[Inflation Reduction Act]] (law)
 
-51:15: The potential of energy efficiency funds from the [[Inflation Reduction Act]], and the need for better education and incentives for HVAC equipment
+## Referenced Sources
 
-58:15 McAdams’ views on the evolution of energy markets
+- [[Federal Energy Regulatory Commission|FERC]] and [[North American Electric Reliability Corporation|NERC]] joint report on [[Winter Storm Elliott]], FERC and NERC (report, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0092|Energy Capital Podcast ¶92]])
+- University of Texas estimate of demand during [[Winter Storm Uri]] (other, [[Energy Capital Podcast 2024-01-17 The Energy Capital Podcast, Episode 1 with Former PUC Commissioner (Transcript)#^p0056|Energy Capital Podcast ¶56]])
 
-1:02:01: Are capacity markets the answer, and McAdams’ view on the Performance Credit Mechanism (PCM)
+## Open Questions
 
-1:05:30: Do we need all the ancillary services we have? Will we need them if the PCM is implemented?
-
-1:08:00 Comparison of PCM with McAdams’ idea for Dispatchable Energy Credits ([[Decrement Bid|DECs]])
-
-1:14:30: The criticality of load forecasting and how bad load forecasts were for [[Winter Storm Elliott]]
-
-1:17:15: Is Texas a good destination for clean energy investors?
-
-1:21:54: What are the 2-3 energy policies McAdams thinks will have the biggest impact on increasing reliability
-
-1:25:20: What will the grid of the future look like for consumers?
-
-Transcript
-
-Doug Lewin
-
-Will McAdams, welcome to Energy Capital.
-
-Will McAdams
-
-Hey, thanks, Doug. Glad to be here.
-
-Doug Lewin
-
-So excited to talk to you, obviously a whole lot to talk about, but let's just start with your background. What was your path to being a Public Utility Commissioner?
-
-Will McAdams
-
-Yeah, no, so I landed in Austin around 2009. I was fresh out of the U.S. Army, and I went to work as a sort of jack-of-all-trades legislative aid staffer, policy analyst to a state senator, and that senator happened to be Troy Frazier. And Troy Frazier was a pallet manufacturer from West Texas who was a long-serving legislator. And as a part of being a manufacturer, his number one cost of doing business was electricity. And so he always had a passion for energy, electricity, industrial policy, and was actually one of the co-authors of SB7. And so his policy focus was always in that area. Over two years of working for Frasier, he began to shift me into that policy area as his aid analyst designated to focus on energy, especially the Public Utility Commission. He eventually regained the chairmanship of the Committee of Jurisdiction over the Public Utility Commission and [[Electric Reliability Council of Texas|ERCOT]], oversight of ERCOT. I was his legislative director and kind of his point staff person on grid related issues.
-
-And I held that spot for both Frazier and several other members of the legislature for the next, oh, eight years. And so I worked for Frazier. I worked for Charles Schwartner, who authored Senate Bill 3 during the 2021 session. I also was the director for Senate Business and Commerce, the Senate Committee on Business and Commerce under Kelly Hancock, who authored Senate Bill 2 in 2021.
-
-So I had a strange nexus in terms of the issues. I also worked for Speaker Dennis Bonham for a period where I was his advisor on regulated industries, for business in regulated industries. And then energy had burned me out in 2019 and I decided to step away and became president of a statewide trade association, Associated Builders and Contractors of Texas, and happily focused on employment and construction related policy for a year and a half. And then Winter Storm Uri happened in 2021, and I got a call. And that was after the recording of Arthur DeAndrea broke. Um, and the, the final resignation was announced at the PUC and, um, and the rest is history. I onboarded shortly thereafter.
-
-Doug Lewin
-
-So you were appointed on April 1st. There's a lot of jokes that could be told there. But I'm sure at many points you felt like that, what am I doing here? What have I taken on? What have I walked into, right? I mean, it was an extraordinary set of circumstances where I'm not sure it has, I'm pretty sure it doesn't have any precedent that all three commissioners were gone. There were no commissioners for a period of some weeks. You're appointed on April 1st. Can you talk a little bit about what those days and weeks and even the first couple of months were like? You know, clearly the dust had not settled from Winter Storm Uri. People were still processing it. There's all sorts of what's gonna happen next. What, it must have been some form of chaos. What was that like?
-
-Will McAdams
-
-Yeah, it was not an orderly transition of authority and responsibility, I'll say that. But we made the best of it. As you recall, the legislature was in session. I was over at the Capitol lot doing my job as president of ABC, and I remember sitting down in a legislative office watching the marathon hearings just on the telecast, watching the Q&A between the senators, the House members and the Commissioners at the time… it was painful to watch. And I was, it was tough to watch. And people would ask me what's wrong. And I'm like, look, I feel partially responsible for this. I mean, I had a hand in crafting policy over the last eight years, d…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- Has the Texas commission or legislature taken up shared allocation of distribution costs since 2024?
+- Did the [[Performance Credit Mechanism]] ever start, and did [[Real-Time Co-Optimization|real-time co-optimization]] reduce the volume of [[Ancillary Service|ancillary services]] as McAdams hoped?
+- How much capacity did the aggregated [[Distributed Energy Resource|distributed resource]] pilot reach, and did it add demand reductions?
+- What proportion of heat pumps installed in Texas falls back on resistance heat in severe cold?

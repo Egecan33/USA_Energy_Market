@@ -6,76 +6,131 @@ date: '2025-10-28'
 duration_min: 28
 episode_url: https://weatherguardwind.com/ge-vernova-offshore-wind/
 transcript: '[[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)]]'
-status: seed
+pillars:
+- generation
+- demand-load-growth
+tags:
+- pillar/generation
+- pillar/demand-load-growth
+signal: 2
+sources:
+- '[[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
+
+> Wind hosts read [[GE Vernova]]'s narrower wind loss and a 50 MW Chinese turbine plan with doubt: Rosemary Barnes argues makers save money by firing the engineers they need to fix blade problems.
 
 [[The Uptime Wind Energy Podcast]] · 2025-10-28 · [Listen](https://weatherguardwind.com/ge-vernova-offshore-wind/) · [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)|Transcript]]
 
-Allen, Rosemary, and Yolanda discuss the [[International Energy Agency|IEA]]'s 27% cut to [[Offshore Wind Power|offshore wind]] forecasts, GE's wind financials, and Ming Yang's revolutionary 50MW dual-rotor turbine. Register for the next SkySpecs Webinar!
+## Summary
 
-Sign up now for Uptime Tech News, our weekly email update on all things wind technology. This episode is sponsored by Weather Guard Lightning Tech. Learn more about Weather Guard's StrikeTape Wind Turbine LPS retrofit. Follow the show on Facebook, YouTube, Twitter, Linkedin and visit Weather Guard on the web. And subscribe to Rosemary Barnes' YouTube channel here. Have a question we can answer on the show? Email us!
+This is a weekly news discussion among three people who work in wind, sponsored by a lightning protection vendor. It opens with the [[International Energy Agency]] cutting its five-year [[Offshore Wind Power|offshore wind]] growth forecast by 27%, [[Mitsubishi Heavy Industries|Mitsubishi]] leaving projects in Japan after costs more than doubled, and Denmark moving from negative bidding to contracts for differences. Rosemary Barnes says it is still far from clear whether Australia needs or will get offshore wind. Asked whether countries will specialize in one power source, she argues that no single technology can run a deeply decarbonized grid. Allen Hall then points to [[AI Training Workload|AI training]] loads that swing from about 10% to 100% of capacity as a reason data centers are installing large batteries. On [[GE Vernova]]'s third quarter of 2025, Hall reads a drop in wind losses to $61 million from $317 million a year earlier as a sign the turnaround is starting to work. Yolanda Padron thinks GE should look outside the United States until the market settles. Barnes is the skeptic. She says wind is getting more expensive in Australia, that nobody she knows of is free of blade problems, and that laying off engineers saves money this year at the risk of more warranty cost later. Her fix is fewer designs, sold repeatedly. The last part covers Ming Yang's two-headed 50 MW floating turbine, offered below $1,400 per kilowatt. Barnes sees three unproven ideas combined in one machine and thinks a gigawatt farm of them in 2028 is unrealistic, though building one is probably the fastest way to learn.
 
-You are listening to the Uptime Wind Energy Podcast brought to you by build turbines.com. Learn, train, and be a part of the Clean Energy Revolution. Visit build turbines.com today. Now here's your hosts, Allen Hall, Joel Saxon, Phil Totaro, and Rosemary Barnes.
+## Why It Matters
 
-Allen Hall: Welcome to the Uptime Wintery Podcast. I'm your host, Allen Hall in the Queen city of Charlotte, North Carolina.
+The useful part is Barnes's argument that turbine makers' cost cuts and their quality problems are linked, which is a question to put to any maker reporting better margins. Buyers can also reuse her test for new turbines: only the track record of the exact machine you are buying counts. The financial and forecast figures are news read on air, so check them at the source.
 
-Rosemary's in Australia on her way to Sydney and Yolanda Padrone is here on site at a wind farm in Texas and there has been a, a number of news articles this week. Joel's over actually in Copenhagen enjoying, uh, the sites and sounds of that great city, the International Energy Agency slash its five year offshore wind growth forecast by.
+## Episode Map
 
-Are you ready for this? 27% citing policy shifts, obviously in the United States and [00:01:00] project cancellations across Europe and Asia. The big one in Asia is the Japan's [[Mitsubishi Heavy Industries|Mitsubishi]] pulling out a couple of projects there when costs, um, more than doubled according to them. And Denmark is changing from, uh, negative bidding auctions in favor of contracts for different, so there has been a, a big pullback in offshore wind.
+- [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0002|¶2]] **[[Offshore Wind Power|Offshore wind]] pullback:** The [[International Energy Agency|IEA]] cuts its forecast by 27% as projects are cancelled in several regions; Australia's plans remain uncertain.
+- [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0004|¶4]] **Can a country specialize:** Barnes argues that each technology has a weakness that rules out relying on one.
+- [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0007|¶7]] **AI loads and batteries:** Swinging training loads need a buffer, and a digression on off-peak water heaters shows demand has been shaped around supply before.
+- [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0013|¶13]] **[[GE Vernova]]'s third quarter:** Wind losses narrow and service work grows; the US onshore outlook is weak for now.
+- [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0019|¶19]] **Layoffs and blade quality:** Barnes doubts savings that come from cutting engineers while blade problems are widespread.
+- [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0024|¶24]] **Ming Yang's 50 MW turbine:** A two-rotor floating design at a low price raises certification, fatigue and safety questions.
 
-It's not zero, you know, it's not going to zero at any time. I think there's just a lot of projects that appear to be reassessing the interest rate environments, the ability to get turbines, the cost of ships, everything. And rosemary in Australia, it does seem like there's been a little bit of a pullback there too for offshore wind.
+## Key Claims
 
-Uh,
+- The [[International Energy Agency]] cut its five-year [[Offshore Wind Power|offshore wind]] growth forecast by 27% in October 2025, citing US policy shifts and project cancellations in Europe and Asia, as reported on air. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0002|The Uptime Wind Energy Podcast ¶2]]; number, medium confidence)
+  > 27% citing policy shifts, obviously in the United States
+- [[Mitsubishi Heavy Industries|Mitsubishi]] withdrew from offshore wind projects in Japan after its costs more than doubled, by its own account as relayed by Hall. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0002|The Uptime Wind Energy Podcast ¶2]]; fact, medium confidence)
+  > Mitsubishi pulling out a couple of projects there when costs, um, more than doubled according to them
+- No single technology can run a deeply decarbonized grid: solar needs batteries for the evening, wind has lulls even in windy countries, and nuclear sized for [[Peak Demand|peak load]] would leave many reactors idle most of the time. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0005|The Uptime Wind Energy Podcast ¶5]]; mechanism, high confidence)
+  > It’s really hard to get very decarbonized grids if you specialize too much
+- [[AI Training Workload|AI training]] loads can swing from about 10% to 100% of capacity instead of running flat, so projects such as the Colossus 2 site in Tennessee are adding large batteries between generation and the [[Data Center|data center]]. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0009|The Uptime Wind Energy Podcast ¶9]]; mechanism, medium confidence)
+  > they’re being trained at their moving up and down from like 10% of capacity to a hundred percent
+- Australia has long run electric water heaters on a separate, cheaper overnight circuit, because coal plants could be turned down only so far and needed something to use their output. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0012|The Uptime Wind Energy Podcast ¶12]]; fact, high confidence)
+  > this was a way that you could give a cheaper rate for people to heat their hot water
+- [[GE Vernova]]'s wind business cut its EBITDA loss to $61 million in the third quarter of 2025 from $317 million a year earlier, which the company tied to better pricing and smaller offshore contract losses. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0013|The Uptime Wind Energy Podcast ¶13]]; number, medium confidence)
+  > EBITDA losses narrowing to just $61 million from 317 million a year ago
+- GE Vernova will need to look outside the United States for new [[Onshore Wind Power|onshore wind]] sales until the US market stabilizes, since its current US model leans on repairs more than new sites. (Yolanda Padron, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0015|The Uptime Wind Energy Podcast ¶15]]; opinion, medium confidence)
+  > until things for when stabilize a bit more in the US it’ll have to be outside of the us
+- Barnes argues that turbine makers are answering warranty costs from late-2010s quality problems by cutting most of their engineers, which saves money this year and does nothing to prevent more warranty problems later. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0019|The Uptime Wind Energy Podcast ¶19]]; opinion, medium confidence)
+  > really good way to save money this year, but it’s not very good way to make sure that you don’t have more warranty problems next year
+- Barnes, who once worked at blade maker LM, does not think any turbine maker is free of blade problems in late 2025, whereas quality trouble used to move from one manufacturer to another. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0022|The Uptime Wind Energy Podcast ¶22]]; opinion, medium confidence)
+  > I don’t think there’s anybody not having, having problems at the moment
+- Turbine makers should cut engineering cost by supporting fewer designs and selling one platform many times before moving to a tested successor, not by keeping many designs with fewer engineers. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0022|The Uptime Wind Energy Podcast ¶22]]; opinion, medium confidence)
+  > selling the same platform over and over and over again, so that it got really well known
+- Barnes says it is not accurate to call wind energy cheaper in Australia, where installing turbines costs more than it used to. She gives no figure. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0019|The Uptime Wind Energy Podcast ¶19]]; fact, medium confidence)
+  > It’s costing more. To put turbines in in Australia than it used to
+- Ming Yang plans a floating offshore turbine with two rotors and 50 MW of capacity at less than $1,400 per kilowatt, which Hall puts about 20% below existing Chinese prices. None had been built. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0024|The Uptime Wind Energy Podcast ¶24]]; number, medium confidence)
+  > off of this tournament at below $1,400 per kilowatt
+- Ming Yang's 50 MW design joins three things with little field history, very large offshore turbines, floating platforms and twin rotors, so failure modes of each are not well known before new ones appear from combining them. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0027|The Uptime Wind Energy Podcast ¶27]]; mechanism, high confidence)
+  > it’s three really big hard things or combined in one
+- Small but unexpected loads in a new wind turbine design can take two, five or ten years to cause fatigue damage, and then the whole fleet can fail, which scale-model tests do not easily reveal. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0029|The Uptime Wind Energy Podcast ¶29]]; mechanism, high confidence)
+  > it can take two years, five years, 10 years. Um, but then you get fleet wide failure
+- A Chinese wind farm does not prove a turbine for European buyers, because makers change the design for different regions and certification rules; the track record has to belong to the exact turbine being bought. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0034|The Uptime Wind Energy Podcast ¶34]]; opinion, high confidence)
+  > needs to be for the turbine that you’re actually buying, not something that they’ve assured you is very similar
 
-Rosemary Barnes: yeah. I mean it's, it's hard 'cause we're still like in such a, just a nascent part of the. Industry. It's still really far from clear whether we need or are going to get any offshore wind at all. Victoria has some pretty solid commitments to it. The government [00:02:00] does so. That's probably as close as, um, anything to being certain that we'll get some offshore wind.
+## Numbers
 
-But, um, probably we've all learned, America has shown us that a political com commitment is not as, you know, a government commitment is not as locked in as what we probably would've thought it would mean, um, a few years ago. So, yeah, we'll see. I think Australia is struggling like the rest of the world.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Cut to the [[International Energy Agency\|IEA]]'s five-year [[Offshore Wind Power\|offshore wind]] growth forecast | 27 | percent | 2025-10 | World | Allen Hall | [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0002\|The Uptime Wind Energy Podcast ¶2]] |
+| [[GE Vernova]] wind EBITDA loss, third quarter 2025 | 61 million | $ | 2025-09 |  | Allen Hall | [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0013\|The Uptime Wind Energy Podcast ¶13]] |
+| GE Vernova wind EBITDA loss, third quarter 2024 | 317 million | $ | 2024-09 |  | Allen Hall | [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0013\|The Uptime Wind Energy Podcast ¶13]] |
+| Payment GE Vernova is waiting for from a cancelled offshore contract | around 500 million | $ | 2025-10 |  | Allen Hall | [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0014\|The Uptime Wind Energy Podcast ¶14]] |
+| Ming Yang two-rotor turbine capacity | 50 | MW | 2025-10 | China | Allen Hall | [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0024\|The Uptime Wind Energy Podcast ¶24]] |
+| Ming Yang two-rotor turbine planned price | below 1,400 | $/kW | 2025-10 | China | Allen Hall | [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0024\|The Uptime Wind Energy Podcast ¶24]] |
+| Minimum time Hall expects for certification standards for a two-rotor turbine | 5 | years | 2025-10 |  | Allen Hall | [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0028\|The Uptime Wind Energy Podcast ¶28]] |
 
-We're struggling a bit just in general with getting projects to, um, [[Final Investment Decision|FID]] and. You know, getting construction actually underway and offshore wind is just like, you know, the same problems but on steroids. So it's no surprise that you'd be seeing more challenges there. There's been a few projects that have, um, been canceled or paused, but you know, they weren't at the point where there were definitely going ahead.
+## Mental Models
 
-So it's, you know, like there's a huge pipeline that makes almost no sense for how many projects there are in planning. Obviously some of them are going to [00:03:00] not go ahead, probably most of them. Um, and yeah, so we'll, we'll probably see many more cancellations and I think we'll see at least a few offshore wind farms and probably those early examples are gonna dictate a bit how easy it is for other people to follow, or how much anyone even wants to follow.
+- **Much engineering or few designs:** A manufacturer can run many new designs with a large engineering team, or settle on a few proven designs and need fewer engineers. Cutting engineers while keeping many designs gives up the benefits of both. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0023|The Uptime Wind Energy Podcast ¶23]])
+- **The track record must match the machine:** Evidence from a similar product, another region or a demonstration unit does not lower the risk of what you are buying, because each design change can bring its own failures. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0034|The Uptime Wind Energy Podcast ¶34]])
 
-Allen Hall: Well, is it gonna become a case where. Certain countries are, uh, focused on certain energy sources like France and Nuclear, and the UK will be offshore wind, [[Onshore Wind Power|onshore wind]], and solar. Germany sort of a mix of everything, coal for a long time and they've gone away from nuclear there. But it does seem like every country has its own specialty and is that where we're headed, that we're just gonna see the best solution for each particular part of the world?
+## Predictions
 
-Rosemary Barnes: It's really hard to get very decarbonized grids if you specialize too much. Like there. There really isn't a technology that can just do everything, um, on its own. So, you [00:04:00] know, solar power is very, very cheap, but the sun sets at night. So obviously you're gonna, at the very least, need some batteries to get you through the evenings if you're relying mostly on solar power and then wind energy, obviously it's not windy every day, even in really windy places like Denmark in the uk it's still, you know, there are wind lulls, so you're not gonna be able to rely solely on that nuclear power, just kind of chugs along at a fairly, um, you know, constant output.
+- [ ] [[GE Vernova]] expects to finish its Dogger Bank and Vineyard Wind offshore projects in 2026, as Hall relays it. **Deadline:** 2026-12-31. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0014|The Uptime Wind Energy Podcast ¶14]])
+  > they’re gonna close out Dogger bank and vineyard wind in 2026
+- [ ] Ming Yang's 50 MW two-rotor turbine will start production in Guangdong in 2026, according to the company's plan as reported. **Deadline:** 2026-12-31. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0024|The Uptime Wind Energy Podcast ¶24]])
+  > production supposedly begins next year at a facility in Guangdong Province
+- [ ] Nobody will have a gigawatt-scale wind farm of Ming Yang's 50 MW two-rotor turbines in 2028. **Deadline:** 2028-12-31. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0027|The Uptime Wind Energy Podcast ¶27]])
+  > have a gigawatt wind farm with these put in and, you know, 2028. That’s not within this realm of reality
+- [ ] Many more planned Australian [[Offshore Wind Power|offshore wind]] projects will be cancelled, while at least a few will be built. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0003|The Uptime Wind Energy Podcast ¶3]])
+  > we’ll probably see many more cancellations and I think we’ll see at least a few offshore wind farms
 
-If you turn it up and down too much, then you're gonna end up, you need to like overbuild a lot. If you try and size your, your new, your electricity system just based on nuclear meeting, [[Peak Demand|peak load]], that's a whole lot of reactor that's gonna be not doing much most of the time, aside from the technical complications with being able to turn up and down.
+## Disagreements
 
-And then even, you know, some of the traditional fossil fuels don't do a very good job at responding flexibly. Coal power has, you know, similar issues to nuclear and it's probably even harder to turn up and down. Um, [00:05:00] and then I guess gas is gas Peakers could, you could probably do everything with gas peakers if you want it.
+- **Whether turbine makers are becoming more efficient:** Recent savings come largely from cutting engineers while blade problems persist, so they may be followed by more warranty cost. Against: Allen Hall, who says the industry is very efficient and turbine prices have dropped (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0019|The Uptime Wind Energy Podcast ¶19]])
+- **National specialization in one energy source:** Going all in on one technology is never the sensible engineering choice, because each has gaps that others must fill. Against: Allen Hall's suggestion that each country is settling on its own specialty (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-10-28 GE Vernova Q3 Results, Offshore Wind Struggles Worldwide (Transcript)#^p0005|The Uptime Wind Energy Podcast ¶5]])
 
-They can turn on and off very quickly. But, uh, the. Gas picker plants are not very efficient. So there's very high fuel costs and not to mention the, um, climate impact of just burning gas all the time and all of the, um, upstream emissions that come from a gas system. So I don't think it's possible for anyone to specialize too much, but of course, every country has technologies that they're familiar with and comfortable with.
+## Concepts
 
-It's never gonna be the sensible engineering decision to just go all in on one technology.
+- [[Offshore Wind Power]]
+- [[Onshore Wind Power]]
+- [[Battery Energy Storage System]]
+- [[AI Training Workload]]
+- [[Data Center]]
+- [[Load Flexibility]]
+- [[Time-of-Use Rate]]
 
-Allen Hall: Will batteries be the connector? For most of these technologies, and I bring this up because there's been a lot of more recent discussions about data centers and Yolanda hop in here too because, uh, you work for an operator that was involved with batteries.
+## Entities
 
-But the more, and I've been following this relatively closely the last month in doing more and more research in it, but like the, the [00:06:00] Colossus two that Elon's building in Tennessee, there's a big part of that distribution. From generation to delivery to the AI [[Data Center|data center]] is a massive amount of batteries because of the up down nature of that load that they need a buffer.
+- [[GE Vernova]] (company)
+- [[International Energy Agency]] (organization)
+- Ming Yang Smart Energy (company)
+- Vineyard Wind (company)
+- Allen Hall (person)
+- Rosemary Barnes (person)
+- Yolanda Padron (person)
 
-Well, we see more batteries be deployed because of the AI data centers. And is that, can that be leveraged the other way to help balance out a grid that does have a lot of solar? It does have a lot of wind because the data centers are gonna be generically spread around. Countries.
+## Open Questions
 
-Yolanda Padron: Yeah. Uh, yeah, I think it's, it, the data centers should definitely, I, I mean, it does look like everything's trending, right?
-
-To have them, um, include batteries as part of their, of their scope to be able to balance everything out. I know we're seeing, especially in the us like a lot of the, um, the behind the meter [00:07:00] projects coming online and taking advantage of the, the wind and solar, but. For those rolls where we might not get the perfect generation that they need to be able to exist.
-
-Right. Like the batteries will definitely, uh, be that bridge, uh, to fill the gap there.
-
-Allen Hall: Yeah. And even in the Colossus case where they have gas turbine generation and they've taken over an old power plant that was across the river in um, Mississippi, they're still putting massive batteries in rosemary.
-
-Because the data centers are, I think the consumption has always been that data centers are gonna be this kind of constant power input and that the computers are all gonna be working at maximum all the time. But what they're finding is that it is not because they're being trained at their moving up and down from like 10% of capacity to a hundred percent.
-
-So the grid's not made for that?
-
-Rosemary Barnes: No. I mean, uh, the, the grid's [00:08:00] not, I mean, when did the, was the grid. Designed or was it even designed, you know, like a hundred years ago and we kind of just, um, patched, patched it together as we needed to. It's not like there, there wasn't some yeah, like type of load that the grid was designed for.
-
-People have always just made do with what they had available and then adapted to the characteristics of that. I mean, I don't know, do you have off peak water heaters in the US because in Australia we have like, you can get a separate, a separate. [[Signal Energy|Signal]] coming to your house that will turn on and off, uh, your electric water heater in off peak times.
-
-And in the past, like traditionally, that was always overnight and it was specifically done. Like we specifically put all of this infrastructure in place to do that because there needed to be something to use the electricity that coal power plants were generating overnight. So, you know, like it was, um, you, you take what you can get as far as electricity generation and then you, you use it in the most effective way that you can come up with.
-
-Allen Hall: Let me understand that for a minute because I've never heard of [00:09:00] this before, and I, I, we, you and I have been talking about energy for 20 odd years at this point, but, so they would turn on your water heater in your home to act as a load for the coal fired electricity plant.
-
-Rosemary Barnes: You have a separate circuit that has off pa loads on it, which is usually just a hot water heater.
-
-And then you can get, um, at. Different tariff from your electricity provider....
+- How much of [[GE Vernova]]'s smaller wind loss comes from lasting improvement and how much from fewer offshore losses and lower engineering cost?
+- Which offshore customer owes GE Vernova the roughly $500 million cancellation payment?
+- Would Ming Yang's price of under $1,400 per kilowatt hold for a European project certified to international standards?
+- Can batteries installed to smooth AI loads also help balance a grid with more wind and solar?

@@ -6,130 +6,207 @@ date: '2025-10-02'
 duration_min: 58
 episode_url: https://www.texasenergyandpower.com/p/travis-kavulla
 transcript: '[[Energy Capital Podcast 2025-10-02 NRG''s Gigawatt VPP in Texas with Travis Kavulla (Transcript)]]'
-status: seed
+guests:
+- Travis Kavulla
+pillars:
+- retail-affordability
+- storage-flexibility
+- regional-markets
+- regulation-institutions
+tags:
+- pillar/retail-affordability
+- pillar/storage-flexibility
+- pillar/regional-markets
+- pillar/regulation-institutions
+signal: 4
+sources:
+- '[[Energy Capital Podcast 2025-10-02 NRG''s Gigawatt VPP in Texas with Travis Kavulla (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2025-10-02 · [Listen](https://www.texasenergyandpower.com/p/travis-kavulla) · [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)|Transcript]]
+> NRG's Travis Kavulla argues that Texas [[Retail Choice|retail competition]] can turn thermostats into a hedge against peak prices, but that winter risk and unfair transmission charges need public action.
 
-Texas load is rising fast, supply chains are tight, and the cheapest near-term resource is demand we shape intentionally. But are the right economic signals there to bring this resource to scale?
+[[Energy Capital Podcast]] · 2025-10-02 · Guests: [[Travis Kavulla]] (Vice President of Regulatory Affairs, [[NRG Energy]]) · [Listen](https://www.texasenergyandpower.com/p/travis-kavulla) · [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)|Transcript]]
 
-Texas has a highly competitive power supply market, but the demand side is severely underdeveloped. In my conversation with [[Travis Kavulla]], former Montana [[Public Utility Commission|PSC]] Chairman and current leader in retail innovation, we explored how Texas can unlock the cheapest near-term resource by shaping demand on purpose.
+## Summary
 
-Retailers now have both the data and tools to automate flexibility in homes and small businesses. That’s the fastest way to keep bills in check and the lights on during tight hours.
+Doug Lewin interviews [[Travis Kavulla]], NRG's vice president of regulatory affairs and a former Montana commissioner, before a live audience at the SPEER workshop. Kavulla starts from incentives. Most Texans pay a flat rate, so when the spot price rises above it, their retailer earns more by paying them to use less. [[Advanced Metering Infrastructure|Smart meter]] data and automated devices now make that practical, and retailers compete on what they can automate in a home. He sees [[Load Flexibility|demand flexibility]] as the low-hanging fruit while turbines and labor are scarce. NRG has put a one-gigawatt [[Virtual Power Plant|virtual power plant]] with [[Renew Home]] at the center of its retail offer and reached 150 MW in 2025, helped by Vivint staff who install the devices. He supports [[Electric Reliability Council of Texas|ERCOT]]'s [[NPRR 1296]], which would pay retailers when residential customers cut use in the tightest hours. It is capped at 500 MW and would offset part of the cost of hardware that is stranded when a customer switches supplier. He admits it would somewhat erode the scarcity prices that generators rely on, and NRG owns generation too. Two problems lie beyond the market, in his view. An [[Energy-Only Market|energy-only market]] gives little reason to invest against a rare winter storm, although electric-heat homes used about twice their hot-day demand during Uri. And cost recovery rewards utilities for spending capital, while the [[Four Coincident Peak|four coincident peak]] method lets large customers avoid transmission costs, leaving residential customers with a third of the energy use and half of the transmission cost. He would start by widening the allocation, perhaps to twelve monthly peaks. His employer sells to residential customers and could gain from several of these changes.
 
-“The incentives are there for sure… when spot prices rise above a flat retail rate, the incentive flips, and it’s valuable for both the retailer and the customer to reduce.”
+## Why It Matters
 
-[[Advanced Metering Infrastructure|Smart Meter]] Texas enables [[Interval Settlement|interval settlement]], and connected devices like thermostats, EVs, and batteries can now respond automatically. This is finally real.
+It explains why a competitive retailer has its own reason to pay for demand reduction, and where that reason stops: devices leave with the customer, and rare winter events do not repay private capital. It also ties the review of [[Four Coincident Peak|four coincident peak]] charges under [[Texas Senate Bill 6|Senate Bill 6]] to household bills, with figures that come from NRG and need checking against [[Electric Reliability Council of Texas|ERCOT]] and [[Public Utility Commission|PUC]] data.
 
-Retailers are competing not just on price, but on automation. NRG has moved its [[Virtual Power Plant|virtual power plant]] strategy to the center of its retail offering, pairing Vivint installations with [[Demand Response|demand response]].
+## Episode Map
 
-“We announced a one-gigawatt goal… and hit 150 megawatts this year.”
+- [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t000335|3:35]] **When a retailer wants you to use less:** Spot prices above the flat rate reverse the retailer's incentive, and smart meters plus automation make it possible to act.
+- [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001054|10:54]] **Flexibility while supply is constrained:** With turbines and labor scarce, [[Load Flexibility|demand flexibility]] is the nearest resource, and residential load is less tapped than industrial.
+- [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001636|16:36]] **[[Load Factor|Load factor]] and fixed costs:** Using more energy without adding to the peak spreads fixed costs and lowers the rate.
+- [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001900|19:00]] **NRG's [[Virtual Power Plant|virtual power plant]]:** The one-gigawatt goal, 150 MW reached in 2025, and a free smart home package as the way in.
+- [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002746|27:46]] **[[Electric Reliability Council of Texas|ERCOT]]'s residential [[Demand Response|demand response]] proposal:** [[NPRR 1296]] would pay retailers for residential reductions in peak [[Net Load|net load]] hours, and NRG breaks with other generators to support it.
+- [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t003334|33:34]] **Efficiency programs and winter heating:** Utility programs should work through retailers, but rare winter storms may need public money.
+- [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t004650|46:50]] **Why utilities prefer capital:** Cost-of-service rules and trackers reward spending; a multi-year budget would restore trade-offs.
+- [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005117|51:17]] **Reforming [[Four Coincident Peak|four coincident peak]] charges:** Large customers can avoid transmission costs that shift to residential customers, and the [[Public Utility Commission|PUC]] has been told to review it.
 
-That flexibility hedges against the most expensive hours and brings value directly into customers’ homes. [[Electric Reliability Council of Texas|ERCOT]] has also proposed a program, capped at 500 MW, that pays households for reducing use in the tightest hours. It helps offset hardware costs and puts residential customers on more even footing with large industry.
+## Key Claims
 
-Our system should reward shifting, not just saving — using more when power is plentiful, less when it’s scarce. That avoids overbuilding while meeting growth from data centers, [[Electrification|electrification]], and hotter summers. Winter risk is just as much a demand issue as supply. Resistance heating drove massive spikes during Uri. Heat pump retrofits can improve reliability and affordability, but without targeted support, private markets may underinvest.
+- A Texas retailer selling at a flat rate wants customers to use more until the spot price rises above that rate; then each unit sold loses money, and paying the customer to use less becomes worthwhile for both. ([[Travis Kavulla]], [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t000450|Energy Capital Podcast 4:50]]; mechanism, high confidence)
+  > my cost is actually exceeding the amount of revenue I’ll collect from you
+- Texas has overcome the metering barrier to [[Demand Response|demand response]]: [[Advanced Metering Infrastructure|Smart Meter]] Texas is a central store of smart meter data that lets retailers settle customers' bills on short intervals. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t000450|Energy Capital Podcast 4:50]]; fact, high confidence)
+  > Smart Meter Texas retains and compiles a central repository of all smart meter data
+- Texas retailers now compete on which devices they can put into a home and automate, not only on price, which Kavulla says is seen almost nowhere else in the United States. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t000450|Energy Capital Podcast 4:50]]; opinion, medium confidence)
+  > on what kind of cool things they can get into your home and automate
+- Because turbines, batteries and labor are in short supply, [[Load Flexibility|demand flexibility]] is the easiest resource to obtain until new generation catches up with Texas [[Load Growth|load growth]]. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001253|Energy Capital Podcast 12:53]]; opinion, medium confidence)
+  > the low hanging fruit really is then demand flexibility in the meantime
+- NRG can bring three gas plants online over the next couple of years because it had long been paying for a place in a turbine maker's production line. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001253|Energy Capital Podcast 12:53]]; fact, high confidence)
+  > we were paying for a place in line with one of the major turbine manufacturers for a good long while before that
+- Texas retailers mostly do not pass time-varying prices to households. They automate the response themselves and share the savings through a rebate or a lower rate. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001554|Energy Capital Podcast 15:54]]; mechanism, high confidence)
+  > they will take on the onus of automating sources of demand flexibility and try to capture that incentive
+- A power grid's fixed costs are divided by the energy that flows through it to give the rate, so using more energy without triggering new fixed costs lowers the price per kilowatt-hour. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001817|Energy Capital Podcast 18:17]]; mechanism, high confidence)
+  > you take the total dollars of fixed costs and you divide it by how much throughput there is on the system
+- NRG's [[Virtual Power Plant|virtual power plant]] in Texas reached 150 MW in 2025 toward a one-gigawatt goal for 2035, several times what the company had expected for that year. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002016|Energy Capital Podcast 20:16]]; number, medium confidence)
+  > This year we hit 150 megawatts of the goal, which is a ramp up several times our original expectations
+- A thermostat program needs installers as well as devices: NRG relies on Vivint staff to fit them in homes, because equipment that is only mailed out often stays in the box. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002016|Energy Capital Podcast 20:16]]; mechanism, medium confidence)
+  > being able to actually ensure that from the warehouse to people’s homes, you have this installation taking place
+- Smart thermostats can in some ways hedge residential air conditioning demand better than a [[Peaking Power Plant|peaker plant]], a battery or an [[On-Peak Block|on-peak block]] of power, because they match its shape and need less capital, according to NRG. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002016|Energy Capital Podcast 20:16]]; opinion, medium confidence)
+  > a much better hedge against residential consumption than any of those other things, which are much more capital intensive
+- NRG customers with the free smart home package open its app more than a dozen times a day on average, for the doorbell camera and not for energy use, which gives the retailer a way into the home. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002322|Energy Capital Podcast 23:22]]; number, medium confidence)
+  > people check it on average more than a dozen times a day for the doorbell camera, but not for their energy use
+- [[Electric Reliability Council of Texas|ERCOT]]'s proposed [[NPRR 1296]] would pay retailers when enrolled residential customers use less than a representative sample during peak [[Net Load|net load]] hours. It is capped at 500 MW, or 9,000 MWh. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002952|Energy Capital Podcast 29:52]]; fact, high confidence)
+  > It’s 500 megawatts capped, or if you translate it into volumes, 9,000 megawatt hours
+- [[Retail Choice|Retail choice]] weakens the case for free thermostats: if the customer moves to another provider the next year, the retailer has stranded the asset, whereas a power plant stays with its owner. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002952|Energy Capital Podcast 29:52]]; mechanism, high confidence)
+  > I’ve just stranded an asset
+- NRG estimates that ERCOT's residential demand response payment would probably double or triple the gross margin available for program costs and customer rebates; its study was not yet published. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002952|Energy Capital Podcast 29:52]]; forecast, low confidence)
+  > it would probably double or triple the gross margin available to pay for program costs and to rebate to customers
+- Paying for residential demand response will somewhat erode the ERCOT scarcity prices that [[Signal Energy|signal]] generation investment, a cost Kavulla accepts because of rapid demand growth. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002952|Energy Capital Podcast 29:52]]; opinion, medium confidence)
+  > I, to some degree, agree that it will have a somewhat erosive effect on those scarcity prices
+- In utility-run efficiency programs, vendors can come to treat the utility as their customer, since it pays and can dismiss them, which works against good outcomes for households. Kavulla says he saw this outside Texas. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t003537|Energy Capital Podcast 35:37]]; mechanism, medium confidence)
+  > end up not seeing the actual end use customer as their customer because they view the utility as their customer
+- An [[Energy-Only Market|energy-only market]] rarely pays private investors to cut demand for a rare winter storm, because the event does not come back each year as summer peaks do, so heat pump programs may need public spending. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t004120|Energy Capital Podcast 41:20]]; mechanism, medium confidence)
+  > it is difficult to get an energy-only market to make, you know, solid demand side investments to hedge against
+- An NRG study of 5,000 electric-heat homes in north Texas that kept power during [[Winter Storm Uri]] found they used about twice as much electricity at the storm's height as on a 90 to 95 degree day. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t004120|Energy Capital Podcast 41:20]]; number, high confidence)
+  > those customers were using something like two times the electricity that they would be using on like a 90, 95 degree day
+- A study commissioned by ERCOT put the economic potential of heat pumps at 20,000 MW, while Texas utility efficiency programs save on the order of 10 to 20 MW, as Lewin recalls from data a couple of years old. (Doug Lewin, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t003755|Energy Capital Podcast 37:55]]; number, medium confidence)
+  > 20,000 megawatts of economic potential is out there from heat pumps
+- [[Cost-of-Service Regulation|Cost-of-service regulation]] pays a utility more for spending more capital and nothing extra for using existing assets well, and it gives no return on operating costs, so utilities prefer to own rather than contract. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t004759|Energy Capital Podcast 47:59]]; mechanism, high confidence)
+  > The more capital I spend as a utility, the more profit I make. Spend more, make more
+- Cost trackers remove one of the few checks on utility capital spending, the lag between spending the money and recovering it from customers. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t004759|Energy Capital Podcast 47:59]]; mechanism, high confidence)
+  > many commissions have cost adjustment clauses or trackers or factors that basically cause those investments to be recouped almost as quickly as they are made
+- Texas's [[Four Coincident Peak|four coincident peak]] method gives large industrial customers an incentive worth $10,000 to $20,000/MWh to shut down in four 15-minute intervals, which shifts fixed grid costs to customers who cannot respond. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005320|Energy Capital Podcast 53:20]]; number, medium confidence)
+  > ranges between what amounts to $10,000 and $20,000 a megawatt hour that they’re able to avoid
+- Residential customers in the competitive part of Texas use about a third of the energy but pay for half of the transmission grid, according to NRG's Kavulla. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005320|Energy Capital Podcast 53:20]]; number, medium confidence)
+  > residential customers in the competitive market in Texas use a third of the energy, but they pay for half of the transmission grid
+- Moving Texas transmission charges from four to twelve monthly peaks would widen the base and shift cost back toward large customers, while still tying charges to demand. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005444|Energy Capital Podcast 54:44]]; opinion, medium confidence)
+  > maybe it’s just going from 4CP to 12CP or something
 
-Transmission costs are another sticking point. Large customers can avoid charges by guessing peaks, shifting costs onto everyone else. Residential customers use about a third of the energy but pay half of transmission, which rose more than 120% in a decade. Reforming [[Four Coincident Peak|4CP]] so costs align with who drives grid build-out would be fairer.
+## Numbers
 
-Texas can build a true two-sided market. Let competition automate flexibility in millions of homes, fix cost signals, and target winter risk directly. That’s how we keep bills manageable, stay reliable, and grow with confidence.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| NRG [[Virtual Power Plant\|virtual power plant]] enrolled in Texas | 150 | MW | 2025 | [[Electric Reliability Council of Texas\|ERCOT]] | [[Travis Kavulla]] | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002016\|Energy Capital Podcast 20:16]] |
+| NRG virtual power plant goal for 2035 | 1 | GW | 2035 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001900\|Energy Capital Podcast 19:00]] |
+| NRG customers across North America | about 8 | million customers | 2025 | North America | Travis Kavulla | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t000211\|Energy Capital Podcast 2:11]] |
+| Cap on ERCOT's proposed residential [[Demand Response\|demand response]] program | 500 | MW | 2025-09 | ERCOT | Travis Kavulla | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002952\|Energy Capital Podcast 29:52]] |
+| Energy volume of ERCOT's proposed residential demand response program | 9,000 | MWh | 2025-09 | ERCOT | Travis Kavulla | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002952\|Energy Capital Podcast 29:52]] |
+| Bitcoin mining share of ERCOT's [[Emergency Response Service]] | about half |  | 2025-09 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002936\|Energy Capital Podcast 29:36]] |
+| ERCOT [[Load Factor\|system load factor]] | about 53 | percent | 2025 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001636\|Energy Capital Podcast 16:36]] |
+| Additional demand ERCOT projects over four to five years | about 65 | GW | 2025 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001636\|Energy Capital Podcast 16:36]] |
+| Electric-heat home use at the height of Uri relative to a 90 to 95 degree day | about 2 | times | 2021-02 | North Texas | Travis Kavulla | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t004120\|Energy Capital Podcast 41:20]] |
+| Economic potential of heat pumps in Texas | 20,000 | MW |  | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t003755\|Energy Capital Podcast 37:55]] |
+| Avoidable transmission cost in [[Four Coincident Peak\|four coincident peak]] intervals | 10,000 to 20,000 | $/MWh | 2025 | ERCOT | Travis Kavulla | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005320\|Energy Capital Podcast 53:20]] |
+| Residential share of transmission cost in the competitive market | half |  | 2025 | ERCOT | Travis Kavulla | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005320\|Energy Capital Podcast 53:20]] |
+| Rise in transmission and distribution costs over ten years | about 120 | percent | 2025 | ERCOT | Travis Kavulla | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005320\|Energy Capital Podcast 53:20]] |
+| Further transmission spending under discussion | 30 | billion $ | 2025 | ERCOT | Travis Kavulla | [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005430\|Energy Capital Podcast 54:30]] |
 
-If this breakdown was useful, share it with a friend or colleague, and subscribe so you don’t miss the next Texas-focused grid update.
+## Mental Models
 
-Timestamps
+- **Find the price where the seller's incentive flips:** A flat-rate retailer wants more sales until its cost of supply passes the retail rate, and then it wants fewer. The size of that gap is the budget for paying customers to respond. ([[Travis Kavulla]], [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t000450|Energy Capital Podcast 4:50]])
+- **The great division problem:** The rate equals fixed costs divided by throughput. Growth lowers rates when it adds energy without adding fixed cost, and raises them when it needs new capacity. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001817|Energy Capital Podcast 18:17]])
+- **Power plants cannot walk away, thermostats can:** Distributed devices sit with a customer who may switch supplier, so whoever pays for them carries a stranding risk that owners of central plants do not. Support programs should cover that specific risk. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002952|Energy Capital Podcast 29:52]])
+- **Match the funding to how often the event comes:** Private capital can pay for flexibility used at every summer peak. For a peak that comes once in many years, returns are too rare, so public support or direct customer investment is needed. (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t004120|Energy Capital Podcast 41:20]])
 
-* 00:00 – Introduction to Travis Kavulla
+## Predictions
 
-* 02:00 – Introduction to NRG
+- [ ] A further $30 billion of transmission spending, now under discussion, will double [[Electric Reliability Council of Texas|ERCOT]]'s [[Annual Transmission Revenue Requirement|transmission revenue requirement]]. ([[Travis Kavulla]], [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005430|Energy Capital Podcast 54:30]])
+  > spending another $30 billion in the transmission system, which will double the ERCOT transmission revenue requirement
 
-* 04:00 – ERCOT competition and demand side incentives
+## Disagreements
 
-* 06:30 – The importance of Smart Meter Texas
+- **[[Electric Reliability Council of Texas|ERCOT]]'s residential [[Demand Response|demand response]] payment ([[NPRR 1296]]):** The program is prudent while demand is growing this fast, even though it erodes scarcity prices somewhat. Against: Other Texas power generators, who say it weakens the price [[Signal Energy|signal]] for generation investment ([[Travis Kavulla]], [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t002952|Energy Capital Podcast 29:52]])
+- **Who should pay for the transmission grid:** Letting large customers avoid costs through [[Four Coincident Peak|four coincident peak]] charges is unfair, especially when the grid is being expanded for them. Against: The current four coincident peak allocation, which benefits large industrial customers (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t005509|Energy Capital Podcast 55:09]])
+- **Return on capital only:** Utilities should manage to a multi-year budget so that they weigh operating against capital spending. Against: [[Cost-of-Service Regulation|Cost-of-service regulation]] as practiced in nearly all US states (Travis Kavulla, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t004759|Energy Capital Podcast 47:59]])
 
-* 09:00 – Innovation from competition, telecom and airlines analogies
+## Concepts
 
-* 12:00 – Importance of [[Load Flexibility|demand flexibility]] both from AI and residential sectors
+- [[Retail Electric Provider]]
+- [[Demand Response]]
+- [[Advanced Metering Infrastructure]]
+- [[Interval Settlement]]
+- [[Retail Choice]]
+- [[Load Flexibility]]
+- [[Load Growth]]
+- [[Slot Reservation Agreement]]
+- [[Combustion Turbine]]
+- [[Time-of-Use Rate]]
+- [[Load Factor]]
+- [[Rate Design]]
+- [[Virtual Power Plant]]
+- [[Hedge Ratio]]
+- [[Load-Serving Entity]]
+- [[Customer Inertia]]
+- [[Customer Baseline]]
+- [[Net Load]]
+- [[Stranded Cost]]
+- [[Scarcity Pricing]]
+- [[Energy-Only Market]]
+- [[Winter Peaking]]
+- [[Cost-of-Service Regulation]]
+- [[Averch-Johnson Effect]]
+- [[Rate Base]]
+- [[Regulatory Lag]]
+- [[Rate Rider]]
+- [[Four Coincident Peak]]
+- [[Transmission Cost Allocation]]
+- [[Cost Shifting]]
+- [[Energy Affordability]]
+- [[Coincident Peak]]
+- [[Emergency Response Service]]
+- [[Multi-Year Rate Plan]]
+- [[Performance-Based Regulation]]
+- [[Aggregate Distributed Energy Resource]]
 
-* 15:00 – [[Rate Design|Rate design]] for shifting use
+## Entities
 
-* 17:00 – Increasing load factors, how using more energy can be energy efficient
+- [[NRG Energy]] (company)
+- Vivint (company)
+- [[Renew Home]] (company)
+- [[Google]] (company)
+- [[Electric Reliability Council of Texas]] (market)
+- [[Public Utility Commission of Texas]] (agency)
+- [[NPRR 1296]] (law)
+- [[Texas Senate Bill 6]] (law)
+- [[CenterPoint Energy]] (company)
+- [[Oncor Electric Delivery]] (company)
+- [[Railroad Commission of Texas]] (agency)
+- Texas Energy Waste Advisory Council (organization)
+- [[Winter Storm Uri]] (event)
+- [[Travis Kavulla]] (person)
+- Doug Lewin (person)
 
-* 19:00 – NRG’s VPP with [[Google]] / [[Renew Home]] and their progress toward their 1 GW goal
+## Referenced Sources
 
-* 23:00 – Integration with smart home technologies
+- Why is the Smart Grid So Dumb?, [[Travis Kavulla]] (paper, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t000335|Energy Capital Podcast 3:35]])
+- Prophets of [[Frequency Regulation|Regulation]] (book, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001054|Energy Capital Podcast 10:54]])
+- University of Chicago syllabus on utility regulation and electricity market design, Travis Kavulla (other, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t000211|Energy Capital Podcast 2:11]])
+- [[Duke Energy|Duke]] University paper on [[Flexible Data Center|data center flexibility]] and [[System Headroom|system headroom]] (title not given on air), [[Tyler Norris]] and colleagues (paper, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t001054|Energy Capital Podcast 10:54]])
+- Texas State Auditor report on Railroad Commission inspections of critical gas facilities, Texas State Auditor's Office (report, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t003755|Energy Capital Podcast 37:55]])
+- Study commissioned by [[Electric Reliability Council of Texas|ERCOT]] on heat pump potential, by Texas A&M (report, [[Energy Capital Podcast 2025-10-02 NRG's Gigawatt VPP in Texas with Travis Kavulla (Transcript)#^t003755|Energy Capital Podcast 37:55]])
 
-* 25:00 – The potential for customers to lower prices
+## Open Questions
 
-* 28:00 – Sponsor: [[Aurora Energy Research|Aurora Energy]] Transition Forum
-
-* 28:45 – ERCOT’s residential DR proposal, why [[Emergency Response Service|ERS]] doesn’t work for small customers
-
-* 32:00 – Why NRG has broken from other generators to support residential DR
-
-* 34:00 – REPs in Texas’ energy efficiency programs
-
-* 38:00 – Can we leverage markets to reduce wintertime outage risk through energy efficiency?
-
-* 41:00 – Part of the cause of Uri outages was extremely high demand, difficulty
-
-* 44:00 – Lack of focus from Utility Commissions on demand side
-
-* 46:00 — Sponsor: Intersolar and Energy Storage North America
-
-* 47:00 — Utilities are incentivized to spend on capital but not on operations
-
-* 52:00 – Why and how [[Transmission Cost Allocation|transmission cost allocation]] and 4CP should change
-
-* 57:00 – Closing
-
-Resources
-
-Guest & Company• Travis Kavulla: LinkedIn• [[NRG Energy]]: Website, LinkedIn
-
-Referenced in the Conversation
-
-• Travis’ University of Chicago Syllabus: Utilities and Electricity Markets: [[Frequency Regulation|Regulation]] in the United States • Book: Prophets of Regulation• Travis’ [[Energy Systems Integration Group|ESIG]] Whitepaper: Why is the Smart Grid So Dumb?
-
-An Audit Report on Critical Infrastructure Activities at the Railroad Commission
-
-NRG’s filing post-Uri on wintertime demand with resistance heat 100% higher than summertime demand, referenced in my very first Substack article: 2022 Cold Snap Shows Resistance is Futile
-
-Company & Industry News• NRG, Renew Home, and Google Cloud announce plan for a 1 GW Texas VPP • NRG to buy 18 gas plants from [[LS Power]] in $12B deal (Reuters)• NRG wins nearly $800M in [[Texas Energy Fund]] loans for gas plants (Houston Chronicle)
-
-Related Podcasts by Doug• The Name of the Game is Flexibility• Creating a Distributed Battery Network with Zach Dell
-
-📄 Related Substack Posts by Doug• Texas [[Load Growth]], Challenges and Opportunities• ERCOT CEO says we need all resources• New Residential Demand Response Proposal in Texas (Grid Roundup #74)• Solar, Storage, Gas, and VPPs in Texas (Reading & Podcast Picks)
-
-🌐 Doug’s Platforms• LinkedIn• YouTube• X (Twitter)
-
-📅 Upcoming Events / Sponsor Information• October 21: Aurora Energy Transition Forum• November 18-19: Intersolar and Energy Storage North America
-
-Transcript
-
-Doug Lewin (00:05.656)
-
-Thanks everybody for being here and thanks Travis for doing this, really appreciative to SPEER for putting on this great event. As Liz said, I was director of the organization for—I was going to say several years. I think it was many years, five years. It’s great to see the organization growing and thriving and see all of you involved. For those that are listening to the podcast later, we are at the SPEER Industry and Policy Workshop in Austin, Texas. And I’m really thrilled today to have Travis Kavulla here. Travis, I’ve been meaning to interview you for the pod for a while anyway, and I think this is a great setting and crowd to have this conversation because I don’t think there’s anybody better to sort of talk about how retail electric providers, right? A really dynamic market here in Texas with how many different retailers are there?
-
-Travis Kavulla (00:51.534)
-
-80, 100? Many. Many. We love all of our competitors, we love competition, but there are a lot.
-
-Doug Lewin (00:56.682)
-
-Exactly. It’s a very thriving market. There’s a lot of different choice for customers, particularly in the Houston, Dallas, Fort Worth, Corpus Christi, Laredo, et cetera, parts of the state that are served by competition. And to really get into how energy efficiency and distributed energy resources can be advanced using competition and using retail electric providers, I think there’s nobody better than Travis for this. So Travis is vice president of regulatory affairs at NRG. He was commissioner and chair of the Montana—you guys call it the PSC there, ours obviously would be the PUC. He was also president, I believe was the title, of [[National Association of Regulatory Utility Commissioners|NARUC]], National Association of Regulatory Utility Commissioners. So truly a thought leader in this space. Please join me in welcoming Travis Kavulla to the SPEER Workshop.
-
-Travis Kavulla (01:43.822)
-
-Thank you, Doug. Thank you, audience. We need those little things that say, “applaud” up here, I feel.
-
-Doug Lewin (01:50.318)
-
-I’ll just ask. We’ll just do that. It’ll be fine. All right. So first of all, anything before I get into some of the questions I’ve got for you, anything else you want to say by way of intro? As far as your background, maybe actually just like a brief word on NRG. I don’t want to assume folks know necessarily what NRG is. You guys are obviously a very big company, most probably do, but maybe give a little more background of yourself if you like and NRG.
-
-Travis Kavulla (02:11.342)
-
-Sure. So NRG is a retail electric provide…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- How does NRG count the 150 MW: enrolled devices, tested reductions or metered reductions in peak hours?
+- How far would [[NPRR 1296]] lower [[Electric Reliability Council of Texas|ERCOT]] scarcity prices, and would the lost generation investment outweigh the demand reduction?
+- What will the [[Public Utility Commission|PUC]] adopt in place of [[Four Coincident Peak|four coincident peak]] charges, and how much cost would move from residential to large customers?
+- Who should pay for replacing resistance heating in Texas homes if retailers cannot earn a return on it?

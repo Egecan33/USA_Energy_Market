@@ -7,69 +7,104 @@ duration_min: 16
 episode_url: https://www.texasenergyandpower.com/p/the-past-present-and-future-of-the-cfe
 transcript: '[[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)]]'
 coverage: free-preview
-status: seed
+guests:
+- Becky Klein
+pillars:
+- wholesale-design
+- regulation-institutions
+- regional-markets
+tags:
+- pillar/wholesale-design
+- pillar/regulation-institutions
+- pillar/regional-markets
+signal: 2
+sources:
+- '[[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [!warning] Free preview
 > The publisher's public audio is only the preview of a paid episode, so this transcript stops early. A topic missing here may still be in the full episode.
 
-[[Energy Capital Podcast]] · 2024-06-22 · [Listen](https://www.texasenergyandpower.com/p/the-past-present-and-future-of-the-cfe) · [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)|Transcript]]
+> In this free preview, former [[Public Utility Commission of Texas|Texas PUC]] chair Becky Klein says the 1999 restructuring worked from a clear goal of a competitive, [[Energy-Only Market|energy-only market]], and that Texas in 2024 must settle its first principles again.
 
-This is a free preview of a paid episode. To hear more, visit www.texasenergyandpower.com
+[[Energy Capital Podcast]] · 2024-06-22 · Guests: [[Becky Klein]] (Former chair, Public Utility Commission of Texas; founder and board member of the Texas [[Energy Insecurity|Energy Poverty]] Research Institute, Texas Energy Poverty Research Institute) · [Listen](https://www.texasenergyandpower.com/p/the-past-present-and-future-of-the-cfe) · [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)|Transcript]]
 
-Hi All: We initially distributed this episode on Wednesday. Unfortunately, due to technical issues with Substack, some of our subscribers did not receive it. If you've already downloaded the episode, there's no need to do so again. For those who have yet to receive it, we apologize for the delay and hope you enjoy the episode.To understand what's happening, you have to know how you got there. You need a sense of the history. That's one of the reasons I've enjoyed interviewing past Commissioners and Chairs of the Texas [[Public Utility Commission]] (PUC). At the Texas Power Podcast, I interviewed Pat Wood and Barry Smitherman, both former PUC Chairs. Here at Energy Capital, the very first episode I hosted Commissioner Will McAdams, who had just stepped down from the PUC a few weeks prior. These episodes remain incredibly valuable for anyone interested in Texas energy.
+## Summary
 
-Today, I have the pleasure of speaking with Becky Klein, who served as a Commissioner on the Public Utility Commission from 2001 to 2002 and as Chair from 2002 to 2004. Her tenure was pivotal as the restructuring of the Texas electricity market, initiated by the legislature in 1999, was being implemented. Becky played a critical role in this transformative period.
+This is a re-upload of an episode first released on June 19, 2024, and only the free preview is public, so the transcript stops about 15 minutes in. Topics listed in the show notes, such as [[Winter Storm Uri]], [[Energy Insecurity|energy poverty]] and oil and gas, are not covered here. Host Doug Lewin asks Becky Klein, who served on the [[Public Utility Commission of Texas]] from 2001 to 2004 and chaired it for about the last two of those years, to compare the original restructuring with today's debate. Klein was a policy director for Governor George W. Bush when Senate Bill 7 was debated, then helped put it into effect. She describes a sequence: wholesale competition from 1995, a failed attempt at [[Retail Choice|retail competition]] in 1997 because interests were too divided, and success in 1999, helped by two legislative leaders who shared one aim. Because everyone knew that the destination was a competitive, [[Energy-Only Market|energy-only market]], the commission's job was to build guardrails within which it could work. Those guardrails must be widened as technology, population and climate change. In 2024, she says, the direction itself is under review: stay with the competitive market or move to a more centrally controlled [[Capacity Market|capacity market]]. She does not criticize the review, but wants it driven by data and open to all, and expects the direction to be known by the end of May 2025 at the latest. Lewin quotes principles from her Senate testimony, among them competition and technology neutrality. Asked if they still guide Texas, she answers only that they sort of do, with exceptions. Lewin sees a drift toward central planning. He begins to ask if Uri was a failure of performance rather than of capacity, and the preview ends there.
 
-After leaving the PUC, she served as both Vice Chair and Chair of the Lower Colorado River Authority, which owns several gigawatts of power plants. She is also an active board member for various water utility and energy companies And if all that isn't enough, Becky founded and serves on the board of the Texas [[Energy Insecurity|Energy Poverty]] Research Institute (TEPRI), an organization dedicated to reducing Texans’ [[Energy Burden|energy burden]] and ensuring energy is accessible and affordable for all Texans.
+## Why It Matters
 
-There are few people better situated to help understand what's happening today, especially as we grapple with rising demand, a rapidly changing resource mix, evolving market design, technology breakthroughs, an affordability crisis, and much more.
+The preview offers a first-hand account of how Texas restructuring was sequenced and a simple test for market reform: agree on the destination before changing the rules. It is thin on evidence and stops before the substance on Uri, affordability and [[Energy Insecurity|energy poverty]]. Klein's own answer on Uri is not in this text; the view that it was a performance problem is Lewin's description of her earlier statements.
 
-During the episode, Becky shared her past work on Texas energy and regulatory matters and her vision for the future of the Texas grid. We discussed her work with TEPRI and considered the challenges and opportunities in the energy transition to alleviate energy poverty. We also explored strategies for ensuring reliable electricity access, enhancing affordability, and the evolving role of oil and gas within the broader energy landscape.
+## Episode Map
 
-This podcast is for paid subscribers only and only the free preview will be listed publicly on podcast apps. For details on how to listen to the full episode on your favorite podcast app, please refer to this information from Substack.
+- [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000302|3:02]] **From the governor's office to the commission:** Klein describes working on Senate Bill 7 and then implementing it as commissioner and chair.
+- [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000726|7:26]] **How restructuring passed:** Wholesale competition came first, a retail bill failed in 1997, and aligned leaders passed one in 1999.
+- [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000928|9:28]] **First principles and guardrails:** A clear goal let the commission focus on rules that help a competitive market work.
+- [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001029|10:29]] **A choice of direction in 2024:** Texas is weighing its competitive market against a more centrally controlled [[Capacity Market|capacity market]].
+- [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001425|14:25]] **Uri: capacity or performance:** Lewin recalls her view that Uri was about performance; the preview ends before she answers.
 
-If you like the episode, please don’t forget to recommend, like, and share on Substack, [[Apple]] Podcasts, Spotify, or wherever you listen.
+## Key Claims
 
-I look forward to hearing your thoughts; don’t hesitate to share them with me and fellow listeners in the comments. Thank you for listening and for being a subscriber! Transcript, show notes, and timestamps are below.
+- Texas opened its power market in stages: wholesale competition came in 1995, a [[Retail Choice|retail competition]] bill failed in 1997 because interests were too divided, and Senate Bill 7 passed in 1999. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000726|Energy Capital Podcast 7:26]]; fact, high confidence)
+  > in 1997, the state legislature attempted to pass retail competition. And it just didn't go
+- Klein credits the passage of Senate Bill 7 in 1999 partly to two legislative leaders, Senator Sibley and House member Wolens, who shared the same vision, and to support from state leadership. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000726|Energy Capital Podcast 7:26]]; opinion, high confidence)
+  > they were aligned in their purpose and in their vision for SB7
+- When Klein chaired the Texas commission only two of three seats were filled, so the two commissioners could not talk to each other about their work, unlike today's five-member body. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000521|Energy Capital Podcast 5:21]]; fact, high confidence)
+  > it was very different dynamics because we couldn't talk to each other
+- Because Texas had already chosen a competitive, [[Energy-Only Market|energy-only market]], the commission's task after 1999 was to design guardrails that let this market survive, and to widen them as technology, population and climate changed. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000928|Energy Capital Podcast 9:28]]; mechanism, high confidence)
+  > develop the guardrails within which that competitive market can thrive and survive
+- In mid-2024 Texas was still deciding whether to stay with a competitive energy-only market or move toward a more centrally controlled [[Capacity Market|capacity market]], a review that Klein supports if it is driven by data and open to all participants. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001029|Energy Capital Podcast 10:29]]; opinion, medium confidence)
+  > Are we gonna go to a capacity market that's more centrally controlled
+- Klein believes competition and technology neutrality are the principles Texas ought to follow, but when asked whether they still lead policy she says only that they sort of do, with exceptions. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001157|Energy Capital Podcast 11:57]]; opinion, medium confidence)
+  > those are the principles that we ought to be adhering to now
+- Doug Lewin sees Texas policy drifting toward central planning instead of sending a market [[Signal Energy|signal]] and letting the market respond. (Doug Lewin, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001304|Energy Capital Podcast 13:04]]; opinion, medium confidence)
+  > an emphasis on on a centrally planned system versus sending a market signal
+- Lewin reports that Klein has said [[Winter Storm Uri]] was much more about how existing capacity performed than about too little capacity; her own answer falls outside the free preview. (Doug Lewin, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001425|Energy Capital Podcast 14:25]]; opinion, low confidence)
+  > much more about performance of the capacity we had
 
-Timestamps
+## Mental Models
 
-3:02 - Becky’s background
+- **Destination first, guardrails second:** Agree on what kind of market you want before arguing about rules. With a settled goal, each rule can be judged by whether it keeps the market on that road; without one, changes pull in different directions. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000928|Energy Capital Podcast 9:28]])
 
-7:26 - How Texas’ market restructuring came to be
+## Predictions
 
-8:49 - The central problems facing the Texas grid and the importance of first principles
+- [ ] Texas will know which market design direction it is taking by the end of May 2025. **Deadline:** 2025-05-31. (Becky Klein, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001029|Energy Capital Podcast 10:29]])
+  > certainly by the end of May of next year, we're gonna know which direction we're headed
 
-11:58 - What Becky believes are the principles guiding the [[Electric Reliability Council of Texas|ERCOT]] market today
+## Disagreements
 
-14:39 - Becky’s views on what caused [[Winter Storm Uri]] and how that shapes our energy market and grid goals
+- **What [[Winter Storm Uri]] showed:** As Lewin recounts Klein's view, the storm was mainly a failure of operational performance and flexibility. Against: The many people who were convinced that Texas did not have enough capacity (Doug Lewin, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t001425|Energy Capital Podcast 14:25]])
 
-17:33 - What would are the most important things we can do to improve reliability and affordability
+## Concepts
 
-23:49 - The need for more clean dispatchable or clean firm resources, energy efficiency, and operational flexibility
+- [[Electricity Restructuring]]
+- [[Retail Choice]]
+- [[Energy-Only Market]]
+- [[Capacity Market]]
+- [[Resource Adequacy]]
 
-26:48 - How can the energy transition benefit everyone not just some and the work of the Texas Energy and Poverty Institute (TEPRI)
+## Entities
 
-37:17 - What are the metrics we should use to assess the impact of energy efficiency programs for low-income households; Energy Poverty Index
+- [[Public Utility Commission of Texas]] (agency)
+- [[Electric Reliability Council of Texas]] (market)
+- Texas Senate Bill 7 (1999) (law)
+- Texas [[Energy Insecurity|Energy Poverty]] Research Institute (organization)
+- [[Winter Storm Uri]] (event)
+- Becky Klein (person)
+- Doug Lewin (person)
 
-41:10 - Should Texas reinstate the System Benefit Fund?
+## Referenced Sources
 
-45:48 - TEPRI’s new program with the Bransfield Community Development Corporation
+- Testimony to the Texas Senate Business and Commerce Committee, February 2023, Becky Klein (other, [[Energy Capital Podcast 2024-06-22 The Past, Present, and Future of the Texas Energy Market with Former (Transcript)#^t000623|Energy Capital Podcast 6:23]])
 
-48:00 - Current and expected trends in oil and gas during the energy transition
+## Open Questions
 
-Show Notes
-
-The Texas Energy and Poverty Research Institute (TEPRI)
-
-2024 Community Voices in Energy Survey – Statewide Report from TEPRI
-
-February 2023 Senate Business and Commerce Hearing featuring testimony from former PUC Chair Becky Klein. Her testimony begins at 7:51.
-
-Burden of the global energy price crisis on households. Study published in Nature Energy.
-
-[[Energy Information Administration|EIA]] Energy Insecurity Data
+- Would a focus on performance and flexibility lead Texas to a different design than a focus on more capacity?
+- Did Texas settle its market direction by mid-2025, as Klein expected?
+- Which exceptions to competition and technology neutrality does Klein have in mind?

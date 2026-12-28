@@ -20,7 +20,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -47,7 +47,7 @@ Hosted by an energy policy consultant; guests favor competitive markets and cons
 - Catalogued episodes: 76
 - Episode notes: 31
 - Transcripts: 31
-- Mined episodes: 6
+- Mined episodes: 31
 
 ## Episodes
 

@@ -6,156 +6,167 @@ date: '2025-06-25'
 duration_min: 62
 episode_url: https://www.texasenergyandpower.com/p/the-end-of-solar-and-battery-manufacturing
 transcript: '[[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)]]'
-status: seed
+guests:
+- Sabah Bayatli
+pillars:
+- federal-policy-tax
+- project-finance-development
+- generation
+- storage-flexibility
+tags:
+- pillar/federal-policy-tax
+- pillar/project-finance-development
+- pillar/generation
+- pillar/storage-flexibility
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2025-06-25 · [Listen](https://www.texasenergyandpower.com/p/the-end-of-solar-and-battery-manufacturing) · [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)|Transcript]]
-
-The U.S. was finally catching up.
-
-After decades of watching solar manufacturing develop overseas, mostly in China, the [[Inflation Reduction Act]] gave domestic producers a fighting chance. Texas responded in a big way. New factories broke ground. OCI and its sister company, [[Mission Solar Energy|Mission Solar]], prepared to launch a full supply chain operation in San Antonio, including the rare addition of cell manufacturing, one of the most critical (and missing) links in our solar economy.
-
-Now? All of it hangs in the balance.
-
-I sat down with Sabah Bayatli, President of OCI Energy, for one of the most urgent and clarifying conversations we’ve had on this podcast. If Congress moves forward with budget as it passed the House, it could wipe out hard-won progress in U.S. energy independence and kill manufacturing momentum.
-
-This is not only an energy and economic issue, but also a national security issue.
-
-We covered:
-
-What the IRA Actually Did for Solar Manufacturing
-
-Before the Inflation Reduction Act (IRA), manufacturers in the U.S. were forced to make short-term bets, never knowing if tax credits would last. That’s a terrible way to plan billion-dollar infrastructure investments. The IRA changed that. By giving developers and manufacturers a 10-year time horizon, it triggered a surge in U.S. supply chain planning.
-
-Sabah put it simply: You can’t invest in manufacturing without a longer time horizon.
-
-* The [[Advanced Manufacturing Production Credit|45X]] tax credit provided [[Per-Unit Voltage|per-unit]] production incentives.
-
-* Developers got extra credit for using U.S. made solar panels, creating demand.
-
-* Factories started popping up, especially in Texas, where low power prices make large-scale manufacturing viable.
-
-Now, that long-term [[Signal Energy|signal]] is under threat.
-
-What’s in the “[[One Big Beautiful Bill Act|Big Beautiful Bill]]” That Could Undo It All
-
-Sabah broke it down for us: the current House version of the bill would eliminate developer tax credits by 2028, with an abrupt cliff 60 days after enactment.
-
-And while the latest Senate version is slightly better, it’s still a cliff:
-
-* Full credit in 2025
-
-* Drops to 60% in 2026
-
-* 20% in 2027
-
-* Zero by 2028
-
-The manufacturing credit technically stays, but if developers lose the adders for [[Domestic Content Bonus|domestic content]], American manufacturers lose their market.
-
-DC’s Math Doesn’t Add Up
-
-Everyone agrees: the deficit matters. But what’s often missing in DC is that you can’t shrink your way out of the deficit, you have to grow out of it.
-
-Growth means:
-
-* Domestic manufacturing jobs
-
-* Local tax bases
-
-* Energy independence
-
-* Lower-cost power
-
-I covered that in much greater depth here:
-
-Energy Capital is produced by ClarityForge Studios.
-
-Timestamps
-
-* 00:00 – Introduction & opening context
-
-* 01:45 – What is OCI Energy?
-
-* 03:30 – OCI’s origin story in San Antonio
-
-* 5:00 – The elephant in the room: the impact of the not-so-beautiful bill
-
-* 10:00 – Investment signals leading to solar module and solar cell manufacturing
-
-* 13:00 – Manufacturing tax credits (45X)
-
-* 15:00 – The need for low cost power to spur economic growth to lower the debt
-
-* 20:00 – Lost cost power in [[Electric Reliability Council of Texas|ERCOT]] is attracting manufacturing of all kinds
-
-* 23:00 – Supply chain issues across the power sector
-
-* 25:30 – The need for moderate, durable policymaking, gradual ramp of incentives
-
-* 31:00 – The retention of the manufacturing tax credit won’t necessarily help
-
-* 34:00 – Where panels used in America are manufactured (hint: not China)
-
-* 38:00 – The need to communicate national security implications
-
-* 41:00 – To grow our economy, and reduce our debt, we need a lot more power (see chart discussed in this segment in Resources section below)
-
-* 44:45 – How to design [[Prohibited Foreign Entity|Foreign Entities of Concern]] (FEOC) provisions well
-
-* 52:00 – Texas policy and the recently concluded legislative session
-
-* 54:45 – Is there a future for solar and battery manufacturing in America?
-
-* 58:30 – What could the Senate do to grow American manufacturing
-
-* 1:00:30 – Final thoughts, closing remarks
-
-Resources
-
-Information about Sabah and OCI
-
-* OCI Energy
-
-* Mission Solar
-
-* The chart Sabah sent me after he read Energy Submission:
-
-Discussed in the Episode:
-
-‘City of San Antonio Solar Development Plan. April 2012.
-
-H.R. 1, One Big Beautiful Bill Act (Dynamic Estimate). [[Congressional Budget Office]] (CBO).
-
-Transcript
-
-Doug Lewin (00:05.426)
-
-The solar manufacturing renaissance in America, and particularly in Texas, is very much at risk as Congress considers a budget bill that would end solar incentives and clean energy manufacturing incentives. Welcome to the Energy Capital Podcast. I'm your host, Doug Lewin. My guest this week was Sabah Bayatli. He's the president of OCI Energy. OCI Energy is both an IP and a project developer throughout the U.S. installing solar and storage, but also a manufacturer through their sister company, Mission Solar. And Sabah told me that that manufacturing plant, which currently produces modules and was getting ready to expand to cell production with 800 Texas jobs, is at risk and will not proceed if the bill in Washington passes in its current form.
-
-We talked about that and a whole lot of other things both related to the bill, but also talked about Texas policy, solar in general, what it means for the economy and growth. This was a great discussion and extremely timely. And I thank you for listening and we'll ask one more thing of you: if you can give us a review wherever you listen or particularly leave a five-star review, that is super helpful for our small but fast-growing podcast so that other people can find it. And I greatly appreciate it. You can find all the episodes of the Energy Capital podcast, become a subscriber to the podcast and to the Texas Energy and Power newsletter at douglewin.com. With that, please enjoy the show. Thanks for listening.
-
-Sabah, Bayatli, welcome to the Energy Capital Podcast. Great to have you.
-
-Sabah Bayatli (01:41.426)
-
-Thank you, Doug. It's wonderful to be here.
-
-Doug Lewin (01:43.896)
-
-So can we just start with a very brief little background? Folks may not have heard of OCI Energy. Tell us a little bit about OCI and Mission Solar.
-
-Sabah Bayatli (01:52.536) Quick background: OCI Energy is a developer and [[Independent Power Producer|IPP]] for utility scale solar and battery energy storage systems in the U.S. We have been operating since 2012. We are headquartered in San Antonio, Texas. OCI Energy is a subsidiary of OCI Holding, a South Korean conglomerate based in Seoul. They have multiple businesses worldwide. I would say one of their core businesses is polysilicon manufacturing.
-
-For the audience, people who are not familiar with polysilicon, you can think about it as the raw material basically to the solar panel. It sits very, very upstream. In fact, I think they are the second largest polysilicon provider in the world if you take the Chinese manufacturers out of the list. That's a fact about OCI Holdings' operation on the polysilicon business.
-
-In the U.S., they have OCI Enterprises. You can think about it as a sub-holding company basically to the U.S. market. Under OCI Enterprises, there are multiple operating companies. One of them is OCI Energy, the developer and IPP for utility-scale solar and battery energy storage. We also have a sister company here in San Antonio as well called Mission Solar Energy. They are a manufacturer for solar panels. They also started business in 2012, 2013. In fact, when they started, they were producing cells in the early days as well. Today, they are producing solar panels. And we can talk more about them in the next few minutes.
-
-Doug Lewin (03:20.268) Yeah, it's interesting. A long, long time ago, I was involved in a lot of discussions in San Antonio in that kind of 2009, 10, 11 period when they were looking at how to develop a clean energy economy in San Antonio. I have not super sharp memories of that period, but some, and it's really gratifying and neat to see you guys there as such a big part of San Antonio and of that ecosystem.
-
-Sabah Bayatli (03:46.862) It brought us actually to town in 2012. What brought OCI Company to San Antonio and brought all these manufacturing jobs and basically development jobs to San Antonio. Today we are headquartered in San Antonio. We basically service all the U.S. on the…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+> OCI Energy's Sabah Bayatli argues that keeping the factory credit while phasing out project credits undercuts US solar manufacturing, because developers then lose the reason to pay more for American panels.
+
+[[Energy Capital Podcast]] · 2025-06-25 · Guests: [[Sabah Bayatli]] (President, OCI Energy) · [Listen](https://www.texasenergyandpower.com/p/the-end-of-solar-and-battery-manufacturing) · [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)|Transcript]]
+
+## Summary
+
+Doug Lewin and Sabah Bayatli, president of the solar and storage developer OCI Energy, spoke on June 18, 2025, two days after the Senate Finance Committee released its version of the budget bill. Bayatli's sister company, [[Mission Solar Energy|Mission Solar]], makes modules in San Antonio and planned a cell factory with about 800 jobs. He says factories need a long horizon: board approval, financing and construction take years, and only the ten-year credits of 2022 gave enough certainty. The House version would end project credits for anything finished after 2028, which he says would stop new manufacturing investment. The Senate version steps down from full credit for construction starts in 2025 to 60 percent, 20 percent and zero. It keeps the factory credit, but he says that has little value if developers no longer earn the [[Domestic Content Bonus|domestic content bonus]], since US panels cost more. On foreign content, he supports the goal and calls the Senate's percentage test workable but burdensome, while the House language demanded an overnight break from China. He accepts that incentives should phase out and that the deficit matters, and asks for a smoother decline. Lewin adds that growth needs cheap power, and Bayatli warns that gas turbines take five to six years and large transformers three to four, so gas cannot fill the gap quickly. Both see solar and batteries as a national security matter. On Texas, both welcome the failure of state bills that would have restricted renewables. Nobody argues the other side, for example what the credits cost taxpayers per job, or whether US factories could ever compete without support.
+
+## Why It Matters
+
+It explains a link that is easy to miss in tax debates: a production credit for factories depends on a buyer, and the buyer's reason to choose US panels is the project credit with its [[Domestic Content Bonus|domestic content bonus]]. It also gives the logic of the foreign content test from a company that must apply it. Bayatli has a direct financial interest in the outcome. Outside the episode, the law signed in July 2025 differed from both versions discussed here, so treat the phase-out schedules as a snapshot of the negotiation.
+
+## Episode Map
+
+- [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t000143|1:43]] **OCI and San Antonio:** A 2012 agreement with the city and [[CPS Energy]] traded solar contracts for local factories and jobs.
+- [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t000615|6:15]] **Why factories need a long horizon:** Short credit extensions supported projects but not factories; the ten-year window from 2022 changed that.
+- [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001300|13:00]] **How the credits work together:** The factory credit and the developer's [[Domestic Content Bonus|domestic content bonus]] support US production from two sides.
+- [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001444|14:44]] **Deficits, growth and cheap power:** Lewin and Bayatli argue that growth is needed to reduce the deficit and that growth needs low-cost power.
+- [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243|22:43]] **Gas turbines, transformers and lead times:** Suppliers do not expand quickly because they also fear that policy will reverse.
+- [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002739|27:39]] **The Senate phase-out:** Credits would fall from 100 to 60 to 20 percent and then zero, and the factory credit alone would not keep buyers.
+- [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215|32:15]] **Imports and trade rules:** Direct imports from China are small, and trade rules moved production to Southeast Asia.
+- [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859|38:59]] **Power growth, security and foreign content rules:** China's power use has grown far faster than that of the US, and foreign entity rules could help or break supply chains, depending on design.
+- [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t005211|52:11]] **The Texas session and the closing request:** State bills against renewables failed; Bayatli asks the Senate for a slower phase-out and achievable foreign content percentages.
+
+## Key Claims
+
+- Short extensions of federal tax credits were enough to develop solar projects but not to build factories, because board approval, financing and construction each take a long time and the investment is recovered only after that. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t000615|Energy Capital Podcast 6:15]]; mechanism, medium confidence)
+  > before 2022, it was not enough to convince investors to come and invest in those manufacturing facilities
+- [[Mission Solar Energy|Mission Solar]], OCI Energy's sister company in San Antonio, made solar cells when it opened around 2012 but closed that line, which Bayatli blames on heavily subsidized foreign competitors. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001046|Energy Capital Podcast 10:46]]; fact, medium confidence)
+  > U.S. manufacturers were not able actually to be sustaining in terms of manufacturing cell products
+- The [[Inflation Reduction Act]] supported US solar factories from two sides: the [[Advanced Manufacturing Production Credit|45X]] credit paid manufacturers for output, and developers who met the [[Domestic Content Bonus|domestic content]] rule could add 10 percentage points to a base project credit of 30 percent. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001300|Energy Capital Podcast 13:00]]; mechanism, high confidence)
+  > if you are able to use domestic content, then you can get an extra 10% of tax credit on your project
+- Keeping the manufacturing credit while phasing out project credits gives factories little, because US-made panels cost more than imports and developers would lose the bonus that made up the difference. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002739|Energy Capital Podcast 27:39]]; mechanism, medium confidence)
+  > the manufacturing credit is only good if you are able to sell them to a developer
+- The Senate Finance Committee text of June 16, 2025 would give solar and wind projects the full credit if construction started in 2025, 60 percent for 2026, 20 percent for 2027 and nothing from 2028, while leaving batteries largely alone. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215|Energy Capital Podcast 32:15]]; fact, high confidence)
+  > If I start in 2026, I get only 60%. If I start in 2027, I get only 20% of the base credit
+- The House version of the 2025 budget bill tied the solar credit to finishing a project by 2028 and allowed only 60 days after enactment on the construction test. Bayatli says that would end new investment in US solar manufacturing, since a factory needs several years to recover its cost. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t005521|Energy Capital Podcast 55:21]]; opinion, medium confidence)
+  > I think that will be the end of investment for any manufacturing in the state related to those technologies
+- Under the Senate draft, a solar project that starts construction in 2026 must show that at least 40 percent of its equipment cost comes from outside [[Prohibited Foreign Entity|foreign entities of concern]]. The ratio is total equipment cost minus cost from those countries, divided by total equipment cost, not total project cost. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859|Energy Capital Podcast 38:59]]; mechanism, high confidence)
+  > total cost minus cost that's come from FEOC countries over total cost that no less than 40%
+- Bayatli supports limits on foreign entities of concern but calls the House version unworkable, because it expected the whole supply chain, down to components of components, to separate from China at once. He finds the Senate's percentages workable, with more paperwork from every supplier. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859|Energy Capital Podcast 38:59]]; opinion, medium confidence)
+  > they expect you to be completely decoupled from China overnight
+- A buyer ordering a large gas turbine from a main supplier in mid-2025 faced a delivery time of five to six years, or 2031 to 2032 at best, according to Bayatli, whose company develops solar and storage. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243|Energy Capital Podcast 22:43]]; number, medium confidence)
+  > you are talking about five, six years delivery lead time
+- Main power transformers for 138 kV and 345 kV lines took eight to nine months to arrive before COVID and three to four years in mid-2025, which delays projects that already hold a signed [[Interconnection|interconnection]] agreement. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243|Energy Capital Podcast 22:43]]; number, medium confidence)
+  > we used to get those in eight, nine months. Today you are talking about three to four years delivery
+- Equipment makers hold back on new capacity even when demand is high, because they expect policy to change again within two or three years. Bayatli says the same doubt affects gas equipment and solar. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243|Energy Capital Podcast 22:43]]; mechanism, medium confidence)
+  > if you are a manufacturer for high voltage equipment, you actually think about the horizon as well
+- Only about 1 to 2 percent of US solar panels come directly from China, by Bayatli's rough estimate. Trade measures moved production to Vietnam, Malaysia, Thailand, Cambodia, Laos and Indonesia. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215|Energy Capital Podcast 32:15]]; number, medium confidence)
+  > It's probably very small percentage is imported from China. I'm talking about one to 2% roughly
+- Bayatli dates US trade barriers on Chinese panels to [[Section 301 of the Trade Act|Section 301]] tariffs in 2011. Outside the episode, the first measures were [[Antidumping and Countervailing Duty|antidumping]] and countervailing duties in 2012, and Section 301 tariffs on Chinese goods came in 2018. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215|Energy Capital Podcast 32:15]]; fact, low confidence)
+  > they put 301 tariffs against solar panels at that time
+- Bayatli says factories choose Texas because power is cheap, credits that to high wind and solar output and light [[Frequency Regulation|regulation]], and calls [[Electric Reliability Council of Texas|ERCOT]] the lowest-priced power market in the US. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001948|Energy Capital Podcast 19:48]]; opinion, medium confidence)
+  > We have a good penetration of solar and wind in the state of Texas
+- Before 2022 the US made only 1 or 2 GW of solar cells a year, and by mid-2025 announced plans reached tens of gigawatts, perhaps 40 or 50 GW, in Lewin's recollection, which Bayatli confirmed in general terms. (Doug Lewin, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001007|Energy Capital Podcast 10:07]]; number, low confidence)
+  > maybe as high as like 40 or 50 gigawatts of announcements
+- A [[Congressional Budget Office]] analysis released on June 17, 2025 found that the House bill would worsen the federal debt even after dynamic scoring, which counts effects on the wider economy. (Doug Lewin, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001737|Energy Capital Podcast 17:37]]; fact, high confidence)
+  > The bill, as it passed the House, actually worsens the debt when dynamic scoring is taken into place
+- Texas lawmakers ended the 2025 session without passing bills on renewable siting and dispatchable generation that Bayatli says would have killed solar and storage development in the state. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t005306|Energy Capital Podcast 53:06]]; fact, medium confidence)
+  > eventually decided not to pass any of those bad bills
+
+## Numbers
+
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Solar capacity in OCI's 2012 economic development agreement with San Antonio and [[CPS Energy]] | up to 500 | MW | 2012 | San Antonio, Texas | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t000143\|Energy Capital Podcast 1:43]] |
+| Direct jobs expected at [[Mission Solar Energy\|Mission Solar]]'s planned cell factory | about 800 | jobs | 2025 | San Antonio, Texas | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t005614\|Energy Capital Podcast 56:14]] |
+| Solar manufacturing jobs in Texas, guest's own scaling | more than 10,000, probably close to 20,000 | jobs | 2025 | Texas | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t005614\|Energy Capital Podcast 56:14]] |
+| Base project tax credit | 30 | percent | 2025 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001300\|Energy Capital Podcast 13:00]] |
+| [[Domestic Content Bonus\|Domestic content bonus]] on the project tax credit | 10 | percentage points | 2025 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001300\|Energy Capital Podcast 13:00]] |
+| Gas turbine delivery lead time | 5 to 6 | years | 2025-06 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243\|Energy Capital Podcast 22:43]] |
+| Main power transformer lead time | 3 to 4 | years | 2025-06 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243\|Energy Capital Podcast 22:43]] |
+| Main power transformer lead time before COVID | 8 to 9 | months | 2019 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243\|Energy Capital Podcast 22:43]] |
+| Senate draft project credit for solar and wind construction starts in 2026 | 60 | percent of the full credit | 2025-06-16 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215\|Energy Capital Podcast 32:15]] |
+| Senate draft minimum share of equipment cost from outside [[Prohibited Foreign Entity\|foreign entities of concern]], 2026 starts | 40 | percent | 2025-06-16 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859\|Energy Capital Podcast 38:59]] |
+| US solar panels imported directly from China | 1 to 2 | percent | 2025 | United States | Sabah Bayatli | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003215\|Energy Capital Podcast 32:15]] |
+| Annual electricity consumption in the US | about 4,000 | TWh | 2024 | United States | Doug Lewin | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859\|Energy Capital Podcast 38:59]] |
+| Annual electricity consumption in China | about 10,000 | TWh | 2024 | China | Doug Lewin | [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t003859\|Energy Capital Podcast 38:59]] |
+
+## Mental Models
+
+- **A supply credit needs a demand credit:** Paying factories to produce works only if buyers have a reason to choose the domestic product at a higher price. When judging an industrial policy, check both sides: removing the buyer's incentive can empty the producer's one while leaving it on paper. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002739|Energy Capital Podcast 27:39]])
+- **Policy horizon versus investment cycle:** Add up the time for board approval, financing, construction and payback. If a policy is likely to be reversed before that total has passed, the investment does not happen, whatever the size of the incentive. (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243|Energy Capital Podcast 22:43]])
+
+## Predictions
+
+- [ ] If Congress removes the solar and wind tax credits, power prices will rise, because the cost of new projects goes up and gas turbines are hard to get. (Doug Lewin, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002137|Energy Capital Podcast 21:37]])
+  > if this passes, we're going to see prices go up
+
+## Disagreements
+
+- **Whether keeping the manufacturing credit protects US solar factories:** It does not, unless developers keep enough project credit to buy the panels. Against: The design of the Senate Finance Committee draft of June 2025, which kept the factory credit but phased out project credits (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002739|Energy Capital Podcast 27:39]])
+- **Whether gas can replace solar and wind soon:** Gas has a supply chain at least as complicated and limited, with turbine deliveries five to six years away. Against: People who assume new gas plants can come online within a year or two (Sabah Bayatli, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t002243|Energy Capital Podcast 22:43]])
+
+## Concepts
+
+- [[Advanced Manufacturing Production Credit]]
+- [[Investment Tax Credit]]
+- [[Production Tax Credit]]
+- [[Domestic Content Bonus]]
+- [[Technology-Neutral Credit Phase-Out]]
+- [[Beginning of Construction]]
+- [[Placed-in-Service Date]]
+- [[Prohibited Foreign Entity]]
+- [[Material Assistance Cost Ratio]]
+- [[Material Assistance Threshold Percentage]]
+- [[Supplier Certification]]
+- [[Antidumping and Countervailing Duty]]
+- [[Section 301 Tariff]]
+- [[Combustion Turbine]]
+- [[Combined-Cycle Gas Turbine]]
+- [[Interconnection Queue]]
+- [[Battery Energy Storage System]]
+- [[Energy Affordability]]
+- [[Load Growth]]
+- Transformer Lead Time
+- Solar Cell Manufacturing
+
+## Entities
+
+- OCI Energy (company)
+- [[Mission Solar Energy]] (company)
+- OCI Holdings (company)
+- [[CPS Energy]] (company)
+- Sabah Bayatli (person)
+- Doug Lewin (person)
+- [[One Big Beautiful Bill Act]] (law)
+- [[Inflation Reduction Act]] (law)
+- [[Uyghur Forced Labor Prevention Act]] (law)
+- [[Congressional Budget Office]] (agency)
+- [[Electric Reliability Council of Texas]] (market)
+
+## Referenced Sources
+
+- H.R. 1, [[One Big Beautiful Bill Act]] (Dynamic Estimate), [[Congressional Budget Office]] (report, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001737|Energy Capital Podcast 17:37]])
+- Energy Submission, Doug Lewin (other, [[Energy Capital Podcast 2025-06-25 The End of Solar & Battery Manufacturing in America (Transcript)#^t001444|Energy Capital Podcast 14:44]])
+
+## Open Questions
+
+- Did [[Mission Solar Energy|Mission Solar]] go ahead with its cell factory in San Antonio after the final law passed?
+- How large a price gap do US-made panels keep once the [[Domestic Content Bonus|domestic content bonus]] is gone?
+- What does the federal government pay per manufacturing job through the factory and project credits together?
+- Would a slower phase-out have won enough support from both parties to last beyond the next election?

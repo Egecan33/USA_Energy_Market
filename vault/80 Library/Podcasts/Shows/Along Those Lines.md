@@ -17,7 +17,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -41,7 +41,7 @@ Trade group for co-ops, so it argues the co-op case.
 - Catalogued episodes: 99
 - Episode notes: 3
 - Transcripts: 3
-- Mined episodes: 0
+- Mined episodes: 3
 
 ## Episodes
 

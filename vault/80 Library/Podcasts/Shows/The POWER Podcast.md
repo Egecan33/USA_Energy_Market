@@ -18,7 +18,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -46,7 +46,7 @@ Trade magazine with vendor and utility guests; engineering-led and generally pro
 - Catalogued episodes: 219
 - Episode notes: 63
 - Transcripts: 63
-- Mined episodes: 5
+- Mined episodes: 18
 
 ## Episodes
 

@@ -6,82 +6,121 @@ date: '2021-11-24'
 duration_min: 18
 episode_url: https://www.volts.wtf/p/the-long-term-promise-of-247-carbon
 transcript: '[[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)]]'
-status: seed
+pillars:
+- environmental-markets
+- generation
+- storage-flexibility
+tags:
+- pillar/environmental-markets
+- pillar/generation
+- pillar/storage-flexibility
+signal: 4
+sources:
+- '[[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
+
+> David Roberts reads Princeton modeling to show that 24/7 clean power buying cuts only modestly more emissions than annual matching at a much higher cost, though it could kickstart markets for clean firm technology.
 
 [[Volts]] · 2021-11-24 · [Listen](https://www.volts.wtf/p/the-long-term-promise-of-247-carbon) · [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)|Transcript]]
 
-Over the course of the last few days … [checks calendar] … er, month, I’ve been digging into the new trend in voluntary climate action: procuring 24/7 carbon-free electricity (CFE), matching consumption with production every hour of every day.
+## Summary
 
-In my first post, I introduced the idea and explained what motivates it and what it entails. In my second, I puzzled through the biggest controversy around it, which is about whether it’s the right goal at all — whether companies and cities ought instead to focus solely on reducing emissions (with no regard to who produced them, or where).
+David Roberts reads his own article, the last of three on buying carbon-free power for every hour. He works through a model from Princeton's [[Princeton ZERO Lab|ZERO Lab]], funded by [[Google]], which compares no voluntary buying, 100% annual matching and 24/7 matching, with 10% of commercial and industrial customers taking part in California and in [[PJM Interconnection|PJM]]. Annual matching brings a buyer to a 75% hourly score in California, where the grid already gives 64%, and to 62% in PJM, where it gives 22%. Going further lowers the buyer's own emissions, to zero or near it at a 100% score. For the whole system, 24/7 beats annual matching only at high scores, about 88% in California and 90% in PJM, and not by a huge amount. The cost gap is large. With current technology 24/7 costs 64% more than annual matching in California and 139% more in PJM; with a full set of clean firm options it costs 39% and 54% more. Plants that burn fuel, such as gas with [[Carbon Capture and Storage|carbon capture]], look cheapest for the last hours because they would run rarely. Roberts notes that the lab did not model a strategy built to cut the most carbon, and that the same money could cut more on dirtier grids. He admits to being torn. He worries that 24/7 draws attention to the last 10% to 20% before the first 80% is secured, but he values the push it would give clean firm technology, which the report says could reach several gigawatts by 2030. Some passages are missing from the audio transcript.
 
-This post will make a great deal more sense to you if you’ve read those.
+## Why It Matters
 
-Today, in the final post in this series (promise), we’re going to look at some new modeling of 24/7 procurement from Princeton’s [[Princeton ZERO Lab|ZERO Lab]] and see if it can shed some light on the trade-offs among different procurement strategies. Then we’ll wrap up with some provisional conclusions.
+It gives concrete numbers for a choice that large power buyers still face: in the model annual matching costs less and gives up only a modest amount of system emission cuts, while [[Hourly Matching|hourly matching]] pays extra to create demand for clean firm supply. The figures are model results published in 2021, with buyers pooled as one group, and the study was paid for by [[Google]]. Use them for the shape of the trade-off, not as prices.
 
-The model
+## Episode Map
 
-ZERO Lab models three scenarios for voluntary corporate clean-energy procurement, with 10 percent participation from the commercial and industrial (C&I) sector: no procurement (as a baseline), procuring for 100 percent annual match on a volumetric basis, and procuring for 24/7 match.
+- [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000009|0:09]] **The question and the model:** Three buying strategies are compared in California and [[PJM Interconnection|PJM]], with buyers pooling demand like a small [[Balancing Authority|balancing authority]].
+- [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000248|2:48]] **What was left out, and the buyer's own emissions:** No carbon-optimized strategy was modeled; [[Hourly Matching|hourly matching]] lowers a buyer's own emissions beyond annual matching.
+- [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000605|6:05]] **System emissions:** A volume effect and a timing effect give 24/7 an edge, but only at high scores.
+- [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000706|7:06]] **The cost premium:** The last 10% and above all the last 2% of hours are very expensive with current technology.
+- [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001215|12:15]] **Which technologies get built:** Gas with [[Carbon Capture and Storage|carbon capture]] displaces geothermal and nuclear when allowed, and several gigawatts of clean firm capacity are deployed.
+- [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001432|14:32]] **Near-term cuts or long-term technology?:** Roberts is torn between pushing cheap wind and solar now and seeding the technologies needed later.
 
-Each scenario is run in two separate markets, California and the [[PJM Interconnection]] (an electricity [[Balancing Authority|balancing area]] that covers 13 Northeastern states and DC). Modeling in two markets helps tease out how 24/7 could unfold differently depending on how clean a grid is to begin with — high penetration of variable renewables in California vs. a relatively dirty grid in the Northeast.
+## Key Claims
 
-The model is premised on the idea that participating C&I customers aggregate their demand and pool their purchasing power, effectively acting as a miniature balancing authority. This may or may not be how things play out in the real world. Customers could act on their own, disaggregated and uncoordinated. The lab’s going to model that kind of scenario soon.
+- Buying clean power equal to 100% of annual use still leaves many fossil hours: in the Princeton model it gives an hourly carbon-free score of 75% in California, up from 64% for any grid customer, and 62% in [[PJM Interconnection|PJM]], up from 22%. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000354|Volts 3:54]]; number, high confidence)
+  > to match 100% of its annual consumption, its CFE score gets to 75%
+- In the Princeton model, 24/7 buying cuts more system emissions than 100% annual matching in California only once the buyers' collective hourly score passes 88%, with 10% of commercial and industrial customers taking part. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000605|Volts 6:05]]; number, high confidence)
+  > starting at a collective CFE score of 88%
+- [[Hourly Matching|Hourly matching]] displaces more fossil generation than annual matching for two reasons: buyers must purchase more clean energy, and they choose resources that fit the shape of demand. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000605|Volts 6:05]]; mechanism, high confidence)
+  > Participants doing 24-7 matching procure resources that better match demand patterns, thus displacing more fossil generation
+- On a fossil-heavy grid such as PJM's, the timing of clean power matters little, because the [[Marginal Unit|marginal generator]] is basically always fossil, so hourly matching cuts system emissions only a little more than annual matching there. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000706|Volts 7:06]]; mechanism, high confidence)
+  > The marginal generator is basically always fossil, and the net difference doesn't amount to much
+- In California, 24/7 clean power is modeled to cost 64% more than annual matching with commercially available technology and 39% more with a full set of clean firm options. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000808|Volts 8:08]]; number, medium confidence)
+  > 24-7 CFE is 64% more expensive than 100% annual matching
+- In PJM, 24/7 clean power is modeled to cost 139% more than annual matching with currently available technology and 54% more with a full set of clean firm options. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000919|Volts 9:19]]; number, medium confidence)
+  > the cost of 24-7 procurement is 139% higher than the cost of 100% annual matching
+- The cost of hourly matching climbs steeply at the end: moving from a 90% to a 100% hourly score, and above all the last 2%, is the most expensive part in the California case. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000706|Volts 7:06]]; mechanism, high confidence)
+  > getting from 90 to 100% CFE, sees costs rapidly escalate, especially for the last 2%
+- For the few hours that wind, solar and batteries cannot cover, plants with low fixed and high variable costs, such as gas with [[Carbon Capture and Storage|carbon capture]] or hydrogen turbines, are cheaper than nuclear, geothermal or [[Long-Duration Energy Storage|long-duration storage]], because they would run rarely. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000919|Volts 9:19]]; mechanism, medium confidence)
+  > that turns out to be much cheaper when the sources are run at low utilization rates
+- The Princeton study did not test a strategy that aims for the largest carbon cut anywhere, because its funder, [[Google]], did not ask for it. The comparison with that strategy therefore stays open. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000248|Volts 2:48]]; fact, high confidence)
+  > the lab did not model a procurement strategy optimized to reduce maximum carbon emissions
+- Under the emissionality view, a company could cut more emissions with the same money by buying clean power on dirtier grids, instead of matching its own hours or its own annual use. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001020|Volts 10:20]]; opinion, medium confidence)
+  > companies could reduce more emissions with the same amount of money by directing that money to dirtier grids
+- If 10% of commercial and industrial customers reached a 100% hourly score, the model deploys 1.9 to 2.3 GW of clean firm and long-duration storage capacity in California and 5.9 to 7.1 GW in PJM by 2030, which Roberts calls enough to kickstart those markets. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001318|Volts 13:18]]; number, medium confidence)
+  > 1.9 to 2.3 gigawatts of clean firm generation and long duration energy storage capacity is deployed in California
+- Roberts worries that 24/7 buying turns attention to the last 10% to 20% of grid decarbonization before the first 80% is secured with cheap wind and solar, though he adds that he does not worry about it too much. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001533|Volts 15:33]]; opinion, medium confidence)
+  > before we have the first 80% locked in
 
-Note: The lab did not model a procurement strategy optimized to reduce maximum carbon emissions. (Jesse Jenkins, who leads the lab, refuses to use the word “emissionality.” He insists on “carbon-optimized procurement.” Don’t worry, he’ll crack like the rest of us.) Modeling carbon-optimized procurement would have been a lot of extra work and the funder of the research, [[Google]], did not ask or pay them to do it, so if you’re a wealthy corporate or philanthropy out there reading this, pay the lab to model it!
+## Numbers
 
-Let’s look at a few of the findings.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Hourly carbon-free score of an average grid customer in the model | 64 | percent | 2021-11 | California | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000354\|Volts 3:54]] |
+| Hourly carbon-free score of an average grid customer in the model | 22 | percent | 2021-11 | [[PJM Interconnection\|PJM]] | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000500\|Volts 5:00]] |
+| Hourly carbon-free score reached by 100% annual matching | 75 | percent | 2021-11 | California | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000354\|Volts 3:54]] |
+| Hourly carbon-free score reached by 100% annual matching | 62 | percent | 2021-11 | PJM | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000500\|Volts 5:00]] |
+| Modeled cost premium of 24/7 over annual matching, current technology | 64 | percent | 2021-11 | California | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000808\|Volts 8:08]] |
+| Modeled cost premium of 24/7 over annual matching, full technology set | 39 | percent | 2021-11 | California | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000808\|Volts 8:08]] |
+| Modeled cost premium of 24/7 over annual matching, current technology | 139 | percent | 2021-11 | PJM | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000919\|Volts 9:19]] |
+| Modeled cost premium of 24/7 over annual matching, full technology set | 54 | percent | 2021-11 | PJM | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000919\|Volts 9:19]] |
+| Clean firm and [[Long-Duration Energy Storage\|long-duration storage]] deployed by 2030 if 10% of business customers reach 100% [[Hourly Matching\|hourly matching]] | 5.9 to 7.1 | GW | 2030 | PJM | David Roberts | [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001318\|Volts 13:18]] |
 
-24/7 procurement reduces the [[Carbon Intensity|carbon intensity]] of a company’s energy portfolio
+## Mental Models
 
-As companies push their CFE scores higher — meaning, as they match more and more of their hourly consumption with hourly production of CFE — they reduce the carbon intensity of their portfolio. At a certain level of CFE, they reduce it beyond what they would accomplish with 100 percent annual matching.
+- **Volume effect and timing effect:** Split the gain from [[Hourly Matching|hourly matching]] in two: more clean energy bought in total, and energy bought at better hours. The timing part is small on grids where the marginal plant is almost always fossil. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000605|Volts 6:05]])
+- **Match the cost structure to the running hours:** Supply that runs rarely should be cheap to build even if it is costly to run. Supply that is costly to build needs many hours to pay off. This explains why gas with [[Carbon Capture and Storage|carbon capture]] beats nuclear for the last few hours in the model. (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000808|Volts 8:08]])
 
-Take California. It already has a fairly clean grid — every company starts with a minimum CFE score of 64 percent, just by being located there. If a company procures the cheapest clean energy to match 100 percent of its annual consumption, its CFE score gets to 75 percent. There are still 25 percent of hours in which it is drawing on at least some fossil energy.
+## Disagreements
 
-As a company’s CFE scores rise beyond 75 percent, the emissions rate of its portfolio falls further, steadily to zero at a CFE score of 100 percent.
+- **[[Hourly Matching|Hourly matching]] or maximum emission cuts:** Roberts stays torn but sees value in both, because hourly buyers also build wind and solar and give early demand to clean firm technology. Against: The emissionality view that companies should cut the most carbon they can, regardless of place or time (David Roberts, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t001432|Volts 14:32]])
 
-(Another note here: “Current technologies” means wind, solar, batteries, and, at least in California, [[Hydrothermal Geothermal Power|conventional geothermal]]. “Advanced technologies, no combustion” includes advanced geothermal and nuclear, along with [[Long-Duration Energy Storage|long-duration energy storage]]. “Advanced technologies, full portfolio” includes all of the above, plus natural gas with [[Carbon Capture and Storage|carbon capture]] and sequestration [CCS] and combustion turbines running on zero-carbon hydrogen fuels. The reason the green bar never fully reaches a zero emissions rate is that there are residual emissions associated with natural gas and CCS.)
+## Concepts
 
-PJM is a different story. It’s pretty dirty — participants there start with a baseline CFE score of just 22 percent. So a simple strategy of 100 percent annual matching results in a huge drop in emissions rate, though it only gets participants to a CFE score of 62 percent. Once again, as participants raise their CFE scores beyond that, the emission rate declines to zero.
+- [[Hourly Matching]]
+- Emissionality
+- [[Additionality]]
+- [[Clean Firm Power]]
+- [[Carbon Capture and Storage]]
+- [[Long-Duration Energy Storage]]
+- [[Power Purchase Agreement]]
 
-However, 24/7 procurement does not just reduce participants’ own emissions rates.
+## Entities
 
-24/7 procurement drives more system-level carbon reductions
+- David Roberts (person)
+- [[Princeton ZERO Lab]] (organization)
+- Jesse Jenkins (person)
+- [[Google]] (company)
+- [[PJM Interconnection]] (market)
+- [[California Independent System Operator]] (market)
 
-In California, if 10 percent of the C&I sector participates, 24/7 procurement would reduce more system-level (as opposed to participant-level) emissions than a 100 percent annual matching strategy, starting at a collective CFE score of 88 percent.
+## Referenced Sources
 
-There are two explanations for this. The first is a volume effect — participants doing 24/7 matching simply have to buy more CFE, and with more CFE, more fossil generation is displaced. The second is a timing effect — participants doing 24/7 matching procure resources that better match demand patterns, thus displacing more fossil generation.
+- [[Princeton ZERO Lab]] modeling of 24/7 carbon-free electricity procurement in California and [[PJM Interconnection|PJM]], Princeton ZERO Lab (report, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000145|Volts 1:45]])
+- Two earlier Volts articles on 24/7 carbon-free electricity, David Roberts (other, [[Volts 2021-11-24 The long-term promise of 24 7 carbon-free electricity (Transcript)#^t000009|Volts 0:09]])
 
-Here’s PJM:
+## Open Questions
 
-PJM starts out with much less solar and wind. That means that, while the volume effect does advantage 24/7 once CFE scores reach 90 percent, the timing effect isn’t very pronounced (the [[Marginal Unit|marginal generator]] is basically always fossil), and the net difference doesn’t amount to much.
-
-So 24/7 procurement reduces more system-level emissions than 100 percent annual matching, but only at relatively high CFE scores and not by a huge amount.
-
-24/7 procurement comes at a relatively steep cost premium
-
-There’s no two ways about it: 24/7 procurement costs more. And the costs rise as CFE scores get closer to 100 percent, especially if only current technologies are available.
-
-Here’s California.
-
-Note that covering that last 10 percent, getting from 90 to 100 percent CFE, sees costs rapidly escalate, especially for the last 2 percent.
-
-If only commercially available technologies are put to use, [[Hourly Matching|24/7 CFE]] is 64 percent more expensive than 100 percent annual matching. If a full portfolio of technologies is available, it’s only 39 percent more expensive.
-
-The current technology costs are easy to explain: it’s extremely expensive to cover the last 10 percent of consumption with only wind, solar, batteries, and conventional geothermal. But why is the green line so much lower than the blue line?
-
-The difference between blue and green comes down to which clean-firm sources are available. The “no combustion” set — long-duration energy storage, advanced geothermal, and advanced nuclear — has high fixed costs (labor and construction) and low variable costs (operation and maintenance).
-
-But the “full portfolio” set includes combustion-based sources like natural gas with CCS and turbines running hydrogen fuels, which have lower fixed costs but higher variable costs, and that turns out to be much cheaper when the sources are run at low utilization rates, as these will be.
-
-In PJM, the cost differential is even greater:
-
-With only currently available technologies — which, remember, do not include geothermal in PJM — the cost of 24/7 procurement is 139 percent higher than the cost of 100 percent annual matching. Yikes.
-
-But with the full portfolio, 24/7 is only 54 percent more expensive. In PJM, “procuring clean firm generation or long duration energy storage technologies can significantly lower marginal abatement costs, particularly at higher CFE scores.” It really helps, on a dirty grid, to have some clean-firm sources that cover the last few percent.
-
-OK, let’s pause here and assess what we’ve learned. We know that 24/7 procurement can reduce and eventually zero out the carbon intensity of a participant’s own portfolio, though of course, from a climate perspective, that’s basical…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe
+- How would a carbon-optimized buying strategy compare in cost and emissions with annual and [[Hourly Matching|hourly matching]]?
+- Do the results hold if companies buy on their own instead of pooling demand as one group?
+- Would real buyers accept gas with [[Carbon Capture and Storage|carbon capture]] as the cheapest way to cover the last hours?
+- How much would current cost data change the premium for hourly matching?

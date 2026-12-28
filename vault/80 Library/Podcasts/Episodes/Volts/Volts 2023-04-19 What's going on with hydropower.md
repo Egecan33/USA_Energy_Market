@@ -6,88 +6,155 @@ date: '2023-04-19'
 duration_min: 67
 episode_url: https://www.volts.wtf/p/whats-going-on-with-hydropower
 transcript: '[[Volts 2023-04-19 What''s going on with hydropower (Transcript)]]'
-status: seed
+guests:
+- Jennifer Garson
+pillars:
+- generation
+- storage-flexibility
+- regulation-institutions
+- reliability-resilience
+tags:
+- pillar/generation
+- pillar/storage-flexibility
+- pillar/regulation-institutions
+- pillar/reliability-resilience
+signal: 3
+sources:
+- '[[Volts 2023-04-19 What''s going on with hydropower (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Volts]] · 2023-04-19 · [Listen](https://www.volts.wtf/p/whats-going-on-with-hydropower) · [[Volts 2023-04-19 What's going on with hydropower (Transcript)|Transcript]]
+> [[US Department of Energy|DOE]]'s Jennifer Garson says big new US dams are most likely over, and that the real water power prospects are relicensing today's fleet, powering existing dams and building closed-loop [[Pumped Storage Hydropower|pumped storage]], with marine energy small for a decade.
 
-In this episode, Jennifer Garson of the [[US Department of Energy|Department of Energy]]’s Water Power Technologies Office discusses the state of [[Conventional Hydropower|hydropower]] in the US and where the industry is headed.
+[[Volts]] · 2023-04-19 · Guests: [[Jennifer Garson]] (Director, Water Power Technologies Office, US Department of Energy) · [Listen](https://www.volts.wtf/p/whats-going-on-with-hydropower) · [[Volts 2023-04-19 What's going on with hydropower (Transcript)|Transcript]]
 
-(a)
+## Summary
 
-(Active transcript)
+David Roberts interviews Jennifer Garson, who heads the [[US Department of Energy|Department of Energy]]'s Water Power Technologies Office, in April 2023. She says large conventional dams are most likely tapped out in the US. The remaining potential lies in assets that exist. Only 3% of 90,000 dams have power, and upgrades, non-powered dams and some new stream reaches could add about 13 GW. The obstacles are capital cost, customers' willingness to pay, and licensing that involves more agencies than nuclear does. Up to about half of the fleet faces relicensing within ten years, and power is lost if owners cannot get through. On drought, the western fleet kept 80% of average generation in the worst drought this century, although reservoirs helped, and long-term studies project slightly higher output on average with less summer runoff in places. Small hydro costs more, roughly 70 dollars against 20 for solar as she states it, so its case rests on firm power and on places with few alternatives. [[Pumped Storage Hydropower|Pumped storage]] supplies about 93% of US storage from 43 plants. Garson says her office found more than 15,000 possible closed-loop sites, but how many are practical was still being studied. High upfront cost, contracts shorter than the life of the asset, and the question of whether to build before the wind and solar exist hold projects back. She warns against relying only on storage technologies still at pilot scale. On marine energy, tidal is more mature than wave, grid scale is a question for after the next ten years, and the early value is in ocean sensors and remote communities that burn costly diesel.
 
-Text transcript:
+## Why It Matters
 
-David Roberts
+It gives a compact map of where water power could still grow and what blocks each part, from the official who funds the research. Relicensing is the point to keep: the risk is losing firm capacity already in service, not only failing to add more. Garson's office exists to advance these technologies, so her potential figures need care, and she says herself that practical feasibility for [[Pumped Storage Hydropower|pumped storage]] is still being analyzed. All data are from early 2023.
 
-For decades, hydropower has been most common source of renewable electricity in the world. (In the US, it was passed by wind a few years ago.) [[Pumped Storage Hydropower|Pumped hydro]] — large hydropower facilities in which water is pumped up and run down hill to store energy — remains the most common form of energy storage, both in the US and in the world.
+## Episode Map
 
-Even as the vast majority of media attention in the clean-energy world goes to wind and solar power, hydropower continues churning away in the background, generating and storing vast amounts of renewable energy.
+- [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0005|¶5]] **What water power covers:** Conventional dams, small and run-of-river hydro, conduits, [[Pumped Storage Hydropower|pumped storage]], and marine energy.
+- [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0008|¶8]] **Large dams and their emissions:** No large new US dams are expected, and the scale of reservoir methane is still under study.
+- [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0015|¶15]] **Power from dams that already exist:** Potential in non-powered dams and fleet upgrades, against capital cost and licensing.
+- [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0030|¶30]] **Relicensing risk:** Up to about half of the fleet is due for relicensing within ten years.
+- [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0036|¶36]] **Drought and climate:** Fleet-wide output has held up better than headlines suggest, while seasonal timing will shift.
+- [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0041|¶41]] **Small hydro economics:** Higher cost, justified by firm output and local value.
+- [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0051|¶51]] **Pumped storage:** Upgrades at existing plants, a large map of closed-loop sites, and a timing problem with renewables.
+- [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0088|¶88]] **Marine energy:** Tidal, wave and ocean thermal technologies, their cost of demonstration, and early uses off the grid.
+- [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0128|¶128]] **The next decade:** Garson expects the existing fleet, a first new pumped storage project and small community systems to stand out.
 
-Hydro has a long and storied past, but does it have a future? What's going on with hydropower these days? Is there any prospect of building new dams or of finding more power in existing dams? What's going on with small hydropower, on rivers, streams, and reservoirs? And is ocean energy ever going to be a real thing?
+## Key Claims
 
-I've taken hydropower for granted for a long time, so I decided it was finally time to dig into these questions. To do so, I contacted Jennifer Garson, head of the Department of Energy’s Water Power Technologies Office (WPTO). The WPTO oversees a sprawling network of prizes and grants meant to encourage hydro and marine energy projects. I talked with Garson about the future of large dams in the US, the promise of small-scale hydro for local communities, and the uncertain future of marine energy.
+- Large [[Conventional Hydropower|conventional hydropower]] in the United States is most likely tapped out, and no big new dams on rivers are expected soon, though this is not necessarily true in other countries. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0009|Volts ¶9]]; opinion, high confidence)
+  > in terms of large conventional hydropower, we are most likely tapped out
+- The scale and timing of methane emissions from US hydropower reservoirs were still unsettled in 2023, and the [[US Department of Energy|Department of Energy]] was studying which sensors and measurements could answer the question. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0013|Volts ¶13]]; fact, high confidence)
+  > there's still unsettled research on the magnitude of the impact, also the timing of the impact
+- Only 3% of the 90,000 dams in the United States produce power; many were built for flood control, recreation or irrigation. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0016|Volts ¶16]]; number, high confidence)
+  > there are 90,000 dams in the United States, and only 3% actually have power
+- About 600 US non-powered dams have more than 1 MW of potential each and hold 90% of the total; the largest 100 account for about 8 GW and the top ten for about 3 GW. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0020|Volts ¶20]]; number, high confidence)
+  > The top hundred largest dams represent about 8 gigawatts, and the top ten represent about 3 gigawatts
+- US hydropower generation could grow by about 13 GW through upgrades at existing plants, power at non-powered dams and some new stream sites, with an early estimate of about 36 GW more in new [[Pumped Storage Hydropower|pumped storage]]. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0021|Volts ¶21]]; number, medium confidence)
+  > you could actually have a combined growth of about 13 gigawatts of new hydropower generation capacity
+- Hydropower licensing in the United States involves more agencies than nuclear licensing does, according to a study by the Department of Energy's water power office. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0025|Volts ¶25]]; fact, high confidence)
+  > the number of agencies even involved in hydropower licensing actually exceeds that for nuclear
+- Hydropower provides about 40% of US [[Black Start Service|black start]] capability, the ability to restart the grid after a blackout. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0027|Volts ¶27]]; number, high confidence)
+  > it's 40% of the black start capabilities is actually provided by hydro
+- Up to about 50% of the US hydropower fleet is due for relicensing in the ten years after 2023, and output will be lost where plants cannot get through the process. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0031|Volts ¶31]]; fact, medium confidence)
+  > up to about 50% of our fleet in the next ten years is up for relicensing
+- The western US hydropower fleet still produced 80% of its average generation in the worst drought of this century, helped by water stored in reservoirs and by wetter conditions in some regions while others were dry. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0037|Volts ¶37]]; fact, high confidence)
+  > the Western hydropower fleet still sustained 80% of its average generation during the worst drought this century
+- Long-term average runoff and hydropower output are projected to rise slightly across the continental US, but some summer runoff is projected to fall by mid-century, which may shift hydropower's role from summer toward spring or winter. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0039|Volts ¶39]]; forecast, medium confidence)
+  > projected to slightly increase across the continental US, but some summer runoff is projected to decrease
+- Small hydropower costs roughly $70 against about $20 for solar [[Per-Unit Voltage|per unit]] of energy, as Garson states it, so its investment case depends on customers paying more for firm, flexible power and local benefits. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0050|Volts ¶50]]; mechanism, medium confidence)
+  > the $20 per megawatt you would see for solar and the 70 for hydro
+- Pumped storage made up about 93% of US grid storage in 2023, from only 43 plants that were originally built to complement nuclear power. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0052|Volts ¶52]]; number, high confidence)
+  > that's actually just from 43 pump storage plants
+- Upgrades at existing US pumped storage plants added 1.3 GW between 2010 and 2019, almost as much as all other storage types combined added in that period. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0056|Volts ¶56]]; number, high confidence)
+  > between 2010 and 2019, we added 1.3 gigawatts of PSH capacity
+- The Department of Energy identified more than 15,000 US sites where closed-loop pumped storage is geographically possible, but in 2023 it had not yet worked out how much could practically be built. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0064|Volts ¶64]]; fact, high confidence)
+  > there are more than 15,000 sites that you could actually have for additional facilities
+- Closed-loop pumped storage is hard to finance because capital cost comes first, contracts may assume a ten-year payback for assets that can last 100 years, and plants that take seven to ten years must be started before the renewables they serve exist. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0074|Volts ¶74]]; mechanism, high confidence)
+  > The biggest challenge with anything pump storage-related is the high capital cost at the beginning of a project
+- Relying for all [[Long-Duration Energy Storage|long-duration storage]] on technologies still at pilot or demonstration scale is risky, because moving from laboratory to commercial product takes a long time and pumped storage already works, argues the head of DOE's water power office. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0082|Volts ¶82]]; opinion, medium confidence)
+  > if we bank all of our long-duration storage needs on technologies that are still at that pilot or commercial demo scale
+- Marine energy stalls between pilot and market because proof requires costly projects in the ocean that venture and philanthropic money often avoid, so federal funding has to carry much of the early risk. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0102|Volts ¶102]]; mechanism, high confidence)
+  > to prove that the marine energy works, you have to get it in the ocean
+- Marine energy's early value is in small uses, such as ocean sensors and remote communities on costly diesel, where power at 50 to 60 cents per kWh would still be a substantial saving. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0127|Volts ¶127]]; opinion, medium confidence)
+  > 50-60 cents a kilowatt-hour, that's still a substantial price savings
 
-Alright, with no further ado, Jennifer Garson, welcome to Volts. Thank you so much for coming.
+## Numbers
 
-Jennifer Garson
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dams in the United States | 90,000 | dams | 2023-04 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0016\|Volts ¶16]] |
+| [[Conventional Hydropower\|Hydropower]] share of total US load | about 6.5 | % | 2023-04 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0021\|Volts ¶21]] |
+| Capacity added by retrofitting 36 non-powered dams, 2000 to 2020 | about 0.5 | GW | 2020 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0020\|Volts ¶20]] |
+| Potential for new [[Pumped Storage Hydropower\|pumped storage]], initial estimate | about 36 | GW | 2023-04 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0021\|Volts ¶21]] |
+| Share of US hydropower plants below 10 MW | 72 | % | 2023-04 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0044\|Volts ¶44]] |
+| Capacity of small US hydropower plants | almost 3.65 | GW | 2023-04 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0044\|Volts ¶44]] |
+| Pumped storage share of US grid storage | about 93 | % | 2023-04 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0052\|Volts ¶52]] |
+| Possible closed-loop pumped storage sites | more than 15,000 | sites | 2023-04 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0064\|Volts ¶64]] |
+| Time to commission a large closed-loop pumped storage plant | 7 to 10 | years | 2023-04 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0074\|Volts ¶74]] |
+| Planned [[US Department of Energy\|DOE]] solicitation for tidal energy | 45 | million USD | 2023-04 | United States | Jennifer Garson | [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0100\|Volts ¶100]] |
 
-Thank you so much for having me.
+## Mental Models
 
-David Roberts
+- **The storage and renewables chicken-and-egg:** Assets with long build times must be started for a grid that does not exist yet. If builders wait until wind and solar create the need, the storage arrives years late; if they build first, contracts have nothing to anchor on. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0074|Volts ¶74]])
+- **Value of small power depends on what it replaces:** Judge a local technology against the cost of the local alternative, not the bulk market. Expensive marine or small hydro power can still save money and improve predictability where the alternative is delivered diesel. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0127|Volts ¶127]])
 
-Alright, so we normally normally here on Volts, we do the sort of deep dive into one thing. But this here we're going to attempt something slightly different, which is a broad overview of a fairly large category, larger than I think I appreciated before I started digging around and just try to get a sort of global sense of where it's at. Because I know that from my experience in clean energy, I've sort of, like, had hydro in the back of my head as kind of this steady presence, a little bit like nuclear, like a steady presence in the background, but not something where anything kind of dynamic or new is happening. And I think you probably disagree with that.
+## Predictions
 
-So let's get into it. So just to start with, what are the technologies encompassed by the terms "hydro" and "marine energy" that your office covers? What is the remit?
+- [ ] At least one new US [[Pumped Storage Hydropower|pumped storage]] project will break ground and start serving the grid in the decade after April 2023. **Deadline:** 2033. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0129|Volts ¶129]])
+  > we're going to see a first pump storage project, at least one break ground and start serving the grid
+- [ ] Grid-scale marine energy will need about ten years from 2023 before systems produce larger volumes of electricity. **Deadline:** 2033. (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0119|Volts ¶119]])
+  > I think it'll take us the next ten years to really figure it out
 
-Jennifer Garson
+## Disagreements
 
-Yeah, so glad you asked that. And it is, sort of, just by nature of our office as we're structured that, we have two very interesting, but two very different types of water power technologies. So the first that you mentioned is hydropower. Hydropower really has been delivering power for the last 100 plus years. It's both the conventional hydropower, so very large behind the reservoir, big dams that people usually envision when they're thinking about hydro. We also have smaller non-powered dams that we power with hydropower. We also have run-of-river systems that actually have diversions in addition to dams, where you actually have water flowing to the side of the river. And then we also are thinking about hydropower. Even in conduits and canals, how do you use existing water infrastructure to provide power, whether it's for water treatment or irrigation, a whole number of different ways that you could use existing infrastructure for water power.
+- **Whether marine energy is always ten years away:** It is real, with more devices in the water and tidal projects already delivering power in Europe, and the need is for funded demonstrations. Against: David Roberts's comparison with cellulosic biofuels, which stayed ten years out for decades (Jennifer Garson, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0091|Volts ¶91]])
 
-Jennifer Garson
+## Concepts
 
-On the other side of the portfolio, we have marine renewable energy. So while hydropower is probably the oldest form of renewable power — although potentially, arguably wind is too — marine renewable energy is the most nascent form of renewable energy. And that's really looking out to the power of the ocean. Everything from how do we kinetically capture power, how do we use gradients to capture power. So everything from tidal power, wave power, ocean thermal energy conversion, even salinity gradients and even pressure gradients, really looking at a multitude of ways of when you look out at the ocean and see all the power that's contained in it, how do we use different power capture systems to harness multitude of ways that the ocean generates power?
+- [[Conventional Hydropower]]
+- [[Hydropower Relicensing]]
+- [[Pumped Storage Hydropower]]
+- [[Long-Duration Energy Storage]]
+- [[Black Start Service]]
+- [[First-of-a-Kind Plant]]
+- [[Round-Trip Efficiency]]
+- [[Power Marketing Administration]]
 
-David Roberts
+## Entities
 
-Got it. So water on land and water at sea ...
+- [[US Department of Energy]] (agency)
+- Water Power Technologies Office (agency)
+- Jennifer Garson (person)
+- David Roberts (person)
+- [[Federal Energy Regulatory Commission]] (agency)
+- [[US Army Corps of Engineers]] (agency)
+- [[Oak Ridge National Laboratory]] (organization)
+- [[Tennessee Valley Authority]] (agency)
+- Idaho Falls Power (company)
+- [[Infrastructure Investment and Jobs Act]] (law)
+- [[Inflation Reduction Act]] (law)
 
-Jennifer Garson
+## Referenced Sources
 
-Water everywhere.
+- SECURE Water Act Section 9505 assessment of climate effects on [[Conventional Hydropower|hydropower]], [[Oak Ridge National Laboratory]] (report, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0039|Volts ¶39]])
+- [[US Department of Energy|DOE]] study of the hydropower licensing and relicensing process, US Department of Energy (report, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0025|Volts ¶25]])
+- Uncommon Dialogue on hydropower and river conservation, Stanford University (other, [[Volts 2023-04-19 What's going on with hydropower (Transcript)#^p0014|Volts ¶14]])
 
-David Roberts
+## Open Questions
 
-Water everywhere. So let's start then with big dams, because I think this is when you say hydropower, this is what springs to people's minds as sort of the conventional form. I think conventional wisdom is that we've got a lot of big dams in the US creating a lot of power and it's steady and it's good, but that's more or less it. And so this is my first question. It's just do you think we're going to build any more large dams in the US or large, dam-wise, are we basically tapped out?
-
-Jennifer Garson
-
-So that's a really excellent question. I think there's a general agreement that we are not going to be building. Any large dams on existing waterways. I think in terms of large conventional hydropower, we are most likely tapped out. Particularly here, I should say, in the United States. That isn't necessarily true elsewhere across the world.
-
-David Roberts
-
-Right.
-
-Jennifer Garson
-
-We do think about building other big structures like pump storage, but those have been now leaning more towards what we call closed-loop systems, which are two bodies of water connected, but they're usually constructed and fabricated bodies of water. They're not connected to an existing large river. So I think for the United States, we're not going to see any large behind the reservoir, conventional hydropower, big dams built on any of our riverways anytime soon.
-
-David Roberts
-
-Also on the subject, I've heard conflicting things about the carbon emissions of big dams. I feel like there's been some new research lately that shows that those emissions are higher than we thought. Because you're disrupting a bunch of soil, you're creating a pool where things rot and produce methane. So what's our latest state of thinking on the large dams that exist? Are there large dams that exist that we think are less of a carbon asset than we thought, that we think need to be closed down for environmental reasons?
-
-Jennifer Garson
-
-So I think those are actually two separate questions, one is what is the science behind say, methane or reservoir emissions, particularly given vegetation? We are conducting studies right now at the Department of Energy really trying to understand what types of sensors and measurements are needed to either validate or invalidate that as a theory. I think that there's still unsettled research on the magnitude of the impact, also the timing of the impact. So the other thing that we talk about when thinking about reservoir emissions is, if you're talking about vegetation rot at the bottom of a reservoir for a dam or a facility that's been around for a long time, does it still hold that you have emissions or methane challenges? And I think we still need to do more research on both the kind of temporal nature and the magnitude of the problem. It's not to say that we think there's no problem at all or there's a major problem.
-
-I really think it's a critical research question that we are fundamentally trying to address with kind of true scientific method. On the environmental piece, there's obviously been a lot of both discussions and controversy about dam removal. And I would say even ten years ago, it was not a conversation that the hydropower industry was really actively engaged in or even potentially willing to engage in.
-
-Jennifer Garson
-
-But over the last few years, there's been a really interesting kind of convening between the environmental and the hydropower community actually under ... it's called "The Uncommon Dialogue", it was run by Stanford University that was really trying to get together the environmental and hydropower community to have tough conv…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe
+- How much closed-loop [[Pumped Storage Hydropower|pumped storage]] is practical once cost, water, land and transmission are counted?
+- Garson says half of the fleet is federal and that up to about 50% of the fleet is up for relicensing. Is the second figure a share of the whole fleet or only of the non-federal part?
+- How would western output hold up in a drought if reservoirs were already low? [[US Department of Energy|DOE]] was still analyzing this.
+- The transcript gives $110 billion for marine energy in the infrastructure law, with parts of $40 and $70.4. Her complaint about low funding suggests millions were meant. What is the correct figure?

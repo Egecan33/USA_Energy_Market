@@ -7,57 +7,104 @@ duration_min: 13
 episode_url: https://www.texasenergyandpower.com/p/an-interview-with-former-ercot-independent
 transcript: '[[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)]]'
 coverage: free-preview
-status: seed
+guests:
+- Beth Garza
+pillars:
+- transmission-interconnection
+- regional-markets
+- reliability-resilience
+tags:
+- pillar/transmission-interconnection
+- pillar/regional-markets
+- pillar/reliability-resilience
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [!warning] Free preview
 > The publisher's public audio is only the preview of a paid episode, so this transcript stops early. A topic missing here may still be in the full episode.
 
-[[Energy Capital Podcast]] · 2024-01-25 · [Listen](https://www.texasenergyandpower.com/p/an-interview-with-former-ercot-independent) · [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)|Transcript]]
+> Former [[Potomac Economics|ERCOT market monitor]] Beth Garza argues that larger direct-current ties need not bring [[Electric Reliability Council of Texas|ERCOT]] under [[Federal Energy Regulatory Commission|FERC]], and could have helped [[Winter Storm Uri]]'s outages rotate instead of lasting for days.
 
-This is a free preview of a paid episode. To hear more, visit www.texasenergyandpower.com
+[[Energy Capital Podcast]] · 2024-01-25 · Guests: [[Beth Garza]] (Senior fellow; former ERCOT [[Independent Market Monitor]], R Street Institute) · [Listen](https://www.texasenergyandpower.com/p/an-interview-with-former-ercot-independent) · [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)|Transcript]]
 
-For the second episode of the Energy Capital Podcast, I spoke with Beth Garza the former [[Independent Market Monitor]] (IMM) for [[Electric Reliability Council of Texas|ERCOT]] and current Senior Fellow at the R Street Institute.
+## Summary
 
-Throughout the episode, Beth did a great job breaking down complex concepts to make them more easy to understand. We talked about the challenges of the changing supply and demand mix, and how the societal trauma Texans experienced during Uri complicates these problems even more.
+This is a free preview of a paid episode, so it covers only the first part of the conversation. Doug Lewin talks with Beth Garza, who directed [[Electric Reliability Council of Texas|ERCOT]]'s [[Independent Market Monitor|independent market monitor]] for a little over four years until 2019 and is now a senior fellow at the R Street Institute with some private consulting. She explains the role first. Texas lets competition, not regulators, set prices, so someone must check that prices really come from competition and that no one is using market power or manipulating rules. The preview then turns to [[Interconnection|interconnection]] with other grids. Garza says it is feasible and work is under way, although lawmakers took no action on it after Uri. She has in mind larger direct-current ties, not synchronous connections. Existing ties total roughly 1,000 MW in what she calls an 80 GW system, and because [[Federal Energy Regulatory Commission|FERC]] has found that they do not bring ERCOT's wholesale market under its jurisdiction, she thinks bigger ones need not either. She expects the lines to be used mostly to export wind and solar, and to import when Texas is short. Lewin raises the common objection that neighboring regions had no power to spare in Uri. Garza accepts part of it: some rotating outages were unavoidable, since supply was short as far as Ohio. But more import capability, she says, would have helped the outages rotate instead of leaving homes, her own included, dark for days. Topics listed for the full episode, such as the gas system and market design, are not in this preview.
 
-Beth emphasized the need to increase ERCOT’s interconnections to other grids, the legal challenges to doing so, and how increased [[Interconnection|interconnection]] could have helped mitigate past outages. We also talked about who will need to help with the integration of demand side resources and how it can be done. Beth also provided listeners with a helpful explanation of [[Real-Time Co-Optimization|real-time co-optimization]], an incredibly important ERCOT initiative that’s necessary for a well functioning electric market.
+## Why It Matters
 
-Beth and I delved into the dangers of an unwinterized, barely regulated gas system in Texas and how its current set-up undercuts market competition and shortchanges consumers.
+Garza gives the more careful version of a common argument about Uri: ties would not have prevented outages, but could have limited how long each customer went without power. The jurisdiction point is her reading of [[Federal Energy Regulatory Commission|FERC]]'s treatment of small existing ties, not a ruling on larger ones. The preview ends before the parts on gas supply, market design and distributed resources, so it should not be read as her full view.
 
-Of course, given her background as the IMM, we talked about market design and some of the controversial proposals to alter it, including the [[Performance Credit Mechanism]] (PCM) and [[ERCOT Contingency Reserve Service]] (ECRS). We wrapped up our conversation with a discussion of ways the energy industry needs to shift its approach to communicating with the public.
+## Episode Map
 
-I really enjoyed this discussion and hope you do too. This podcast is for paid subscribers only and thus won’t be listed publicly on podcast apps. For details on how to listen to this podcast in your favorite podcast app, please refer to this information from Substack.
+- [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000114|1:14]] **Garza's background:** She describes 40 years in the industry, mostly in the [[Electric Reliability Council of Texas|ERCOT]] market, ending as [[Independent Market Monitor|market monitor]] until 2019.
+- [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000300|3:00]] **What a market monitor does:** The monitor checks that prices in ERCOT's markets reflect competition and not market power or rule manipulation.
+- [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000528|5:28]] **Linking ERCOT to other grids:** Garza calls larger direct-current ties feasible without bringing the wholesale market under [[Federal Energy Regulatory Commission|FERC]].
+- [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000845|8:45]] **Exports, imports and Uri:** Ties would mostly export renewable power, and could have made Uri's outages rotate.
 
-If you like the episode, and I think you will, please don’t forget to recommend, like, and share on Substack, [[Apple]] Podcasts, Spotify, or wherever you listen.
+## Key Claims
 
-I look forward to your feedback on the episode. Thank you for listening and for being a paid subscriber! Transcript and timestamps are below.
+- Electricity markets replace regulatory price-setting with competition, so they need an independent monitor to confirm that prices come from competitive behavior and not from market power or manipulation of market rules. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000425|Energy Capital Podcast 4:25]]; mechanism, high confidence)
+  > ensure that the pricing that we're seeing in the competitive markets operated by [[Electric Reliability Council of Texas|ERCOT]] are indeed the results of competitive activity
+- Texas lawmakers took no real action on connecting ERCOT to other grids in the aftermath of [[Winter Storm Uri]], although Garza thinks more connection is feasible and says work toward it is happening. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000631|Energy Capital Podcast 6:31]]; fact, medium confidence)
+  > there really wasn't any action on [[Interconnection|interconnection]]
+- ERCOT's existing direct-current ties to other grids total roughly 1,000 MW by Garza's unchecked recollection, a tiny fraction of a system of about 80 GW. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000732|Energy Capital Podcast 7:32]]; number, medium confidence)
+  > It's it's a thousand megawatts or so
+- Larger direct-current ties should be possible without putting ERCOT's wholesale market under [[Federal Energy Regulatory Commission|FERC]] jurisdiction, Garza argues, because FERC reviewed the smaller existing ties and found that they do not. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000732|Energy Capital Podcast 7:32]]; opinion, medium confidence)
+  > Those smaller connections have have been reviewed by FERC and have found to not bring us under FERC jurisdiction
+- Garza expects new ties between ERCOT and other regions to be used mostly for exporting Texas wind and solar power, with imports available when the state is short. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000845|Energy Capital Podcast 8:45]]; forecast, medium confidence)
+  > a lot of that capability might be useful for exporting
+- Lack of import capability is what turned Winter Storm Uri from rolling outages on a couple of mornings into a catastrophe in which hundreds of people died, Garza asserts. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000845|Energy Capital Podcast 8:45]]; opinion, medium confidence)
+  > that lack of additional import capability, I assert is what led to the URI turning from just a inconvenience
+- More interconnection would not have spared ERCOT from rotating outages in Uri, because at the worst hours supply was short across the middle of the country, as far as Ohio. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t001105|Energy Capital Podcast 11:05]]; opinion, medium confidence)
+  > there just wasn't enough resources to serve all of the demand
+- Extra imports during Uri would have raised the chance that outages actually rotated among customers instead of staying continuous; Garza's own home was dark for 81 hours. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t001210|Energy Capital Podcast 12:10]]; mechanism, medium confidence)
+  > the opportunity for those outages to actually be rotating, not to be continuous as they were
 
-TIMESTAMPS
+## Numbers
 
-1:58 - About Beth
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Existing direct-current tie capacity between [[Electric Reliability Council of Texas\|ERCOT]] and other grids, from memory | about 1,000 | MW | 2024-01 | ERCOT | Beth Garza | [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000732\|Energy Capital Podcast 7:32]] |
+| Size of the ERCOT system | 80 | GW | 2024-01 | ERCOT | Beth Garza | [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t000732\|Energy Capital Podcast 7:32]] |
+| Hours Garza's own home was without power in [[Winter Storm Uri]] | 81 | hours | 2021-02 | ERCOT | Beth Garza | [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t001105\|Energy Capital Podcast 11:05]] |
 
-3:32 - The role and responsibilities of the Independent Market Monitor
+## Mental Models
 
-5:57 - Understanding and managing the challenge of a changing supply mix combined with increasing demand
+- **A grid bigger than the weather:** Size transmission so that it reaches beyond the footprint of a single storm. Regions that are not all stressed at the same time can then support each other. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t001002|Energy Capital Podcast 10:02]])
+- **Prevented or only shortened:** When asking whether an investment would have helped in a disaster, separate avoiding the outage from limiting how long each customer is dark. An asset can fail the first test and still pass the second. (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t001105|Energy Capital Podcast 11:05]])
 
-13:54 - Real time [[Co-Optimization|co-optimization]]: what it is and why it’s important
+## Disagreements
 
-19:13 - ERCOT and interconnection with other grids
+- **Whether more [[Interconnection|interconnection]] would have helped in [[Winter Storm Uri]]:** It would not have prevented rotating outages, but would have brought in more supply and helped them rotate instead of lasting for days. Against: The common claim, raised by host Doug Lewin, that ties were useless because neighboring regions also lacked power (Beth Garza, [[Energy Capital Podcast 2024-01-25 An Interview with Former ERCOT Independent Market Monitor Beth Garza (Transcript)#^t001105|Energy Capital Podcast 11:05]])
 
-24:00 - How increased interconnection could have changed the outcomes during [[Winter Storm Uri]]
+## Concepts
 
-28:45 - Natural gas system
+- [[Independent Market Monitor]]
+- [[Market Power Mitigation]]
+- [[Direct Current Tie]]
+- [[High-Voltage Direct Current Transmission]]
+- [[Federal-State Jurisdictional Divide]]
+- [[Interregional Transmission Planning]]
+- [[Firm Load Shed]]
 
-36:20 - The role and potential of smaller distributed energy resources as a competitive force in the market
+## Entities
 
-42:30 - Do we need a new entity to be a distribution system operator (DSO), or could utilities or ERCOT play that role?
+- [[Electric Reliability Council of Texas]] (market)
+- [[Federal Energy Regulatory Commission]] (agency)
+- R Street Institute (organization)
+- [[Winter Storm Uri]] (event)
+- Beth Garza (person)
+- Doug Lewin (person)
 
-46:00 - Texas’s market design and ideas for improvement, including discussion of PCM
+## Open Questions
 
-53:10 - Discussion of the ERCOT Contingency Reserve Service (ECRS) and the IMM’s analysis of its costs
-
-59:52 - Conservation calls and shifting public communications strategies
+- Would [[Federal Energy Regulatory Commission|FERC]] treat ties of several gigawatts the same way it treated [[Electric Reliability Council of Texas|ERCOT]]'s small existing ones?
+- Who would pay for larger direct-current ties, and would ERCOT or its neighbors receive most of the benefit?
+- How much import capability would have been enough to make Uri's outages rotate?

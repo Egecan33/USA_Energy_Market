@@ -6,78 +6,156 @@ date: '2023-06-21'
 duration_min: 71
 episode_url: https://www.volts.wtf/p/volts-podcast-jesse-morris-on-building
 transcript: '[[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)]]'
-status: seed
+guests:
+- Jesse Morris
+pillars:
+- storage-flexibility
+- grid-fundamentals
+- data-analytics
+- wholesale-design
+- environmental-markets
+tags:
+- pillar/storage-flexibility
+- pillar/grid-fundamentals
+- pillar/data-analytics
+- pillar/wholesale-design
+- pillar/environmental-markets
+signal: 3
+sources:
+- '[[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Volts]] · 2023-06-21 · [Listen](https://www.volts.wtf/p/volts-podcast-jesse-morris-on-building) · [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)|Transcript]]
+> Energy Web's Jesse Morris argues that home batteries, EVs and solar are underused because grid operators cannot see or trust them, and that a shared open-source digital identity for each device should come before market design.
 
-In this episode, Jesse Morris of international nonprofit Energy Web discusses his group’s work toward building a transparent and trusted “operating system” for distributed energy resources, with an end goal of enabling a more sophisticated and resilient energy grid.
+[[Volts]] · 2023-06-21 · Guests: [[Jesse Morris]] (Chief executive, Energy Web) · [Listen](https://www.volts.wtf/p/volts-podcast-jesse-morris-on-building) · [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)|Transcript]]
 
-(PDF transcript)
+## Summary
 
-(Active transcript)
+David Roberts interviews Jesse Morris, head of the nonprofit Energy Web, about a missing layer of software in the grid. Although published in June 2023, the conversation appears to date from 2022, since Morris refers to 2022 as the present. The problem is visibility. Utilities read a meter but do not know what sits behind it, so [[Behind-the-Meter Solar|rooftop solar]] looks like falling demand and demand becomes harder to predict. In parts of Australia, operators need to switch off exporting solar systems and mostly lack a tool to do it. Meanwhile the devices earn little: Morris counts at least eight programs in California with no common protocol, and says batteries bought to cut demand charges sat unused 95% of the time. Energy Web's answer is a digital identity for each device, customer and company, like a passport, with a fingerprint of that identity stored on a blockchain so that rival organizations can trust it without one central database. Morris is modest about the technology, joking that the group found 200 ways not to use it. The lead project is a data exchange in Australia with the market operator and four aggregators, meant to let devices serve both the local network and the wholesale market without being counted twice. He concedes there is no five-year record. On market design, he says the software fits either model, but he leans toward local markets run at the distribution level over direct wholesale bidding by millions of devices, without claiming to know which will win. He also wants regulators to make utilities map the devices on their networks before writing resource plans. [[Frequency Regulation|Regulation]], which he says also has to change, gets little detail, and his group sells services built on the software it promotes.
 
-Text transcript:
+## Why It Matters
 
-David Roberts
+It names a practical barrier behind the slow growth of [[Virtual Power Plant|virtual power plants]] and [[FERC Order 2222|Order 2222]] participation: no shared record of which device is enrolled where. The case for visibility does not rest on the blockchain, and Morris says he does not mind whether his group or another builds the shared system. Later results from the Australian pilot would be the real test.
 
-Recent years have seen an explosive rise in distributed energy resources (DERs) — energy devices that are located “behind the meter,” on the customer side, like solar panels, batteries, electric vehicles (EVs), and smart appliances.
+## Episode Map
 
-Distributed energy has the potential to change the grid for the better, making it cleaner and more resilient, but as things stand, there’s a problem.
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0005|¶5]] **What counts as a [[Distributed Energy Resource|distributed resource]]:** Any device that uses, stores or makes electricity and can be flexed, mostly out of the utility's sight.
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0010|¶10]] **The cost of not seeing:** Hidden devices make demand less predictable, and some operators cannot turn off surplus solar.
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0021|¶21]] **Rules and technology both lag:** Morris splits the barriers in two and works on the technology one.
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0035|¶35]] **Digital identities:** Each device, person and company gets a passport-like identity that others can check.
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0058|¶58]] **What the blockchain is for:** It anchors identities so that many organizations can trust them without a central database.
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0069|¶69]] **Australia as the test case:** A data exchange links distribution utilities, aggregators and the market operator.
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0098|¶98]] **Certificates, bitcoin miners and [[Hourly Matching|hourly matching]]:** The same tracking is applied to renewable certificates and 24/7 claims.
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0114|¶114]] **Wholesale bidding or local markets:** Millions of bidders may overwhelm wholesale clearing, which favors markets at the distribution level.
+- [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0129|¶129]] **Distributed or central:** Morris wants utilities to count devices first and expects the mix to vary by region.
 
-Consider an EV. The customer has a relationship to it, a way to see its capacity and behavior; it wants to operate the EV in a way that best serves their own transportation needs. The aggregator — an entity that gathers DERs and treats them as a single entity, to sell their services — has a different relationship with the EV; it wants to operate the EV to meet contractual requirements. The distribution utility has a different relationship; it wants to operate the EV to maintain grid stability. And the market manager ([[Independent System Operator|ISO]]) has yet a different relationship; it wants to operate the EV in the way that best serves the market.
+## Key Claims
 
-All these entities want different things from the EV, but they’ve all built bespoke systems to track it — systems that do not communicate with one another. Consequently, most DERs are wildly underutilized.
+- Generation and storage behind the meter make a utility's demand harder to predict, because solar output looks like falling demand and the utility cannot see batteries or shifted consumption. (David Roberts, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0010|Volts ¶10]]; mechanism, high confidence)
+  > suddenly demand is just becoming less predictable for the utilities
+- In parts of Australia so much [[Behind-the-Meter Solar|rooftop solar]] is exported that grid operators need to [[Signal Energy|signal]] inverters to shut off, and in most cases they lack the tool to do it. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0011|Volts ¶11]]; fact, medium confidence)
+  > need a tool to be able to communicate directly with smart inverters and shut off those solar systems
+- Utilities have little reason to welcome customer-owned solar and batteries, because they earn by building infrastructure themselves and make nothing on what customers build. (David Roberts, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0023|Volts ¶23]]; mechanism, high confidence)
+  > To the extent customers build it, utilities don't make any money off the building of it
+- California had at least eight separate programs paying distributed resources for grid services, and none shared an underlying protocol or technology, by Energy Web's count. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0026|Volts ¶26]]; fact, medium confidence)
+  > there are at least eight different programs for [[Distributed Energy Resource|DER]] to provide some level of service
+- Energy Web gives every device, customer, aggregator and utility a digital identity, then adds facts such as who installed the device and which markets it may join, so that several operators can rely on the same record. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0035|Volts ¶35]]; mechanism, high confidence)
+  > basically every one of these DERs gets an identity
+- In this design the blockchain holds only a digital thumbprint of each identity, not the data itself, which lets separate companies verify a device without sharing one central and hackable database. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0060|Volts ¶60]]; mechanism, medium confidence)
+  > a digital thumbprint of that identity sits on the blockchain
+- Sending data from 100 million devices every two seconds, as [[Frequency Regulation|frequency regulation]] might need, runs into scaling limits, so most of Energy Web's applications use data shared every 5 to 15 minutes. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0037|Volts ¶37]]; mechanism, medium confidence)
+  > 100 million of those things need to send some data every 2 seconds to the [[California Independent System Operator|California ISO]]
+- Aggregators of distributed resources differ widely in ability: some control devices through a close digital link, while others still send customers text messages. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0052|Volts ¶52]]; fact, medium confidence)
+  > Other aggregators are still sending text messages
+- [[RMI]] analysis that Morris worked on found that commercial batteries bought to avoid demand charges sat unused for 95% of the year, mainly because they were not allowed to earn money in other markets. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0073|Volts ¶73]]; number, medium confidence)
+  > state of the art batteries were sitting unused for 95% of the year
+- Energy Web was building a data exchange with Australia's market operator, distribution utilities and four aggregators so that devices can sell local network services and bid into the wholesale market without the two uses conflicting. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0071|Volts ¶71]]; fact, high confidence)
+  > We have four aggregators on board and we're working directly with AEMO
+- Batteries bidding into Australia's frequency services were so successful that the services are no longer worth much; Roberts adds that such ancillary markets are shallow. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0083|Volts ¶83]]; mechanism, high confidence)
+  > the value of those services in Australia are not that high
+- The proceedings behind [[FERC Order 2222]] were almost entirely legal and regulatory, with little discussion of the technology needed to make distributed resources visible and trusted, in Morris's experience of contributing to them. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0081|Volts ¶81]]; opinion, medium confidence)
+  > There's such little discussion of the technology, which I find really disappointing
+- Some US utilities resist relying on distributed resources by arguing that they are not reliable enough to balance a grid; Energy Web's strategy is to answer with near real-time visibility and, where customers allow it, control. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0021|Volts ¶21]]; fact, medium confidence)
+  > a grid largely relying on DERs to help balance the grid, instead of centralized thermal plants, just isn't reliable enough
+- Corporate claims of round-the-clock clean power are hard to check because the step that matches hourly load with hourly generation usually sits inside a private dashboard. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0107|Volts ¶107]]; mechanism, medium confidence)
+  > the big thing that is very not transparent is the matching
+- A [[Data Center|data center]] or bitcoin miner in California can buy unbundled renewable certificates from another US region and claim to be 100% renewable, whatever power it actually uses. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0102|Volts ¶102]]; mechanism, high confidence)
+  > buy a bunch of [[Renewable Energy Certificate|RECs]] that are totally unbundled from your actual power consumption
+- If hundreds of millions of devices bid directly into a wholesale market, the market clearing calculation becomes a challenge, which is one reason Morris leans toward local markets run at the distribution level. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0118|Volts ¶118]]; opinion, medium confidence)
+  > it feels like it is a better fit for the direction that the grid is evolving
+- Regulators should require utilities to count the distributed devices on their networks, and what each can provide, before they prepare an [[Integrated Resource Plan|integrated resource plan]]. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0130|Volts ¶130]]; opinion, medium confidence)
+  > you need to figure out how many DERs are on your network
+- Coordinated distributed resources should be able to cut 20 to 25% off [[Peak Demand|peak demand]], Morris suggests, though he says he does not have the specific numbers. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0122|Volts ¶122]]; number, low confidence)
+  > we should be able to shave 20% to 25% off of these peak moments
 
-This can not last. Confusion and crossed wires will only grow with distributed energy. What the world needs is a common, transparent, trusted way to track DERs, their capacity and interaction with the grid.
+## Numbers
 
-That is what Energy Web, an international nonprofit, aims to provide: “an operating system for DERs” that will assign each [[Distributed Energy Resource|DER]] a record on the blockchain (yes, the blockchain), allowing all interested entities to have a common source of information and tracking.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| California programs that pay distributed resources for grid services, with no common protocol | at least 8 | programs | 2022 | California | Jesse Morris | [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0026\|Volts ¶26]] |
+| Share of the year commercial demand-charge batteries sat unused, [[RMI]] analysis | 95 | percent |  |  | Jesse Morris | [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0073\|Volts ¶73]] |
+| Share of Australian homes with [[Behind-the-Meter Solar\|rooftop solar]], as Morris recalls | about half |  | 2022 | Australia | Jesse Morris | [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0069\|Volts ¶69]] |
+| Interval of data sharing in most Energy Web applications | 5 to 15 | minutes | 2022 |  | Jesse Morris | [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0039\|Volts ¶39]] |
+| Possible peak reduction from coordinated distributed resources, rough guess | 20 to 25 | percent |  | California | Jesse Morris | [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0122\|Volts ¶122]] |
 
-I am a bit of a skeptic of toward blockchain hype, but this seems like an excellent use of it, which could unlock a much more sophisticated and resilient grid. I’m eager to talk to Energy Web CEO Jesse Morris about what the product is, how it can help DERs, and where we might see it adopted next.
+## Mental Models
 
-Alright, then. With no further ado, Jesse Morris of Energy Web. Thanks for coming to Volts.
+- **Protocol before market:** Settle how devices identify themselves and exchange data before arguing over which market design is best. Roberts cites the analogy from an Energy Web paper: the reverse order is like debating Gmail against Hotmail before email has a common protocol. (David Roberts, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0025|Volts ¶25]])
+- **One plus one equals two:** A device that serves both the local network and the wholesale market should be paid for both, but only for what it really delivers to each. A shared record is what prevents counting the same service twice. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0067|Volts ¶67]])
+- **Start from fact:** Before debating distributed against central power, measure what is already connected and what it can do. Models can then find the best mix, which will differ by region. (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0130|Volts ¶130]])
 
-Jesse Morris
+## Predictions
 
-Thank you for having me. Looking forward to the conversation.
+- [ ] Combined battery capacity in electric vehicles will eventually far exceed that of home and commercial batteries. (David Roberts, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0076|Volts ¶76]])
+  > the batteries in EVs are, cumulatively, going to absolutely dwarf any other kind of battery
 
-David Roberts
+## Disagreements
 
-You know, I want to get into the nuts and bolts of Energy Web, but I feel like we should do a little background, a little scene setting, a little contexting. So let's start, then, because Energy Web is, I think, primarily a way of solving the problems, some of the problems posed by distributed energy. And so I don't want to assume too much background knowledge on the part of listeners. So why don't you just really quickly sort of tell us what qualifies as distributed energy? What's the sort of technical definition of distributed energy? What is it? How much of it is there? How much is coming on board? And what challenge does it pose to the grid?
+- **Whether distributed resources are reliable enough:** Near real-time visibility and permitted control can prove that they are. Against: Key people at some utilities, especially in the US, who say a grid balanced largely by distributed resources is not reliable enough (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0021|Volts ¶21]])
+- **What should come first for distributed resources:** A shared technical layer has to exist before programs and market rules can work. Against: The California and [[FERC Order 2222]] processes, which set rules first and left coordination for later (Jesse Morris, [[Volts 2023-06-21 Volts podcast Jesse Morris on building an operating system for distributed energy (Transcript)#^p0081|Volts ¶81]])
 
-Jesse Morris
+## Concepts
 
-So I think that is a very accurate statement, in terms of our primary focus at Energy Web and the problems we're trying to solve. For us, distributed energy, and I'll add the additional word on here, distributed energy resources. What are we talking about there, at least in kind of Energy Web's world? So we're really talking about any kind of electricity using, storing, or generating device. So that could range from a battery in a home, a battery in a commercial and industrial building, an electric vehicle, a charge point, a heat pump, any kind of load that can be flexed over time.
+- [[Distributed Energy Resource]]
+- [[DER Aggregation]]
+- [[Virtual Power Plant]]
+- [[Demand Response]]
+- [[Behind-the-Meter Solar]]
+- [[Behind-the-Meter Storage]]
+- [[Renewable Curtailment]]
+- [[Averch-Johnson Effect]]
+- Device Digital Identity
+- [[Frequency Regulation]]
+- [[Ancillary Service Saturation]]
+- [[Revenue Stacking]]
+- [[Hourly Matching]]
+- [[Renewable Energy Certificate]]
+- [[Unbundled Renewable Energy Certificate]]
+- Distribution System Operator
+- [[Integrated Resource Plan]]
+- [[Load Flexibility]]
+- [[Flex Alert]]
 
-So our definition of distributed energy resources, at least in terms of the work that we're doing, is actually quite broad. And if I think about the challenges and opportunities there, these are things that anyone working kind of under the broad umbrella of the energy transition, especially you, David, would be super familiar with. We know that in many grids around the world, we're undergoing one of the biggest shifts in the 100+ year history of the grid. More and more customers are adopting these distributed energy resources. Again, I'm sitting here in California, massive amounts of [[Behind-the-Meter Solar|rooftop solar]] coming online.
+## Entities
 
-The model three is the fastest selling and the best selling automobile in the state. So all of these distributed energy resources, in some places, are presenting problems. We do a lot of work in Australia, where they have too much solar at specific times of the day. It's literally backfeeding into the transmission system. It's unbelievable. But then we also are in places where those same resources can provide immense value to the grid. My electric vehicle can help reduce [[Transmission Congestion|congestion]] at certain times of the day to prevent our overhead lines from overheating and starting more wildfires. So a little bit of the context about what we're focused on.
+- Energy Web (organization)
+- [[RMI]] (organization)
+- Australian Energy Market Operator (market)
+- [[California Independent System Operator]] (market)
+- [[PJM Interconnection]] (market)
+- [[FERC Order 2222]] (law)
+- Volkswagen (company)
+- Jesse Morris (person)
+- David Roberts (person)
+- Amory Lovins (person)
 
-David Roberts
+## Open Questions
 
-As I've thought about distributed resources over the years, I think, in the beginning, most people are, I think intuitively, most people still just think solar panels, and kind of batteries, sort of the generating and storing of energy. But as you note, any energy consuming device in the house that can be controlled, really counts as an energy resource, as a distributed energy resource. So, like your water heater. Very sort of banal household appliances, we're kind of starting to think about them now as energy resources, which is really a new way of looking at things. But the one piece about distributed energy that I think is worth adding is that all these devices that you're talking about are what's called "behind the meter", which means from the utility's point of view, the utility comes and reads your meter, and that's how much energy you use.
-
-So it does not know what is going on behind the meter. I think a key part of this is just that these distributed energy resources are operating largely out of sight of utilities.
-
-Jesse Morris
-
-Exactly. That is the problem that we're trying to solve at Energy Web. We are trying to make it possible for all of these devices to be seen and be able to communicate by these utilities. And maybe a little context there. My background. I worked at [[RMI]], or Rocky Mountain Institute, for about ten years. And my tenure there, I can't tell you how many times I walked into a boardroom or with some executives at a utility or another energy company, and we had these beautiful charts and models showing how much money different companies could make by taking all of these distributed energy resources and bidding them into wholesale markets, and eventually, with regulations changing, bidding them into local, I'd call them "distribution markets" for electricity run by local utilities.
-
-And the charts were beautiful, the performers are beautiful, but you had to make two pretty fundamental assumptions. One, that regulations would continue to evolve, which as you know, is ...
-
-David Roberts
-
-Not always something you can bet on.
-
-Jesse Morris
-
-Exactly. But the second thing, and this is why I spun Energy Web, myself and several other colleagues at RMI spun Energy Web out, is it was very clear to pull off any of these business models we were talking about, software was going to be needed. And these utilities, it's not an innovative place necessarily. Building software means using Zoom in a lot of cases. So that's really where this came from. We said, "Well, wait a minute, can we start a new organization to build open source software to crack this problem of giving grid operators visibility into these assets that sit behind the meter?"
-
-David Roberts
-
-Yeah. And one more thing to add, maybe, you're referring to the many potential benefits that could come, if these things are seen and coordinated in some rational way. But I just want to emphasize one last time before we move on, that from the utilities poi…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe
+- What did the cost-benefit study of the Australian data exchange find, and did it become standard practice?
+- Would a shared registry without a blockchain do the same job at lower cost?
+- Who should run a common device registry in the US: utilities, grid operators, states or a nonprofit?
+- At how many devices does direct wholesale bidding become impractical to clear?

@@ -23,7 +23,7 @@ market data, and the tools in the products lane turn that data into decisions pe
 | 1 | PUDL backend for EIA-930 and FERC EQR, so PJM data comes without a member key (done 2026-12-28) | PJM hourly load and EQR prices load and match a published day |
 | 1 | EIA API key wiring and a daily snapshot of datasets that lose old versions (built 2026-12-28; the schedule is not switched on) | A snapshot ledger under `data/cache/usgrid/` with dated vintages |
 | 3 | Primary-source audits of the lessons (#3): 70 of 71 verified on 2026-12-28; `muzayedesiz-yeterlilik` waits for a CPUC document | Lessons move from `draft` to `verified` one by one |
-| 4 | Mine the next batches from `kb mined todo` (about 1,238 episodes and 393 documents) | `kb mined validate --all` passes |
+| 4 | Mine the next batches from `kb mined todo` (434 episodes and 393 documents) | `kb mined validate --all` passes |
 | 4 | Weekly feed sync and ASR as a scheduled job | New episodes reach the vault without a manual run |
 
 ## Q1 2027: settlement and the first products

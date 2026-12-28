@@ -6,144 +6,160 @@ date: '2025-12-14'
 duration_min: 38
 episode_url: https://www.texasenergyandpower.com/p/flexibility-driving-reliability-and
 transcript: '[[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)]]'
-status: seed
+guests:
+- Matt Boms
+- Doug Lewin
+pillars:
+- storage-flexibility
+- retail-affordability
+- regional-markets
+- demand-load-growth
+- reliability-resilience
+tags:
+- pillar/storage-flexibility
+- pillar/retail-affordability
+- pillar/regional-markets
+- pillar/demand-load-growth
+- pillar/reliability-resilience
+signal: 2
+sources:
+- '[[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2025-12-14 · [Listen](https://www.texasenergyandpower.com/p/flexibility-driving-reliability-and) · [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)|Transcript]]
-
-This episode is a little different.
-
-As I wrote on Friday: this is both a transition and an expansion. Several folks will be stepping up to use this platform and I couldn’t be more excited to hear what comes next.
-
-A platform, now with more places to stand
-
-Archimedes said: “Give me a place to stand and I will move the Earth.” This podcast will become a platform for more people to stand.
-
-The podcast is moving into a multi-host format, and one of those new voices is Matt Boms, Executive Director of the Texas Advanced Energy Business Alliance (TAEBA). Matt has been a leader on some of the most important energy work in Texas: distributed energy resources, affordability, energy waste reduction, grid flexibility, and much more.
-
-How I got “bit by the bug”
-
-Matt asked how I got into energy. The real answer is, slowly and then all at once.
-
-My early work in energy policy was at the Texas Legislature, in a stretch (2005 to 2009) when a lot was happening and the instincts to build and expand were strong.
-
-That period mattered because it shaped a belief I still hold today: Texas works best when we put pragmatism above ideology. Texas is a place to build and do big things.
-
-The next frontier is the grid edge
-
-One of the big themes in this conversation with Matt is that the “cheap electrons” story is true on the generation side, but bills keep climbing because transmission and distribution costs keep rising.
-
-So if we’re serious about affordability, we have to talk about the distribution grid, and the tools that can help us defer (or avoid) some of the costs associated with building out the grid. We’re still going to spend a lot but can we avoid some of it?
-
-That’s where distributed energy resources (DERs) come in, and where Texas has a real opportunity to lead.
-
-Matt and TAEBA recently looked at what DERs could do in [[Oncor Electric Delivery|Oncor]]’s territory. The numbers are big, but here’s the one that sticks: about $279 per family per year in savings. If you want a sense of how big a difference that would make for many Texans, check out my discussion with Margo Weisz of the Texas [[Energy Insecurity|Energy Poverty]] Research Institute:
-
-There are two core value buckets behind these savings:
-
-* Wholesale market value (DERs competing through aggregation, the work [[Electric Reliability Council of Texas|ERCOT]] is already moving through)
-
-* Transmission and distribution deferral or avoidance (often the larger, currently under-valued piece)
-
-If we get the policy design right, DERs can help lower system costs, enable [[Load Growth|load growth]], and reduce the pressure that shows up on people’s bills.
-
-Final Thoughts
-
-If you’ve been listening for a while, let the new team (more announcements on that soon) know what topics you want them to cover next.
-
-The next chapter is going to be great. I can’t wait to listen!
-
-Energy Capital is produced by ClarityForge Studios.
-
-Timestamps
-
-* 00:00 – Introduction
-
-* 02:30 – Matt asks his first question!
-
-* 04:00 – Doug’s first energy experiences
-
-* 05:30 – * Beginner’s mind *
-
-* 07:00 – Politicization of energy, what brings us together,
-
-* 10:00 – The need to look for similarities first
-
-* 14:00 – How do we meet Texas’ rapid demand growth? (Here’s the slide I was referring to:)
-
-* 16:00 – How do we continue to grow the economy and electric demand?
-
-* 18:00 – Distributed energy resources
-
-* 20:00 – Matt’s work on demand side
-
-* 23:00 – Distributed batteries can last a lot longer than an hour or two!
-
-* 25:00 – The TAEBA study showing $2,000 savings per family in DFW from DERs. More on T&D cost avoidance and deferral here:
-
-* 29:00 – The potential for Texas leadership
-
-* 32:00 – What does Matt want to cover next?
-
-* 32:00 – The under-discussed part of the [[Texas Energy Fund]]: the Texas Backup Power Package Program for critical facilities
-
-* 36:00 – Matt’s thank you, Doug’s excitement to stop talking and start listening!
-
-Resources
-
-Guest & Company
-
-* Matt Boms - LinkedIn
-
-* Texas Advanced Energy Business Alliance (TAEBA) - LinkedIn
-
-Company & Industry News
-
-* The Value of Integrating Distributed Energy Resources in Texas’ Oncor Territory
-
-* New Study Finds Oncor Customers Could Save $8.5 Billion With DERs
-
-* Texas Energy Fund, Backup Power Package Program
-
-Transcript
-
-Doug Lewin (00:04.526)
-
-Welcome back to the Energy Capital podcast. I’m your host, Doug Lewin. Today’s episode is a little different. The platform is expanding into a multi-host format. I’m really excited about these changes. I cannot wait to be a listener to this podcast and hear where it’s going. I’ve been working with your new hosts and there are several on the issues and topics and speakers they’re going to be inviting and I could not be more excited.
-
-Doug Lewin (00:33.504)
-
-about where this is gonna go. I put out a post this morning at the Texas Energy and Power newsletter called It’s a Transition and an Expansion. And that is exactly what it is. Change can be hard, but change can also be really good. And this is an opportunity for a lot of folks to use the platform that I have helped to build. There’s a famous quote from Archimedes where he says, give me a place to stand and I’ll move the earth.
-
-Doug Lewin (01:03.768)
-
-You all, dear listener, come on, it’s the Energy Capital podcast. Y’all, dear listeners, have given me a place to stand, given me a voice, and I’m deeply, deeply grateful for that. Now, other folks are gonna have this place to stand to move the Earth. Stand with them, help them through this transition and expansion, and I know you’re gonna be really excited to hear what comes next. So today, again, this is a little different.
-
-Doug Lewin (01:31.2)
-
-and thrilled to introduce one of the new voices who will be carrying this work forward. That’s Matt Bombs. Matt is the executive director of the Texas Advanced Energy Business Alliance, TABAA for short. They do some great work in Texas and Matt has done some great work, particularly around distributed energy resources. He was part of that aggregated [[Distributed Energy Resource|distributed energy resource]] task force that has had a lot of success in Texas. He’s also part of the advisory committee on the backup power package program I talk a lot about. He was instrumental
-
-Doug Lewin (02:00.138)
-
-in getting the Texas Energy Waste Advisory Committee established here in Texas. So he’s done a lot of great work. He is an expert in his own right. He is very interested and curious about all this stuff, just like I am. And I’m thrilled that he’s one of the people that is going to be stepping onto this platform. So what you’re here today is me interviewing Matt and Matt interviewing me. A little bit of a retrospective looking back. I hope you enjoy this episode and I hope you enjoy all the episodes going forward.
-
-Doug Lewin (02:28.364)
-
-I can’t wait to listen myself and I know you’re gonna like what comes next. So with that, thanks for listening and let’s jump in.
-
-Matt Boms (02:43.352)
-
-Hi everybody, I’m Matt Bombs and I’m here with Doug Lewin on the Energy Capital podcast. Doug, it’s great to have you here on the podcast that you built. And now that I’m hosting the podcast with a few of my very talented and brilliant colleagues, it’s just a great opportunity to pick your brain and to hear more from you. I really do want to hear more about your story and how you first got into energy. What was the key factor that really brought you into this industry and how did you first get started?
-
-Doug Lewin (03:11.522)
-
-Yeah, Matt, before I jump into that, just want to say how thrilled I am to be able to take this platform that I think really is reaching a lot of people that are really interested in Texas energy. Texas is such a dynamic place and you’re such an important part of that ecosystem. And I’m thrilled that you’re excited to step into this role, like you mentioned with some others. So, you know, we, often joke in the energy world about energy transition and energy expansion. This is both, it’s going to be an energy transition and an expansion.
-
-Doug Lewin (03:41.154)
-
-You know, with, new hosts coming in and there’ll be multiple of them that’ll allow more exploration. And I’m just so thrilled you’re in that mix. So thanks, Matt. So to answer your question, it’s something I’ve talked about a littl…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+> In a host handover, Doug Lewin and Matt Boms argue that Texas needs demand-side flexibility beside new supply, and that most of the value of distributed resources, avoided grid spending, goes unpaid in [[Electric Reliability Council of Texas|ERCOT]].
+
+[[Energy Capital Podcast]] · 2025-12-14 · Guests: [[Matt Boms]] (Executive director; incoming podcast host, Texas Advanced Energy Business Alliance), [[Doug Lewin]] (Founder and outgoing host of the podcast; author of the Texas Energy and Power newsletter, Texas Energy and Power) · [Listen](https://www.texasenergyandpower.com/p/flexibility-driving-reliability-and) · [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)|Transcript]]
+
+## Summary
+
+Doug Lewin hands the Energy Capital Podcast to several new hosts, and he and Matt Boms, executive director of the Texas Advanced Energy Business Alliance (TAEBA), interview each other. The first part is about Lewin's career and about keeping energy out of partisan fights; both credit the competitive market for the state's renewable growth. On [[Load Growth|load growth]] Lewin names three needs: keep the price signals that attract new solar, storage and gas, build transmission such as the 765-kilovolt system, and use the demand side. He cites an Aurora study for [[Electric Reliability Council of Texas|ERCOT]] in which the only scenario with no [[Firm Load Shed|load shed]] in tested extreme weather was the one with very high [[Data Center|data center]] growth, because the study assumed data centers brought their own generation and 60% of them were flexible. Boms says the grid is not yet flexible enough for the load that is coming, and that batteries, generators and thermostats are not paid what they are worth in the roughly 1% of hours that matter. TAEBA's study of [[Oncor Electric Delivery|Oncor]]'s territory puts potential savings from distributed resources at about $2,000 per ratepayer over ten years. Part of the value comes from the wholesale market, where ERCOT's aggregation project is advancing. The larger part is deferred transmission and distribution, which Boms says has no value assigned to it today. Lewin adds that generation costs have been flat to falling while wires costs rise, and that distribution is the biggest driver of higher bills. The episode ends with the $1.8 billion backup power program for critical facilities such as nursing homes, which Boms hopes will launch in 2026.
+
+## Why It Matters
+
+It states the advocates' case in Texas clearly: the energy market already gives distributed resources a path to revenue, but the regulated wires side does not, and that is where they say most of the savings are. The savings figures come from a study published by Boms's own advanced energy business alliance, so its assumptions deserve a check before they are quoted.
+
+## Episode Map
+
+- [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t000004|0:04]] **A handover to several hosts:** Lewin introduces Boms and explains that the podcast will continue with more than one host.
+- [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t000409|4:09]] **Lewin's start in Texas energy policy:** He recalls the 2005 to 2009 legislature, the transmission expansion known as CREZ and an efficiency bill.
+- [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t000736|7:36]] **Politics and common ground:** Both argue that competition and shared goals make energy less polarized than other subjects.
+- [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001310|13:10]] **Meeting [[Load Growth|load growth]]:** Lewin cites an Aurora study and names supply, transmission and the demand side as the three needs.
+- [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002026|20:26]] **Flexibility and distributed resources:** Boms says small resources are not paid for their value in the few hours that matter.
+- [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002516|25:16]] **The [[Oncor Electric Delivery|Oncor]] study and the missing wires value:** Boms breaks the estimated savings into wholesale value and deferred transmission and distribution.
+- [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t003302|33:02]] **Backup power for critical facilities:** Boms describes the $1.8 billion program for solar, battery and generator packages, or electric school buses.
+
+## Key Claims
+
+- In an Aurora study for [[Electric Reliability Council of Texas|ERCOT]] on a proposed reserve service, the only scenario with zero [[Firm Load Shed|load shed]] in weather like the December 2022 winter storm or the 2023 heat wave was very high [[Data Center|data center]] growth, as Lewin recalls it. (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001434|Energy Capital Podcast 14:34]]; fact, medium confidence)
+  > There’s only one that had zero rolling outages. And that was the very high [[Computational Load|data center load]] growth scenario
+- The zero-outage result in Aurora's ERCOT study depended on its assumptions: data centers bring their own generation and 60% of them are flexible. (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001434|Energy Capital Podcast 14:34]]; mechanism, medium confidence)
+  > data centers are bringing their own generation and 60 % of them have flexibility in them
+- ERCOT's queue of gas projects has tripled in 18 months, which Lewin reads as the competitive market responding to price signals from new demand. (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001647|Energy Capital Podcast 16:47]]; fact, medium confidence)
+  > The gas queue has tripled in the last 18 months because those signals are coming from the new demand
+- [[Transmission Congestion|Transmission congestion]] is a reliability problem as well as a cost, because generation that cannot reach load does not help, as south of San Antonio in recent years. (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001647|Energy Capital Podcast 16:47]]; mechanism, high confidence)
+  > If you’ve got generation in a part of the state and you can’t move it to where it’s needed, you got reliability problems
+- ERCOT's board approved the eastern half of a [[765-Kilovolt Transmission|765-kilovolt transmission]] system on the day this episode, released on December 14, 2025, was recorded. (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001806|Energy Capital Podcast 18:06]]; fact, high confidence)
+  > the ERCOT board approved the building of the Eastern half of the 765 system
+- Choosing between more supply and demand-side resources is a false choice: with rapid [[Load Growth|load growth]] Texas will likely end up short if it picks only one. (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001806|Energy Capital Podcast 18:06]]; opinion, medium confidence)
+  > if you choose one or other of those things, you’re probably going to end up short
+- The ERCOT grid is not yet flexible enough for the load that is coming, and price volatility in heat waves and winter storms is a sign of it, according to Boms, who leads an advanced energy trade group. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002151|Energy Capital Podcast 21:51]]; opinion, medium confidence)
+  > I don’t think that we’re at a point now in ERCOT where we can say our grid is sufficiently flexible to meet all of the load that’s coming
+- Batteries, backup generators and smart thermostats in Texas are not paid for what they provide in the small share of hours, perhaps 1% of the year, when the grid needs them most. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002151|Energy Capital Podcast 21:51]]; opinion, medium confidence)
+  > There’s no reason we shouldn’t be valuing [[Battery Energy Storage System|battery storage]] or backup generators or smart thermostats for the value that they’re bringing
+- Spending on the distribution grid is the biggest driver of higher electricity bills in Texas, while generation costs have been flat to falling because of cheap gas and cheap renewables. (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002427|Energy Capital Podcast 24:27]]; fact, medium confidence)
+  > the biggest driver of higher energy bills right now is on the distribution grid
+- A TAEBA study found that distributed energy resources in [[Oncor Electric Delivery|Oncor]]'s Texas territory could save about $2,000 per ratepayer over ten years; Lewin recalls a total of about $8.5 billion. TAEBA is an advanced energy business alliance that Boms leads. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002516|Energy Capital Podcast 25:16]]; number, medium confidence)
+  > the calculation was around $2,000 in savings per rate payer over the next 10 years
+- The savings from distributed resources have two parts: what they could earn in the wholesale market through aggregation, which ERCOT is developing, and the transmission and distribution spending they defer. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002640|Energy Capital Podcast 26:40]]; mechanism, high confidence)
+  > The other half that is not at all being valued right now is through the transmission and distribution deferral
+- Texas transmission and distribution utilities build poles and wires without assigning any value to distributed resources, even where a battery could replace an overloaded substation at lower cost, says Boms. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002640|Energy Capital Podcast 26:40]]; opinion, medium confidence)
+  > we’re not assigning any value to DERs when they can be a more cost effective technology for rate payers
+- Up to 75% of the value of distributed resources could come from deferring transmission and distribution, a figure Boms attributes to Astrid Atkinson, an earlier guest on the podcast. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002640|Energy Capital Podcast 26:40]]; number, low confidence)
+  > it can be up to 75 % of the value of distributed resources could be attributed to that TND deferral
+- Data centers care more about how fast they can get power than about capital, which gives them a reason to pay for flexibility that speeds up connection to the Texas grid. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002910|Energy Capital Podcast 29:10]]; mechanism, medium confidence)
+  > It’s about the speed that they can possibly get connected to our grid. So there’s an incentive there for making the grid more flexible
+- Of the $10 billion [[Texas Energy Fund]] set up by SB 2627 in 2023, $1.8 billion is for backup power at critical facilities such as hospitals, police and fire stations and nursing homes. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t003302|Energy Capital Podcast 33:02]]; fact, high confidence)
+  > Of the 10 billion, 1.8 is for Backup Power
+- Texas backup power packages must combine solar, a battery and a generator and run a facility for 48 continuous hours; electric school buses can qualify as an alternative where the load is small enough. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t003421|Energy Capital Podcast 34:21]]; fact, high confidence)
+  > It has to be a combination of solar, battery, and generator, right? It has to have those three
+
+## Numbers
+
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Share of data centers assumed flexible in Aurora's zero-outage scenario | 60 | percent | 2025 | [[Electric Reliability Council of Texas\|ERCOT]] | Doug Lewin | [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001434\|Energy Capital Podcast 14:34]] |
+| Growth of the gas [[Interconnection Queue\|interconnection queue]] over 18 months | tripled |  | 2025-12 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001647\|Energy Capital Podcast 16:47]] |
+| Estimated ten-year savings from distributed resources, TAEBA study | about 2,000 | $ per ratepayer | 2025 | [[Oncor Electric Delivery\|Oncor]] territory, Texas | Matt Boms | [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002516\|Energy Capital Podcast 25:16]] |
+| Estimated ten-year total savings from distributed resources, TAEBA study, as Lewin recalls | about 8.5 | billion $ | 2025 | Oncor territory, Texas | Doug Lewin | [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002427\|Energy Capital Podcast 24:27]] |
+| Texans choosing between power bills and food or medicine, as Lewin puts it | 30 to 40 | percent | 2025 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002305\|Energy Capital Podcast 23:05]] |
+| Share of [[Distributed Energy Resource\|distributed resource]] value from wires deferral, attributed to Astrid Atkinson | up to 75 | percent | 2025 |  | Matt Boms | [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002640\|Energy Capital Podcast 26:40]] |
+| Capacity of a [[765-Kilovolt Transmission\|765 kV]] line relative to the next voltage down | four to six | times | 2025 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002753\|Energy Capital Podcast 27:53]] |
+| [[Texas Energy Fund]] allocation for backup power packages | 1.8 | billion $ | 2025 | Texas | Matt Boms | [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t003302\|Energy Capital Podcast 33:02]] |
+| Required continuous run time of a backup power package | 48 | hours | 2025 | Texas | Matt Boms | [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t003421\|Energy Capital Podcast 34:21]] |
+
+## Mental Models
+
+- **Two halves of [[Distributed Energy Resource|distributed resource]] value:** Split the worth of a battery or thermostat into market value (energy and reserves through aggregation) and wires value (upgrades deferred). A market can reform the first half and still leave the second unpaid, because utilities plan the wires. (Matt Boms, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002640|Energy Capital Podcast 26:40]])
+- **Three legs for [[Load Growth|load growth]]:** To meet rapid growth, protect the price signals that bring new supply, build transmission so supply can reach load, and use the demand side. Leaning on one leg alone is likely to leave a shortage. (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001647|Energy Capital Podcast 16:47]])
+
+## Predictions
+
+- [ ] New [[Electric Reliability Council of Texas|ERCOT]] supply in the coming years will be mainly solar, storage and gas, with wind probably adding less than the other three. (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001647|Energy Capital Podcast 16:47]])
+  > probably not as much as the other three
+
+## Disagreements
+
+- **Whether demand-side resources matter next to new supply:** It is not a binary choice; Texas needs demand-side and supply-side resources and may fall short with only one. Against: The view in an online debate, which Lewin ties to Matt Yglesias while saying he has not read the article, that flexibility and efficiency will not be enough and more supply is needed (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001806|Energy Capital Podcast 18:06]])
+- **How long distributed batteries last:** Duration depends on configuration, so a [[Behind-the-Meter Storage|home battery]] can be set up to last much longer than an hour or two. Against: The common perception that every battery is a one or two hour battery (Doug Lewin, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002305|Energy Capital Podcast 23:05]])
+
+## Concepts
+
+- [[Distributed Energy Resource]]
+- [[DER Aggregation]]
+- [[Aggregate Distributed Energy Resource]]
+- [[Load Flexibility]]
+- [[Demand Response]]
+- [[Virtual Power Plant]]
+- [[Flexible Data Center]]
+- [[Load Growth]]
+- [[Resource Adequacy]]
+- [[Firm Load Shed]]
+- [[Energy-Only Market]]
+- [[Interconnection Queue]]
+- [[765-Kilovolt Transmission]]
+- [[Transmission Congestion]]
+- [[Transmission and Distribution Utility]]
+- [[Delivery Charge]]
+- [[Energy Affordability]]
+- [[Avoided Cost]]
+- [[Speed to Power]]
+- [[Grid Resilience]]
+
+## Entities
+
+- [[Electric Reliability Council of Texas]] (market)
+- Texas Advanced Energy Business Alliance (organization)
+- Matt Boms (person)
+- Doug Lewin (person)
+- [[Oncor Electric Delivery]] (company)
+- [[Aurora Energy Research]] (company)
+- [[Texas Energy Fund]] (law)
+- [[Public Utility Commission of Texas]] (agency)
+- Hurricane Beryl (event)
+
+## Referenced Sources
+
+- The Value of Integrating Distributed Energy Resources in Texas' [[Oncor Electric Delivery|Oncor]] Territory, Demand Side Analytics for the Texas Advanced Energy Business Alliance (report, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t002427|Energy Capital Podcast 24:27]])
+- Aurora study for [[Electric Reliability Council of Texas|ERCOT]] on the Dispatchable Reliability Reserve Service, [[Aurora Energy Research]] (report, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t001310|Energy Capital Podcast 13:10]])
+- Climate of Contempt, David Spence (book, [[Energy Capital Podcast 2025-12-14 Flexibility Driving Reliability and Affordability with Matt Boms (Transcript)#^t000736|Energy Capital Podcast 7:36]])
+
+## Open Questions
+
+- What rule would let a Texas wires utility pay a [[Distributed Energy Resource|distributed resource]] for deferring a substation or feeder?
+- Does the zero-outage result in Aurora's study survive if data centers bring less generation or less flexibility than assumed?
+- Which assumptions drive the $2,000 per ratepayer estimate, and will the planned [[Electric Reliability Council of Texas|ERCOT]]-wide study confirm it?
+- Will critical facilities know about the backup power program and apply once it opens?

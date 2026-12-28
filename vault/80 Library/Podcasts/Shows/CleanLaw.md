@@ -15,7 +15,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -38,7 +38,7 @@ Academic program that tracks [[Electricity Restructuring|deregulation]] closely 
 - Catalogued episodes: 120
 - Episode notes: 3
 - Transcripts: 3
-- Mined episodes: 0
+- Mined episodes: 3
 
 ## Episodes
 

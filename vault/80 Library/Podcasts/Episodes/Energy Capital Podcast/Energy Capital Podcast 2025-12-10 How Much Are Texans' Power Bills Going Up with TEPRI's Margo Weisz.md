@@ -6,160 +6,181 @@ date: '2025-12-10'
 duration_min: 45
 episode_url: https://www.texasenergyandpower.com/p/blazing-trails-for-energy-affordability
 transcript: '[[Energy Capital Podcast 2025-12-10 How Much Are Texans'' Power Bills Going Up with TEPRI''s Margo Weisz (Transcript)]]'
-status: seed
+guests:
+- Margo Weisz
+pillars:
+- retail-affordability
+- utilities-finance
+- storage-flexibility
+- regional-markets
+tags:
+- pillar/retail-affordability
+- pillar/utilities-finance
+- pillar/storage-flexibility
+- pillar/regional-markets
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2025-12-10 How Much Are Texans'' Power Bills Going Up with TEPRI''s Margo Weisz (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2025-12-10 · [Listen](https://www.texasenergyandpower.com/p/blazing-trails-for-energy-affordability) · [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)|Transcript]]
-
-Everyone’s talking about the cost of power lately. But the Texas [[Energy Insecurity|Energy Poverty]] Research Institute has been studying, talking, writing, and working to do something about it, for over a decade.
-
-In recent research, TEPRI found that 65 percent of low and moderate income Texans are cutting back on essential energy use, often turning off AC in extreme heat. But their demand reductions aren’t necessarily saving them much money or supporting the grid.
-
-Affordability is now a very high salience issue and there’s no one better to help us understand than TEPRI Executive Director, Margo Weisz. She talked about [[Energy Burden|energy burden]] and affordability in Texas and the clearest paths to ratepayer relief.
-
-TEPRI’s latest research shows bills increasing sharply over the last five years and again in the next five years: TEPRI Releases [[Electric Reliability Council of Texas|ERCOT]] Electricity Affordability Outlook: Forecasting Residential Electricity Prices and Burdens (2025-2030)
-
-Energy burden is rising sharply
-
-Energy burden is the share of income spent on electricity. In Texas:
-
-* ~4.5 million households are low or moderate income.
-
-* Their average [[Electricity Burden|electricity burden]] for a low income Texan is nearing 7% — that is, they pay 7% of their income for their power costs alone — and expected to be 9% by 2030.
-
-* TEPRI’s modeling shows about a 29 percent increase in the cost of power over the last five years, with another 29 percent projected for the next 5 years.
-
-* The biggest increases are coming from transmission and distribution utilities.
-
-Wages are not keeping pace, leaving an average affordability gap of roughly $850 per year.
-
-Because of this, households are taking risky steps — or getting shut off
-
-As TEPRI’s survey shows, they are turning off or limiting AC in dangerous heat, skipping essentials to pay the bill, and accumulating [[Utility Arrearage|arrears]] until [[Utility Disconnection|shutoff]] notices arrive. And 12% were actually shut off. But Texas does not track disconnects so we don’t know if this survey matches actual shut-offs.
-
-These actions point to system-level strain. They increase health risks and make [[Service Reconnection|reconnection]] more expensive for everyone.
-
-Efficiency and distributed energy are long term solutions
-
-Efficiency is the fastest, cheapest way to cut bills and [[Peak Demand|peak demand]]. Weatherization and efficient HVAC could reduce load and permanently lower costs for the households who feel the most pain.
-
-Distributed energy goes one step further. Community solar, batteries, and [[Virtual Power Plant|virtual power plants]] at homes and apartments can lower bills, reduce peak load and improve resilience.
-
-Final Thoughts
-
-Energy burden is the lived reality of the Texas grid. Millions of Texans are paying nearly 9 percent of their income for electricity, and many are already taking unsafe steps to stay connected.
-
-But we have real options. Smarter enrollment for bill help. Scalable efficiency. Community solar and virtual power plants that lower costs and support ERCOT.
-
-If this work matters to you, share it with someone who cares about Texas energy, and consider subscribing so we can keep tracking what works and where Texas can lead.
-
-Timestamps
-
-* 00:00 – Intro and why energy burden matters
-
-* 02:00 – Margo’s background and TEPRI’s mission
-
-* 04:00 – “energy limiting behaviors” often aren’t saving much money
-
-* 05:00 – Community Voices Energy Survey and behaviors
-
-* 06:30 – How Bandera [[Electric Cooperative|Electric Co-op]] is helping their customers
-
-* 08:30 – Texas does not track disconnect data
-
-* 10:00 – “Sexy energy efficiency” and heat pumps; the split incentive problem
-
-* 12:00 – TEPRI’s approach to applied research
-
-* 13:30 – Defining and measuring energy burden
-
-* 17:00 – the potential for energy abundance and what that means for low-income Texans
-
-* 19:00 – Texas rates are lower but rising faster than the national average. Why?
-
-* 22:00 – How do we allocate costs for socialized grid upgrades and storm recovery? ([[Texas Senate Bill 6|SB 6]] implementation)
-
-* 27:00 – What’s going to happen to bills in the next 5 years?
-
-* 30:00 – Where some downward pressure for prices could come from
-
-* 32:00 – What do we do about all this?
-
-* 35:00 – Bill assistance and the future of [[Low Income Home Energy Assistance Program|LIHEAP]]
-
-* 36:00 – Scaling efficiency and [[Demand Response|demand response]] in Texas
-
-* 39:00 – Virtual power plants in low-income communities
-
-* 41:00 – Enlightened self interest: helping those in need helps everyone
-
-* 43:00 – Margo’s closing thoughts
-
-Resources
-
-Guest & Company
-
-* Margo Weisz – LinkedIn
-
-* Texas Energy Poverty Research Institute (TEPRI) - LinkedIn
-
-Company & Industry News
-
-* TEPRI New Report: “ERCOT Electricity Forecast Outlook”
-
-* TEPRI Receives Outstanding Non-Profit Award at Texas Energy Summit
-
-* TEPRI 10-Year Anniversary Celebration and Future of Energy in Texas
-
-* Community Voices Energy Survey
-
-* E4-TX Geo-Eligibility Tool
-
-* Low Income Energy Assistance Program on TX [[Societal Benefits Charge|System Benefits Charge]]
-
-Related Podcasts by Doug
-
-* Why Your Utility Bill Keeps Rising YouTube
-
-* Creating a Distributed Battery Network with Zach Dell YouTube
-
-* How Data Centers Can Strengthen the Texas Grid with Astrid Atkinson YouTube
-
-Related Substack Posts by Doug
-
-* The Affordability Crisis Deepens: Reading & Podcast Picks, August 31, 2025
-
-* An Expensive and Unnecessary [[Capacity Market]]
-
-* Energy Inflation
-
-* Texas Has Never Had a Summer Blackout — Here’s Why That May Change
-
-Transcript
-
-Doug Lewin (00:05.548)
-
-Welcome to the Energy Capital Podcast. I’m your host, Doug Lewin. And my guest this week is Margo Weisz. She is the executive director of the Texas Energy Poverty Research Institute or TEPRI.
-
-Everybody these days is talking about affordability, and rightfully so. Affordability played a very important role in the recent elections in New Jersey, Virginia, and Georgia. And we are seeing increasing numbers of Americans and of Texans that are struggling to pay their bills, that are making that terrible choice between food, medicine, and their power bills. As high as 30 and sometimes 40% of Texans making those choices. TEPRI has done incredible work with their Community Energy Voices survey, where they surveyed 6,500 low-income Texans and found that more than 60% of them were engaged in energy-limiting behaviors. Translation of energy-limiting behaviors is, in some cases, particularly with medically vulnerable populations, extremely medically risky. This is a problem we’ve got to solve together. And as I talked about with Margo, who’s just a fantastic leader in this space in Texas, the solutions actually can help across the grid. One of the things TEPRI is working on is distributed energy resources at multifamily facilities. And one of the things we talked about there is how all of us benefit from implementing those kinds of solutions. It’s what I’ve referred to—I didn’t come up with this term; I’ve heard it in a lot of different places—but enlightened self-interest. If we are getting solar and storage and energy efficiency out widely, particularly to low-income Texans, that strengthens the grid for all of us while it lowers their energy bills. So looking for those win-win-wins is what Margo and TEPRI are all about.
-
-I hope you enjoyed this episode and, as always, if you did, please share it with a friend, family member, or colleague and please leave us a five-star review wherever you listen. And with that, here’s my conversation with Margo Weisz.
-
-Margo Weisz, welcome to the Energy Capital Podcast.
-
-Margo Weisz (02:11.64)
-
-Thank you, Doug. It is awesome to be here with you. Yeah.
-
-Doug Lewin (02:15.662)
-
-We’ve been talking about this for a while, but this is timely because you guys have a really important paper coming out that we’re going to talk through a little bit. But before we get into all that, can you just share with the audience a little bit about the Texas Energy Poverty Research Institute? What do you guys do? What’s it all about?
-
-Margo Weisz (02:29.486)
-
-Right, we’re a statewide nonprofit and we address the acute energy needs of people with low incomes. And we do it in a variety of different ways. As our name says, we do some research and we’re going to talk a little bit about that today. And the cornerstone of our research is a survey of low-income households throughout the state. And I know we’re going to get to that. We also do some pilot projects. So we take wha…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+> TEPRI's Margo Weisz says Texas residential power prices rose 29% in five years and will rise about as much again by 2030, driven more by wires than by generation, taking low-income households toward 9% of income.
+
+[[Energy Capital Podcast]] · 2025-12-10 · Guests: [[Margo Weisz]] (Executive director, Texas [[Energy Insecurity|Energy Poverty]] Research Institute) · [Listen](https://www.texasenergyandpower.com/p/blazing-trails-for-energy-affordability) · [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)|Transcript]]
+
+## Summary
+
+Doug Lewin interviews Margo Weisz, who runs the Texas [[Energy Insecurity|Energy Poverty]] Research Institute (TEPRI), about its household survey and its new forecast of [[Electric Reliability Council of Texas|ERCOT]] electricity prices. In the 2023 survey of 6,500 low and moderate income Texans, 65% cut back on essential use to save money and 12% said they had been disconnected in the past year. Texas does not publish disconnection data, so nobody can check that figure. Weisz argues that much of this effort is wasted. People switch off air conditioning in the afternoon, when solar makes power cheap, instead of in the evening. The forecast finds that rates were flat from 2010 to 2020, rose 29% from 2020 to 2025, and will rise nearly 30% more by 2030. Gas prices, storm damage and wires spending drove the past increase. Transmission and distribution have grown from about 28% to almost 40% of the bill, with close to $90 billion of further investment approved, while solar and batteries hold generation costs down until about 2028. The average low and moderate income household would go from 6.7% of income for electricity to almost 9%, some $850 a year above what TEPRI calls affordable. Both speakers point to cost allocation as part of the problem: large users can cut a year's transmission charge by reducing load in four summer peak intervals, and households cannot. The [[Public Utility Commission]] is reviewing that method under [[Texas Senate Bill 6|Senate Bill 6]]. Their remedies are efficiency aimed at rental housing, better communication of when to save, [[Virtual Power Plant|virtual power plants]] in apartments and state bill assistance, since federal aid reaches few who qualify.
+
+## Why It Matters
+
+Texas is often cited as the cheap power state, and this forecast says the pressure on bills comes from the regulated wires part, which wholesale competition does not discipline. That makes the review of [[Four Coincident Peak|four coincident peak]] allocation a retail affordability question as well as an industrial one. TEPRI is an advocate for low-income customers and the forecast is its own model, which leaves out new storms, so the numbers should be read beside utility filings.
+
+## Episode Map
+
+- [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000309|3:09]] **What the household survey found:** Most low and moderate income households limit energy use, often at hours when it saves little.
+- [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000756|7:56]] **Disconnections without data:** 12% report being cut off in a year, and Texas does not publish the figures that would confirm it.
+- [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001015|10:15]] **Efficiency and the renter problem:** Landlords own the equipment and tenants pay the bill, so ordinary incentives miss most low-income homes.
+- [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001305|13:05]] **[[Energy Burden|Energy burden]] and [[Electricity Burden|electricity burden]]:** How the measures are defined and where Texas households stand against them.
+- [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001836|18:36]] **Why rates rose 29%:** Gas prices, storms and wires spending; transmission and distribution now approach 40% of the bill.
+- [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002230|22:30]] **Who pays for the wires:** The [[Four Coincident Peak|four coincident peak]] method lets large users avoid costs that households cannot, and [[Texas Senate Bill 6|Senate Bill 6]] has forced a review.
+- [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002610|26:10]] **The next five years:** Almost another 30% by 2030, with approved wires spending as the main cause and generation costs rising from 2028.
+- [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003226|32:26]] **Effect on household budgets:** Average electricity burden goes from 6.7% to almost 9% of income, a gap of about $850 a year.
+- [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003457|34:57]] **What could help:** Bill assistance, efficiency for multifamily housing, better [[Demand Response|demand response]] and [[Virtual Power Plant|virtual power plants]].
+
+## Key Claims
+
+- Low and moderate income Texans often cut energy use at the wrong hours, switching off air conditioning in the afternoon when solar makes power cheap instead of in the evening, so the hardship brings them little saving and little help to the grid. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000416|Energy Capital Podcast 4:16]]; mechanism, medium confidence)
+  > they may not be doing it in a way that really optimizes savings for them
+- In TEPRI's survey of 6,500 low and moderate income Texans, 65% said they limit energy use to hold down bills. (Doug Lewin, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000359|Energy Capital Podcast 3:59]]; number, high confidence)
+  > 65% of the low and moderate income Texans you surveyed said they engage in, quote unquote, energy-limiting behaviors
+- In TEPRI's 2023 survey 12% of low and moderate income Texas households said they had been disconnected in the previous 12 months, a self-reported figure that cannot be checked against state data. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000856|Energy Capital Podcast 8:56]]; number, medium confidence)
+  > 12% of low and moderate income households reported—this is what they report—that they were disconnected in the last 12 months
+- Texas does not track or publish power disconnection data as some other states do, so the scale of shutoffs is unknown to policymakers. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000827|Energy Capital Podcast 8:27]]; fact, high confidence)
+  > other states actually track their disconnection data
+- Efficiency programs miss many low-income households because of the split incentive: tenants pay the energy bill but landlords own the equipment, so neither gains enough from replacing it. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001038|Energy Capital Podcast 10:38]]; mechanism, high confidence)
+  > you really have the split incentive for landlords and for low and moderate income households
+- Texas utilities paid a lot to find eligible low-income customers because contractors collected income details at the door; TEPRI's tool qualifies households by location instead, and the four largest utilities subscribe to it. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001038|Energy Capital Podcast 10:38]]; mechanism, high confidence)
+  > TEPRI created a geo-eligibility tool where households are automatically qualified based on where they live
+- [[Energy Burden|Energy burden]] is the share of household income spent on all energy, with 6% as the usual threshold; TEPRI adds an [[Electricity Burden|electricity burden]] threshold of 5% because electricity is about 80% of energy costs for Texas households. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001336|Energy Capital Podcast 13:36]]; mechanism, high confidence)
+  > anything over 6% of your income going to your energy costs is considered energy burdened
+- Residential electricity rates in [[Electric Reliability Council of Texas|ERCOT]] were roughly flat from 2010 to 2020 and then rose 29% from 2020 to 2025, faster than the national average though from a lower level. (Doug Lewin, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001836|Energy Capital Podcast 18:36]]; number, high confidence)
+  > And then up 29% from 2020 to 2025
+- Texas power rates look cheap against the US average, but TEPRI found them slightly higher than those of states with similar climates. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001936|Energy Capital Podcast 19:36]]; fact, medium confidence)
+  > In fact, they were a little bit higher than those states with similar climates
+- Transmission and distribution went from about 28% of a Texas residential bill 10 to 15 years ago to almost 40% in 2025, so cheap solar generation lowers a shrinking part of the bill. (Doug Lewin, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002112|Energy Capital Podcast 21:12]]; mechanism, medium confidence)
+  > like 28% of the bill was T&D, and that’s all the way up to 39, almost 40%
+- Storm hardening is a catch-22 for Texas bills: extreme weather causes outages that call for more grid spending, and that spending is itself expensive and raises bills. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002208|Energy Capital Podcast 22:08]]; mechanism, high confidence)
+  > it’s a little bit of a catch-22, but these investments are very expensive
+- Under ERCOT's [[Four Coincident Peak|four coincident peak]] method, a user above 700 kW can cut its transmission charge for a whole year by reducing load at four summer peaks, while a household that cuts back saves only for that hour. (Doug Lewin, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002327|Energy Capital Podcast 23:27]]; mechanism, high confidence)
+  > the large users can reduce their bill for the entire year just by turning down during these four increments
+- Weisz says Texas residential customers carry a disproportionate share of transmission and distribution costs compared with industrial users, and that the review under [[Texas Senate Bill 6|Senate Bill 6]] should address it. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002234|Energy Capital Podcast 22:34]]; opinion, medium confidence)
+  > Currently, the residential sector carries a disproportionate amount of those costs
+- NRG has proposed that load-serving entities, not individual customers, face the [[Coincident Peak|coincident peak]] transmission charge, so retailers and co-ops could reward households for cutting load at the right time. (Doug Lewin, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002516|Energy Capital Podcast 25:16]]; mechanism, high confidence)
+  > make that something that the load serving entity is exposed to
+- Close to $90 billion of transmission and distribution investment had been approved in Texas by late 2025, which Weisz names as the main pressure on bills to 2030. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002825|Energy Capital Podcast 28:25]]; number, medium confidence)
+  > it’s close to $90 billion of investment that’s been approved for transmission and distribution upgrades
+- The average electricity burden of low and moderate income households in Texas is 6.7% of income in 2025 and is projected to reach almost 9% in 2030, even with incomes growing 1 to 2% a year. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003226|Energy Capital Podcast 32:26]]; forecast, medium confidence)
+  > We’re going to see almost a 9% electricity burden
+- By 2030 the average low and moderate income Texas household would pay about $850 a year more for electricity than TEPRI considers affordable, and those at 30% of area median income or below about $1,500 more. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003414|Energy Capital Podcast 34:14]]; number, medium confidence)
+  > It’s an average of about $850-ish, the delta
+- Federal bill assistance through [[Low Income Home Energy Assistance Program|LIHEAP]] reaches only about 5% of the Texans who qualify, by Weisz's recollection, so most of those in need get no help from it. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003544|Energy Capital Podcast 35:44]]; number, low confidence)
+  > something like 5% of the people who qualify for that money actually receive it
+- Texas was the first state with an energy efficiency resource standard and now has the smallest requirement of about 27 states that have one. (Doug Lewin, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003657|Energy Capital Podcast 36:57]]; fact, medium confidence)
+  > we’re dead last in the size
+- Replacing resistance heating in apartments with mini-split heat pumps cuts winter peak for a few hundred dollars per kilowatt, against a few thousand dollars per kilowatt for a new gas plant. (Doug Lewin, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t004030|Energy Capital Podcast 40:30]]; number, low confidence)
+  > you’re talking about like a few hundred dollars per kilowatt reduction
+
+## Numbers
+
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Low and moderate income Texans who limit energy use | 65 | percent | 2023 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000359\|Energy Capital Podcast 3:59]] |
+| Low and moderate income households reporting a disconnection in the past 12 months | 12 | percent | 2023 | Texas | Margo Weisz | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000856\|Energy Capital Podcast 8:56]] |
+| Low and moderate income households in Texas | about 4.5 million | households | 2025 | Texas | Margo Weisz | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001527\|Energy Capital Podcast 15:27]] |
+| Increase in residential electricity rates, 2020 to 2025 | 29 | percent | 2025 | [[Electric Reliability Council of Texas\|ERCOT]] | Doug Lewin | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001836\|Energy Capital Podcast 18:36]] |
+| Projected increase in residential electricity rates, 2025 to 2030 | 29 | percent | 2030 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003054\|Energy Capital Podcast 30:54]] |
+| Transmission and distribution share of the residential bill | 39 | percent | 2025 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002112\|Energy Capital Podcast 21:12]] |
+| Approved transmission and distribution investment | close to 90 | billion $ | 2025 | Texas | Margo Weisz | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002825\|Energy Capital Podcast 28:25]] |
+| Average [[Electricity Burden\|electricity burden]], low and moderate income households | 6.7 | percent of income | 2025 | Texas | Margo Weisz | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003226\|Energy Capital Podcast 32:26]] |
+| Projected average electricity burden, low and moderate income households | almost 9 | percent of income | 2030 | Texas | Margo Weisz | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003226\|Energy Capital Podcast 32:26]] |
+| Average gap between electricity cost and an affordable level | about 850 | $/year | 2030 | Texas | Margo Weisz | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003351\|Energy Capital Podcast 33:51]] |
+| Load size above which a customer can manage its [[Four Coincident Peak\|four coincident peak]] charge | 700 | kW | 2025 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002327\|Energy Capital Podcast 23:27]] |
+
+## Mental Models
+
+- **Follow the regulated share of the bill:** Falling wholesale costs only move the generation part of a bill. When wires reach about 40% and grow faster than the rest, the bill rises even in a market with cheap energy, so forecast each part on its own. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001936|Energy Capital Podcast 19:36]])
+- **Enlightened self-interest:** Pay for efficiency in the homes that struggle most because their inefficient heating and cooling also drive the [[Peak Demand|system peak]]. The subsidy buys capacity for everyone, often for less than a new plant costs. (Doug Lewin, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t004030|Energy Capital Podcast 40:30]])
+
+## Predictions
+
+- [ ] Residential electricity bills in [[Electric Reliability Council of Texas|ERCOT]] will rise by almost another 30% between 2025 and 2030, before counting any new major storm. **Deadline:** 2030-12-31. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002610|Energy Capital Podcast 26:10]])
+  > we’re seeing that bills are going to rise almost another 30 percent
+- [ ] Upward pressure from ERCOT generation costs will begin around 2028 and grow through 2030, after three years in which supply keeps it low. **Deadline:** 2030-12-31. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003004|Energy Capital Podcast 30:04]])
+  > that pressure is gonna start around 2028, a little bit, and then kind of goes up 28, 29, 30
+- [ ] The Texas [[Public Utility Commission]] will have a draft plan on reallocating transmission costs by the end of 2026. **Deadline:** 2026-12-31. (Margo Weisz, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t002234|Energy Capital Podcast 22:34]])
+  > by the end of 2026, there will be some sort of a draft plan
+
+## Disagreements
+
+- **[[Demand Response|Demand response]] for low-income households:** Survey data show most low-income households already change their use, so what is missing is payment and information, not willingness. Against: The common view that demand response is not for low-income people because they lack technology or interest (Doug Lewin, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000556|Energy Capital Podcast 5:56]])
+
+## Concepts
+
+- [[Energy Burden]]
+- [[Electricity Burden]]
+- [[Energy Insecurity]]
+- [[Energy Affordability]]
+- [[Utility Disconnection]]
+- [[Demand Response]]
+- [[Residential Electric Bill]]
+- [[Average Retail Price]]
+- [[Delivery Charge]]
+- [[Transmission and Distribution Utility]]
+- [[Storm Cost Recovery]]
+- [[Grid Resilience]]
+- [[Four Coincident Peak]]
+- [[Transmission Cost Allocation]]
+- [[Cost Shifting]]
+- [[Load-Serving Entity]]
+- [[Retail Electric Provider]]
+- [[Virtual Power Plant]]
+- [[Distributed Energy Resource]]
+- [[Real-Time Co-Optimization]]
+- [[Rate Base Growth]]
+- [[Societal Benefits Charge]]
+- [[Winter Storm Uri]]
+
+## Entities
+
+- Texas [[Energy Insecurity|Energy Poverty]] Research Institute (organization)
+- [[Electric Reliability Council of Texas]] (market)
+- [[Public Utility Commission of Texas]] (agency)
+- Texas Department of Housing and Community Affairs (agency)
+- Bandera [[Electric Cooperative]] (company)
+- [[NRG Energy]] (company)
+- Margo Weisz (person)
+- Doug Lewin (person)
+- [[Texas Senate Bill 6]] (law)
+- [[Low Income Home Energy Assistance Program]] (law)
+- [[ERCOT RTC+B Go-Live]] (event)
+- [[Winter Storm Uri]] (event)
+- Hurricane Beryl (event)
+
+## Referenced Sources
+
+- [[Electric Reliability Council of Texas|ERCOT]] Electricity Forecast Outlook (2025-2030), Texas [[Energy Insecurity|Energy Poverty]] Research Institute (report, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001836|Energy Capital Podcast 18:36]])
+- Community Voices Energy Survey, Texas Energy Poverty Research Institute (report, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t000309|Energy Capital Podcast 3:09]])
+- Abundance, Ezra Klein and Derek Thompson (book, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t001716|Energy Capital Podcast 17:16]])
+- Energy Capital Podcast with Beth Garza on [[Co-Optimization|co-optimization]], Doug Lewin (podcast, [[Energy Capital Podcast 2025-12-10 How Much Are Texans' Power Bills Going Up with TEPRI's Margo Weisz (Transcript)#^t003054|Energy Capital Podcast 30:54]])
+
+## Open Questions
+
+- What did the [[Public Utility Commission of Texas]] propose on [[Four Coincident Peak|four coincident peak]] allocation at the end of 2026?
+- How many Texas households are disconnected each year, measured from utility data and not from surveys?
+- How much did Bandera [[Electric Cooperative]]'s member software lower bills, and can other providers copy it?
+- How much of the $90 billion in approved wires spending will reach residential customers under the current allocation?
+- Has [[Real-Time Co-Optimization|real-time co-optimization]] lowered retail prices enough to offset any of the wires increase?

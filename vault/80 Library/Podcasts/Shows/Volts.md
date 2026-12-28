@@ -22,7 +22,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -49,7 +49,7 @@ Independent, reader-funded journalist, openly pro-[[Electrification|electrificat
 - Catalogued episodes: 463
 - Episode notes: 72
 - Transcripts: 72
-- Mined episodes: 21
+- Mined episodes: 72
 
 ## Episodes
 

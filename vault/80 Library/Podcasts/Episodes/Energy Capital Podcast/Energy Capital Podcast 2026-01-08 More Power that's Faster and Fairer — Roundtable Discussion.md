@@ -6,162 +6,137 @@ date: '2026-01-08'
 duration_min: 27
 episode_url: https://www.texasenergyandpower.com/p/more-power-thats-faster-and-fairer
 transcript: '[[Energy Capital Podcast 2026-01-08 More Power that''s Faster and Fairer — Roundtable Discussion (Transcript)]]'
-status: seed
+guests:
+- Micalah Spenrath
+pillars:
+- demand-load-growth
+- transmission-interconnection
+- retail-affordability
+- storage-flexibility
+tags:
+- pillar/demand-load-growth
+- pillar/transmission-interconnection
+- pillar/retail-affordability
+- pillar/storage-flexibility
+signal: 2
+sources:
+- '[[Energy Capital Podcast 2026-01-08 More Power that''s Faster and Fairer — Roundtable Discussion (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2026-01-08 · [Listen](https://www.texasenergyandpower.com/p/more-power-thats-faster-and-fairer) · [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)|Transcript]]
-
-Texas is not short on energy.
-
-Texas is short on time.
-
-New load is arriving faster than the grid can plan, permit, and build, raising a question that will shape our state’s future: can Texas grow without sacrificing reliability or pushing costs onto the wrong people?
-
-That was the backdrop for our first Energy Capital roundtable with Matt Boms, Joshua Rhodes, and Micalah Spenrath.
-
-The Defining Story of 2025
-
-When we talked about the biggest energy story of 2025, everything circled back to load. Not just more demand, but uncertain demand.
-
-Planning gets harder when projections keep shifting. Transmission, [[Interconnection|interconnection]], and long-term investments all depend on forecasts, and those forecasts suddenly feel less stable.
-
-And yes, data centers are at the center of it.
-
-As Josh put it, you almost cannot talk about energy anymore without talking about data centers. They are reshaping how fast demand shows up and where reliability pressure lands.
-
-Markets still matter, but speed does too
-
-Texas remains an [[Energy-Only Market|energy-only market]]. Resources still need to compete on cost, reliability, and performance.
-
-But markets only work if the system underneath them can move fast enough.
-
-[[Electric Reliability Council of Texas|ERCOT]] and the [[Public Utility Commission|PUC]] are working to plan for the future, but compressed timelines make responsible planning harder. Speed is no longer just a project challenge. It is becoming a grid constraint.
-
-What constraints unlock
-
-This is about more than just generation — ERCOT’s transmission system also is racing to keep up with rising load. Given such constraints, Texas needs to embrace fast, close-to-home energy strategies, including:
-
-* Distributed energy resources (DERs)
-
-* [[Demand Response|Demand response]]
-
-* Backup power
-
-* Energy waste reduction
-
-As Josh noted, constraints force innovation. When the old approach cannot keep pace, the economics for flexibility get much clearer.
-
-What we’re watching in 2026
-
-Looking ahead, Micalah, Matt, and Josh kept returning to a few basic themes:
-
-* Clean, firm power that can scale
-
-* Backup power and resilience
-
-* The untapped potential of DERs
-
-These policy solutions sit at the intersection of reliability, affordability, and speed, which is exactly where the grid debate is heading.
-
-Texas is going to build a lot of infrastructure in coming years. That brings real benefits, especially to rural communities, but also real impacts.
-
-Micalah framed it simply: this is about balance and fairness. Growth works best when communities understand the trade-offs — and they trust that costs and benefits are being shared responsibly.
-
-Closing Thoughts
-
-Texas is entering a build-fast era where speed itself becomes a grid resource.
-
-That does not mean cutting corners. It means prioritizing the highest-value infrastructure, being honest about who pays for what, and using every available tool to maintain reliability and affordability.
-
-Moving forward, we’ll keep these conversations grounded, curious, and practical. If you have thoughts on what Texas should prioritize next, jump into the comments.
-
-Energy Capital is produced by ClarityForge Studios.
-
-Timestamps:
-
-* 00:06 – Welcome, roundtable kickoff
-
-* 01:49 – Micalah origin story, policy path
-
-* 03:54 – Josh background, technical roots
-
-* 04:08 – Host reactions, early framing
-
-* 13:19 – [[Texas Senate Bill 6|SB 6]], PUC, building infrastructure
-
-* 15:27 – Data centers, speed-to-power reality
-
-* 18:58 – Siting, community benefits and burdens
-
-* 20:37 – Pushback, bad actors, headlines
-
-* 22:03 – AI hype, narratives, who shapes perception
-
-* 24:12 – [[Aggregate Distributed Energy Resource|ADER]], [[Distributed Energy Resource|DER]] potential, batteries
-
-Resources:
-
-Guest & Company
-
-* Matt Boms - LinkedIn
-
-* Texas Advanced Energy Business Alliance - LinkedIn
-
-* Joshua Rhodes - LinkedIn
-
-* Webber Energy Group
-
-* IdeaSmiths
-
-* Micalah Spenrath - LinkedIn
-
-Transcript:
-
-Matt Boms (00:05.966)
-
-Hi everybody, welcome to the Energy Capital podcast. I’m Matt Boms and I’m here for our first round table today with Dr. Josh Rhodes and Michaelis Benrath. I’m gonna ask each of you to introduce themselves and then we’ll get started. Josh, you wanna kick us off?
-
-Joshua Rhodes (00:22.894)
-
-Sure, sounds good. Hey everybody, my name is Joshua Rhodes. I wear a bunch of different hats. I’m research scientist at the University of Texas at Austin where I study electricity system, the grid, [[Just Energy|just energy]] writ large, CTO of Ideasmus, as well as commissioner for Austin Energy. And yeah, just excited to be here.
-
-Micalah Spenrath (00:40.0)
-
-All right. Hi, everybody. My name is Micalah Spenrath. I also wear lot of hats, but my main and biggest hat is that I am a Deputy Director of Policy and Energy at the Houston Advanced Research Center, where I spearhead our legislative and regulatory engagement, specializing in energy policy. So happy to be here.
-
-Matt Boms (00:56.824)
-
-Well, I’m really excited to be with you both. And we’ve been tasked with this enormous responsibility of co-hosting this podcast. And I’m happy that we all have the chance today to talk. And I want to get into each of your backgrounds and ask each of you to just explain kind of how you got into the energy world, what inspired you to get into this topic and kind of how did it all start? What’s your origin story? Josh, Micalah, whoever wants to kick us off.
-
-Micalah Spenrath (01:21.758)
-
-Mine was actually already previewed on LinkedIn. So I’ll give you the Spark Notes version. I actually did not intend to get into energy policy. It just happened kind of serendipitously. I went to grad school for engineering, dabbled in some law and policy courses and was really inspired. And then I got some guidance from a mentor who said you should really look into getting into policy. He didn’t specify which kind, but
-
-Micalah Spenrath (01:48.888)
-
-Considering I’m very interested in climate action and things like that, I figured energy would be a great place to plug in. So yeah, I got a job with Matt. And then that was years ago now, and I’ve just been getting such positive feedback from the community and the work is so rewarding and intellectually challenging. And yeah, why mess with a good thing? I think I’m going to keep this going for a while.
-
-Joshua Rhodes (02:16.376)
-
-Yeah, so I didn’t start out with the idea of getting into energy. Like I like science, I like STEM. My undergrad and master’s are actually in mathematics. It’s Stephen F. Austin in Texas A And really every time I kept getting out of school was like during an economic recession. And so there was like no jobs to be had. And it was kind of like, well, I’m pretty good at the school thing. So I guess I’ll just keep going. Cause I found that if you keep going to school, you don’t have to pay your loans back. Like they just keep going.
-
-Joshua Rhodes (02:44.332)
-
-And so I just kept going and going and going, but after I got to like the masters in math, was like, well, I just don’t want to do this for like the math stake anymore. So I switched to engineering to try to be a bit more applied when I came to the University of Texas. One of the first classes I took was a thermodynamics course. And it took the math that I had learned and like knew, and it put it in terms of real systems, how systems use energy, like how nothing’s a hundred percent efficient. There are no perpetual motion machines. Just kind of made it all make sense.
-
-Joshua Rhodes (03:13.638)
-
-And from then I started working with Dr. Michael Weber at the University of Texas who does a bunch of energy stuff and first got into like how buildings consume energy. Did my dissertation work, you know, based on that topic from like American recovery and reinvestment funds from ARA funds. And then when I graduated, kind of switched more to the supply side. So I’ve been doing more grid modeling and other types of stuff, but it’s just like, I’ve just always been fascinated with just how
-
-Joshua Rhodes (03:40.898)
-
-we do things and it’s like the energy side of things let me kind of put my interest in kind of how things work and the math side into like doing something good, doing something good for people, for society and all that. Here we are.
-
-Micalah Spenrath (03:54.296)
-
-sounds very similar to my story as well. And actually thermodynamics was one of my favorite classes in college…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+> In a year-end roundtable, Josh Rhodes and Matt Boms name [[Computational Load|data center load]] as the Texas energy story of 2025, and Rhodes warns that buying infrastructure at peak prices will weigh on customers for a long time.
+
+[[Energy Capital Podcast]] · 2026-01-08 · Guests: [[Micalah Spenrath]] (Deputy director of policy and energy; introduced as a co-host, Houston Advanced Research Center) · [Listen](https://www.texasenergyandpower.com/p/more-power-thats-faster-and-fairer) · [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)|Transcript]]
+
+## Summary
+
+This is the first roundtable of the Energy Capital Podcast, with hosts Matt Boms and Josh Rhodes and Micalah Spenrath of the Houston Advanced Research Center. It is a light conversation that starts with career stories and turns to 2025. Spenrath names federal policy as her top story, especially changes to wind, solar, batteries and the [[Solar for All Termination|Solar for All]] program. Rhodes and Boms name load. Rhodes sets a peak of 85.5 GW against 225 GW of [[Large Load|large load]] in the queue by 2030 and says the grid cannot be tripled in five years, although Texas is still approving [[765-Kilovolt Transmission|765 kV]] lines. Boms credits [[Electric Reliability Council of Texas|ERCOT]] with adjusting load projections he says utilities could inflate under House Bill 5066, and Spenrath credits the [[Public Utility Commission]] and ERCOT for work on [[Texas Senate Bill 6|Senate Bill 6]]. On resources, Rhodes expects data centers that now pay for speed to compete later on the unit cost of energy, which he thinks favors solar and storage. He ties affordability to timing: gas plants cost about two and a half times what they did a few years ago and transformers about double, so buying now locks in high prices for a long time. The group then discusses local pushback against 765 kV lines and renewable siting. Rhodes puts total landowner payments and taxes from renewables and storage at about $50 billion, says transmission is harder because it is more diffuse, and Spenrath asks for balance and fair compensation. They close on distributed batteries, [[Clean Firm Power|clean firm power]], critical minerals and Texas's backup power program as things to watch in 2026.
+
+## Why It Matters
+
+The useful idea is Rhodes's comparison with buying a house at the top of the market: infrastructure bought at peak prices stays in rates after the market corrects, so who shares the cost matters as much as how fast it is built. The rest is a snapshot of how the three saw the market at the end of 2025. All of them speak in favor of renewables, storage or distributed resources, and no opposing view is present.
+
+## Episode Map
+
+- [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t000056|0:56]] **Backgrounds:** The three explain how they came to energy work.
+- [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t000415|4:15]] **How Texans think about energy:** [[Winter Storm Uri]] made the grid a household topic.
+- [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t000751|7:51]] **The biggest story of 2025:** Federal policy changes for Spenrath, and large [[Load Growth|load growth]] for Rhodes and Boms.
+- [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001146|11:46]] **Load projections, transmission and [[Texas Senate Bill 6|Senate Bill 6]]:** The group credits [[Electric Reliability Council of Texas|ERCOT]] and the [[Public Utility Commission|PUC]] for testing load numbers and planning transmission.
+- [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001527|15:27]] **[[Speed to Power|Speed to power]] and buying at the top of the market:** Data centers pay for speed now, while equipment prices raise the long-run bill.
+- [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001723|17:23]] **Siting and community compensation:** Pushback against [[765-Kilovolt Transmission|765 kV]] lines and renewables is met with an argument for fair compensation.
+- [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t002203|22:03]] **Reasons for optimism and what to watch in 2026:** Private power purchase agreements, distributed batteries, [[Clean Firm Power|clean firm power]], critical minerals and backup power.
+
+## Key Claims
+
+- [[Electric Reliability Council of Texas|ERCOT]]'s [[Peak Demand|peak demand]] was about 85.5 GW at the end of 2025 while about 225 GW of [[Large Load|large load]] sat in the queue for 2030, and Rhodes argues there is no way to triple the grid in five years. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t000952|Energy Capital Podcast 9:52]]; number, high confidence)
+  > there’s 225 gigawatts of large load in the cube by 2030
+- [[Texas House Bill 5066]] let utilities submit load projections that Boms calls inflated, and ERCOT then adjusted them because operators need a realistic number to plan generation and transmission. (Matt Boms, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001146|Energy Capital Podcast 11:46]]; opinion, medium confidence)
+  > ERCOT came in and adjusted those projections and took a serious look at how much of this load is legitimate
+- Texas's new [[765-Kilovolt Transmission|765 kV]] lines act as economic enablers, in Rhodes's view: no single project would justify them, but they enlarge the system for oil and gas, renewables and other users alike. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001255|Energy Capital Podcast 12:55]]; opinion, medium confidence)
+  > There’s no one individual project or group of projects that would justify this
+- Data centers now pay for whichever megawatts arrive fastest, but Rhodes expects them eventually to compete with each other on the unit cost of energy, which he thinks leads toward the lowest-cost supply, solar and storage at the time of recording. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001527|Energy Capital Podcast 15:27]]; forecast, medium confidence)
+  > eventually they’re going to have to compete with each other once they get it
+- Natural gas power plants cost about two and a half times what they did a few years ago, and transformers about double, according to Rhodes at the end of 2025. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639|Energy Capital Podcast 16:39]]; number, medium confidence)
+  > natural gas power plants are two and a half times what they cost a few years ago
+- Building grid infrastructure at peak equipment prices raises bills for a long time, because the cost is locked in like a mortgage and does not adjust when the market corrects. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639|Energy Capital Podcast 16:39]]; mechanism, high confidence)
+  > If we buy a bunch of expensive stuff right now, we’re gonna pay for it for a long time
+- Landowner payments and taxes from Texas's existing and soon-to-be-built renewable and storage fleet total about $50 billion, much of it going to rural areas, according to Rhodes, who has studied the question. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001801|Energy Capital Podcast 18:01]]; number, medium confidence)
+  > if you look at like the sum total of landowner payments and taxes
+- Transmission is harder to site than wind or solar farms because it is more diffuse, crosses more areas and can be more visible, so Rhodes expects fights over the 765 kV lines as there were over the CREZ lines. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001801|Energy Capital Podcast 18:01]]; mechanism, medium confidence)
+  > it’s more diffuse, it’s spread over more areas, it can be more visible
+- Texas transmission expansion that advocates had long sought only advanced once [[Load Growth|load growth]] became clear, starting with [[Permian Basin]] [[Oil and Gas Electrification|oil and gas electrification]] and then data centers. (Matt Boms, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t002040|Energy Capital Podcast 20:40]]; opinion, medium confidence)
+  > it didn’t quite happen until the load was really clear
+- Boms, who works with advanced energy companies, sees private power purchase agreements as the main reason for optimism on renewables, because data centers value speed over price and co-located solar and batteries can be built relatively quickly in Texas. (Matt Boms, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t002218|Energy Capital Podcast 22:18]]; opinion, medium confidence)
+  > the number one issue for them is not how much the energy is going to cost
+- Small distributed batteries can use the many existing points of [[Interconnection|interconnection]] on the Texas grid while large sites wait, and Rhodes says the business case is starting to work, citing [[Aggregate Distributed Energy Resource|ADER]] program activity by [[Base Power]], [[Tesla]] and Bandera. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t002412|Energy Capital Podcast 24:12]]; opinion, medium confidence)
+  > we do have a lot of points of interconnection that could take small stuff
+- Spenrath argues Texas should not want every [[Data Center|data center]] to run its own natural gas plant, because of local air quality, and points to an Oregon law that aims to have renewable technologies supply data centers. (Micalah Spenrath, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001318|Energy Capital Podcast 13:18]]; opinion, low confidence)
+  > we don’t necessarily want all data centers to just have their own natural gas plant
+
+## Numbers
+
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[Electric Reliability Council of Texas\|ERCOT]] [[Peak Demand\|peak demand]] | 85.5 | GW | 2025 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t000952\|Energy Capital Podcast 9:52]] |
+| [[Large Load\|Large load]] in the ERCOT queue by 2030 | 225 | GW | 2025 | ERCOT | Josh Rhodes | [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t000952\|Energy Capital Podcast 9:52]] |
+| Cost of natural gas power plants compared with a few years ago | 2.5 | times | 2025 |  | Josh Rhodes | [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639\|Energy Capital Podcast 16:39]] |
+| Cost of transformers compared with a few years ago | about 2 | times | 2025 |  | Josh Rhodes | [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639\|Energy Capital Podcast 16:39]] |
+| Total landowner payments and taxes from the existing and soon-to-be-built renewable and storage fleet | about 50 | billion $ | 2025 | Texas | Josh Rhodes | [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001801\|Energy Capital Podcast 18:01]] |
+
+## Mental Models
+
+- **Buying the house at the top of the market:** Infrastructure bought at peak prices is a fixed principal that customers keep paying after prices fall. Speed therefore has a long-lived cost, and the question of who shares it should be settled before the purchase. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001639|Energy Capital Podcast 16:39]])
+
+## Predictions
+
+- [ ] There will be local fights over Texas's [[765-Kilovolt Transmission|765 kV]] transmission lines, as there were over the CREZ lines. (Josh Rhodes, [[Energy Capital Podcast 2026-01-08 More Power that's Faster and Fairer — Roundtable Discussion (Transcript)#^t001801|Energy Capital Podcast 18:01]])
+  > I’m not surprised that there are gonna be fights during this one as well
+
+## Concepts
+
+- [[Load Interconnection Queue]]
+- [[Speculative Load]]
+- [[Load Growth]]
+- [[Adjusted Load Forecast]]
+- [[Long-Term Load Forecast]]
+- [[765-Kilovolt Transmission]]
+- [[Regional Transmission Planning]]
+- [[Speed to Power]]
+- [[Data Center]]
+- [[Hybrid Power Plant]]
+- [[Combined-Cycle Gas Turbine]]
+- [[Energy Affordability]]
+- [[Rate Base]]
+- [[Transmission Cost Allocation]]
+- [[Power Purchase Agreement]]
+- [[Co-Location]]
+- [[Aggregate Distributed Energy Resource]]
+- [[Distributed Energy Resource]]
+- [[Virtual Power Plant]]
+- [[Behind-the-Meter Gas Generation]]
+- [[Clean Firm Power]]
+- [[Energy-Only Market]]
+
+## Entities
+
+- [[Electric Reliability Council of Texas]] (market)
+- [[Public Utility Commission of Texas]] (agency)
+- [[Texas Senate Bill 6]] (law)
+- [[Texas House Bill 5066]] (law)
+- [[One Big Beautiful Bill Act]] (law)
+- Houston Advanced Research Center (organization)
+- [[Permian Basin]] (market)
+- [[Winter Storm Uri]] (event)
+- [[Base Power]] (company)
+- [[Tesla]] (company)
+- [[Google]] (company)
+
+## Open Questions
+
+- How much of the 225 GW [[Load Interconnection Queue|large load queue]] will [[Electric Reliability Council of Texas|ERCOT]] treat as real in its planning cases?
+- What cost-sharing rule would keep existing Texas customers from paying for infrastructure bought at peak prices?
+- When will data centers start choosing power on unit cost instead of speed?
+- Will Texas's backup power program for critical facilities launch in 2026, as Boms hopes?

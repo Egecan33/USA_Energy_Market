@@ -6,106 +6,160 @@ date: '2025-05-20'
 duration_min: 44
 episode_url: https://www.texasenergyandpower.com/p/energy-for-the-next-texas-economic
 transcript: '[[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)]]'
-status: seed
+guests:
+- Glenn Hamer
+pillars:
+- regional-markets
+- demand-load-growth
+- regulation-institutions
+- generation
+tags:
+- pillar/regional-markets
+- pillar/demand-load-growth
+- pillar/regulation-institutions
+- pillar/generation
+signal: 2
+sources:
+- '[[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2025-05-20 · [Listen](https://www.texasenergyandpower.com/p/energy-for-the-next-texas-economic) · [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)|Transcript]]
+> The head of the Texas Association of Business argues against bills that would restrict wind and solar: load is outrunning what any one source can supply, and gas producers earn more from exports.
 
-AI data centers. Semiconductor fabs. [[Oil and Gas Electrification|Oil and gas electrification]]. Desalination. Rising population. Texas is booming and it needs massive amounts of electricity to fuel that growth.
+[[Energy Capital Podcast]] · 2025-05-20 · Guests: [[Glenn Hamer]] (President and CEO, Texas Association of Business) · [Listen](https://www.texasenergyandpower.com/p/energy-for-the-next-texas-economic) · [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)|Transcript]]
 
-We’re already using more power than ever. [[Electric Reliability Council of Texas|ERCOT]] projects demand will grow by 60,000 megawatts in just five years. That would be like adding the current [[Peak Demand|peak demand]] of California on top of Texas. But instead of clearing the path for new energy development, some would slow it down — and slow down the economy with it.
+## Summary
 
-This week, I spoke with Glenn Hamer, President and CEO of the Texas Association of Business, about why that’s such a dangerous idea and what we should be doing instead.
+Doug Lewin talks with Glenn Hamer, president and chief executive of the Texas Association of Business, two weeks before the end of the 2025 legislative session, when Senate Bills 819, 715 and 388 would have added rules for wind and solar. Hamer's position is simple: Texas needs every source, because population, data centers, chip plants, oil field [[Electrification|electrification]] and desalination all need power at once. He says ease of permitting is the state's advantage, and the reason it produces more renewable power than California. Lewin supplies the arithmetic. [[Electric Reliability Council of Texas|ERCOT]] projects up to 150,000 MW of demand within five years, about 60,000 MW above today, while turbine shortages limit new gas from the [[Texas Energy Fund]] to perhaps 10,000 MW. Supply grew 35% in four years, and a quarter of that was batteries. Both argue the bills would not even help the industry they are meant to protect. Producers earn more by exporting gas than by burning it in Texas plants, overseas buyers pay for lower emissions, and higher power prices raise drilling costs when oil sells below the cost of a new well. They cite two Aurora studies commissioned by the association: restricting renewables raises costs and the chance of rolling outages, and Texas has large unused potential on the demand side. The rest is a tour of what the association supports, including small modular reactors through House Bill 14, geothermal, home batteries and Class VI carbon storage authority. Hamer frames the stakes as national security, because he sees the AI race with China depending on power. The two agree on almost everything, so the conversation tests few of the claims.
 
-We covered a lot: AI, nuclear, oil and gas, [[Battery Energy Storage System|battery storage]], export economics, and why Texas must build all forms of energy faster, not slower. But at the center of our conversation was this core truth: You can’t grow an economy if you’re starving it of power.
+## Why It Matters
 
-Glenn made the case that Texas has always led on energy of all kinds. Republican leaders including George W. Bush and Rick Perry helped launch Texas’s wind and solar boom. Now we need to keep going with an all-of-the above strategy that includes solar, wind, gas, nuclear, geothermal, and batteries all playing a role.
+It documents the coalition that opposed the 2025 anti-renewables bills in Texas: manufacturers, oil and gas, chemicals and technology firms, on cost and growth grounds and not on climate. The gas export argument is the most reusable one. The episode is advocacy with a sympathetic host, so use the underlying Aurora studies for numbers.
 
-He also talked about the economic impact renewables have had in rural Texas, particularly in areas with no oil or gas, which now has another source of income: wind and solar leases. TAB’s study with [[Aurora Energy Research]] shows what’s at risk. Blocking new renewable projects would raise electricity prices and increase the chances of rolling outages.
+## Episode Map
 
-And it’s not just about supply. Texas is also leaving money on the table by underinvesting in demand-side innovation. In a second TAB study, Aurora found:
+- [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t000318|3:18]] **Texas as an energy state of every kind:** Hamer lists the state's leads in oil, gas, wind and solar and backs development of all sources.
+- [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t000609|6:09]] **Rural income and permitting:** Wind and solar bring money to rural counties, and easy permitting explains the lead over California.
+- [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001059|10:59]] **[[Load Growth|Load growth]] against the turbine shortage:** [[Electric Reliability Council of Texas|ERCOT]]'s demand projections far exceed the gas plants that can be built in time.
+- [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001359|13:59]] **The bills in the Senate:** Three bills would add rules for renewable developers while other bills ease nuclear, geothermal and batteries.
+- [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002216|22:16]] **Renewables and gas exports:** More wind and solar at home frees gas for better-paid export.
+- [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002725|27:25]] **The Aurora studies:** Limits on renewables raise outage risk and cost, and the demand side is underused.
+- [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t003032|30:32]] **Nuclear and geothermal:** Both see a new industry to build and export.
+- [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t003815|38:15]] **AI and national security:** Hamer ties the AI race to state energy policy and light [[Frequency Regulation|regulation]].
 
-* $87/year in savings per household, even for non-participants in [[Demand Response|demand response]]
+## Key Claims
 
-* Over $400/year in savings for households that switch from resistance heating to heat pumps
+- Hamer says Texas leads the United States by far in wind power and is probably now first in deployed utility-scale solar, alongside its lead in oil and natural gas. (Glenn Hamer, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t000318|Energy Capital Podcast 3:18]]; fact, medium confidence)
+  > we're number one by far in wind. We're probably now number one in deployed utility scale solar photovoltaic
+- Texas produces more renewable power than California mainly because energy projects have been easier to permit and build there, and Hamer treats that ease as a competitive advantage for every industry. (Glenn Hamer, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t000723|Energy Capital Podcast 7:23]]; opinion, medium confidence)
+  > historically it's been a lot easier to permit and build energy facilities in Texas than other states
+- Wind and solar projects already built in Texas will bring about $20 billion to mostly rural areas over their lifetimes, according to a study Lewin recalls. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t000609|Energy Capital Podcast 6:09]]; number, medium confidence)
+  > Something like $20 billion over the life of the projects that are already in the ground, mostly in rural Texas
+- [[Electric Reliability Council of Texas|ERCOT]]'s 2025 projections run as high as 150,000 MW of demand within five years, about 60,000 MW more than Texas uses today. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001059|Energy Capital Podcast 10:59]]; number, medium confidence)
+  > all the way up to 150,000 megawatts, which would be 60,000 more than we use now
+- With turbines in short supply, new gas plants backed by the [[Texas Energy Fund]] may add at most about 10,000 MW, a fraction of ERCOT's projected [[Load Growth|demand growth]]. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001059|Energy Capital Podcast 10:59]]; forecast, medium confidence)
+  > It might be as much as 10,000 megawatts, but it's probably not going to be more than
+- Texas added more than 40,000 MW of supply in the four years to early 2025, a 35% increase, and about 10,000 MW of it was [[Battery Energy Storage System|battery storage]]. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001359|Energy Capital Podcast 13:59]]; number, high confidence)
+  > Of that 40,000, 10,000 is battery storage
+- Texas Senate Bills 819, 715 and 388 of 2025 would each add regulatory burden for energy developers, while the same legislature was removing barriers for nuclear, geothermal and distributed batteries. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001359|Energy Capital Podcast 13:59]]; opinion, medium confidence)
+  > All of these would in different ways add all sorts of additional regulatory burden to energy developers
+- Bills meant to protect Texas gas by restricting renewables work against gas producers, who earn a higher price from exports than from fuel burned in Texas power plants. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002216|Energy Capital Podcast 22:16]]; mechanism, medium confidence)
+  > They get a higher price when they're selling it overseas than if they're burning it in power plants here in Texas
+- Some overseas gas buyers want lower-emission supply, so producers who run field operations on renewable power can charge a premium. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002408|Energy Capital Podcast 24:08]]; mechanism, medium confidence)
+  > a lot of the overseas buyers want lower emission gas
+- The Texas Association of Business ranks state authority over Class VI carbon storage wells among its top energy goals, partly because foreign customers value lower-carbon products. (Glenn Hamer, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002444|Energy Capital Podcast 24:44]]; fact, high confidence)
+  > one of our top energy issues is to achieve Class 6 primacy from the [[Environmental Protection Agency|EPA]]
+- Aurora's study for the Texas Association of Business found that restricting renewables does not produce a more reliable grid: with turbines scarce and plants retiring, it raises the likelihood of rolling outages. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002725|Energy Capital Podcast 27:25]]; mechanism, medium confidence)
+  > when you start restricting renewable development and you also get retirements, you actually then increase the likelihood of rolling outages
+- Hamer says the Aurora work shows renewables lower costs for homeowners and businesses, which makes the case one of price as well as reliability. (Glenn Hamer, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002936|Energy Capital Podcast 29:36]]; opinion, medium confidence)
+  > Renewables bring down the cost for homeowners, small businesses, and businesses
+- Texas trails other states in demand-side management, and Lewin says no scorecard he knows places it in the top ten. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002725|Energy Capital Podcast 27:25]]; opinion, medium confidence)
+  > We are not yet a leader on the demand side
+- Texas oil producers faced a squeeze in May 2025: a new well needed a price in the low $60s a barrel while oil sold in the high $50s, so dearer electricity would hurt them further. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t003705|Energy Capital Podcast 37:05]]; number, medium confidence)
+  > the price right now is in the high 50s as costs of drilling are going up because of tariffs
+- Bitcoin mining can help the Texas grid because it can shut off quickly and free power when it is most needed. (Glenn Hamer, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002936|Energy Capital Podcast 29:36]]; opinion, medium confidence)
+  > some of the Bitcoin mining stuff also presents an opportunity in terms of being able to quickly flip a switch
+- The United States keeps its lead in AI only if it gets both [[Frequency Regulation|regulation]] and energy supply right, and Hamer sees Texas and Virginia as among the few places able to host the load. (Glenn Hamer, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t003905|Energy Capital Podcast 39:05]]; opinion, low confidence)
+  > I do believe that the race for AI supremacy is for all the marbles
 
-* Significant peak reduction potential from data centers and other large energy users
+## Numbers
 
-There’s a reason the oil and gas industry, manufacturers, chemical producers, and data centers are all calling for more supply and smarter policy. Texas doesn’t have a red-versus-blue energy divide, we have a build-versus-block problem.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Upper end of [[Electric Reliability Council of Texas\|ERCOT]] demand projections within five years | up to 150,000 | MW | 2030 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001059\|Energy Capital Podcast 10:59]] |
+| Projected ERCOT [[Load Growth\|demand growth]] in five years | 60,000 | MW | 2030 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001059\|Energy Capital Podcast 10:59]] |
+| Likely upper limit of new gas plants from the [[Texas Energy Fund]] | as much as 10,000 | MW | 2025-05 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001059\|Energy Capital Podcast 10:59]] |
+| Supply added in ERCOT over four years | over 40,000 | MW | 2025 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001359\|Energy Capital Podcast 13:59]] |
+| [[Battery Energy Storage System\|Battery storage]] within that addition | 10,000 | MW | 2025 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001359\|Energy Capital Podcast 13:59]] |
+| Lifetime revenue to mostly rural Texas from existing wind and solar projects | something like 20 | billion $ | 2025 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t000609\|Energy Capital Podcast 6:09]] |
+| Oil price needed for a new well, from the [[Federal Reserve]] energy survey | low 60s | $/barrel | 2025 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t003705\|Energy Capital Podcast 37:05]] |
+| Oil price at the time of recording | high 50s | $/barrel | 2025-05 | United States | Doug Lewin | [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t003705\|Energy Capital Podcast 37:05]] |
 
-We also talked about the growing energy demands of artificial intelligence. Glenn made a powerful point: AI is a national security issue. If we want to win the AI race, and we must, we need to power that innovation here in the U.S., and especially in Texas. There are already grids in other states telling data centers “don’t come here.” If we pass restrictive energy bills, Texas could be next.
+## Mental Models
 
-AI data centers require massive, stable energy supplies. The only way to deliver that is through scale and speed. That means yes to an all-of-the-above energy strategy. Texas is one of the few states that can handle this level of growth. But only if we keep saying yes.
+- **The basketball team grid:** Resources have different skills: wind lowers cost, batteries and gas peakers cover the hours it is absent, nuclear is steady. A team of five centers loses, so judge a resource by what it adds to the mix. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001001|Energy Capital Podcast 10:01]])
+- **Burn it here or sell it there:** For a gas exporter, wind and solar at home are not competitors. They free fuel for a market that pays more, so protection from renewables lowers the producer's income. (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002216|Energy Capital Podcast 22:16]])
 
-Texas became the energy capital of the world by being the best place to build. Let’s not become the place that starts saying no.
+## Predictions
 
-📩 If you liked the episode, share it and consider becoming a paid subscriber. You’ll get access to all full episodes, Grid Roundups, and more.
+- [ ] Texas will end the 2025 legislative session, which closes on June 2, still encouraging every type of energy resource, with extra support for some, including nuclear. **Deadline:** 2025-06-30. (Glenn Hamer, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001157|Energy Capital Podcast 11:57]])
+  > we will still be a state where we will be encouraging all sorts of different energy resources
+- [ ] Small modular reactors would bring Texas tens of billions of dollars of economic development over a period of years. (Glenn Hamer, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t003116|Energy Capital Podcast 31:16]])
+  > it would be tens of billions of dollars of economic development over a period of years
 
-Timestamps
+## Disagreements
 
-00:00 – Introduction02:45 – Start of interview: Glenn joins, overview of TAB03:30 – Texas energy leadership: oil, gas, wind, solar, batteries05:30 – Bipartisan legacy of renewables in Texas07:00 – Economic benefits of renewables for rural Texas09:00 – Energy for AI, semiconductors, and oil & gas electrification12:00 – Gas turbine shortage, and how batteries are changing the grid15:00 – Energy growth vs. Texas’ resistance to regulatory overreach17:00 – AI, national security & innovation as core drivers19:00 – Balanced advocacy: renewables, nuclear, batteries, geothermal20:00– [[Data Center|Data center]] growth in Texas & energy infrastructure22:30– [[Liquefied Natural Gas|LNG]] exports & cost premiums for low-emission gas26:00 – Desalination & energy, innovation & leadership27:30 – Aurora studies on renewables and demand side management29:30 – Demand-side innovation & response31:30 – House Bill 14 & SMRs: nuclear development as opportunity33:00 – Geothermal innovation & bipartisan support34:00 – Demand-side efficiency and reducing energy waste36:00 – Tariffs, and economic ripple effects, need to lower energy costs37:30 – Support from industrial, tech & business groups38:30 – National security & AI race with China41:00 – Regulatory overreach risks & broad support for energy development 43:00 – Final thoughts: energy export & coalition building
+- **Senate Bills 819, 715 and 388:** Restricting new wind and solar would raise costs, increase outage risk and slow the Texas economy. Against: Texas senators who sponsored or support the bills, some of them to protect the oil and gas industry (Glenn Hamer, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001551|Energy Capital Podcast 15:51]])
+- **Renewables against oil and gas:** The two complement each other, and the oil and gas industry itself opposes the bills. Against: The view at the Texas Capitol that energy sources are opposing teams (Doug Lewin, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t003431|Energy Capital Podcast 34:31]])
 
-Resources
+## Concepts
 
-Glenn Hamer & TAB
+- [[Load Growth]]
+- [[Long-Term Load Forecast]]
+- [[Battery Energy Storage System]]
+- [[Liquefied Natural Gas]]
+- [[LNG Netback]]
+- [[Oil and Gas Electrification]]
+- [[Demand Response]]
+- [[Resource Adequacy]]
+- [[Small Modular Reactor]]
+- [[Enhanced Geothermal System]]
+- [[Carbon Capture and Storage]]
+- [[Data Center]]
+- [[Cryptocurrency Mining Load]]
+- [[Energy Affordability]]
 
-* Texas Association of Business
+## Entities
 
-* Glenn Hamer on LinkedIn
+- Texas Association of Business (organization)
+- [[Electric Reliability Council of Texas]] (market)
+- [[Aurora Energy Research]] (company)
+- Texas Senate Bill 819 (law)
+- Texas Senate Bill 715 (law)
+- Texas Senate Bill 388 (law)
+- Texas House Bill 14 (law)
+- [[Texas Energy Fund]] (law)
+- [[Base Power]] (company)
+- [[Fervo Energy]] (company)
+- [[Environmental Protection Agency]] (agency)
+- Glenn Hamer (person)
+- Doug Lewin (person)
+- [[Pablo Vegas]] (person)
 
-* Glenn’s newsletter on Linkedin: Ham[m]er Time
+## Referenced Sources
 
-Reports & Studies
+- Impact of Restricting Renewables in Texas, [[Aurora Energy Research]] (report, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002725|Energy Capital Podcast 27:25]])
+- [[Load Flexibility|Demand Flexibility]] and Energy Efficiency Study, Aurora Energy Research (report, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002725|Energy Capital Podcast 27:25]])
+- [[Federal Reserve]] energy survey of oil and gas executives, Federal Reserve (dataset, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t003705|Energy Capital Podcast 37:05]])
+- Vice President Vance's speech on artificial intelligence in Paris, JD Vance (other, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t001551|Energy Capital Podcast 15:51]])
+- Energy Capital Podcast episode with Olivier Beaufils of Aurora, Doug Lewin (podcast, [[Energy Capital Podcast 2025-05-20 Powering the Next Texas Economic Miracle with Glenn Hamer (Transcript)#^t002725|Energy Capital Podcast 27:25]])
 
-* Aurora Energy Research – Impact of Restricting Renewables in Texas
+## Open Questions
 
-* Aurora Energy Research – [[Load Flexibility|Demand Flexibility]] and Energy Efficiency Study
-
-* [[Federal Reserve]] Energy Survey – First Quarter, 2025
-
-Related Energy Capital Podcasts
-
-* How Load Flexibility Could Unlock Energy Abundance ([[Tyler Norris]] Pod)
-
-* A Conservative Case for Clean Energy
-
-* Geothermal’s Moment with Jamie Beard
-
-* New Nuclear in Texas, with Doug Robison and Dr. Rusty Towell
-
-* Texas’ Energy Future: A Conversation with Jimmy Glotfelty
-
-Related Texas Energy & Power Newsletter Articles
-
-* A Time for Choosing (SB 819)
-
-* The Texas Senate Is a Threat to U.S. Energy Security (Senate Bill 388)
-
-* Another Anti-Energy, Anti-Growth Bill Looms (on Senate Bill 715)
-
-Media Coverage
-
-* Houston Chronicle – Texas Bills Could Shut Down Existing Wind, Solar
-
-* Utility Dive – Aurora Modeling on Renewables Ban
-
-Other References from the Podcast
-
-* Remarks by the Vice President at the Artificial Intelligence Action Summit in Paris, France
-
-* EarthX Announces Winners of the 2025 EarthX Climate Tech Prize
-
-Transcript
-
-Doug Lewin (00:05.26)
-
-Welcome to the Energy Capital Podcast. I'm your host, Doug Lewin. Real treat this week, I got to talk to the president and CEO of the Texas Association of Business. That is a statewide chamber of commerce representing thousands of businesses all across the state of Texas. This was a conversation with just a lot of fun. We started all the way back with Texas Energy Legacy. And why there's really not a competition in Texas between oil and gas and renewables, how it really is an all of the above state because the economy is growing so fast. So many businesses are wanting to locate here, but we are seeing Texas become a hub for AI data centers and advanced manufacturing of all kinds. So Glenn makes a very clear case for adding energy resources, not subtracting. As you probably know, Texas Association of Business did a couple of very important studies with Aurora Energy Research. We just interviewed Olivier Beaufils for the podcast just last week from Aurora, talking about both of those studies. One of them looked at the impacts of limiting renewable development on Texas and showed we would have a higher likelihood of outages, higher costs for consumers if bills like Senate Bill 715, 819, Senate Bill 388, et cetera, if any of those bills were to pass. But Texas Association of Businesses also put an emphasis on demand side strategies and how those can help with reliability. Again, talk with that one about Olivier last week, but we got into all of that in this conversation.
-
-One of the things I liked most about this conversation with Glenn, there was a lot to like, but one of the things I really enjoyed was the discussion around the national security implications of winning the AI race. Whether you like it or not, we are in an AI race with China and we desperately need to win it. There are not that many places in the United States where you can develop enough energy to power AI data centers, but Texas is one of those. So long as we don't choke off the energy development that can actually power AI data centers.
-
-One final note, if you're listening to this, please also know you can watch it on our YouTube channel. We're starting to grow that channel. So we filmed this in high definition with multiple cameras. If you want to go check it out there, we'd be very grateful, but particularly be gr…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- What did the final versions of Senate Bills 819, 715 and 388 do, if any passed?
+- How much of [[Electric Reliability Council of Texas|ERCOT]]'s projected 60,000 MW of growth will connect within five years?
+- How large is the premium that overseas buyers pay for lower-emission Texas [[Liquefied Natural Gas|LNG]]?
+- What would move Texas up the national scorecards on demand-side programs?

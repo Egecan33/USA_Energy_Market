@@ -7,75 +7,110 @@ duration_min: 18
 episode_url: https://www.texasenergyandpower.com/p/opportunities-from-dispatchable-and
 transcript: '[[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)]]'
 coverage: free-preview
-status: seed
+guests:
+- Anissa Rodriguez Dickerman
+- Scott Hinson
+pillars:
+- storage-flexibility
+- data-analytics
+- demand-load-growth
+tags:
+- pillar/storage-flexibility
+- pillar/data-analytics
+- pillar/demand-load-growth
+signal: 2
+sources:
+- '[[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 > [!warning] Free preview
 > The publisher's public audio is only the preview of a paid episode, so this transcript stops early. A topic missing here may still be in the full episode.
 
-[[Energy Capital Podcast]] · 2024-02-07 · [Listen](https://www.texasenergyandpower.com/p/opportunities-from-dispatchable-and) · [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)|Transcript]]
+> In a free preview, Pecan Street's technology chief says second-by-second home data show electric vehicles are by far the most [[Load Flexibility|flexible load]] in houses, since most charging is short and spread through the day.
 
-This is a free preview of a paid episode. To hear more, visit www.texasenergyandpower.com
+[[Energy Capital Podcast]] · 2024-02-07 · Guests: [[Anissa Rodriguez Dickerman]] (CEO, Pecan Street), [[Scott Hinson]] (Chief Technology Officer, Pecan Street) · [Listen](https://www.texasenergyandpower.com/p/opportunities-from-dispatchable-and) · [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)|Transcript]]
 
-There are massive changes happening to electric grids around the world, including here in Texas. Millions of devices, appliances, and increasingly vehicles are grid connected and could, with the proper systems in place to receive price signals, make grids more reliable, bring down energy costs for consumers, and make electric markets more competitive. But it's early days and there's a long way to go. We need practical examples of distributed energy resources and efforts to reduce energy waste. And we can find them at Pecan Street.
+## Summary
 
-Pecan Street is a research organization that collects billions of data points on heat pumps, solar panels, electric vehicles, connected appliances, thermostats, and much more every single day. Pecan Street also conducts groundbreaking research on energy, water, transportation, and agriculture, which we reference throughout the episode and you can find more information about in the show notes.
+This is the free preview of a paid episode, and it stops after about 15 minutes, just as Doug Lewin asks for the main lessons on electric vehicles and heat pumps. Most of it introduces Pecan Street, a research organization in Austin whose networks are funded by the [[US Department of Energy|Department of Energy]], the Department of Agriculture and family foundations. Its new CEO, Anissa Rodriguez Dickerman, came from education policy and stresses equity and a mix of solutions rather than one favorite technology. Chief Technology Officer Scott Hinson explains the data. Devices in the circuit breaker panel measure real and apparent power, current, voltage and distortion for as many circuits as possible every second, where a typical [[Advanced Metering Infrastructure|smart meter]] gives one [[Real Power|real power]] reading every 15 minutes. One house can produce 12 to 13 million data points a day, and the whole set comes to about 14 to 15 billion records a day, from just over a thousand volunteer participants over the years. Hinson's main finding is that electric vehicles are an opportunity and not a threat. Charging events are short and scattered across the day, and the only firm [[Pattern Energy|pattern]] is that people want the car ready by about 6:30 or 7 in the morning. He accepts that managing charging has technical, human and attitude challenges. Rodriguez Dickerman adds that the organization now works in ten states, with participants chosen to vary by income, race, climate, housing type and home age; it began in one Austin development, which Lewin says had limits as a sample. The promised results on heat pumps, workforce, rural access and policy are not in the public part.
 
-For this episode, I had the pleasure of talking with Anissa Rodriguez -Dickerman, the CEO of Pecan Street, and Scott Hinson, the Chief Technology Officer at Pecan Street. Anissa has more than 20 years of experience in nonprofit leadership and is in charge of leading Pecan Street's efforts in partnership development, strategy development, and ensuring program delivery.
+## Why It Matters
 
-Scott Hinson, as the Chief Technology Officer, directs the research efforts of the labs, which are focused on integrating renewable energy, electric vehicles, connected devices, distributed energy resources, and the software that enables it all. Both of them are a wealth of knowledge and we're a joy to talk to.
+It gives one well-measured observation for demand planning: natural charging diversity leaves room to move vehicle load. The sample is a little over a thousand volunteers, so it may not describe all drivers, and the preview offers no figure for how much load can be shifted. For anyone who works with home energy data, the contrast between second-level circuit data and 15-minute meter data is the more useful part.
 
-We talked a lot about [[Electrification|electrification]] and heat pumps. We talked about the need to mainstream smart technologies and how all of these technologies will be managed. We got into workforce development and the implications there. We talked about Pecan Street's recent award of a [[Grid Resilience|grid resilience]] innovation grant from the [[US Department of Energy|Department of Energy]]. We talked about multi -point charging of electric vehicles, the integration of big data, the need for change in energy policy, and much, much more. This was a great discussion and a deep dive. Thank you for listening and have a great day.
+## Episode Map
 
-I really enjoyed this discussion and hope you do too. This podcast is for paid subscribers only and thus won’t be listed publicly on podcast apps. For details on how to listen to this podcast in your favorite podcast app, please refer to this information from Substack.
+- [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000230|2:30]] **Who the guests are:** Rodriguez Dickerman describes Pecan Street's mission and her path from education policy; Hinson describes his engineering background.
+- [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000753|7:53]] **What Pecan Street measures:** Devices behind the meter record many electrical values per circuit every second, far more detail than a [[Advanced Metering Infrastructure|smart meter]].
+- [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001038|10:38]] **Electric vehicles as [[Load Flexibility|flexible load]]:** Charging is short and scattered, and the only regular [[Pattern Energy|pattern]] is the wish to be ready in the early morning.
+- [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001241|12:41]] **From one Austin neighborhood to ten states:** Test sites now vary by income, race, climate, housing type and home age.
+- [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001447|14:47]] **No single solution:** The CEO and Lewin agree that the transition needs many tools. The preview ends before the detailed findings.
 
-If you like the episode, please don’t forget to recommend, like, and share on Substack, [[Apple]] Podcasts, Spotify, or wherever you listen.
+## Key Claims
 
-I look forward to hearing your thoughts; don’t hesitate to share them with me and fellow listeners in the comments. Thank you for listening and for being a subscriber! Transcript, show notes, and timestamps are below.
+- Pecan Street's Scott Hinson calls electric vehicles one of the most flexible loads ever put into a home, far ahead of the next one, and so an opportunity for the grid rather than a threat. (Scott Hinson, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000857|Energy Capital Podcast 8:57]]; opinion, medium confidence)
+  > we don't view electric vehicles as a threat to anything we see them as an opportunity
+- In Pecan Street's home data, electric vehicle charging events are short and spread across the day. The one reliable [[Pattern Energy|pattern]] is that people want the car ready by about 6:30 to 7 a.m., a window of about 30 minutes. (Scott Hinson, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001038|Energy Capital Podcast 10:38]]; fact, medium confidence)
+  > I can't tell you when a vehicle is going to be charging because I just it just spreads out throughout the day
+- Managing electric vehicle charging involves technical challenges, people challenges and attitude challenges, even though the flexibility is there, according to Pecan Street's technology chief. (Scott Hinson, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001038|Energy Capital Podcast 10:38]]; opinion, medium confidence)
+  > there's technical challenges, there's people challenges, there's attitude challenges
+- Pecan Street measures up to every circuit in a home every second, including real and apparent power, current, voltage and distortion, while a [[Advanced Metering Infrastructure|smart meter]] gives one [[Real Power|real power]] type of measurement every 15 minutes. (Scott Hinson, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000857|Energy Capital Podcast 8:57]]; fact, high confidence)
+  > instead of getting one real power type measurement every 15 minutes like a smart meter does
+- Pecan Street processes about 14 to 15 billion records a day from a small sample: just over a thousand volunteer participants over the years, compared with a couple of hundred thousand meters at a utility. (Scott Hinson, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000857|Energy Capital Podcast 8:57]]; number, high confidence)
+  > we have to process something on the order of 14 to 15 billion records daily
+- Pecan Street concentrates on homes because energy use in large commercial buildings is already better understood, as service companies help big customers save on bills. (Scott Hinson, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000753|Energy Capital Podcast 7:53]]; opinion, medium confidence)
+  > that sort of whole segment is a lot more understood of where that energy is going
+- Pecan Street has research sites in ten states by its own count, including Puerto Rico, and deliberately varies participants by income, race, weather region, urban or rural setting, housing type and home age. (Anissa Rodriguez Dickerman, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001241|Energy Capital Podcast 12:41]]; fact, high confidence)
+  > we intentionally diversify the test beds that we have participants in by income, race
+- Pecan Street's CEO says utilities and customers knew little about home energy use because there was no simple way to measure it, so the organization had to invent one. (Anissa Rodriguez Dickerman, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001341|Energy Capital Podcast 13:41]]; opinion, medium confidence)
+  > that's because there was no simple way to measure it. So we had to invent one
+- Pecan Street's CEO argues against going all in on one technology such as hydrogen, geothermal or nuclear, since the clean energy transition needs many different solutions. (Anissa Rodriguez Dickerman, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001447|Energy Capital Podcast 14:47]]; opinion, medium confidence)
+  > We need to explore a myriad of different solutions
 
-Show Notes
+## Numbers
 
-For more information on Pecan Street and to view all White Papers visit: PecanStreet.org
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Data points generated by one monitored home | 12 to 13 million | data points/day | 2024-02 | United States | Scott Hinson | [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000857\|Energy Capital Podcast 8:57]] |
+| Records processed by Pecan Street | 14 to 15 billion | records/day | 2024-02 | United States | Scott Hinson | [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000857\|Energy Capital Podcast 8:57]] |
+| Volunteer participants over the years | just over 1,000 | participants | 2024-02 | United States | Scott Hinson | [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000857\|Energy Capital Podcast 8:57]] |
+| States with Pecan Street research sites, counting Puerto Rico | 10 | states | 2024-02 | United States | Anissa Rodriguez Dickerman | [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001241\|Energy Capital Podcast 12:41]] |
 
-Smart Cooling: Leveraging Technology and Behavior to Stay Cool and Reduce Energy Demand, published by Pecan Street
+## Mental Models
 
-In Nation’s Energy Capital, 45% of Texans Cut Spending on Basics to Pay for Energy Bills, Dallas Morning News
+- **Variety is flexibility:** Loads that start at many different times are hard to predict one by one. That variety can be read as a problem or, as Hinson does, as a sign that there is room to move them, apart from the one time when most people need the car ready. (Scott Hinson, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001038|Energy Capital Podcast 10:38]])
 
-The Energy Capital Podcast, Episode 1 with Former [[Public Utility Commission|PUC]] Commissioner Will McAdams
+## Disagreements
 
-TIMESTAMPS
+- **Whether electric vehicles threaten the grid:** They are the most [[Load Flexibility|flexible load]] in a home and an opportunity, provided charging can be managed. Against: A common view that vehicle charging is a threat; no one is named (Scott Hinson, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t000857|Energy Capital Podcast 8:57]])
 
-3:06 - About Anissa
+## Concepts
 
-5:55 - About Scott
+- [[Electric Vehicle Charging Load]]
+- [[Load Flexibility]]
+- [[Advanced Metering Infrastructure]]
+- [[Proprietary Sensor Network]]
+- [[Electrification]]
 
-8:26 - About Pecan’s data collection and what that teaches us about EVs and grid management
+## Entities
 
-12:38 - What Pecan has done and is doing, including information on the data port they invented to measure residential energy use and optimization
+- Pecan Street (organization)
+- [[US Department of Energy]] (agency)
+- [[US Department of Agriculture]] (agency)
+- Anissa Rodriguez Dickerman (person)
+- Scott Hinson (person)
+- Doug Lewin (person)
 
-17:00 - Major learnings about electrification, heat pumps, and smart technologies in homes
+## Referenced Sources
 
-21:28 - What we need to mainstream smart technologies and who will be managing these devices and their communication with the grid
+- Pecan Street Dataport, residential circuit-level energy data, Pecan Street (dataset, [[Energy Capital Podcast 2024-02-07 Opportunities From Dispatchable and Flexible Demand (Transcript)#^t001341|Energy Capital Podcast 13:41]])
 
-25:26 - Reaching and addressing communities disproportionately impacted and low-income folks/ making programs for energy optimization and DERs accessible.
+## Open Questions
 
-27:14 - Workforce Development
-
-29:40 - Increased emphasis on community benefits plans in federal grants
-
-33:08 - Addressing needs of rural communities so they can access benefits related to DERs, EVs etc.
-
-37:08 - Future projects and areas of research including multipoint charging, hydrogen, and water
-
-42:45 - Efficient heating and cooling, energy efficiency, and how EE is different from [[Demand Response|demand response]]. Discussion of reg up reg down and what it is.
-
-48:17 - Newer inverter compressors in heat pumps
-
-52:22 - Big data: how Pecan Street uses it and hopes to in the future to understand and find solutions to major problems, such as heat islands
-
-55:35 - Future of the grid
-
-59:55 - Most important energy policies for the future
+- How much vehicle charging load can really be shifted, by how many hours and at what cost? The preview gives no figure.
+- Do charging patterns among volunteer participants hold for the general population of drivers?
+- What did Pecan Street learn about heat pumps and electric heating? The public part ends before the answer.

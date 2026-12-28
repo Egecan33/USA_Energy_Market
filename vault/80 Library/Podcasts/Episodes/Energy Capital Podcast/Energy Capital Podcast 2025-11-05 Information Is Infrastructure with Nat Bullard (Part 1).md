@@ -6,124 +6,159 @@ date: '2025-11-05'
 duration_min: 40
 episode_url: https://www.texasenergyandpower.com/p/its-going-to-happen-first-in-texas
 transcript: '[[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)]]'
-status: seed
+guests:
+- Nat Bullard
+pillars:
+- data-analytics
+- demand-load-growth
+- generation
+- regional-markets
+tags:
+- pillar/data-analytics
+- pillar/demand-load-growth
+- pillar/generation
+- pillar/regional-markets
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2025-11-05 · [Listen](https://www.texasenergyandpower.com/p/its-going-to-happen-first-in-texas) · [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)|Transcript]]
+> Nat Bullard argues that public filings already hold the answers on load and gas plant cost: Texas utilities forecast 78 GW of [[Computational Load|data center load]] by 2030 against [[Electric Reliability Council of Texas|ERCOT]]'s 22, and disclosed gas costs understate current quotes.
 
-This is Part 1 of my conversation with Nat. Part 2 will be out next Wednesday. The Video is Live on YouTube
+[[Energy Capital Podcast]] · 2025-11-05 · Guests: [[Nat Bullard]] (Co-founder, [[Halcyon]]) · [Listen](https://www.texasenergyandpower.com/p/its-going-to-happen-first-in-texas) · [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)|Transcript]]
 
-Texas has plenty of energy stories. The harder part is finding the [[Signal Energy|signal]] through the noise of endless filings. That is why Nat Bullard’s new venture, [[Halcyon]], matters. It turns piles of [[Electric Reliability Council of Texas|ERCOT]] and [[Public Utility Commission|PUC]] dockets into something manageable. It’s AI that makes dense regulatory filings sortable and understandable.
+## Summary
 
-Meanwhile, Nat’s annual presentation has become must-read material for anyone trying to understand what’s happening in the world of energy: the market forces, capital shifts, and technologies driving global change. He looks at macro trends like EV adoption, clean-tech capital flows, global cost curves.
+Doug Lewin talks with Nat Bullard, co-founder of [[Halcyon]], a company that sells AI search and data drawn from energy filings. Bullard's opening point is that regulatory information is public but unusable at volume, a denial of service attack on getting work done, and that language models can now read it, compare jurisdictions and keep a running record of changes. He then applies this to Texas. [[Electric Reliability Council of Texas|ERCOT]] expects about 22 GW of new [[Computational Load|data center load]] by 2030 while transmission service providers expect 78 GW, a figure equal to about 90% of the current summer peak. Bullard thinks the utilities' number is probably too high because they have an incentive to build, and because developers keep several sites alive at once, so the same compute is counted more than once. Both forecasts are official and must in the end collapse into one reality. Lewin explains that [[Texas Senate Bill 6]] led to dockets on load forecasting and financial assurance, with a duty to disclose multiple sites, and Bullard hopes other regulators copy the forced disclosure of duplicates. A long middle section covers China's auto industry, now about 40% of world production, and doubts about whether the US can take part without Chinese or Korean partners. Back on power, Bullard sees no easing in gas turbine supply: demand far exceeds it, and makers remember the last bust. The Halcyon and [[GridLab]] cost data show combined-cycle plants averaging over $2,000 per kW. He says these are regulatory disclosures and lower than what buyers are now quoted, and asks what else could provide power if a [[Combined-Cycle Gas Turbine|combined-cycle plant]] costs $2,500 per kW. This is part one of two.
 
-We talked about one of the main takeaways from this year’s edition: China’s dominance in EV manufacturing and exports
+## Why It Matters
 
-The Texas Energy and Power Newsletter is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
+The gap between 22 and 78 GW in the same state, both official, shows how much a [[Long-Term Load Forecast|load forecast]] reflects the role of whoever makes it. For gas costs, Bullard's caution cuts against common use of the data: figures taken from approved filings are verified but trail the market, so a comparison based on them flatters new gas. [[Halcyon]] sells this kind of data, and Bullard is its co-founder.
 
-We also talked a lot about a recent study Halcyon did with [[GridLab]] to quantify the rapidly escalating costs of gas turbines. I asked what his biggest takeaway from compiling that research:
+## Episode Map
 
-“The biggest one for me being at a $2,500 a kilowatt cost for a [[Combined-Cycle Gas Turbine|combined cycle]] gas plant. What other competing options are there for providing power?”
+- [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t000319|3:19]] **Why [[Halcyon]] reads filings:** Bullard describes public energy filings as too large to read by hand and AI as a way to extract prices, changes and forecasts.
+- [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t000706|7:06]] **Comparing across jurisdictions:** One place for all states, plus a monthly tracker of gas plants with disclosed costs and dates.
+- [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001051|10:51]] **22 GW or 78 GW in Texas:** [[Electric Reliability Council of Texas|ERCOT]] and the transmission providers publish very different [[Data Center|data center]] forecasts, each shaped by its role.
+- [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001441|14:41]] **Regulators clean up the queue:** [[Texas Senate Bill 6|Senate Bill 6]] leads to load forecasting and financial assurance dockets and disclosure of duplicate sites.
+- [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001957|19:57]] **How the annual deck is made:** Bullard collects material without categories, adds themes late and looks for facts that are not widely known.
+- [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t002340|23:40]] **China's auto industry:** China leads in making and exporting cars and EVs; Lewin and Bullard weigh what that means for US manufacturing and [[Tesla]].
+- [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003416|34:16]] **Gas turbine supply and cost:** Elevated prices, reused turbines and disclosed costs that run below current quotes.
 
-At that cost, there are many better options, including re-using older turbines as many of the [[Data Center|data center]] developers are doing. Storage that can be sited quickly. [[Load Flexibility|Demand flexibility]] can meet much of the need. Solar is still going onto the grid at about a gigawatt per month. Targeted wires upgrades and fast local capacity can bridge the gap while long-lead assets work their way through the process.
+## Key Claims
 
-I left this conversation thinking about how information itself is infrastructure. If we can see what’s changing — if the opaque can become more transparent — we can make better, more informed decisions.
+- Useful numbers in utility [[Frequency Regulation|regulation]], such as a price or a changed forecast, often exist only inside documents like the third response to an information request, with no record of what changed. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t000319|Energy Capital Podcast 3:19]]; mechanism, high confidence)
+  > you would find it in say the third response to a request for information in this part of a proceeding in that state without any change log
+- US energy regulators and grid institutions publish on the order of hundreds of thousands of pages a week, by Bullard's rough estimate, more than specialists can read by hand. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t000319|Energy Capital Podcast 3:19]]; number, low confidence)
+  > on the order of probably hundreds of thousands of pages a week of information
+- Specialists know one market or service territory well but have almost no ability to compare across jurisdictions, which Bullard presents as the gap [[Halcyon]]'s single database fills. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t000706|Energy Capital Podcast 7:06]]; opinion, medium confidence)
+  > their ability to compare across jurisdiction, service territories, whatever it might be, is essentially nil
+- [[Electric Reliability Council of Texas|ERCOT]] expected about 22 GW of new [[Computational Load|data center load]] by 2030, while Texas transmission service providers expected 78 GW, nearly four times as much. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001051|Energy Capital Podcast 10:51]]; number, high confidence)
+  > The TSPs on the other hand say we expect 78 gigawatts
+- The Texas transmission providers' forecast implies that data centers alone would reach about 90% of ERCOT's current summer peak, 85.5 GW, by 2030. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001203|Energy Capital Podcast 12:03]]; number, high confidence)
+  > we're going to reach 90% of the current summer [[Peak Demand|peak load]] just from data centers by 2030
+- Load forecasts reflect the forecaster's incentives: companies that build transmission gain from assuming more growth, while the grid operator aims for the lowest cost and the highest reliability. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001203|Energy Capital Podcast 12:03]]; mechanism, medium confidence)
+  > there are incentives in place for those who build infrastructure to want to build more to accommodate more growth
+- Bullard thinks the Texas transmission providers' [[Data Center|data center]] forecast is probably too high, though he allows that ERCOT's could be too low. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001203|Energy Capital Podcast 12:03]]; opinion, medium confidence)
+  > I would wager that the transmission service provider's forecast is probably too high
+- Utility load forecasts probably count the same project more than once, because good developers keep several sites live at once on the assumption that not all will come through. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001203|Energy Capital Podcast 12:03]]; mechanism, medium confidence)
+  > the same finite amount of compute is being planned in multiple places
+- After [[Texas Senate Bill 6]], the [[Public Utility Commission of Texas]] opened one docket on load forecasting and another on financial assurance that will require developers to put down money and report whether they are pursuing several sites. (Doug Lewin, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001441|Energy Capital Podcast 14:41]]; fact, medium confidence)
+  > they have to report to your point Nat, if they are investigating multiple sites
+- Companies cannot fix duplicate load requests by themselves; a regulator has to force disclosure, and Bullard expects Texas to go first because of its size and hopes others follow. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001626|Energy Capital Podcast 16:26]]; opinion, medium confidence)
+  > the forced disclosure of duplication is fascinating
+- China makes about 40% of the world's vehicles, up from less than 5% at the beginning of the century, and is the largest maker and exporter of both cars and electric vehicles. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t002340|Energy Capital Podcast 23:40]]; number, high confidence)
+  > China makes something like 40% of the world's vehicles
+- US combined-cycle gas plants averaged over $2,000 per kW and combustion turbines about $1,200 to $1,400 per kW in the cost data Halcyon compiled with [[GridLab]], as Lewin reads it from Bullard's slides. (Doug Lewin, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003416|Energy Capital Podcast 34:16]]; number, medium confidence)
+  > basically averaging over $2,000 per kilowatt
+- Gas turbine supply is not about to ease: demand is far above supply, complex parts such as rotor castings take time, and makers are cautious after badly oversupplying the market in the past. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003552|Energy Capital Podcast 35:52]]; mechanism, medium confidence)
+  > the demand is way in excess of supply and even [[Mitsubishi Heavy Industries|Mitsubishi]]'s commitment
+- [[Aeroderivative Gas Turbine|Aeroderivative]] turbines that makers used to sell through their oil and gas groups, for offshore and field use, are now serving as primary power, and used plants are being bought and moved, a source Bullard thinks is limited in the long run. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003627|Energy Capital Podcast 36:27]]; fact, medium confidence)
+  > Now being used as primary power production. There's a move to buy used plant and move it around
+- The gas plant costs in the Halcyon and GridLab data are the ones disclosed in certificate proceedings or their equivalent, and Bullard says he knows they are lower than what buyers are being quoted. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003726|Energy Capital Podcast 37:26]]; fact, high confidence)
+  > In fact, I know they're lower than what people are getting quoted
+- At $2,500 per kW for a combined-cycle gas plant, the question becomes which other options can provide power; Bullard raises it without answering in this part. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003726|Energy Capital Podcast 37:26]]; opinion, medium confidence)
+  > at a $2,500 a kilowatt cost for a [[Combined-Cycle Gas Turbine|combined cycle]] gas plant. What other competing options are there for providing power?
 
-Please share this episode with someone who will get something out of it and subscribe to keep the conversation going.
+## Numbers
 
-Timestamps:
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[Electric Reliability Council of Texas\|ERCOT]]'s own forecast of new [[Computational Load\|data center load]] by 2030 | about 22 | GW | 2030 | ERCOT | Nat Bullard | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001051\|Energy Capital Podcast 10:51]] |
+| Transmission service providers' forecast of data center load by 2030 | 78 | GW | 2030 | ERCOT | Nat Bullard | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001051\|Energy Capital Podcast 10:51]] |
+| ERCOT summer [[Peak Demand\|peak load]] | 85.5 | GW | 2025 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001200\|Energy Capital Podcast 12:00]] |
+| Highest ERCOT projection as Lewin recalls it, scope not stated | 138 | GW | 2031 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001441\|Energy Capital Podcast 14:41]] |
+| Average disclosed [[Combined-Cycle Gas Turbine\|combined-cycle plant]] cost | over 2,000 | $/kW | 2025 | United States | Doug Lewin | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003416\|Energy Capital Podcast 34:16]] |
+| Disclosed [[Combustion Turbine\|combustion turbine]] plant cost | 1,200 to 1,400 | $/kW | 2025 | United States | Doug Lewin | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003416\|Energy Capital Podcast 34:16]] |
+| Share of world vehicles made in China | about 40 | percent | 2025 | China | Nat Bullard | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t002340\|Energy Capital Podcast 23:40]] |
+| BYD share of Singapore car market | 0.1 | percent | 2021-12 | Singapore | Nat Bullard | [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t002903\|Energy Capital Podcast 29:03]] |
 
-* 00:00 – Introduction
+## Mental Models
 
-* 02:00 – Guest welcome, Nat Bullard
+- **Two official forecasts, one reality:** When two bodies publish different forecasts of the same thing, neither is simply wrong; each serves a purpose. Ask what each forecaster gains from the number, then track approved energizations and studies to see which one has to expand or contract. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001203|Energy Capital Podcast 12:03]])
+- **Revealed cost versus quoted cost:** Costs disclosed to a regulator are verified but lag, and quotes are current but unverified. Bullard publishes only the first and says openly that they run low, so a user should treat them as a floor rather than today's price. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003726|Energy Capital Podcast 37:26]])
+- **Well priced and less well priced information:** Facts everybody already knows, like the cost of a solar module, add little. Value lies in adjacent facts that few have noticed, such as trade flows of Chinese modules into Africa. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001957|Energy Capital Podcast 19:57]])
 
-* 03:00 – How Halcyon can find needles in large regulatory haystacks
+## Predictions
 
-* 06:00 – Relevance to the [[Oncor Electric Delivery|Oncor]] [[General Rate Case|rate case]]
+- [ ] The Texas [[Load Interconnection Queue|large load queue]] will come down to more realistic levels, with load still growing rapidly but probably not doubling within three to five years. **Deadline:** 2030. (Doug Lewin, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001441|Energy Capital Podcast 14:41]])
+  > But probably not doubling in the space of three to five years
+- [ ] The transmission service providers' forecast of 78 GW of [[Computational Load|data center load]] by 2030 will probably prove too high. **Deadline:** 2030. (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001203|Energy Capital Podcast 12:03]])
+  > I would wager that the transmission service provider's forecast is probably too high
+- [ ] The US auto industry will most likely stay protectionist and sell mainly to its home market for the next 10 to 15 years. **Deadline:** 2040. (Doug Lewin, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t002725|Energy Capital Podcast 27:25]])
+  > That's probably what happens, honestly, for the next 10, 15 years
 
-* 09:00 – Tracking changes in gas plant costs and across filings
+## Disagreements
 
-* 10:00 – ERCOT vs. utility [[Load Growth|load growth]] projections
+- **How much [[Computational Load|data center load]] Texas will see by 2030:** 78 GW is probably too high, since it equals about 90% of the current peak, though [[Electric Reliability Council of Texas|ERCOT]]'s 22 GW could also be too low. Against: Texas transmission service providers, whose forecasts assume 78 GW (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t001203|Energy Capital Podcast 12:03]])
+- **Whether published gas plant costs are too low:** The figures are right for what they are, disclosed and verified costs, even if current quotes are higher. Against: An unnamed builder who said his prices were about three times higher but would not show them (Nat Bullard, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003627|Energy Capital Podcast 36:27]])
 
-* 14:00 – Queue reality vs capacity
+## Concepts
 
-* 16:00 – Regulators’ role to align incentives and process
+- [[Long-Term Load Forecast]]
+- [[Data Center]]
+- [[Load Growth]]
+- [[Peak Demand]]
+- [[Speculative Load]]
+- [[Duplicate Load Request]]
+- [[Load Interconnection Queue]]
+- [[Large Load Interconnection]]
+- [[Collateral Requirement]]
+- [[Combined-Cycle Gas Turbine]]
+- [[Combustion Turbine]]
+- [[Aeroderivative Gas Turbine]]
+- [[Overnight Capital Cost]]
+- [[Certificate of Public Convenience and Necessity]]
+- [[General Rate Case]]
+- [[Speed to Power]]
 
-* 18:30 – Nat’s annual presentation
+## Entities
 
-* 20:00 – How Nat builds his presentation
+- [[Electric Reliability Council of Texas]] (market)
+- [[Public Utility Commission of Texas]] (agency)
+- [[Texas Senate Bill 6]] (law)
+- [[Halcyon]] (organization)
+- [[GridLab]] (organization)
+- [[Oncor Electric Delivery]] (company)
+- [[Mitsubishi Heavy Industries]] (company)
+- [[Tesla]] (company)
+- BYD (company)
+- Nat Bullard (person)
+- Doug Lewin (person)
 
-* 23:30 – China is the dominant EV manufacturer
+## Referenced Sources
 
-* 26:00 – Will America ever import Chinese EVs?
+- [[GridLab]] white paper with [[Halcyon]] on natural gas turbine costs, GridLab and Halcyon (report, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003726|Energy Capital Podcast 37:26]])
+- Discontinuity, Disparity, Data (New York Climate Week presentation), Nat Bullard (report, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003416|Energy Capital Podcast 34:16]])
+- Odd Lots episode on the Stargate facility (podcast, [[Energy Capital Podcast 2025-11-05 Information Is Infrastructure with Nat Bullard (Part 1) (Transcript)#^t003416|Energy Capital Podcast 34:16]])
 
-* 27:00 – American manufacturing partnerships
+## Open Questions
 
-* 31:00 – Can [[Tesla]] keep up?
-
-* 33:00 – Permeability between EVs and power sector
-
-* 34:30 – Gas turbine supply limitations and costs
-
-* 38:51 – Closing note, turbine ask
-
-Resources:
-
-Guest & Company
-
-* Nat Bullard - LinkedIn
-
-* Halcyon - Company Website + LinkedIn
-
-* Nat Bullard’s Famous 200-Slide Presentation
-
-* Nat’s NY Climate Week Presentation (From Disparity to Data)
-
-* GridLab White Paper with Halcyon on Natural Gas Turbines
-
-Industry News & Podcasts
-
-* Oncor Rate Case
-
-* Odd Lots Stargate Podcast
-
-Studies & Policy Documents
-
-* [[Texas Senate Bill 6]]
-
-* PUC Load Forecasting Docket 58480
-
-* PUC Financial Assurance Docket 58481
-
-Doug’s Platforms
-
-* LinkedIn
-
-* YouTube
-
-* X (Twitter)
-
-Transcript:
-
-Doug Lewin (00:05.42)
-
-Welcome to the Energy Capital podcast. I’m your host, Doug Lewin. My guest this week is Nat Bullard. Nat is and has been for a long time one of the smartest guys on energy issues. I know I have been reading his stuff long before I knew him. He does a now famous slideshow, highly anticipated by folks in the energy space that comes out every January. The last one, as many of the ones before, 200 slides long. We talked a little bit about his process for pulling all that together. He was at New Energy Finance before it was acquired by [[Bloomberg]], wrote a newsletter that was read by hundreds of thousands of folks. He is more currently the co-founder of Halcyon, an AI-assisted research and information platform focused on energy transition. I have started using it a lot. It is great for those of us that are tracking regulatory dockets, sometimes with their many hundreds or even thousands of filings within a single docket. It is a great way to quickly summarize some of those documents. Highly recommend folks check that out. We will have a link to that as well as his famous slideshow presentation in the show notes.
-
-This conversation did go long. I love talking to Nat. And so we split this one into two. In this first one, you’ll hear a whole lot of discussion of China. He’s based in Singapore, including a whole lot on EVs and the future of the automotive industry, a whole lot more. I think you’re really going to enjoy this and then come back next week to listen to the other one. Also, please don’t forget to give us a five-star review wherever you listen to the podcast and also to subscribe to the Texas Energy and Power newsletter and to the Energy Capital podcast. This is a free episode. It is not free to produce. Becoming a paid member at Substack really helps support our activity. So please do that today if you haven’t already. And with nothing further, please enjoy the Energy Capital podcast with Nat.
-
-Nat Bullard (02:05.634)
-
-Doug Lewin, thank you for having me. What a treat. I was just listening to you on the treadmill yesterday, and here we are in the flesh, so to speak.
-
-Doug Lewin (02:14.868)
-
-It is, I can’t tell you Nat how gratifying it was to get an email from you. I can’t remember when you sent it a couple months ago, six months ago or something saying, really enjoying the newsletter. I said to my wife, I’m like, I got a note from Nat Bullard today. Of course she’s not in the energy world. So she’s like, who? And I told her, you’re a big deal. She needs to know who you are. Nat, for anybody in the audience that doesn’t know, Nat does this, I think everybody probably will, but this amazing annual presentation. I’m sometimes asked by people, Hey, you seem to know a thing or two. Like what are some of the sources you learn from? And you’re one I always name, especially for folks that kind of want to get a global perspective. So we’re going to talk about that. What you’re doing with the presentation, some of the major takeaways, what you’re looking at for next year. But first you’ve got this new venture, which sounds super exciting to me as somebody who spends a lot of time reading regulatory filings and trying to dig through regulatory filings, ERCOT, NPRRs and all that kind of stuff. Let everybody know what you’re up to with Halcyon before we jump into the rest.
-
-Nat Bullard (03:19.662)
-
-With pleasure, Doug. So I spent a long time in the energy and the decarbonization research business. I was 15 years at the startup and then a company that got acquired by Bloomberg, New Energy Finance that became Bloomberg New Energy Finance became [[BloombergNEF|BNEF]]. And when I finished and took some time out on my own, I realized that I still have a real yen for the information business and the information in and around energy and changes in the system. And I also realized that it was a moment where technology allows us to do things that are different. And there are teams of people that are willing to deploy it and interested in building something new around it that viewed all of the stuff that you just described, you know, ERCOT, NPRR, or thousands of large [[Generator Interconnection|generator interconnection]] agreements as a feature input for large language model and AI-driven capabilities, as opposed to a bug of people having to just read stuff by hand, so to speak, over and over and over again. And so about two years ago now, my lead investor, Andrew Beebe at Obvious Ventures, connected me with my co-founders, Bruce Falk and Alex Shuris, who are both veterans of building and operating companies and information systems at real scale, like really, really big. Billion dollar company revenue lines. Who only knows how big an information system in terms of that size, but real platforms. And we said …
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- How much of the 78 GW in the transmission providers' forecast is the same compute counted at more than one site?
+- How far below current quotes are the disclosed gas plant costs, and how long is the lag?
+- Which resources would replace a [[Combined-Cycle Gas Turbine|combined-cycle plant]] that costs $2,500 per kW, and at what level of reliability?
+- Will other states adopt a rule that forces developers to disclose duplicate load requests?

@@ -6,108 +6,154 @@ date: '2026-03-18'
 duration_min: 21
 episode_url: https://www.texasenergyandpower.com/p/special-report-texas-feels-the-iran
 transcript: '[[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)]]'
-status: seed
+guests:
+- Michael Webber
+pillars:
+- oil-refined-products
+- natural-gas
+- generation
+- retail-affordability
+tags:
+- pillar/oil-refined-products
+- pillar/natural-gas
+- pillar/generation
+- pillar/retail-affordability
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2026-03-18 · [Listen](https://www.texasenergyandpower.com/p/special-report-texas-feels-the-iran) · [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)|Transcript]]
+> Michael Webber argues that shale, wind and solar have turned a [[Strait of Hormuz Closure|Hormuz closure]] from a supply threat into a price problem for the US, which is self-sufficient in energy but still tied to global prices.
 
-For a century, the Strait of Hormuz has been one of the world’s key energy choke points. But during the past couple of decades, the U.S. relationship to the shipping lane has changed.
+[[Energy Capital Podcast]] · 2026-03-18 · Guests: [[Michael Webber]] (Energy professor and author of a Houston Chronicle op-ed on the Iran conflict, University of Texas at Austin) · [Listen](https://www.texasenergyandpower.com/p/special-report-texas-feels-the-iran) · [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)|Transcript]]
 
-In this special episode of the Energy Capital Podcast, Josh Rhodes talks with Michael Webber about what the Iran conflict means now, especially for Texas. The U.S. is not as vulnerable to oil shortage as it once was, but greater energy self-sufficiency does not insulate the country from global prices.
+## Summary
 
-The U.S. now produces more oil and gas than it did in the 1970s, when another energy crisis rooted in the Middle East rattled the U.S. economy. That leaves the nation less vulnerable from a security perspective.
+Recorded on March 13, 2026, during the Iran conflict, this short interview asks why the closure of the Strait of Hormuz matters less to the United States than it would have 20 years ago. Michael Webber, who once studied that scenario in work for the [[US Department of Defense|Pentagon]], says shale output, exports, wind and solar mean Americans no longer need to fear losing supply. They are self-sufficient but not independent: when the global price rises, theirs does too. Pump prices follow futures with a lag and fall more slowly than they rise, so he expects high prices to last a few months. Refining adds another tie. Gulf refineries were fitted to run [[Heavy Crude Oil|heavy crude]], so the country sells its light sweet oil and buys heavier grades, which works until a disruption blocks those imports. A light-crude refinery announced for Brownsville could help, but Webber doubts it will be built. He calls the [[Strategic Petroleum Reserve]] the right tool but not a sufficient one, enough for a few weeks of disruption but not for several months, and says an export ban would not lower prices. He then argues that wind and solar free gas for export and can be built in 18 to 24 months, and that electric vehicles are a hedge because retail electricity rates do not spike the way fuel prices do. High oil prices may even bring more [[Associated Natural Gas|associated gas]] and lower US gas prices, though he says this is hard to predict. He expects affordability to shape the November elections and names permitting reform as the best policy step. Nobody in the episode argues the opposite side, and few of the statements come with data.
 
-But consumers in Texas are still tied to global markets through pricing, refining constraints, and fuel trade flows. As Webber explains, even if the country has enough energy overall, price spikes abroad can still show up here at the pump, and they can linger.
+## Why It Matters
 
-The conversation gets into a few issues that will develop over the coming weeks and months:
+The split between supply risk and price risk is a useful way to read any later [[Oil Supply Shock|oil shock]]: more US production changes the first and does little for the second. The interview also gives reasons to look at refinery configuration, [[Associated Natural Gas|associated gas]] and pipeline capacity when judging how a Gulf disruption reaches Texas. It was recorded early in the conflict, so its price expectations should be checked against what followed.
 
-* Why gasoline and diesel prices may rise with a delay, then fall more slowly than consumers expect.
+## Episode Map
 
-* Why U.S. oil abundance does not fully protect Americans from disruption overseas.
+- [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0003|¶3]] **Hormuz then and now:** A closure once threatened US access to oil; shale, exports, wind and solar have reduced it to a price risk.
+- [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0006|¶6]] **Price lags and global coupling:** Prices rise faster than they fall, and self-sufficiency does not shield Americans from the world price.
+- [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0009|¶9]] **[[Light Crude Oil|Light crude]], heavy refineries:** Texas exports light sweet oil and imports heavier crude because its refineries were fitted for it; a new light-crude refinery is uncertain.
+- [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0017|¶17]] **Reserve releases and export bans:** The petroleum reserve suits a short disruption; an export ban would not lower prices.
+- [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0024|¶24]] **Renewables and gas in a crisis:** Wind and solar free gas for export, and higher oil prices could bring more [[Associated Natural Gas|associated gas]] and lower US gas prices.
+- [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0030|¶30]] **[[Electrification]] as a personal hedge:** Electric vehicles and heat pumps replace fuel price spikes with regulated electricity rates and many supply options.
+- [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0035|¶35]] **Affordability politics and permitting:** Webber expects energy costs to matter in November and puts permitting reform first.
 
-* Why Texas benefits, and what’s at risk, from the state’s current energy mix.
+## Key Claims
 
-Rhodes and Webber also stress that resilience covers a range of issues: what resources can be refined, what generation and infrastructure can be built, and how quickly the system can adapt to challenges. That spotlights variables including refining capacity, permitting reform, and the roles of wind, solar, batteries, and [[Electrification|electrification]] in reducing exposure to fuel volatility.
+- A closure of the Strait of Hormuz now exposes the United States to higher prices but not to a [[Loss of Supply|loss of supply]], because shale output, oil and gas exports, wind and solar have grown over the past 20 years. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0005|Energy Capital Podcast ¶5]]; opinion, medium confidence)
+  > we’ll be exposed to the risks of higher prices, but we have enough supplies
+- Energy self-sufficiency is different from energy independence: the US has enough energy to run its economy, but it is connected to global markets, so its prices rise when the global price rises. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0007|Energy Capital Podcast ¶7]]; mechanism, high confidence)
+  > We’re still coupled to the global markets and being independent is different than being self-sufficient
+- Fuel prices react to a disruption in stages: futures move quickly, pump prices follow later, and prices come down more slowly than they went up because sellers must refill inventories and price in the risk of more volatility. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0007|Energy Capital Podcast ¶7]]; mechanism, medium confidence)
+  > prices go up a lot faster than they come down for variety of reasons
+- US refiners invested from the 1980s onward to process heavy imported crude because nobody foresaw the shale boom, so Texas refineries are poorly matched to West Texas light sweet oil, which is exported while heavier crude is imported. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0010|Energy Capital Podcast ¶10]]; mechanism, high confidence)
+  > those East Texas refiners are not fine tuned for it
+- Selling light [[Sweet Crude Oil|sweet crude]] at a higher price and buying cheaper heavy [[Sour Crude Oil|sour crude]] pays off for the US in normal times, but it leaves refineries dependent on imports that a major disruption could cut off. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0011|Energy Capital Podcast ¶11]]; mechanism, high confidence)
+  > that works out for us until there’s a major disruption and we can’t get the crude we need for our refineries
+- The Brownsville refinery for light sweet crude, promoted as the first new US refinery in about 50 years, was first proposed a decade ago, and it is unclear whether it has firm investors or offtake agreements. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0015|Energy Capital Podcast ¶15]]; opinion, medium confidence)
+  > It’s not even 100 % clear to me who the actual investors are or whether there are the firm off-take agreements
+- The United States has fewer but larger, cleaner and more efficient refineries than it did decades ago, so total refining capacity has grown even as older plants closed. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0015|Energy Capital Podcast ¶15]]; fact, medium confidence)
+  > So we have fewer refineries, but more refining capacity
+- Strategic petroleum reserves can cover a Hormuz disruption of a few weeks, but there is not enough oil in the world's reserves to fill the gap if it lasts for several months. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0018|Energy Capital Podcast ¶18]]; opinion, medium confidence)
+  > there’s not enough oil in the SPRs around the world to really fill that gap if it’s a multi-month situation
+- Banning US oil exports would not lower prices; the US tried a ban after the 1970s crises, and raising production or cutting consumption through efficiency would have been the better answer. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0023|Energy Capital Podcast ¶23]]; opinion, medium confidence)
+  > I don’t think banning exports would lower prices
+- Wind and solar help in a gas supply crisis because they reduce gas burned for US electricity, which leaves more gas to export as [[Liquefied Natural Gas|LNG]] to Europe and Asia while Qatari LNG is disrupted. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0025|Energy Capital Podcast ¶25]]; mechanism, medium confidence)
+  > The more wind and solar we have in the grid, the more gas we can sell
+- New wind and solar projects can be built in about 18 to 24 months, compared with about 10 years for nuclear, so they are a realistic response if a fuel disruption lasts. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0026|Energy Capital Podcast ¶26]]; number, medium confidence)
+  > we can build on the order of 18 months to 24 months to get new construction in place
+- High oil prices could end up lowering US gas prices: more West Texas oil drilling brings [[Associated Natural Gas|associated gas]] almost for free, while high gas prices push the power sector toward wind and solar, which adds to a glut. Webber stresses that the outcome is hard to predict. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0028|Energy Capital Podcast ¶28]]; mechanism, medium confidence)
+  > the high gas prices and the high oil prices might simultaneously lead to more gas production in the United States and less gas consumption
+- Whether higher oil prices hold down Texas gas prices depends on new pipelines to carry the associated gas to market; with that capacity, prices should stay relatively mild. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0029|Energy Capital Podcast ¶29]]; mechanism, medium confidence)
+  > If you can get that gas to market because of new pipelines
+- An electric vehicle hedges a household against fuel shocks because retail electricity rates are set through ratemaking and do not spike, while wholesale fuel prices can double or, as in [[Winter Storm Uri]], rise by a factor of 100. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0031|Energy Capital Podcast ¶31]]; mechanism, medium confidence)
+  > But retail electricity prices don’t spike. We have a rate making process that protects consumers
+- Electricity is a built-in hedge because it can be made from many fuels and technologies, while gasoline, diesel and [[Jet Fuel|jet fuel]] leave most drivers, truckers and airlines tied to one source. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0034|Energy Capital Podcast ¶34]]; mechanism, high confidence)
+  > It breaks the monopoly of any one particular fuel or technology
+- Faster permitting is the most important energy policy step after the Iran shock, because supply security depends on being able to build power plants, oil and gas production, pipelines and transmission lines. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0039|Energy Capital Podcast ¶39]]; opinion, medium confidence)
+  > the best thing we can do right now is permitting reform to get more stuff built quickly
 
-The episode explores how Texas fits into a deeply interconnected global energy system, even after the state’s shale revolution.The unresolved question: if the disruption in the Middle East continues, where will the state’s real vulnerabilities start to show?
+## Numbers
 
-Energy Capital Podcast is produced by ClarityForge Studios.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Construction time for new wind and solar | 18 to 24 | months | 2026-03 | United States | Michael Webber | [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0026\|Energy Capital Podcast ¶26]] |
+| Construction time for a nuclear plant, as a comparison | 10 | years | 2026-03 | United States | Michael Webber | [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0026\|Energy Capital Podcast ¶26]] |
+| Time since the last new US refinery, as stated | about 50 | years | 2026-03 | United States | Michael Webber | [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0015\|Energy Capital Podcast ¶15]] |
+| Length of offtake agreements needed to build a refinery | 20 | years | 2026-03 | United States | Michael Webber | [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0016\|Energy Capital Podcast ¶16]] |
+| Rise in wholesale fuel prices in extreme cases such as [[Winter Storm Uri]] | 100 | times | 2021-02 | Texas | Michael Webber | [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0031\|Energy Capital Podcast ¶31]] |
 
-Timestamps
+## Mental Models
 
-* 00:00 - Iran Conflict & U.S. Exposure
+- **Self-sufficient is not independent:** Separate two questions in any fuel shock: does the country have enough physical supply, and is its price set in a global market. More domestic output answers the first and leaves the second unchanged. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0007|Energy Capital Podcast ¶7]])
+- **Selling champagne, buying beer:** A producer can earn money by exporting its better grade and importing a cheaper one that its plants are built to use. The trade is profitable in calm markets and becomes a weakness when the cheaper import stops. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0010|Energy Capital Podcast ¶10]])
+- **High prices carry their own cure:** High prices bring more production and less consumption, which push prices down; low prices do the reverse and lead back to scarcity. A shock therefore starts a cycle, not a permanent new level. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0028|Energy Capital Podcast ¶28]])
 
-* 02:29 - Why Prices May Rise
+## Predictions
 
-* 03:57 - Self-Sufficient, Still Coupled
+- [ ] Fuel prices raised by the Iran conflict will stay high for a few months, longer than the couple of weeks that Energy Secretary [[Chris Wright]] suggested. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0008|Energy Capital Podcast ¶8]])
+  > I expect prices to be high for a few months, but who knows?
+- [ ] Electricity affordability will still be a political issue in the November 2026 elections. **Deadline:** 2026-11-30. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0036|Energy Capital Podcast ¶36]])
+  > I think it will remain a political issue for the elections in November
+- [ ] A ban on US oil exports will probably not become policy, because there is too much resistance to it. (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0023|Energy Capital Podcast ¶23]])
+  > I don’t think that will actually become policy, his announcement to ban exports
 
-* 06:07 - Texas Refining Constraints
+## Disagreements
 
-* 08:03 - [[Strategic Petroleum Reserve|SPR]], Export Bans, and Policy Tools
+- **How long high fuel prices will last:** Prices should stay high for a few months even if the disruption ends quickly. Against: Energy Secretary [[Chris Wright]], who said it would be settled in a couple of weeks, not months (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0008|Energy Capital Podcast ¶8]])
+- **Banning oil exports:** A ban would not lower prices and is opposed by economists, national security experts and the oil industry. Against: [[Donald Trump|President Trump]]'s talk of stopping exports, as described in the episode (Michael Webber, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0023|Energy Capital Podcast ¶23]])
 
-* 10:48 - Renewables, Gas, and Energy Security
+## Concepts
 
-* 16:35 - Affordability Politics
+- [[Oil Supply Shock]]
+- [[Tight Oil]]
+- [[Asymmetric Price Pass-Through]]
+- [[Crude Slate]]
+- [[Refinery Complexity]]
+- [[Light Crude Oil]]
+- [[Heavy Crude Oil]]
+- [[Crude Oil Differential]]
+- [[Liquefied Natural Gas]]
+- [[Speed to Power]]
+- [[Associated Natural Gas]]
+- [[Rig Count]]
+- [[Electric Vehicle Charging Load]]
+- [[Cost-of-Service Regulation]]
+- [[Winter Storm Uri]]
+- [[Project Certainty]]
 
-* 19:14 - Permitting Reform & Outro
+## Entities
 
-Resources
+- [[2026 Iran War]] (event)
+- [[Strait of Hormuz Closure]] (event)
+- [[Strategic Petroleum Reserve]] (organization)
+- [[International Energy Agency]] (organization)
+- [[Georgia Public Service Commission]] (agency)
+- [[Winter Storm Uri]] (event)
+- [[Donald Trump]] (person)
+- [[Chris Wright]] (person)
+- Michael Webber (person)
+- Josh Rhodes (person)
 
-People & Organizations
+## Referenced Sources
 
-* Texas Energy & Power (Website - LinkedIn - YouTube)
+- Houston Chronicle op-ed on the energy implications of the Iran conflict, Michael Webber (other, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0001|Energy Capital Podcast ¶1]])
+- Think tank study for the [[US Department of Defense|Pentagon]], about 20 years earlier, on a closure of the Strait of Hormuz, Michael Webber (contributor) (report, [[Energy Capital Podcast 2026-03-18 SPECIAL REPORT Texas Feels the Iran Oil Shock with Michael Webber (Transcript)#^p0004|Energy Capital Podcast ¶4]])
 
-* Joshua Rhodes (LinkedIn)
+## Open Questions
 
-* IdeaSmiths (Website - LinkedIn)
-
-* Michael Webber (LinkedIn)
-
-* Webber Energy Group (Website - LinkedIn)
-
-* [[International Energy Agency]] (Website)
-
-* U.S. Strategic Petroleum Reserve (Website)
-
-Company & Industry News
-
-* US gasoline prices soar past $3.75 a gallon as Middle East war rages on
-
-* Oil settles up 9% as Iran vows to keep Strait of Hormuz closed
-
-* [[Goldman Sachs]] raises Q4 [[Brent Crude Oil|Brent]], [[West Texas Intermediate|WTI]] crude price forecast amid longer Hormuz disruption
-
-* Here’s the energy policy we need for the war in Iran
-
-Related Podcasts by Energy Capital Podcast
-
-* Build Fast or Fall Behind with Michael Webber
-
-* Interview with Energy Expert Dr. Michael Webber
-
-Related Posts by Texas Energy & Power
-
-* The Growing Importance of Energy Efficiency
-
-* Why Are Energy Bills Rising So Fast?
-
-Transcript
-
-Joshua Rhodes: Welcome to the Energy Capital podcast. This is a bit of a special edition where we’re going to talk to Dr. Webber again. We’re talking on Friday, March 13th, and we’re really kind of doing a little bit of a current events type take on the energy impacts of the current conflict in Iran and the Strait of Hormuz. Dr. Webber just published an article or an op-ed in the Houston Chronicle where he just talked about the energy implications of what that would mean for the U.S. So Dr. Michael Webber, welcome back to the Energy Capital Podcast.
-
-Michael Webber: Thanks so much. It was great to be here and have another conversation with you. I appreciate you inviting me. Absolutely.
-
-Joshua Rhodes: Well, let’s dive in. You wrote in your op-ed that the energy risks we worried about 20 years ago, like disruptions to the Strait of Hormuz, that are actually happening right now, but you argue that the U.S. Might not care as much this time around. Why is that?
-
-Michael Webber: That’s right. I’ll say that first of all, the risks of the Strait of Hormuz have been known since the seventies, but really amplified as a risk in the eighties with the Iran-Iraq Tanker War that happened in the eighties and is really the main justification for why the US Navy projects so much force there just to keep the shipping lanes open, all that kind of thing. So the risk of the Strait of Hormuz as a choke point for global commerce around oil and refined products and helium and aluminum and other things like fertilizer area, that’s been known. But what has changed is how much we might care. So 20 years ago, when I studied this for Think Tank doing national security work for the [[US Department of Defense|Pentagon]], we identified the closure of the Strait of Hormuz as one of the biggest single point risk failures the world could go through in terms of destabilizing global energy markets. But that was before the shale revolution, all these other things that happened 20 years ago. So we were really worried about what this might mean in terms of United States even getting access to the resources in the first place, plus price spikes and everything else. In the 20 years since we did that study for the Pentagon, The Shale Revolution’s come through, so we have a lot more domestic oil and gas production. We’re now exporting instead of importing. We have a lot more wind and solar, so we need less domestic fuels like coal or natural gas in the power sector. The whole situation’s changed where we’ll be exposed to the risks of higher prices, but we have enough supplies. We don’t have worry about absolute supply cutoff. And that’s a good position to be in. I think we should celebrate when we can policy successes. And I would say the last 20 years have been a combination of policy successes. That put us in a better national security position when it comes to disruption to Middle Eastern flows of energy.
-
-Joshua Rhodes: So Americans are already seeing higher gasoline prices and diesel prices after this escalation. You mentioned that these price spikes can often lag disruption by a week or two, but should consumers expect this to get worse?
-
-Michael Webber: I expect it to get worse and I also expect the high prices to linger for a while. So there are a couple of things that happen. The disruption happens physically. The prices start to reflect it in the futures market pretty quickly, but at the gasoline pump say a little bit later. So there’s some lag time between physical disruption and higher prices. And then there’s also lag time from when the disruptions are settled and when prices come back down. But sadly, as one of the sort of bitter ironies of life, prices go up a lot faster than they come down for variety of reasons. Yep. So even if the disruptions sorted out in the next few days, I expect higher prices to hang around for a while because people have to refill their inventories and they have to price in the risk of volatility or the risk of additional tax. So high prices will be here for a little while. And I think that’s one of the things about the US situation is that we are now self-sufficient on energy. It’s not like we’re independent. We’re still coupled to the global markets and being independent is different than being self-sufficient. We’re self-sufficient. We have enough energy to run our economy, but we are connected to the global economy. So even if we have the energy, if the global price goes up, our price will grow up as well. And there’s all these sort of couplings that happen to the prices, but also these lag times. So I think we got prices that’ll be high for a while. Secretary of Energy [[Chris Wright]] says it’ll be settled in a couple of weeks, not months. I expect prices to be high for a few months, but who knows? We’ll see how it goes.
-
-Joshua Rhodes: Okay. We produce a lot of oil in the US now after the shale revolution, but we can’t al…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- How long did pump prices stay high after the disruption, and did they fall more slowly than they rose?
+- Will drilling rigs move back to Texas for oil and [[Associated Natural Gas|associated gas]], or stay in Pennsylvania for gas?
+- Does the Brownsville refinery have firm investors and long-term offtake agreements?
+- Webber's hedge argument rests on regulated retail rates. How well does it hold for Texans who buy power from competitive retail providers, a point the episode does not raise?

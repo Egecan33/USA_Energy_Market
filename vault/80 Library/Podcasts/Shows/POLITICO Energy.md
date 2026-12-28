@@ -18,7 +18,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -46,7 +46,7 @@ Newsroom reporting with ad sponsors; strong on Washington process, thin on marke
 - Catalogued episodes: 1600
 - Episode notes: 71
 - Transcripts: 71
-- Mined episodes: 9
+- Mined episodes: 11
 
 ## Episodes
 

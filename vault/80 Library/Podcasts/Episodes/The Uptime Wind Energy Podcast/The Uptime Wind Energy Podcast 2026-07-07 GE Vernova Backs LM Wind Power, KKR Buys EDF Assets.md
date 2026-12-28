@@ -6,100 +6,157 @@ date: '2026-07-07'
 duration_min: 27
 episode_url: https://weatherguardwind.com/ge-vernova-lm-kkr-edf/
 transcript: '[[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)]]'
-status: seed
+pillars:
+- generation
+- trading-risk
+- project-finance-development
+tags:
+- pillar/generation
+- pillar/trading-risk
+- pillar/project-finance-development
+signal: 2
+sources:
+- '[[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
+
+> Uptime's hosts cannot tell whether [[GE Vernova]]'s roughly $1 billion for LM Wind Power is a rescue or a prelude, and weigh [[KKR]]'s purchase of [[Environmental Defense Fund|EDF]]'s North American renewables and CME's planned wind derivatives.
 
 [[The Uptime Wind Energy Podcast]] · 2026-07-07 · [Listen](https://weatherguardwind.com/ge-vernova-lm-kkr-edf/) · [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)|Transcript]]
 
-[[GE Vernova]] pumps $1 billion into LM Wind Power, and [[KKR]] buys [[Environmental Defense Fund|EDF]]'s US and Canada renewables arm. Plus CIP sweeps South Korea's offshore auction and the CME plans wind derivatives across three continents.
+## Summary
 
-Sign up now for Uptime Tech News, our weekly newsletter on all things wind technology. This episode is sponsored by Weather Guard Lightning Tech. Learn more about Weather Guard's StrikeTape Wind Turbine LPS retrofit. Follow the show on YouTube, Linkedin and visit Weather Guard on the web. And subscribe to Rosemary's "Engineering with Rosie" YouTube channel here. Have a question we can answer on the show? Email us!
+Allen Hall, Matthew Stead and Yolanda Padron work through five wind news items; Rosemary Barnes is away. First, [[GE Vernova]] has put about a billion dollars into its blade maker LM Wind Power, apparently to pay off debt and leave some cash. Stead calls it playing with money. Hall notes that no factory closings were announced and that the North Dakota plant still appears to be making blades. The three read GE Vernova as playing safe: onshore first, slower growth in blade size, shorter service agreements and few announced orders, perhaps until the 2028 elections. Second, [[Environmental Defense Fund|EDF]] is selling its US and Canada renewables business, 5.6 GW, to [[KKR]] because it must fund its French nuclear fleet. Padron wonders whether a few large investors will end up owning major US infrastructure, Hall expects delay if regulators step in and worries about losing skilled operators, and Stead sees a possible growth strategy fed by [[Data Center|data center]] demand. Third, Copenhagen Infrastructure Partners won more than 1 GW of the 1.8 GW offered in South Korea's offshore auction. Stead doubts that nacelles and blades will be made there; Hall thinks a coastal blade factory would be far easier in South Korea than in the United States. Fourth, CME plans exchange-listed wind derivatives for Texas, the UK, Germany and the Australian state of Victoria, settled on modeled output. Hall warns that a hedged owner whose substation fails could lose heavily, but warms to the idea. Last, Hall promotes a magazine article on grease film thickness and bearing failure. This is news talk: most facts are second-hand, and several are offered as questions.
 
-The Uptime Wind Energy podcast, brought to you by StrikeTape. Protecting thousands of wind turbines from lightning damage worldwide. Visit striketape.com. And now, your hosts.
+## Why It Matters
 
-Allen Hall: Welcome to the Uptime Wind Energy podcast. I'm your host, Allen Hall, and I'm here with Matthew Stead and Yolanda Padron. Rosemary is at GWO training this week. And we have an announcement about Wind Energy O&M Australia 2027. Matthew, you wanna give all the details?
+The two US items are ownership of 5.6 GW of North American renewables passing to a private equity firm, and a possible exchange-listed hedge on Texas wind output. Hall names one weakness of such a hedge: a single substation can fail, and the contract would settle on modeled output. The LM discussion shows how little outsiders knew about [[GE Vernova]]'s blade plans in mid-2026.
 
-Matthew Stead: Drum roll Um, very pleased to announce that WOMA 2027 will be at the East Pullman Hotel in Melbourne's east, uh, not the other one, and, uh, 3rd to 5th of March.
+## Episode Map
 
-Um, the first two days will be two days of wind O&M, uh, conferences, [00:01:00] uh, and then the Friday will be a half-day, uh, training session. More information to come.
+- [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0006|¶6]] **[[GE Vernova]]'s cash for LM Wind Power:** About a billion dollars clears debt at a blade maker whose Danish site is down to 20 to 30 people, with no stated plan.
+- [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0012|¶12]] **Is GE Vernova only playing safe onshore:** The hosts see little interest in offshore, shorter service agreements and few announced turbine orders.
+- [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0015|¶15]] **[[KKR]] buys [[Environmental Defense Fund|EDF]]'s US and Canada renewables:** EDF sells 5.6 GW to fund nuclear work; the hosts discuss concentration of ownership, review and staff retention.
+- [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0027|¶27]] **CIP wins South Korea's offshore auction:** CIP takes more than 1 GW of 1.8 GW with Siemens Gamesa turbines, and the hosts disagree on local blade manufacturing.
+- [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0042|¶42]] **CME's planned wind derivatives:** Exchange-listed contracts settled on modeled wind output could replace one-off over-the-counter hedges, with site outage risk left to the owner.
+- [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0056|¶56]] **Grease and bearing failure:** A Shell article in PES Wind ties bearing life to lubricant film thickness.
 
-Allen Hall: Well, she's not here, so we can probably just announce it, that Rosemary will be giving a terrific four-hour-long seminar on blades and blade repair, so you sign up now.
+## Key Claims
 
-Matthew, where do you go if you wanna just check out what's happening at WOMA
+- [[GE Vernova]] injected about $1 billion into its blade maker LM Wind Power in mid-2026, which Allen Hall reads as paying off LM's existing debt and adding a small cash infusion. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0006|The Uptime Wind Energy Podcast ¶6]]; fact, medium confidence)
+  > GE Vernova just injected about a billion dollars into that company
+- LM Wind Power's Danish site is down to about 20 to 30 employees, a fraction of its former size, according to Danish press reports that Allen Hall cites. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0006|The Uptime Wind Energy Podcast ¶6]]; number, medium confidence)
+  > the number of employees at the Danish site is about 20 to 30
+- Matthew Stead sees GE Vernova's cash injection into LM Wind Power as an accounting fix that avoids bankruptcy on paper and may not change the business. (Matthew Stead, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0007|The Uptime Wind Energy Podcast ¶7]]; opinion, low confidence)
+  > a cash injection just so that you’re not bankrupt on paper is, um, that’s just playing with money
+- GE Vernova announced no LM factory closings with the cash injection, and LM's North Dakota blade plant still appeared to be making blades in July 2026. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0008|The Uptime Wind Energy Podcast ¶8]]; fact, medium confidence)
+  > The LM blade facility in North Dakota still appears to be making blades
+- Blade maker TPI is said to be busy producing at high volume despite its bankruptcy, with demand supported by heavy [[Wind Repowering|wind repowering]] in the United States; Hall is repeating what industry contacts told him. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0010|The Uptime Wind Energy Podcast ¶10]]; fact, medium confidence)
+  > there’s a lot of repowering going on in the United States
+- TPI's bankruptcy presumably makes LM Wind Power more important, because an additional blade manufacturer gives turbine makers options. (Matthew Stead, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0011|The Uptime Wind Energy Podcast ¶11]]; opinion, medium confidence)
+  > only makes LM more important
+- GE Vernova appears to have little interest in [[Offshore Wind Power|offshore wind]] and to be concentrating on onshore, possibly waiting for the 2028 US elections. This is Hall's impression, and he has heard rumors that the company still offers some offshore products. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0012|The Uptime Wind Energy Podcast ¶12]]; opinion, low confidence)
+  > it doesn’t seem like their heart is in it
+- GE Vernova seems to be playing safer in wind: blade sizes are growing more slowly than before, and its full service agreements seem to be quite a bit shorter than they used to be. (Yolanda Padron, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0014|The Uptime Wind Energy Podcast ¶14]]; opinion, low confidence)
+  > they’re having their FSAs cut quite a bit shorter than they used to
+- GE Vernova announces few wind turbine orders, while Vestas announces them practically every week and Nordex does something similar, which Hall takes as a sign that GE may be focusing on key customers. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0015|The Uptime Wind Energy Podcast ¶15]]; opinion, medium confidence)
+  > Vestas is announcing things practically every week
+- [[Environmental Defense Fund|EDF]] agreed to sell its US and Canada renewables business, EDF Power Solutions, with 5.6 GW of renewable assets, to the private equity firm [[KKR]]; Hall says EDF needs the money to maintain 57 aging reactors and build six new ones. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0015|The Uptime Wind Energy Podcast ¶15]]; fact, medium confidence)
+  > The business runs 5.6 gigawatts of renewable assets across the two countries
+- The EDF Power Solutions deal has been reported at about $4.2 billion; late in 2025 EDF's chief executive had floated selling anywhere from half to all of the unit. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0015|The Uptime Wind Energy Podcast ¶15]]; number, medium confidence)
+  > it’s reported to be about $4.2 billion
+- Hall expects the EDF sale to KKR to take time if US regulators look at it, because he counts a French and a Canadian company trading US assets. He is wrong about KKR on outside knowledge: it is a US firm based in New York. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0024|The Uptime Wind Energy Podcast ¶24]]; opinion, low confidence)
+  > it probably won’t be that quick if there’s any oversight at all
+- Losing EDF's experienced operating staff in the KKR transaction would reduce the value of the wind and solar assets, because they know how the fleet works and how to manage it. Hall's company, Weather Guard, has dealt with EDF. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0024|The Uptime Wind Energy Podcast ¶24]]; opinion, medium confidence)
+  > It would decrease the value of the assets, I would say
+- Private equity interest in wind fleets, such as KKR's purchase from EDF, comes from data centers and expected [[Load Growth|demand growth]], in Matthew Stead's view. (Matthew Stead, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0017|The Uptime Wind Energy Podcast ¶17]]; opinion, medium confidence)
+  > I think it’s all coming from the data centers
+- Copenhagen Infrastructure Partners won more than 1 GW of the 1.8 GW offered in South Korea's latest offshore wind auction, which drew about 3.7 GW of bids, more than twice the capacity available. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0027|The Uptime Wind Energy Podcast ¶27]]; number, medium confidence)
+  > You had about 3.7 gigawatts being bid in, more than twice of the capacity available
+- South Korea, Japan and the Philippines lack the installed fleet and industrial scale to build an offshore wind industry alone, so they will need incumbents such as Siemens Gamesa and Vestas as partners. (Matthew Stead, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0031|The Uptime Wind Energy Podcast ¶31]]; opinion, medium confidence)
+  > to get the economies of scale, they’re gonna have to pull in the big existing incumbents
+- Building a blade factory on the coast would be much easier and quicker in South Korea than in the United States, because heavy industry already sits on the Korean shoreline. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0040|The Uptime Wind Energy Podcast ¶40]]; opinion, medium confidence)
+  > South Korea’s gonna be way easier to do that and at scale quickly
+- CME plans exchange-listed wind derivatives tied to the Texas grid, the UK and German markets and the Australian state of Victoria. Plans were not final in July 2026 but could go live within months. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0042|The Uptime Wind Energy Podcast ¶42]]; fact, medium confidence)
+  > contracts that are tied to the grid in Texas, the markets in the UK and Germany, and just the Victoria state in Australia
+- CME's planned wind contracts would settle against independent data that models how much power the wind should have produced in a place, likely supplied by the Finnish firm Vaisala, not against a wind farm's metered output. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0042|The Uptime Wind Energy Podcast ¶42]]; mechanism, medium confidence)
+  > The contracts would settle against independent data that models how much power the wind should have produced in a given place
+- Most weather hedging today is done through one-off over-the-counter deals that are hard to trade and thinly liquid; a standardized listed contract could let a utility or wind owner lock in a hedge in about 15 minutes. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0042|The Uptime Wind Energy Podcast ¶42]]; mechanism, medium confidence)
+  > most weather hedging happens through one-off over-the-counter deals that are sort of hard to trade and thin on liquidity
+- A wind hedge leaves the owner exposed to site outages: Hall says an owner who bought a hedge could lose heavily if its substation fails for 24 hours, and that contracts covering all of Texas or Victoria may make more sense. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0044|The Uptime Wind Energy Podcast ¶44]]; mechanism, medium confidence)
+  > if you have bought a hedge and the substation goes kaput for 24 hours, you could lose your shirt
+- Better icing and weather forecasts have financial value to wind operators in the Nordics, because blade ice cuts output and an owner may have promised power it cannot deliver. Stead says his own company works with forecasting firms on this. (Matthew Stead, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0047|The Uptime Wind Energy Podcast ¶47]]; mechanism, medium confidence)
+  > you don’t want to be promising certain power and find you can’t deliver ’cause everything’s iced up
 
-Matthew Stead: 2027? Uh, well, actually, it's woma2027.com.
+## Numbers
 
-Allen Hall: Uh, over at GE Vernova and LM Wind Power, there's been a whole bunch of turmoil over the last couple of years if you haven't been paying attention. Well, GE Vernova just injected about a billion dollars into that company.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[GE Vernova]] cash injection into LM Wind Power | about 1 | billion $ | 2026 |  | Allen Hall | [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0006\|The Uptime Wind Energy Podcast ¶6]] |
+| LM Wind Power employees at the Danish site, per Danish press | about 20 to 30 | people | 2026 | Denmark | Allen Hall | [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0006\|The Uptime Wind Energy Podcast ¶6]] |
+| Renewable assets of [[Environmental Defense Fund\|EDF]] Power Solutions in the US and Canada | 5.6 | GW | 2026 | United States and Canada | Allen Hall | [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0015\|The Uptime Wind Energy Podcast ¶15]] |
+| Reported value of the EDF Power Solutions deal | about 4.2 | billion $ | 2026 | United States and Canada | Allen Hall | [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0015\|The Uptime Wind Energy Podcast ¶15]] |
+| EDF nuclear reactors to maintain | 57 | reactors | 2026 | France | Allen Hall | [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0015\|The Uptime Wind Energy Podcast ¶15]] |
+| Capacity offered in South Korea's latest [[Offshore Wind Power\|offshore wind]] auction | 1.8 | GW | 2026 | South Korea | Allen Hall | [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0027\|The Uptime Wind Energy Podcast ¶27]] |
+| Capacity bid into South Korea's latest offshore wind auction | about 3.7 | GW | 2026 | South Korea | Allen Hall | [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0027\|The Uptime Wind Energy Podcast ¶27]] |
+| Capacity won by Copenhagen Infrastructure Partners | more than 1 | GW | 2026 | South Korea | Allen Hall | [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0027\|The Uptime Wind Energy Podcast ¶27]] |
 
-So although LM recently has shown very little in terms of revenue, it definitely had needed some capital injection in, uh, at least according to the Danish press, the number of employees at the Danish site is about 20 to 30. So it's really a fraction of what it once was. But [00:02:00] it does seem like GE is paying off all its existing debt and then giving it a little bit of a cash infusion to keep it rolling.
+## Mental Models
 
-The question really is, is what is GE Vernova gonna do with that business now? Are they planning on keeping it? Are they trying to get s- to get it back to health where they can service the other, uh, OEMs that they manufacture blades for? Or is there a larger action that will happen in the near future?
+- **An index hedge does not cover your own outage:** A wind contract that settles on modeled regional output protects against low wind, not against a failed substation. Hall raises the outage risk and says a contract on a whole state may make more sense; the contrast with modeled settlement is drawn by the miner. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0044|The Uptime Wind Energy Podcast ¶44]])
 
-What do we think?
+## Predictions
 
-Matthew Stead: Yeah, I'm really confused by this one. I mean, a cash injection just so that you're not bankrupt on paper is, um, that's just playing with money as far as I'm concerned. Or I'm not sure if it's a US term, but, you know, shuffling deckchairs on the Titanic. It doesn't-- Does it change anything?
+- [ ] Nacelles and blades for South Korea's [[Offshore Wind Power|offshore wind]] projects will not be manufactured in South Korea. (Matthew Stead, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0041|The Uptime Wind Energy Podcast ¶41]])
+  > My money at the moment is that Nacelles blades won’t be coming from South Korea
 
-Allen Hall: Well, uh, th- they made no announcements about closing facilities. The LM blade facility in North Dakota still appears to be making blades. There's the TPI factories, which are going through a transition r- right now, appear to be making GE [00:03:00] blades. I, I assume Gaspé up in Canada is still making blades, at least that's the story.
+## Disagreements
 
-If GE's gonna rely upon LM to make blades, they're gonna need to keep them open. Is, is this more of just keeping the factories open with a skeleton engineering crew and possibly moving the blade design group into the States? Is that-- Or India or, or somewhere?
+- **Whether South Korea will make its own turbine blades:** Nacelles and blades will probably be imported, because the intellectual property and scale sit with incumbents. Against: Allen Hall, who thinks Siemens would build near the Korean shoreline and that South Korea could do it at scale quickly (Matthew Stead, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0041|The Uptime Wind Energy Podcast ¶41]])
+- **What the [[Environmental Defense Fund|EDF]] sale to [[KKR]] means for the business:** It may be part of a growth strategy across wind, solar and batteries, and so an opportunity. Against: Allen Hall's concern that the sale could cost EDF's renewables arm its skilled people (Matthew Stead, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0026|The Uptime Wind Energy Podcast ¶26]])
 
-Yolanda Padron: And they're still selling, right? They're still selling blades.
+## Concepts
 
-It seems like they're still planning on manufacturing blades. Do we think that maybe- They're just trying to avoid that whole TPI bankruptcy deal to not have to kind of scrap for parts?
+- [[Onshore Wind Power]]
+- [[Offshore Wind Power]]
+- [[Wind Repowering]]
+- [[Long-Term Service Agreement]]
+- [[Data Center]]
+- [[Load Growth]]
+- [[Futures Contract]]
+- [[Volume Risk]]
+- [[Basis Risk]]
+- [[Final Settlement Price]]
+- [[Liquidity Risk]]
 
-Allen Hall: Yeah, it's a great question. I think TPI has been producing parts at high quantity, and some of the Things I've heard from the industry folk is that TPI is really busy in producing quality blades, and it's like the bankruptcy transaction is not happening, which is great to hear because the [00:04:00]industry needs blades, and there's a lot of [[Wind Repowering|repowering]] going on in the United States and a lot of activity in general, so they need blades.
+## Entities
 
-But does LM continue to be a part of that?
+- [[GE Vernova]] (company)
+- LM Wind Power (company)
+- TPI Composites (company)
+- [[Environmental Defense Fund|EDF]] Power Solutions (company)
+- [[KKR]] (company)
+- [[Macquarie]] (company)
+- Copenhagen Infrastructure Partners (company)
+- Siemens Gamesa (company)
+- Vestas (company)
+- [[CME Group]] (market)
+- Vaisala (company)
+- [[Electric Reliability Council of Texas]] (market)
+- Allen Hall (person)
+- Matthew Stead (person)
+- Yolanda Padron (person)
 
-Matthew Stead: Yeah, I mean, presumably the TPI, um, whole story only makes LM more important, you know, more important to have, uh, an additional manufacturer and, you know, providing, you know, options for the OEMs.
+## Referenced Sources
 
-Allen Hall: It does seem like, though, the GE offshore, GE Vernova offshore is not a thing.
+- Shell article on grease film thickness and bearing life, PES Wind magazine, Shell (other, [[The Uptime Wind Energy Podcast 2026-07-07 GE Vernova Backs LM Wind Power, KKR Buys EDF Assets (Transcript)#^p0056|The Uptime Wind Energy Podcast ¶56]])
 
-Although I've heard a couple of rumors that, yeah, GE Vernova is offering some products for offshore, it doesn't seem like their heart is in it. I can see that happening. So are they just trying to focus on onshore business, and that's it for the time being? Just let it play out and, uh, wait until the elections in 2028?
+## Open Questions
 
-I know that's gonna get me blocked on YouTube, but that, that does feel like what's happening at the moment.
-
-Matthew Stead: Yeah, I reckon it looks completely like that.
-
-Yolanda Padron: I mean, it also looks like they're [00:05:00] just kind of trying to play everything a little bit more safe, right? So they are scaling up, but not as fast as they used to, so scaling the blade sizes.
-
-And then they're-- it seems like they're, they're having their FSAs cut quite a bit shorter than they used to, right? So are they maybe just trying to focus on, like, cash up front and just trying to play it safe until they can get their, their footing right again?
-
-Allen Hall: Or is it focus on key customers? I could see GE Vernova actually doing that, that they have a history with certain operators worldwide, and they're just gonna focus on producing and delivering for those customers.
-
-Because you don't see a lot of announced orders for GE turbines. Vestas is announcing things practically every week. Nordex is doing something similar. Siemens once in a while. But what you really don't hear anything from in any quantity at [00:06:00] all at the moment is from GE Vernova. When a company needs cash badly enough, even the crown jewels go on the block.
-
-And EDF, the French state-owned utility, has to fund the upkeep of 57 aging nuclear reactors and build six new ones, so it is selling. EDF has agreed to hand its US and Canada renewables business, EDF Power Solutions, to the private equity firm KKR. The business runs 5.6 gigawatts of renewable assets across the two countries.
-
-Late last year, EDF's chief executive floated selling anywhere from half to all of the unit in a deal that could be, well, it's reported to be about $4.2 billion. That's the latest news I've heard. This is a big transaction. KKR is Canadian, right? And is a massive investment firm Uh, which I, I don't think have a lot of wind at the moment.
-
-Uh, what is the [00:07:00] KKR play here?
-
-Matthew Stead: I, I love this because this is, uh... So obviously I'm Australian, and [[Macquarie]] is a big Australian. So, um, Macquarie own a whole lot of wind farm, a whole lot of wind infrastructure. So I just see this as a wonderful g- you know, fight between KKR and Macquarie. And so KKR has a whole lot of, um, they o- they've got some, you know, stake in Australian wind farms.
-
-They've got some work, you know, through Europe with wind farms. So I, I, I think this is a good thing, just a bit more global competition and a bit more global growth. And I think it's all coming from the data centers and, you know, the future increase in growth of, um, demand.
-
-Allen Hall: Yolanda, EDF's wind fleet is a variety of turbines, right?
-
-They have some GE, some Siemens. Anything else in their portfolio?
-
-Yolanda Padron: I think they have a bit of Vestas there too, right? Is it something that we were saying? It's-- I think this is really interesting. Um, I know that there's not-- I mean, of course EDF is the latest, but there's some [00:08:00] operators that seem to be, um, consolidating into a bit more of those just higher private equity firms, and it's-- Do we think that maybe this is the way that the US is going to lean towards?
-
-I know we talked a lot about leaning towards funding the data centers and maybe a bit more the behind the meter things. Uh, but do we think that maybe that's the future of the US? There's a couple of companies that kind of just own all the major infrastructures and then- A
-
-Allen Hall: couple Canadian companies.
-
-Yolanda Padron: And what does it mean for, like, asset management and stuff, like, that's really, really different from what they're seeing in their desks in New York and stuff, and just the larger financial models versus what's happening on the ground, and how will they connect everything?
-
-Allen Hall: It's a great question.
-
-Matthew Stead: [[NextEra Energy|NextEra]] and [[Dominion Energy|Dominion]], you know, things are only getting bigger. Scale's, scale's coming.
-
-Allen Hall: Yeah. I wonder how much, uh, this transaction will have to go through regulators in the US, uh, because it scares me when you have a, a-- such a [00:09:00] large foreign national company. There's actually two involved in here, right?
-
-So you, you have a, a French company and a Canadian company trying to transact on, in the United States on a lot of assets. Uh, it probably won't be that quick if there's any oversight at all. I, I'm guessing that we'll hear noise about it. So we're, we'll have to keep listening to all the news sources about it and, and telling our valued listeners what's going on.
-
-Because there's, uh, we know a whole bunch of people that work at EDF and like, love those people and are really concerned about what the future holds for them. I, at least it sounds like upfront that KKR is just gonna continue with operations,...
+- Does [[GE Vernova]] intend to keep LM Wind Power, restore it to serve other turbine makers, or prepare a larger action such as a sale?
+- Will the [[Environmental Defense Fund|EDF]] Power Solutions sale face US regulatory review, and how long would that take?
+- How large is the gap between a modeled Texas wind index and the metered output of a single wind farm, including outages?
+- Will [[KKR]] keep EDF's operating teams after the sale?

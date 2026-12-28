@@ -6,46 +6,177 @@ date: '2025-07-17'
 duration_min: 44
 episode_url: https://traffic.megaphone.fm/PSMI1251807778.mp3?updated=1752720290
 transcript: '[[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)]]'
-status: seed
+guests:
+- Andy Lubershane
+pillars:
+- federal-policy-tax
+- generation
+- project-finance-development
+- storage-flexibility
+tags:
+- pillar/federal-policy-tax
+- pillar/generation
+- pillar/project-finance-development
+- pillar/storage-flexibility
+signal: 3
+sources:
+- '[[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Catalyst with Shayle Kann]] · 2025-07-17 · [Listen](https://traffic.megaphone.fm/PSMI1251807778.mp3?updated=1752720290) · [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)|Transcript]]
+> Two weeks after the One [[One Big Beautiful Bill Act|Big Beautiful Bill]], Kann and Lubershane argue that unsettled foreign entity and safe harbor rules threaten US clean energy more than the loss of tax credits itself.
 
-The One [[One Big Beautiful Bill Act|Big Beautiful Bill]] (OBBB) complicates things. Together with a related executive order, it dismantled key parts of the [[Inflation Reduction Act]], while also injecting uncertainty into tax credit eligibility. The uncertainty in particular throws a wrench into project planning and leaves big questions about the impact across climate tech.
+[[Catalyst with Shayle Kann]] · 2025-07-17 · Guests: [[Andy Lubershane]] (Partner and head of research, Energy Impact Partners) · [Listen](https://traffic.megaphone.fm/PSMI1251807778.mp3?updated=1752720290) · [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)|Transcript]]
 
-So what do we know about the complexities of the new policy landscape? And what questions still need answers?
+## Summary
 
-In this episode, Shayle talks to his colleague Andy Lubershane, partner at Energy Impact Partners and the firm’s head of research. They cover five topics:
+Shayle Kann and Andy Lubershane of Energy Impact Partners pick five questions left open by the July 2025 budget law. The largest is the [[Prohibited Foreign Entity|foreign entity of concern]] rule, which cuts across project credits and the [[Advanced Manufacturing Production Credit|45X]] manufacturing credit. Solar projects can cope because panel supply has already spread beyond China, though ingots and wafers have not. Batteries are harder: cathode and anode material make up more than half the cost of some cells, and 60% of components must come from outside China from 2026. The second is the [[Beginning of Construction|start of construction]]. An executive order told [[US Department of the Treasury|Treasury]] to rewrite the safe harbor rules within 45 days, so developers wait. If the old 5% test survives, large developers with cash will lock in several years of projects. Lubershane estimates that good wind and solar would go from about $25/MWh with credits to $40 to $45 without them. That crosses the marginal cost of gas generation, so the market shrinks but does not vanish. Kann adds that credits available to some projects and not others may do more harm than none. Third, longer credits for nuclear, geothermal and [[Carbon Capture and Storage|carbon capture]] change little before 2030, because those resources are added for other reasons than cost. Fourth, hydrogen gained time to start construction but still must meet strict clean power rules while competing with data centers that care less about price, so a few large projects will go ahead. Fifth, consumer electric vehicles are delayed rather than stopped, while commercial fleets, which buy on cost, are set back by years.
 
-The [[Prohibited Foreign Entity|foreign entity of concern]] provision and why Andy calls it the biggest unresolved issue
+## Why It Matters
 
-Safe harbor and under construction guidance
+It captures how investors read the law in the weeks before [[US Department of the Treasury|Treasury]]'s August 2025 guidance, including a clear price test for unsubsidized renewables: whether they beat the fuel cost of gas plants that already exist. That test can be rerun with current gas prices and power contracts. Some dates given for the construction deadline are inexact and should be checked against the statute.
 
-Tax credit disparities in coming years — tax credits for nuclear, geothermal, and [[Carbon Capture and Storage|CCS]], not solar and wind — and how that might alter the generation landscape
+## Episode Map
 
-Hydrogen’s extended tax credit timeline, and how much will get built
+- [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t000502|5:02]] **Foreign entity restrictions across the credits:** The rules touch project and manufacturing credits and matter differently for wind, solar and batteries.
+- [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t000911|9:11]] **Wafers, cathodes and US factories:** Rising non-Chinese content thresholds strain solar cell and battery cell manufacturing.
+- [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001604|16:04]] **[[Beginning of Construction|Start of construction]] and the 45-day wait:** An executive order put safe harbor rules in doubt and froze developers' plans.
+- [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002355|23:55]] **Wind and solar without credits:** Partial availability of credits may be worse than none; unsubsidized costs sit near the cost of gas.
+- [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002704|27:04]] **Nuclear, geothermal and [[Carbon Capture and Storage|carbon capture]]:** Longer credits help but do not change what gets built within five years.
+- [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003142|31:42]] **Hydrogen's extra two years:** More time to start construction meets strict power sourcing rules and expensive clean power.
+- [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003920|39:20]] **Electric vehicles:** Consumer demand holds up without the credit while commercial fleets are set back.
 
-EV tax credits and their impact on both personal and commercial vehicles
+## Key Claims
 
-Resources:
+- Foreign entity rules are the largest open question in the 2025 budget law, because they apply to the investment and production credits for projects and storage and to the [[Advanced Manufacturing Production Credit|45X]] manufacturing credit. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t000502|Catalyst with Shayle Kann 5:02]]; opinion, medium confidence)
+  > I think fiak is the biggest question mark because it's so omnipresent
+- US solar projects can mostly meet foreign entity rules because years of tariffs have already moved panel supply out of China to India and Southeast Asia. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t000743|Catalyst with Shayle Kann 7:43]]; mechanism, medium confidence)
+  > most solar projects already can figure out a way to avoid that restriction
+- Ingot and wafer manufacturing is the step in the clean energy supply chain most concentrated in China, and together the two make up roughly a third of the cost of a solar cell. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t000911|Catalyst with Shayle Kann 9:11]]; fact, medium confidence)
+  > the ingot and wafer manufacturing steps are like ballpark somewhere around a third of the cost of a complete cell
+- A US solar cell factory needs 50% of component cost from outside [[Prohibited Foreign Entity|foreign entities of concern]] in 2026 and 85% by 2029 to keep its credit, so Chinese wafers are workable at first and then become a problem. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t000911|Catalyst with Shayle Kann 9:11]]; number, medium confidence)
+  > by 2029 you need 85% non-FOC components and so that could present a problem
+- US battery cell makers face a 60% non-Chinese component threshold from 2026, while cathode material is about half the cost of a nickel-based cell and mostly Chinese graphite anodes add 10 to 15%. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001216|Catalyst with Shayle Kann 12:16]]; number, medium confidence)
+  > starting in 2026, you need 60% non China uh components in your battery cells
+- The 2025 law kept the 45X manufacturing credit into the early 2030s while ending most credits that create demand for its products, so whether to finish a US battery or solar factory became hard to judge. (Shayle Kann, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001055|Catalyst with Shayle Kann 10:55]]; mechanism, medium confidence)
+  > keeps 45x which is the manufacturing tax credits all the way through the early 2030s
+- Ford said in July 2025 that it would go ahead with a $3 billion [[Lithium Iron Phosphate Battery|lithium iron phosphate battery]] plant in Michigan using licensed CATL technology, and that it saw a way to comply with the foreign entity rules. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001417|Catalyst with Shayle Kann 14:17]]; fact, medium confidence)
+  > We're moving ahead with this $3 billion battery plant in Michigan
+- Kann says wind and solar projects could avoid a strict in-service date by starting construction by the end of 2026. The enacted law set the cutoff at 12 months after signing, [[Wind and Solar Construction-Start Deadline|July 4]], 2026, so his date is off. (Shayle Kann, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001604|Catalyst with Shayle Kann 16:04]]; fact, low confidence)
+  > you can commence construction by the end of 2026 and then not be subject to a restrictive [[Placed-in-Service Date|placed in service]] date
+- An executive order issued just after the July 2025 law directed [[US Department of the Treasury|Treasury]] to revisit the [[Beginning of Construction|start of construction]] rules within 45 days, which left US wind and solar developers unsure what would qualify and likely to wait. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001917|Catalyst with Shayle Kann 19:17]]; fact, high confidence)
+  > I don't think that much happens I think people kind of sit on their hands
+- Safe harbor by buying 5% of project cost favors large developers, which have the cash to stock inverters or modules and enough projects to be sure of using them. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001917|Catalyst with Shayle Kann 19:17]]; mechanism, high confidence)
+  > which favors the bigger you know, more well- capitalized developers
+- US wind additions fell from about 12 GW in 2012 to almost nothing in 2013 when developers expected the tax credit to expire, the steepest of the industry's boom and bust cycles. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001917|Catalyst with Shayle Kann 19:17]]; number, medium confidence)
+  > in 2012 when everyone was expecting the tax credits to expire and then nothing basically in 2013
+- A period in which some solar projects hold a tax credit of 30% or more and others hold none may shrink the market more than a clean repeal, because prices cannot settle at one level. (Shayle Kann, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002355|Catalyst with Shayle Kann 23:55]]; opinion, medium confidence)
+  > that to me actually might be more of a risk to the overall scale of the market than if you just had certainty one direction or the other
+- Good US wind and solar projects priced at about $25/MWh with tax credits would cost about $40 to $45/MWh without them. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002503|Catalyst with Shayle Kann 25:03]]; number, medium confidence)
+  > you take away that subsidy, you probably go back up to, you know, 40 to $45 a megawatt hour in both cases
+- At $25/MWh, wind and solar pay for themselves by displacing fuel at existing gas plants; at $40 to $45 they no longer clearly do, so they are built only where the extra energy is needed. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002503|Catalyst with Shayle Kann 25:03]]; mechanism, high confidence)
+  > you'll make money solely off the [[Avoided Cost|avoided cost]] of burning gas at existing natural gas power plants
+- New nuclear will not look cheap next to gas on paper; it is built as a hedge against limits on gas supply and for clean power, and it does not crowd out wind or solar. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002832|Catalyst with Shayle Kann 28:32]]; opinion, medium confidence)
+  > we turn to nuclear as a hedge against natural gas resource constraints
+- The 2025 law gave clean hydrogen projects until the end of 2027 to start construction but left the strict rules on new, deliverable and [[Hourly Matching|time-matched]] clean power in place. (Shayle Kann, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003251|Catalyst with Shayle Kann 32:51]]; fact, high confidence)
+  > those really strict guidelines for the three pillars still apply
+- Clean hydrogen producers need the cheapest clean power and are very price sensitive, so they are outbid by data centers for the new renewable supply that the tax credit rules require. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003453|Catalyst with Shayle Kann 34:53]]; mechanism, medium confidence)
+  > Anyone making hydrogen is not going to be a price insensitive buyer. They're very price sensitive
+- Battery factories kept their tax credit partly because they were built fast enough to create jobs in Republican districts, while slow hydrogen rules left few projects and no comparable supporters. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003613|Catalyst with Shayle Kann 36:13]]; mechanism, medium confidence)
+  > building constituencies for those tax credits because they are hiring jobs in specific locations
+- Ending the $7,500 consumer credit delays US electric vehicle adoption without changing its course, because at about 10% of new sales buyers are still less price sensitive than average. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003920|Catalyst with Shayle Kann 39:20]]; opinion, medium confidence)
+  > this changes the the timing of the curve, but I don't think it changes the shape of the curve all that much
+- Losing the credit of up to $40,000 hurts medium and heavy duty electric vehicles more than the end of the consumer credit hurts cars, because the commercial market had little foothold when the 2025 law passed. (Shayle Kann, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t004241|Catalyst with Shayle Kann 42:41]]; mechanism, medium confidence)
+  > you're sort of battering that market when it doesn't yet have solid footing
+- Blocking California's [[Clean Air Act]] waiver matters for electric trucks as much as lost credits do, because California and the states that follow it had set zero-emission mandates for commercial vehicles. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t004102|Catalyst with Shayle Kann 41:02]]; mechanism, medium confidence)
+  > I think that makes a big difference too at the same time as you're losing the tax credit
 
-Latitude Media: The GOP megabill will reshape the tax credit [[Tax Credit Transfer|transferability]] market
+## Numbers
 
-Latitude Media: Congress just reshaped the solar industry. Here’s what comes next
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ingot and wafer share of a solar cell's cost | around one third | share of cost | 2025 | Global | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t000911\|Catalyst with Shayle Kann 9:11]] |
+| Non-[[Prohibited Foreign Entity\|FEOC]] component threshold for solar manufacturing credits, 2026 | 50 | percent | 2026 | United States | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t000911\|Catalyst with Shayle Kann 9:11]] |
+| Non-FEOC component threshold for solar manufacturing credits, 2029 | 85 | percent | 2029 | United States | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t000911\|Catalyst with Shayle Kann 9:11]] |
+| Non-Chinese component threshold for battery cells, 2026 | 60 | percent | 2026 | United States | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001216\|Catalyst with Shayle Kann 12:16]] |
+| Cathode active material share of the cost of a nickel manganese cobalt cell | roughly half | share of cost | 2025 | Global | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001216\|Catalyst with Shayle Kann 12:16]] |
+| Investment in Ford's Michigan battery plant | 3 | $ billion | 2025-07 | Michigan | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001417\|Catalyst with Shayle Kann 14:17]] |
+| US wind additions in 2012 | 12 | GW | 2012 | United States | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001917\|Catalyst with Shayle Kann 19:17]] |
+| Good wind and solar cost with tax credits | 25 | $/MWh | 2025 | United States | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002503\|Catalyst with Shayle Kann 25:03]] |
+| Good wind and solar cost without tax credits | 40 to 45 | $/MWh | 2025 | United States | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002503\|Catalyst with Shayle Kann 25:03]] |
+| Maximum [[Clean Hydrogen Production Credit\|clean hydrogen production credit]] | 3 | $/kg | 2025 | United States | Shayle Kann | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003142\|Catalyst with Shayle Kann 31:42]] |
+| Electric share of new US vehicle purchases | around 10 | percent | 2025 | United States | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003920\|Catalyst with Shayle Kann 39:20]] |
+| Consumer electric vehicle tax credit | 7,500 | $ per vehicle | 2025-07 | United States | Andy Lubershane | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003920\|Catalyst with Shayle Kann 39:20]] |
+| Tax credit for medium and heavy duty electric vehicles | 40,000 | $ per vehicle | 2025-07 | United States | Shayle Kann | [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t004241\|Catalyst with Shayle Kann 42:41]] |
 
-Latitude Media: How OBBB will impact the power grid
+## Mental Models
 
-Latitude Media: With help from [[Chris Wright]], geothermal is spared in the budget bill
+- **The fuel-saver line:** Compare a new wind or solar project with the fuel cost of gas plants that already exist. Below that line it pays for itself whatever load does; above it, someone must want the additional energy, so [[Load Growth|load growth]] and contracts decide what is built. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002503|Catalyst with Shayle Kann 25:03]])
+- **Half a subsidy can be worse than none:** If some projects hold a large credit and others none, buyers and sellers cannot agree on a market price and wait. A full repeal causes one repricing; uneven eligibility causes a long period of indecision. (Shayle Kann, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002355|Catalyst with Shayle Kann 23:55]])
+- **Credits survive when factories exist:** A subsidy lasts if it creates visible jobs in enough districts before the politics change. Rules that take years to write leave a credit with no one to defend it. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003613|Catalyst with Shayle Kann 36:13]])
 
-The New York Times: Ford Says Battery Plant’s Tax Break Survived Republican Attacks
+## Predictions
 
-Credits: Hosted by Shayle Kann. Produced and edited by Daniel Woldorff. Original music and engineering by Sean Marquand. Stephen Lacey is executive editor.
+- [ ] If [[US Department of the Treasury|Treasury]] keeps safe harbor rules close to past practice, US wind and solar additions will stay solid for another three to four years. **Deadline:** 2029. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001917|Catalyst with Shayle Kann 19:17]])
+  > I think we'll still see, you know, probably another 3 four years
+- [ ] New US nuclear capacity at scale will come online in 2035 or later, with little in the early 2030s. **Deadline:** 2035. (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002832|Catalyst with Shayle Kann 28:32]])
+  > we're talking 2035 and beyond when we'd when we'd actually have new nuclear power at at scale coming online
+- [ ] The extended hydrogen credit will lead to more than one or two US clean hydrogen projects but far fewer than 100, mostly large ones. **Deadline:** 2027-12-31. (Shayle Kann, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t003613|Catalyst with Shayle Kann 36:13]])
+  > It's not one or two projects that can figure out how to source enough clean power, but it's probably not 100 projects either
 
-Catalyst is brought to you by Anza, a solar and energy storage development and procurement platform helping clients make optimal decisions, saving significant time, money, and reducing risk. Subscribers instantly access pricing, product, and supplier data. Learn more at go.anzarenewables.com/latitude.
+## Disagreements
 
-Catalyst is supported by EnergyHub. EnergyHub helps utilities build next-generation [[Virtual Power Plant|virtual power plants]] that unlock reliable flexibility at every level of the grid. See how EnergyHub helps unlock the power of flexibility at scale, and deliver more value through cross-[[Distributed Energy Resource|DER]] dispatch with their leading Edge DERMS platform by visiting energyhub.com.
+- **What most threatens US solar after the 2025 law:** Uncertain and uneven eligibility for credits does more damage than their full removal would. Against: The common view that solar's main risk is the expiry of the tax credits (Shayle Kann, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002355|Catalyst with Shayle Kann 23:55]])
+- **Whether longer nuclear and geothermal credits displace wind and solar:** They do not, because nuclear and geothermal are added as hedges and capacity rather than as cheaper energy. Against: The view that uneven credit expiry will shift the generation mix toward nuclear and geothermal (Andy Lubershane, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t002832|Catalyst with Shayle Kann 28:32]])
 
-Catalyst is brought to you by Antenna Group, the public relations and strategic marketing agency of choice for climate and energy leaders. If you're a startup, investor, or global corporation that's looking to tell your climate story, demonstrate your impact, or accelerate your growth, Antenna Group's team of industry insiders is ready to help. Learn more at antennagroup.com.
+## Concepts
+
+- [[Prohibited Foreign Entity]]
+- [[Material Assistance Cost Ratio]]
+- [[Material Assistance Threshold Percentage]]
+- [[Beginning of Construction]]
+- [[Five Percent Safe Harbor]]
+- [[Safe-Harbored Pipeline]]
+- [[Placed-in-Service Date]]
+- [[Investment Tax Credit]]
+- [[Production Tax Credit]]
+- [[Technology-Neutral Credit Phase-Out]]
+- [[Levelized Cost of Energy]]
+- [[Short-Run Marginal Cost]]
+- [[Avoided Cost]]
+- [[Antidumping and Countervailing Duty]]
+- [[Lithium Iron Phosphate Battery]]
+- [[Carbon Capture and Storage]]
+- [[Enhanced Geothermal System]]
+- [[Hourly Matching]]
+- Three Pillars Rule
+- [[Electric Vehicle Charging Load]]
+- [[Electrification]]
+
+## Entities
+
+- [[One Big Beautiful Bill Act]] (law)
+- [[Inflation Reduction Act]] (law)
+- [[Executive Order 14315]] (law)
+- [[Advanced Manufacturing Production Credit]] (law)
+- [[Clean Hydrogen Production Credit]] (law)
+- [[US Department of the Treasury]] (agency)
+- Energy Impact Partners (company)
+- Andy Lubershane (person)
+- Shayle Kann (person)
+- Ford (company)
+- CATL (company)
+
+## Referenced Sources
+
+- Ford Says Battery Plant's Tax Break Survived Republican Attacks, The New York Times (other, [[Catalyst with Shayle Kann 2025-07-17 Five big questions emerging from the OBBB (Transcript)#^t001417|Catalyst with Shayle Kann 14:17]])
+
+## Open Questions
+
+- How did [[US Department of the Treasury|Treasury]]'s final [[Beginning of Construction|start of construction]] guidance change the [[Five Percent Safe Harbor|5% safe harbor]] for wind and solar of different sizes?
+- With current gas prices, does unsubsidized wind or solar at $40 to $45/MWh still beat the fuel cost of existing gas plants?
+- Can US battery cell makers find enough non-Chinese cathode and graphite supply to meet thresholds that rise each year?
+- How many clean hydrogen projects start construction before the end of 2027 under the three pillars?

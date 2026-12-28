@@ -6,42 +6,169 @@ date: '2024-08-14'
 duration_min: 53
 episode_url: https://heatmap.news/
 transcript: '[[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)]]'
-status: seed
+guests:
+- Wally Adeyemo
+pillars:
+- federal-policy-tax
+- transmission-interconnection
+- project-finance-development
+- demand-load-growth
+tags:
+- pillar/federal-policy-tax
+- pillar/transmission-interconnection
+- pillar/project-finance-development
+- pillar/demand-load-growth
+signal: 3
+sources:
+- '[[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
-[[Shift Key with Robinson Meyer]] · 2024-08-14 · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)|Transcript]]
+> Deputy [[US Department of the Treasury|Treasury]] Secretary Wally Adeyemo says the [[Inflation Reduction Act]]'s tax credits will last if businesses and households come to rely on them, and that permitting reform needs both shorter reviews and more staff.
 
-Two years ago this week, President Joe Biden signed the [[Inflation Reduction Act]], the largest investment in clean energy and climate mitigation in American history. It contained roughly two dozen new or expanded tax credits that will — if the forecasts bear out — provide hundreds of billions of dollars in funding over the next decade. The administration is now rushing to finalize those provisions before the November election.
+[[Shift Key with Robinson Meyer]] · 2024-08-14 · Guests: [[Wally Adeyemo]] (Deputy Secretary, US Department of the Treasury) · [Listen](https://heatmap.news/) · [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)|Transcript]]
 
-Perhaps no official has been more central to setting up those tax credits than Wally Adeyemo, the deputy secretary of the U.S. [[US Department of the Treasury|Treasury Department]]. He is also the Treasury’s No. 2 official and chief operating officer. Adeyemo has led the agency’s effort to implement the climate law, overseeing a group of tax lawyers and political appointees who are critical to the legislation’s ultimate success. He joins Shift Key this week to help us kick off our second season and talk about how the effort to implement the climate law is going, what could stand in its way, and why he wants some kind of permitting reform.
+## Summary
 
-Shift Key is hosted by Robinson Meyer, the founding executive editor of [[Heatmap]], and Jesse Jenkins, a professor of energy systems engineering at Princeton University.
+Two years after the [[Inflation Reduction Act]] (IRA) became law, Robinson Meyer and Jesse Jenkins interview Wally Adeyemo, the deputy [[US Department of the Treasury|Treasury]] secretary who led work on its tax credits. The hosts set the scale: more than 90% of the law's climate money runs through uncapped tax credits, and guidance was out for 21 of 24 provisions. Adeyemo says Treasury took them in phases, starting with those that would unlock the most investment, and counts $257 billion of private investment so far. Still open were hydrogen and the technology-neutral credits, [[Clean Electricity Production Credit|45Y]] and [[Clean Electricity Investment Credit|48E]], which he wanted finished by the end of 2024 because investors need rules before they can price capital. Asked about repeal, he argues that business credits rarely disappear, since projects create jobs in the districts of members who voted against the law, and that the best defense is to finish rules fast so people rely on them. On dependence, he says the nearer problem is China's subsidized lead, and that some credits shrink as costs fall. The talk then turns to permitting. He wants both faster reviews, with agencies working in parallel, and more staff, because someone has to move the paperwork, but he declines to endorse the Manchin-Barrasso bill. Demand from data centers, he says, is bringing both parties toward transmission reform. Meyer presses him on who benefits, since over half of the household credits went to families earning above $100,000. In the closing segment Jenkins says China's emissions may have peaked, and Meyer cites a Financial Times finding that 40% of large new factories were delayed.
 
-Mentioned:
+## Why It Matters
 
-The First IRA Tax Credit Data Is In
+It records the administration's theory of how the credits would survive a change of government, made before the 2024 election, so it can now be compared with what Congress did in 2025. It also shows an official treating permitting staff and permitting rules as one problem, a point often lost in later debates. Adeyemo was defending his own program, so his claims about success need outside data.
 
-Senator Manchin and Senator Barrasso’s permitting reform proposal
+## Episode Map
 
-Why Energy Wonks Love the Permitting Deal
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t000303|3:03]] **Why [[US Department of the Treasury|Treasury]] runs the climate law:** Most of the IRA's money flows through uncapped tax credits that cannot be used until guidance is published.
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t000919|9:19]] **Progress and priorities:** Adeyemo describes phased rule writing, $257 billion of investment and the wage and apprenticeship rules.
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001239|12:39]] **Technology-neutral credits:** The credits open to any zero-emission source, end on an emissions test, and were due to be finished by the end of 2024.
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001649|16:49]] **Will the credits survive:** Adeyemo expects jobs and savings in members' districts to protect both business and consumer credits.
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002114|21:14]] **Dependence and China:** He sees Chinese subsidies and scale as the main problem and points to credits that shrink as costs fall.
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002750|27:50]] **What subsidies cannot do:** Permitting, transmission, supply chains and innovation all need work beyond tax credits.
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003219|32:19]] **Two meanings of permitting reform:** Adeyemo wants shorter, parallel reviews and more agency staff, and avoids endorsing the Senate bill.
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003857|38:57]] **Who gets the household credits:** More than half went to households above $100,000; Adeyemo puts the gap down to information.
+- [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t004329|43:29]] **Upshift and downshift:** The hosts discuss a possible Chinese emissions peak and delays at 40% of large US factory projects.
 
-The Inflation Reduction Act: A Summary
+## Key Claims
 
-Jesse’s upshift, Rob’s shift.
+- More than 90% of the [[Inflation Reduction Act]]'s expected climate funding runs through uncapped tax credits, so total spending depends on how much companies and individuals claim. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t000303|Shift Key with Robinson Meyer 3:03]]; fact, high confidence)
+  > more than 90% of the funding that we think will come from the Inflation Reduction Act will run through uncapped tax credits
+- By August 2024 the [[US Department of the Treasury|US Treasury]] had published guidance for 21 of the 24 new or revised Inflation Reduction Act tax credits, a pace far quicker than the usual one or two provisions in a year or two. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t000406|Shift Key with Robinson Meyer 4:06]]; number, high confidence)
+  > published guidance for 21 of those tax credits
+- Treasury credits the Inflation Reduction Act with $257 billion of private clean energy investment in its first two years, much of it in lower-income places that had seen little investment. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t000919|Shift Key with Robinson Meyer 9:19]]; number, medium confidence)
+  > 257 billion dollars worth of private investment in the clean energy economy
+- Treasury wrote the Inflation Reduction Act rules in phases, taking first the ones most likely to unlock investment, such as the [[Investment Tax Credit|investment tax credit]], along with the [[Prevailing Wage and Apprenticeship Requirement|prevailing wage and apprenticeship]] rules that decide a credit's value. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001033|Shift Key with Robinson Meyer 10:33]]; fact, high confidence)
+  > we wanted to do the things that would most unlock investment first
+- The technology-neutral credits replace a fixed list of eligible technologies with a test: any generation with zero emissions qualifies, so new technologies do not have to wait for an act of Congress. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001239|Shift Key with Robinson Meyer 12:39]]; mechanism, high confidence)
+  > anything that is zero emissions is now eligible for that credit
+- As enacted in 2022, the technology-neutral electricity credits would run to at least 2032 and end only after US power sector emissions had also fallen well below their level when the law passed. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001342|Shift Key with Robinson Meyer 13:42]]; mechanism, high confidence)
+  > US greenhouse gas emissions to the power sector have to go down significantly
+- Investors cannot work out the cost of capital for early-stage clean technologies until the [[Clean Electricity Production Credit|45Y]] and [[Clean Electricity Investment Credit|48E]] rules are final, so finishing guidance is itself a way to release money. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001447|Shift Key with Robinson Meyer 14:47]]; mechanism, high confidence)
+  > Ultimately, the thing that matters to investors is that they understand how the places they're putting money are ultimately gonna pencil
+- Business tax credits rarely get repealed because companies show lawmakers the jobs tied to them, and many Inflation Reduction Act projects sit in districts of members who voted against the law. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001649|Shift Key with Robinson Meyer 16:49]]; opinion, low confidence)
+  > when it comes to business tax credits, as you both know from following this for a while, those don't usually go away
+- Treasury's plan to protect the Inflation Reduction Act was to finish rules quickly so that businesses and households would depend on the credits before any repeal effort. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001906|Shift Key with Robinson Meyer 19:06]]; opinion, medium confidence)
+  > not only businesses but individuals start to rely on them
+- In August 2024, 18 House Republicans asked the Speaker not to pursue a wholesale repeal of the Inflation Reduction Act, pointing to benefits in their districts. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002011|Shift Key with Robinson Meyer 20:11]]; fact, high confidence)
+  > 18 House Republicans sent a letter to Speaker Johnson specifically on this topic
+- US clean manufacturers' main obstacle is China's subsidies and its horizontal and [[Vertically Integrated Utility|vertical integration]] rather than dependence on US credits; without support they would struggle to make electric vehicles or solar equipment. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002114|Shift Key with Robinson Meyer 21:14]]; opinion, medium confidence)
+  > but for the incentives that we're providing, it'd be really hard for our companies to produce
+- Moving the electric vehicle credit from a tax filing to a discount at the point of sale changes buyer behavior, since the saving arrives at purchase instead of the next year. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002445|Shift Key with Robinson Meyer 24:45]]; mechanism, medium confidence)
+  > discount at the point of sale, which dramatically changes the behavioral incentives
+- Tax credits alone cannot deliver clean energy at scale: permitting reform is near the top of the list of missing pieces, along with interstate transmission, critical mineral supply chains and innovation. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002750|Shift Key with Robinson Meyer 27:50]]; opinion, medium confidence)
+  > permitting reform is at the top near the top of that list
+- Permitting takes too long partly because agencies review a project one after another, so running [[National Environmental Policy Act|NEPA]] reviews in parallel would save time without removing protections. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003322|Shift Key with Robinson Meyer 33:22]]; mechanism, medium confidence)
+  > instead of having a NEPA review be something where various agencies work in sequence, can we do things in parallel
+- Shortening lawsuits will not fix US permitting by itself, because agencies have been underfunded and processing a permit still needs people. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003322|Shift Key with Robinson Meyer 33:22]]; opinion, high confidence)
+  > just moving the paperwork requires people ultimately
+- Power demand from hyperscalers and data centers was already bringing Republicans and Democrats closer on transmission and permitting reform in 2024. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002851|Shift Key with Robinson Meyer 28:51]]; opinion, medium confidence)
+  > thinking about the energy needs of hyperscalers and those who are building data centers
+- More than three million US households claimed about $8 billion of residential clean energy and efficiency credits in the first year of data, and more than half went to households earning above $100,000. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003857|Shift Key with Robinson Meyer 38:57]]; number, medium confidence)
+  > more than half of the energy and efficiency credits went to households making more than 100K
+- A household that replaces [[Heating Oil|heating oil]] with a heat pump can save up to $3,000 a year on energy, according to a Treasury report that Adeyemo cites. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t004009|Shift Key with Robinson Meyer 40:09]]; number, medium confidence)
+  > you can save up to $3,000 a year in energy costs
+- About 40% of $227 billion in large US clean energy and chip factory projects announced since the 2022 laws were delayed, paused or unclear by August 2024, according to the Financial Times. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t004745|Shift Key with Robinson Meyer 47:45]]; number, high confidence)
+  > 227 billion dollars of these things out there, and about 40% of them are on some kind of delay
 
---
+## Numbers
 
-This episode of Shift Key is sponsored by …
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Share of IRA climate funding that flows through uncapped tax credits | more than 90 | percent | 2024-08 | United States | Robinson Meyer | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t000303\|Shift Key with Robinson Meyer 3:03]] |
+| IRA tax credit provisions with guidance published | 21 of 24 | provisions | 2024-08 | United States | Robinson Meyer | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t000406\|Shift Key with Robinson Meyer 4:06]] |
+| Pieces of IRA guidance issued by [[US Department of the Treasury\|Treasury]] | more than 70 | documents | 2024-08 | United States | Wally Adeyemo | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t000919\|Shift Key with Robinson Meyer 9:19]] |
+| Private clean energy investment since the IRA passed | 257 billion | $ | 2024-08 | United States | Wally Adeyemo | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t000919\|Shift Key with Robinson Meyer 9:19]] |
+| Residential clean energy and efficiency credits claimed | 8 billion | $ | 2023 | United States | Robinson Meyer | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003857\|Shift Key with Robinson Meyer 38:57]] |
+| Households claiming residential energy credits | more than 3 million | households | 2023 | United States | Robinson Meyer | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003857\|Shift Key with Robinson Meyer 38:57]] |
+| Highest yearly saving from replacing [[Heating Oil\|heating oil]] with a heat pump | up to 3,000 | $/year | 2024-08 | United States | Wally Adeyemo | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t004009\|Shift Key with Robinson Meyer 40:09]] |
+| Large manufacturing projects announced since the IRA and CHIPS Act | 227 billion | $ | 2024-08 | United States | Robinson Meyer | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t004745\|Shift Key with Robinson Meyer 47:45]] |
+| Share of those projects delayed, paused or unclear | about 40 | percent | 2024-08 | United States | Robinson Meyer | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t004745\|Shift Key with Robinson Meyer 47:45]] |
+| Fall in China's emissions, second quarter of 2024 | about 1 | percent | 2024-06 | China | Jesse Jenkins | [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t004431\|Shift Key with Robinson Meyer 44:31]] |
 
-Watershed’s climate data engine helps companies measure and reduce their emissions, turning the data they already have into an audit-ready carbon footprint backed by the latest climate science. Get the sustainability data you need in weeks, not months. Learn more at watershed.com.
+## Mental Models
 
-As a global leader in PV and ESS solutions, Sungrow invests heavily in research and development, constantly pushing the boundaries of solar and battery inverter technology. Discover why Sungrow is the essential component of the clean energy transition by visiting sungrowpower.com.
+- **Reliance protects policy:** A subsidy is safest once companies, workers and households have built plans around it. Speed in writing rules is therefore a political defense as well as an administrative task. The model can fail if the beneficiaries' party cares more about other goals. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001906|Shift Key with Robinson Meyer 19:06]])
+- **Subsidy puts clean energy on sale, but the shop must be open:** Tax credits lower the price of a technology. They have no effect if permits, wires or parts prevent the purchase, so each subsidy should be checked against the next physical or legal limit. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002649|Shift Key with Robinson Meyer 26:49]])
+- **Rules or resources:** When a permit process is slow, ask separately whether the requirements are too heavy and whether the agency has too few people. The two causes need different fixes, and both can be true. (Robinson Meyer, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003219|Shift Key with Robinson Meyer 32:19]])
 
-Antenna Group helps you connect with customers, policymakers, investors, and strategic partners to influence markets and accelerate adoption. Visit antennagroup.com to learn more.
+## Predictions
 
-Music for Shift Key is by Adam Kromelow.
+- [ ] [[US Department of the Treasury|Treasury]] will finish the [[Clean Electricity Production Credit|45Y]] and [[Clean Electricity Investment Credit|48E]] technology-neutral credit rules by the end of 2024. **Deadline:** 2024-12-31. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001447|Shift Key with Robinson Meyer 14:47]])
+  > my colleagues throughout the US government by the end of this year
+- [ ] The [[Inflation Reduction Act]]'s business and consumer tax credits will largely survive the next Congress because people will rely on them. **Deadline:** 2026-12-31. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001906|Shift Key with Robinson Meyer 19:06]])
+  > the more likely that those tax credits are going to remain
+- [ ] China's total emissions could peak in 2024, years ahead of its 2030 target. **Deadline:** 2025-12-31. (Jesse Jenkins, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t004329|Shift Key with Robinson Meyer 43:29]])
+  > on track to potentially see a peak in their total emissions this year
+- [ ] The cost of electric vehicles in the United States will fall as battery investment grows. (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002232|Shift Key with Robinson Meyer 22:32]])
+  > the cost of electric vehicles is going to come down in this country
 
-Hosted on Acast. See acast.com/privacy for more information.
+## Disagreements
+
+- **Who benefits from household energy credits:** Half of the money reaching households under $100,000 is encouraging, and better information will raise adoption among working families. Against: Meyer's point that more than half went to households above $100,000 (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003857|Shift Key with Robinson Meyer 38:57]])
+- **What permitting reform should do:** It has to combine shorter reviews with more agency staff. Against: Those who think shortening litigation timelines is enough (Wally Adeyemo, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t003322|Shift Key with Robinson Meyer 33:22]])
+
+## Concepts
+
+- [[Investment Tax Credit]]
+- [[Production Tax Credit]]
+- [[Technology-Neutral Clean Electricity Credit]]
+- [[Technology-Neutral Credit Phase-Out]]
+- [[Prevailing Wage and Apprenticeship Requirement]]
+- [[Project Certainty]]
+- Permitting Reform
+- [[Environmental Impact Statement]]
+- [[Interregional Transmission Planning]]
+- [[Data Center]]
+- [[Load Growth]]
+- [[Electrification]]
+- [[Energy Affordability]]
+
+## Entities
+
+- [[US Department of the Treasury]] (agency)
+- [[Inflation Reduction Act]] (law)
+- [[Clean Electricity Production Credit]] (law)
+- [[Clean Electricity Investment Credit]] (law)
+- [[Infrastructure Investment and Jobs Act]] (law)
+- CHIPS and Science Act (law)
+- Energy Permitting Reform Act (law)
+- [[National Environmental Policy Act]] (law)
+- [[Heatmap]] (organization)
+- Wally Adeyemo (person)
+- Robinson Meyer (person)
+- Jesse Jenkins (person)
+
+## Referenced Sources
+
+- [[US Department of the Treasury|Treasury]] report on household use of IRA energy credits (August 2024, title not given), US Department of the Treasury (report, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t001759|Shift Key with Robinson Meyer 17:59]])
+- Financial Times analysis of delayed US manufacturing projects (August 2024), Financial Times (other, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t004632|Shift Key with Robinson Meyer 46:32]])
+- Letter from 18 House Republicans to Speaker Johnson on IRA credits (other, [[Shift Key with Robinson Meyer 2024-08-14 Why Treasury’s No. 2 Official Wants Permitting Reform (Transcript)#^t002011|Shift Key with Robinson Meyer 20:11]])
+
+## Open Questions
+
+- Did the argument that business credits do not go away hold when Congress rewrote the credits in 2025?
+- How much of the $257 billion of investment would have happened without the law?
+- Would more agency staff or shorter legal deadlines do more to cut permitting time?
+- How many of the delayed 40% of factory projects were later cancelled?

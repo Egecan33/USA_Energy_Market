@@ -6,124 +6,166 @@ date: '2025-03-13'
 duration_min: 60
 episode_url: https://www.texasenergyandpower.com/p/disconnected-by-design-with-mose
 transcript: '[[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)]]'
-status: seed
+guests:
+- Mose Buchele
+pillars:
+- regulation-institutions
+- reliability-resilience
+- natural-gas
+- regional-markets
+tags:
+- pillar/regulation-institutions
+- pillar/reliability-resilience
+- pillar/natural-gas
+- pillar/regional-markets
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2025-03-13 · [Listen](https://www.texasenergyandpower.com/p/disconnected-by-design-with-mose) · [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)|Transcript]]
+> Reporter Mose Buchele and host Doug Lewin trace Texas grid weak points to old choices: gas rules kept at the Railroad Commission in 1975, a grid kept apart to avoid federal oversight, and a gas network still opaque to the grid operator.
 
-Every summer, we hear concerns about rolling blackouts. Every winter, we remember the failures of [[Winter Storm Uri]]. But how did we get here? What are the biggest risks, what has actually changed, and what still needs to happen?
+[[Energy Capital Podcast]] · 2025-03-13 · Guests: [[Mose Buchele]] (Senior energy and environment reporter, host of The Disconnect, KUT) · [Listen](https://www.texasenergyandpower.com/p/disconnected-by-design-with-mose) · [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)|Transcript]]
 
-In this episode of the Energy Capital Podcast, I sat down with Mose Buchele, longtime energy and environment reporter at KUT and the host of The Disconnect, a podcast that has taken a deep dive into the history and politics behind the Texas grid.
+## Summary
 
-Mose’s reporting has helped shape how Texans understand energy, and in this conversation, we pull from his years of investigative work to connect past decisions to today’s challenges.
+Doug Lewin interviews Mose Buchele, host of the KUT podcast The Disconnect, about how history shaped the Texas grid. Buchele starts with the 1930 East Texas oil field, which flooded the market. The Railroad Commission, created to police railroads, answered with proration, setting production allowables to hold up prices. Both men call it a cartel, and Buchele says [[Organization of the Petroleum Exporting Countries|OPEC]] later took over the blueprint. In 1975 Texas became the last state to create a [[Public Utility Commission|public utility commission]]. Gas utilities were in the first bill but were removed, so the new agency could regulate electricity rates and not the fuel behind them. Lewin sees there the seed of the poor gas and power coordination in [[Winter Storm Uri]]. On causes, Buchele gives the critics' case that restructuring let excess capacity and backup oil tanks erode and rewards scarcity. Lewin answers with former commissioner Will McAdams: the state had a 40% cushion going into February 2021, and regulated utilities such as [[Tennessee Valley Authority|TVA]] also cut customers in 2022, so missing rules on winterizing plants, gas fields and buildings were a big part of the failure. Buchele sees merit in that, and adds that many people credit restructuring with opening the grid to renewables. He tells the story of the Midnight Connection, a secret 1970s line to a neighboring state that forced a legal fight and ended with Texas still separate. Since Uri, he says, winterization and backup fuel have improved. Energy efficiency, visibility into gas supply and pipeline market power have barely moved, and even a gas monitoring desk at [[Electric Reliability Council of Texas|ERCOT]] met fierce resistance.
 
-One of the biggest takeaways from The Disconnect is that Texas’ grid problems didn’t start with Winter Storm Uri. In Season One, Mose and colleagues explored how a combination of regulatory neglect, an isolated grid, and a failure to coordinate gas and electricity markets set the stage for the catastrophe.
+## Why It Matters
 
-In Season Two, a fundamental question was asked: Who really controls Texas energy? The deregulated system we have today didn’t happen by accident, it was built by political and economic decisions that benefited certain industries and players. In our conversation, Mose and I discuss who makes money when the grid fails and why Texas has been slow to adopt reforms that would prevent another crisis.
+It explains why power regulators in Texas have little view of or control over the fuel their winter grid depends on: lawmakers made that choice in 1975. Anyone judging [[Electric Reliability Council of Texas|ERCOT]] winter risk should separate what has been fixed, such as plant inspections and backup fuel, from what has not, such as gas supply visibility and [[Intrastate Natural Gas Pipeline|intrastate pipeline]] oversight. This is a friendly interview between two people who agree on most points; no gas industry or Railroad Commission voice is heard.
 
-But to really understand Texas energy, you have to go even further back. In Season Three, Mose has been unpacking the deep history of natural gas in Texas, starting with the wild stories of oil discoveries and the creation of the Railroad Commission—the agency that still oversees Texas’ oil and gas system today.
+## Episode Map
 
-The decisions that shaped oil and gas policy 100 years ago still influence energy outcomes today. Texas’ decision to keep gas separate from electricity [[Frequency Regulation|regulation]] may have made sense in the 1970s, but today, it leaves the grid vulnerable during extreme weather.
+- [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t000614|6:14]] **Dad Joiner and the East Texas field:** A promoter who may not have wanted to find oil opened what was then the largest US oil field.
+- [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t000947|9:47]] **The Railroad Commission as a cartel:** Proration stabilized oil prices in the 1930s and became the model that [[Organization of the Petroleum Exporting Countries|OPEC]] later used.
+- [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t001745|17:45]] **A utility commission without gas:** The 1975 law created the [[Public Utility Commission|PUC]] but left gas [[Frequency Regulation|regulation]] at the Railroad Commission.
+- [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t002811|28:11]] **Why [[Winter Storm Uri]] was so severe:** Critics blame lost excess capacity after restructuring; Lewin blames missing winterization rules.
+- [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003442|34:42]] **Scarcity, volatility and backup fuel:** Buchele says the market reduced the incentive to keep fuel oil on site; Lewin defends high prices as a [[Signal Energy|signal]].
+- [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003939|39:39]] **The Midnight Connection:** A secret 1970s tie to a neighboring state forced a fight over federal regulation, which Texas isolation survived.
+- [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t004315|43:15]] **[[Black Start Service|Black start]]:** A total collapse would mean rebuilding the grid piece by piece, perhaps for weeks.
+- [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t004807|48:07]] **What changed after Uri:** Winterization and backup fuel improved, reserves grew at a cost, and efficiency was neglected.
+- [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t005148|51:48]] **The gas desk and pipeline power:** Even monitoring gas supply met strong opposition, and [[Intrastate Natural Gas Pipeline|intrastate pipelines]] have little oversight.
 
-We also talked about [[Electric Reliability Council of Texas|ERCOT]]’s unique position as an independent grid, separate from the Eastern and Western Interconnections. This independence was originally designed to avoid federal oversight, but in today’s world of skyrocketing demand, extreme weather, and a shifting energy mix, is that strategy still serving Texas well? Should Texas interconnect with the [[National Grid|national grid]], or are there benefits to maintaining independence?
+## Key Claims
 
-The Texas Energy and Power Newsletter is a reader-supported publication. To receive new posts and support my work, consider becoming a paid subscriber.
+- In the 1930s the Texas Railroad Commission set production allowables, known as proration, to hold up oil prices after the East Texas field flooded the market; Lewin and Buchele both describe the system as a cartel. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t001006|Energy Capital Podcast 10:06]]; mechanism, high confidence)
+  > set allowables for how much oil or gas can be produced in order to stabilize the market
+- [[Organization of the Petroleum Exporting Countries|OPEC]] took over the Texas Railroad Commission's system of production allowables and, according to Buchele, still uses that blueprint when its members decide how much oil to supply. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t001356|Energy Capital Podcast 13:56]]; fact, medium confidence)
+  > eventually taken over by OPEC, which still uses the blueprint for it today
+- During the COVID price collapse some oil companies asked the Texas Railroad Commission to bring back proration, and the commission voted against it. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t001427|Energy Capital Podcast 14:27]]; fact, high confidence)
+  > some of the companies came to the railroad commission and said, we should do pro rationing again
+- Texas was the last US state to create a [[Public Utility Commission|public utility commission]], in 1975; before that, rates were mostly set city by city, and small towns felt unequipped to negotiate with large monopoly utilities. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t001651|Energy Capital Podcast 16:51]]; fact, high confidence)
+  > The last to have a public utility commission. Wasn't, wasn't established till 1975
+- Gas utilities were in the first version of the 1975 Texas utility commission bill, but its sponsor was told in no uncertain terms that gas oversight would stay at the Railroad Commission. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t002025|Energy Capital Podcast 20:25]]; fact, high confidence)
+  > all of that [[Frequency Regulation|regulation]] and oversight was to remain at the Railroad Commission
+- The [[Public Utility Commission of Texas|Texas PUC]] began with a built-in gap: it was to judge fair electric rates without real control over the natural gas that fuels generation, which an Austin consultant described as regulating the tail but not the dog. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t002025|Energy Capital Podcast 20:25]]; mechanism, high confidence)
+  > we have no real regulatory control over the sector of energy that provides the fuel to create that electricity
+- Lewin says the poor coordination between the gas and electric sectors in [[Winter Storm Uri]] had its seeds in 1975, when the Texas PUC was created with no authority over gas. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t002240|Energy Capital Podcast 22:40]]; opinion, medium confidence)
+  > the seeds of that were planted in 1975 when the PUC was established and not given any authority over gas
+- Critics of Texas restructuring say the excess generating capacity built under regulation was nearly gone by 2021, so aging and under-invested plants failed just as cold weather drove demand up. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t002911|Energy Capital Podcast 29:11]]; opinion, medium confidence)
+  > the excess capacity that Texas had enjoyed through the 1990s under regulation had all but been kind of frittered away by the time we got to 2021
+- Lewin, citing former commissioner Will McAdams, says [[Electric Reliability Council of Texas|ERCOT]] reports showed about a 40% capacity cushion before February 2021, so even a fully regulated utility would almost certainly not have bought more plants. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003119|Energy Capital Podcast 31:19]]; opinion, medium confidence)
+  > we had a 40 % cushion
+- Regulated utilities also cut power in [[Winter Storm Elliott]] in December 2022: Lewin says [[Tennessee Valley Authority|TVA]] had a large [[Planning Reserve Margin|reserve margin]] and a 97% thermal mix with under 3% renewables, and still had rolling outages. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003119|Energy Capital Podcast 31:19]]; fact, medium confidence)
+  > They had blackouts. They, by the way, also only have two to 3%, less than 3 % of their mix is renewables
+- Lewin argues that Winter Storm Uri was a failure of basic rules more than of the competitive market: Texas did not require winterized power plants, winterized gas fields or buildings efficient enough to limit the demand spike. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003119|Energy Capital Podcast 31:19]]; opinion, medium confidence)
+  > it wasn't actually like the [[Electricity Restructuring|restructured market]], but a lack of regulation was a big part of it
+- After Texas restructured its market, the incentive for gas plants to keep large backup tanks of fuel oil began to disappear; in the 1980s and 1990s plants could switch to oil when gas pressure fell in a storm. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003442|Energy Capital Podcast 34:42]]; mechanism, medium confidence)
+  > The market incentive to have that type of backup did begin to evaporate after the restructuring
+- A restructured power market makes many people nervous because it rewards scarcity, since electricity becomes more valuable to sellers when supply is short. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003442|Energy Capital Podcast 34:42]]; opinion, medium confidence)
+  > people are nervous about a system which rewards scarcity
+- Texas avoided strong links with neighboring grids because moving large amounts of power across state lines on synchronized systems would bring federal regulation, which some Texas utilities wanted to avoid while others wanted to interconnect. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003947|Energy Capital Podcast 39:47]]; mechanism, high confidence)
+  > synchronize with a neighboring grid, then that invites regulation from the feds
+- In the 1970s a Texas utility secretly made a line connection to a neighboring state as a test case, later called the Midnight Connection; the legal fight ended in a compromise that set the precedent for a grid not tightly linked to its neighbors. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t004259|Energy Capital Podcast 42:59]]; fact, high confidence)
+  > really set the precedent for what we have today, which is a grid that is not tightly linked with any neighboring grids
+- Lewin says ERCOT came within about 4 minutes and 37 seconds of a full grid collapse in Winter Storm Uri; a [[Black Start Service|black start]] afterward could take weeks, because the system must be re-energized in balanced pieces. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t004610|Energy Capital Podcast 46:10]]; fact, medium confidence)
+  > Four minutes, 37 seconds, right? That away from that has spurred some positive change
+- Since 2021 Texas has inspected power plants and energy infrastructure for winterization and encouraged [[Dual-Fuel Capability|dual-fuel capability]]; Buchele says the winterization effort was belated but seems to have helped. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t004807|Energy Capital Podcast 48:07]]; opinion, medium confidence)
+  > really put teeth on and do inspections for things like power plants and energy infrastructure
+- Buchele says energy efficiency seems one of the least costly and most obvious ways to strengthen the Texas grid, but it has not been sufficiently addressed since Winter Storm Uri. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t004905|Energy Capital Podcast 49:05]]; opinion, medium confidence)
+  > one of the least costly and obvious ways of trying to bolster our power system that has been really not sufficiently addressed
+- Proposals for a gas desk at ERCOT, a monitor that would only watch conditions in the gas supply system, met intense opposition and were not adopted, so Lewin says the grid operator still cannot see in real time what is happening in the gas fields. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t005148|Energy Capital Podcast 51:48]]; fact, medium confidence)
+  > literally this was just an effort to like have awareness of what is going on in the gas fields
+- Intrastate gas pipelines in Texas are outside [[Federal Energy Regulatory Commission|FERC]] regulation, and a Railroad Commission chairman said in 2022 that the state agency does not regulate them either, so Lewin concludes that nobody does. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t005417|Energy Capital Podcast 54:17]]; opinion, medium confidence)
+  > if it's a monopoly and the feds don't regulate it and you don't regulate it, who regulates it
+- Complaints about Texas pipeline market power come back about every decade from both ends of the pipe: from oil and gas producers, and from gas power plant operators who say they negotiate contracts with no leverage. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t005507|Energy Capital Podcast 55:07]]; fact, medium confidence)
+  > we are negotiating these contracts with zero position of power
 
-So where does that leave us today? Mose and I break down what needs to happen next to ensure reliability as Texas faces skyrocketing demand from AI data centers, industrial growth, extreme heat, and population increases. The grid is changing, but is it changing fast enough?
+## Numbers
 
-Mose’s deep reporting and historical perspective make this a particularly insightful episode. If you want to truly understand how we got here and what happens next, this is an episode you won’t want to miss.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Year Texas established its [[Public Utility Commission]] | 1975 | year | 1975 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t001651\|Energy Capital Podcast 16:51]] |
+| Oil price at the low point after the East Texas discovery, from memory | about 10 | cents/barrel |  | Texas | Doug Lewin | [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t000819\|Energy Capital Podcast 8:19]] |
+| Capacity cushion over demand in [[Electric Reliability Council of Texas\|ERCOT]] reports before [[Winter Storm Uri]], as recalled from Will McAdams | 40 | percent | 2021-02 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003119\|Energy Capital Podcast 31:19]] |
+| [[Tennessee Valley Authority\|TVA]] thermal share of generation mix, as stated | 97 | percent |  | Tennessee Valley | Doug Lewin | [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003119\|Energy Capital Podcast 31:19]] |
+| Time to full grid collapse in Winter Storm Uri | 4 minutes 37 seconds | minutes | 2021-02 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t004610\|Energy Capital Podcast 46:10]] |
+| Damage from Winter Storm Uri, as stated | 100 | $ billion | 2021 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t002240\|Energy Capital Podcast 22:40]] |
+| Deaths in Winter Storm Uri: minimum count, against Lewin's view of the likely total | 247; probably 800 or 900 | people | 2021 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t005915\|Energy Capital Podcast 59:15]] |
 
-As always, please like, share, and leave a five-star review wherever you listen to podcasts. Your support helps bring these critical energy conversations to more people.
+## Mental Models
 
-Timestamps
+- **Regulating the tail but not the dog:** If a regulator controls the price of a product but not the input that drives its cost and reliability, its power is mostly nominal. Check who oversees the upstream input before trusting that a commission can deliver a result. (Mose Buchele, quoting consultant Don Butler, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t002218|Energy Capital Podcast 22:18]])
+- **[[Electricity Restructuring|Deregulation]] needs both halves:** Lifting price control works only if the monopoly is also broken up. If the price rule goes but the monopoly stays, the market has neither [[Frequency Regulation|regulation]] nor competition to restrain it, which is the complaint about Texas [[Intrastate Natural Gas Pipeline|intrastate pipelines]]. (Mose Buchele, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t005507|Energy Capital Podcast 55:07]])
+- **Market design versus missing safety rules:** When a system fails, separate how the market pays from what the rules require. Lewin uses reserve margins and outages at regulated utilities to argue that the pricing model was not the main fault in Uri, while the absence of winterization rules was. (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003119|Energy Capital Podcast 31:19]])
 
-* 00:00 – Introduction
+## Disagreements
 
-* 02:30 – The Disconnect Podcast: the origin and why Texas' energy history
+- **Whether restructuring caused the 2021 blackout:** The competitive wholesale market was not the main cause; missing rules on winterizing plants, gas fields and buildings were a big part of it. Against: Critics of [[Electricity Restructuring|deregulation]], whose case about lost excess capacity and scarcity rewards Buchele presents while calling the full picture more complicated (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003119|Energy Capital Podcast 31:19]])
+- **Whether high power prices are bad:** High prices are a [[Signal Energy|signal]] that brings investors into the market and are not in themselves a sign of failure. Against: People who are nervous about a competitive market with scarcity, volatility and high prices (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003704|Energy Capital Podcast 37:04]])
+- **Monitoring gas supply for the grid:** [[Electric Reliability Council of Texas|ERCOT]] needs a gas desk to see fuel supply conditions; it would be awareness, not price control. Against: Opponents who treated the proposal as heavy-handed [[Frequency Regulation|regulation]] of the gas industry (Doug Lewin, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t005148|Energy Capital Podcast 51:48]])
 
-* 04:30 – Season 3 focus and “Who is Dad Joiner?” aka The Max Bialystock of Oil
+## Concepts
 
-* 09:00 – The genesis of the Railroad Commission's and its role in oil regulation
+- [[Gas-Electric Coordination]]
+- [[Winter Storm Uri]]
+- [[Winter Storm Elliott]]
+- [[Electricity Restructuring]]
+- [[Intrastate Natural Gas Pipeline]]
+- [[Black Start Service]]
+- [[Dual-Fuel Capability]]
+- [[Scarcity Pricing]]
+- [[Planning Reserve Margin]]
+- [[Federal-State Jurisdictional Divide]]
+- [[Interconnection]]
+- [[Required Production]]
+- [[Firm Load Shed]]
 
-* 12:04 – How [[Organization of the Petroleum Exporting Countries|OPEC]] learned from the Railroad Commission
+## Entities
 
-* 17:00 – Why Texas was the last state to create a [[Public Utility Commission|public utility commission]], the Energy Crisis, and why gas utilities weren’t included in PUC regulation
+- [[Electric Reliability Council of Texas]] (market)
+- [[Public Utility Commission of Texas]] (agency)
+- [[Railroad Commission of Texas]] (agency)
+- [[Federal Energy Regulatory Commission]] (agency)
+- [[Tennessee Valley Authority]] (agency)
+- [[Organization of the Petroleum Exporting Countries]] (organization)
+- KUT (organization)
+- Texas Public Utility Regulatory Act (law)
+- [[Winter Storm Uri]] (event)
+- [[Winter Storm Elliott]] (event)
+- Midnight Connection (event)
+- Mose Buchele (person)
+- Doug Lewin (person)
+- Will McAdams (person)
+- Brad Jones (person)
+- Lyndon Olson (person)
 
-* 28:00 – Historical causes of Winter Storm Uri, and why it was so severe
+## Referenced Sources
 
-* 32:00 – The difference between “[[Electricity Restructuring|deregulation]]” to increase competition and lack of regulation of basic public safety
+- The Disconnect: Power, Politics and the Texas Blackout, KUT (podcast, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t000231|Energy Capital Podcast 2:31]])
+- The Extraction State: A History of Natural Gas in America, Charles Blanchard (book, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t002659|Energy Capital Podcast 26:59]])
+- Texas Monthly article on natural gas supply failure as the cause of the Uri blackout, Charles Blanchard (other, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t002650|Energy Capital Podcast 26:50]])
+- Energy Capital Podcast, episode 1 with Will McAdams, Doug Lewin (podcast, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t003119|Energy Capital Podcast 31:19]])
+- Texas Monthly article on Scott Sheffield and alleged oil price fixing, Russell Gold (other, [[Energy Capital Podcast 2025-03-13 Disconnected by Design with Mose Buchele (Transcript)#^t001619|Energy Capital Podcast 16:19]])
 
-* 39:00 – The Midnight Connection and how Texas’ grid was almost connected to the rest of the country
+## Open Questions
 
-* 43:30 – Understanding [[Black Start Service|Black Start]]: what happens if the entire grid fails
-
-* 47:30 – Post-winter storm improvements and ongoing need for improvement
-
-* 50:31 – The Disconnect between gas and electric systems, the idea for a “gas desk”
-
-* 54:30 - Who profited from Uri? Why is there little to no regulation of intrastate gas monopolies?
-
-Resources
-
-Mose Buchele and the The Disconnect Podcast:
-
-* Mose Buchele on X and the KUT Website
-
-* The Disconnect: Power, Politics and the Texas Blackout ([[Apple]] Podcast, Spotify)
-
-* Season One: Explores Winter Storm Uri, deregulation, and the grid’s vulnerabilities.
-
-* Season Two: Investigates who profits from Texas’ energy system and how market forces shape ERCOT.
-
-* Bonus Episode in 2022 with yours truly: The Megawatt You Don’t Use
-
-* Season Three: Traces the history of natural gas regulation in Texas and its impact on today’s grid challenges.
-
-Winter Storm Uri & Market Failures
-
-* The Great Texas Blackout Was Caused by a Failure to Ensure Supplies of Natural Gas, Charles Blanchard, Texas Monthly
-
-* Why Gas Failed During Uri – An in-depth Texas Monthly feature explaining how gas supply failures triggered power outages.
-
-* A look at the Texas grid three years after Winter Storm Uri: Three Years Gone, Texas Energy & Power Newsletter
-
-* The Texas Grid Came Close to an Even Bigger Disaster During February Freeze, Rebecca Smith, WSJ
-
-Natural Gas, The Railroad Commission, and OPEC
-
-* “Is This Texas Oil Icon a Price-Fixing Saudi Collaborator or a Political Scapegoat?” Scott Sheffield role in Price Fixing in Texas
-
-* Texas Railroad Commission (RRC) – The regulatory agency responsible for oil and gas, originally created to oversee railroads but later shaped energy markets.
-
-* The Extraction State: A History of Natural Gas in America by Charles Blanchard
-
-* For more, listen to Season 3 of The Disconnect!
-
-ERCOT’s Market Structure & Texas Grid Independence
-
-* The Midnight Connection Episode – The Disconnect podcast episode detailing Texas’ attempt to interconnect with the national grid and why it failed.
-
-* Disconnect Bonus Episode: The Black Start
-
-* The Energy Capital Podcast, Episode 1 with Former PUC Commissioner Will McAdams
-
-More on Texas History
-
-* Profile of Oscar Wyatt and Lovaca Gas during the energy crisis in Texas Monthly in May 1975 by Paul Burka: Power Politics: How one company’s wheeling and dealing brought the energy crisis into your life
-
-Transcript
-
-Mose Buchele (00:00.0)
-
-This system of control that began here in Austin and in Texas was adopted by other countries and eventually taken over by OPEC, which still uses the blueprint for it today in the way that those member nations will decide on allowables and supply in order to fix the global energy prices.
-
-Doug Lewin (00:22.402)
-
-Why does Texas have its own power grid? How did a Texas wildcatter, who wasn't even trying to find oil, spark a global energy revolution? How did a Texas agency originally set up to regulate railroads create the blueprint for OPEC's oil supply strategy that caused the 1970s energy crisis? If you want to understand why the Texas energy system works the way it does, you have to go deep into the history.
-
-Over the last four years, KUT senior reporter Moe's, Bouchelle and colleagues at KUT have created an awesome series that does exactly that. It's called The Disconnect, Power, Politics and the Texas Blackout. It unpacks the forces that have shaped and continue to shape Texas grid, gas markets and energy policy. Moe's created an award winning series telling the hidden stories behind Texas energy from the railroad commissions cartel like power over oil markets in the 1930s to the Midnight Connection, the secret power line that could have changed Texas grid history by connecting us to the rest of the country. The first season was a deep dive into winter storm Uri and the history of deregulation in the state, something we talked about in this podcast. The second season tracked the changes that had been made and those that hadn't. They had me on for a bonus episode called the Megawatt You Save focused on energy efficiency. This current season, which just launched in February 2025, focuses on one of the …
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- How much would a gas desk at [[Electric Reliability Council of Texas|ERCOT]] have changed operations during [[Winter Storm Uri]] or later cold events?
+- Who, if anyone, reviews the contract terms and prices of Texas [[Intrastate Natural Gas Pipeline|intrastate pipelines]] when power plants or producers complain?
+- How much of the reduced scarcity since 2021 comes from costlier reserve programs, and how much from new resources?
+- What would stronger links with neighboring grids cost Texas in jurisdiction, and what would they add in reliability?

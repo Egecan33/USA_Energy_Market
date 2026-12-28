@@ -6,100 +6,194 @@ date: '2024-03-12'
 duration_min: 73
 episode_url: https://www.texasenergyandpower.com/p/the-name-of-the-game-is-flexibility
 transcript: '[[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT''s (Transcript)]]'
-status: seed
+guests:
+- Pablo Vegas
+pillars:
+- regional-markets
+- storage-flexibility
+- wholesale-design
+- transmission-interconnection
+- reliability-resilience
+tags:
+- pillar/regional-markets
+- pillar/storage-flexibility
+- pillar/wholesale-design
+- pillar/transmission-interconnection
+- pillar/reliability-resilience
+signal: 4
+sources:
+- '[[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT''s (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2024-03-12 · [Listen](https://www.texasenergyandpower.com/p/the-name-of-the-game-is-flexibility) · [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)|Transcript]]
+> [[Electric Reliability Council of Texas|ERCOT]]'s chief says the grid now pays for flexibility: the tight hour is the [[Net Load|net peak]] after sunset, Texas's transmission charge still rewards cutting the wrong hour, and gaps are cheaper to fill system-wide than plant by plant.
 
-In this episode of the Energy Capital Podcast, I had the opportunity to speak with [[Pablo Vegas]], the President and CEO of [[Electric Reliability Council of Texas|ERCOT]].
+[[Energy Capital Podcast]] · 2024-03-12 · Guests: [[Pablo Vegas]] (President and CEO, ERCOT) · [Listen](https://www.texasenergyandpower.com/p/the-name-of-the-game-is-flexibility) · [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)|Transcript]]
 
-There was a time when very few Texans knew what ERCOT was or what it did. Those days are long gone. Texans pay close attention to the grid following [[Winter Storm Uri]] and the ensuing outages. And the 13 conservation calls over the last nine months or so have kept ERCOT very top of mind.
+## Summary
 
-Vegas joined ERCOT in October 2022. Previously, he worked with [[NiSource]], an electric and [[Local Distribution Company|gas utility]] in Ohio, before returning back to Texas. From 2008 to 2010, Vegas headed [[AEP Texas]], a regulated poles and wires utility serving Corpus Christi, Laredo, and large swaths of South and West Texas.
+[[Pablo Vegas]], chief executive of [[Electric Reliability Council of Texas|ERCOT]], talks with Doug Lewin in March 2024 about what the Texas grid needs over the next five to ten years. He expects a more granular grid in which cars, thermostats, [[Behind-the-Meter Solar|rooftop solar]] and small generators take part in operations, and thinks competitive firms, not ERCOT, will probably build the layer that coordinates them. Efficiency comes first: replacing resistance heat with heat pumps and insulating homes, then "active" efficiency, where homes use more power when solar is plentiful and less when it is scarce. He wants residential customers paid for this instead of being asked for favors through conservation calls. He then questions the [[Four Coincident Peak|four coincident peak]] charge. It rewards industrial customers for cutting load at four or five in the afternoon, when solar is strong, while the system is tightest at the [[Net Load|net peak]] after sunset and on winter mornings. Transmission is the second theme. Data centers of 500 to 700 MW can appear in a year, so planning must run on forecasts, and he raises the idea of paying generation to locate where it helps. He explains the September 6, 2023 emergency as a choice to curtail South Texas generation and use demand-side reserves, because losing an overloaded line could have caused cascading outages. On market design he defends the [[Performance Credit Mechanism|performance credit mechanism]] as a way to help dispatchable plants, but says its value under a $1 billion cap is unproven. He rejects firming requirements on individual plants as inefficient, and wants links to other grids studied on cost, warning that federal jurisdiction could cost Texas its speed. His hardest open question is how to finance gas assets needed for fewer hours but higher peaks.
 
-There are likely few jobs as complex and as difficult as leading ERCOT. The problems facing ERCOT are enormous and incredibly complicated. We dived into many of them. Without a doubt, Pablo is thoughtful and open-minded, two of the most important qualities in any leader. He shared his thoughts on a wide range of topics, the need for more flexible resources, the need for more transmission, the challenges and the benefits of renewable energy, and the role of storage, which he called one of the most innovative changes to energy since the invention of the electric grid.
+## Why It Matters
 
-Vegas sees a lot of distributed resources — sources of power located at homes and buildings — as one of the defining features of the grid of the future. He was particularly engaged and animated on the issue of the demand side, the need for energy efficiency and [[Demand Response|demand response]], as well as [[Behind-the-Meter Solar|distributed solar]] and storage. Vegas talked about the need to address inefficient heat and also the potential of what he calls “active energy efficiency,” the ability to “flex up and flex down” to use more power when there's an abundance and less when there's scarcity.
+Few interviews show a grid operator's chief stating trade-offs this openly. The points on [[Net Load|net peak]], transmission charges and system-wide balancing explain later Texas debates on [[Transmission Cost Allocation|transmission cost allocation]] and reserve products. It is a March 2024 snapshot: the fate of the [[Performance Credit Mechanism|performance credit mechanism]] and the South Texas constraint must be checked in later sources.
 
-This podcast is free but about half of our podcasts and some of the posts are for paid subscribers only. Please become a paid subscriber today, if you’re not already.
+## Episode Map
 
-If you like the episode, please don’t forget to like, share, and leave a review. Time stamps and a transcript are below. I look forward to hearing your thoughts on the episode in the comments section.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0004|¶4]] **A more granular grid:** Distributed resources take part in operations and change the choice between large plants and many small ones.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0007|¶7]] **Who coordinates small resources:** Vegas expects a market answer, with [[Electric Reliability Council of Texas|ERCOT]] seeing distribution-level data but not controlling devices.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0012|¶12]] **Efficiency, passive and active:** Heat pumps and insulation come first, then load that moves with supply.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0018|¶18]] **From conservation calls to paid response:** Residential customers should earn what large industrial customers already earn.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0022|¶22]] **Rethinking the [[Four Coincident Peak|four coincident peak]] charge:** The charge targets the summer gross peak while stress has moved to the [[Net Load|net peak]] and to winter.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0028|¶28]] **Balance, subsidies and three legs of the stool:** Supply reflects economics; demand and transmission must stay in the conversation.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0034|¶34]] **Transmission and September 6:** Faster load needs a new planning cycle, and an overloaded South Texas line forced an emergency.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0047|¶47]] **The [[Performance Credit Mechanism|performance credit mechanism]]:** Vegas defends the aim but says the capped design must prove its value.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0058|¶58]] **Flexibility and the future of gas:** Batteries and peakers fit the system; gas will be needed less often but in larger amounts.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0061|¶61]] **Firming requirements:** Putting the burden on each plant raises cost and could drive out older ones.
+- [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0066|¶66]] **Connecting ERCOT to other grids:** Benefits are likely, but cost and jurisdiction must be weighed.
 
-Timestamps
+## Key Claims
 
-03:12 – How Vegas thinks distributed energy resources (DERs) will define and transform the grid of the future
+- Vegas expects distributed resources in Texas to be coordinated by competitive companies that plug into the [[Electric Reliability Council of Texas|ERCOT]] market, because ERCOT is not built to manage individual devices. ([[Pablo Vegas]], [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0007|Energy Capital Podcast ¶7]]; forecast, medium confidence)
+  > I would be surprised if a market competitive player didn't come up with a better widget on how to do this
+- ERCOT needs to see load changes at the distribution level, below what it can observe in 2024, because vehicles and [[Behind-the-Meter Solar|rooftop solar]] will create stress there before it shows on the bulk system. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0009|Energy Capital Podcast ¶9]]; opinion, high confidence)
+  > I do see it being important for ERCOT to get to a capability where they can see distribution level electric information
+- Replacing electric resistance heating with air-source heat pumps is a massive efficiency opportunity across the southern United States, but it pays off fully only when homes are also insulated. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0012|Energy Capital Podcast ¶12]]; opinion, high confidence)
+  > there's a massive energy efficiency opportunity around replacing resistance heat with more efficient air sourced type heat pumps
+- Texas started early with energy efficiency programs but has fallen behind, according to ERCOT's own chief executive. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0013|Energy Capital Podcast ¶13]]; opinion, high confidence)
+  > they started out strong early on with energy efficiency programs and have recently lagged
+- Active energy efficiency uses real-time information to raise a home's demand in the hours before a tight evening, when solar is abundant and cheap, and to cut it sharply during the peak without loss of comfort. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0015|Energy Capital Podcast ¶15]]; mechanism, high confidence)
+  > it's going from passive energy efficiency to active energy efficiency
+- ERCOT already pays large industrial customers for [[Demand Response|demand response]], and Vegas sees no reason the same economic incentive cannot reach residential customers, who are only asked for voluntary help during conservation calls. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0019|Energy Capital Podcast ¶19]]; opinion, high confidence)
+  > There is no reason we couldn't do that on a more granular level with residential consumers
+- Texas's [[Four Coincident Peak|four coincident peak]] charge gives large customers every reason to cut use at the gross peak around four or five in the afternoon and none at the [[Net Load|net peak]], when the grid is tightest. ERCOT has seen customers behave this way. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0025|Energy Capital Podcast ¶25]]; mechanism, high confidence)
+  > they have every economic incentive to curtail at the gross peak, which is at four or five in the afternoon
+- The Texas transmission charge might need seven or eight measurement periods across the year instead of four in summer, because winter and summer now compete as the most difficult seasons. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0023|Energy Capital Podcast ¶23]]; opinion, high confidence)
+  > maybe we need seven or eight periods throughout the year
+- In winter ERCOT's gross peak and net peak are almost the same, because demand is highest early in the morning before solar output begins. Solar that eases summer afternoons does not help then. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0026|Energy Capital Podcast ¶26]]; mechanism, high confidence)
+  > when we hit our highest demand in the winter, it's typically when we don't have solar
+- The dominance of solar, wind and batteries among new ERCOT resources reflects their economics, including subsidies, and not a failure of planning, since Texas does not choose what gets built. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0029|Energy Capital Podcast ¶29]]; opinion, medium confidence)
+  > It's really just the result of an economic construct is all it is
+- Data centers of 500 to 700 MW can be built within a year, which breaks a planning model that assumed years of notice and calls for transmission to be planned on prudent load forecasts. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0034|Energy Capital Podcast ¶34]]; mechanism, medium confidence)
+  > We're seeing data centers that can be built that are 500, 700 megawatt data centers in a year
+- On September 6, 2023 an overloaded line between South Texas and San Antonio forced ERCOT to curtail available generation. Frequency fell and the operator went straight to [[Energy Emergency Alert]] level 2 to release load-side reserves. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0035|Energy Capital Podcast ¶35]]; fact, high confidence)
+  > We had to jump to EEA2 immediately to leverage some of the load side [[Ancillary Service|ancillary services]] we have available
+- ERCOT chose an emergency over running the South Texas line harder on September 6, 2023, because losing that line could have separated the grid and set off cascading outages. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0036|Energy Capital Podcast ¶36]]; mechanism, high confidence)
+  > if that line fails, it could cause a cascading effect of outages
+- A generic transmission constraint limits flow across part of the ERCOT grid to protect stability, for example when West Texas wind exceeds local demand and presses on the lines toward the cities. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0040|Energy Capital Podcast ¶40]]; mechanism, high confidence)
+  > you have to limit the flow that can go in order to not create a stability risk on the transmission system
+- Texas could pay generation to locate in areas where it eases [[Transmission Congestion|congestion]]. ERCOT does not plan where generation or load goes, and Vegas thinks that approach is close to its limits without much more investment. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0043|Energy Capital Podcast ¶43]]; opinion, high confidence)
+  > economically incentivized supply to go into certain areas of the grid differently than in other areas
+- Vegas supports leaving renewables out of ERCOT's [[Performance Credit Mechanism|performance credit mechanism]], because its purpose is to send revenue at lowest cost to dispatchable plants that lack the subsidies wind and solar receive. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0047|Energy Capital Podcast ¶47]]; opinion, high confidence)
+  > funnel revenue into creating a little bit more balance on the supply side
+- The $1 billion cap set by the Texas legislature changes the value of the performance credit mechanism, and ERCOT may drop it if the design does not deliver reliability at a sensible cost. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0048|Energy Capital Podcast ¶48]]; fact, high confidence)
+  > it may not be the mechanism, the right mechanism to continue to pursue
+- ERCOT prices are splitting into feast and famine: solar brings zero or negative prices to the middle of the day more often than before, while scarcity prices also come more often. The [[Signal Energy|signal]] is strong but hard to predict. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0050|Energy Capital Podcast ¶50]]; mechanism, high confidence)
+  > we have zero or [[Negative Pricing|negative pricing]] in the wholesale power market than we've ever seen before
+- Lower-carbon power systems will burn gas in fewer hours but need more of it at the peak, so investors must fund 30 to 40 year assets, from wellhead to turbine, that run much less often. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0059|Energy Capital Podcast ¶59]]; mechanism, high confidence)
+  > how do you invest in 30, 40 year assets that are critical for peaks when you expect to use them much less frequently
+- Requiring each plant to firm its own output is an inefficient cure for intermittency. Paying whoever fills the gap at lowest cost, including flexible demand, solves the same problem system-wide and avoids retiring older plants that cannot meet the rule. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0062|Energy Capital Podcast ¶62]]; mechanism, high confidence)
+  > I think it's an inefficient way to solve what they're trying to solve, which is an intermittency problem
+- Links between ERCOT and other US grids would probably improve reliability, but Vegas says they should be judged on cost against alternatives, and that full models for the question did not exist in early 2024. Lewin replies that some academics are already running them. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0066|Energy Capital Podcast ¶66]]; opinion, medium confidence)
+  > it might do it at a cost that's unreasonable compared to other alternatives
+- Full [[Federal Energy Regulatory Commission|FERC]] jurisdiction would put at risk ERCOT's main institutional advantage, which is the speed at which Texas can change market rules and approve transmission. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0070|Energy Capital Podcast ¶70]]; opinion, medium confidence)
+  > it's vastly faster than what other grids experience in the US
 
-7:46 – What will ERCOT’s role be in managing DERs?
+## Numbers
 
-10:48 – The role of a Distribution System Operator (DSO)
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[Electric Reliability Council of Texas\|ERCOT]] wholesale price range possible within one day | 0 to 5,000 | $/MWh | 2024-03 | ERCOT | [[Pablo Vegas]] | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0022\|Energy Capital Podcast ¶22]] |
+| [[Data Center\|Data center]] size that can be built in about a year | 500 to 700 | MW | 2024-03 | ERCOT | Pablo Vegas | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0034\|Energy Capital Podcast ¶34]] |
+| [[Transmission Congestion\|Transmission congestion]] cost over two years | 5 to 6 | billion $ | 2024-03 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0031\|Energy Capital Podcast ¶31]] |
+| Lowest [[Grid Frequency\|grid frequency]] on September 6, 2023 | about 59.77 | Hz | 2023-09-06 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0033\|Energy Capital Podcast ¶33]] |
+| Time to build new transmission in Texas | 6 to 7 | years | 2024-03 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0046\|Energy Capital Podcast ¶46]] |
+| Legislative cap on the [[Performance Credit Mechanism\|performance credit mechanism]] | 1 | billion $ | 2023 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0046\|Energy Capital Podcast ¶46]] |
+| Texas public funding for new power plants | 5 | billion $ | 2024-03 | Texas | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0049\|Energy Capital Podcast ¶49]] |
+| Natural gas capacity in ERCOT's [[Interconnection Queue\|interconnection queue]] | 16,000 | MW | 2024-03 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0057\|Energy Capital Podcast ¶57]] |
+| Share of queued gas capacity that is [[Peaking Power Plant\|peaker]] plants | over 85 | percent | 2024-03 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0057\|Energy Capital Podcast ¶57]] |
+| [[Battery Energy Storage System\|Battery storage]] in ERCOT's interconnection queue | about 130 | GW | 2024-03 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0057\|Energy Capital Podcast ¶57]] |
+| Houston power imported at peak | 60 | percent | 2024-03 | ERCOT Houston | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0044\|Energy Capital Podcast ¶44]] |
+| Proposed Southern Spirit transmission capacity | 3 | GW | 2024-03 | Texas to the Southeast | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0069\|Energy Capital Podcast ¶69]] |
+| Proposed [[Grid United]] transmission capacity | 1.5 | GW | 2024-03 | Texas | Doug Lewin | [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0069\|Energy Capital Podcast ¶69]] |
 
-14:02 – Energy efficiency: tackling traditional the “low-hanging fruit” in Texas
+## Mental Models
 
-15:03 – Expanding from passive energy efficiency to active energy efficiency
+- **Three legs of the stool:** Supply, demand and transmission are three routes to the same reliability. Debates drift toward supply alone, so check each problem against all three before choosing a remedy. ([[Pablo Vegas]], [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0030|Energy Capital Podcast ¶30]])
+- **Pay for the gap, not at the plant:** Intermittency is a system problem. Asking every generator to cover its own shortfall creates hundreds of small, separately hedged grids. Buying the missing service once lets the cheapest provider win, including demand. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0062|Energy Capital Podcast ¶62]])
+- **A business built on a few days:** The NFL makes its money on a limited number of game days. Peakers and batteries can do the same if scarcity prices are high enough, so low running hours alone do not show that a plant is uneconomic. (Doug Lewin, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0057|Energy Capital Podcast ¶57]])
+- **Measure the hour that drives investment:** A charge based on peak use shifts behavior toward the hour it measures. When solar moves the stress to another hour, the old measure rewards the wrong action and must move too. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0025|Energy Capital Podcast ¶25]])
 
-21:28 – Conservation calls vs demand response
+## Predictions
 
-26:46 – Ways to align retail market incentives with grid needs, including time-of-use rates
+- [ ] [[Electric Reliability Council of Texas|ERCOT]] will complete a strawman design of the [[Performance Credit Mechanism|performance credit mechanism]] by the middle of 2024 and then test whether it is worth its cost. **Deadline:** 2024-07-31. ([[Pablo Vegas]], [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0048|Energy Capital Podcast ¶48]])
+  > which we believe we should be able to do by the middle of this year
+- [ ] Household appliances will come with software that shifts their use automatically with grid conditions within five to ten years. **Deadline:** 2034-03-31. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0016|Energy Capital Podcast ¶16]])
+  > these appliances and components will come with software embedded in them that will do it automatically
+- [ ] With enough batteries, ERCOT's evening [[Net Load|net peak]] in summer will become less of a concern, as the afternoon gross peak already has. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0025|Energy Capital Podcast ¶25]])
+  > eventually with enough batteries, also the net peaks
+- [ ] Transmission weaknesses in ERCOT will appear more often as the system runs close to scarcity in several seasons. (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0042|Energy Capital Podcast ¶42]])
+  > I think we're going to see more of this happen over time
 
-30:44 – The potential need to change [[Four Coincident Peak|four coincident peak]] (4CP) pricing
+## Disagreements
 
-34:07 – How the environment, market, and economy determines energy supply and demand
+- **Firming requirements for individual generators:** Placing the cost on each plant is inefficient and may push older plants out; paying system-wide for flexible resources is cheaper. Against: Texas lawmakers and others who propose that intermittent plants must firm their own output ([[Pablo Vegas]], [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0062|Energy Capital Podcast ¶62]])
+- **Connecting [[Electric Reliability Council of Texas|ERCOT]] to other grids:** Reliability benefits are real but not free, so the choice needs full analysis and is not an obvious yes. Against: The argument that [[Interconnection|interconnection]] would have solved the problems of [[Winter Storm Uri]] (Pablo Vegas, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0066|Energy Capital Podcast ¶66]])
+- **Need for the [[Performance Credit Mechanism|performance credit mechanism]]:** The [[Energy-Only Market|energy-only market]] and the [[Operating Reserve Demand Curve|operating reserve demand curve]] may already send strong enough scarcity signals. Against: Pablo Vegas's view that a separate mechanism for dispatchable supply is still relevant (Doug Lewin, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0049|Energy Capital Podcast ¶49]])
 
-41:20 – The need for more transmission, including discussion of the transmission issues on September 6, 2023?
+## Concepts
 
-46:45 – What are the solutions to transmission issues and how does system planning need to change given massive new loads like data centers?
+- [[Distributed Energy Resource]]
+- [[DER Aggregation]]
+- [[Virtual Power Plant]]
+- [[Load Flexibility]]
+- [[Demand Response]]
+- [[Electrification]]
+- [[Net Load]]
+- [[Four Coincident Peak]]
+- [[Winter Peaking]]
+- [[Energy-Only Market]]
+- [[Transmission Congestion]]
+- Generic Transmission Constraint
+- [[Interconnection Reliability Operating Limit]]
+- [[Energy Emergency Alert]]
+- [[Load Resource]]
+- [[Performance Credit Mechanism]]
+- [[Operating Reserve Demand Curve]]
+- [[Negative Pricing]]
+- [[Scarcity Pricing]]
+- [[Peaking Power Plant]]
+- Firming Requirement
+- [[Effective Load Carrying Capability]]
+- [[Direct Current Tie]]
+- [[Data Center]]
 
-52:11 – Is the [[Performance Credit Mechanism]] (PCM) necessary?
+## Entities
 
-59:26 – The value of flexibility; achieving emissions reductions while maintaining reliability
+- [[Electric Reliability Council of Texas]] (market)
+- [[Federal Energy Regulatory Commission]] (agency)
+- [[Winter Storm Uri]] (event)
+- ERCOT September 6, 2023 Emergency (event)
+- Southern Spirit Transmission (company)
+- [[Grid United]] (company)
+- [[Pablo Vegas]] (person)
+- Doug Lewin (person)
+- [[Travis Kavulla]] (person)
 
-1:02:44 – Would “firming” requirements potentially backfire by pulling resources out of the market and raise consumer costs?
+## Referenced Sources
 
-1:06:55 – Should Texas interconnect ERCOT with other grids?
+- Why is the Smart Grid So Dumb?, [[Travis Kavulla]] (paper, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0020|Energy Capital Podcast ¶20]])
+- The Future is Distributed, Doug Lewin (other, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0006|Energy Capital Podcast ¶6]])
+- [[Electric Reliability Council of Texas|ERCOT]] [[Generator Interconnection|generator interconnection]] status report, March 2024, ERCOT (dataset, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0057|Energy Capital Podcast ¶57]])
+- ERCOT market notice on the South Texas to San Antonio constraint, ERCOT (other, [[Energy Capital Podcast 2024-03-12 The Name of the Game is Flexibility, a Conversation with ERCOT's (Transcript)#^p0036|Energy Capital Podcast ¶36]])
 
-Show Notes
+## Open Questions
 
-The Future is Distributed
-
-Texas Grid Roundup, February 16, 2024
-
-Why is the Smart Grid So Dumb? by [[Travis Kavulla]]
-
-Transcript
-
-Doug Lewin
-
-Pablo Vegas, thank you so much for being on the Energy Capital Podcast. Really appreciate it.
-
-Pablo Vegas
-
-Great to be here with you, Doug.
-
-Doug Lewin
-
-Why don't we start with something just kind of high level here? I'd like to just ask you, what is your vision for the grid? Not like in one year, two years, but a little long and then not, you know, a generation out, but let's say like a five to ten year window. And how do we increase both reliability and affordability kind of in that timeframe.
-
-Pablo Vegas
-
-Yeah, I love that question because it's really where I try to spend as much time as I can keeping my horizon view on that five to ten year outlook. And I think most CEOs and companies are trying to make sure that while the business of the day is in hand, that they're guiding the business in a direction that makes sense for the organization and for the grid. And I think ERCOT, and you know, I don't know, ERCOT is very different from a lot of grids in the United States, but I think a lot of grid operators are seeing kind of similar opportunities on that five, ten year horizon. And it's a much more interactive electric grid than I think what people have been used to before.
-
-I think that there's a couple of characteristics of that grid of the future. One is I think that there's a lot more participants in the day-to-day operations of it.
-
-And what I mean by that is not only do I think, of course, traditional resources, generators and customers will continue to grow and expand, but I think the role of what a customer does and how a resource, a generation resource performs is going to continue to change and get more and more granular over time.
-
-And what I mean by, so to be specific, I see a future where there are distributed generation resources scattered throughout every community that we live in. And those resources will be electric vehicles. They will be the HVAC systems in your house that are connected to a smart internet connected grid thermostat that's connected to the internet. It could be the rooftop solar. It could be a [[Bloom Energy]] Bloom Box that's part of a community commercial development.
-
-All of these assets are going to play a role in terms of distributing and utilizing electricity. But what's going to be different about the grid of the future is that the grid operator is going to be interacting with them too. Today, they're all present, but we don't interact with those resources very much today. It's typically kind of behind that distribution substation. And we don't see a lot of that on a day-to-day basis at the grid level. Most of what we can see sits up at that wholesale power, wholesale transmission level, that [[Bulk Electric System|bulk electric system]]. And I think the grid of the future is going to get down to that premise level where these resources will be acting and participating in grid activities to the benefit of everybody. I think that's where we start to see improved resiliency and potentially improved reliability because of how we can leverage these resources. I think these resources start to change the economic thresholds or frontiers and the decision making around whether it makes more sense to build a large station kind of sized power plant versus leveraging a lot of distributed resources, those questions start to be analyzed a little bit more seriously. And so you start to get to different economic trajectories because of that.
-
-So to me, that's what the grid of five to ten years down the road looks like. It's more participative, it's more granular. It engages consumers and businesses in ways that they're not fully engaged today. And because of all of that, I see the opportunity for reliability, resiliency, and for the economics to get better over time.
-
-Doug Lewin
-
-So in that future, and I share that vision with you, I do think we're gonna see a lot more distributed resources. We're seeing them already, right? I mean, it's not like this is solely in the future. It's already starting to happen. In fact, I wrote one of my articles at the Texas Energy and Power Newsletter, I called “The Future is Distributed”, it's happening. The future is starting to be here now.
-
-The question I have for you on that, Pablo, what… So like you said, you guys work at the wholesale level. You're a transmission system operator. You're talking about very small devices. You're talking about thermostats or a sensor on an electric hot water heater…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- Would a transmission charge based on [[Net Load|net peak]], or on seven or eight periods a year, change when large customers cut load?
+- Can the [[Performance Credit Mechanism|performance credit mechanism]] deliver reliability under a $1 billion cap that excludes renewables?
+- Who pays for gas supply, pipelines and plants that are vital at the peak but idle most of the year?
+- What would [[Electric Reliability Council of Texas|ERCOT]] gain from links to other grids once cost, regional weather and jurisdiction are counted?
+- What entity will coordinate many small devices in Texas so that they do not all charge or discharge at once?

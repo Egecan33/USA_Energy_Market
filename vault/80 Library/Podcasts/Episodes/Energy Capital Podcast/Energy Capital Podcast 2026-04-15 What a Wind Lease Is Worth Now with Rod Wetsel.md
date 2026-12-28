@@ -6,112 +6,161 @@ date: '2026-04-15'
 duration_min: 40
 episode_url: https://www.texasenergyandpower.com/p/what-a-wind-lease-is-worth-now-with
 transcript: '[[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)]]'
-status: seed
+guests:
+- Rod Wetsel
+pillars:
+- project-finance-development
+- generation
+- transmission-interconnection
+- demand-load-growth
+tags:
+- pillar/project-finance-development
+- pillar/generation
+- pillar/transmission-interconnection
+- pillar/demand-load-growth
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2026-04-15 · [Listen](https://www.texasenergyandpower.com/p/what-a-wind-lease-is-worth-now-with) · [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)|Transcript]]
+> Texas wind lawyer Rod Wetsel explains how lease terms, group bargaining, [[Wind Repowering|repowering]] and new transmission turned poor West Texas ranchland into income, and how data centers now reset the price of land.
 
-In 1999, a rancher walked into a Sweetwater, Texas law office with a 50-page wind lease from landmen in South Dakota. The lawyer, an oil and gas attorney named Rod Wetsel, told him to throw it in the trash. The rancher insisted he take another look.
+[[Energy Capital Podcast]] · 2026-04-15 · Guests: [[Rod Wetsel]] (Founding partner and wind and solar law lecturer, Wetsel & Lederle) · [Listen](https://www.texasenergyandpower.com/p/what-a-wind-lease-is-worth-now-with) · [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)|Transcript]]
 
-That lease became the first of an estimated 10,000 that Wetsel and his firm would negotiate across Texas. At one point, the line of landowners waiting to get into his office stretched two blocks down the street.
+## Summary
 
-Wetsel is a founding partner at Wetsel & Lederle, co-author of the first treatise on Texas wind law, and a recipient of the Ernest E. Smith Lifetime Achievement Award from the Texas Journal of Oil, Gas and Energy Law. He teaches wind law at Texas Tech University. On this episode of the Energy Capital Podcast, Wetsel talks with host Joshua Rhodes about how wind, solar, and [[Data Center|data center]] development changed Nolan County and the surrounding region.
+Josh Rhodes interviews Rod Wetsel, a Sweetwater lawyer who has worked on Texas wind leases since 1999. The first one, a 50-page draft that favored the developer completely, looked to him like an old oil and gas form, and he told the rancher to throw it away. The rancher made him negotiate, and the word spread. Because one project can involve 300 or 400 owners, he began holding town hall meetings where all owners bargain together for the same terms, which was efficient and gave them more leverage. Money decided the matter: cattle and oil were weak around 2000, and a turbine paid $8,000 to $12,000 a year. Repowered machines of 3.5 to 6 MW may pay about $25,000. In wind the payment follows installed megawatts, so a lease with only two turbines is a poor lease; in solar it follows acres. Data centers usually buy the land, and he has seen offers from $50,000 to $350,000 an acre. Some owners now combine wind, solar and a [[Data Center|data center]] on one property. Deals fail mostly when an owner demands a guaranteed number of megawatts. Transmission sets the limits. The CREZ lines ended a period of curtailment and opened the Panhandle, but he says they are filling up, and the planned [[765-Kilovolt Transmission|765 kV]] [[Permian Basin|Permian]] lines should open far West Texas to solar. Support is strongest where people live from the land and weakest in scenic areas, near air bases and among second-home owners. He credits wind with a much larger tax base, new schools and younger towns, though some counties now offer less generous abatements.
 
-In Nolan County, where Sweetwater is located in West Texas, the tax base grew from around $500million in 1999 to $2.7 billion in 2024. County commissioners who once debated whether they could afford to cut the grass now fund new schools with turf football stadiums. Young people are moving back to towns that had been losing working-age residents for generations.
+## Why It Matters
 
-Wetsel explains what makes a lease work for landowners, how townhall-style group negotiations give ranchers bargaining power against developers, and what data center companies are paying for land. He describes how electricity transmission lines, built more than a decade ago, added 18,000 megawatts of power generation capacity and enabled a wave of new energy projects across the region. And he shows why the [[Permian Basin|Permian]] Reliability Project — a new transmission initiative that’s now in the siting phase — is poised to do the same for solar in far West Texas.
+It gives first-hand price points for land in Texas: annual income per turbine before and after [[Wind Repowering|repowering]], and per-acre prices for [[Data Center|data center]] sites that no farm or energy use can match. That gap matters for anyone siting generation, because data centers can outbid wind and solar for tracts near transmission. The figures come from one lawyer who represents landowners and earns fees on these deals, and some differ from the show notes, so treat them as market color rather than survey data.
 
-Energy Capital Podcast is produced by ClarityForge Studios.
+## Episode Map
 
-Timestamps
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0004|¶4]] **The first wind lease:** In December 1999 a rancher brought Wetsel a one-sided 50-page lease that became his first wind deal.
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0010|¶10]] **Town hall bargaining:** Projects with hundreds of owners led to group negotiation, with the same terms for all and more leverage.
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0016|¶16]] **What landowners fear and why they sign:** Owners worry about views, noise and access, but drought, weak cattle prices and low oil output made the income decisive.
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0020|¶20]] **What a turbine pays:** Annual income per turbine rose from $8,000 to $12,000 to perhaps $25,000 with [[Wind Repowering|repowering]].
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0027|¶27]] **Solar, storage and [[Data Center|data center]] deals:** Solar leases now outnumber wind about three to one, and data center buyers pay very high prices per acre.
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0033|¶33]] **Hybrid projects and owner-led marketing:** Some owners stack wind, solar and data center income; the Roscoe owners organized first and then found a developer.
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0037|¶37]] **When negotiations fail:** Talks usually break down when an owner asks for a guaranteed megawatt count.
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|¶39]] **CREZ and the [[Permian Basin|Permian]] lines:** CREZ relieved curtailment and opened the Panhandle; new [[765-Kilovolt Transmission|765 kV]] lines should do the same for solar further west.
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0043|¶43]] **Who wants development and who does not:** Rural working landowners favor projects, while scenic areas, air bases and recreational buyers resist them.
+- [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0050|¶50]] **Tax base, schools and jobs:** Wind raised county tax values and paid for schools, and construction work brought younger residents.
 
-* 00:00 - Introduction and Rod Wetzel
+## Key Claims
 
-* 00:52 - How an Oil and Gas Lawyer Found Wind
+- The first wind lease offered near Sweetwater, Texas, in 1999 ran to about 50 pages and had no real provisions in favor of the landowner, much like early producer-friendly oil and gas forms. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0007|Energy Capital Podcast ¶7]]; fact, high confidence)
+  > There weren’t really any provisions in favor of the landowner
+- Wind projects in Texas can involve 300 or 400 landowners, and negotiating with all of them in a town hall format gives every owner the same terms and more bargaining power against the developer. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0010|Energy Capital Podcast ¶10]]; mechanism, high confidence)
+  > everybody got the same terms and we had more bargaining power with the wind company
+- West Texas ranchers accepted early wind leases partly because of timing: around 1999 and 2000 the area had years of drought, a poor cattle market and low oil production, and heirs could not afford to keep ranches. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0018|Energy Capital Podcast ¶18]]; mechanism, medium confidence)
+  > hadn’t rained here for about seven years. The cattle market was bad
+- Early Texas wind turbines of about 1.5 to 1.7 MW paid the landowner about $8,000 to $12,000 per turbine a year. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0020|Energy Capital Podcast ¶20]]; number, high confidence)
+  > They kicked off about eight to $12,000 a year per turbine income for the landowner
+- Almost all of the early turbines around Sweetwater have been repowered with machines of 3.5 to 6 MW, which may pay the landowner as much as about $25,000 per turbine. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0020|Energy Capital Podcast ¶20]]; number, medium confidence)
+  > Almost all of those have been repowered with turbines as large as anywhere from three and a half to six megawatts
+- In Wetsel's practice in 2026, solar leases outnumber wind leases by about three to one, because solar needs less land and fewer landowners and is cheaper and quicker to build. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0027|Energy Capital Podcast ¶27]]; number, medium confidence)
+  > they don’t require as much acreage. You can deal with a lot fewer landowners
+- A wind lease is only as good as the megawatts installed under it, because landowner pay follows [[Installed Capacity Rating|installed capacity]]; a lease that yields two turbines earns little. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0029|Energy Capital Podcast ¶29]]; mechanism, high confidence)
+  > that’s driven in the case of wind turbines by the number of megawatts that’ll be installed on the property
+- [[Data Center|Data center]] developers usually buy land rather than lease it, and starting prices of $50,000 an acre or more on tracts of about 1,200 acres are not unusual. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0029|Energy Capital Podcast ¶29]]; number, medium confidence)
+  > For the starting price on 1,200 acres to be $50,000 an acre or above
+- The highest data center land price Wetsel has seen is $350,000 an acre, which on 1,200 acres would come to $420 million (our multiplication, he gives no total). (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0029|Energy Capital Podcast ¶29]]; number, medium confidence)
+  > highest I’ve seen is $350,000 an acre
+- Developers in Texas are pairing generation with data centers on one property, for example a 600 MW solar farm whose whole output would serve a data center, which lets the landowner collect several income streams. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0033|Energy Capital Podcast ¶33]]; fact, medium confidence)
+  > 600 megawatts of solar, a data center that will use all the power from that solar farm
+- The Roscoe Wind Farm, about 781 MW, began with small farmers who organized and looked for a developer themselves after developers avoided their flat land and its many owners. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0035|Energy Capital Podcast ¶35]]; fact, high confidence)
+  > those people got banded together and managed to find a developer that ended up selling out to a larger developer
+- Wind lease talks most often fail when a landowner demands a guaranteed number of megawatts, such as 60 or 100, that the developer cannot promise. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0037|Energy Capital Podcast ¶37]]; mechanism, high confidence)
+  > the developer just says, we can’t guarantee that and the negotiations break down
+- Texas's CREZ transmission lines added about 18,000 MW of capacity, relieved curtailment in West Texas and let Panhandle wind projects sell into [[Electric Reliability Council of Texas|ERCOT]] without coming under [[Federal Energy Regulatory Commission|FERC]] jurisdiction. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|Energy Capital Podcast ¶39]]; mechanism, medium confidence)
+  > added an extra 18,000 megawatts of transmission so a lot more projects could be built
+- Most of the CREZ lines in West Texas were filling up again by 2026, so the region will probably need another round of transmission or upgrades. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|Energy Capital Podcast ¶39]]; opinion, medium confidence)
+  > most of the CREZ lines are getting filled up
+- The planned [[765-Kilovolt Transmission|765 kV]] lines into the [[Permian Basin]], built nominally to bring power to oil and gas operations, will also open far West Texas to solar projects that lacked transmission before. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0041|Energy Capital Podcast ¶41]]; forecast, medium confidence)
+  > transmission lines in the future is opening up all kinds of new areas
+- Opposition to wind projects in Texas is strongest in scenic and tourist areas such as Fredericksburg and near military airfields such as Dyess Air Force Base, and weakest in deeply rural areas. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0043|Energy Capital Podcast ¶43]]; fact, medium confidence)
+  > You go down to Fredericksburg, you’re going to get run out of town
+- People who must earn a living from their land usually support energy projects, while owners who bought land with city money for hunting or views often oppose them. (Josh Rhodes, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0045|Energy Capital Podcast ¶45]]; opinion, medium confidence)
+  > if you made all your money in the city and you’ve bought something that you just want to look at
+- Some West Texas counties that once competed to attract wind companies with tax abatements have become less generous now that they have plenty of development, though most still want deals. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0050|Energy Capital Podcast ¶50]]; fact, medium confidence)
+  > We’re not gonna be quite as generous as we were in the past
+- Wetsel puts the Sweetwater tax base at about $435 million in 1999 and about $3.5 billion in 2026. The show notes give a different pair for Nolan County: about $500 million in 1999 and $2.7 billion in 2024. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0050|Energy Capital Podcast ¶50]]; number, medium confidence)
+  > Sweetwater’s tax base and 1999 was about 435 million. Today it’s about 3.5 billion
+- About 1,500 workers on the Abilene data center project had filled local hotels and rentals by early 2026, and some commuted from Sweetwater. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0054|Energy Capital Podcast ¶54]]; fact, medium confidence)
+  > There are 1,500 workers on that project. There are no hotels
 
-* 03:08 - The First Wind Lease vs. an Oil and Gas Lease
+## Numbers
 
-* 04:47 - Ten Thousand Leases and the Town Hall Model
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Wind leases Wetsel estimates he has worked on | somewhere in the 10,000 range | leases | 2026-04 | Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0010\|Energy Capital Podcast ¶10]] |
+| Landowners in one large wind project | 300 to 400 | landowners |  | Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0010\|Energy Capital Podcast ¶10]] |
+| Landowner income per early turbine of 1.5 to 1.7 MW | 8,000 to 12,000 | $/turbine-year | 2000 | Nolan County, Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0020\|Energy Capital Podcast ¶20]] |
+| Landowner income per repowered turbine | as much as probably 25,000 | $/turbine-year | 2026 | West Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0021\|Energy Capital Podcast ¶21]] |
+| Size of repowered turbines | 3.5 to 6 | MW | 2026 | West Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0020\|Energy Capital Podcast ¶20]] |
+| Ratio of solar to wind leases in Wetsel's practice | about 3 to 1 | ratio | 2026 | Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0027\|Energy Capital Podcast ¶27]] |
+| Starting price of [[Data Center\|data center]] land on about 1,200 acres | 50,000 or above | $/acre | 2026 | Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0029\|Energy Capital Podcast ¶29]] |
+| Highest data center land price seen by Wetsel | 350,000 | $/acre | 2026 | Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0029\|Energy Capital Podcast ¶29]] |
+| Capacity of the Roscoe Wind Farm | about 781 | MW | 2026 | West Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0035\|Energy Capital Podcast ¶35]] |
+| Transmission capacity added by CREZ | 18,000 | MW | 2014 | [[Electric Reliability Council of Texas\|ERCOT]] | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039\|Energy Capital Podcast ¶39]] |
+| Sweetwater tax base | about 435 million | $ | 1999 | Sweetwater, Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0050\|Energy Capital Podcast ¶50]] |
+| Sweetwater tax base | about 3.5 billion | $ | 2026 | Sweetwater, Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0050\|Energy Capital Podcast ¶50]] |
+| Workers on the Abilene data center project | 1,500 | workers | 2026 | Abilene, Texas | Rod Wetsel | [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0054\|Energy Capital Podcast ¶54]] |
 
-* 07:20 - What Landowners Fear About Wind Development
+## Mental Models
 
-* 08:24 - What a Wind Turbine Actually Pays a Rancher
+- **Bargain as a block:** When a project needs many small parcels, owners who negotiate together with one set of terms gain leverage and lower the developer's transaction cost at once, so both sides can prefer the group deal to hundreds of separate ones. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0010|Energy Capital Podcast ¶10]])
+- **The lease pays for megawatts, not acres:** Under a wind lease the value lies in how much capacity the developer actually installs on the tract. An owner should look at the build commitment before the headline rate, knowing that a hard guarantee is also the term most likely to end the talks. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0029|Energy Capital Podcast ¶29]])
+- **Transmission opens the land:** New lines change what remote land is worth. Wind followed CREZ, and solar is expected to follow the [[765-Kilovolt Transmission|765 kV]] [[Permian Basin|Permian]] lines even though they are justified by oil and gas load. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0041|Energy Capital Podcast ¶41]])
 
-* 11:50 - Solar, Storage, and Data Center Leases
+## Predictions
 
-* 12:33 - What Makes a Good Lease
+- [ ] West Texas will need another CREZ-style transmission program or a major upgrade before long because the existing lines are filling up. (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0039|Energy Capital Podcast ¶39]])
+  > probably gonna need another CREZ or some upgrade system before too long
 
-* 14:36 - Hybrid Projects and Triple Landowner Income
+## Disagreements
 
-* 17:42 - When Lease Negotiations Break Down
+- **Whether wind development harms rural communities:** Wind income and tax base rescued ranches, paid for schools and hotels and brought younger people back to West Texas. Against: Residents of scenic areas and some landowners who do not want turbines near them (Rod Wetsel, [[Energy Capital Podcast 2026-04-15 What a Wind Lease Is Worth Now with Rod Wetsel (Transcript)#^p0051|Energy Capital Podcast ¶51]])
 
-* 19:24 - How the CREZ Lines Transformed West Texas
+## Concepts
 
-* 22:57 - Who Wants Development and Who Doesn’t
+- Wind Lease
+- Solar Lease
+- [[Onshore Wind Power]]
+- [[Wind Repowering]]
+- [[Data Center]]
+- [[Powered Land]]
+- [[Co-Location]]
+- [[Hybrid Power Plant]]
+- Competitive Renewable Energy Zones
+- [[Renewable Curtailment]]
+- [[Federal-State Jurisdictional Divide]]
+- [[Transmission Congestion]]
+- [[765-Kilovolt Transmission]]
+- [[Oil and Gas Electrification]]
+- Local Siting Opposition
+- Property Tax Abatement
 
-* 27:29 - Tax Base, Schools, and Rural Revitalization
+## Entities
 
-* 31:17 - The Bar and the Workforce Boom
+- [[Electric Reliability Council of Texas]] (market)
+- [[Southwest Power Pool]] (market)
+- Rod Wetsel (person)
+- Josh Rhodes (person)
+- Wetsel & Lederle (company)
+- RWE (company)
+- Permian Basin Reliability Plan (event)
+- [[Permian Basin]] (market)
 
-* 34:30 - What This Industry Looks Like in Ten Years
+## Open Questions
 
-* 37:13 - Australia, Global Parallels, and Closing
-
-Resources
-
-People & Organizations
-
-* Joshua Rhodes (LinkedIn)
-
-* Webber Energy Group (Website)
-
-* IdeaSmiths (Website)
-
-* Energy Capital (Website - LinkedIn - YouTube)
-
-* Texas Energy & Power (Substack)
-
-* Rod Wetsel (Firm Bio)
-
-* Wetsel & Lederle, LLP (Website)
-
-* Texas Tech University School of Law (Website)
-
-* RWE (Americas Website)
-
-* [[Electric Reliability Council of Texas|ERCOT]] (Website)
-
-Company & Industry News
-
-* Texas OKs Permian Basin Reliability Plan, Option for State’s First [[765-Kilovolt Transmission|765-kV]] Transmission Lines
-
-* [[AEP Texas]] Set to Construct One of the First 765-kV Transmission Lines in Texas
-
-* Texas CREZ Lines: How Stakeholders Shape Major Energy Infrastructure Projects
-
-Books & Articles Discussed
-
-* Wind and Solar Law by Roderick E. Wetsel and Becky H. Diffen
-
-Transcript
-
-Joshua Rhodes: Hey everyone. I’m really excited today to have Rod Wetsel on the podcast to talk about the work he does as a clean energy lawyer. Rod is a founding partner of the law firm Wetsel & Lederle and based in Sweetwater, Texas, where he’s practiced law for over 36 years. He’s received the Ernest E. Smith Lifetime Achievement Award in Energy Law. He got his BA and JD from UT Austin and he’s previously taught law at the University of Texas at Austin and he currently teaches law at Texas Tech. In 2011, Mr. Wetsel co-authored the first treatise on Texas wind law and really has been someone who has helped write the legal playbook for how wind has developed in the state. Rod Wetsel, welcome to the Energy Capital Podcast.
-
-Rod Wetsel: Thank you very much. I appreciate you having me today.
-
-Joshua Rhodes: I just really wanted to kind of start off talking about, I’m not a lawyer, but I know in Texas, like a lot of laws based around energy law and particularly oil and gas law. So how did you get pulled into being basically the go-to lawyer for wind law in this state?
-
-Rod Wetsel: Well, that’s actually a pretty interesting story. I had practiced all kinds of law because we were in a general practice here in Sweetwater. But primarily for the 25 years before wind came along in about 1999, I had primarily been an oil and gas lawyer. And I’d heard rumors about wind farms. In fact, once upon a time, I had a girlfriend in California and I went out to Palm Springs and I saw the wind turbines out there and of course at that time they looked more like windmills. They were lattice towers, very small. It struck me at the time that that looked more like Disneyland than anything that would ever happen in Texas until about December of 1999, a rancher client of mine, a longtime friend of the family came in with a very thick sheet of papers and said he had a proposed wind lease on his property. And that was the very first wind lease that I did. And that sort of kicked off an avalanche of wind leases and projects in our area west, right out from here all over Texas. Even at the time when he came in, I was a skeptic that he was the kind of guy that was always looking for a new way to make some money, know, cut mesquite wood and sell it to aunts or any kind of innovative idea. He told me he had a wind lease from some landmen in South Dakota about erecting wind turbines on his land. I said, I think I would just pass on that one. He said, no, I want you to look over the lease and see if it doesn’t have some viability and be as hard on them as you can. Just don’t kill the deal. Cause I think they might actually be onto something. So that’s what I did.
-
-Joshua Rhodes: When you were looking over that wind lease, how different was it from the oil and gas leases and everything else that you had been looking over?
-
-Rod Wetsel: Well, it was similar in some respects. In one respect, it was all energy biased. There weren’t really any provisions in favor of the landowner. Was more like the old producers’ 88 oil and gas leases. But those are two pages long. This was like a 50-pager. Yeah. And he asked me to look it over and after a few days he came back said, what do you think? said, I’d throw it in the trash. Because it’s really completely in favor of the wind company and those people are going to tear your place up and you’ll never make any money. And that’s when he urged me to go ahead and try to make a deal with them, which after a number of months, we were able to do that. And the company was actually out of California. It was GE wind, which at the time was part of Enron, as you know, had its own stigma involved. We managed to get it done and the good news about him, the guy’s name was W.A. Oatman, we were able to get the lease negotiated. That was the very first lease I did. It’s on the Double Heart Ranch, is, it’s up on the Callahan Divide. It’s a ridge just south of Sweetwater where the elevation goes up about 500 feet. Wind really blows up there. And he was able to eventually get about 33 turbines built on his property, so.
-
-Joshua Rhodes: How many wind leases have you done since that first one, you reckon?
-
-Rod Wetsel: It would be hard to calculate. I would say probably somewhere in the 10,000 range maybe. Some of these projects would have as many as three or 400 landowners that we would all represent. And that made it really a challenge for lawyers and that how do you meet with 300 people at the same time? You have to find a convention center or a church or a barn or whatever. And that began the concept of having sort of a town hall meeting of landowners to negotiate wind leases, which turned out to be a very efficient way of doing it bec…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- How far do [[Data Center|data center]] land prices raise the cost of wind and solar sites near West Texas transmission?
+- How much solar will the [[765-Kilovolt Transmission|765 kV]] [[Permian Basin|Permian]] lines actually open, given that they are planned to serve oil and gas load?
+- Which Nolan County tax base figures are right, those spoken on air or those in the show notes?
+- What share of repowered turbines keep the old lease terms rather than new ones?

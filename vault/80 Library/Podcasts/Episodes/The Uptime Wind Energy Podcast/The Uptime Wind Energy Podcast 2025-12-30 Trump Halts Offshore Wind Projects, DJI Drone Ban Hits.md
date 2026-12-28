@@ -6,72 +6,138 @@ date: '2025-12-30'
 duration_min: 29
 episode_url: https://weatherguardwind.com/trump-offshore-drone-ban/
 transcript: '[[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)]]'
-status: seed
+pillars:
+- generation
+- federal-policy-tax
+- project-finance-development
+tags:
+- pillar/generation
+- pillar/federal-policy-tax
+- pillar/project-finance-development
+signal: 2
+sources:
+- '[[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
+
+> Wind-industry hosts reject the radar rationale for the December 2025 pause of five US [[Offshore Wind Power|offshore wind]] projects and say the lasting damage is that approvals and contracts no longer make a project safe.
 
 [[The Uptime Wind Energy Podcast]] · 2025-12-30 · [Listen](https://weatherguardwind.com/trump-offshore-drone-ban/) · [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)|Transcript]]
 
-Allen, Joel, and Rosemary break down the Trump administration's sudden halt of five major [[Offshore Wind Power|offshore wind]] projects, including Coastal Virginia Offshore Wind and parts of Vineyard Wind, over national security claims the hosts find questionable. They also cover the [[Federal Communications Commission|FCC]]'s ban on new DJI drone imports and what operators should do now, plus Fraunhofer's latest wind research featured in PES Wind Magazine.
+## Summary
 
-Sign up now for Uptime Tech News, our weekly email update on all things wind technology. This episode is sponsored by Weather Guard Lightning Tech. Learn more about Weather Guard's StrikeTape Wind Turbine LPS retrofit. Follow the show on Facebook, YouTube, Twitter, Linkedin and visit Weather Guard on the web. And subscribe to Rosemary Barnes' YouTube channel here. Have a question we can answer on the show? Email us!
+Allen Hall, Joel Saxum and Rosemary Barnes, who host a wind-service trade podcast, record within about a day of the [[US Department of the Interior|Interior Department]]'s pause of five [[Offshore Wind Power|offshore wind]] projects, including Coastal Virginia Offshore Wind and Vineyard Wind. The stated reason is classified reports that turbines create radar interference. Hall calls that bogus. The issue has been studied for more than 15 years, he says, and turbines are sited only with Defense Department approval. Saxum adds that turbines stand hundreds of meters from missile sites in northeastern Colorado. Neither claims to have seen the classified material, and Hall says classification could partly shield it from a judge. They suspect a political motive tied to Denmark and Greenland, which is speculation. Hall expects the developers to sue and most likely win, which would push offshore decisions into court; Saxum doubts that judges are the right people to decide them. Saxum's economic argument is that projects already under construction are the fastest way to add electricity while AI pushes up demand, and that a new gas pipeline to the East Coast is not coming soon. Barnes, speaking from Australia, calls the problem sovereign risk: if a project can be stopped most of the way through construction, no company in any technology can trust a [[Multi-Year Rate Plan|multi-year plan]]. The second topic is the [[Federal Communications Commission|FCC]]'s ban on new drone models from Chinese makers such as DJI. Existing approved models can still be bought and used, but Saxum advises wind operators to give inspection contractors about a year to switch. The episode ends with a short look at Fraunhofer's blade and bearing research.
 
-The Uptime Wind Energy Podcast brought to you by Strike Tape, protecting thousands of wind turbines from lightning damage worldwide. Visit strike tape.com. And now your hosts, Alan Hall, Rosemary Barnes, Joel Saxon, and Yolanda Padron. Welcome to the Uptime Wind Energy
+## Why It Matters
 
-Allen Hall: Podcast. I'm your host, Alan Hall, and I'm here with.
+The useful idea is Barnes's: the pause raises the risk of any long project that depends on federal approval, not only [[Offshore Wind Power|offshore wind]]. The hosts work in the wind industry and none of them claims to know what the classified reports say, so their verdict on the radar argument is informed opinion, not a finding. For operators, the drone ban is the practical item, because it sets a slow deadline for inspection fleets built on DJI hardware.
 
-Rosemary Barnes in Australia and Joel Saxon is down in Austin, Texas. Yolanda Padron is on holiday, and well, there's been a lot happening in the past 24 hours as we're recording this today. If you thought the battle over offshore wind was over based on some recent court cases, well think again. The Trump administration just dropped the hammer on five major offshore wind projects.
+## Episode Map
 
-Exciting. National security concerns. The Secretary of the Interior, Doug Bergham announced. The immediate pause affecting projects from Ted Eor, CIP and [[Dominion Energy]]. So Coastal [00:01:00] Virginia, offshore wind down in Virginia, right? Which is the one we thought was never gonna be touched. Uh, the [[US Department of Defense|Department of War]] claims classified reports show these giant turbines create radar interference that could blind America's defenses.
+- [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0002|¶2]] **Five offshore projects paused:** Hall describes the [[US Department of the Interior|Interior Department]] order, its radar rationale and reports that Vineyard Wind's running turbines were switched off.
+- [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0003|¶3]] **The radar argument:** Saxum and Hall say the issue was reviewed long ago and point to turbines beside missile sites in Colorado.
+- [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0010|¶10]] **Motives and lawsuits:** Hall links the move to Greenland and expects developers to win in court; Saxum doubts that judges should decide.
+- [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0019|¶19]] **Jobs, AI load and speed:** Saxum argues that the pause cuts jobs and removes the quickest new electricity supply.
+- [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0022|¶22]] **Sovereign risk:** Barnes says no company can trust a multi-year US project if approvals and contracts can be overridden.
+- [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0031|¶31]] **The DJI drone ban:** New Chinese drone models are barred while existing ones stay legal, so wind operators need a replacement plan.
+- [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0034|¶34]] **Fraunhofer's wind research:** The hosts praise applied work on pitch bearings, resin curing and up-tower carbon fiber repairs.
 
-Half of vineyard winds, turbines are already up and running, producing power, by the way. Uh, and. I guess they, it sounds like from what I can see in more recent news articles that they turn the power off. They just shut the turbines off even though those turbines are fully functioning and delivering power to shore.
+## Key Claims
 
-Uh, so now the question is what happens? Where does this go? And I know Osted is royally upset about it, and Eor obviously along with them, why not? But the whole Denmark us, uh, relationship is going nuclear right now.
+- In late December 2025 the US [[US Department of the Interior|Interior Department]] paused five major [[Offshore Wind Power|offshore wind]] projects, including Coastal Virginia Offshore Wind, citing national security concerns based on classified reports of turbine radar interference. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0002|The Uptime Wind Energy Podcast ¶2]]; fact, high confidence)
+  > The Trump administration just dropped the hammer on five major offshore wind projects
+- About half of Vineyard Wind's turbines were already running when the December 2025 pause was announced, and early news reports suggested that those working turbines were switched off as well. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0002|The Uptime Wind Energy Podcast ¶2]]; fact, medium confidence)
+  > Half of vineyard winds, turbines are already up and running, producing power, by the way
+- US offshore wind turbines are placed only with Defense Department approval, and their effect on radar has been discussed for more than 15 years, so Hall argues that radar cannot be a newly found problem. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0004|The Uptime Wind Energy Podcast ¶4]]; opinion, medium confidence)
+  > The only way these turbines get placed where they are is with approval from the Department of Defense
+- [[Onshore Wind Power|Onshore wind]] turbines in northern Colorado stand within hundreds of meters of strategic missile launch sites that sit under heavy radar coverage, which Saxum offers as evidence that turbines and military radar can coexist. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0003|The Uptime Wind Energy Podcast ¶3]]; fact, medium confidence)
+  > there are turbines hundreds of meters away from these launch sites
+- Classifying the evidence for the offshore wind pause can partly shield it from judicial review, because the judge may not be able to see what the information is. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0018|The Uptime Wind Energy Podcast ¶18]]; mechanism, low confidence)
+  > they can shield a judge from looking at it somewhat
+- Sending offshore wind disputes to court is a poor substitute for regulatory review, in Saxum's view, because judges rule on law and are not experts in offshore wind energy. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0011|The Uptime Wind Energy Podcast ¶11]]; opinion, medium confidence)
+  > a judge is a judge based on laws
+- A stop order timed for the end-of-year holidays could add perhaps a couple of million dollars of overhead to some offshore wind projects, Hall guesses, because developers cannot quickly find a judge to grant a stay. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0015|The Uptime Wind Energy Podcast ¶15]]; opinion, low confidence)
+  > You gotta find a judge willing to put a stay in to hold things the same
+- The federal pause sets a precedent that the other party can use: Hall expects Democrats, once back in the White House, to swing energy policy just as hard in the opposite direction. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0012|The Uptime Wind Energy Podcast ¶12]]; forecast, low confidence)
+  > are gonna swing the pendulum just as hard and harder
+- Stopping approved projects late in construction creates sovereign risk for American and foreign companies alike: contracts, permits and a mostly built project are no longer enough to trust a [[Multi-Year Rate Plan|multi-year plan]] in any technology. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0022|The Uptime Wind Energy Podcast ¶22]]; mechanism, medium confidence)
+  > even if you are most of the way through building something
+- Wind and solar projects already under construction are the fastest way to add electricity to the US grid, Saxum argues, so pausing them works against the administration's own goal of winning the AI race. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0020|The Uptime Wind Energy Podcast ¶20]]; opinion, medium confidence)
+  > Those are the fastest ways to help the United States win the AI race
+- A new gas pipeline into the US East Coast is not a near-term alternative to offshore wind, because of strong local opposition, Saxum argues; Hall adds that Massachusetts has largely prohibited new gas pipelines for a long time. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0009|The Uptime Wind Energy Podcast ¶9]]; opinion, medium confidence)
+  > not getting a gas pipeline into the east coast anytime soon whatsoever
+- The [[Federal Communications Commission|FCC]] barred the import and sale of new drone models from Chinese makers including DJI and Autel by adding them to its [[Covered List|covered list]] of security risks; models already approved can still be bought and flown. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0031|The Uptime Wind Energy Podcast ¶31]]; fact, high confidence)
+  > Existing models that are already approved for sale can still be purchased
+- Many industrial wind-blade inspection systems are built on DJI's M300 drone because its software kit accepts custom sensors and code, and its successor, the M400, can no longer be brought in under the FCC ban, as Saxum understands it. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0032|The Uptime Wind Energy Podcast ¶32]]; fact, medium confidence)
+  > the M 300 has, if you’re not in the, the development world, it has what’s called a pretty accessible SDK
+- Wind operators should give drone inspection contractors about a year to move off Chinese hardware, because a crashed DJI unit may not be replaceable; Saxum says SkySpecs and Aerones already have US-compliant drones. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0033|The Uptime Wind Energy Podcast ¶33]]; opinion, medium confidence)
+  > one day you show up, this thing crashes and I can’t get another one
+- Repairing carbon fiber spar caps is a costly wind industry problem because the blade normally has to come down to the ground; Fraunhofer is developing repairs that can be done up-tower. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0036|The Uptime Wind Energy Podcast ¶36]]; fact, medium confidence)
+  > Huge issue in the industry. Wildly expensive issue
 
-Joel Saxum: I think here's a, here's a technical thing that a lot of people might not know. If you're in the wind industry in the United States, you may know this.
+## Numbers
 
-There's a a few sites in the northern corner of Colorado that are right next to Nebraska, [00:02:00] and that is where there is a strategic military installations of subsurface, basically rocket launches and. And in that entire area, there is heavy radar presence to be able to make sure that we're watching over these things and there are turbines hundreds of meters away from these launch sites at like, I've driven past them.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[Offshore Wind Power\|Offshore wind]] projects paused by the [[US Department of the Interior\|Interior Department]] | 5 | projects | 2025-12 | United States | Allen Hall | [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0002\|The Uptime Wind Energy Podcast ¶2]] |
+| Share of Vineyard Wind's turbines already running at the pause | half |  | 2025-12 | Massachusetts | Allen Hall | [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0002\|The Uptime Wind Energy Podcast ¶2]] |
+| [[Load Growth\|Electricity demand growth]], depending on the [[Independent System Operator\|ISO]] | 2 to 5 | percent | 2025 | United States | Joel Saxum | [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0019\|The Uptime Wind Energy Podcast ¶19]] |
+| Global drone market share held by the banned Chinese makers, as stated | about 70 | percent | 2025-12 | World | Allen Hall | [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0031\|The Uptime Wind Energy Podcast ¶31]] |
+| Pitch bearings tested at Fraunhofer's large bearing laboratory in Hamburg | over 500 | bearings | 2025 | Germany | Joel Saxum | [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0035\|The Uptime Wind Energy Podcast ¶35]] |
 
-Right? So that is a te to me, the, the radar argument is a technical mute point. Um, Alan, you and I have been kind of back and forth in Slack. Uh, you and I and the team here, Rosemary's been in it too, like just kind of talking through. Of course none of us were happy. Right. But talking through some of the points of, of some of these things and it's just like basically you can debunk almost every one of them and you get down to the level where it is a, what is the real reasoning here?
+## Mental Models
 
-It's a tit for tat. Like someone doesn't like offshore wind turbines. Is it a political, uh, move towards being able to strengthen other interests and energy or what? I don't know. 'cause I can't, I'm not sitting in the Oval Office, but. [00:03:00] At the end of the day, we need these electrons. And what you're doing is, is, is you're hindering national security or because national security is energy security is national security, my opinion, and a lot of people's opinions, you're hindering that going forward.
+- **Sovereign risk is technology-neutral:** When a government overrides approved, contracted and partly built projects in one disfavored industry, investors in every industry have to price in that the next administration may dislike theirs. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0022|The Uptime Wind Energy Podcast ¶22]])
 
-Allen Hall: Well, let's look at the defense argument at the minute, which is it's, it's somehow deterring, reducing the effectiveness of ground radars, protecting the shoreline. That is a bogus argument. There's all kinds of objects out on the water right now. There's a ton of ships out there. They're constantly moving around.
+## Predictions
 
-To know where a fixed object is out in the water is easy, easy, and it has been talked about for more than 15 years. If you go back and pull the information that exists on the internet today from the Department of Defense at the time, plus Department of Interior and everybody else, they've been looking at this forever.
+- [ ] Developers of the paused [[Offshore Wind Power|offshore wind]] projects will go to court over the December 2025 order and most likely win. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0010|The Uptime Wind Energy Podcast ¶10]])
+  > gonna go to court, and they are most likely going to win
 
-The only way these turbines get placed where they are is with approval from the Department of Defense. So it isn't like it didn't go through a review. It totally did. They've known about this for a long, long time. So now to bring up this [00:04:00] specious argument, like, well, all of a sudden the radar is a problem.
+## Disagreements
 
-No, no. It's not anybody's telling you it's a classified. Piece of information that is also gonna be a bogus argument because what is going along with that are these arguments as well, the Defense Department or Department of War says it's gonna cause interference or, or some degradation of some sort of national defense.
+- **Radar as the reason for the [[Offshore Wind Power|offshore wind]] pause:** The radar argument is bogus because the Defense Department approved the turbine sites and fixed objects at sea are easy to account for. Against: The [[US Department of the Interior|Interior Department]] and the [[US Department of Defense|Department of War]], which cite classified reports of radar interference (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0004|The Uptime Wind Energy Podcast ¶4]])
+- **Whether offshore turbines kill whales:** The information the hosts have reviewed shows the turbines are not hurting anything at sea. Against: Robert F. Kennedy Jr., who welcomed the pause on the ground that offshore wind kills whales (Allen Hall, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0012|The Uptime Wind Energy Podcast ¶12]])
 
-Then the words used after it have nothing to do with that. It is, the turbines are ugly, the turbines are too tall. It may interfere, interfere with the whales, it may interfere with fishing, and I don't like it. Or a, a gas pipeline could produce more power than the turbines can. That that has nothing to do with the core argument.
+## Concepts
 
-If the core argument is, is some sort of defense related. Security issue, then say it because it, it can't be that complicated. Now, if you, if you knew anything about the defense department and how it operates, and also the defenses around the United States, of which I know a little bit about, [00:05:00] having been in aerospace for 30 freaking years, I can tell you that there are all kinds of ways to detect all kinds of threats that are approaching our shoreline.
+- [[Offshore Wind Power]]
+- [[Onshore Wind Power]]
+- [[Project Certainty]]
+- [[Federal Permitting Nexus]]
+- [[Speed to Power]]
+- [[Data Center]]
+- [[Interstate Natural Gas Pipeline]]
 
-Putting a wind turbine out there is not
+## Entities
 
-Joel Saxum: gonna stop it. So the, at the end of the day, there is a bunch, there's like, there's single, I call them metric and intrinsic, right? Metric being like, I can put data to this. There's a point here, there's numbers, whatever it may be. And intrinsic being, I don't like them, they don't look that good.
+- [[December 2025 Offshore Wind Pause]] (event)
+- Coastal Virginia [[Offshore Wind Power|Offshore Wind]] (company)
+- Vineyard Wind (company)
+- [[Ørsted]] (company)
+- Equinor (company)
+- [[Dominion Energy]] (company)
+- [[US Department of the Interior]] (agency)
+- [[US Department of Defense]] (agency)
+- [[Federal Communications Commission]] (agency)
+- [[Doug Burgum]] (person)
+- DJI (company)
+- Fraunhofer (organization)
+- Allen Hall (person)
+- Joel Saxum (person)
+- Rosemary Barnes (person)
 
-A pipeline can supply more energy. Those things are not necessarily set in stone. They're not black and white. They're, they're getting this gray emotional area instead of practical. Right. So, okay. What, what's the outcome here? You do this, you say that we have radar issues. Do we do, does, does the offshore substation have a radar station on it for the military or, or what does that, what does that look like?
+## Referenced Sources
 
-Allen Hall: Maybe it does, maybe it doesn't, but if the threat is what I think it is, none of this matters. None of this matters. It's already been discussed a hundred times with the defense [00:06:00] department and everybody else is knowledgeable in this, in this space. There is no way that they started planted turbines and approve them two, three years ago.
+- Fraunhofer article on wind research in PES Wind Magazine (other, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0034|The Uptime Wind Energy Podcast ¶34]])
+- New Bedford Light reporting on Vineyard Wind turbines being switched off (other, [[The Uptime Wind Energy Podcast 2025-12-30 Trump Halts Offshore Wind Projects, DJI Drone Ban Hits (Transcript)#^p0014|The Uptime Wind Energy Podcast ¶14]])
 
-If it was a national security risk, there is no chance that that happened. So it really is frustrating when you, when you know some of the things that go on behind the scenes and you know what, the technical rationales could be about a problem. And that's not what's being talked about right now that I don't like being lied to.
+## Open Questions
 
-Like, if you want to have a, a political argument, have a political argument, and the, if the political argument is America wants Greenland from Denmark, then just freaking say it. Just say it. Don't tie Massachusetts, New York, Connecticut, new J, all, all these states up until this nonsense, Virginia, what are we doing?
-
-What are we doing? Because all those states approved all those projects knowing full well what the costs were, knowing how tall the turbines were, knowing how long it was gonna take to get it done, and they all approved them. This [00:07:00] is not done in a vacuum. These states approve these projects and these states are going to buy that power.
-
-Let them, you wanna put in a a, a big gas pipeline. Great. How many years is that gonna take, Doug? How many years is that gonna take? Doug Bergham? Does anybody know? He, he doesn't know anything about that.
-
-Joel Saxum: You're not getting a gas pipeline into the east coast anytime soon whatsoever. Because the, the east, the east coast is a home of Nimbyism.
-
-Allen Hall: Sure, sir. Like Massachusetts. It's pretty much prohibited new gas pipelines for a long time. Okay. That's their choice. That is their choice. They made that choice. Let them live with it. Why are you then trying to, to double dip? I don't get it. I don't get it. And, but I do think, Joel, I think the reason. This is getting to the level it is.
-
-It has to do something to do with Greenland. It has something to do with the Danish, um, uh, ambassador or whoever it was running to talk to, to California and [[Gavin Newsom|Newsom]] about offshore tournaments. Like that was not a smart move, my opinion, but [00:08:00] I don't run international relations with for Denmark. But stop poking one another and somebody's gotta cut this off.
-
-The, the thing I think that the Trump administration is at risk at is that. Or instead, Ecuador has plenty of cash. They're gonna go to court, and they are most likely going to win, and they're going to really handcuff the Trump administration to do anything because when you throw bull crap in front of a judge and they smell it, the the pushback gets really strong.
-
-Well, they're gonna force all the discussion about anything to do with offshore to go th
+- What do the classified reports say about radar interference, and do they contain anything the earlier Defense Department reviews missed?
+- Will a court lift the pause, and can a judge test evidence that is classified?
+- Is the order legally binding on turbines that were already producing power, or did Vineyard Wind's lawyers switch them off as a precaution, as Hall guesses?
+- How will lenders and developers price the risk that a federal approval is withdrawn during construction?

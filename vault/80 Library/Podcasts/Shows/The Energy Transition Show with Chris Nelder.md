@@ -16,7 +16,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -43,7 +43,7 @@ Member-funded; the site reserves full episodes and transcripts for members, so p
 - Catalogued episodes: 297
 - Episode notes: 1
 - Transcripts: 1
-- Mined episodes: 0
+- Mined episodes: 1
 
 ## Episodes
 

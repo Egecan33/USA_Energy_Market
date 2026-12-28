@@ -6,86 +6,120 @@ date: '2025-01-28'
 duration_min: 35
 episode_url: https://weatherguardwind.com/cable-cutting-coal-lng/
 transcript: '[[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)]]'
-status: seed
+pillars:
+- generation
+- natural-gas
+- federal-policy-tax
+- reliability-resilience
+tags:
+- pillar/generation
+- pillar/natural-gas
+- pillar/federal-policy-tax
+- pillar/reliability-resilience
+signal: 2
+sources:
+- '[[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
+
+> In a January 2025 news talk the Uptime hosts say blocking [[Liquefied Natural Gas|LNG]] by rail, pipelines and [[Offshore Wind Power|offshore wind]] together leaves the US East Coast without a power plan, and split on how far Washington can hurt offshore wind leases.
 
 [[The Uptime Wind Energy Podcast]] · 2025-01-28 · [Listen](https://weatherguardwind.com/cable-cutting-coal-lng/) · [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)|Transcript]]
 
-This week we discuss Wyoming's plan to bury blades in sealed coal mines, a Chinese patent that seems linked to subsea attacks, and a ruling that threw out the possibility of train-transported liquified natural gas in the US.
+## Summary
 
-Fill out our Uptime listener survey and enter to win an Uptime mug! Register for Wind Energy O&M Australia! https://www.windaustralia.com
+Allen Hall, Joel Saxum and Phil Totaro discuss the week's news; there is no guest, and Rosemary Barnes is announced but does not speak. They start with federal approval of Wyoming's plan to use old wind turbine blades as fill in coal mine reclamation. Saxum supports it because blades are mostly inert and recycling capacity is limited. Totaro sees the mines as temporary storage until chemical recycling becomes cheap. Next comes a [[US Court of Appeals for the D.C. Circuit|D.C. Circuit]] decision that struck down a rule allowing [[Liquefied Natural Gas|liquefied natural gas]] on trains. Hall and Saxum argue that the Northeast has now blocked or made difficult every option in turn, from pipelines and rail to power lines and [[Offshore Wind Power|offshore wind]], while still wanting to electrify, and Totaro calls offshore wind the least harmful option. They then turn to a Chinese university's patent for a device that cuts undersea cables and connect it to recent cable damage near Finland and Germany. That link is their suspicion, not a finding. The last topic is the first days of the second Trump administration. Hall tells European listeners to calm down, since states hold much of the power, [[Onshore Wind Power|onshore wind]] is largely out of federal reach and any attempt to cancel leases would be stuck in court. Totaro answers that the offshore order lets officials review past lease auctions, so investors have reason to worry. Hall and Totaro agree that high interest rates are hurting renewables, and Hall and Saxum say that low prices, not permission, are holding back oil and gas drilling. All three work in the wind sector and speak from its side, and no opposing view is heard.
 
-Sign up now for Uptime Tech News, our weekly email update on all things wind technology. This episode is sponsored by Weather Guard Lightning Tech. Learn more about Weather Guard's StrikeTape Wind Turbine LPS retrofit. Follow the show on Facebook, YouTube, Twitter, Linkedin and visit Weather Guard on the web. And subscribe to Rosemary Barnes' YouTube channel here. Have a question we can answer on the show? Email us!
+## Why It Matters
 
-Pardalote Consulting - https://www.pardaloteconsulting.comWeather Guard Lightning Tech - www.weatherguardwind.comIntelstor - https://www.intelstor.com
+This is a record of how people in the wind business read the first week of the second Trump term, more than a source of evidence. The one argument worth keeping is cumulative: each blocked option in the Northeast may look reasonable alone, but together they leave few ways to serve new electric load. The legal and geopolitical statements are opinions of non-specialists, and Saxum says so himself about maritime law.
 
-Allen Hall: Wyoming gets creative with turbine blade recycling while concerns mount over submarine cable security in European waters. Plus, a federal ruling on [[Liquefied Natural Gas|LNG]] transport poses new challenges for East Coast energy plants. This is the Uptime Wind Energy Podcast.
+## Episode Map
 
-You're listening to the Uptime Wind Energy Podcast, brought to you by BuildTurbines.
+- [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0004|¶4]] **Old blades in Wyoming coal mines:** Federal approval lets decommissioned blades be used as mine fill above groundwater; recycling methods are still costly.
+- [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0014|¶14]] **[[Liquefied Natural Gas|LNG]] by rail struck down:** A federal appeals court rejects the rule for lack of safety evaluation, and the hosts ask how the Northeast will get fuel.
+- [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0021|¶21]] **Gas turbines go elsewhere:** [[GE Vernova]] plans about 20 GW of turbines a year from 2027; Hall expects them in the Midwest, not on the East Coast.
+- [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0023|¶23]] **A patent for cutting undersea cables:** The hosts connect a Chinese university patent to cable damage in Europe and near Taiwan and ask who can enforce the rules.
+- [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0035|¶35]] **First days of the Trump administration:** Hall and Totaro differ on the risk to [[Offshore Wind Power|offshore wind]] leases.
+- [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0045|¶45]] **Prices, interest rates and drilling:** The hosts say prices limit drilling and interest rates limit renewables, whatever Washington says.
+- [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0052|¶52]] **Wind farm of the week:** [[AES Corporation|AES]]'s Na Pua Makani project on Oahu.
 
-com. Learn, train, and be a part of the clean energy revolution. Visit BuildTurbines. com today. Now, here's your hosts, Allen Hall, Joel Saxum, Phil Totaro, and Rosemary Barnes.
+## Key Claims
 
-Allen Hall: This is your last chance, everybody, if you're planning on attending Wind Energy O&M Australia, which will be February 11th and 12th in Melbourne.
+- Shortly before the Biden administration left office in January 2025, the federal government approved Wyoming's plan to use decommissioned wind turbine blades as fill in coal mine reclamation, after a review of nearly four years. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0004|The Uptime Wind Energy Podcast ¶4]]; fact, high confidence)
+  > Blades as fill material in coal mine reclamation. Uh, that approval came after nearly a four year review
+- Wyoming's blade disposal plan requires the fill to stay above groundwater and the location to be recorded. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0005|The Uptime Wind Energy Podcast ¶5]]; fact, medium confidence)
+  > it has to be all above groundwater, right?
+- Putting old blades in coal mines makes economic sense in early 2025, Saxum argues, while he doubts that heating or chemical recycling of each blade does. Totaro sees the mines as storage until recycling is cheaper. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0009|The Uptime Wind Energy Podcast ¶9]]; opinion, medium confidence)
+  > do they make sense economically and financially? This one of putting blades in the, in the coal mines does
+- Siemens Gamesa recovers fiber from old blades by pyrolysis, which heats the blade to remove the resin. Saxum calls the process slow and energy intensive. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0010|The Uptime Wind Energy Podcast ¶10]]; mechanism, medium confidence)
+  > the Siemens Gomezza process is a pyrolysis process. So you’re heating the blade up to remove the resin
+- In January 2025 the [[US Court of Appeals for the D.C. Circuit|D.C. Circuit]] struck down a rule from the first Trump administration that would have allowed [[Liquefied Natural Gas|LNG]] to move by rail, citing insufficient safety evaluation. The rule had already been suspended until June 2025. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0014|The Uptime Wind Energy Podcast ¶14]]; fact, high confidence)
+  > A federal appeals court has struck down a Trump era rule from the previous Trump administration that would have allowed the transport of liquefied natural gas by rail
+- Saxum argues that the Northeast cannot electrify while blocking [[Offshore Wind Power|offshore wind]], pipelines, power lines and LNG by rail at the same time, and that doing so would end in brownouts and blackouts. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0016|The Uptime Wind Energy Podcast ¶16]]; opinion, low confidence)
+  > You can’t put roadblocks in front of everything. Otherwise we’re going to end up with brownouts and blackouts and no power
+- Offshore wind on the US East Coast can use grid connections left by old coal plants on the shoreline. Hall says new gas plants at those sites would be nearly impossible because of fuel delivery and changed neighborhoods. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0017|The Uptime Wind Energy Podcast ¶17]]; mechanism, medium confidence)
+  > all that infrastructure on the power grid is still there so that we’re trying to feed that with offshore wind
+- Large LNG cargoes from the [[US Gulf Coast]] go to Europe and not to the US East Coast, because Europe pays about three times the price, according to Saxum. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0018|The Uptime Wind Energy Podcast ¶18]]; mechanism, medium confidence)
+  > They’re shooting over to Europe where it’s three times the price
+- [[GE Vernova]] plans to build about 20 GW of gas turbines a year from 2027. Hall expects the plants to go to places such as the Midwest and not to the East Coast. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0021|The Uptime Wind Energy Podcast ¶21]]; number, medium confidence)
+  > Vernova plans on creating or building about 20 gigawatts worth of gas turbines. a year starting in 2027
+- Undersea cables have little physical protection from a large ship: once a dragged anchor crosses a cable on the seabed, the cable is cut, says Saxum from experience with offshore survey crews. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0031|The Uptime Wind Energy Podcast ¶31]]; mechanism, medium confidence)
+  > as long as that anchor comes across that cable on the bottom, it’s cut, that’s it
+- The January 2025 order on offshore wind did more than pause new activity, Totaro points out: it lets the Interior Secretary and Attorney General review past lease auctions and potentially rescind the results. (Phil Totaro, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0038|The Uptime Wind Energy Podcast ¶38]]; fact, medium confidence)
+  > can go back and review any of the lease auctions that have already been held and potentially rescind the results of the lease
+- US oil and gas drilling follows price, not political permission. In January 2025 prices were low, and the [[Rig Count|rig count]] was about 40 below the same day a year earlier. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0050|The Uptime Wind Energy Podcast ¶50]]; mechanism, medium confidence)
+  > It’s down 40 rigs from last year on this same day. And that has to do with pricing
 
-You better get your tickets and do it fast, because you need to go to WindAustralia. com. Now, Phil, you want to give us an update of who all is going to be at that conference?
+## Numbers
 
-Phil Totaro: We have currently more than 100 attendees representing more than 50 different companies, and we've got more than 40 speakers, um, who are, or panelists who are going to be talking about a diverse array of topics, including, uh, things like lightning, Uh, damage and detection and prevention, uh, damage prevention, um, uh, insurance, uh, implications of, uh, operations maintenance in Australia, um, uh, leading edge erosion.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[GE Vernova]] planned gas turbine output from 2027 | about 20 | GW/year | 2027 |  | Allen Hall | [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0021\|The Uptime Wind Energy Podcast ¶21]] |
+| Fall in the North American [[Rig Count\|rig count]] from a year earlier | 40 | rigs | 2025-01 | North America | Joel Saxum | [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0050\|The Uptime Wind Energy Podcast ¶50]] |
+| Capacity of the [[AES Corporation\|AES]] Na Pua Makani wind farm on Oahu (8 turbines) | 24 | MW | 2020 | Hawaii | Joel Saxum | [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0053\|The Uptime Wind Energy Podcast ¶53]] |
 
-Remote inspection technologies, uh, condition monitoring systems, uh, as well as some advice and, and some interesting dialogue that's kind of emerging around, um, the operators and how do you really, uh, get a grip on your O& M budget and in particular, how do you handle the fact that you've got, uh, uh, Windturbine OEM that you may have signed a long term agreement with that may or may not be living up to their obligations.
+## Mental Models
 
-So we're going to have a fantastic event. Um, a lot of people, there's going to be at least like nine or 10 different operators, owners or operators there. Um, and plenty of other people to talk to. So, uh, tickets are limited, uh, by the way, and we are running out. So register today. Uh, if you want us, um, meet up in, uh, in Australia in a few more days.
+- **Add up the vetoes:** Review supply options as a set. Each refusal, of a pipeline, a rail route, a power line or a wind farm, may be defensible alone, but the test is whether any workable option remains after all of them. (Joel Saxum, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0015|The Uptime Wind Energy Podcast ¶15]])
 
-Allen Hall: PES Wind, Europe's leading wind energy publication, has joined forces with the Uptime Wind Energy podcast to create the industry's largest combined audience. That's a big announcement, right? With PES Winds millions of quarterly readers and uptimes 700, 000 plus YouTube and audio platform subscribers Advertisers now have unprecedented access to the decision makers across the entire wind energy sector from site managers to CEOs Your message will reach the right people through print digital and audio platforms all under one partnership So if you want to get your message out quickly to the world, particularly the wind energy world, reach out to us.
+## Predictions
 
-You can just contact me, Allen Hall on LinkedIn, or Stefann Perrigot on LinkedIn, and we'll get you hooked up.
+- [ ] Within about five years the industry will be able to chemically decompose many more wind turbine blades than it could in January 2025. **Deadline:** 2030-01-31. (Phil Totaro, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0007|The Uptime Wind Energy Podcast ¶7]])
+  > we’re going to have the ability to chemically decompose a lot more blades than what we have the ability to do today
+- [ ] Within about six months of January 2025, companies that want lower interest rates will start massive layoffs, which will bring rates down and revive investment in renewables. **Deadline:** 2025-07-31. (Phil Totaro, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0048|The Uptime Wind Energy Podcast ¶48]])
+  > this problem is going to solve itself in about six months
+- [ ] The Trump administration will not be able to take back [[Offshore Wind Power|offshore wind]] leases without huge payments to the companies that bought them. (Allen Hall, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0039|The Uptime Wind Energy Podcast ¶39]])
+  > there’s no way you’re gonna pull those leases back without huge payments to the, the companies and the organizations that purchased those
 
-Unlock your wind farm's best performance at Wind Energy O& M Australia, February 11th to 12th in sunny Melbourne. Join industry leaders as they share practical solutions for maintenance, OEM relations, and Discover strategies to cut costs, keep your assets running smoothly, and drive long term success in today's competitive market.
+## Disagreements
 
-Register today and explore sponsorships at www. windaustralia. com.
+- **Risk to [[Offshore Wind Power|offshore wind]] leases:** Investors who paid hundreds of millions for a lease are right to worry, because the order allows past auctions to be reviewed and rescinded. Against: Allen Hall, who tells Europeans to stay calm because courts, states and slow federal processes would block any cancellation (Phil Totaro, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0038|The Uptime Wind Energy Podcast ¶38]])
+- **The declared energy emergency:** There is no emergency in electricity or energy, and blocking wind projects in its name is irresponsible. Against: The Trump administration's emergency declaration and preference for drilling (Phil Totaro, [[The Uptime Wind Energy Podcast 2025-01-28 Chinese Cable-Cutting Patent, Blades in Coal Mines, LNG Ruling (Transcript)#^p0044|The Uptime Wind Energy Podcast ¶44]])
 
-Allen Hall: Well, before the Biden administration left office, they approved decommissioned wind turbine power. Blades as fill material in coal mine reclamation. Uh, that approval came after nearly a four year review within the state's proposal. So the state of Wyoming had a proposal to do this, but it needed to get, uh, reviewed by the federal government.
+## Concepts
 
-That. The Wyoming proposal had already passed in the Wyoming legislature in about 2020. So it's been sitting in quite a while for the feds to make a decision. So they made a decision before they left office. This solution, uh, addresses both mine reclamation needs and obviously the challenge with what to do with all the wind turbine blades.
+- [[Offshore Wind Power]]
+- [[Liquefied Natural Gas]]
+- [[LNG Netback]]
+- [[Rig Count]]
 
-So it kind of goes like this, uh, you can fill the hole essentially where the Coal mine was, I think there's a maximum limit as to the height that you can fill there, but it has to be all above groundwater, right? So you can't put wind turbine blades in someplace where it'd be in the groundwater. And you have to note it, mark it.
+## Entities
 
-There's a bunch of paperwork things that happen there, but there's a lot of blades can fill a mine, Joel, because those mines in Wyoming are huge.
+- [[GE Vernova]] (company)
+- Siemens Gamesa (company)
+- [[AES Corporation]] (company)
+- [[US Court of Appeals for the D.C. Circuit]] (organization)
+- Allen Hall (person)
+- Joel Saxum (person)
+- Phil Totaro (person)
 
-Joel Saxum: I think this is a good use of, uh, of Uh, of that facility simply because there's a lot of rules in place [[Environmental Protection Agency|EPA]] environmental protection wise for these reclaimed coal mines because they don't want anything that's in that mine or as a part of that mining operation to leach out, leak out, move out, either way.
+## Open Questions
 
-So putting wind turbine blades in as a part of this process, like what we know about turbine blades is they're, you know, mainly inert. There's not a whole lot of things that can leach into the ground anyways. But there, if there was, they're being basically put into a base in a bowl. That's there where nothing can get out of it anyways.
-
-So I think it's a good use. We have a lot of wind turbine blades. We know we're working on all kinds of cool projects within the industry to recycle these blades, but capacity is limited, right? We know that we can't run 200, 000 tons of blades, you know, in a year through all the capacity that we have out there to chip them up and use them.
-
-So. If we got to put them somewhere, why not put them in, into these, uh, reclaimed coal mines? I think it's a great use. Um, I mean, Phil, have you ever been around a coal mine? Have you ever seen these things? So
-
-Phil Totaro: yeah, I, I haven't been, um, uh, directly involved in, in coal mining, uh, or extraction, but, um, I, back in 2018, I first had a conversation with somebody about this kind of a proposal to, uh, store disused blades in coal mines.
-
-And I think a lot of people have the incorrect impression that we're just going to like toss these things into some kind of, you know, tunnel or something, um, and, and bury over them, uh, and just forget about them and, and leave them there indefinitely. And the reality is when what we're talking about with coal mines is we have more open cast mines than, than anything else.
-
-And so we can use these open cast mines just as temporary storage for the blades, um, until we do develop that Um, physical capacity to do the blade shredding, uh, where we repurpose it for, for things like concrete or other materials. Um, and we're starting to get some chemical processes developed now where you can actually chemically decompose some of the polymers in, um, these, you know, legacy fiberglass blades where they weren't developed with, uh, uh, recyclable resin, uh, material.
-
-And we're, we're gonna have, you know, within the next five years or so, we're going to have the ability to chemically decompose a lot more blades than what we have the ability to do today. So, um, using mines as temporary storage for disused blades, not a bad idea. I, I like this one.
-
-Allen Hall: Yeah. Seamus Gamesa just had an announcement about that, Phil, where they are using some sort of process to pull fiber out of old blades and reuse it.
-
-I don't know if you saw that, but it was probably a week or so ago that I saw the first news of it, and I think you're right, I don't think it had anything to do with recyclable resin. I think they were using existing resin systems and breaking them down. Which is interesting, right? And I think that's a cool technology.
-
-So a lot of things happening right now.
-
-Joel Saxum: I think at the end of the day, the most important thing here is that we know we want to dispose of blades in a proper way, but we have to do it economically. And all of these new processes are great, but do they make sense economically and financially? This one of putting blades in the, in the coal mines does.
-
-I don't know if. Heating liquids and chemical processes and stuff for each blade does make sense right now.
-
-Allen Hall: Yeah, the Siemens Gomezza process is a pyrolysis process. So you're heating the blade up to remove the resin.
-
-Joel Saxum: Energy intensive, slow.
-
-Phil Totaro: And that's the thing, Joel, is at least we've got the ability to have some place for storage of the blades until that chemical process can be made cheap enough where we can, we can do it.
-
-So I don't, You know, I don't see that being a problem either way. You know, once, once we've got enough cost, um, enough, uh, economies of scale with the chemical decomposition process, um, then, you know, we, we know where the blades are, we, we stuck them over there in this open cast mine. So, you know, it's, I think it's, uh, an easy enough conversation to have.
-
-Joel Saxum: As busy wind energy professionals, staying informed is crucial. And let's face it, difficult. That's why the Uptime Podcast recommends P. E. S. Wind magazine. P. E. S....
+- Are the Wyoming mines meant to hold blades for good, as mine fill, or only until recycling is affordable?
+- How will the Northeast supply new electric load if pipelines, [[Liquefied Natural Gas|LNG]] by rail and [[Offshore Wind Power|offshore wind]] are all blocked?
+- Which body can act against a ship that damages undersea cables? The hosts could not name one.
+- Can the federal government rescind offshore wind leases that have already been sold, and what would it owe the buyers?

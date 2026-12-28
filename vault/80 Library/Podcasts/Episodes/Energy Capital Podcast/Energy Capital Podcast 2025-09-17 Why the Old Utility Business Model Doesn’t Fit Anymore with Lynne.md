@@ -6,146 +6,163 @@ date: '2025-09-17'
 duration_min: 44
 episode_url: https://www.texasenergyandpower.com/p/the-hidden-costs-of-yesterdays-regulation
 transcript: '[[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)]]'
-status: seed
+guests:
+- Lynne Kiesling
+pillars:
+- regulation-institutions
+- wholesale-design
+- utilities-finance
+- retail-affordability
+tags:
+- pillar/regulation-institutions
+- pillar/wholesale-design
+- pillar/utilities-finance
+- pillar/retail-affordability
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2025-09-17 · [Listen](https://www.texasenergyandpower.com/p/the-hidden-costs-of-yesterdays-regulation) · [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)|Transcript]]
-
-Over a hundred years ago, the monopoly business utility model emerged as the one that could attract sufficient capital to electrify everything.
-
-The monopoly utility business was championed by Thomas Edison’s protégé and early leader of [[Commonwealth Edison|ComEd]] in Chicago, Sam Insull.
-
-It worked. By mid-century, most Americans had power.
-
-But today, competition for generation and retail have shown that monopolies are not necessary. Texas is a poster child for for competition but even Texas has little competition on the distribution side — and the cost of distribution is skyrocketing with no ability for competitors to offer alternatives that could save consumers money.
-
-The monopoly model literally rewards utilities for spending more capital, even when smarter, cheaper options exist.
-
-In my conversation with economist Lynne Kiesling, we traced the arc from Insull’s vision to today, and talked about where the system is showing serious signs of distress. And we discussed how that could change…
-
-How We Got Here: Edison’s Machine
-
-Edison designed complete systems, from generators to the lamp in JP Morgan’s house. Insull scaled that model in Chicago, betting on economies of scale (bigger plants) and scope (serving factoreis, homes and electric trolleys together to increase system utilization and load factors).
-
-That became the [[Vertically Integrated Utility|vertically integrated]] monopoly: a single company, fully integrated, would keep costs low. Legislatures around the country formalized it, spreading the monopoly-utility model far and wide.
-
-It was the right model for the time. America needed [[Electrification|electrification]], and investors needed stable returns.
-
-“Economies of scale and scope… that’s your [[Natural Monopoly|natural monopoly]] right there.” - Lynne Kiesling
-
-Why It Worked Then and Why It Doesn’t Now
-
-The framework assumed three things:
-
-* Bigger plants are always cheaper.
-
-* Vertical integration and central planning are essential.
-
-* Utilities should earn guaranteed returns on new capital.
-
-That fit a world that wasn’t yet electrified and needed massive centralized power plants. But two revolutions were disruptive to the monopoly model:
-
-* Gas turbines: By the 1980s, combined-cycle plants made smaller, flexible generation competitive and lower cost than bigger centralized plants. The “dash to gas” in the 2000s proved it.
-
-* Digitalization: Sensors, controls, and standards cut transaction costs. Coordination no longer required vertical integration.
-
-Price Discovery: The Linchpin
-
-Economist Friedrich Hayek described prices as a “system of telecommunications.” [[Electric Reliability Council of Texas|ERCOT]] proves it daily. When scarcity prices spike, batteries discharge, generators ramp up, [[Demand Response|demand response]] kicks in. Investors see those signals and commit capital for more resources.
-
-“Markets are a discovery procedure… trial and error with your own capital is how we get the most benefit.” - Lynne Kiesling
-
-Every bet on future conditions shapes tomorrow’s incentives. That’s why Texas leads in storage growth, retail innovation, and is attracting new gas [[Peaking Power Plant|peaker]] plants, too.
-
-But here’s the catch: we don’t allow price discovery work at the distribution level.
-
-The Last Monopoly Mile
-
-Transmission and distribution remain monopoly domains. Under today’s rules, utilities earn more by spending more. Propose a $50 million substation, get it approved, earn a return. But what if a portfolio of distributed resources (e.g. batteries, EV charging, demand response) solved the same problem for half the cost?
-
-In most states, including Texas, that option isn’t tested. Regulators just green-light the $50 million.
-
-That’s why Lynne calls for “quarantining the monopoly”: keep exclusive rights to the poles and wires, but open competition for solutions at the grid edge.
-
-Final Thoughts
-
-Texas already showed the world that wholesale competition works. Volatility spurs investment, spreads risk to investors, and drives down long-term costs.
-
-The next frontier is distribution. If we quarantine the monopoly to the wires while opening structured competition for everything else, we’ll see faster innovation, more reliability per dollar, and lower bills.
-
-That’s the Texas way: pragmatic, innovative, and willing to lead.
-
-This is just Part 1 of my conversation with Lynne Kiesling. Next week in Part 2, we’ll dive into data centers, AI demand, and why risk allocation will define the grid’s future.
-
-Timestamps
-
-* 00:00 – Introduction
-
-* 02:30 – Why history matters today
-
-* 05:00 – Edison’s vision for a fully integrated electric system
-
-* 07:30 – Insull’s bargain: regulate us but grant a monopoly & don’t municipalize
-
-* 10:30 – Was monopoly the right solution then?
-
-* 16:30 – Natural monopolies: economies of scale and scope
-
-* 20:00– Outdated assumptions, Texas competition
-
-* 22:00 – [[Cost-of-Service Regulation|Rate-of-return regulation]], [[Averch-Johnson Effect|capital bias]], and technology innovation
-
-* 26:30 – The changes brought by combined-cycle gas plants and digitalization
-
-* 30:00 – Quarantine the monopoly, price signals
-
-* 31:30 – Do conservatives still support competitive markets?
-
-* 33:00 – How and why arbitrage lower prices
-
-* 34:30 – Distribution system efficiency and utility incentives
-
-* 37:00 – “Markets are a discovery procedure”
-
-* 40:00 – Let volatility speak, Texas choices
-
-* 42:00 – What’s the next frontier of competition
-
-Resources
-
-Guest & Company• Knowledge Problem (Lynne’s Substack) • Lynne Kiesling ([[NorthWestern Energy|Northwestern]], Personal site, Santa Fe Institute,
-
-Books & Articles Discussed• The Merchant of Power: Sam Insull, Thomas Edison, and the Creation of the Modern Metropolis• Power Loss: The Origins of [[Electricity Restructuring|Deregulation]] and Restructuring in the American Electric Utility System by Richard F. Hirsh• Hayek: A Life, 1899-1950 by Caldwell and Klausinger• Competition as a Discovery Procedure, F. A. Hayek (QJAE translation)
-
-Related Substack Posts by Doug•Why Are Energy Bills Rising So Fast? A Conversation with [[Charles Hua]] • Creating a Distributed Battery Network with Zach Dell• The Energy Capital Podcast, Episode 1 with Will McAdams• Texas’ [[Load Growth]] Challenges and Opportunities, with Arushi Sharma Frank
-
-The Texas Energy and Power Newsletter is a reader-supported publication. To receive new posts and support my work, consider becoming a paid subscriber.
-
-Doug’s Platforms• LinkedIn• YouTube• X (Twitter)
-
-Energy Capital is produced by ClarityForge Studios.
-
-Transcript
-
-Doug Lewin (00:05.356)
-
-Welcome to the Energy Capital Podcast. I'm your host, Doug Lewin. My guest this week is Lynn Kiesling. There are few people in the electric industry I like reading and listening to more than Lynn. I'm kind of ashamed it took me this long to have her on the podcast, but better late than never. She is the director of the Institute for Regulatory Law and Economics at Northwestern University. She is a non-resident senior fellow at AEI, the American Enterprise Institute.
-
-The reason I wanted to have her on the podcast is I think she is sort of the academic expert par excellence on markets. She really understands markets inside and out. She has been as influential talking about transactive energy, talking about distributed energy resources and how they can participate in markets. She's been talking about these things more than just about anybody, talking about them eloquently.
-
-and really kind of pushing the envelope on what needs to happen in electric grids and electric markets for innovation. Obviously, with a focus on Texas and the electric market there, we split this into two parts. In the second part, which you'll hear next week, we got into all kinds of different stuff about data centers and their impact on electric grids, what they'll mean for competition. This was a ton of fun and a very wonky, deep conversation that I think you're going to enjoy. And more importantly,
-
-learn a lot from. Lynn is just a fantastic teacher and it was great to spend this 90 minutes with her. So you'll have 45 minutes today, another 45 next week as we go deep into the roots of electric competition and what it means for energy transition, affordability, reliability and all of that. So with nothing further, here's Dr. Kiesling.
-
-Doug Lewin (01:51.82)
-
-Lynn Kiesling, welcome to the Energy Capital Podcast.
-
-Thank you for having me, I'm glad to be here.
-
-…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+> Economist Lynne Kiesling argues that the regulated utility monopoly suited the build-out era, but gas turbines and digital technology broke its assumptions, so [[Frequency Regulation|regulation]] should shrink to the wires alone.
+
+[[Energy Capital Podcast]] · 2025-09-17 · Guests: [[Lynne Kiesling]] (Director, Institute for Regulatory Law and Economics; non-resident senior fellow, American Enterprise Institute, [[NorthWestern Energy|Northwestern]] University) · [Listen](https://www.texasenergyandpower.com/p/the-hidden-costs-of-yesterdays-regulation) · [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)|Transcript]]
+
+## Summary
+
+Doug Lewin hosts economist Lynne Kiesling for the first half of a two-part conversation about where utility [[Frequency Regulation|regulation]] came from and why it no longer fits. She starts with Edison, who designed electricity as one integrated system, and Samuel Insull, who built the Chicago utility that became the model. Insull accepted regulation to avoid municipal ownership, and she adds that regulated status also cut the cost of the debt needed to buy out competitors. The theory of [[Natural Monopoly|natural monopoly]] came later and rests on two pillars: economies of scale from large plants, and economies of scope from serving lighting, factories and trolleys with the same assets. She says this was the right model for its technology and it did electrify the country. [[Cost-of-Service Regulation|Rate-of-return regulation]] pays a return on capital, which helped then, but it biases utilities toward capital spending once technology changes. Two changes mattered most: combined-cycle gas turbines in the 1980s weakened scale economies in generation, and digital standards cut the cost of coordinating separate owners. Her conclusion is to quarantine the monopoly in the wires, with competition in generation and retail and regulation reduced there to consumer protection. Price discovery is the reason: markets find the right investment by trial and error with investors' capital rather than ratepayers' money. Lewin applies this to distribution in Texas, where nobody can test whether a cheaper alternative to a substation exists. Kiesling agrees, and warns that policies which distort wholesale prices weaken the [[Signal Energy|signal]] that markets depend on.
+
+## Why It Matters
+
+It gives a clear economic test for what should stay regulated: only the parts where scale and scope economies still hold. The argument supports opening distribution spending to competing alternatives, a live question in Texas. Both speakers favor competition, and the case against gets little time: harm to retail customers, extreme price events and how a distribution market would be run are not worked through.
+
+## Episode Map
+
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t000306|3:06]] **Edison's integrated system:** Kiesling describes rivalrous innovation in the late 19th century and Edison's design of electricity as one system from fuel to lamp.
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t000531|5:31]] **Insull's bargain:** Investor-owned utilities accepted [[Frequency Regulation|regulation]] to avoid municipal ownership and gained cheaper debt and protection from rivals.
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t001419|14:19]] **Scale and scope:** The Fisk plant and the Chicago transit contract illustrate the two pillars of [[Natural Monopoly|natural monopoly]] theory.
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002001|20:01]] **How [[Cost-of-Service Regulation|rate-of-return regulation]] works:** Price discovery is named as the linchpin, followed by the [[Revenue Requirement|revenue requirement]] and its embedded assumptions.
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002420|24:20]] **Technology breaks the assumptions:** Combined-cycle turbines and then digital technology change what needs to be integrated.
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002825|28:25]] **Quarantine the monopoly:** Kiesling argues that the regulated footprint should shrink to the wires, with regulation elsewhere limited to consumer protection.
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003254|32:54]] **Prices as communication, and arbitrage:** Lewin uses [[Electric Reliability Council of Texas|ERCOT]] storage and gas peakers to show how high prices call investment that then lowers prices.
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003447|34:47]] **No price discovery on distribution:** Lewin describes paying a utility to choose cheaper distributed alternatives over a substation upgrade.
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003638|36:38]] **Discovery, bankruptcies and price fidelity:** Kiesling defends trial and error with private capital and discusses [[PJM Interconnection|PJM]]'s offer price rule as a lesson about distorted prices.
+- [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003955|39:55]] **Let volatility speak:** Lewin argues that Texas's high price cap is a policy choice that puts investors rather than ratepayers at risk.
+
+## Key Claims
+
+- Investor-owned utilities around 1900 embraced state [[Frequency Regulation|regulation]] to avoid being municipalized; Samuel Insull made that case in a speech Kiesling dates to about 1898. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t000531|Energy Capital Podcast 5:31]]; fact, high confidence)
+  > we should accept regulation so we don't get municipalized
+- Regulated status also lowered the cost of debt for investor-owned utilities, which helped them buy out rivals at a time when Chicago had about 34 competing electric companies. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t000755|Energy Capital Podcast 7:55]]; mechanism, medium confidence)
+  > it got them out of having to pay a lot for their debt service
+- The first big utility systems had capacity available all day but used it mainly for a few evening lighting hours, so Insull offered trolley companies and factories cheaper power to fill the rest. (Doug Lewin, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t001234|Energy Capital Podcast 12:34]]; mechanism, high confidence)
+  > it's pretty much being used two or three or four hours, sun goes down
+- [[Natural Monopoly|Natural monopoly]] theory, the basis of utility regulation, rests on two pillars: economies of scale, where a larger plant run hard lowers average cost, and economies of scope, where one set of assets serves two products more cheaply than two sets. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t001419|Energy Capital Podcast 14:19]]; mechanism, high confidence)
+  > the two pillars are economies of scale, right? Build that massive honkin power plant and keep it running as much as you can
+- The [[Vertically Integrated Utility|vertically integrated]] monopoly was the right model for the technology of its time, in Kiesling's view, and business models, technology and regulation shape one another along a path. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t001635|Energy Capital Podcast 16:35]]; opinion, medium confidence)
+  > it certainly was the right business model given the technology
+- Insull's low-price growth strategy assumed that demand responds strongly to price, but later evidence shows electricity demand is fairly inelastic, so higher prices would have earned more revenue. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t001234|Energy Capital Podcast 12:34]]; opinion, medium confidence)
+  > we have evidence that the price elasticity of demand for electricity is pretty low
+- Under [[Cost-of-Service Regulation|rate-of-return regulation]], a utility's [[Revenue Requirement|revenue requirement]] equals its operating costs plus a return on its asset base, with the rate of return meant to match what investors would earn on similar capital elsewhere. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002211|Energy Capital Podcast 22:11]]; mechanism, high confidence)
+  > the utility's revenue requirement is its operating costs plus its asset base, the capital it invests in
+- Rate-of-return regulation suited a country that needed a capital-intensive network, but its bias toward capital has consequences once technology changes, because the rules were tied more closely to old assets than people realized. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002420|Energy Capital Podcast 24:20]]; mechanism, high confidence)
+  > the [[Averch-Johnson Effect|capital bias]] does have consequences when you have technological change
+- The [[Combined-Cycle Gas Turbine|combined-cycle gas turbine]] of the 1980s was the pivotal change in generation: it made smaller plants competitive with hydro, coal and nuclear and weakened the case for scale, with or without renewables. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002420|Energy Capital Podcast 24:20]]; mechanism, high confidence)
+  > the pivotal technological change was the combined cycle gas turbine in the 1980s
+- Texas has roughly 40 to 50 GW of combined-cycle gas plants, which Lewin describes as all about 25 years old, because investors rushed in with the leading technology when the wholesale market opened. (Doug Lewin, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002641|Energy Capital Podcast 26:41]]; number, medium confidence)
+  > Texas has like 40 to 50 gigawatts of gas combined cycle all 25 years old
+- Digital technology with shared, interoperable standards lowers transaction costs, so different parties can own and run parts of a power system that once had to be integrated from generator to meter. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002825|Energy Capital Podcast 28:25]]; mechanism, high confidence)
+  > that reduces the costs of having different parties actually own and operate the different parts of the system
+- Kiesling's prescription is to quarantine the monopoly: keep regulation for the wires, where scale and scope economies remain, and leave generation and retail to competition, with rules there limited to credit checks, fraud and consumer protection. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002825|Energy Capital Podcast 28:25]]; opinion, medium confidence)
+  > the regulated footprint should shrink to just the wires
+- High [[Electric Reliability Council of Texas|ERCOT]] prices signaled the need for storage and gas peakers, and prices later fell as supply came; Lewin says the gas [[Peaking Power Plant|peaker]] queue was 150% larger than a year before. (Doug Lewin, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003254|Energy Capital Podcast 32:54]]; number, medium confidence)
+  > Our queue for gas peekers is 150 % larger than it was one year ago
+- Distribution has no price discovery in Texas or most states: if a $50 million upgrade is approved, nobody can find out whether managed charging, home batteries and efficiency would do the job for less. Lewin's dollar figures are illustrative. (Doug Lewin, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003447|Energy Capital Podcast 34:47]]; mechanism, medium confidence)
+  > We can't discover if there's an alternative to that $50 million, so we just spend the $50 million
+- A regulator could share savings with a utility that meets a need through distributed resources: if alternatives plus a bonus cost less than the avoided upgrade, customers who do not take part also gain. Lewin recalls a [[Consolidated Edison|Con Edison]] case of this kind. (Doug Lewin, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003447|Energy Capital Podcast 34:47]]; mechanism, medium confidence)
+  > So even the non-participants are benefiting from that
+- Wholesale power markets have produced large consumer and producer gains, in Kiesling's reading of the evidence, and the generator bankruptcies after the gas boom are a feature, since investors rather than ratepayers lost their capital. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003638|Energy Capital Podcast 36:38]]; opinion, medium confidence)
+  > people risk their own capital and not rate payer capital
+- [[PJM Interconnection|PJM]]'s offer price rule, a response to state renewable policies that affected wholesale prices, was unpopular, badly designed and later repealed, but Kiesling says it exposed a real need to pursue policy goals without distorting prices. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003804|Energy Capital Podcast 38:04]]; opinion, medium confidence)
+  > we should figure out ways to implement our policy objectives that don't interfere with prices
+- Texas's wholesale market with a very high price cap is a policy choice, not an absence of policy: it puts investor money at risk instead of ratepayer money, which Lewin believes is one reason Texas costs are lower. (Doug Lewin, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003955|Energy Capital Podcast 39:55]]; opinion, medium confidence)
+  > it puts the investor dollar at risk instead of putting all that burden on the rate payer
+
+## Numbers
+
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Competing electric utilities in Chicago at the turn of the 20th century | like 34 | companies | 1900 | Chicago | Lynne Kiesling | [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t000755\|Energy Capital Podcast 7:55]] |
+| States that adopted the regulated monopoly model within seven or eight years of the first | something like 44 or 45 | states |  | United States | Doug Lewin | [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t001016\|Energy Capital Podcast 10:16]] |
+| Combined-cycle gas capacity in Texas | 40 to 50 | GW | 2025 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002641\|Energy Capital Podcast 26:41]] |
+| Growth in the gas [[Peaking Power Plant\|peaker]] queue over one year | 150 | percent | 2025 | [[Electric Reliability Council of Texas\|ERCOT]] | Doug Lewin | [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003254\|Energy Capital Podcast 32:54]] |
+
+## Mental Models
+
+- **Quarantine the monopoly:** Confine exclusive rights and rate [[Frequency Regulation|regulation]] to the part of a system that is still a [[Natural Monopoly|natural monopoly]], here the wires, and stop the protected business from spreading into generation, retail or other activities where rivals could compete. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002825|Energy Capital Podcast 28:25]])
+- **Regulation is tied to its technology:** Rules written for one class of assets quietly depend on that class. When technology changes in kind, not just in cost, check which assumptions in the rules no longer hold before asking whether firms are misbehaving. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002420|Energy Capital Podcast 24:20]])
+- **Markets as a discovery procedure:** Borrowed from Hayek: nobody knows the right investment in advance, so its value is found by trial and error. What matters is whose capital is lost on the wrong guesses, the investor's or the ratepayer's. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003638|Energy Capital Podcast 36:38]])
+- **Price fidelity:** Prices work as a communication system only if they are not distorted. Judge a subsidy or mandate partly by whether it reaches its goal without garbling the wholesale price that others rely on. (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003804|Energy Capital Podcast 38:04]])
+
+## Disagreements
+
+- **Whether power market arbitrage is harmful:** Buying low and selling high flattens price swings and signals where to invest, so it helps customers over time. Against: Texas legislators who, in Lewin's account, talked about arbitrage as if it were evil (Doug Lewin, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003254|Energy Capital Podcast 32:54]])
+- **Whether customers can handle [[Retail Choice|retail competition]]:** Generation and retail can be competitive if allowed, with [[Frequency Regulation|regulation]] in the background for credit, fraud and consumer protection. Against: A paternalistic view that electricity is too complicated for customers to judge offers (Lynne Kiesling, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t002825|Energy Capital Podcast 28:25]])
+
+## Concepts
+
+- [[Natural Monopoly]]
+- [[Vertically Integrated Utility]]
+- [[Investor-Owned Utility]]
+- [[Regulatory Compact]]
+- [[Municipalization]]
+- [[Cost-of-Service Regulation]]
+- [[Revenue Requirement]]
+- [[Rate Base]]
+- [[Averch-Johnson Effect]]
+- [[Combined-Cycle Gas Turbine]]
+- [[Electricity Restructuring]]
+- [[Functional Unbundling]]
+- [[Retail Choice]]
+- [[Distributed Energy Resource]]
+- [[Performance-Based Regulation]]
+- [[Scarcity Pricing]]
+- [[Energy Arbitrage]]
+- [[Energy-Only Market]]
+- [[Price Formation]]
+- [[Minimum Offer Price Rule]]
+- [[Load Factor]]
+
+## Entities
+
+- [[Electric Reliability Council of Texas]] (market)
+- [[PJM Interconnection]] (market)
+- [[Commonwealth Edison]] (company)
+- [[Consolidated Edison]] (company)
+- [[NRG Energy]] (company)
+- [[Base Power]] (company)
+- American Enterprise Institute (organization)
+- [[Public Utility Regulatory Policies Act]] (law)
+- Lynne Kiesling (person)
+- Doug Lewin (person)
+- Samuel Insull (person)
+- Friedrich Hayek (person)
+
+## Referenced Sources
+
+- [[Power Loss The Origins of Deregulation and Restructuring in the American Electric Utility System|Power Loss: The Origins of Deregulation and Restructuring in the American Electric Utility System]], Richard F. Hirsh (book, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t001635|Energy Capital Podcast 16:35]])
+- Hayek: A Life, 1899-1950, Bruce Caldwell and Hansjoerg Klausinger (book, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003118|Energy Capital Podcast 31:18]])
+- The Invisible Price Tag of Yesterday's [[Frequency Regulation|Regulation]], Lynne Kiesling (other, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t001801|Energy Capital Podcast 18:01]])
+- Markets as Minds, Lynne Kiesling (other, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003043|Energy Capital Podcast 30:43]])
+- The Road to Serfdom, Friedrich Hayek (book, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003118|Energy Capital Podcast 31:18]])
+- Why I Am Not a Conservative, Friedrich Hayek (other, [[Energy Capital Podcast 2025-09-17 Why the Old Utility Business Model Doesn’t Fit Anymore with Lynne (Transcript)#^t003118|Energy Capital Podcast 31:18]])
+
+## Open Questions
+
+- Who would run a competition between a substation and a portfolio of distributed resources, and how would reliability be verified?
+- Do authorized utility returns in fact match a market benchmark? Kiesling says others hold the evidence on that.
+- How much will wind and solar investment in [[Electric Reliability Council of Texas|ERCOT]] change as federal tax credits sunset? Kiesling declines to predict.
+- If wires keep the [[Averch-Johnson Effect|capital bias]] of [[Cost-of-Service Regulation|rate-of-return regulation]], what should replace it inside the quarantined monopoly?

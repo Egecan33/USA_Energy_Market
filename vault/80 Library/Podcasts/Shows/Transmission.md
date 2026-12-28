@@ -4,6 +4,7 @@ title: Transmission
 tier: extended
 hosts:
 - Ed Porter
+- Alejandro de Diego
 publisher: Modo Energy
 pillars:
 - storage-flexibility
@@ -18,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -32,6 +33,7 @@ Battery analytics vendor; recent episodes are mostly European and the feed lists
 ## Hosts
 
 - [[Ed Porter]]
+- [[Alejandro de Diego]]
 
 ## Links
 
@@ -46,7 +48,7 @@ Battery analytics vendor; recent episodes are mostly European and the feed lists
 - Catalogued episodes: 462
 - Episode notes: 63
 - Transcripts: 53
-- Mined episodes: 0
+- Mined episodes: 35
 
 ## Episodes
 

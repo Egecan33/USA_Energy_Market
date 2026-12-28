@@ -300,7 +300,7 @@ Market design now writes options of its own. ISO-NE's day-ahead ancillary schedu
 
 ### Credit at the RTO
 
-[[FERC Order 741]], effective Nov. 26, 2010, requires RTOs to shorten billing and settlement to no more than seven days each, cap [[Unsecured Credit Limit|unsecured credit]] at $50 million per participant, eliminate unsecured credit in FTR markets, protect their netting in a bankruptcy, and set minimum participation criteria. For the netting, the final rule gives four options: become the central counterparty, take a security interest, propose an equivalent, or set credit on gross obligations ([75 FR 65942, P 116-117](https://www.govinfo.gov/content/pkg/FR-2010-10-27/html/2010-27129.htm)). PJM's FTR requirement under [[PJM Attachment Q|Attachment Q]]:
+[[FERC Order 741]], effective Nov. 26, 2010, requires RTOs to shorten billing and settlement to no more than seven days each, cap [[Unsecured Credit Limit|unsecured credit]] at $50 million per participant, eliminate unsecured credit in FTR markets, protect their netting in a bankruptcy, and set minimum participation criteria. For the netting, the final rule gives four options: become the [[Central Counterparty|central counterparty]], take a security interest, propose an equivalent, or set credit on gross obligations ([75 FR 65942, P 116-117](https://www.govinfo.gov/content/pkg/FR-2010-10-27/html/2010-27129.htm)). PJM's FTR requirement under [[PJM Attachment Q|Attachment Q]]:
 
 $$
 CR^{FTR} = \max\left\{\max\left(IM - ARR - MTA,\ 0.10\,MWh\right) - RG,\ 0\right\}

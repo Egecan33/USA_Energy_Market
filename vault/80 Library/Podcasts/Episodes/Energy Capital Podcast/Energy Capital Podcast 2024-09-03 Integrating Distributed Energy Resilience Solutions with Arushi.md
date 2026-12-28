@@ -6,108 +6,177 @@ date: '2024-09-03'
 duration_min: 62
 episode_url: https://www.texasenergyandpower.com/p/integrating-distributed-energy-resilience
 transcript: '[[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)]]'
-status: seed
+guests:
+- Arushi Sharma Frank
+pillars:
+- reliability-resilience
+- storage-flexibility
+- utilities-finance
+- regulation-institutions
+- regional-markets
+tags:
+- pillar/reliability-resilience
+- pillar/storage-flexibility
+- pillar/utilities-finance
+- pillar/regulation-institutions
+- pillar/regional-markets
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2024-09-03 · [Listen](https://www.texasenergyandpower.com/p/integrating-distributed-energy-resilience) · [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)|Transcript]]
+> After Hurricane Beryl, Arushi Sharma Frank argues that Texas should judge utility resilience spending in one place, and treat home and mobile batteries as system assets, not as a last resort.
 
-There aren't many [[Grid Strategies|grid strategies]] that increase reliability, resiliency, affordability, and sustainability. While many strategies may address one or two of these factors – perhaps even three – distributed energy resources uniquely check all four boxes. After Hurricane Beryl, Texans, including policymakers, were left questioning how such a disaster could happen again, especially so soon after [[Winter Storm Uri]]. The pain, suffering, and even loss of life were profound and, tragically, avoidable.
+[[Energy Capital Podcast]] · 2024-09-03 · Guests: [[Arushi Sharma Frank]] (Founder; former vice chair of the Texas [[Aggregate Distributed Energy Resource|ADER]] Task Force, Luminary Strategies) · [Listen](https://www.texasenergyandpower.com/p/integrating-distributed-energy-resilience) · [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)|Transcript]]
 
-My guest this week is Arushi Sharma Frank. Arushi is one of the smartest people on energy and energy policy, with a particularly deep expertise in distributed energy resources and [[Virtual Power Plant|virtual power plants]]. She brings a holistic view of energy systems, energy law, and how distributed solutions fit in with the whole.
+## Summary
 
-Arushi is the founder of Luminary Strategies, a DC-based firm advising US and international electric service companies and energy system technology providers. Beyond her national work, Arushi has deep ties to Texas over several energy career positions. She led [[Tesla]]'s strategic market entry in Texas, when the company launched its first  US wholesale and retail energy businesses here from 2020 to 2024. She pioneered various [[Electric Reliability Council of Texas|ERCOT]] frameworks for grid integrated virtual power plants and Tesla Megapack. And she was a key architect in the creation of the [[Public Utility Commission|PUC]]’s Texas [[Aggregate Distributed Energy Resource|ADER]] or Aggregated [[Distributed Energy Resource]] pilot in her former role as Task Force Vice Chair.
+Doug Lewin interviews Arushi Sharma Frank, who built [[Tesla]]'s energy policy work in Texas and was vice chair of the state's task force on aggregated distributed resources, weeks after Hurricane Beryl left Houston without power. She expects small batteries to grow first on the distribution system, because transmission and large interconnections are slow and costly. On [[CenterPoint Energy|CenterPoint]], she says real improvement takes years and points to Florida, where utilities file storm protection plans on a three-year cycle and compare each hurricane with the last. Texas has no such benchmark, and splits distribution, efficiency, mobile generation and resilience spending among separate filings, so nobody can see whether one program avoids the cost of another. Lewin suggests that Texas's split between wires and generation helps customers own backup. She turns this around: [[Vertically Integrated Utility|vertically integrated utilities]] such as [[Green Mountain Energy|Green Mountain]] Power moved first, because one owner captures every benefit of a battery, while in Texas the value is divided among companies that must cooperate. Her disaster priorities are survivable indoor temperatures first and continuity of service second. She says mobile solar and storage worked in Puerto Rico and in Fayette County, Texas, where fuel generators failed, and that [[Storage Duration|battery duration]] depends on which loads people keep on. She ends with the pilot for aggregated resources: it pays for stored power and gives utilities their first view of batteries they do not own, but city permits and other barriers still raise the cost for customers.
 
-In this episode, Arushi and I explored the rapidly changing landscape of energy storage and its impact on the ERCOT grid. We dove into the nuances of regulatory work and discussed how to meet the resiliency challenges caused by severe storms. Arushi shared her thoughts on how different regulatory structures shape the deployment of [[Behind-the-Meter Solar|distributed solar]] and energy solutions. And we also got into the expanding role of community solar and storage.
+## Why It Matters
 
-I hope you enjoy the episode. Timestamps, show notes, details on events where you can find Arushi this fall, and the transcript are below.
+It connects storm resilience with rate cases and market design, and explains why the same battery is worth more to a [[Vertically Integrated Utility|vertically integrated utility]] than to any one company in Texas. The filing-by-filing map of [[CenterPoint Energy|CenterPoint]]'s spending is useful for anyone who follows Texas utility [[Frequency Regulation|regulation]]. Sharma Frank advises storage and technology companies and formerly worked for [[Tesla]], so her comparisons with fuel generators deserve a check against outage data.
 
-Please don’t forget to like, share, subscribe, and leave a five-star review wherever you get your podcasts.
+## Episode Map
 
-The Texas Energy and Power Newsletter is a reader-supported publication. To receive new posts and support my work, consider becoming a free or paid subscriber.
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0010|¶10]] **Where storage shows up first:** Slow transmission and queues push new storage onto the distribution system and into homes.
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0013|¶13]] **Lessons from Florida for [[CenterPoint Energy|CenterPoint]]:** Storm protection plans compare utility performance between hurricanes; Texas has no equivalent.
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0026|¶26]] **Which utility structure favors distributed storage:** Lewin favors the Texas split; Sharma Frank says integrated utilities have led because one owner sees all the value.
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0031|¶31]] **Spending spread across filings:** Separate Texas proceedings hide trade-offs that an omnibus or grid modernization plan would show.
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0040|¶40]] **Disaster goals: habitability, then service:** Passive survivability is the first goal, continuity of service the second.
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0042|¶42]] **Mobile solar and storage:** First responders used mobile units where [[Reciprocating Internal Combustion Engine|reciprocating engine]] generators had failed.
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0046|¶46]] **Community storage and private wires:** Australia's community batteries, retail wheeling and private use networks compared.
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0050|¶50]] **How long a battery lasts:** Duration depends on the loads that stay on, not only on the market rating of two or four hours.
+- [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0056|¶56]] **What the [[Aggregate Distributed Energy Resource|ADER pilot]] is for:** Payment for home batteries and visibility for utilities that do not own them.
 
-Timestamps
+## Key Claims
 
-3:00 - Arushi’s background and her connection to Texas
+- Small batteries in Texas will probably grow first on the distribution system and in homes, because large front-of-the-meter projects face costly transmission and long [[Interconnection|interconnection]] queues. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0010|Energy Capital Podcast ¶10]]; opinion, medium confidence)
+  > we’ll capture it as quickly as possible by investing on it on the distribution system
+- [[Real-Time Co-Optimization|Real-time co-optimization]] in [[Electric Reliability Council of Texas|ERCOT]] adds liquidity, which brings prices closer to perfect competition and leaves less profit for each battery, so it will influence battery location and duration. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0011|Energy Capital Podcast ¶11]]; mechanism, medium confidence)
+  > when there’s more liquidity, we get closer and closer to perfect competition
+- Texas had about 7 to 8 GW of utility-scale storage in September 2024 but only around 500 MW behind the meter, by Doug Lewin's estimate. (Doug Lewin, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0012|Energy Capital Podcast ¶12]]; number, medium confidence)
+  > I think we’re up to seven or eight gigawatts of the front of the meter
+- Florida requires utilities to file storm protection plans at least every three years, and to compare how the grid performed in each storm with earlier ones, as [[Florida Power & Light]] did for Irma in 2017 against Wilma in 2005. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0014|Energy Capital Podcast ¶14]]; fact, high confidence)
+  > they had benchmarked the performance to respond to Irma against Wilma
+- Texas had no public program in 2024 that required a utility to compare its performance between one storm and the next. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0022|Energy Capital Podcast ¶22]]; fact, medium confidence)
+  > I haven’t seen a storm to storm benchmark from a public utility program
+- A single storm plan covering inspections, line hardening, vegetation and substation flooding lets a regulator see the lowest-cost, highest-value use of each dollar without designing new performance-based rates. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0024|Energy Capital Podcast ¶24]]; mechanism, medium confidence)
+  > you have to be able to show the least cost, highest value investment of your CapEx
+- [[CenterPoint Energy|CenterPoint]] leased large mobile generators for about $800 million, which Lewin thinks would have done more good if used to help customers connect their own backup power. (Doug Lewin, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0026|Energy Capital Podcast ¶26]]; number, high confidence)
+  > mobile generators that CenterPoint leased for $800 million
+- [[Vertically Integrated Utility|Vertically integrated utilities]], not competitive markets such as Texas, have paid most fully for distributed batteries; [[Green Mountain Energy|Green Mountain]] Power in Vermont was the first to offer incentives covering the upfront cost or a battery lease. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0028|Energy Capital Podcast ¶28]]; fact, medium confidence)
+  > is actually vertically integrated utilities. It is not a market like Texas, period
+- A battery near load has generation, wires and backup value. An integrated utility can capture all of it as [[Avoided Cost|avoided cost]], while in Texas the value is split among a retailer, a wires company and the customer, who must cooperate. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0030|Energy Capital Podcast ¶30]]; mechanism, high confidence)
+  > there’s one entity in charge of the value proposition and the avoided cost proposition of that resource in multiple uses
+- CenterPoint's related spending sits in four separate filings: distribution cost recovery, a battery pilot under energy efficiency, mobile generation under Texas law 39.918, and a resiliency plan, with no plan that joins them. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0031|Energy Capital Podcast ¶31]]; fact, high confidence)
+  > What you don’t have yet is a grid modernization plan or distribution investment plan
+- An integrated plan would show whether a program that puts batteries in 3,000 homes avoids a distribution upgrade, and let the savings go to hardening the lines that failed most in Hurricane Beryl. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0037|Energy Capital Podcast ¶37]]; mechanism, medium confidence)
+  > What’s that going to do to the avoided cost of upgrading your distribution system in that area
+- Disaster planning should put passive survivability first, meaning a home stays habitable when heating or cooling fails, and continuity of electric service second. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0040|Energy Capital Podcast ¶40]]; opinion, high confidence)
+  > Passive survivability means the ability to maintain habitable conditions in the event of heating and cooling losses
+- First responders in Texas and Puerto Rico moved to mobile solar and battery cabinets after [[Reciprocating Internal Combustion Engine|reciprocating engine]] generators failed them in disasters, including the emergency manager of Fayette County, Texas. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0042|Energy Capital Podcast ¶42]]; fact, medium confidence)
+  > the reason he got it is because his other resources were failing
+- A battery works like a tank: how long it lasts depends on how fast loads draw from it, while a fuel generator must be sized closely to its load, which is why emergency sites need several generator sizes. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0050|Energy Capital Podcast ¶50]]; mechanism, high confidence)
+  > how fast you drink from the tank is what determines how long it will last
+- People misjudge home backup because news about ERCOT describes two- and four-hour batteries; a household that runs one room and one air conditioner can stretch the same battery about four times as long. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0052|Energy Capital Podcast ¶52]]; mechanism, medium confidence)
+  > I’m sitting in one room with my kids with one fan or one air conditioner on and that battery is going to last me four times as long
+- The mix of gas, solar and storage at critical sites should follow the value of losing each load: sites with life-saving functions justify more redundancy, others can share mobile solar and storage. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0054|Energy Capital Podcast ¶54]]; opinion, medium confidence)
+  > then you’re going to want to put a lot more redundancy at that site
+- The Texas [[Aggregate Distributed Energy Resource|ADER pilot]] started from the view that customers who bought batteries for outages after [[Winter Storm Uri]] should also be paid a market price for the power they can send back to the grid. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0056|Energy Capital Podcast ¶56]]; fact, high confidence)
+  > why is it that you can’t turn around and get a price [[Signal Energy|signal]] from the market for what that power is actually worth
+- Registration details in the ADER pilot give Texas wires utilities their first data on batteries they do not own, which they can use to predict flows and plan distribution investment. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0057|Energy Capital Podcast ¶57]]; mechanism, high confidence)
+  > see batteries they do not own as system planning assets and risks
+- Texas customers face about a dozen barriers between them and a [[Behind-the-Meter Storage|home battery]], many of them in city permitting and local code approval, not only in market rules or interconnection cost. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0058|Energy Capital Podcast ¶58]]; fact, medium confidence)
+  > It’s not just a market barrier. It’s not just interconnection cost
+- Utilities should stop treating [[Behind-the-Meter Solar|distributed solar]] and storage as a threat to [[Rate Base|rate base]], because customer demand for resilience gives a reason to invest in the neglected last mile of the grid. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0062|Energy Capital Podcast ¶62]]; opinion, medium confidence)
+  > we have to stop looking at distributed energy penetration as eroding utility rate base
 
-6:00 - Arushi’s mindset for working in regulatory spaces
+## Numbers
 
-10:00 - How is storage changing the dynamic in the ERCOT grid
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[Battery Energy Storage System\|Utility-scale battery]] storage | 7 to 8 | GW | 2024-09 | Texas | Doug Lewin | [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0012\|Energy Capital Podcast ¶12]] |
+| [[Behind-the-Meter Storage\|Behind-the-meter battery]] storage | about 500 | MW | 2024-09 | Texas | Doug Lewin | [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0012\|Energy Capital Podcast ¶12]] |
+| [[CenterPoint Energy\|CenterPoint]] mobile generator lease | 800 | million $ | 2024 | Texas | Doug Lewin | [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0026\|Energy Capital Podcast ¶26]] |
+| Minimum cycle for Florida storm protection plans | 3 | years | 2022 | Florida | Arushi Sharma Frank | [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0014\|Energy Capital Podcast ¶14]] |
+| Utility operators, each with its own distribution system | over 3,300 | utilities | 2024 | United States | Arushi Sharma Frank | [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0062\|Energy Capital Podcast ¶62]] |
+| Example daily use of an average Texas home | 32 | kWh/day | 2024 | Texas | Arushi Sharma Frank | [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0052\|Energy Capital Podcast ¶52]] |
+| [[Behind-the-Meter Solar\|Distributed solar]] and storage in Australia relative to Texas | about 10 | times | 2024 | Australia | Doug Lewin | [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0061\|Energy Capital Podcast ¶61]] |
 
-14:00 - [[CenterPoint Energy|CenterPoint]]’s response to Beryl; Storm Protection Plans and cross state comparisons
+## Mental Models
 
-21:00 - [[Vertically Integrated Utility|Vertically integrated utilities]] vs competitive [[Energy-Only Market|energy-only market]] and their relationship to distributed storage and energy being deployed
+- **One owner, whole value stack:** An asset with several kinds of value is built sooner when one party can count all of them. Splitting an industry creates competition but also splits the value, so it needs a deliberate way to add the pieces back together. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0030|Energy Capital Podcast ¶30]])
+- **Benchmark storm against storm:** Measure resilience spending by comparing outages, poles and restoration time in one storm with the previous similar one. The measure rewards results and exposes money that changed nothing. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0014|Energy Capital Podcast ¶14]])
+- **The battery as a drinking tank:** Market duration describes how long a battery lasts at full output. In an outage the user sets the draw, so the better question is which loads matter and for how long. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0050|Energy Capital Podcast ¶50]])
+- **Match redundancy to the cost of failure:** Give each site backup in proportion to the harm from losing it, and make part of the fleet mobile so it can move to the next site. Equal backup everywhere wastes money. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0054|Energy Capital Podcast ¶54]])
 
-25:30 - Purpose of different plans and their different goals; importance of integrated, grid modernization and distribution infrastructure investment plans
+## Predictions
 
-34:00 - Continuity of service and passive survivability; top priorities in disaster planning
+- [ ] Hurricane Beryl will drive much more investment in storage and backup generators in the Houston area. (Doug Lewin, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0012|Energy Capital Podcast ¶12]])
+  > I think it is going to drive a lot more investment in storage and backup generators of all different kinds
+- [ ] Community resilience projects with distribution-connected storage will attract massive investment. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0011|Energy Capital Podcast ¶11]])
+  > I think there’s going to be massive investment in community resiliency with storage
+- [ ] Texas retailers will lend or lease batteries to customers as the [[Aggregate Distributed Energy Resource|ADER]] market design matures. (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0058|Energy Capital Podcast ¶58]])
+  > in the future we’ll have more incentive to tell our customers like, yeah, we’ll loan you a battery
 
-37:30 - How mobile solar and batteries are being implemented as resilience solutions in other places in the US
+## Disagreements
 
-40:20 - Community solar and storage; retail wheeling; PUNs
+- **Which utility model is better for distributed storage:** [[Vertically Integrated Utility|Vertically integrated utilities]] have led because one entity can count every benefit of the battery. Against: Doug Lewin's view that the Texas split between wires and generation makes customer-owned backup easier than in Florida (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0030|Energy Capital Podcast ¶30]])
+- **Whether solar and storage can replace fuel generators in long outages:** They can, because the load is chosen by the user and the battery recharges daily, as Fayette County found during Uri. Against: The common objection that a battery would have to be too large to be economic [[Around-the-Clock Strip|around the clock]] (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0050|Energy Capital Podcast ¶50]])
+- **Distributed resources and utility revenue:** Solar with batteries creates a reason to invest in distribution and should not be seen as lost [[Rate Base|rate base]]. Against: Utilities that view distributed energy as erosion of rate base (Arushi Sharma Frank, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0062|Energy Capital Podcast ¶62]])
 
-44:00 - Effectiveness of [[Hybrid Power Plant|solar plus storage]] vs diesel or gas generator backups
+## Concepts
 
-48:30 - Texas Power Promise and the efficacy of requiring a mix of solar, storage, and natural gas for microgrids
+- [[Distributed Energy Resource]]
+- [[Behind-the-Meter Storage]]
+- [[Battery Energy Storage System]]
+- [[Interconnection Queue]]
+- [[Real-Time Co-Optimization]]
+- Storm Protection Plan
+- [[System Resiliency Plan]]
+- [[Grid Resilience]]
+- [[Performance-Based Regulation]]
+- [[Transmission and Distribution Utility]]
+- [[Vertically Integrated Utility]]
+- [[Revenue Stacking]]
+- [[Avoided Cost]]
+- Passive Survivability
+- [[Storage Duration]]
+- [[Value of Lost Load]]
+- [[Aggregate Distributed Energy Resource]]
+- [[Virtual Power Plant]]
+- [[Rate Base]]
 
-52:00 - Economic value of resilience and the work of Texas’ ADER Task Force
+## Entities
 
-58:00 - Texas is way behind on DERs but there is hope; how underinvestment in distribution grids can be overcome
+- [[CenterPoint Energy]] (company)
+- [[Florida Power & Light]] (company)
+- [[Green Mountain Energy|Green Mountain]] Power (company)
+- [[Tesla]] (company)
+- [[Xcel Energy]] (company)
+- [[Public Utility Commission of Texas]] (agency)
+- [[Electric Reliability Council of Texas]] (market)
+- Hurricane Beryl (event)
+- [[Winter Storm Uri]] (event)
+- Arushi Sharma Frank (person)
+- Doug Lewin (person)
+- Jason Ryan (person)
 
-Show Notes
+## Referenced Sources
 
-ADER filing from Arushi Sharma Frank
+- [[Aggregate Distributed Energy Resource|ADER]] Task Force docket filing on barriers to customer batteries, Arushi Sharma Frank (other, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0058|Energy Capital Podcast ¶58]])
+- [[Regulatory Assistance Project]] paper on the layers of value from energy efficiency and distributed resources, Regulatory Assistance Project (paper, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0055|Energy Capital Podcast ¶55]])
+- [[RMI]] chart of [[Battery Energy Storage System|battery storage]] services, RMI (report, [[Energy Capital Podcast 2024-09-03 Integrating Distributed Energy Resilience Solutions with Arushi (Transcript)#^p0030|Energy Capital Podcast ¶30]])
 
-Craig Moreau, Chief of Emergency Management and Homeland Security, Fayette County, speaking at [[Clean Energy States Alliance]], speaking on his experience with mobile resilient power systems.
+## Open Questions
 
-Teaching Substack:
-
-Luminary Strategies Substack:
-
-Luminary Strategies: Powering Everywhere with DERs Newsletter; Powering Texas with DERs Newsletter
-
-@ArushiSF on Twitter / X
-
-Places Arushi will be speaking this fall:
-
-Houston Energy & Climate Week 2024 - Sponsored by Greentown Labs: Climatetech Innovation Festival (September 11, 2024 9:30a - Register Here).
-
-Houston Energy & Climate Week 2024 - Sponsored by Abundance Institute, Edge Zero:  Cleantech Office Hours: VPPs & Distribution Grids (September 11, 2 pm, Register Here).
-
-University of Texas: Kay Bailey Hutchinson Energy Center: Power Up Series, Seminar 1, Behind the Scenes at ERCOT, Sept. 17, 2024, Register Here (UT Students).
-
-New York Climate Week 2024 -  Sponsored by EcoSuite and [[Mission data Coalition|Mission:Data]]: Overcoming Clean Energy Friction September 26, 2024 5 pm - Request to Join Here.)
-
-DERVOS 2024:
-
-Thanks for reading The Texas Energy and Power Newsletter! This post is public so feel free to share it.
-
-Transcript:
-
-Doug Lewin
-
-Arushi Sharma Frank, welcome to the Energy Capital Podcast. So great to have you.
-
-Arushi Sharma Frank
-
-Thank you, thrilled to be here.
-
-Doug Lewin
-
-We've been talking about this for a while. Glad we made it happen. You have such a great perspective on the things going on in Texas. You've been deeply involved in a lot of the good things happening in Texas. Why don't we just start, just share with our audience just briefly, if you would, kind of who you are, background, your career, your work in advocacy, and specifically the connection to Texas.
-
-Arushi Sharma Frank
-
-Yeah, absolutely. So I started my energy career right out of law school, actually during law school at the [[American Gas Association]] (AGA) in Washington, DC. And one of the most important and fabulous elements of starting your energy career in a trade association is that instead of inheriting the knowledge base for one company, you inherit the capacity from that experience of learning a whole system. You learn the production, the distribution, the transmission, the [[Rate Design|rate design]], the cost recovery, the safety, the [[Frequency Regulation|regulation]], all of those aspects. And doing so for instead of one or two companies, but for a couple hundred companies. It really opens your mind and it opened my mind to be very intentional about having a diverse career so that I could be the best at anything I could possibly do to create sustainable and positive change and innovation for our industry.
-
-So I've been coming to Texas since that job. I was in charge at AGA among other things for creating the Knowledge Center and DC, Washington DC advocacy platform for responsible [[Horizontal Well|horizontal drilling]] and [[Hydraulic Fracturing|hydraulic fracturing]], which are the two technologies that enabled the shale gas boom. And I started coming to Texas at that point. Spent a lot of time in Fort Worth, Dallas, and moving on in my career, moving from representing gas utilities to the [[Independent Power Producer|IPPs]], the independent power producers, the generators. And then going in-house to [[Exelon]]. This is before the spin-off in 2016 to 2019. And working very directly with generation operations providers. So the folks who actually operate the nuclear and the conventional thermal power fleet, the folks who actually are out there on the wind operation sites, the folks trying to figure out net power in Texas. I'm actually the person that filed Net Power's, power generation company, filing at the PUC. It's my name on the bottom. So I've got a weird connection to a lot of things in Texas.
-
-All of that really set me up for the job that I most recently did before starting my own firm. And that was to create an energy advocacy presence for Tesla when they moved their headquarters to Texas in 2020. So that's the cycle. And it's taken me through what I like to call the chakra of energy systems. And all the advocacy work that goes on top of that is very, very much fundamentally grounded in figuring out, these are the first principles of how the technologies work in our life. How do you build the solutions on top of them that enable us to get the best value out of them?
-
-Doug Lewin
-
-So your work at Tesla, when we'll talk about this in the course of the conversation, led to some really groundbreaking work at the PUC with the Aggregated Distributed Energy Resource Task F…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- Will the Texas commission require utilities to compare outage performance between storms, as Florida does?
+- How much distribution spending could customer batteries avoid in [[CenterPoint Energy|CenterPoint]]'s territory, and who would receive the saving?
+- What payment for resilience, beyond energy and [[Ancillary Service|ancillary services]], could the [[Aggregate Distributed Energy Resource|ADER pilot]] support?
+- How did mobile solar and storage perform against diesel and gas generators in measured outage hours during Beryl?
+- What did the $800 million of leased mobile generation deliver to CenterPoint customers in Beryl?

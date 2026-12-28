@@ -18,7 +18,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -46,7 +46,7 @@ Long-running panel on the grid, power demand and policy, recently on transmissio
 - Catalogued episodes: 594
 - Episode notes: 67
 - Transcripts: 67
-- Mined episodes: 10
+- Mined episodes: 67
 
 ## Episodes
 

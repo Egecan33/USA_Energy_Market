@@ -3,6 +3,7 @@ type: show
 title: Energy Evolution
 tier: extended
 hosts:
+- Dan Testa
 - Eklavya Gupte
 publisher: S&P Global Energy
 pillars:
@@ -18,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -31,6 +32,7 @@ Price reporter's editorial voice with policymaker and industry guests.
 
 ## Hosts
 
+- [[Dan Testa]]
 - [[Eklavya Gupte]]
 
 ## Links
@@ -45,7 +47,7 @@ Price reporter's editorial voice with policymaker and industry guests.
 - Catalogued episodes: 375
 - Episode notes: 15
 - Transcripts: 15
-- Mined episodes: 0
+- Mined episodes: 11
 
 ## Episodes
 

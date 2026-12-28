@@ -6,92 +6,177 @@ date: '2023-05-12'
 duration_min: 49
 episode_url: https://www.volts.wtf/p/volts-podcast-when-transmission-planning
 transcript: '[[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)]]'
-status: seed
+guests:
+- Lauren Azar
+pillars:
+- transmission-interconnection
+- regional-markets
+- regulation-institutions
+- utilities-finance
+tags:
+- pillar/transmission-interconnection
+- pillar/regional-markets
+- pillar/regulation-institutions
+- pillar/utilities-finance
+signal: 4
+sources:
+- '[[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Volts]] · 2023-05-12 · [Listen](https://www.volts.wtf/p/volts-podcast-when-transmission-planning) · [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)|Transcript]]
+> Attorney Lauren Azar explains how [[Midcontinent Independent System Operator|MISO]] approved a $10 billion long-range transmission plan: plan for 20-year scenarios, settle cost sharing early, and expect resistance from utilities whose own plants would run less.
 
-A long-range transmission plan just announced by the [[Midcontinent Independent System Operator]], or MISO, lays out a roadmap for $10 billion worth of investment in some 2,000 miles of new transmission lines, potentially unlocking more than 50 gigawatts of renewable energy. In this episode, attorney Lauren Azar celebrates this win and traces the years of work and advocacy that went into it.
+[[Volts]] · 2023-05-12 · Guests: [[Lauren Azar]] (Attorney and consultant; former commissioner, Wisconsin [[Public Utility Commission|Public Service Commission]]; former senior adviser to the US Secretary of Energy; former president, [[Organization of MISO States]]) · [Listen](https://www.volts.wtf/p/volts-podcast-when-transmission-planning) · [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)|Transcript]]
 
-(PDF transcript)
+## Summary
 
-(Active transcript)
+Lauren Azar, a former Wisconsin utility commissioner who has worked with the environmental sector in [[Midcontinent Independent System Operator|MISO]]'s process, explains the first tranche of its Long Range Transmission Plan: 18 lines, about 2,000 miles and $10 billion. MISO builds hypothetical worlds 20 years out and looks for lines that serve both a mild and an aggressive one, though this portfolio used only the mildest, which disappointed her. She sorts opponents into four groups. Integrated utilities lose money when cheaper imports idle their plants. Some utilities prefer costly generators to cheap lines because profit follows [[Rate Base|rate base]]. Large consumers want low costs now. Others object on political grounds. Supporters include transmission-only companies, developers, environmental groups and, this time, state regulators. On cost, MISO reused the rule from its 2011 [[Multi-Value Project|Multi-Value Projects]], a postage stamp that spreads cost by usage, and each zone is estimated to save at least $2.1 for every dollar over 20 years. MISO South wants cost matched to specific benefits, which she thinks suits small lines but is less accurate for regional ones. Only about $1 billion is likely to go to competitive bidding, which she accepts as a trade for speed, since approvals and land take most of the ten years a US line needs. She is confident in the lines because nearly all of the 2011 projects are in service, but notes that MISO South has long pushed back on regional lines. She ends by calling US transmission rules a patchwork that only Congress can replace.
 
-Text transcript:
+## Why It Matters
 
-David Roberts
+It is a clear account, from someone who led the earlier cost allocation work, of why utilities can oppose lines that save their customers money and why agreeing the cost rule early matters. Azar advocates for transmission and works with the environmental sector, and the opponents she describes were not on the show. Remarks in the episode place it in 2022, soon after the plan was approved, although the catalog date is May 2023, so its timetable for later tranches and for the federal rule should be read from that year.
 
-Volts subscribers are well aware that the US, like most places, badly needs more long-distance power lines. Such lines unlock the potential of regions where renewable energy is abundant but people are scarce. They lower system costs for all customers on the grid. They make the grid more reliable and resilient.
+## Episode Map
 
-However, it is incredibly difficult to build these lines. The process is a bureaucratic tangle, with ubiquitous controversies over how to allocate costs and benefits, and the pace of building is woefully short of what will be needed to help the US hit its carbon emissions targets.
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0005|¶5]] **What [[Midcontinent Independent System Operator|MISO]] does:** MISO runs the grid and energy market from Manitoba to Louisiana and must plan transmission.
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0007|¶7]] **Planning with futures:** Scenarios 20 years out bound the plan; the first tranche used only the mildest one, and three more tranches follow.
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0017|¶17]] **Who opposes new lines:** Four groups: utilities protecting plants, utilities protecting [[Rate Base|rate base]], large consumers and political opponents.
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0043|¶43]] **Who supports them:** Transmission owners, developers, environmental groups and state regulators backed this portfolio.
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0047|¶47]] **Competition against speed:** About a tenth of the cost is likely to be bid out, which Azar accepts as a middle road.
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0055|¶55]] **Who pays:** MISO reused the postage stamp rule of its [[Multi-Value Project|Multi-Value Projects]]; MISO South wants a finer split.
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0074|¶74]] **From plan to lines:** Utilities now seek state approvals; many veto points remain, but the 2011 projects set a good record.
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0084|¶84]] **Later tranches and MISO South:** Tranche 2 repeats the north, Tranche 3 meets southern resistance and Tranche 4 links the two.
+- [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0102|¶102]] **Beyond MISO:** Joint planning with [[Southwest Power Pool|SPP]], a federal rule on scenario planning and the need for action by Congress.
 
-But a ray of sunshine pierced that generally gloomy situation last week, when the [[Independent Market Monitor|market monitor]] of the midwest wholesale electricity market — the Midcontinent Independent System Operator, or MISO — announced the results of its Long-Range Transmission Planning Initiative. It laid out a roadmap that would involve $10 billion worth of investment in some 2,000 miles of new transmission lines, which MISO anticipates could unlock more than 50 gigawatts of pent-up renewable energy.
+## Key Claims
 
-To someone like me, so accustomed to stories of failure around transmission, it came as a bit of a bolt from the blue. But it is, in fact, the result of years of long, steady work by advocates, stakeholders, and experts — including my guest today.
+- [[Midcontinent Independent System Operator|MISO]]'s first long-range transmission tranche calls for some 2,000 miles of new lines at $10 billion, and MISO expects it could unlock more than 50 GW of renewable energy. (David Roberts, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0001|Volts ¶1]]; number, high confidence)
+  > $10 billion worth of investment in some 2,000 miles of new transmission lines, which MISO anticipates could unlock more than 50 gigawatts
+- MISO plans long-range transmission by building hypothetical worlds 20 years out, usually one mild and one aggressive, and then designing lines that would work in both. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0007|Volts ¶7]]; mechanism, high confidence)
+  > you try to then design solutions that would work in both of those bookends
+- MISO's first long-range tranche was based only on Future 1, the scenario in which utilities and states meet their stated goals. Azar found that disappointing. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0009|Volts ¶9]]; fact, high confidence)
+  > the portfolio that was approved last week, unfortunately, was only based on "Future 1"
+- Utilities that own both plants and lines can lose from new regional transmission, because cheaper outside power is chosen in the energy market and leaves their less efficient coal and gas units idle. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0017|Volts ¶17]]; mechanism, high confidence)
+  > if they have inefficient generators, those generators do not run because lower cost, as an example, renewables will be selected
+- Some utilities prefer generators to transmission because profit follows [[Rate Base|rate base]] and generators cost more to build. Better regional links also weaken their case to regulators for new plants of their own. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0027|Volts ¶27]]; mechanism, medium confidence)
+  > So they want to build the expensive generators. They don't want the cheap transmission
+- Large power consumers often resist new transmission because they judge it by cost today and not by savings after a line is built in ten years. Azar suspects, without having studied it, that pressure for short-term profit plays a part. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0031|Volts ¶31]]; opinion, medium confidence)
+  > mostly interested in ensuring costs stay low today, even if it's going to save the money tomorrow
+- Transmission-only utilities such as [[Investment Tax Credit|ITC]] and [[Available Transfer Capability|ATC]] in MISO have no plants to protect, so they lack the conflict of interest that integrated utilities have over new regional lines. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0049|Volts ¶49]]; mechanism, high confidence)
+  > they do not have that misalignment of interest, that we had talked about earlier, because all they're doing is transmission
+- Azar understands, subject to checking, that about $1 billion of the $10 billion in MISO's first tranche would go to competitive bidding. She sees this as a fair trade, since bidding out everything would slow the build. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0049|Volts ¶49]]; number, medium confidence)
+  > about $1 billion of the $10 billion in costs for the [[Long Range Transmission Planning|LRTP]] Tranche 1 would be put out to competitive bid
+- A US transmission line takes about ten years from announcement to service, but only two to three of them are construction. The rest goes to regulatory approvals and land. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0053|Volts ¶53]]; mechanism, high confidence)
+  > Once you get all the approvals you needed and all the land that you need, it takes two to three years to build these lines
+- MISO worked on cost allocation alongside the plan from 2020, and [[Federal Energy Regulatory Commission|FERC]] approved using the rule from its 2011 [[Multi-Value Project|Multi-Value Projects]] for the new lines with one change. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0055|Volts ¶55]]; fact, high confidence)
+  > MISO got approval from FERC to apply the [[Mountain Valley Pipeline|MVP]] tariff
+- Under a postage stamp rule the cost of a regional line is spread over all beneficiaries by their share of electricity use, so a utility with more load pays more. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0062|Volts ¶62]]; mechanism, high confidence)
+  > the costs are spread broadly based on usage
+- Every one of the seven MISO zones that share the cost of the first tranche is estimated to save $2.1 to $4.4 for each dollar spent, counted over 20 years, while the lines last 60 to 80. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0064|Volts ¶64]]; number, high confidence)
+  > So for every $1 spent in that zone, they will save $2.1. The highest every dollar spent will save $4.4
+- MISO South prefers to charge for transmission by each area's specific benefits. Azar says that fits small lines built to relieve [[Transmission Congestion|congestion]], but for large regional lines a finer split gives a less accurate result. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0072|Volts ¶72]]; opinion, medium confidence)
+  > going more granular in your cost allocation actually leads to less accurate cost allocation
+- All but one of the roughly 17 Multi-Value Projects that MISO approved in 2011 were in service when Azar spoke, and the last was under construction and in litigation. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0080|Volts ¶80]]; fact, high confidence)
+  > all but one of them are already in service, and the one that's not in service is under construction but is in litigation
+- Whether a transmission line can acquire land depends on the state: in Iowa it relies heavily on local approvals, while in Wisconsin state approval alone is enough. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0080|Volts ¶80]]; fact, high confidence)
+  > In Wisconsin, you only have to get the state approval in order to obtain the land that you need
+- FERC allows only one [[Transmission Cost Allocation|cost allocation method]] for each transmission project type, so any new rule agreed with MISO South would also have to apply in [[MISO North and Central|MISO North]] for long-range projects. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0098|Volts ¶98]]; mechanism, high confidence)
+  > for any specific single project type, you can only have the same cost allocation
+- Azar argues that MISO South needs transmission more than the rest of MISO because of its extreme weather, and that more lines would have saved lives in [[Winter Storm Uri]]. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0096|Volts ¶96]]; opinion, low confidence)
+  > if they had more transmission, they would not have lost as many lives
+- A stronger link between northern and southern MISO would let southern solar balance northern wind, and Azar says some southern regulators already recognize this. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0100|Volts ¶100]]; mechanism, medium confidence)
+  > their development of solar in MISO South will be nicely balanced by the wind in MISO North
+- [[Interconnection Queue|Interconnection queue]] delays along the seam between MISO and [[Southwest Power Pool|SPP]], which crosses some of the best US wind areas, pushed the two operators into serious joint planning, and they agreed to repeat it at least every two years. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0106|Volts ¶106]]; fact, high confidence)
+  > started doing serious [[Interregional Transmission Planning|interregional transmission planning]] based on their interconnection queue delays
+- US transmission policy is a patchwork that needs action by Congress, in Azar's view. Unless federal money pays for much of it, states must be at the table, because power cost affects their economic development. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0124|Volts ¶124]]; opinion, medium confidence)
+  > it just continues to be a patchwork, and we just continue to put new patches on it
 
-Lauren Azar is a longtime attorney and consultant working in the electricity industry. During her time as a lawyer, she has also worked as a senior advisor to the US secretary of energy on electricity grid issues, a commissioner on the Wisconsin [[Public Utility Commission|Public Service Commission]], and president of the [[Organization of MISO States]], which was deeply involved in the last round of transmission planning in MISO. There's nobody in a better position to explain what has just happened in MISO and what it means for the larger field of transmission planning, so I'm extremely excited to welcome her on to the pod today.
+## Numbers
 
-Lauren Azar, thank you for coming to Volts.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Cost of [[Midcontinent Independent System Operator\|MISO]]'s first long-range transmission tranche | 10 billion | $ | 2022 | MISO | David Roberts | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0001\|Volts ¶1]] |
+| Length of new lines in the first tranche | some 2,000 | miles | 2022 | MISO | David Roberts | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0001\|Volts ¶1]] |
+| Renewable capacity the first tranche could unlock, MISO view | more than 50 | GW | 2022 | MISO | David Roberts | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0001\|Volts ¶1]] |
+| Lines in the first tranche | 18 | lines | 2022 | MISO | Lauren Azar | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0074\|Volts ¶74]] |
+| Total benefits of the first tranche, recalled from memory | something like 26 billion | $ | 2022 | MISO | David Roberts | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0063\|Volts ¶63]] |
+| Savings per dollar spent, lowest zone, over 20 years | 2.1 | $ per $ | 2022 | MISO | Lauren Azar | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0064\|Volts ¶64]] |
+| Savings per dollar spent, highest zone, over 20 years | 4.4 | $ per $ | 2022 | MISO | Lauren Azar | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0064\|Volts ¶64]] |
+| Life of a transmission line | 60 to 80 | years | 2022 | United States | Lauren Azar | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0066\|Volts ¶66]] |
+| Construction time once approvals and land are secured | 2 to 3 | years | 2022 | United States | Lauren Azar | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0053\|Volts ¶53]] |
+| Part of the first tranche open to competitive bids | about 1 billion | $ | 2022 | MISO | Lauren Azar | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0049\|Volts ¶49]] |
+| Stakeholder sectors in MISO | 11 | sectors | 2022 | MISO | Lauren Azar | [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0015\|Volts ¶15]] |
 
-Lauren Azar
+## Mental Models
 
-Thank you, David. Looking forward to this discussion.
+- **Plausible bookends:** When the future is too uncertain to forecast, describe a mild and an aggressive version that are both believable and choose investments that work in each. Later plans can then add to earlier ones as the path becomes clearer. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0007|Volts ¶7]])
+- **Sort opponents by what they would lose:** Resistance to a project with clear net benefits is easier to understand by asking what each group stands to lose: running hours for its plants, future [[Rate Base|rate base]], cash today or a political position. Each calls for a different answer. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0017|Volts ¶17]])
+- **Match the cost rule to the purpose:** Trace costs to specific beneficiaries when a line solves a local problem, and spread them widely when it supports a whole region. Precision on benefits that are shared and hard to assign can make the split less accurate. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0072|Volts ¶72]])
 
-David Roberts
+## Predictions
 
-It's rare I get to discuss positive transmission news, so this is exciting. As I said, I think listeners know the basics about why transmission is good, why we need more of it, and why it's so difficult to build. So let's take a few steps back and just talk about MISO, where this happened. So maybe just start by — MISO is what they call a [[Regional Transmission Organization|Regional Transmission Operator]], an RTO, which means it has an area that includes a bunch of utilities within it, and it runs the wholesale electricity market in that region and plans transmission in that region. So tell us a little bit about where MISO is and what and who it includes.
+- [ ] [[Midcontinent Independent System Operator|MISO]]'s second long-range transmission tranche will be approved in December 2023. **Deadline:** 2023-12-31. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0009|Volts ¶9]])
+  > the next one is going to come out and be approved in December 2023
+- [ ] MISO's third long-range tranche, for MISO South, is planned for December 2024. **Deadline:** 2024-12-31. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0009|Volts ¶9]])
+  > Tranche 3 in December 2024, and we hope December 25 will result in Tranche 4
+- [ ] [[Federal Energy Regulatory Commission|FERC]] will probably finalize its rule requiring 20-year scenario planning by the end of the year in which Azar spoke, which remarks in the episode place in 2022. **Deadline:** 2022-12-31. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0118|Volts ¶118]])
+  > that will probably be finalized I think by the end of this year
+- [ ] The lines in MISO's first long-range tranche will get built. (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0082|Volts ¶82]])
+  > I have some strong confidence that we'll get these done
 
-Lauren Azar
+## Disagreements
 
-Sure. So MISO stands for the Midcontinent Independent System Operator, and they operate the transmission grid from Manitoba, Canada, all the way down south to Louisiana and Mississippi. In addition to operating the transmission grid, they also run an energy market which decides what generators are going to run to deliver electricity to customers. And under federal law as an RTO, they are also obligated to ensure that the grid itself is able to deliver sufficient electricity to customers. And so that is where the transmission planning comes in.
+- **How to share the cost of regional lines:** Large regional lines should be paid for broadly by usage, because their reliability benefits cannot be traced accurately to single areas. Against: [[Midcontinent Independent System Operator|MISO]] South stakeholders, who want each area charged for its specific benefits (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0072|Volts ¶72]])
+- **Whether regional transmission is a renewables project:** Cost, [[Retail Choice|customer choice]] and extreme weather drive the change in the industry, not a preference for renewables. Against: Opponents who reject new lines as a renewables play (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0039|Volts ¶39]])
+- **How much should be competitively bid:** Bidding out about a tenth is a reasonable middle road when speed matters. Against: Critics, cited by David Roberts, who say too little of the plan is open to competition (Lauren Azar, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0051|Volts ¶51]])
 
-MISO actually does transmission planning all of the time, every year, but it's smaller scale. It's these long-range transmission planning processes that don't happen very often. And the result of some [[Long Range Transmission Planning|LRTP]] planning happened and was approved last week.
+## Concepts
 
-David Roberts
+- [[Long Range Transmission Planning]]
+- [[Regional Transmission Planning]]
+- [[Regional Transmission Organization]]
+- Scenario Planning
+- [[Vertically Integrated Utility]]
+- [[Averch-Johnson Effect]]
+- [[Rate Base]]
+- [[Competitive Transmission Process]]
+- [[Transmission Cost Allocation]]
+- [[Multi-Value Project]]
+- [[Postage Stamp Allocation]]
+- [[Cost Causation]]
+- [[Transmission Benefit-Cost Ratio]]
+- [[Grid Resilience]]
+- [[Interregional Transmission Planning]]
+- [[Market Seam]]
+- [[Interconnection Queue]]
+- [[Generator Interconnection]]
+- [[Long-Term Regional Transmission Planning]]
 
-Right. And so this is a process. MISO includes a bunch of states, a bunch of utilities. They're varied in terms of not only their resource mix but in terms of their goals. and aspirations, and political character. So it's quite a milage they're dealing with there. So let's talk a little bit about the process. So what is MISO setting out to do with this process, and who gets to be involved in the process?
+## Entities
 
-Lauren Azar
+- [[Midcontinent Independent System Operator]] (market)
+- [[Southwest Power Pool]] (market)
+- Lauren Azar (person)
+- David Roberts (person)
+- [[Federal Energy Regulatory Commission]] (agency)
+- Wisconsin [[Public Utility Commission|Public Service Commission]] (agency)
+- [[Organization of MISO States]] (organization)
+- American Transmission Company (company)
+- [[ITC Holdings]] (company)
+- [[Winter Storm Uri]] (event)
+- [[FERC Order 1920]] (law)
 
-MISO with regards to long-range planning, and that's planning for 20 years out. MISO uses what is called the "Strategic Foresight Process", which essentially what MISO does is it creates a series of hypothetical worlds for 20 years out, and then figures out what kind of transmission grid would be needed for those hypothetical worlds and what you are looking for. And those hypothetical worlds are called scenarios, or MISO calls them futures. And usually, in this process you try to get plausible bookended futures, so one that's more tepid and then one that's aggressive, and you try to then design solutions that would work in both of those bookends.
+## Referenced Sources
 
-David Roberts
+- [[Midcontinent Independent System Operator|MISO]] [[Long Range Transmission Planning]] Tranche 1 portfolio, MISO (report, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0001|Volts ¶1]])
+- [[Federal Energy Regulatory Commission|FERC]] Notice of Proposed Rulemaking on [[Long-Term Regional Transmission Planning|long-term regional transmission planning]], Federal Energy Regulatory Commission (other, [[Volts 2023-05-12 Volts podcast when transmission planning actually goes well (Transcript)#^p0118|Volts ¶118]])
 
-With the electricity industry changing so quickly to even imagine 20 years out, there's some element of absurdity to it, like we have no idea. So as I was reading MISO's futures, they got "Future 1", where everybody sort of meets their stated plans and goals, and then they range up to a future where there's super aggressive decarbonization and super aggressive [[Electrification|electrification]], which raises demands. And my thought was, "that range between those two possible futures is so vast." How on earth do you plan a transmission system that even plausibly could answer the needs of both?
+## Open Questions
 
-Lauren Azar
-
-First of all, let me just say that the portfolio that was approved last week, unfortunately, was only based on "Future 1", which in my mind was a disappointment. But whenever you're dealing with plausible bookends, one of the things that you can think about, and I think MISO is thinking about, is how can one plan build on another plan? So for these long-range transmission planning processes, and I'm going to refer to this as the LRTP process, MISO has already indicated that it's going to involve four different steps. In other words, four different plans are going to come out, and the next one is going to come out and be approved in December 2023. Tranche 3 in December 2024, and we hope December 25 will result in Tranche 4.
-
-David Roberts
-
-And these different tranches will be divided up by time period or by region, by area.
-
-Lauren Azar
-
-The first three are divided by region. Tranches 1 and 2 are all in what was MISO Classic. So the states in Central MISO and Northern MISO. Tranche 3 is going to be in MISO South. And then Tranche 4 is going to increase the capacity exchange between [[MISO North and Central|MISO North]] and MISO South.
-
-David Roberts
-
-Interesting. So some exchange between regions.
-
-Lauren Azar
-
-Yes.
-
-David Roberts
-
-And so, as I think about the process of transmission planning and why it's so vexed in the US, one thing is just this wide array of stakeholders who tend to want different things. So I'm wondering when MISO held all these meetings, lots and lots of meetings. Tell me a little bit about the array of stakeholders involved and who wants what. We don't have to identify specific people or companies, but sort of in terms of their interests, who's pulling which direction here.
-
-Lauren Azar
-
-Sure. And let me just say that MISO has their stakeholder process set up so that there are eleven different sectors. Each sector member is aligned with the other members of its sector. And for instance, I've been working with the environmental sector. But let me just give you a sense as to who would be against larger transmission lines, the interstate transmission lines that are designed for the LRTP.
-
-David Roberts
-
-I mean, this is what confuses people, I think, in my world, is transmission seems so great. Other than sort of like a landowner who doesn't want a power line on their property, it's really hard for me to imagine who else is pushing back against these things. Bu…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe
+- Can [[MISO North and Central|MISO North]] and [[Midcontinent Independent System Operator|MISO]] South agree on one cost allocation rule for long-range projects, and would it weaken the postage stamp?
+- How would the first tranche have differed if it had been designed for the more aggressive futures as well?
+- Did bidding out about a tenth of the work save time, and what did it cost compared with full competition?
+- What would lead utilities with their own plants to support lines that reduce those plants' running hours?

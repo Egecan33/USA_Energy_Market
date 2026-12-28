@@ -18,7 +18,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -47,7 +47,7 @@ Bipartisan by design, with an Obama [[US Department of Energy|DOE]] chief of sta
 - Catalogued episodes: 215
 - Episode notes: 12
 - Transcripts: 12
-- Mined episodes: 2
+- Mined episodes: 6
 
 ## Episodes
 

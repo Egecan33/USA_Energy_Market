@@ -4,6 +4,7 @@ title: Interchange Recharged
 tier: core
 hosts:
 - Sylvia Leyva Martinez
+- Bridget van Dorsten
 publisher: Wood Mackenzie
 pillars:
 - demand-load-growth
@@ -20,7 +21,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -34,6 +35,7 @@ Analyst-led show on [[Load Growth|load growth]], [[Speed to Power|speed to power
 ## Hosts
 
 - [[Sylvia Leyva Martinez]]
+- [[Bridget van Dorsten]]
 
 ## Links
 
@@ -48,7 +50,7 @@ Analyst-led show on [[Load Growth|load growth]], [[Speed to Power|speed to power
 - Catalogued episodes: 357
 - Episode notes: 51
 - Transcripts: 51
-- Mined episodes: 7
+- Mined episodes: 21
 
 ## Episodes
 

@@ -913,4 +913,4 @@ Added 2026-12-28
 
 148. RGGI, Auction 74 release and market monitor report, 2026-12-04. https://www.rggi.org/sites/default/files/Uploads/Auction-Materials/74/PR120426_Auction74.pdf
 149. CARB, Joint Auction #49 Summary Results Report, 2026-11-25. https://ww2.arb.ca.gov/sites/default/files/2026-11/nc-nov_2026_summary_results_report.pdf
-150. Washington Ecology, Auction #16 Summary Report, 2026-12-09. https://apps.ecology.wa.gov/publications/documents/2614094.pdf
+150. [[Washington Department of Ecology|Washington Ecology]], Auction #16 Summary Report, 2026-12-09. https://apps.ecology.wa.gov/publications/documents/2614094.pdf

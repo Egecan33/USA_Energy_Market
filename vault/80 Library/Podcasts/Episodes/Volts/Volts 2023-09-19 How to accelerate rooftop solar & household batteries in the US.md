@@ -6,94 +6,170 @@ date: '2023-09-19'
 duration_min: 70
 episode_url: https://www.volts.wtf/p/how-to-accelerate-rooftop-solar-and
 transcript: '[[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)]]'
-status: seed
+guests:
+- Mary Powell
+pillars:
+- storage-flexibility
+- retail-affordability
+- generation
+- regulation-institutions
+tags:
+- pillar/storage-flexibility
+- pillar/retail-affordability
+- pillar/generation
+- pillar/regulation-institutions
+signal: 3
+sources:
+- '[[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Volts]] · 2023-09-19 · [Listen](https://www.volts.wtf/p/how-to-accelerate-rooftop-solar-and) · [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)|Transcript]]
+> [[Sunrun]] CEO Mary Powell says US [[Behind-the-Meter Solar|rooftop solar]] costs more than Australia's mainly because [[Interconnection|interconnection]] and permitting are not standardized, and that utilities should use home batteries as a resource instead of resisting them.
 
-How can the US make it easier, faster, and cheaper for homeowners to install [[Behind-the-Meter Solar|rooftop solar]]? In this episode, [[Sunrun]] CEO Mary Powell shares her vision for boosting not only residential solar, but other forms of residential [[Electrification|electrification]] too.
+[[Volts]] · 2023-09-19 · Guests: [[Mary Powell]] (CEO; former CEO of [[Green Mountain Energy|Green Mountain]] Power, Sunrun) · [Listen](https://www.volts.wtf/p/how-to-accelerate-rooftop-solar-and) · [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)|Transcript]]
 
-(PDF transcript)
+## Summary
 
-(Active transcript)
+David Roberts asks Mary Powell, chief executive of [[Sunrun]] and before that a long-time leader of the Vermont utility [[Green Mountain Energy|Green Mountain]] Power, why US [[Behind-the-Meter Solar|rooftop solar]] costs about twice as much as in Australia. Powell speaks as the head of the largest US residential solar company. She blames soft costs: utility [[Interconnection|interconnection]], which can cost $100 to $10,000 and take months, and local permits. Her fixes are fixed fees like the $200 one in Illinois, meter collars, smart inverters and SolarAPP, an automated permit tool that Sunrun helped develop with the national laboratory [[National Laboratory of the Rockies|NREL]]. She sees no labor shortage at Sunrun, expects equipment costs to fall, and says higher interest rates were absorbed because Sunrun often sold about 30% below utility rates and now sells two products per customer in key markets. On [[Net Energy Metering|net metering]], Roberts states the critics' case that solar owners shift fixed grid costs to others. Powell does not rebut it with numbers. She calls the California debate backward-looking and argues that solar homes later add electric load and can become controllable capacity. Her example is a 2023 program with [[Pacific Gas and Electric|PG&E]] that paid Sunrun battery customers a flat $750 for three months of dispatch. She recalls that rooftop solar in Rutland, Vermont, served as an alternative to a transmission project of a little over $100 million, and says [[Frequency Regulation|regulation]] mostly rewards utilities for building. On panel disposal she points to 30 to 35 years of life and a recycling partner.
 
-Text transcript:
+## Why It Matters
 
-David Roberts
+It gives a provider's list of the process steps that make US [[Behind-the-Meter Solar|rooftop solar]] expensive, each of which a state or utility could change without new technology. It also records an early example of home batteries sold as [[Net Summer Capacity|summer capacity]] to a large California utility. Read it as advocacy: the savings and program figures are [[Sunrun]]'s own, and the [[Cost Shifting|cost shift]] question is left unanswered.
 
-In Australia, one out of three households has solar panels on the roof. In the US, it’s one out of 25. That probably has something to do with the fact that in the US, rooftop solar is twice as expensive, twice the hassle, and takes twice as long to get installed.
+## Episode Map
 
-Why is the process so broken? And what could be done to make it smoother and faster?
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0003|¶3]] **Why Australia is ahead:** Roberts sets out the gap in penetration, cost and speed.
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0008|¶8]] **What customers want:** Savings still matter, but Powell hears more demand for stable prices and independence.
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0013|¶13]] **[[Interconnection]]:** Rules, costs and waiting times differ by utility; standard fees and technical rules would help.
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0026|¶26]] **Permitting and SolarAPP:** An automated tool replaces manual local permits, with uneven adoption.
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0044|¶44]] **Labor, supply chains and interest rates:** Powell reports enough applicants, falling equipment costs and room to absorb higher rates.
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0063|¶63]] **[[Net Energy Metering|Net metering]]:** Roberts gives the [[Cost Shifting|cost shift]] argument; Powell answers with future load and grid value.
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0076|¶76]] **[[Virtual Power Plant|Virtual power plants]]:** Many small devices fail gradually, unlike a single [[Peaking Power Plant|peaker]], and the [[Pacific Gas and Electric|PG&E]] program pays customers a flat fee.
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0104|¶104]] **Bundles and the Ford partnership:** Bidirectional truck charging sells better than Ford expected, and [[Sunrun]] plans wider home packages.
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0108|¶108]] **Third-party ownership and end of life:** Sunrun usually owns and maintains the panels, and plans to renew systems and recycle old equipment.
+- [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0121|¶121]] **Avoided grid investment:** A Vermont case shows solar in place of a transmission project, with no clear way to pay solar owners for it.
 
-To discuss these and related matters, I went to the source: Mary Powell, the CEO of Sunrun, the nation’s largest residential rooftop solar company — or more accurately, the nation’s largest residential electrification company.
+## Key Claims
 
-Before taking the top spot at Sunrun, Powell spent more than 20 years in leadership at [[Green Mountain Energy|Green Mountain]] Power, Vermont’s largest power utility and a nationally recognized pioneer in clean energy. Sunrun brought her on to help the company move into products — batteries, EV chargers, [[Virtual Power Plant|virtual power plants]] — that were once thought the province of utilities.
+- US [[Behind-the-Meter Solar|rooftop solar]] reached about 4% of homes in 2023 against 30% to 35% in Australia, which Roberts puts down mainly to Australian systems being two to three times cheaper and much faster to install. (David Roberts, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0003|Volts ¶3]]; number, medium confidence)
+  > the US is at, I think, something like 4% rooftop solar penetration
+- Interconnecting a US home solar and battery system can cost from $100 to $10,000 depending on study fees and required upgrades, and some states add months of delay, according to Powell. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0017|Volts ¶17]]; number, medium confidence)
+  > the costs can range from one hundred dollars to ten thousand dollars depending on study costs or required upgrades
+- Illinois fixed the residential [[Interconnection|interconnection]] fee at $200 through its Climate and Equitable Jobs Act. Powell cites it as a way to stop upgrade costs from surprising households. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0023|Volts ¶23]]; fact, high confidence)
+  > they enacted a $200 interconnection fee so there are no surprises with upgrade costs
+- Meter collar adapters let a home connect solar and batteries without a main panel upgrade. Powell says dozens of US utilities allow customer-owned collars but the majority still block them. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0023|Volts ¶23]]; fact, medium confidence)
+  > dozens of utilities allow for customer owned meter collars, but the majority still continue to block their use
+- Hawaii uses two smart inverter functions, volt-var and volt-watt, so that homes can add solar without upgrades to distribution circuits or customer service lines. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0023|Volts ¶23]]; fact, high confidence)
+  > Hawaii now uses a combination of a voltvar function and a volt watt function
+- SolarAPP, launched by [[National Laboratory of the Rockies|NREL]] in 2021 with [[Sunrun]]'s help, automates local solar permits. Powell says it had issued more than 24,000 permits by September 2023 and turned a process of weeks to months into an instant one. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0035|Volts ¶35]]; number, high confidence)
+  > we have more than 24,000 permits that have been issued via SolarAPP across the country
+- Sunrun absorbed higher interest rates and supply costs because in many US areas it had been selling power at about 30% below the utility price, after large rises in utility rates. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0057|Volts ¶57]]; mechanism, medium confidence)
+  > we were selling at like 30% below the utility
+- Powell says the [[Inflation Reduction Act]] helped Sunrun most through a long and stable extension of the federal tax credit, ahead of the [[Energy Community Bonus|energy community]], low-income and [[Domestic Content Bonus|domestic content]] adders that were still reaching the market in 2023. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0062|Volts ¶62]]; fact, high confidence)
+  > the most significant impact on us was just the extension of the federal tax credit
+- Critics of [[Net Energy Metering|net metering]] argue that when solar owners wipe out their bills, the fixed costs of the grid fall on customers who cannot afford solar. Roberts presents this as the critics' case, not as his own finding. (David Roberts, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0063|Volts ¶63]]; mechanism, medium confidence)
+  > all the fixed costs of maintaining the grid get lumped onto who remains
+- Powell counters that solar customers tend to be the first to add electric vehicles, heat pumps and induction stoves, so that in many cases a solar home ended up using more utility load than before. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0065|Volts ¶65]]; mechanism, medium confidence)
+  > in many cases, we ended up supporting more load at that home than we did before
+- A battery at a distribution substation could soak up surplus power on circuits that utilities close to new solar, which Powell, a former utility chief, offers as an alternative to refusing connections. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0019|Volts ¶19]]; opinion, medium confidence)
+  > put some storage, some power packs or utilizing some other storage technology at the substation
+- A [[Virtual Power Plant|virtual power plant]] fails gradually: if a few of its many devices do not respond, 95% to 99% of the capacity remains, while a single gas [[Peaking Power Plant|peaker]] either starts or does not. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0081|Volts ¶81]]; mechanism, medium confidence)
+  > If a few of them you don't pull from, you still have 99% or 95%, right
+- In 2023 [[Pacific Gas and Electric|PG&E]] paid existing Sunrun solar and battery customers a flat $750 for a three-month summer reliability program, with Sunrun dispatching the batteries centrally and keeping reserve for outages. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0095|Volts ¶95]]; fact, high confidence)
+  > It was just a flat fee for these three months
+- Powell says virtual power plants advance mostly through policymakers and regulators, as in California, rather than through utilities acting on their own, apart from a few. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0103|Volts ¶103]]; opinion, medium confidence)
+  > largely coming more from the policy perspective and the regulatory perspective than the utility perspective
+- In Rutland, Vermont, [[Green Mountain Energy|Green Mountain]] Power encouraged rooftop solar as a non-transmission alternative to a project Powell recalls at a little over $100 million. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0122|Volts ¶122]]; number, medium confidence)
+  > I think that project was like a little over $100 million by putting online more solar energy capacity in that area
+- Powell says utilities resist distributed energy partly because the regulatory system largely rewards them for building assets, so the fault is not theirs alone. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0124|Volts ¶124]]; opinion, medium confidence)
+  > they're also part of a broader regulatory construct that is really largely incenting them to build stuff
+- Sunrun usually owns the panels and sells the power to the homeowner, so it carries upkeep and disposal. Powell puts panel life at 30 to 35 years and says Sunrun works with the recycler Solarcycle, without giving a disposal cost. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0111|Volts ¶111]]; fact, medium confidence)
+  > The technology is good to go for 30 to 35 years
 
-I talked with her about how to speed up the rooftop solar [[Interconnection|interconnection]] process, the role of [[Net Energy Metering|net metering]], Sunrun’s move into vehicle charging and VPPs, and the future of distributed energy.
+## Numbers
 
-All right, then, with no further ado, Mary Powell of Sunrun. Welcome to Volts. Thank you so much for coming.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[Behind-the-Meter Solar\|Rooftop solar]] penetration among US households | about 4 | percent | 2023 | United States | David Roberts | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0003\|Volts ¶3]] |
+| Rooftop solar penetration in Australia | 30 to 35 | percent | 2023 | Australia | David Roberts | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0003\|Volts ¶3]] |
+| Share of [[Sunrun]]'s new California customers who add a battery | about 80 | percent | 2023-09 | California | Mary Powell | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0008\|Volts ¶8]] |
+| Residential [[Interconnection\|interconnection]] fee in Illinois | 200 | $ | 2023 | Illinois | Mary Powell | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0023\|Volts ¶23]] |
+| Permits issued through SolarAPP | more than 24,000 | permits | 2023-09 | United States | Mary Powell | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0035\|Volts ¶35]] |
+| City population above which California requires automated solar permitting | 50,000 | people | 2022 | California | Mary Powell | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0043\|Volts ¶43]] |
+| County population above which California requires automated solar permitting | 150,000 | people | 2022 | California | Mary Powell | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0043\|Volts ¶43]] |
+| Sunrun price compared with the utility rate in many markets, before cost increases | about 30 below | percent |  | United States | Mary Powell | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0057\|Volts ¶57]] |
+| Payment per customer in the [[Pacific Gas and Electric\|PG&E]] summer battery program | 750 | $ for three months | 2023 | California | Mary Powell | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0093\|Volts ¶93]] |
+| Sunrun customers in the PG&E program, as stated by Powell | tens of thousands | customers | 2023 | California | Mary Powell | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0093\|Volts ¶93]] |
+| Average time an American owns a home | about 7 | years | 2023 | United States | Mary Powell | [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0111\|Volts ¶111]] |
 
-Mary Powell
+## Mental Models
 
-Oh, my pleasure. I was looking forward to chatting with you.
+- **Asset lens against threat lens:** Asking how a new technology can become valuable to the system gives a different answer from asking how to cope with a disruption. Powell uses this to explain why utilities facing the same [[Behind-the-Meter Solar|rooftop solar]] reach opposite policies. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0064|Volts ¶64]])
+- **Flatten the peak instead of chasing it:** A grid built for the worst minute of a rare day stands partly idle. Coordinating many small loads and batteries lowers the peak itself, so less has to be built for it. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0075|Volts ¶75]])
+- **Graceful degradation:** A resource made of many small units loses a little capacity when some fail, while a single large unit loses all of it. Reliability planning should compare how resources fail, not only their size. (David Roberts, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0084|Volts ¶84]])
 
-David Roberts
+## Predictions
 
-Mary, I'm looking at my notes here and I have — let me just count real quick — one million questions to ask you. So, we're going to have to move quick here because I've got so much. But just by way of framing, I was in Australia recently and was listening to them talk about their rooftop solar success story there, the sort of rooftop solar miracle. So the US is at, I think, something like 4% rooftop solar penetration. And Australia is up around 30%, 35%, something like that. One out of every three households, mainly because it is two to three times less expensive and way, way, way faster to get on your roof there.
+- [ ] [[Sunrun]]'s equipment costs will decline from late 2023 into 2024. **Deadline:** 2024-12-31. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0049|Volts ¶49]])
+  > as we look out to the end of this year and into next year, we actually see declining costs
+- [ ] Sunrun will offer batteries without solar to customers from about the end of 2023. **Deadline:** 2024-12-31. (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0068|Volts ¶68]])
+  > we're actually going to be offering storage only to customers by the end of the year, going into next year
 
-Most of what I want to talk about are in different forms. How can the US process be made cheaper and faster? That's kind of, I think, the theme of our discussion here today. But before we get to the reality of why things take so long, let's talk a little bit about perception. So I guess Sunrun is now the biggest residential solar company in the world — I know, in the US.
+## Disagreements
 
-Mary Powell
+- **[[Net Energy Metering|Net metering]]:** The debate rests on a look-back study and ignores the load and controllable capacity that solar homes can bring. Against: Net metering critics, as described by David Roberts, who say solar owners shift fixed grid costs to other customers (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0065|Volts ¶65]])
+- **Closing saturated circuits to new solar:** Utilities could add storage at the substation or use smart inverters instead of refusing connections. Against: Utilities that prohibit new solar on saturated circuits (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0019|Volts ¶19]])
+- **Whether solar work offers good jobs:** [[Sunrun]] attracts plenty of electricians and installers with pay, benefits and stability. Against: The criticism, raised by David Roberts, that solar jobs pay less than unionized fossil fuel jobs and are often gig work (Mary Powell, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0047|Volts ¶47]])
 
-Yeah, certainly in the US. Yeah, we're the largest, not just residential solar company, but we are the largest in the combination of solar-plus-storage. So we really see ourselves as a clean energy lifestyle company, and we're really well positioned to meet customers wherever they are on their clean energy journey and help them transform their lives to something that's more affordable, certainly something that's cleaner. So we have solar, we have storage, we have sophisticated electric panels, we have EV chargers, and of course, we have that amazing partnership with Ford on the F-150 that you can use to back up your home.
+## Concepts
 
-David Roberts
+- [[Behind-the-Meter Solar]]
+- [[Interconnection]]
+- [[Inverter-Based Resource]]
+- [[Third-Party-Owned Solar]]
+- [[Average Retail Price]]
+- [[Investment Tax Credit]]
+- [[Energy Community Bonus]]
+- [[Domestic Content Bonus]]
+- [[Low-Income Communities Bonus Credit]]
+- [[Net Energy Metering]]
+- [[Cost Shifting]]
+- [[Electrification]]
+- [[Load Growth]]
+- [[Battery Energy Storage System]]
+- [[Virtual Power Plant]]
+- [[Peaking Power Plant]]
+- [[Forced Outage Rate]]
+- [[DER Aggregation]]
+- [[Behind-the-Meter Storage]]
+- [[Averch-Johnson Effect]]
+- [[Cost-of-Service Regulation]]
 
-Going to get into all that later.
+## Entities
 
-Mary Powell
+- [[Sunrun]] (company)
+- [[Green Mountain Energy|Green Mountain]] Power (company)
+- [[Pacific Gas and Electric]] (company)
+- Ford Motor Company (company)
+- SPAN (company)
+- [[National Laboratory of the Rockies]] (organization)
+- [[Inflation Reduction Act]] (law)
+- [[Illinois Climate and Equitable Jobs Act]] (law)
+- Mary Powell (person)
+- David Roberts (person)
 
-Good.
+## Referenced Sources
 
-David Roberts
+- SolarAPP automated permitting platform, [[National Laboratory of the Rockies|NREL]] (other, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0027|Volts ¶27]])
+- Volts episode with the CEO of Span, David Roberts (podcast, [[Volts 2023-09-19 How to accelerate rooftop solar & household batteries in the US (Transcript)#^p0133|Volts ¶133]])
 
-But I assume as part of what you do, you do a lot of consumer research, a lot of talking to homeowners. So the first thing I'm interested in really is what do US homeowners say they want when they come to you? Why are they now installing rooftop solar and batteries? Why are they doing it? Or perhaps even more to the point, what do they say about why they're not doing it? What are the sort of pain points you hear about from customers?
+## Open Questions
 
-Mary Powell
-
-So the reason customers are going solar, and increasingly, as I said, solar-plus-storage in California now we're up to probably about an 80% attachment rate. So customers that are going solar really want the benefits of storing their energy as well and having the resilience and the comfort and the peace of mind that comes with that. Back to what I'm hearing from customers: It's so interesting. I would say for so many years, largely it was an industry where customers were enticed to go solar to save money, so they knew they could save money off of what they were paying their utility.
-
-And Dave, that's still true. I mean, in every market that we sell in, the cost per kilowatt hour that you generate on your roof is lower than the cost you're paying your utility. So many customers still find the value of savings to be very appealing, but it really has evolved over time where so many customers, I talk to customers every single week as well as I've worked in our stores and I've been in customers homes. And increasingly what you're hearing is that they just want stability. I mean, I've heard so many customers have said to me, "Mary, like, it's fine if I save money, but honestly, I just want greater independence and I want stability.
-
-I want to know that the price isn't going to go up of the energy that I'm getting." And of course, you also have so many customers that want solar energy because of the clean energy attributes. But so many customers now are really enticed around the energy independence we can provide. And then, as customers increasingly adopt electric vehicles, that makes them painfully aware of what they're paying on the kilowatt hour basis with their utility. So that also then entices them to really want to go solar.
-
-David Roberts
-
-So what do they say is stopping them then, the ones who are not pulling the trigger?
-
-Mary Powell
-
-I would say back to your opening. We don't make things easy, not Sunrun, but in the country, we don't make it an easy process for customers. And then I think for many customers, I've heard many customers who come back to us later because they say, well, it just feels like such a big decision and a big project, and then when they realize, "Oh, actually, I don't have to put any money down, it gets installed in a day." In many cases, we now can install up to two homes in a day. So they're starting to see it's not a big infrastructure project.
-
-But I think for many customers, they initially maybe feel that it does. But also to your point that you started our conversation with, there's a lot, particularly in some parts of the country, it's a very onerous process and a long process, and some customers just drop out along the way.
-
-David Roberts
-
-I think because there's only 4% penetration in the US, it's still somewhat of a novelty to most people, I think. Most people probably don't have a really good sense of what's involved. So maybe just walk through what is the process of getting solar on your roof and what are those pain points? What are the points that are difficult and take a long time?
-
-Mary Powell
-
-It's not uniform, so it's different all over the country. It really depends on the state that you live in and the utility that you're served by, as well as then sometimes also local regulations and restrictions. But let me talk it through in sort of the easier and then the maybe more challenging state. So in the sort of more straightforward geographies, you could have a conversation with your salesperson, you could have a quote. Within days, you make a decision.
-
-David Roberts
-
-So, nobody needs to come to your roof now to figure out your suitability anymore. Is all that done by satellite and whatever now?
-
-Mary Powell
-
-Yes, there's a lot of advanced technology that we can use to understand whether a customer is suitable. In the process we do have somebody, actually, we do have photos that we have to get and we obviously want to verify everything. And so you start with that initial consultation, you get an initial design and then, yes, we go through the steps of finalizing that design, making sure it's the absolute right design. Once we understand the nuances of your home, once we understand the electrical infrastructure, the roof, the …
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe
+- How large is the [[Cost Shifting|cost shift]] from [[Net Energy Metering|net metering]] once added electric load is counted? Powell gives no figure.
+- How many megawatts did the 2023 [[Pacific Gas and Electric|PG&E]] battery program deliver at peak, and how many customers took part?
+- How should solar owners be paid when they defer a grid project? Both speakers say no clear mechanism exists.
+- What will it cost [[Sunrun]] to remove and recycle the systems it owns?
+- Which utilities still block meter collars, and on what grounds?

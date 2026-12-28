@@ -19,7 +19,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -47,7 +47,7 @@ Paid research provider promoting its notes, transition-minded.
 - Catalogued episodes: 324
 - Episode notes: 3
 - Transcripts: 3
-- Mined episodes: 0
+- Mined episodes: 3
 
 ## Episodes
 

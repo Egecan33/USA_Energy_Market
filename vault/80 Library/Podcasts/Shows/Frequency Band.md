@@ -21,7 +21,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -48,7 +48,7 @@ The market operator's own voice, so it defends [[California Independent System O
 - Catalogued episodes: 8
 - Episode notes: 2
 - Transcripts: 2
-- Mined episodes: 0
+- Mined episodes: 2
 
 ## Episodes
 

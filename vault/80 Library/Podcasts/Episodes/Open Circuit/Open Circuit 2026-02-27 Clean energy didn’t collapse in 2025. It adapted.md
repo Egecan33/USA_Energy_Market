@@ -6,28 +6,195 @@ date: '2026-02-27'
 duration_min: 66
 episode_url: https://traffic.megaphone.fm/PSMI3109673637.mp3?updated=1772191819
 transcript: '[[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)]]'
-status: seed
+pillars:
+- project-finance-development
+- federal-policy-tax
+- storage-flexibility
+- generation
+- demand-load-growth
+tags:
+- pillar/project-finance-development
+- pillar/federal-policy-tax
+- pillar/storage-flexibility
+- pillar/generation
+- pillar/demand-load-growth
+signal: 4
+sources:
+- '[[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
+
+> Clean energy finance grew in 2025 despite tariffs and sourcing rules, but money concentrated in safe-harbored solar and batteries with strong sponsors while new entrants and first-of-a-kind factories lost out.
 
 [[Open Circuit]] · 2026-02-27 · [Listen](https://traffic.megaphone.fm/PSMI3109673637.mp3?updated=1772191819) · [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)|Transcript]]
 
-When [[Donald Trump|President Trump]] kicked off an aggressive trade war, a lot of people predicted economic doom. But it didn’t happen.
+## Summary
 
-We’re seeing something similar in clean energy right now with ever-shifting tariffs, half-written rules on foreign sourcing, and the weaponization of permitting. But capital hasn’t fled. In fact, it increased last year. So what is happening here?
+Stephen Lacey, [[Jigar Shah]] and Caroline Golin use a [[Crux]] market report to ask why capital did not flee clean energy in 2025. [[Project Finance|Project finance]], construction and [[Tax Credit Bridge Loan|bridge lending]] all grew modestly, about 80% of it for renewable power and batteries, while manufacturing investment fell about a fifth. Golin's reading is that certainty drove the split: projects with safe harbor, offtake and a known cost of capital went ahead, and thin-margin newcomers did not. Shah is more bullish. He counts about 170 GW of safe-harbored projects that must be built by 2027 or early 2028, against perhaps 40 GW a year of solar, and sees the tax credit market grow from an old ceiling near $18 billion a year to about $50 billion. Both see a shift in structures: weaker balance sheets get worse credit prices because buyers carry years of foreign-entity risk, power contracts are quoted about $30/MWh higher, and Shah expects [[Yieldco|yieldco]]-style corporate finance to return. They disagree over the foreign entity rules, which Shah thinks industry will manage and Golin thinks will lengthen diligence and delay projects. On storage, 57 GWh was installed in 2025 and about 70 GWh is forecast for 2026. Shah credits batteries with rescuing the Texas market and says a third of the small distribution deals he sees skip the tax credit to use cheaper Chinese cells. Golin warns that single-purpose contracts and utility ownership waste storage's other revenue. They close on data centers: Shah says firm pipeline gas for onsite plants does not exist, and Golin calls that gas a short-term hedge against scarcity.
 
-According to new market intelligence from the clean energy finance platform [[Crux]], [[Project Finance|project finance]], construction lending, and [[Tax Credit Bridge Loan|bridge lending]] all grew at a modest rate – with renewable electricity and batteries accounting for 80% of activity.
+## Why It Matters
 
-This week, we’re going to take a look at where capital is leaning in, where it’s pulling back, and how new changes to tariffs and foreign sourcing rules will influence the market.
+It shows how policy risk sorts the market by balance sheet instead of shrinking it, which affects who will own the capacity built through 2028. The delivered cost gap Shah quotes between compliant and Chinese batteries also gives a test of how much the storage tax credit is worth to small projects. Shah and Golin both advise or invest in this market, and several of their figures come from deals they have seen rather than from published data.
 
-And then we’ll turn to solar and batteries, which are weathering the storm of uncertainty, but still facing plenty of turbulence. What’s driving that resilience?
+## Episode Map
 
-Want to watch this episode? Subscribe to our YouTube channel.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000611|6:11]] **What the [[Crux]] report shows:** Lending grew modestly in 2025, front-loaded by safe harbor deadlines, while manufacturing investment fell.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000712|7:12]] **Certainty, cost of capital and new entrants:** Golin argues that policy uncertainty raises the cost of capital and pushes thin-margin developers out.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001046|10:46]] **170 GW of safe harbor:** Shah sees years of locked-in volume, deals that work without credits and a much larger tax credit market.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001355|13:55]] **Tax credit pricing and balance sheets:** Compliance liability makes buyers favor strong sponsors and pushes projects toward secure offtake.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001824|18:24]] **New financing structures:** Higher contract prices, a possible [[Yieldco|yieldco]] revival and hyperscalers putting capital into projects.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t002359|23:59]] **Foreign entity rules:** The hosts differ on whether the rules are a manageable cost or a source of delay.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t003133|31:33]] **Tariffs and manufacturing:** India gains from the [[US Supreme Court|Supreme Court]] ruling; first-of-a-kind US factories lose debt and offtake.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004017|40:17]] **The battery boom:** Record storage additions, batteries used as transmission and distribution assets, and the ownership dispute.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004857|48:57]] **Skipping the tax credit:** Some small storage projects find Chinese batteries without credits cheaper than compliant supply.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005121|51:21]] **Gas behind the meter:** Shah doubts that [[Firm Fuel|firm gas]] exists for onsite plants; Golin sees [[Behind-the-Meter Gas Generation|onsite gas]] as a hedge of several years.
+- [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005839|58:39]] **How resilient the market is:** Shah says the worst is over; Golin worries that longer diligence could let pipelines fill the gap.
 
-Ready to accelerate your career in clean energy? Yale’s Financing and Deploying Clean Energy Certificate is a fully online, 10-month program built for working professionals. It delivers real-world skills in clean energy policy, technology, project finance, and innovation — all in just five hours a week. Enroll here and use the discount code OpenCircuit26 on your application to save $500 on tuition. Applications close April 20, 2026.
+## Key Claims
 
-Explore the new era of AI innovation in the fifth season of Where the Internet Lives, an award-winning podcast from [[Google]] and Latitude Studios. Follow and listen to Where the Internet Lives on [[Apple]], Spotify, Google, or wherever you get your podcasts.
+- [[Project Finance|Project finance]], construction lending and [[Tax Credit Bridge Loan|bridge lending]] for US clean energy all grew modestly in 2025, with renewable electricity and batteries making up about 80% of activity, according to a [[Crux]] report. (Stephen Lacey, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000611|Open Circuit 6:11]]; number, high confidence)
+  > project finance, construction lending, bridge lending all grew at a modest rate with renewable electricity and batteries accounting for about 80% of activity
+- US clean energy manufacturing investment fell about 20% in 2025, with more than $22 billion of projects canceled, even as lending to generation and storage projects grew. (Stephen Lacey, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000712|Open Circuit 7:12]]; number, high confidence)
+  > manufacturing investment fell 20% year over year with more than $22 billion in project cancellations
+- Policy uncertainty removes projects at the margin: when tariff and tax risk is priced into the cost of capital, developers working on single-digit returns no longer cover their costs and drop out, which can add up to gigawatts. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000939|Open Circuit 9:39]]; mechanism, medium confidence)
+  > if you raise that cost of capital and your internal return goes down, you're gonna lose new entrants in the market
+- About 170 GW of US clean energy projects were safe-harbored by the [[Wind and Solar Credit Termination|July 4 deadline]] and are clear of foreign entity rules; most must be built by the end of 2027 or early 2028. ([[Jigar Shah]], [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001147|Open Circuit 11:47]]; number, medium confidence)
+  > that all has to be built by you know, 2027 if you're like being like, you know, careful, and then early 28
+- By early 2026 some US clean energy developers were pitching projects that use no tax credits, on the argument that higher electricity prices make the numbers work without them. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001255|Open Circuit 12:55]]; fact, medium confidence)
+  > my numbers work because electricity prices are higher and the numbers work without the tax credits
+- The US market for buying and trading energy tax credits had long stalled near $18 billion a year and reached roughly $50 billion a year by 2025, helped by manufacturing credits joining solar and storage credits. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001355|Open Circuit 13:55]]; number, medium confidence)
+  > there was this natural ceiling of around $18 billion a year of tax credits, basically
+- Tax credit buyers can be pursued over foreign entity compliance for about six years, so they ask who can make good on a loss in year four, and sponsors with weak balance sheets get lower credit prices. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001456|Open Circuit 14:56]]; mechanism, medium confidence)
+  > the weaker balance sheet players are having a harder time, you know, getting some of these, you know, better pricing uh tax credits
+- Higher policy risk pushes developers away from [[Merchant Storage|merchant exposure]] and toward contracted offtake, just as many [[Data Center|data center]] buyers have balance sheets tied up in collateral for [[Interconnection|interconnection]] queues. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001712|Open Circuit 17:12]]; mechanism, medium confidence)
+  > a lot of their collateral is now wrapped up in these regulatory requirements to get into the queue
+- New US clean power contracts were being priced about $30/MWh higher in early 2026 than before, and buyers accepted it because the alternative was gas power at about $120/MWh. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001824|Open Circuit 18:24]]; number, medium confidence)
+  > I'm seeing people pricing PPAs right now at $30 a megawatt-hour higher than they were before
+- Corporate equity plus corporate debt, as in a [[Yieldco|yieldco]] or a shale producer, can fund merchant clean energy at a cost of capital near 10%, below the roughly 15% charged by [[Private Credit|private credit]]. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t002033|Open Circuit 20:33]]; opinion, medium confidence)
+  > you get 10% cost of capital, that's way better than the private credit people who are at like 15% cost of capital
+- Foreign entity rules slow US clean energy projects rather than kill them: direction is clear, but gaps in operational detail lengthen due diligence, most of all for solar, storage, EV infrastructure and critical minerals. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t002825|Open Circuit 28:25]]; opinion, medium confidence)
+  > I think that there's a lot of directional clarity, but I think ambiguity around operational details slows projects
+- A flat, predictable tariff would suit solar developers and investors better than a changing tariff regime, even if the flat rate were around 15%. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t003033|Open Circuit 30:33]]; opinion, medium confidence)
+  > that type of predictability is probably a better scenario for the solar industry
+- India gained most from the February 2026 [[US Supreme Court|Supreme Court]] ruling against the emergency-powers tariffs, because the rate on its goods fell at once from 50% to 15%. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t003133|Open Circuit 31:33]]; fact, medium confidence)
+  > they went from a 50% tariff down to 15% immediately
+- First-of-a-kind US factories lost their main source of debt once the federal loan office would back only projects guaranteed by an [[Investment Grade|investment-grade]] company, while weaker end markets made offtake harder to sign. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t003551|Open Circuit 35:51]]; mechanism, medium confidence)
+  > anything that's not corporately guaranteed by an investment grade entity, like is not going to get through the office
+- New US factories compete with data centers for the same electricity, labor, land and private capital, and capital has favored digital infrastructure. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t003701|Open Circuit 37:01]]; mechanism, medium confidence)
+  > new manufacturing is competing for electrons just like data centers are
+- The United States installed more than 57 GWh of [[Battery Energy Storage System|battery storage]] in 2025, up 30% on the year, of which just under 50 GWh was utility scale, according to [[Solar Energy Industries Association|SEIA]]'s outlook. (Stephen Lacey, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004017|Open Circuit 40:17]]; number, high confidence)
+  > the US installed more than 57 gigawatt-hours of battery storage last year
+- Grid operators such as [[PJM Interconnection|PJM]], [[Midcontinent Independent System Operator|MISO]] and [[Southwest Power Pool|SPP]] can add [[Large Load|large loads]] within about three years only by adding batteries, which Shah also credits with saving the Texas market in 2024 and 2025. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004222|Open Circuit 42:22]]; opinion, medium confidence)
+  > the only way that they're gonna get out of their predicament over the next three years is batteries in their [[Independent System Operator|ISO]]
+- Contracting a battery for one purpose, such as meeting an interconnection requirement, raises its cost of capital because lenders see too few other revenue streams. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004644|Open Circuit 46:44]]; mechanism, medium confidence)
+  > that is going to ultimately drive up the cost of capital because you're going to only have so many residual value streams
+- Maryland let utilities own batteries by classing them as distribution assets instead of generation, which avoids the state's ban on utility-owned generation but leaves open who captures the battery's market revenue. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004754|Open Circuit 47:54]]; fact, medium confidence)
+  > we just call it a distribution asset, not a generating asset
+- About a third of the storage deals Shah was reviewing in early 2026, all 3 to 8 MW distribution-scale projects, skipped the tax credit and used Chinese batteries, at under $200/kWh delivered against about $450/kWh for compliant supply. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005001|Open Circuit 50:01]]; number, medium confidence)
+  > We can install for less than 200 a kilowatt-hour delivered, and with all this fiat compliance stuff, we're at 450 a kilowatt-hour delivered
+- Year-round firm pipeline gas for new onsite data center plants in places such as Ohio is not available, and expanding a pipeline takes five to seven years. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005222|Open Circuit 52:22]]; fact, medium confidence)
+  > it's five to seven years to upgrade that natural gas pipeline
+- Data center developers buy [[Behind-the-Meter Gas Generation|onsite gas]] generation mainly as a hedge against scarce grid power until about 2029, and want to connect to the grid later so that the plant runs only when it is in the money. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005634|Open Circuit 56:34]]; mechanism, medium confidence)
+  > use that as a hedge over what is real scarcity between now and and 2029
 
-Join Latitude Media on April 13-14, in San Francisco for Transition-AI 2026, a two-day, in-person conference on the digital and energy infrastructure buildout needed to support AI [[Load Growth|load growth]]. Our podcast listeners get a 10% discount on this year’s conference using the code PODS10. ⁠Register today here⁠!
+## Numbers
+
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Share of clean energy lending activity in renewable electricity and batteries | about 80 | percent | 2025 | United States | Stephen Lacey | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000611\|Open Circuit 6:11]] |
+| Change in clean energy manufacturing investment | -20 to -22 | percent | 2025 | United States | Stephen Lacey | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000712\|Open Circuit 7:12]] |
+| Clean energy manufacturing projects canceled | more than 22 | $ billion | 2025 | United States | Stephen Lacey | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000712\|Open Circuit 7:12]] |
+| Safe-harbored clean energy projects | about 170 | GW | 2025-07 | United States | [[Jigar Shah]] | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001147\|Open Circuit 11:47]] |
+| Annual US solar installations | 30 to 40 | GW per year | 2025 | United States | Jigar Shah | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001147\|Open Circuit 11:47]] |
+| Annual energy tax credit market | 50 | $ billion per year | 2025 | United States | Jigar Shah | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001355\|Open Circuit 13:55]] |
+| Increase in quoted power contract prices | 30 | $/MWh | 2026-02 | United States | Jigar Shah | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001824\|Open Circuit 18:24]] |
+| Share of 2026 grid additions from solar, storage and wind, attributed to [[Energy Information Administration\|EIA]] | 90 | percent | 2026 | United States | Jigar Shah | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t002723\|Open Circuit 27:23]] |
+| [[Battery Energy Storage System\|Battery storage]] installed | more than 57 | GWh | 2025 | United States | Stephen Lacey | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004017\|Open Circuit 40:17]] |
+| Forecast battery storage installations | around 70 | GWh | 2026 | United States | Stephen Lacey | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004017\|Open Circuit 40:17]] |
+| Battery storage power capacity added | roughly 19 | GW | 2025 | United States | Jigar Shah | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004120\|Open Circuit 41:20]] |
+| Battery planned as a transmission resource for Boston | 700 | MW | 2026-02 | [[ISO New England\|ISO-NE]] | Jigar Shah | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004222\|Open Circuit 42:22]] |
+| Delivered cost of small storage projects using Chinese batteries | less than 200 | $/kWh | 2026-02 | United States | Jigar Shah | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005001\|Open Circuit 50:01]] |
+| Delivered cost of small storage projects compliant with foreign entity rules | 450 | $/kWh | 2026-02 | United States | Jigar Shah | [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005001\|Open Circuit 50:01]] |
+
+## Mental Models
+
+- **Uncertainty thins the margin:** Policy risk does not lower all investment evenly. It raises the cost of capital, which leaves contracted projects with strong sponsors untouched and removes the lowest-return newcomers, so total volume can grow while competition shrinks. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000939|Open Circuit 9:39]])
+- **[[Behind-the-Meter Gas Generation|Onsite gas]] as a hedge, not a cheap supply:** Judge a [[Data Center|data center]]'s own gas plant as insurance against several years of scarcity. If market prices later fall as capacity arrives, its value comes from being grid-tied and run only when it is in the money. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005634|Open Circuit 56:34]])
+- **The credit is worth only what compliance costs:** Compare the tax credit with the added cost of the supply chain needed to earn it. Where compliant equipment costs more than twice as much, a project that competes with wires upgrades may do better without the credit. ([[Jigar Shah]], [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005001|Open Circuit 50:01]])
+
+## Predictions
+
+- [ ] US [[Battery Energy Storage System|battery storage]] installations will reach about 70 GWh in 2026, about $25 billion of investment, according to [[Solar Energy Industries Association|SEIA]]'s outlook. **Deadline:** 2026-12-31. (Stephen Lacey, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004017|Open Circuit 40:17]])
+  > the 2026 forecast looks like it'll be around 70 gigawatt-hours
+- [ ] [[Yieldco]]-style public companies will make a comeback as a way to fund solar and storage. ([[Jigar Shah]], [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t001926|Open Circuit 19:26]])
+  > I think there's going to be a big comeback in sort of the yield co-structure
+- [ ] Companies with strong balance sheets, such as hyperscalers, will put their own capital into power projects ahead of contracts, up to about $0.5 to $1 billion. (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t002145|Open Circuit 21:45]])
+  > I think they'll do that on spec, uh, up to a certain amount, um, probably no more than half a billion or a billion dollars
+- [ ] Deals to use large batteries as transmission, like the 700 MW Boston project, will be repeated about 50 times in 2027. **Deadline:** 2027-12-31. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004323|Open Circuit 43:23]])
+  > Like that's gonna happen 50 times next year
+- [ ] The US clean energy industry will not face a more hostile year than 2025. (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005839|Open Circuit 58:39]])
+  > I don't think there's any way to suggest that that we are going to find a more hostile year for the industry than 2025
+
+## Disagreements
+
+- **How developers are treating foreign entity compliance:** Investors are not betting on a friendlier [[Internal Revenue Service|IRS]] in 2029; they are asking more questions and accepting slower deals. Against: [[Jigar Shah]], who says many in the industry expect to control how compliance is judged in 2029 (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t002926|Open Circuit 29:26]])
+- **Whether [[Behind-the-Meter Gas Generation|onsite gas]] can power data centers:** [[Firm Fuel|Firm gas]] supply for these plants mostly does not exist and the grid will not back them up, so the turbine orders will disappoint. Against: [[Data Center|Data center]] developers and investors buying gas turbines for behind-the-meter supply (Jigar Shah, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t005222|Open Circuit 52:22]])
+- **Utility ownership of storage:** Putting batteries in the distribution [[Rate Base|rate base]] works against using them for several revenue streams at once. Against: Jigar Shah, who is content for utilities to own storage and expects regulators to switch to private owners if they underuse it (Caroline Golin, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004754|Open Circuit 47:54]])
+
+## Concepts
+
+- [[Safe-Harbored Pipeline]]
+- [[Beginning of Construction]]
+- [[Prohibited Foreign Entity]]
+- [[Material Assistance Cost Ratio]]
+- [[Tax Credit Transfer]]
+- [[Tax Credit Transfer Price]]
+- [[Tax Credit Insurance]]
+- [[Tax Credit Bridge Loan]]
+- [[Tax Equity]]
+- [[Weighted Average Cost of Capital]]
+- [[Yieldco]]
+- [[Private Credit]]
+- [[Power Purchase Agreement]]
+- [[First-of-a-Kind Plant]]
+- [[Battery Energy Storage System]]
+- [[Revenue Stacking]]
+- Storage as a Wires Asset
+- [[Speed to Power]]
+- [[Behind-the-Meter Gas Generation]]
+- [[Firm Transportation]]
+- [[Section 122 Surcharge]]
+- [[Investment Tax Credit]]
+
+## Entities
+
+- [[Crux]] (company)
+- [[Jigar Shah]] (person)
+- Caroline Golin (person)
+- Stephen Lacey (person)
+- [[Solar Energy Industries Association]] (organization)
+- [[One Big Beautiful Bill Act]] (law)
+- [[International Emergency Economic Powers Act]] (law)
+- [[US Supreme Court]] (organization)
+- [[Advanced Manufacturing Production Credit]] (law)
+- [[Office of Energy Dominance Financing]] (agency)
+- [[Southern Company]] (company)
+- [[Energy Information Administration]] (agency)
+- [[Electric Reliability Council of Texas]] (market)
+- [[PJM Interconnection]] (market)
+
+## Referenced Sources
+
+- [[Crux]] market intelligence report on 2025 clean energy finance, Crux (report, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000611|Open Circuit 6:11]])
+- [[Solar Energy Industries Association|SEIA]] storage market outlook, Solar Energy Industries Association (report, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t004017|Open Circuit 40:17]])
+- Energy Empire, [[Jigar Shah]] and Jamie Nolan (podcast, [[Open Circuit 2026-02-27 Clean energy didn’t collapse in 2025. It adapted (Transcript)#^t000206|Open Circuit 2:06]])
+
+## Open Questions
+
+- How much of the 170 GW of safe-harbored projects has [[Interconnection|interconnection]] and offtake, and will be built by early 2028?
+- Is the $200 against $450 per kWh gap for small storage projects typical, and does it narrow as compliant cell supply grows?
+- Who receives market revenue from batteries that utilities own as distribution assets in Maryland?
+- How much firm pipeline capacity is actually contracted for announced [[Behind-the-Meter Gas Generation|behind-the-meter gas]] plants in [[PJM Interconnection|PJM]]?

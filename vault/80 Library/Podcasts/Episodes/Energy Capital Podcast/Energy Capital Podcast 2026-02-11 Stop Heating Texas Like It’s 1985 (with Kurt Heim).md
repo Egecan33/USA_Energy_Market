@@ -6,160 +6,154 @@ date: '2026-02-11'
 duration_min: 42
 episode_url: https://www.texasenergyandpower.com/p/stop-heating-texas-like-its-1985
 transcript: '[[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)]]'
-status: seed
+guests:
+- Kurt Heim
+pillars:
+- demand-load-growth
+- retail-affordability
+- reliability-resilience
+- regional-markets
+tags:
+- pillar/demand-load-growth
+- pillar/retail-affordability
+- pillar/reliability-resilience
+- pillar/regional-markets
+signal: 3
+sources:
+- '[[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2026-02-11 · [Listen](https://www.texasenergyandpower.com/p/stop-heating-texas-like-its-1985) · [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)|Transcript]]
-
-Every time a winter storm hits, Texans run through a mental checklist: gather more blankets, drip the pipes, and hope the grid holds up. Kurt Heim, Vice President of Environmental Advancement at Daikin Comfort Technologies North America Inc., understands why that anxiety stuck after 2021’s devastating [[Winter Storm Uri]].
-
-But this reliability and affordability problem has a surprisingly accessible solution.
-
-In this episode, Kurt and host Matt Boms zero in on a big part of winter [[Peak Demand|peak demand]] that doesn’t get enough attention: electric resistance heating, especially in older houses and apartments. These systems use excessive amounts of electricity to heat homes in one of the least efficient ways possible.
-
-It’s an easy issue to miss … until you run the math for millions of housing units.
-
-As Matt notes, if Texas has to serve roughly 12 gigawatts of resistance heating load during extreme cold temperatures, that represents real low-hanging fruit. Addressing it would fortify the grid in a way that helps Texans who struggle to afford their power bills:
-
-“What it would do is pay some really good dividends around affordability.”
-
-Kurt also talks about “flattening the peaks” so Texas gets more value out of infrastructure that Texans already paid for, instead of constantly adding fixed costs that show up in rates.
-
-That framing lands even harder in light of [[Electric Reliability Council of Texas|ERCOT]]’s booming load forecasts: if Texas is serious about serving this growth, we should be just as serious about reducing waste, especially during the most extreme weather.
-
-Policy levers that are already moving
-
-Diving into the weeds, Kurt discusses updates to the technical reference manual that sets industry calculations for energy efficiency. The updates will make it easier for new construction and multifamily development to have more efficient systems.
-
-New construction is only part of the story—improving existing structures will take more work. But as this episode makes clear, such investments will pay off in greater reliability and affordability.
-
-Final Thoughts
-
-Texas can chase growth and reliability at the same time. But we can’t afford to do so with outdated systems that exacerbate grid weaknesses and punish the people least able to absorb their bills.
-
-The grid has a waste problem. Texas needs to deal with it. The best place to start is with a readily accessible solution that addresses a clear problem, lowers bills, frees up capacity when Texas needs it the most, and allows the grid to keep growing.
-
-If this sparked a question for you, drop it in the comments. And if you know someone who still thinks winter reliability is only about power plants, send them this episode.
-
-Energy Capital is produced by ClarityForge Studios.
-
-Timeline:
-
-* 00:00 – Winter peaks, why it matters
-
-* 01:20 – Kurt Heim, background
-
-* 02:59 – Winter anxiety, resilience mindset
-
-* 05:08 – The resistance heating problem
-
-* 07:08 – How big these loads get
-
-* 09:21 – Heat pumps, how they work
-
-* 13:11 – Climate tech, variable speed
-
-* 15:10 – Efficiency math, 1x vs 2–4x
-
-* 16:50 – Economics, bills and adoption
-
-* 18:57 – ACEEE study, scale of savings
-
-* 26:58 – What blocks heat pump adoption
-
-* 29:05 – Codes, standards, and design basis
-
-* 35:30 – Incentives and contractor training
-
-* 37:53 – Political will, signs of progress
-
-Resources:
-
-Guest & Company
-
-* Kurt Heim - LinkedIn
-
-* Daikin Comfort - LinkedIn
-
-* Matt Boms - LinkedIn
-
-* Texas Advanced Energy Business Alliance - LinkedIn
-
-Books & Articles Discussed
-
-* Transforming Texas: How Heat Pumps Can Replace Electric Resistance Heat, Reducing Costs and Winter Power Peaks
-
-* Quantifying the impact of residential space heating [[Electrification|electrification]] on the Texas electric grid
-
-* Our Homes Aren’t Ready for Extreme Cold and Power Outages
-
-Related Posts by Texas Energy and Power
-
-* Texas Got Tested, Grid Stayed Upright
-
-* 2022 Cold Snap Shows Resistance is Futile
-
-* ERCOT calculates a 1:7 chance of outages in December; could be worse in January and February
-
-* ERCOT Still Doesn’t Understand Winter Demand
-
-* NRG’s Gigawatt [[Virtual Power Plant|VPP]] in Texas with [[Travis Kavulla]]
-
-External References and Tools
-
-* Energy Efficiency at the [[Public Utility Commission of Texas|PUCT]]
-
-* Texas Climate Zones by County
-
-* State Energy Conservation Office Programs
-
-Transcript
-
-Matt Boms (00:05.004)
-
-Why does Texas continue to see winter peak demand spike so sharply during cold weather, even years after winter storm Uri put winter reliability front and center? Welcome back to the Energy Capital podcast. I’m Matt Bombs. And today we have a really special guest and someone I’ve been excited to talk with for a very long time. Joining me is Kurt Heim. Kurt is vice president of environmental advancement.
-
-Matt Boms (00:32.662)
-
-and Texas Government Affairs at Deichen Comfort Technologies, one of the world’s largest manufacturers of high efficiency heating and cooling systems. Kurt has spent more than two decades in the HVAC industry, including leading the development of Deichen’s massive manufacturing facility in Waller, Texas, one of the largest HVAC plants in the world. He works at the intersection of technology, manufacturing, policy, and grid reliability.
-
-Matt Boms (01:02.102)
-
-And he is exactly the right person to help us talk about how heat pumps can lower bills, strengthen the Texas grid and help us stop panicking every time winter shows up. So Kurt, you’re the star today. Welcome to the show and thanks so much for your time.
-
-Kurt Heim (01:20.108)
-
-Matt, thank you very much for having me. I’m a long time listener of the podcast and I’m really excited about the direction that you’re going in. I’m just really pleased to be here and get a chance to talk about ePumps.
-
-Matt Boms (01:32.91)
-
-Thanks so much, I appreciate that. So I want to kick us off. We’re coming off of this [[Winter Storm Fern|winter storm Fern]] and it feels like this anxiety cycle that we go through in Texas. You can trace this all the way back to Yuri and understandably Texans get nervous when they hear a winter storm is coming. We had a few since then, we had winter storm Heather that hit, now we have Fern. And I think just to tee this up, why do we still feel like the grid is on knife’s edge?
-
-Matt Boms (02:02.41)
-
-every time it gets cold in Texas.
-
-Kurt Heim (02:05.036)
-
-Yeah, that’s a good place to start. I am probably going to say that really Yuri was a shared experience in a searing event that touched a lot of people. I don’t know anybody that didn’t have some level of disruption in their life. Mild forms of it would have been that you lost your power for a few days, but you know, a lot of people had severe issues. My neighbor was one of them that lost power, but then had pipes burst in his
-
-Kurt Heim (02:34.026)
-
-ceiling in his attic. And so he had a major, you know, rehabilitation of his, of his house. So those things really make an impression in your mind when we watched it happen in front of us. And there were a lot of scary things that were talked about at the time. Like would we lose the grid? Would it lose functionality? And that was something that I think sticks in our mind going forward. So I think that’s why we still have some anxiety around it.
-
-Kurt Heim (02:59.434)
-
-I think for me, I try to use the anxiety to my benefit. Like, Hey, let’s prepare for it. Let’s get things in line to do it so that you can personally be more resilient. But I think that’s where it comes from, Matt. We just all had that very, very visceral experience with Yuri.
-
-Matt Boms (03:14.87)
-
-Yeah, it’s definitely a shared experience. And I know that the media pays a lot of attention now when a winter storm comes. And the question that I get asked the most is, you know, will the grid survive this winter storm? And luckily we did make it through the last one, right? But I want to really pick your brain on what the root of the problem is here, right? Does Texas have a winter grid problem and what can we do to solve it?
-
-Kurt Heim (03:43.148)
-
-Yeah, I think you’re putting a fine point on it. You know, we’ll talk a little bit about technology and heating technology specifically as one of the, I guess you could call it vulnerabilities that we have. But you know, what these events really teach us is that we can …
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+> Daikin's Kurt Heim argues that Texas has a heating technology problem more than a winter grid problem: about 12 GW of resistance heating that heat pumps could cut, blocked mainly by what builders choose by default.
+
+[[Energy Capital Podcast]] · 2026-02-11 · Guests: [[Kurt Heim]] (Vice President of Environmental Advancement and Texas Government Affairs, Daikin Comfort Technologies) · [Listen](https://www.texasenergyandpower.com/p/stop-heating-texas-like-its-1985) · [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)|Transcript]]
+
+## Summary
+
+Matt Boms asks Kurt Heim of Daikin, a heat pump maker, why winter storms still worry Texans years after Uri. Heim says weatherization may largely be behind the state, which exposes another weak point: electric resistance heating, which works like a toaster and turns one unit of electricity into one unit of heat. Heat pumps are air conditioners that run backwards and move two to four units. Boms cites a Texas A&M study counting more than 2.7 million resistance-heated homes and 12 GW of winter demand; Heim adds that about 85% of new apartments still go in with resistance heat, on equipment that lasts about 15 years. In a Houston Fifth Ward apartment complex, Daikin's swap alone cut the energy needed for heating by about 50% and saved tenants around $100 in the first winter. On cost, Heim cites an ACEEE study: roughly $700 to $800 extra or less for a retrofit, up to nearly $400 a year in savings, and about half the extra cost in new construction. So why is it not happening? His answer is the basis of design. Builders pick the cheapest code-compliant option and tenants pay the bills. The 2024 energy code under state review restricts resistance heat only in climate zones 4 and above, while most Texans live in zones 2 and 3. A bill to make heat pumps the primary source got a hearing last session. A quieter win came at the [[Public Utility Commission|PUC]], which lowered the efficiency program baseline so mid-efficiency heat pumps can earn larger incentives in new construction. Existing homes remain the harder part.
+
+## Why It Matters
+
+It points to a demand-side source of winter capacity in [[Electric Reliability Council of Texas|ERCOT]] and names the levers that decide it: building code zones, efficiency program baselines and the split between who buys heating equipment and who pays the bill. The interest is plain, since Heim's employer makes heat pumps and runs a large plant in Waller, Texas. The 12 to 14 GW range comes from outside studies cited on air without their methods.
+
+## Episode Map
+
+- [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t000132|1:32]] **Why winter still worries Texans:** The shared experience of Uri keeps anxiety high even though weatherization has improved.
+- [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t000343|3:43]] **A heating problem, not only a grid problem:** Heim names electric resistance heating as the remaining vulnerability and explains how it works.
+- [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t000826|8:26]] **How heat pumps work and what has improved:** Heat pumps move heat instead of making it, and better compressors and variable speed extend them to lower temperatures.
+- [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001517|15:17]] **The Fifth Ward test and the scale of the load:** A Houston apartment retrofit halved heating energy demand; statewide studies put resistance heating at 12 GW or more.
+- [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002105|21:05]] **Affordability and grid utilization:** Cutting peaks lets the state use existing infrastructure more fully instead of adding fixed costs.
+- [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002309|23:09]] **Household economics:** Added cost is a few hundred dollars and payback is one to two years by the ACEEE study's figures.
+- [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002708|27:08]] **Why builders keep installing resistance heat:** Code minimums set the basis of design, tenants pay the bills, and the new code skips most of Texas.
+- [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t003338|33:38]] **Policy options and early progress:** A bill that got a hearing, utility incentives, contractor training and a lower efficiency program baseline for new construction.
+
+## Key Claims
+
+- Electric resistance heating turns one unit of electricity into one unit of heat. A 2,000 square foot Texas house heated this way might have 10 kW of resistance heaters, and a one-bedroom Houston apartment about 5 kW. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t000614|Energy Capital Podcast 6:14]]; mechanism, high confidence)
+  > one unit of electricity produces one unit of heat
+- A heat pump is an air conditioner that can run backwards: it moves heat from outside air rather than creating it, so it delivers two to four times as much heat [[Per-Unit Voltage|per unit]] of electricity as resistance heating. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t000826|Energy Capital Podcast 8:26]]; mechanism, high confidence)
+  > It can do it up to four times more efficient than the electric resistance heat
+- Older heat pumps earned a poor cold-weather reputation because their capacity ran out at fairly mild temperatures. Heim says better compressors and refrigerants now let them work well in Texas climate zones 2 and 3. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001026|Energy Capital Podcast 10:26]]; mechanism, medium confidence)
+  > their ability to deliver and gather more heat and move more heat at lower ambient temperatures
+- Some variable-speed heat pumps perform well down to about minus 5 degrees Fahrenheit and may need no backup resistance heater, while many basic heat pumps still carry an electric backup that runs when capacity falls. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001149|Energy Capital Podcast 11:49]]; fact, medium confidence)
+  > some of those variable speed will require no heating backup at all
+- Variable-speed heating and cooling changes [[Demand Response|demand response]]: instead of switching off, a unit can slow from about 80% to 65% speed and keep most of the comfort. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001311|Energy Capital Podcast 13:11]]; mechanism, medium confidence)
+  > Variable speed could just go down to like, well, we’re operating at 80 % speed
+- In a Houston Fifth Ward apartment complex, about a quarter of the heating and cooling systems were switched from resistance heat to heat pumps in December 2024, with no other work, and energy demand for heating in those units fell by about 50%. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001517|Energy Capital Podcast 15:17]]; number, medium confidence)
+  > about a 50 % reduction in the demand for energy in order to heat those dwellings
+- Boms cites a Texas A&M study: over 2.7 million Texas homes use electric resistance heat, each can pull about 9 kW in a cold snap, and together they make 12 GW of winter demand. Those inputs multiply to about 24 GW, so 12 GW implies not all run at once. (Matt Boms, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001650|Energy Capital Podcast 16:50]]; number, medium confidence)
+  > resistance heating over 2.7 million homes in Texas
+- Daikin's own market research finds that about 85% of apartments being built in Texas go in with electric resistance heaters, which can last 15 years before there is another chance to change technology. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001758|Energy Capital Podcast 17:58]]; number, medium confidence)
+  > 85% of those are going in with electric resistance heaters
+- Resistance heating at scale helps explain why [[Electric Reliability Council of Texas|ERCOT]] has seen a winter peak above 80 GW, a level Heim compares with August. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001926|Energy Capital Podcast 19:26]]; mechanism, medium confidence)
+  > we had a winter peak that was over 80 gigawatts
+- Cutting peak heating load can hold down bills because the state would use capacity it already has more fully, instead of adding fixed costs that customers must carry. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002105|Energy Capital Podcast 21:05]]; mechanism, medium confidence)
+  > if we can find ways to more fully use the capacity that we have
+- Heim cites an ACEEE study: choosing a heat pump in a Texas retrofit adds about $700 to $800 or less on average and can save close to $400 a year at best, a payback of one to two years. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002309|Energy Capital Podcast 23:09]]; number, medium confidence)
+  > So you’re looking at one to two year paybacks for the rate payer on that
+- New construction is the cheapest place to install heat pumps, since builders buy at scale and can design for them. ACEEE put the added cost at about half the retrofit figure, for a payback of about one year. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002432|Energy Capital Podcast 24:32]]; number, medium confidence)
+  > ACEEE thought that that would come down by about half
+- Apartment buildings keep getting resistance heat because the landlord or developer picks the cheapest equipment and the tenant pays the bill without any say in the choice. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002552|Energy Capital Podcast 25:52]]; mechanism, high confidence)
+  > the landlord or the builder or the developer has one set of incentives that are different from the rate payer
+- Builders usually design to the code minimum, which leads them to the option with the lowest upfront cost, an electric resistance furnace. Heim calls this basis of design the main barrier to heat pumps in Texas. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002708|Energy Capital Podcast 27:08]]; opinion, medium confidence)
+  > you’re going to get the cheapest alternative, the least expensive capital outlay to get there
+- The 2024 energy code that Texas was considering restricts resistance heating only in climate zone 4 and above, while most Texans live in zones 2 and 3, so adopting it as written would not change what builders install there. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002808|Energy Capital Podcast 28:08]]; fact, high confidence)
+  > it doesn’t address climate zone two and three
+- A bill in the last Texas legislature, from Anchia of Dallas in the House and Miles of Houston in the Senate, would have barred electric resistance as a primary heat source while allowing it as backup. It got a hearing. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t003338|Energy Capital Podcast 33:38]]; fact, high confidence)
+  > electric resistance heating under that bill could be a backup or supplemental heat
+- Texas efficiency incentives for new construction and multifamily used to assume a heat pump as the baseline, so only high-efficiency units qualified. The [[Public Utility Commission|PUC]] lowered that baseline after a working group showed data, so mid-efficiency heat pumps can earn larger incentives. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t003756|Energy Capital Podcast 37:56]]; mechanism, high confidence)
+  > the baseline for new construction and multifamily actually assumed that the heat pump was being put in
+- The lower efficiency baseline only helps new construction in Texas, and only where utilities offer a program that builders take up. The nearly 3 million homes already built with resistance heat need other measures. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t003921|Energy Capital Podcast 39:21]]; opinion, medium confidence)
+  > We need more to address that
+
+## Numbers
+
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Resistance heating in a 2,000 square foot single-family home (example) | 10 | kW | 2026 | Texas | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t000614\|Energy Capital Podcast 6:14]] |
+| Resistance heating in a one-bedroom apartment (example) | 5 | kW | 2026 | Houston | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t000614\|Energy Capital Podcast 6:14]] |
+| Heat pump output [[Per-Unit Voltage\|per unit]] of electricity, against 1 for resistance heat | 2 to 4 | coefficient of performance | 2026 |  | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001517\|Energy Capital Podcast 15:17]] |
+| Reduction in heating energy demand after switching to heat pumps, Fifth Ward apartments | about 50 | percent | 2025 | Houston | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001517\|Energy Capital Podcast 15:17]] |
+| Homes with electric resistance heat (Texas A&M study, as cited) | over 2.7 million | homes | 2025 | Texas | Matt Boms | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001650\|Energy Capital Podcast 16:50]] |
+| Winter demand from resistance heating (cited by Boms from Texas A&M, by Heim from ACEEE) | 12 | GW | 2025 | Texas | Matt Boms | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001650\|Energy Capital Podcast 16:50]] |
+| Winter demand from resistance heating, Texas A&M figure as cited by Heim | almost 14 | GW | 2025 | Texas | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t003502\|Energy Capital Podcast 35:02]] |
+| Share of new apartments built with electric resistance heat (Daikin research) | about 85 | percent | 2026 | Texas | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001758\|Energy Capital Podcast 17:58]] |
+| Winter [[Peak Demand\|peak demand]] | over 80 | GW |  | [[Electric Reliability Council of Texas\|ERCOT]] | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001926\|Energy Capital Podcast 19:26]] |
+| Added cost of a heat pump in a retrofit, average (ACEEE study, as cited) | 700 to 800 or less | $ |  | Texas | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002309\|Energy Capital Podcast 23:09]] |
+| Upper end of annual bill savings from a heat pump (ACEEE study, as cited) | close to 400 | $/year |  | Texas | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002309\|Energy Capital Podcast 23:09]] |
+| Average savings per unit in the first winter, Fifth Ward apartments | about 100 | $ | 2025 | Houston | Kurt Heim | [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t003118\|Energy Capital Podcast 31:18]] |
+
+## Mental Models
+
+- **Stop digging the hole first:** When a bad default is still being installed at scale, fix new construction before the existing stock. Each new building with resistance heat locks in demand for about 15 years, and changing the design default costs least. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t003921|Energy Capital Podcast 39:21]])
+- **The basis of design decides the outcome:** Rebates pay people to undo a choice, but the design default makes the choice. If the code minimum allows the cheapest equipment, most buildings get it, so changing the minimum matters more than rewarding exceptions. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002708|Energy Capital Podcast 27:08]])
+
+## Predictions
+
+- [ ] Heim expects Texas electricity costs per kWh to rise by about 30% before 2030, which would shorten heat pump paybacks. **Deadline:** 2030. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002432|Energy Capital Podcast 24:32]])
+  > right now we’re expecting those to probably go up 30 %
+- [ ] Tenants in the Fifth Ward heat pump project will again save about $100 on average in the winter of 2025/26, perhaps a little more. **Deadline:** 2026-03. (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t003118|Energy Capital Podcast 31:18]])
+  > I’m expecting that we’ll see that again
+
+## Disagreements
+
+- **Whether heat pumps work in the cold:** Modern heat pumps work well in Texas climate zones, and some variable-speed units perform at minus 5 degrees Fahrenheit. Against: The common belief, named by Boms as a myth, that heat pumps do not work in the cold (Kurt Heim, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t000826|Energy Capital Podcast 8:26]])
+
+## Concepts
+
+- [[Demand Response]]
+- [[Winter Peaking]]
+- [[Peak Demand]]
+- [[Load Factor]]
+- [[Energy Affordability]]
+- [[Winter Storm Uri]]
+
+## Entities
+
+- [[Electric Reliability Council of Texas]] (market)
+- [[Public Utility Commission of Texas]] (agency)
+- State Energy Conservation Office (agency)
+- Daikin Comfort Technologies (company)
+- American Council for an Energy-Efficient Economy (organization)
+- Texas A&M University (organization)
+- Kurt Heim (person)
+- Matt Boms (person)
+- [[Winter Storm Uri]] (event)
+- [[Winter Storm Fern]] (event)
+
+## Referenced Sources
+
+- Transforming Texas: How Heat Pumps Can Replace Electric Resistance Heat, Reducing Costs and Winter Power Peaks, ACEEE (report, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t002237|Energy Capital Podcast 22:37]])
+- Texas A&M study of electric resistance heating in Texas homes (title not given on air), Texas A&M University (report, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t001650|Energy Capital Podcast 16:50]])
+- Houston Chronicle article on heat pumps and Texas [[Load Growth|load growth]], Claire Howe (spelling as transcribed) (other, [[Energy Capital Podcast 2026-02-11 Stop Heating Texas Like It’s 1985 (with Kurt Heim) (Transcript)#^t003626|Energy Capital Podcast 36:26]])
+
+## Open Questions
+
+- How much of the 12 to 14 GW would remain on the coldest hours, when basic heat pumps call on their own electric backup?
+- Will Texas add climate zones 2 and 3 to the resistance heating limits when it updates its energy code?
+- What would it take to retrofit the nearly 3 million existing homes, most of them possibly rented apartments?
+- Do the Fifth Ward savings hold up in the data from the January 2026 storm?
+- Which study says 12 GW and which says almost 14 GW, and how do they count simultaneous use?

@@ -6,92 +6,185 @@ date: '2023-09-11'
 duration_min: 55
 episode_url: https://www.volts.wtf/p/grid-scale-batteries-do-not-currently
 transcript: '[[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here''s how they could (Transcript)]]'
-status: seed
+guests:
+- Emma Konet
+- Jacob Mansfield
+pillars:
+- storage-flexibility
+- environmental-markets
+- wholesale-design
+tags:
+- pillar/storage-flexibility
+- pillar/environmental-markets
+- pillar/wholesale-design
+signal: 4
+sources:
+- '[[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here''s how they could (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Volts]] · 2023-09-11 · [Listen](https://www.volts.wtf/p/grid-scale-batteries-do-not-currently) · [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)|Transcript]]
+> The founders of Tierra Climate say most [[Electric Reliability Council of Texas|ERCOT]] batteries they studied raised emissions in 2022 because markets pay for frequency service and not for carbon, and propose offsets at $50 to $100 per ton to change that.
 
-Energy storage as deployed on the US grid today has a dirty secret — it actually increases carbon emissions. In this episode, Tierra Climate founders Jacob Mansfield and Emma Konet discuss their vision to incentivize emission reductions by making batteries and other energy storage eligible for [[Carbon Credit|carbon offset]].
+[[Volts]] · 2023-09-11 · Guests: [[Emma Konet]] (Co-founder, Tierra Climate), [[Jacob Mansfield]] (Co-founder, Tierra Climate) · [Listen](https://www.volts.wtf/p/grid-scale-batteries-do-not-currently) · [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)|Transcript]]
 
-(PDF transcript)
+## Summary
 
-(Active transcript)
+David Roberts talks with Emma Konet and Jacob Mansfield, founders of the startup Tierra Climate, about why grid batteries can raise carbon emissions. Konet lists three sources of battery income: arbitrage, [[Ancillary Service|ancillary services]] and capacity payments. Arbitrage alone does not have to raise emissions, but round-trip losses of about 15%, location and the pull of ancillary services often lead to that result. In the company's study of 24 [[Electric Reliability Council of Texas|ERCOT]] batteries in 2022, based on REsurety's locational marginal emissions data, 19 raised emissions, five lowered them and only one did so meaningfully, a [[Hybrid Power Plant|solar plus storage]] site. Capacity markets add a siting problem, because power must be deliverable, which keeps batteries away from congested renewable areas. In their modeling, a $50 [[Carbon Price|carbon tax]] would fix the problem, but both think it unlikely in US politics. Their alternative is to let batteries sell verified reductions as [[Carbon Credit|carbon offsets]] through a registry such as [[Verra]]. Mansfield argues that this avoids the usual offset weakness, since the effect can be calculated after each day and not promised for a century. Their study suggests that a price of $50 to $100 per ton is needed, more than nature-based offsets and far less than [[Direct Air Capture|direct air capture]]. Konet says $50 can turn a daily spread of $20 to $30 into $70 to $80 when a battery displaces a unit emitting one ton per MWh. Roberts notes that the problem should fade as renewables and transmission grow, and they agree that this is quite far away. The founders would earn money as intermediaries, so this is also a pitch.
 
-Text transcript:
+## Why It Matters
 
-David Roberts
+It is a clear explanation of why storage is not automatically clean, and a reminder that dispatch follows revenue. For battery investors, it adds a possible carbon revenue stream and an early warning on [[Ancillary Service Saturation|ancillary service saturation]] in [[Electric Reliability Council of Texas|ERCOT]]. The central evidence is the startup's own study of 24 batteries in one market and one year, so it should not be read as a national measurement.
 
-It is widely understood that decarbonizing the grid will require a large amount of energy storage. What is much less widely understood is that batteries on the grid today are generally not reducing carbon emissions — indeed, their day-to-day operation often has the effect of increasing them.
+## Episode Map
 
-Yes, you heard me right: most batteries on today's grid are responsible for net positive carbon emissions.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0005|¶5]] **How batteries make money:** Arbitrage, [[Ancillary Service|ancillary services]] and capacity, with less transparency in [[Vertically Integrated Utility|vertically integrated]] areas.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0015|¶15]] **Ancillary markets are small:** [[Electric Reliability Council of Texas|ERCOT]] buys 3 to 5 GW of these services against about 85 GW of load, so batteries will soon fill them.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0019|¶19]] **Why arbitrage can raise emissions:** Losses, location and competing services separate profit from carbon reduction.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0027|¶27]] **Measuring with locational marginal emissions:** The study matches charge and discharge to the [[Carbon Intensity|carbon intensity]] of the marginal unit.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0036|¶36]] **Other markets and capacity rules:** [[Midcontinent Independent System Operator|MISO]] and [[Southwest Power Pool|SPP]] look like the next opportunity; deliverability tests push batteries away from renewable areas.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0049|¶49]] **A [[Carbon Price|carbon tax]] would solve it:** Modeling with a $50 tax turns the effect around, but the politics are missing.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0057|¶57]] **Corporate buyers and the offset idea:** Corporate demand built much of US renewables; batteries have no environmental attribute to sell.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0074|¶74]] **Are these offsets credible:** Mansfield contrasts daily measured effects with long promises in forestry offsets.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0079|¶79]] **Price and behavior:** $50 to $100 per ton is the range where dispatch changes enough to matter.
+- [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0091|¶91]] **Transmission, [[Transmission Congestion|congestion]] and timing:** Structural congestion will last; the first approved offset is hoped for in 2024.
 
-I was quite disturbed when I first found out about this, mostly through the research of Eric Hittinger at the Rochester Institute of Technology, and I wrote a piece on it on Vox way back in 2018.
+## Key Claims
 
-Contemporary research suggests that nothing has changed in the ensuing five years — most batteries still behave in a way that increases emissions. But a new startup called Tierra Climate is trying to change that. It wants to incentivize emission-reducing behavior in batteries by making it an eligible carbon offset.
+- Batteries in US restructured markets have three revenue streams: [[Energy Arbitrage|energy arbitrage]], [[Ancillary Service|ancillary services]] that keep [[Grid Frequency|grid frequency]] at 60 Hz, and capacity payments, which exist in basically every [[Electricity Restructuring|restructured market]] except Texas. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0005|Volts ¶5]]; mechanism, high confidence)
+  > batteries typically have three ways in which they make money
+- [[Electric Reliability Council of Texas|ERCOT]]'s ancillary service markets were only 3 to 5 GW in 2023 against about 85 GW of load, and the operating battery fleet was not far from that size, so this revenue stream was close to saturation. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0015|Volts ¶15]]; number, high confidence)
+  > we are not far from having three to five gigawatts of batteries in the ERCOT market operational
+- Many batteries in 2023 struggled to earn enough to reach break-even, and ancillary services had been keeping them afloat, according to Konet, who worked at a battery company before. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0015|Volts ¶15]]; opinion, medium confidence)
+  > A lot of batteries actually struggle to make enough revenue to meet their break-even hurdle
+- Battery arbitrage does not always raise emissions: the effect depends strongly on location, but power markets do not reward batteries for siting where they would cut carbon. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0021|Volts ¶21]]; mechanism, high confidence)
+  > energy markets and power markets do not incentivize batteries to site in those places
+- Lithium-ion batteries on the grid have an average [[Round-Trip Efficiency|round-trip efficiency]] of about 85%, and the energy lost in storage is the main reason why arbitrage can add emissions. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0021|Volts ¶21]]; mechanism, high confidence)
+  > the big reason is because of the round trip energy efficiency of batteries
+- Ancillary service duty can raise battery emissions, because a battery may charge at uneconomic times to hold the required [[State of Charge|state of charge]], or cycle quickly to follow a frequency [[Signal Energy|signal]] that has nothing to do with carbon. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0027|Volts ¶27]]; mechanism, high confidence)
+  > a battery might charge uneconomically in the [[Real-Time Market|real-time market]] to satisfy a state of charge requirement
+- In Tierra Climate's study of 24 batteries in ERCOT in 2022, 19 increased carbon emissions and five reduced them; only one, paired with solar, did so meaningfully. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0033|Volts ¶33]]; number, medium confidence)
+  > we found that over the course of the year, 19 of them actually increased carbon emissions
+- Tierra Climate modeled that paying batteries for carbon could make badly located units less emissive, turn some units from raising to cutting emissions and double the effect of units that already cut them. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0033|Volts ¶33]]; opinion, medium confidence)
+  > We could actually flip those batteries from being emissive to being abating
+- Capacity markets affect where batteries are sited more than how they run: capacity must be deliverable to load, so a battery near bottlenecked renewables may lose the capacity payment or face very large transmission upgrade costs. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0039|Volts ¶39]]; mechanism, high confidence)
+  > when you have a [[Capacity Market|capacity market]] that power has to be deliverable to load in order to get a capacity payment
+- In Tierra Climate's [[Production Cost Model|production cost modeling]], adding a battery to a grid without a [[Carbon Price|carbon price]] raised emissions, while the same grid with a $50 carbon tax saw them fall, because generators build the cost into their offers. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0049|Volts ¶49]]; mechanism, medium confidence)
+  > if you add a battery to a grid without a carbon price, based on how all the mechanisms of power markets work, you would see emissions increase today
+- Over half of the renewables developed in the US have offtake agreements with large commercial and industrial customers, according to Mansfield, who used to arrange such deals; batteries lack a comparable environmental product to sell. (Jacob Mansfield, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0057|Volts ¶57]]; number, medium confidence)
+  > over half of all the renewables developed in the United States have offtake agreements in place with large commercial and industrial customers
+- Mansfield, citing a [[Bloomberg]] report from 2023, says about three cents are invested in batteries for every dollar that goes to renewables, and partly blames the lack of a revenue stream for cutting emissions. (Jacob Mansfield, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0059|Volts ¶59]]; number, medium confidence)
+  > $0.03 for every dollar that goes towards renewables is being invested in batteries
+- Mansfield argues that battery offsets are more credible than forestry offsets, because the effect on the grid can be calculated at the end of each day from real operation and does not depend on promises about the next hundred years. (Jacob Mansfield, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0077|Volts ¶77]]; opinion, medium confidence)
+  > we can look back and calculate what was the empirical impact of a battery on the grid
+- Tierra Climate's study suggests that a carbon price of $50 to $100 per ton is needed for batteries to change behavior meaningfully; $5 would barely move them, and there are diminishing returns because batteries cannot abate without limit. (Jacob Mansfield, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0079|Volts ¶79]]; number, medium confidence)
+  > based on our study, we found that it's between fifty dollars to one hundred dollars
+- A full battery cycle costs about $25 in degradation, while the typical daily price spread on a US grid is $20 to $30, so many batteries prefer ancillary services to arbitrage. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0087|Volts ¶87]]; mechanism, medium confidence)
+  > the kind of value that I think that the industry has landed on is about $25 to cycle the whole thing
+- A $50 per ton carbon payment could raise a battery's arbitrage opportunity from $20 to $30 up to $70 to $80, if it displaces a unit that emits roughly one ton per MWh, which Konet uses as a simplifying assumption. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0089|Volts ¶89]]; mechanism, medium confidence)
+  > all of a sudden your arbitrage opportunity goes from 20 - 30 to 70 - 80
+- Batteries that rely on one congested line can lose their revenue when transmission is built, as happened in West Texas, while wide voltage constraints between renewable regions and load centers last much longer. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0094|Volts ¶94]]; mechanism, high confidence)
+  > They built like two transmission lines and the opportunity went away
+- In September 2022 [[Meta Platforms|Meta]] did a pilot transaction with the Texas battery developer Broad Reach that paid batteries to reduce emissions, measured with locational marginal emissions data; Mansfield does not know the exact terms. (Jacob Mansfield, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0097|Volts ¶97]]; fact, medium confidence)
+  > Meta did a pilot transaction with a battery developer in Texas called Broad Reach
+- The problem should fade when the grid has enough renewables and transmission for batteries to cut emissions by simply following prices, but Konet thinks that point is quite far away. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0047|Volts ¶47]]; opinion, medium confidence)
+  > Yeah, I think it's quite far away
 
-Just as a renewable energy producers can make extra money through the sale of renewable energy credits ([[Renewable Energy Certificate|RECs]]), battery operators could make extra money through the sale of carbon offsets on the voluntary market — but only if they change the way they operate.
+## Numbers
 
-It’s an intriguing idea and the only real solution I’ve seen proposed to a problem that no one else is even talking about. So I wanted to chat with founders Jacob Mansfield and Emma Konet about why batteries increase emissions today, what incentive they would need to change their behavior, and what’s required to set up an offset product. And yes, I recall that Volts recently featured an episode extremely critical of carbon offsets — we’ll get into that too.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| [[Electric Reliability Council of Texas\|ERCOT]] batteries studied that increased emissions | 19 of 24 | batteries | 2022 | ERCOT | Emma Konet | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0033\|Volts ¶33]] |
+| ERCOT batteries studied that reduced emissions | 5 of 24 | batteries | 2022 | ERCOT | Emma Konet | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0033\|Volts ¶33]] |
+| ERCOT load | around 85 | GW | 2023 | ERCOT | Emma Konet | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0015\|Volts ¶15]] |
+| ERCOT [[Ancillary Service\|ancillary service]] market size | 3 to 5 | GW | 2023 | ERCOT | Emma Konet | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0015\|Volts ¶15]] |
+| Average [[Round-Trip Efficiency\|round-trip efficiency]] of grid lithium-ion batteries | about 85 | percent | 2023 | United States | Emma Konet | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0023\|Volts ¶23]] |
+| Typical daily spread between lowest and highest power price | 20 to 30 | $ (per MWh implied) | 2023 | United States | Emma Konet | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0087\|Volts ¶87]] |
+| Degradation cost of cycling a battery, industry rule of thumb | about 25 | $ (per MWh implied) | 2023 | United States | Emma Konet | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0087\|Volts ¶87]] |
+| [[Carbon Price\|Carbon price]] needed to change battery behavior, company study | 50 to 100 | $/ton CO2 | 2023 | ERCOT | Jacob Mansfield | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0079\|Volts ¶79]] |
+| High end of nature-based offset prices | probably about 20 | $/ton CO2 | 2023 |  | Jacob Mansfield | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0079\|Volts ¶79]] |
+| [[Verra]]'s share of voluntary [[Carbon Credit\|carbon offsets]] issued | 70 | percent | 2023 | Global | Jacob Mansfield | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0073\|Volts ¶73]] |
+| Carbon tax used in the [[Production Cost Model\|production cost model]] | 50 | $ (per ton implied) | 2023 |  | Emma Konet | [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0049\|Volts ¶49]] |
 
-So, then, with no further ado, Jacob Mansfield and Emma Konet. Welcome to Volts. Thank you so much for coming.
+## Mental Models
 
-Emma Konet
+- **Dispatch follows revenue, not virtue:** A resource described as clean behaves according to what it is paid for. To predict its emissions, look at the services it sells and the marginal plant when it charges and discharges, not at the technology. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0028|Volts ¶28]])
+- **Measure the next unit, not the average:** The carbon effect of a new load or battery depends on which plant responds at that place and time. Averages over a year or a region hide this, so two identical batteries can have opposite effects. (David Roberts, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0031|Volts ¶31]])
+- **Isolated or structural [[Transmission Congestion|congestion]]:** Before relying on a price spread, ask what causes it. One overloaded line can be fixed by a new line within a couple of years, while a wide voltage limit between regions takes much longer to solve. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0094|Volts ¶94]])
 
-Thanks for having us.
+## Predictions
 
-David Roberts
+- [ ] [[Electric Reliability Council of Texas|ERCOT]] [[Ancillary Service|ancillary services]] will see significant price pressure within two to three years of September 2023 as batteries fill the market. **Deadline:** 2026-09. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0015|Volts ¶15]])
+  > in the next two to three years, we'll see some significant price pressure on those services
+- [ ] An approved [[Carbon Credit|carbon offset]] for battery operation could be in place in 2024, which Mansfield calls a really good bet. **Deadline:** 2024-12-31. (Jacob Mansfield, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0105|Volts ¶105]])
+  > next year is probably a really good bet in terms of maybe having something in place to get approved offset
+- [ ] Price and emissions gaps between parts of the grid will continue basically in perpetuity, because new renewables fill each new transmission line. (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0092|Volts ¶92]])
+  > You're going to continue to see an arbitrage gap in both price and emissions in certain parts of the grid
 
-Emma, let's start with you. You worked at a battery company before jumping to this startup. Let's walk through a few basics here. Let's just start with this question. If I'm an investor and I want to build a big battery and attach it to the grid, how would I make money? What are the sort of routes through which I could make income with a battery?
+## Disagreements
 
-Emma Konet
+- **Whether battery offsets are more trustworthy than other avoidance offsets:** They are a different product, because the effect is measured after the fact from operating and grid data and checked by a third party. Against: Critics of [[Carbon Credit|carbon offsets]] such as Joe Romm, an earlier Volts guest (Jacob Mansfield, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0075|Volts ¶75]])
+- **Whether paying batteries in congested areas turns their owners against new transmission:** This is unlikely, since the main constraints are structural and new generation fills added capacity. Against: The concern raised by David Roberts that battery owners would profit from missing transmission (Emma Konet, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0094|Volts ¶94]])
 
-So batteries typically have three ways in which they make money. The first one is, I think, what everyone traditionally thinks of a battery doing, and it's called [[Energy Arbitrage|energy arbitrage]]. And basically that just means that a battery buys power when the price is low and it sells power when the price is high.
+## Concepts
 
-David Roberts
+- [[Energy Arbitrage]]
+- Locational Marginal Emissions
+- [[Carbon Credit]]
+- [[Voluntary Carbon Market]]
+- [[Scope 2 Emissions]]
+- [[Ancillary Service]]
+- [[Capacity Market]]
+- [[Revenue Stacking]]
+- [[Ancillary Service Saturation]]
+- [[Merchant Storage]]
+- [[Round-Trip Efficiency]]
+- [[State of Charge]]
+- [[Battery Energy Storage System]]
+- [[Hybrid Power Plant]]
+- [[Capacity Deliverability]]
+- [[Network Upgrade]]
+- [[Production Cost Model]]
+- [[Carbon Price]]
+- [[Power Purchase Agreement]]
+- [[Voluntary Green Power Procurement]]
+- [[Renewable Energy Certificate]]
+- [[Additionality]]
+- [[Cycle Aging]]
+- [[Top-Bottom Spread]]
+- [[Transmission Congestion]]
+- [[Battery Cannibalization]]
 
-Right.
+## Entities
 
-Emma Konet
+- Tierra Climate (company)
+- Emma Konet (person)
+- Jacob Mansfield (person)
+- David Roberts (person)
+- [[Electric Reliability Council of Texas]] (market)
+- [[Midcontinent Independent System Operator]] (market)
+- [[Southwest Power Pool]] (market)
+- REsurety (company)
+- [[Verra]] (organization)
+- [[Greenhouse Gas Protocol]] (organization)
+- [[Meta Platforms]] (company)
+- Broad Reach Power (company)
 
-And the difference between those prices is what the battery is paid. Of course, some energy is lost through the process of storing it, and so batteries are not 100% efficient. So that's kind of the traditional idea of how batteries operate. But that's actually not really what a lot of batteries are doing on the grid today. Instead they provide what are called [[Ancillary Service|ancillary services]] and those are basically products that help to keep the [[Grid Frequency|grid frequency]] at 60 Hz. It's really important for reliability, just in everyday power grid operations, that that happens and the grid operates more efficiently when it's in a tighter band, around 60 Hz.
+## Referenced Sources
 
-Batteries are really good at providing those products because they can very quickly ramp up and down and they can provide those products [[Around-the-Clock Strip|around the clock]].
+- Research on emissions from grid storage operation, Eric Hittinger (paper, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0001|Volts ¶1]])
+- Vox article on batteries and carbon emissions (2018), David Roberts (other, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0001|Volts ¶1]])
+- Tierra Climate study of 24 [[Electric Reliability Council of Texas|ERCOT]] batteries in 2022, Tierra Climate (report, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0033|Volts ¶33]])
+- Locational Marginal Emissions data, REsurety (dataset, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0027|Volts ¶27]])
+- [[Bloomberg]] report on energy transition investment (2023), Bloomberg (report, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0059|Volts ¶59]])
+- [[Midcontinent Independent System Operator|MISO]] study on batteries, transmission or both for decarbonization, MISO (report, [[Volts 2023-09-11 Grid-scale batteries do not currently reduce emissions. Here's how they could (Transcript)#^p0095|Volts ¶95]])
 
-David Roberts
+## Open Questions
 
-Yeah, this is a really cool thing about batteries, just to sort of insert kind of an aside here is those grid services used to only be able to be provided by giant spinning mass, giant fossil fuel power plants. So it's very cool that we have this basically digital source now of these grid services — is much more precise.
-
-Emma Konet
-
-Exactly. And just much more efficient. So that's the second revenue stream available to batteries and then the third is what's called capacity revenue. And this is not available in every market, but it's basically available in every deregulated market outside of Texas. And it's like long-term grid planning. So the grid operator looks at the expected demand forecast on the time horizons of years rather than days or weeks and determines how much power plant generation capacity it's going to need to satisfy that demand in the future. Then it creates a market to establish the price of what basically it costs to bring new generation online to meet that demand and also to satisfy power plants that are retiring and going offline and that we need to backfill. So that is another service that batteries can offer.
-
-David Roberts
-
-Paying them to be available basically.
-
-Emma Konet
-
-Exactly. Yeah, exactly.
-
-David Roberts
-
-And you mentioned this, but maybe it's worth clarifying a little bit. Capacity payments are obviously only available in areas with capacity markets, so that is restructured areas other than Texas. Because as Volts listeners may or may not know, Texas has this energy only market with no [[Capacity Market|capacity market]]. So what about in areas where there are still [[Vertically Integrated Utility|vertically integrated]] old school utilities? Can batteries make money in those areas, and is it the same way?
-
-Emma Konet
-
-So that's actually a really good question. And there's a lot less transparency in vertically integrated markets, so it's not obvious to say exactly what batteries are doing. And basically the utility decides the operating mode of the battery. And I think the biggest distinction between vertically integrated and deregulated markets are that in vertically integrated markets, utilities can [[Rate Base|rate base]] the cost of bringing new generation online, whereby in deregulated markets that has to be supported by the fundamental economics of the power market. And that's why deregulated markets are so good at getting lowest cost dispatch. And that was why basically they deregulated in the 90s. It's basically that batteries functionally do the same thing, they're providing frequency services and probably doing some energy arbitrage and are online for capacity in vertically integrated markets. There's just much less transparency on how they're being paid and how much of that is essentially being subsidized by rate payers.
-
-David Roberts
-
-And let's just say a little word about grid services, because, as we mentioned, it's very cool that batteries can provide these services, sort of voltage [[Frequency Regulation|regulation]] and stuff like this, but I think people should understand that this is not a large burgeoning market. Like the actual demand for grid services is relatively limited and close to being saturated now. Or sort of like how much [[System Headroom|headroom]] is there in that particular slice of the market?
-
-Emma Konet
-
-I think a lot of developers also would like to know the answer to that question, because when ancillary markets saturate with storage, that's going to be a major revenue stream that has price pressure on it, so that revenue stream will decline. Basically, ancillary markets are — I'm just going to use Texas as an example, because it's the market I'm most familiar with — we just are hitting around 85 gigawatts of load in the energy market. And in contrast, ancillary markets are between three and five gigawatts, so much, much smaller in scale. And we are not far from having three to five gigawatts of batteries in the [[Electric Reliability Council of Texas|ERCOT]] market operational.
-
-It's a little bit of a moving target because the grid operator, ERCOT, can move around the quantity of those services that it procures, and that's actually changed a bit. They've released a new ancillary product in ERCOT this summer, so it's not exactly a certainty. But I think certainly in the next two to three years, we'll see some significant price pressure on those services. One thing I just want to note here is that when we talk about batteries getting compensated, it's not a clear cut "batterie…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.volts.wtf/subscribe
+- Would the result of 19 out of 24 hold in other markets, in later years or for longer-duration batteries?
+- How would an offset method treat a battery that lets more renewables be built, an effect that marginal emissions data does not capture?
+- What baseline shows that a battery changed its behavior because of the payment and would not have done so anyway?
+- Mansfield converts a $20 certificate at 0.3 to 0.4 tons per MWh into $30 to $50 per ton, but the division gives about $50 to $67. Which input is meant?
+- Did a registry approve a battery offset method in 2024 as hoped?

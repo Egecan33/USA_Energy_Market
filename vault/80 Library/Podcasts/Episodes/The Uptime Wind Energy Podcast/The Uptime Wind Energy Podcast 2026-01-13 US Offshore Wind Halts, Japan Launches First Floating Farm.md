@@ -6,82 +6,141 @@ date: '2026-01-13'
 duration_min: 27
 episode_url: https://weatherguardwind.com/offshore-japan-floating/
 transcript: '[[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)]]'
-status: seed
+pillars:
+- generation
+- federal-policy-tax
+- project-finance-development
+tags:
+- pillar/generation
+- pillar/federal-policy-tax
+- pillar/project-finance-development
+signal: 2
+sources:
+- '[[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-04'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
+
+> Wind podcast hosts say daily losses under the December 2025 federal halt could push US [[Offshore Wind Power|offshore wind]] owners to cancel, and they welcome Japan's small floating farm as a way to learn and cut cost.
 
 [[The Uptime Wind Energy Podcast]] · 2026-01-13 · [Listen](https://weatherguardwind.com/offshore-japan-floating/) · [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)|Transcript]]
 
-Allen, Joel, Rosemary, and Yolanda discuss the ongoing federal halt on US [[Offshore Wind Power|offshore wind]] projects and mounting lawsuits from Equinor, [[Ørsted]], and [[Dominion Energy]]. Plus Japan's Goto floating wind farm begins [[Commercial Operation Date|commercial operation]] with eight Hitachi turbines on hybrid SPAR-type foundations, and Finnish investigators seize a vessel suspected of severing Baltic Sea cables.
+## Summary
 
-Sign up now for Uptime Tech News, our weekly newsletter on all things wind technology. This episode is sponsored by Weather Guard Lightning Tech. Learn more about Weather Guard's StrikeTape Wind Turbine LPS retrofit. Follow the show on YouTube, Linkedin and visit Weather Guard on the web. And subscribe to Rosemary's "Engineering with Rosie" YouTube channel here. Have a question we can answer on the show? Email us!
+This is a news discussion among the four regular voices of a wind energy podcast, with no outside guest. Allen Hall opens with the [[US Department of the Interior|Interior Department]] order of December 22, 2025, which stopped construction on US [[Offshore Wind Power|offshore wind]] projects on national security grounds. Equinor, [[Ørsted]] and [[Dominion Energy]] have sued. He reports Equinor saying a 90-day pause will likely mean cancelling Empire Wind, and Dominion losing more than about $5 million a day. Joel Saxum sees the order as a posturing move and expects talks to release the projects before the lawsuits run their course, but warns that no company can absorb losses near $450 million over 90 days. Saxum argues that losing this supply will raise prices, without offering an analysis. He and Hall then ask who would remove steel already in the water, noting that bonds may be too small and that project companies could simply go bankrupt. In Massachusetts, two contracts won in September 2024 are still unsigned, with June as the new target; Hall suspects the state wants room to change the price. The second subject is Japan's Goto floating wind farm, eight 2.1 MW Hitachi turbines on hybrid spar foundations. Rosemary Barnes says its size understates its importance, because Japan has little good land for turbines and no good fixed-bottom sites, so floating wind there competes against imported energy. Saxum explains that small turbines can be assembled at the quay and towed out. The last segment covers a vessel seized by Finland after a cable was cut on New Year's Eve, which Saxum believes was deliberate.
 
-The Uptime Wind Energy Podcast brought to you by Strike Tape, protecting thousands of wind turbines from lightning damage worldwide. Visit striketape.com. And now your hosts, Allen Hall, Rosemary Barnes, Joel Saxum and Yolanda Padron. Welcome to the
+## Why It Matters
 
-Allen Hall: Uptime Wind Energy Podcast. I'm your host, Alan Hall. I'm here with Rosie Barnes, Joel Saxum, and Yolanda Padron.
+It shows how a temporary federal order can act like a cancellation: fixed daily costs run while work is stopped, and cleanup duties for half-built projects are unclear even to people in the trade. The market claims come from people who speak for the wind trade, are mostly unsupported on air and should not be cited as evidence on prices. The floating wind part gives a useful account of why turbine size and port depth drive installation cost.
 
-Many things on the docket this week. The, the big one is the five US offshore wind projects that are facing cancellation after the federal halt. And on December 22nd, as we all know, the US Department of Interior ordered construction halted on every offshore wind project in American waters. Uh, the recent given and still given is national security.
+## Episode Map
 
-Uh, developers see it way differently and they've been going to court to try to. Get this issue resolved. Ecuador, Ted and Dominion Energy have all filed lawsuits at this point. EOR says [00:01:00] a 90 day pause, which is what this is right now, will likely mean cancellation of their empire. Project Dominion is losing more than about $5 million a day, and everybody is watching to see what happens.
+- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0002|¶2]] **The federal halt and the lawsuits:** Hall lists the halted projects, the developers that sued and the daily cost of the pause.
+- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0003|¶3]] **Power prices and demand:** Saxum says halting [[Offshore Wind Power|offshore wind]] will raise prices as demand grows; Hall says offshore wind is not what is driving rates up.
+- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0006|¶6]] **Who cleans up abandoned steel:** The hosts compare lease bonds and removal practice in oil and gas with half-built wind foundations.
+- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0014|¶14]] **Massachusetts contract delays:** Two contracts won in September 2024 remain unsigned, and idle ships and workers add to the cost.
+- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021|¶21]] **Japan's Goto floating wind farm:** Eight small turbines on hybrid spar foundations begin operating; the panel weighs small against large machines.
+- [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0036|¶36]] **Baltic Sea cable cutting:** Finland seized a ship that dragged its anchor; the hosts discuss monitoring and hidden vessel ownership.
 
-Orton's also talking about taking some action here. Uh, there's a, a lot of moving pieces. Essentially, as it stands right now, a lot of lawsuits, nothing happening in the water, and now talks mostly Ecuador of just completely canceling the project. That will have big implications to US. Electricity along the east coast,
+## Key Claims
 
-Joel Saxum: right Joel?
+- On December 22, 2025, the [[US Department of the Interior]] ordered construction stopped on [[Offshore Wind Power|offshore wind]] projects in US waters, five in all, citing national security. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0002|The Uptime Wind Energy Podcast ¶2]]; fact, high confidence)
+  > the US Department of Interior ordered construction halted on every offshore wind project in American waters
+- Equinor said the 90-day federal pause would likely mean cancelling its Empire Wind project, and Equinor, [[Ørsted]] and [[Dominion Energy]] had all filed lawsuits by mid-January 2026, as reported by the host. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0002|The Uptime Wind Energy Podcast ¶2]]; fact, medium confidence)
+  > a 90 day pause, which is what this is right now, will likely mean cancellation of their empire
+- Dominion Energy was losing more than about $5 million a day under the federal offshore wind halt in January 2026, by the host's account. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0002|The Uptime Wind Energy Podcast ¶2]]; number, medium confidence)
+  > Project Dominion is losing more than about $5 million a day
+- At $5 million a day, a 90-day stop would cost a developer about $450 million, which Saxum says nobody could absorb. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0005|The Uptime Wind Energy Podcast ¶5]]; number, medium confidence)
+  > if it’s 90 days at $5 million a day, I mean that’s 450 million bucks
+- Saxum reads the federal halt as a show of power meant to gain control over a decision, not as an order that will be fought through the courts to the end. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0005|The Uptime Wind Energy Podcast ¶5]]; opinion, low confidence)
+  > it’s more of a posturing move. I have the power to do this
+- Saxum argues that stopping East Coast offshore wind will raise consumer power prices, since demand is growing 3 to 5% a year and these projects are the quickest new supply. He gave no price analysis. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0003|The Uptime Wind Energy Podcast ¶3]]; opinion, low confidence)
+  > these electrons are literally the quickest thing gonna be on the grid
+- Hall says East Coast rates are rising because customers pay to close older coal and oil plants early, not because of offshore wind. He offered no source. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0004|The Uptime Wind Energy Podcast ¶4]]; opinion, low confidence)
+  > because they’re paying for. The early shutdown of cold fire generation, older generation
+- If US offshore wind projects are abandoned mid-construction, it is unclear when foundations must come out. Saxum says he does not know the lease terms, and that bonds in similar cases are often too small to cover removal. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0009|The Uptime Wind Energy Podcast ¶9]]; opinion, medium confidence)
+  > that bond in like in a lot of. Things is not enough
+- Old oil platforms in the Gulf of Mexico are removed by cutting the piles close to the sea floor with a diamond saw and taking the steel ashore, a method that could be used for wind foundations but is not cheap. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0009|The Uptime Wind Energy Podcast ¶9]]; mechanism, medium confidence)
+  > You go down to as close to the sea floor as you can get, and you just cut ’em off with a diamond saw
+- Massachusetts had still not signed contracts for two offshore wind bids that won in September 2024. In January 2026 state officials blamed federal uncertainty and set June as the new target. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0014|The Uptime Wind Energy Podcast ¶14]]; fact, high confidence)
+  > Massachusetts has pushed back the signing of two offshore wind agreements that were supposed to be done
+- Hall's guess is that Massachusetts delayed its offshore wind contracts to keep the option of changing the price while federal policy and court cases play out. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0016|The Uptime Wind Energy Podcast ¶16]]; opinion, low confidence)
+  > I think they would like to be able to change the pricing for the offtake is most likely what is happening
+- Specialized vessels brought from Europe for US offshore wind construction keep costing money during a halt, because crews, fuel and food continue while the ships are paid standby rates. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0017|The Uptime Wind Energy Podcast ¶17]]; mechanism, medium confidence)
+  > ’cause the standby rates are insane. Uh, ’cause you still gotta run fuel
+- Japan's Goto floating wind farm began [[Commercial Operation Date|commercial operation]] in January 2026 with eight 2.1 MW Hitachi turbines on hybrid spar foundations, the first wind farm of its kind in Japan. (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021|The Uptime Wind Energy Podcast ¶21]]; fact, high confidence)
+  > Eight turbines on hybrid spar foundations anchored in water is too deep for anything fixed
+- Floating offshore wind in Japan competes against energy imports, not against [[Onshore Wind Power|onshore wind]], because the country has little good land for turbines and no good fixed-bottom sites. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0022|The Uptime Wind Energy Podcast ¶22]]; mechanism, medium confidence)
+  > For Japan, it’s competing against energy imports
+- Floating offshore wind is a hard sell in California because the state can build onshore wind, which is much cheaper; falling costs from early projects elsewhere could change that. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0023|The Uptime Wind Energy Podcast ¶23]]; opinion, medium confidence)
+  > But it is a hard sell there at the moment because it is so much more expensive
+- Floating wind is cheaper to install when the whole turbine can be assembled on its spar at the quay and towed out. Larger machines need deeper ports, or spars must be barged out and turbines fitted at sea. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0027|The Uptime Wind Energy Podcast ¶27]]; mechanism, high confidence)
+  > drag that out as it sits, that’s a huge cost reduction in the installation operations
+- Meeting a 10 GW floating wind goal with 2 MW turbines would take 5,000 machines, by Hall's arithmetic, and Saxum objects that the inter-array and export cables for that many units would cost an extreme amount. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0030|The Uptime Wind Energy Podcast ¶30]]; mechanism, medium confidence)
+  > export cables for 5,000 turbines is extreme
+- Using mature 2.1 MW turbines lets a first floating project rule out the blade problems of 20 MW machines and concentrate on the new floating technology. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0032|The Uptime Wind Energy Podcast ¶32]]; mechanism, medium confidence)
+  > They can at least rule those headaches out of their
+- Cable protection such as mattresses, rock bags and burial does not stop a large ship's anchor from cutting offshore wind export or inter-array cables, so Saxum calls for closer monitoring. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0039|The Uptime Wind Energy Podcast ¶39]]; opinion, medium confidence)
+  > these anchors are big enough to, to cut those, to drag and cut ’em
 
-Yeah. We need it. Right? So I, I hate to beat a dead horse here because we've been talking about this for so long. Um, but. We've got energy [[Load Growth|demand growth]], right? We're sitting at three to 5% year on year demand growth in the United States, uh, which is unprecedented. Since, since, and this is a crazy thing. Since air [00:02:00] conditioning was invented for residential homes, we have not had this much demand for electricity growth.
+## Numbers
 
-We've been pretty flat for the last 20 years. Uh, so we need it, right? We wanna be the AI [[Data Center|data center]] superpower. We wanna do all this stuff. So we need electrons. Uh, these electrons are literally the quickest thing gonna be on the grid. Uh, up and down that whole eastern seaboard, which is a massive population center, a massive industrial and commercial center of the United States, and now we're cutting the cord on 'em.
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| US [[Offshore Wind Power\|offshore wind]] projects under the federal halt | 5 | projects | 2026-01 | United States | Allen Hall | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0002\|The Uptime Wind Energy Podcast ¶2]] |
+| [[Dominion Energy]] loss during the halt | more than about 5 | million $/day | 2026-01 | United States | Allen Hall | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0002\|The Uptime Wind Energy Podcast ¶2]] |
+| US [[Load Growth\|electricity demand growth]], as stated by the host | 3 to 5 | percent per year | 2026 | United States | Joel Saxum | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0003\|The Uptime Wind Energy Podcast ¶3]] |
+| Offshore wind employees sidelined, last number the host saw and thinks low | around 4,000 | employees | 2026-01 | United States | Allen Hall | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0016\|The Uptime Wind Energy Podcast ¶16]] |
+| Build cost of the service vessel Eco Edison, host's recollection | upwards of 500 | million $ | 2025 | United States | Joel Saxum | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0017\|The Uptime Wind Energy Podcast ¶17]] |
+| Turbines at the Goto floating wind farm | 8 | turbines of 2.1 MW | 2026-01 | Japan | Allen Hall | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0021\|The Uptime Wind Energy Podcast ¶21]] |
+| Japanese floating offshore wind goal, as stated by the host | 10 | GW | 2030 | Japan | Joel Saxum | [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0028\|The Uptime Wind Energy Podcast ¶28]] |
 
-Uh, so it is going to drive prices up for all consumers. That is a reality, right? Um, so we, we hear campaign promises up and down the things about making life more affordable for the. Joe Schmo on the street. Um, this is gonna hurt that big time. We're already seeing. I think it was, um, we, Alan, you and I talked with some people from PGM not too long ago, and they were saying 20 to 30% increases already early this year.
+## Mental Models
 
-Allen Hall: Yeah. The, the increases in electricity rates are not being driven by [00:03:00] offshore wind. You see that in the press constantly or in commentary. The reason electricity rates are going up along the east coast is because they're paying for. The early shutdown of cold fire generation, older generation, uh, petroleum based, uh, dirty, what I'll call dirty electricity generation, they're paying to shut those sites down early.
+- **A pause can work as a cancellation:** When a project carries large fixed daily costs, a temporary stop order does not need to be final to end it. The length of the pause times the daily cost, set against what the owner can absorb, can decide the outcome before a court does. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0005|The Uptime Wind Energy Podcast ¶5]])
+- **Start small and de-risk one thing at a time:** A first floating project with proven small turbines isolates the new part of the system. Growing in steps is slower than jumping to a very large machine, which reveals every fault at once; Barnes sees advantages in both. (Rosemary Barnes, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0035|The Uptime Wind Energy Podcast ¶35]])
 
-So that's why your rates are going up. Putting offshore wind into the equation will help lower some of those costs, and [[Onshore Wind Power|onshore wind]] and solar will help lower those costs. But. The East Coast, especially the Northeast, doesn't have a lot of that to speak of at the minute. So, uh, Joel, my question is right now, what do you think the likelihood is of the lawsuits that are being filed moving within the next 90 days?
+## Predictions
 
-Joel Saxum: I mean, it takes a long time to put anything through any kind of, um, judicial process in the United States, however. There's enough money, power [00:04:00] in play here that what I see this as is just like the last time we saw an injunction happen like this is, it's more of a posturing move. I have the power to do this, or we have the power to do this.
+- [ ] Saxum thinks the halted US [[Offshore Wind Power|offshore wind]] projects will be allowed to resume after talks, without the lawsuits being fought to the end. (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0005|The Uptime Wind Energy Podcast ¶5]])
+  > once people come to the table and start talking, I think these things will be let, let back loose
 
-It's, it's, uh, the, it's to get power. Over some kind of decision making process. So once, once people come to the table and start talking, I think these things will be let, let back loose. Uh, I don't, I don't think it will go all the way to, we need to have lawsuits and stuff. It'll just be the threat of lawsuits.
+## Disagreements
 
-There'll be a little bit of arbitration. They'll go back to work. Um, the problem that I see. One of the problems, I guess, is if we get to the point where people, companies start saying like, you know what, we can't do this anymore. Like, we can't keep having these breaks, these pauses, these, this, you know, if it's 90 days at $5 million a day, I mean that's 450 million bucks.
+- **Why East Coast electricity rates are rising:** Rates are rising because customers pay for early closure of older plants, and [[Offshore Wind Power|offshore wind]] would lower some costs. Against: Press and commentary that blame offshore wind for rate increases (Allen Hall, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0004|The Uptime Wind Energy Podcast ¶4]])
+- **Whether thousands of 2 MW floating turbines could meet a 10 GW goal:** Cable costs for 5,000 small turbines would be extreme, so turbine size has to grow. Against: Allen Hall's view that Japanese manufacturing could produce that many small machines (Joel Saxum, [[The Uptime Wind Energy Podcast 2026-01-13 US Offshore Wind Halts, Japan Launches First Floating Farm (Transcript)#^p0030|The Uptime Wind Energy Podcast ¶30]])
 
-That's crazy. But that nobody, nobody could absorb that.
+## Concepts
 
-Allen Hall: Will they leave the mono piles and transition pieces and some [00:05:00] towers just sitting in the water. That's what
+- [[Offshore Wind Power]]
+- [[Onshore Wind Power]]
+- [[Project Certainty]]
+- [[Power Purchase Agreement]]
+- [[Load Growth]]
+- [[Energy Affordability]]
+- [[Grid Resilience]]
+- Floating Offshore Wind
 
-Joel Saxum: I was gonna say next is. What happens to all of the assets, all of the steel that's in the water, all the, all the, if there's cable, it lays if there's been rock dumps or the companies liable to go pick them up.
+## Entities
 
-I don't know what the contracts look like, right? I don't know what the Boem leases say. I don't know about those kind of things, but most of that stuff is because they go back to the oil field side of things, right? You have a 20 year lease at the end of your 20 year lease. You gotta clean it up. So if you put the things in the water, do they have 20 years to leave 'em out there before they plan on how they're gonna pull 'em out or they gotta pull 'em out now?
+- [[US Department of the Interior]] (agency)
+- [[Bureau of Ocean Energy Management]] (agency)
+- [[December 2025 Offshore Wind Pause]] (event)
+- Equinor (company)
+- [[Ørsted]] (company)
+- [[Dominion Energy]] (company)
+- Ocean Winds (company)
+- Hitachi (company)
+- Allen Hall (person)
+- Joel Saxum (person)
+- Rosemary Barnes (person)
+- Yolanda Padron (person)
 
-I don't know.
+## Open Questions
 
-Allen Hall: Would just bankrupt the LLCs that they formed to create these, uh, wind
-
-Joel Saxum: farms. That's how the oil field does it bankrupt. The LC move on. You've, you've more than likely paid a bond when you, you signed that lease and that, but that bond in like in a lot of. Things is not enough. Right. A bond to pull mono piles out would have to be, [00:06:00] I mean, you're already at billions of dollars there, right?
-
-So, and, and if you look again to the oil and gas world, which is our nearest mirror to what happens here, when you go and decommission an old oil platform in the Gulf of Mexico, you don't pull the mono piles out. You go down to as close to the sea floor as you can get, and you just cut 'em off with a diamond saw.
-
-So it's just like a big clamp that goes around. It's like a big band saw. And you cut the foundations off and then pull the steel back to shore, so that can be done. Um, it's not cheap.
-
-Allen Hall: You know what I would, what I would do is the model piles are in, the towers are up, and depending on what's on top of them, whether it's in the cell or whatever, I would sure as hell put the red flashing lights on top and I would turn those things on and let 'em run just so everybody along the East coast would know that there could be power coming out of these things.
-
-But there's not. So if you're gonna look at their red flashy lights, you might as well get some, uh, megawatts out of them. That's what I would do.
-
-Joel Saxum: You'd have to wonder if the contracts, what, what, what it says in the contracts about. [00:07:00] Uh, utilization of this stuff, right? So if there's something out there, does the [[Federal Aviation Administration|FAA]] say, if you got a tower out there, it's gotta have a light on it anyways.
-
-Allen Hall: It has to or a certain height. So where's the power coming from? I don't know. Solar panel. Solar panel. That's what it have to be, right? Yeah. This is ridiculous. But this is the world we live in today.
-
-Speaker 4: Australia's wind farms are growing fast, but are your operations keeping up? Join us February 17th and 18th at Melbourne's Pullman on the park for Wind energy o and M Australia 2026, where you'll connect with the experts solving real problems in maintenance asset management.
-
-And OEM relations. Walk away with practical strategies to cut costs and boost uptime that you can use the moment you're back on site. Register now at W OM a 2020 six.com. Wind Energy o and m Australia is created by wind professionals for wind professionals. Because this industry needs solutions, not speeches, [00:08:00]
-
-Allen Hall: the dominoes keep falling.
-
-In American offshore wind, last year it was construction halts this year, contract delays. Massachusetts has pushed back the signing of two offshore wind agreements that were supposed to be done. Months ago, ocean Winds and Berroa won their bids in September of 2024. The paperwork is still unsigned more than a year later, a year and a half later.
-
-State officials blame Federal uncertainty. Uh, the new target is June and offshore wind for these delays are really becoming a huge problem, especially if you don't have an offtake agreements signed, Joel.
-
-Joel Saxum: I don't see how the, I mean, again, I'm not sitting in those rooms. I'm not a fly on the wall there, but I don't see how you can have something sitting out there for, it's just say September 24.
-
-Yeah. Yeah. You're at 18 months now, right? 17, 18 months without an agreement signed. Why is, why is Massachusetts doing this? What's,...
+- Did the halted US [[Offshore Wind Power|offshore wind]] projects resume, and did any owner cancel because of the daily losses?
+- What do federal offshore wind leases require when a project is abandoned with foundations already installed, and do the bonds cover it?
+- Were the two Massachusetts contracts signed by June 2026, and at what price?
+- At what turbine size does quayside assembly of floating wind stop being practical in existing ports?

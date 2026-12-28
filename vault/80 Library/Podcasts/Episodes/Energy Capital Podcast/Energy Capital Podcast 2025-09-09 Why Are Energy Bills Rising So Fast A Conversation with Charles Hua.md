@@ -6,166 +6,193 @@ date: '2025-09-09'
 duration_min: 70
 episode_url: https://www.texasenergyandpower.com/p/why-are-utility-bills-rising-so-fast
 transcript: '[[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)]]'
-status: seed
+guests:
+- Charles Hua
+pillars:
+- retail-affordability
+- utilities-finance
+- regulation-institutions
+- regional-markets
+tags:
+- pillar/retail-affordability
+- pillar/utilities-finance
+- pillar/regulation-institutions
+- pillar/regional-markets
+signal: 4
+sources:
+- '[[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2025-09-09 · [Listen](https://www.texasenergyandpower.com/p/why-are-utility-bills-rising-so-fast) · [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)|Transcript]]
-
-Watch the Full Conversation with Graphs on YouTube (Updated)
-
-Utility bills are rising faster than ever. In the first half of 2025 alone, utilities requested $29 billion in rate increases, already a record for any full year, with months still to go. That’s more than double the pace of 2024.
-
-If you’re wondering why, you’re not alone. I hear this question constantly: “If renewables lower costs, why is my bill going up?”
-
-The answer: transmission and distribution. The costs of poles, wires, substations, and local infrastructure that move electricity from plants to homes is rising quickly, while the cost of generation is flat or declining in most places.
-
-To unpack why — and what can be done to help struggling consumers — I sat down with [[Charles Hua]], Director of [[PowerLines|Powerlines]], a new national consumer advocacy group focused on modernizing the regulatory system.
-
-The Real Reason Bills Are Rising
-
-“Generation is not what’s driving up bills. It’s really the transmission and distribution piece.” – Charles Hua
-
-Utilities are pouring capital into poles, wires, and substations. Much of it is necessary, but some isn’t. And because utilities earn profits on capital expenditures, they’re incentivized to build more; they are not incentivized to find cheaper alternatives.
-
-The data is striking: wholesale electricity prices have been flat, or even declined, over the past 15 years. Nationally, retail prices for households, meanwhile, have jumped from about 12¢ to 16–17¢ per kWh. And [[Local Distribution Company|gas utility]] bills have been rising faster than electric bills. Those gaps are revealing.
-
-All [[Frequency Regulation|Regulation]] Is Incentive Regulation
-
-Utilities make money by earning a rate of return on capital projects. But operational expenses, like vegetation management that could prevent outages, or cloud-based outage trackers, do not generate profits. The result is a bias toward big builds instead of low-cost, reliability-focused fixes.
-
-This is the system we have created and that needs reform.
-
-Consumers know something’s broken. Powerlines’ survey shows 4 in 5 Americans feel powerless over their utility bills, across Democrats, Republicans, and independents alike. Many don’t know what’s driving costs, and rate cases remain opaque and inaccessible.
-
-Short-Term Fixes: Squeezing More Juice from the Grid
-
-We don’t have to accept runaway bills as inevitable. There are proven tools available now:
-
-* [[Grid-Enhancing Technology|Grid-enhancing technologies]] (GETs): Sensors and software that increase the capacity of existing lines. Charles calls them “ibuprofen for the grid.”
-
-* Distributed energy resources (DERs) and [[Virtual Power Plant|virtual power plants]] (VPPs): Solar, batteries, and smart devices coordinated to reduce [[Peak Demand|peak demand]] and defer new builds.
-
-* Energy efficiency: Still the cheapest, fastest way to cut bills, though underutilized in Texas compared to other states.
-
-Each of these solutions stretches the grid we already have, reducing the need for constant billion-dollar expansions.
-
-Long-Term Reforms: Aligning Incentives with Outcomes
-
-Fixing incentives is key. Options include:
-
-* [[Performance-Based Regulation|Performance-based regulation]] (PBR): Tying utility profits to outcomes like affordability and reliability, not just capital spending.
-
-* Distribution system planning: Opening the “black box” of utility investment so alternatives like DERs can compete with substation expansions.
-
-* [[Authorized Return on Equity|Return on equity]] reforms: Expanding utility profit opportunities to operational solutions, not just capital-intensive projects.
-
-None of this is simple, but without it, the trajectory is clear: higher bills and growing consumer backlash.
-
-Why Texas Matters
-
-Texas is ground zero for this debate. Utilities like [[Oncor Electric Delivery|Oncor]] have outlined multi-decade capital plans that could quadruple spending by the 2030s. If nothing changes, those costs land squarely on customers.
-
-At the same time, Texas leads the nation in renewables, is building out batteries faster than any other state, and has the independent streak to pioneer smarter utility models.
-
-As Charles put it, “Now is the time for consumers to get engaged.”
-
-Final Thoughts
-
-Utility bills do not have to keep spiraling upward. We need investment in the grid, yes, but smart, efficient investment that maximizes resiliency while protecting affordability.
-
-This is where public utility commissions come in. Their decisions determine how much we pay, how reliable our grid is, and how fast we can adapt to rising demand.
-
-The challenge is real. So is the opportunity. If we get this right, Texas and the U.S. can build a grid that is stronger, smarter, and more affordable.
-
-Let’s make sure consumers have a voice in shaping it.
-
-Energy Capital is produced by ClarityForge Studios.
-
-Timestamps
-
-* 00:00 – Introduction
-
-* 02:00 – Meet Charles Hua, Powerlines
-
-* 05:00 – Why bills are rising
-
-* 09:30 – Different types of utilities
-
-* 12:00 – Profits and business model of T&D utilities
-
-* 13:30 – Alternatives to rate-based infrastructure
-
-* 15:00 – Why rates keep going up even as generation costs go down
-
-* 17:00 – Texas rates are low but our bills are high
-
-* 19:30 – Why 80% of consumers feel powerless over their electric bills
-
-* 22:30 – How ratemaking works, difference between OpEx and CapEx
-
-* 30:00 – All regulation is incentive regulation: moving toward paying for performance
-
-* 34:30 – The coming CapEx wave as evidenced by [[Sempra]]/Oncor
-
-* 39:30 – [[Public Utility Commission|PUC]] engagement of the public; public interest in electricity and energy
-
-* 46:00 – Near term solutions, including Grid Enhancing Technologies (GETs) as “ibuprofen for the grid”; time-of-use rates, distribution system planning, etc.
-
-* 52:00 – Consumers aren’t represented at PUC’s now
-
-* 54:00 – How the public can engage in Texas
-
-* 57:00 – Different “win-win” business models that benefit utilities and consumers
-
-Resources
-
-Featured Guest & Organization
-
-* Charles Hua – Director of Powerlines, a national consumer advocacy group focused on modernizing utility regulation.
-
-* Charles Hua on LinkedIn
-
-* Powerlines.org – Reports, resources, and ways to get involved in utility regulation
-
-Mentioned in this Episode:
-
-* [[Tyler Norris]] et al., Rethinking [[Load Growth]] ([[Duke Energy|Duke]] University)
-
-* Powerlines Report: Utility Bills Are Rising – Q1 and Q2 2025 Data on Utility Rate Increase Requests
-
-* For help shopping for better rates, see Power to Choose
-
-* Excellent Volts Podcast with Charles Hua
-
-* Senate Bill 1664
-
-* PUC Office of Public Engagement
-
-* Office of Public Utility Counsel of Texas
-
-Related Energy Capital Podcasts
-
-* Octopus Energy US with Nick Chaset – discussion of EV rates and [[Load Flexibility|flexible load]]
-
-* Zach Dell with [[Base Power]] Company
-
-* Tyler Norris (Duke University) – deep dive on [[Electric Reliability Council of Texas|ERCOT]] [[Load Factor|load factor]] and grid efficiency
-
-* More episodes on utility regulation, affordability, and grid planning are available in the Energy Capital archives.
-
-Find More on Social
-
-* Doug Lewin on LinkedIn
-
-* Doug Lewin on Twitter/X
-
-* Doug Lewin on YouTube
-
-Transcript
-
-Doug Lewin (00:04.78): Welcome to the Energy Capital podcast. I'm your host, Doug Lewin. My guest this week is Charles Hua, the director of Powerlines. Powerlines is a fairly new organization now, a little over a year old, that is focused on helping people understand the critical and important job that public utility commissions do day in, day out to increase reliability and hopefully keep electricity prices lower. I really enjoyed this conversation. Charles is incredibly smart and insightful. And we got into what I think is probably the most common question I get on Twitter and LinkedIn. Sometimes questions, sometimes arguments about why electricity prices are going higher. Spoiler alert, it is not because of renewable energy. It's because of the increased costs on the transmission distribution system, particularly on the distribution side. We did get into a lot of charts and figures and things like that. So if you're not already watching on YouTube, you might want to switch over there or if on Spotify you can see the video there, you should be able to see those charts, which I think really do tell a story and the graphs, which really do tell a story. If you want to watch it on YouTube, Doug Lewin Energy is the channel. You can find me there. This is a free episode of the Energy Capital Podcast. It is not free to produce. …
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+> [[PowerLines]] director Charles Hua says US bills are rising because utilities earn profit on poles and wires, not because of generation, and that regulators should reward outcomes instead of capital spending.
+
+[[Energy Capital Podcast]] · 2025-09-09 · Guests: [[Charles Hua]] (Director, PowerLines) · [Listen](https://www.texasenergyandpower.com/p/why-are-utility-bills-rising-so-fast) · [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)|Transcript]]
+
+## Summary
+
+Doug Lewin and [[Charles Hua]], director of the consumer group [[PowerLines]], work through why household bills keep rising. Utilities asked for $29 billion in rate increases in the first half of 2025, already more than any full year on record and about 2.5 times the same period of 2024. Hua puts the cause in transmission and above all distribution, which took 44% of utility capital spending in 2023. Aging equipment, new load and extreme weather all call for investment. Lewin adds two checks on the claim that renewables are to blame: wholesale prices are about flat over 15 years while household rates went from 12 to 16 or 17 cents, and [[Local Distribution Company|gas utility]] bills rose faster than electric ones. They then turn to incentives. Utilities earn a return, generally 9 to 12% on equity, on capital, while operating costs are only reimbursed. Lewin's Houston examples show the effect: tree trimming and cloud hosting earn nothing, and both were weak points during Hurricane Beryl. [[Sempra]]'s plan for [[Oncor Electric Delivery|Oncor]] would raise yearly spending about fivefold by the 2030s. Hua warns that four in five Americans feel powerless over bills and that lost trust could turn voters against any grid investment. Near-term steps include [[Grid-Enhancing Technology|grid-enhancing technology]], distributed resources, efficiency, open distribution planning and time-varying delivery rates. Longer term, they discuss [[Performance-Based Regulation|performance-based regulation]] and a lower return paid on total spending. Hua notes one hopeful route: if new load spreads fixed costs over more sales, rates can fall. Both say they are not against utilities, and that grid investment is needed.
+
+## Why It Matters
+
+It gives a clear account of why retail and wholesale prices have come apart, which matters to anyone who expects cheap generation to lower bills. It also shows which regulatory changes could redirect utility spending, and why Texas, with large wires-only utilities, is a test case. [[PowerLines]] is an advocacy group, so its framing favors regulatory reform.
+
+## Episode Map
+
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000235|2:35]] **A record half year of rate requests:** [[PowerLines]] counted $29 billion of utility rate increase requests in the first half of 2025.
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000518|5:18]] **Wires, not generation:** Hua traces rising bills to distribution and transmission spending, driven by aging assets, new load and extreme weather.
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000935|9:35]] **Evidence against blaming renewables:** Lewin points to faster growth in [[Local Distribution Company|gas utility]] bills and to flat wholesale prices beside rising retail rates.
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t001651|16:51]] **Rates and bills are different:** Texas has rates below the national average but bills above it because of heat and weak energy efficiency.
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002010|20:10]] **Consumers feel powerless:** Survey results show frustration across parties, which Hua sees as a risk to necessary grid investment.
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002336|23:36]] **Rate making 101:** Capital earns a [[Authorized Return on Equity|return on equity]], while operating costs are recovered without profit, and fuel costs often pass straight through.
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002721|27:21]] **[[Averch-Johnson Effect|Capital bias]] in Houston:** Tree trimming and a cloud outage map show how useful operating spending loses out to capital.
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003431|34:31]] **The [[Oncor Electric Delivery|Oncor]] [[Capital Plan|capital plan]]:** [[Sempra]]'s investor plan implies about a fivefold rise in yearly spending by the 2030s.
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003844|38:44]] **Public participation:** Rate cases are hard to follow, hearings are far from customers, and public anger is growing.
+- [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t004453|44:53]] **Crawl, walk, run reforms:** Near-term tools stretch the existing grid; longer-term ideas pay utilities for outcomes or total spending.
+
+## Key Claims
+
+- US utilities requested $29 billion in rate increases in the first half of 2025, more than in any full year on record and about two and a half times the first half of 2024. ([[Charles Hua]], [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000235|Energy Capital Podcast 2:35]]; number, high confidence)
+  > utility rate increase requests during the first half of 2025 totaled $29 billion
+- Transmission and distribution spending, not generation, is the main driver of rising US utility bills, with distribution costs rising faster than transmission costs. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000909|Energy Capital Podcast 9:09]]; fact, medium confidence)
+  > generation is not what's driving up bills. It's really the transmission and distribution piece
+- Distribution made up 44% of all US utility capital spending in 2023, according to a [[Lawrence Berkeley National Laboratory]] figure that Hua cites. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000518|Energy Capital Podcast 5:18]]; number, medium confidence)
+  > that made up 44% of all utility capex in 2023
+- US wholesale electricity prices in 2025 were about the same as or below 2010, apart from a 2022 spike tied to gas, while average residential rates rose from 12 cents to 16 or 17 cents per kWh. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t001417|Energy Capital Podcast 14:17]]; fact, high confidence)
+  > retail residential electricity prices are up significantly
+- [[Local Distribution Company|Gas utility]] prices rose about 40% over five years against about 30% for electricity, which Lewin uses as evidence that renewables are not what drives utility bills. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000935|Energy Capital Podcast 9:35]]; number, medium confidence)
+  > roughly 40% over the last five years compared to like 30% on the electric side
+- Texas has electric rates below the US average but bills in the top quartile, because homes use more air conditioning and the state does less energy efficiency than others. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t001651|Energy Capital Podcast 16:51]]; fact, high confidence)
+  > Texas rates are actually below the national average. Our bills are actually above the national average
+- US utility profit comes from a [[Authorized Return on Equity|return on equity]] on capital spending added to the [[Rate Base|rate base]], while operating costs are only reimbursed if shown to be prudent. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002336|Energy Capital Podcast 23:36]]; mechanism, high confidence)
+  > utilities are really focused on the capital piece because that is where they earn a return
+- Fuel adjustment clauses create a moral hazard: utilities pass volatile fuel costs to customers one for one, so they neither gain nor lose from price swings that customers must pay. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002336|Energy Capital Podcast 23:36]]; mechanism, high confidence)
+  > there's a moral hazard there in terms of how those oftentimes just get passed on directly to consumers
+- Returns on equity in US utility rate cases have hovered around 9 to 12%, with some recent requests near the top of that range. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002721|Energy Capital Podcast 27:21]]; number, medium confidence)
+  > it's been hovering around nine to 12 percent
+- Because tree trimming is an operating expense that earns no return, utilities have a bias against it. Poor vegetation management was cited repeatedly at a Houston hearing after Category 1 Hurricane Beryl caused widespread outages in 2024. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002721|Energy Capital Podcast 27:21]]; mechanism, high confidence)
+  > A utility does not earn a return on equity for trimming trees
+- [[CenterPoint Energy|CenterPoint]]'s outage map failed during Hurricane Beryl partly because the utility hosted it on its own servers, a capital expense, rather than in the cloud, which counts as an operating expense. Lewin accepts that some may dispute this account. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002721|Energy Capital Podcast 27:21]]; opinion, low confidence)
+  > they were trying to house the servers themselves because that's a capital expense
+- All utility [[Frequency Regulation|regulation]] creates incentives, including the traditional return on capital, so the choice is not whether to use incentives but whether they point at outcomes such as affordability and reliability. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003108|Energy Capital Podcast 31:08]]; opinion, medium confidence)
+  > whether or not we are creating a performance based regulation regime or not, there are incentives at play
+- [[Sempra]] told investors in early 2025 that it plans about $36 billion of capital spending over five years, with a possible $12 billion more, and $55 to 75 billion in 2030 to 2034, which Lewin calculates as about five times past yearly spending. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003431|Energy Capital Podcast 34:31]]; number, medium confidence)
+  > what you're looking at by the 2030s is a 5X increase over what was in the 2020s
+- [[Load Growth|Load growth]] can lower rates if grid costs are spread over more customers and sales, but Hua says the United States is far from that outcome today. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003654|Energy Capital Podcast 36:54]]; mechanism, medium confidence)
+  > if we can spread out those costs over more consumers
+- Four in five Americans feel powerless over rising utility bills, with the same share among Democrats, Republicans and independents, in a [[PowerLines]] survey. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002010|Energy Capital Podcast 20:10]]; number, medium confidence)
+  > four in five Americans, which was a consistent number across Democrats, Republicans, and independents feel powerless
+- If customers feel excluded from rate decisions, the backlash could block rate increases of any size, including those needed to keep the grid reliable. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002010|Energy Capital Podcast 20:10]]; opinion, medium confidence)
+  > consumer backlash where folks will simply not want rate increases of any level
+- [[Grid-Enhancing Technology|Grid-enhancing technologies]] get more capacity from existing lines but are mostly operating spending, so utilities that earn on capital have little reason to adopt them. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t004957|Energy Capital Podcast 49:57]]; mechanism, medium confidence)
+  > it's an OPEX oriented solution
+- [[Electric Reliability Council of Texas|ERCOT]]'s [[Load Factor|load factor]] is about 53%, so roughly half of the system's capacity goes unused on average, which leaves room to serve new load without building at the same pace. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t004957|Energy Capital Podcast 49:57]]; number, medium confidence)
+  > ERCOT's load factor is around 53%
+- Distribution planning in Texas is done inside the utility with little transparency, so a competitor cannot tell when distributed resources would be cheaper than a planned substation. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t004453|Energy Capital Podcast 44:53]]; mechanism, high confidence)
+  > It gets planned internally at a utility with very, very little transparency
+- Paying a lower return on total spending, rather than a higher one on capital only, would remove the bias against operating solutions such as cloud software, grid-enhancing technology and tree trimming. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t005328|Energy Capital Podcast 53:28]]; opinion, medium confidence)
+  > you would earn on capital and operational expenses, which would remove that bias towards capex
+- Texas Senate Bill 1664 requires utilities to explain in plain language how a [[General Rate Case|rate case]] will change customers' bills, but it took effect only on September 1, 2025, after [[Oncor Electric Delivery|Oncor]] had filed its case. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t004453|Energy Capital Podcast 44:53]]; fact, high confidence)
+  > requires going forward any utility to describe to their customers in plain language what is happening to their bill in a rate case
+
+## Numbers
+
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Utility rate increase requests, first half of 2025 | 29 billion | $ | 2025-06 | United States | [[Charles Hua]] | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000235\|Energy Capital Podcast 2:35]] |
+| First-half 2025 rate requests relative to first half of 2024 | about 2.5 | times | 2025-06 | United States | Charles Hua | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000235\|Energy Capital Podcast 2:35]] |
+| Distribution share of utility capital spending | 44 | percent | 2023 | United States | Charles Hua | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000518\|Energy Capital Podcast 5:18]] |
+| Average residential electricity rate, 2010 | 12 | cents/kWh | 2010 | United States | Doug Lewin | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t001417\|Energy Capital Podcast 14:17]] |
+| Average residential electricity rate, 2025 | 16 or 17 | cents/kWh | 2025 | United States | Doug Lewin | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t001417\|Energy Capital Podcast 14:17]] |
+| Rise in [[Local Distribution Company\|gas utility]] prices over five years | roughly 40 | percent | 2025 | United States | Doug Lewin | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000935\|Energy Capital Podcast 9:35]] |
+| Rise in electric utility prices over five years | about 30 | percent | 2025 | United States | Doug Lewin | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000935\|Energy Capital Podcast 9:35]] |
+| Retail offers available in competitive Texas areas | 13 to 14 | cents/kWh | 2025 | [[Electric Reliability Council of Texas\|ERCOT]] | Doug Lewin | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t001840\|Energy Capital Podcast 18:40]] |
+| Typical utility [[Authorized Return on Equity\|return on equity]] | 9 to 12 | percent | 2025 | United States | Charles Hua | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002721\|Energy Capital Podcast 27:21]] |
+| Return on equity requested by [[Oncor Electric Delivery\|Oncor]] | 10.5 to 10.6 | percent | 2025 | ERCOT | Doug Lewin | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t005328\|Energy Capital Podcast 53:28]] |
+| [[Sempra]] [[Capital Plan\|five-year capital plan]] | 36 billion | $ | 2025-02 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003431\|Energy Capital Podcast 34:31]] |
+| Sempra potential capital spending, 2030 to 2034 | 55 to 75 billion | $ | 2025-02 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003431\|Energy Capital Podcast 34:31]] |
+| Americans who feel powerless over utility bills | 4 in 5 |  | 2025 | United States | Charles Hua | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002010\|Energy Capital Podcast 20:10]] |
+| Survey respondents who say their state government does too little to protect consumers | 60 | percent | 2025 | United States | Charles Hua | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003654\|Energy Capital Podcast 36:54]] |
+| Bonuses to Texas utilities on efficiency programs | 100 million on 150 million of spending | $ | 2024 | Texas | Doug Lewin | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003844\|Energy Capital Podcast 38:44]] |
+| ERCOT [[Load Factor\|load factor]] | around 53 | percent | 2025 | ERCOT | Charles Hua | [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t004957\|Energy Capital Podcast 49:57]] |
+
+## Mental Models
+
+- **All [[Frequency Regulation|regulation]] is incentive regulation:** There is no neutral way to pay a utility. Ask what the current rules reward, then compare that with the outcome customers want. Performance rules replace one set of incentives with another; they do not add incentives where none existed. ([[Charles Hua]], [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003108|Energy Capital Podcast 31:08]])
+- **Numerator and denominator of rates:** A rate is grid spending divided by the sales or customers that share it. New load helps only if it adds to the bottom faster than it adds to the top, which turns every [[Large Load|large load]] decision into a cost allocation question. (Charles Hua, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003654|Energy Capital Podcast 36:54]])
+- **Test the blame with a control case:** To check whether renewables raise electric bills, look at a utility bill that has none. If [[Local Distribution Company|gas utility]] bills rose even faster, the shared cause, pipes and wires, is the better explanation. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000935|Energy Capital Podcast 9:35]])
+- **Shared savings:** If a utility avoids a project by using a cheaper option, let it keep a small part of the saving as cash. It gains without spending capital, and customers keep most of the benefit. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t005328|Energy Capital Podcast 53:28]])
+
+## Predictions
+
+- [ ] US utility bill increases will continue and get worse over time on current trends. ([[Charles Hua]], [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000235|Energy Capital Podcast 2:35]])
+  > the trend lines suggest that this issue is only going to get worse over time
+- [ ] Yearly capital spending at [[Sempra]]'s Texas utility will reach $11 to 15 billion in 2030 to 2034, about five times the level of the early 2020s, if the plan shown to investors goes ahead. **Deadline:** 2034-12-31. (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003431|Energy Capital Podcast 34:31]])
+  > somewhere between 11 and $15 billion a year
+
+## Disagreements
+
+- **Whether renewables are raising electric bills:** Bills are rising because of distribution and transmission spending; wholesale prices are flat and [[Local Distribution Company|gas utility]] bills rose faster. Against: Commenters on social media who say renewables are behind higher bills (Doug Lewin, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000828|Energy Capital Podcast 8:28]])
+- **Whether high bills are only a problem in New England and California:** Many regions have high bills once usage is counted, and residential customers feel bills rather than rates. Against: The general perception that only a couple of regions have an affordability problem ([[Charles Hua]], [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t001742|Energy Capital Podcast 17:42]])
+
+## Concepts
+
+- [[Energy Affordability]]
+- [[Rate Request]]
+- [[General Rate Case]]
+- [[Residential Electric Bill]]
+- [[Average Retail Price]]
+- [[Delivery Charge]]
+- [[Capital Plan]]
+- [[Rate Base]]
+- [[Authorized Return on Equity]]
+- [[Cost-of-Service Regulation]]
+- [[Averch-Johnson Effect]]
+- [[Fuel Adjustment Clause]]
+- [[Performance-Based Regulation]]
+- Totex [[Frequency Regulation|Regulation]]
+- Distribution System Planning
+- [[Distribution Reliability]]
+- [[Grid-Enhancing Technology]]
+- [[Distributed Energy Resource]]
+- [[Virtual Power Plant]]
+- [[Load Factor]]
+- [[Load Flexibility]]
+- [[Load Growth]]
+- [[Large Load Rate Impact]]
+- [[Public Utility Commission]]
+- [[Transmission and Distribution Utility]]
+- [[Rate Design]]
+
+## Entities
+
+- [[PowerLines]] (organization)
+- [[Oncor Electric Delivery]] (company)
+- [[Sempra]] (company)
+- [[CenterPoint Energy]] (company)
+- [[Public Utility Commission of Texas]] (agency)
+- [[Railroad Commission of Texas]] (agency)
+- [[Lawrence Berkeley National Laboratory]] (organization)
+- [[Electric Reliability Council of Texas]] (market)
+- Texas Senate Bill 1664 (law)
+- Hurricane Beryl (event)
+- [[Charles Hua]] (person)
+- Doug Lewin (person)
+- [[Tyler Norris]] (person)
+
+## Referenced Sources
+
+- Utility Bills Are Rising, [[PowerLines]] (report, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t000235|Energy Capital Podcast 2:35]])
+- Rethinking [[Load Growth]], [[Tyler Norris]] et al., [[Duke Energy|Duke]] University (paper, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t004957|Energy Capital Podcast 49:57]])
+- Volts, interview with [[Charles Hua]], David Roberts (podcast, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t002721|Energy Capital Podcast 27:21]])
+- [[Sempra]] investor presentation, February 2025, Sempra (other, [[Energy Capital Podcast 2025-09-09 Why Are Energy Bills Rising So Fast A Conversation with Charles Hua (Transcript)#^t003431|Energy Capital Podcast 34:31]])
+
+## Open Questions
+
+- How much of recent distribution spending replaces worn-out assets, and how much could cheaper options have avoided?
+- What return on total spending would keep a utility financially sound without raising customer costs?
+- Will the Texas commission's review of [[Transmission Cost Allocation|transmission cost allocation]] let new [[Large Load|large loads]] lower rates for existing customers?
+- How much of the $29 billion requested in the first half of 2025 will regulators approve?
+- Would time-varying delivery charges change enough household use to defer distribution projects?

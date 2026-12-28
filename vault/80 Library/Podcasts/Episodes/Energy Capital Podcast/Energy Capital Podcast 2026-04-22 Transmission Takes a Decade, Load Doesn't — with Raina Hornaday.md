@@ -6,120 +6,152 @@ date: '2026-04-22'
 duration_min: 38
 episode_url: https://www.texasenergyandpower.com/p/transmission-takes-a-decade-load
 transcript: '[[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn''t — with Raina Hornaday (Transcript)]]'
-status: seed
+guests:
+- Raina Hornaday
+pillars:
+- transmission-interconnection
+- storage-flexibility
+- project-finance-development
+- regional-markets
+tags:
+- pillar/transmission-interconnection
+- pillar/storage-flexibility
+- pillar/project-finance-development
+- pillar/regional-markets
+signal: 2
+sources:
+- '[[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn''t — with Raina Hornaday (Transcript)]]'
+status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-02'
+updated: '2026-12-28'
 ---
 
-[[Energy Capital Podcast]] · 2026-04-22 · [Listen](https://www.texasenergyandpower.com/p/transmission-takes-a-decade-load) · [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)|Transcript]]
+> Small Texas developer Raina Hornaday explains why she moved to batteries under 10 MW: they skip [[Electric Reliability Council of Texas|ERCOT]]'s full [[Interconnection|interconnection]] studies while transmission and an overloaded queue hold larger projects back.
 
-[[Electric Reliability Council of Texas|ERCOT]]’s all-time demand record is 85.5 gigawatts. Yet by the end of last year, the grid manager’s [[Interconnection Queue|interconnection queue]] included 432 gigawatts of generation requests. ERCOT also received 225 gigawatts-worth of [[Large Load|new large load]] requests last year.
+[[Energy Capital Podcast]] · 2026-04-22 · Guests: [[Raina Hornaday]] (Founder and co-owner, Caprock Renewables and Fortress Microgrid) · [Listen](https://www.texasenergyandpower.com/p/transmission-takes-a-decade-load) · [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)|Transcript]]
 
-The critical factor connecting the two: transmission lines. But the transmission improvements that would accommodate such dramatic grid growth aren’t growing nearly as fast. In a conversation with Energy Capital Podcast host Micalah Spenrath, renewable energy veteran Raina Hornaday describes transmission as a planning and construction constraint that [[Load Growth|load growth]] is no longer willing to wait for.
+## Summary
 
-Raina has developed more than a gigawatt of renewable energy across Texas over the past 20 years. She founded Caprock Renewables and Fortress Microgrid, overseeing the creation of both utility-scale and distributed generation resources.
+Micalah Spenrath interviews Raina Hornaday, founder of Caprock Renewables and Fortress Microgrid, who has developed wind and solar in Texas and New Mexico for more than 20 years. Hornaday began with utility-scale solar of 150, 200 and 300 MW, choosing sites from nodal price data and available land, and one 300 MW project needed a new substation that took two years to build. She now concentrates on projects under 10 MW because they avoid [[Electric Reliability Council of Texas|ERCOT]]'s full [[Interconnection|interconnection]] study process. The queue, she says, held 432 GW of generation requests at the end of 2025 and has outgrown the process. Small projects have their own delays. Many municipal utilities and co-ops have never hosted a battery, have no standard procedure, and wait for state rulemaking, while experienced utility engineers are being hired away by private companies. On policy, she expects bills like SB 819, which would have added siting rules for renewables and failed in 2025, to return, and she names tariffs as a direct shock to equipment prices. The end of Chapter 313 school tax agreements removed a large part of project economics. She sees the December 2025 launch of [[Real-Time Co-Optimization|real-time co-optimization plus batteries]] as a tailwind for storage, and says batteries added since [[Winter Storm Uri]] have calmed price volatility while transmission catches up. Battery projects are still canceled over local permits, fire safety concerns, financing and supply chains. Her outlook is for more localized generation, solar paired with storage, and microgrids in the [[Permian Basin]] and at data centers. Much of the conversation is about landowner relations, sheep grazing under panels and education.
 
-In this episode, she describes a shift in how generation and load projects are being created: she calls it, “the energization of land.”
+## Why It Matters
 
-She and Micalah also discuss how transmission lead times are prompting distributed generation resources to grow quickly, even as utility-scale solar continues to boom, and how institutional knowledge is moving from utilities to private developers, reshaping project delivery.
+It is a developer's account of why distributed storage under 10 MW is growing in Texas: the size threshold is a way around the queue, not a technology preference. It also flags two soft constraints that rarely show up in queue data, missing local procedures and the loss of utility engineers. The evidence is anecdotal and comes from someone who sells these projects.
 
-Raina also credits [[Battery Energy Storage System|battery storage]] resources added in the past five years for easing the price volatility that used to define ERCOT’s energy market. She says market adjustments made in the past five months have created a tailwind for storage projects.
+## Episode Map
 
-And she and Micalah discuss Senate Bill 819, a measure filed in the last legislative session that would have imposed strict siting requirements on renewables projects and likely hobbled Texas’s nation-leading renewables industry. While the bill drew widespread opposition and ultimately died, Raina expects a similar proposal to be filed again in next year’s legislative session.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0002|¶2]] **From family farm to developer:** Hornaday traces Caprock from a met tower on a New Mexico farm to utility-scale solar in Texas.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0006|¶6]] **Site selection and landowners:** Nodal prices, substations and land set the sites; landowners value steady income that keeps land in the family.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0013|¶13]] **A small developer under changing policy:** Small firms carry fewer commitments and can switch to custom projects as tax credits end.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0021|¶21]] **Agrivoltaics as an industry:** Grazing sheep under solar has become a business with local jobs.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0023|¶23]] **[[Interconnection]] bottlenecks:** The [[Electric Reliability Council of Texas|ERCOT]] queue has outgrown its process, and small projects face untested local utilities and lost expertise.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0028|¶28]] **Bills, tariffs and storage tailwinds:** Failed siting bills may return and tariffs disrupt orders, while [[Co-Optimization|co-optimization]] helps batteries.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0034|¶34]] **Schools and the end of Chapter 313:** School tax agreements once carried project economics; their end weakened a local link.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0041|¶41]] **Battery economics and cancellations:** Batteries fill the gap before transmission arrives but fall to permits, financing and late technical findings.
+- [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0048|¶48]] **What Texas needs next:** More distributed generation, co-located solar and storage, and microgrids near load.
 
-She says education — about the tax base that renewables create for rural communities, the revenue that renewable energy projects offer landowners, and the workforce they create across the state — is key, both for blocking anti-energy proposals and propelling the state’s economic and energy future.
+## Key Claims
 
-Timestamps
+- Hornaday picks Texas solar sites from nodal price data and substation locations first, then from where land is available and landowners are willing. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0006|Energy Capital Podcast ¶6]]; mechanism, high confidence)
+  > our site selection for our projects is fully based on nodal data of where the best prices are for projects and substations
+- A 300 MW solar project in Texas that Hornaday developed needed a new substation, and construction took two full years. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0006|Energy Capital Podcast ¶6]]; fact, high confidence)
+  > The 300 megawatt project, we had to build a new substation. So it took two full years of construction on that.
+- About 97% of Texas land is privately held, which lets landowners host solar at their own choice and is one driver of utility-scale solar in the state. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0011|Energy Capital Podcast ¶11]]; fact, medium confidence)
+  > 97 % of the land is privately held so landowners can do what they want to do with their land
+- [[Electric Reliability Council of Texas|ERCOT]]'s queue held 432 GW of generation requests at the end of 2025, a volume that, as Hornaday recalls it, someone at ERCOT said has outgrown the [[Interconnection|interconnection]] process. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0023|Energy Capital Podcast ¶23]]; number, high confidence)
+  > at end of 2025, there was 432 gigawatts of generation request
+- Projects under 10 MW in ERCOT avoid the full interconnection studies, which is why Hornaday moved to small batteries and solar. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0023|Energy Capital Podcast ¶23]]; mechanism, high confidence)
+  > we do sub 10 megawatt projects for [[Battery Energy Storage System|battery storage]] and a couple solar, but the reason we did that is just because you don’t have to do all the interconnection, the full studies
+- Small battery projects in Texas still move slowly because many municipal utilities and co-ops have never hosted one and hold decisions until state rulemaking is clear. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0023|Energy Capital Podcast ¶23]]; mechanism, high confidence)
+  > a lot of places that we go to do projects, it’ll be the first project for this municipality or co-ops
+- Texas municipal utilities and co-ops are losing experienced engineers and managers to private companies, which removes system knowledge and slows distributed project approvals. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0024|Energy Capital Podcast ¶24]]; mechanism, medium confidence)
+  > a lot of the leaders of the utilities and munis and co-ops are the talents getting picked off and hired off
+- There is no standard operating procedure for siting battery storage across Texas co-ops and small communities, so each project starts the approval discussion from zero. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0018|Energy Capital Podcast ¶18]]; fact, medium confidence)
+  > I go to these co-ops and small communities and there’s not a standard operating procedure for these
+- Tariffs hit Texas renewable developers as a direct price shock on equipment already ordered or in transit, alongside the fear that failed siting bills such as SB 819 will come back. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0028|Energy Capital Podcast ¶28]]; mechanism, medium confidence)
+  > When you have orders coming and then all of a sudden the price is completely different
+- ERCOT's [[Real-Time Co-Optimization|real-time co-optimization plus batteries]], launched in December 2025, is a tailwind for storage projects in Hornaday's view. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0028|Energy Capital Podcast ¶28]]; opinion, low confidence)
+  > the real time [[Co-Optimization|co-optimization]] plus batteries that launched in December 2025, that really has given storage a lot of, you know, it’s a tailwind for storage
+- Chapter 313 agreements, which gave Texas renewable projects school tax advantages, were a large part of project economics until the program was voted out, which Hornaday recalls as about three years before this 2026 interview. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0036|Energy Capital Podcast ¶36]]; fact, medium confidence)
+  > that’s 313, which was such a big part of the economics of our projects
+- Batteries are acting as a stopgap for slow transmission in ERCOT because they can be installed quickly and let the grid use more of the energy already connected. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0043|Energy Capital Podcast ¶43]]; mechanism, medium confidence)
+  > batteries have really become the stop gap that is needed
+- Battery storage in ERCOT doubled again in 2025, while population growth and [[Permian Basin]] [[Electrification|electrification]] keep raising demand faster than transmission can be built. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0043|Energy Capital Podcast ¶43]]; number, medium confidence)
+  > battery storage doubled in ERCOT last year again
+- Batteries added in ERCOT since [[Winter Storm Uri]] have reduced price volatility, and that volatility was itself a large part of getting storage projects financed. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0043|Energy Capital Podcast ¶43]]; mechanism, medium confidence)
+  > we just haven’t had the volatility in pricing, which is a big part of getting these projects financed
+- Texas battery projects are canceled for failed local permits, fire safety and noise concerns, changed financing, supply chain problems and technical faults found late in development. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0046|Energy Capital Podcast ¶46]]; mechanism, medium confidence)
+  > some projects have been canceled due to inability to secure permitting
 
-* 00:00 - Introduction & Raina Hornaday
+## Numbers
 
-* 00:54 - Caprock Origins: Family, Wind, and the Met Tower
+| Metric | Value | Unit | As of | Region | Speaker | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| Generation requests in the [[Texas Interconnection\|ERCOT interconnection]] queue | 432 | GW | 2025-12 | [[Electric Reliability Council of Texas\|ERCOT]] | Raina Hornaday | [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0023\|Energy Capital Podcast ¶23]] |
+| [[Large Load\|New large load]] requests to ERCOT in 2025, stated without a unit; the show notes say gigawatts | 225 | GW | 2025 | ERCOT | Raina Hornaday | [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0023\|Energy Capital Podcast ¶23]] |
+| Share of Texas land that is privately held | 97 | percent | 2026 | Texas | Raina Hornaday | [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0011\|Energy Capital Podcast ¶11]] |
+| Size below which Hornaday avoids full ERCOT interconnection studies | 10 | MW | 2026 | ERCOT | Raina Hornaday | [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0023\|Energy Capital Podcast ¶23]] |
+| Construction time for a 300 MW solar project with a new substation | 2 | years |  | Texas | Raina Hornaday | [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0006\|Energy Capital Podcast ¶6]] |
+| Growth of [[Battery Energy Storage System\|battery storage]] in ERCOT during 2025 | doubled |  | 2025 | ERCOT | Raina Hornaday | [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0043\|Energy Capital Podcast ¶43]] |
 
-* 03:52 - Why South Texas for Utility-Scale Solar
+## Mental Models
 
-* 05:36 - The Landowner Pitch and Family Legacy
+- **Size a project to the study threshold:** When the queue is the bottleneck, the regulatory size cutoff becomes a design input. A developer gives up scale to stay under the threshold that triggers full studies, and gains time that is worth more than the lost scale. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0023|Energy Capital Podcast ¶23]])
+- **Energization of land:** Landowners and buyers now start from a parcel and ask how much energy value it can carry, whether solar, batteries or a [[Data Center|data center]], instead of starting from a project and looking for a parcel. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0013|Energy Capital Podcast ¶13]])
 
-* 09:06 - Boutique Developer in a Shifting Policy Landscape
+## Predictions
 
-* 13:00 - Education, Powerhouse Texas, and American Farmland Trust
+- [ ] Bills like SB 819, which would add siting restrictions on Texas renewables, will probably be filed again in the 2027 legislative session. **Deadline:** 2027-06-30. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0028|Energy Capital Podcast ¶28]])
+  > we kind of know that they’re not buried. They’re probably coming back
+- [ ] Texas will adopt some standardized policy for [[Battery Energy Storage System|battery storage]] siting, with movement in the 2027 legislative session. **Deadline:** 2027-06-30. (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0019|Energy Capital Podcast ¶19]])
+  > I think we’ll see it a lot in the next session is just we’ll have some standardized policy for projects
 
-* 16:14 - Agrivoltaics and Solar Sheep as a Growing Industry
+## Disagreements
 
-* 17:29 - [[Texas Interconnection|ERCOT Interconnection]] Bottlenecks
+- **Community opposition to [[Battery Energy Storage System|battery storage]] in Texas:** Opposition mostly comes from a misunderstanding of how batteries earn money and serve the local grid, and it eases when developers explain it. Against: Local residents who believe a battery takes their energy without paying for it (Raina Hornaday, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0028|Energy Capital Podcast ¶28]])
 
-* 20:57 - SB 819, Tariffs, and [[Real-Time Co-Optimization]]
+## Concepts
 
-* 23:21 - Testimony, Schools, and the Workforce Pipeline
+- [[Locational Marginal Pricing]]
+- [[Pricing Node]]
+- [[Site Control]]
+- [[Network Upgrade]]
+- [[Generator Interconnection]]
+- [[Interconnection Queue]]
+- [[Distributed Energy Resource]]
+- [[Speed to Power]]
+- [[Electric Cooperative]]
+- [[Public Power Utility]]
+- [[Battery Energy Storage System]]
+- [[Real-Time Co-Optimization]]
+- [[Battery Cannibalization]]
+- [[Behind-the-Meter Generation]]
+- [[Co-Located Storage]]
+- [[Energy-Only Market]]
+- [[Large Load]]
+- [[Data Center]]
 
-* 28:55 - Distributed Batteries and Storage Economics After Uri
+## Entities
 
-* 32:18 - Why Battery Projects Get Canceled
+- [[Electric Reliability Council of Texas]] (market)
+- [[Permian Basin]] (market)
+- Caprock Renewables (company)
+- Fortress Microgrid (company)
+- American Farmland Trust (organization)
+- Raina Hornaday (person)
+- Micalah Spenrath (person)
+- Texas Senate Bill 819 (law)
+- Texas Tax Code Chapter 313 (law)
+- [[ERCOT RTC+B Go-Live]] (event)
+- [[Winter Storm Uri]] (event)
 
-* 34:22 - What Texas Needs Next: Flexibility and Distributed Generation
+## Referenced Sources
 
-* 36:50 - Closing Thoughts
+- Joshua Rhodes's papers on the economic value of renewable energy to rural Texas, Joshua Rhodes (report, [[Energy Capital Podcast 2026-04-22 Transmission Takes a Decade, Load Doesn't — with Raina Hornaday (Transcript)#^p0031|Energy Capital Podcast ¶31]])
 
-Resources
+## Open Questions
 
-Guest & Org
-
-* Raina Hornaday (LinkedIn)
-
-* Caprock Renewables (Website - LinkedIn)
-
-* CleanTX - Raina Hornaday Board Profile
-
-Organizations Discussed
-
-* ERCOT
-
-* [[Public Utility Commission of Texas]]
-
-* American Farmland Trust - Texas Smart Solar
-
-* PowerHouse Texas
-
-* CleanTX
-
-* Texas A&M AgriLife Extension
-
-* Texas Tech University - Energy Commerce and Renewable Energy
-
-Company & Industry News
-
-* ERCOT’s [[Load Interconnection Queue|large load queue]] jumped almost 300% last year - Utility Dive
-
-* ERCOT Goes Live with Real-Time Co-optimization Plus Batteries
-
-* ERCOT’s large load queue has nearly quadrupled in a single year - Latitude Media
-
-* ERCOT Announces Strategic Organizational Changes to Support Grid Reliability
-
-Books & Articles Discussed
-
-* The Economic Impact of Renewable Energy and Energy Storage Investments Across Texas - Joshua Rhodes, IdeaSmiths
-
-* Texas Renewables Interactive Map - txrenewables.net
-
-* Supporting Expansion of Agrivoltaics Using Smart Solar Principles - Southern SARE Grant
-
-* Texas Senate Bill 819 - 89th Legislature
-
-Related Posts by Texas Energy & Power
-
-* Texas Power Rush
-
-* It’s a Transition and an Expansion
-
-* Flexibility Driving Reliability and Affordability with Matt Boms
-
-Transcript
-
-Micalah Spenrath: Hi everybody and welcome back to the Energy Capital Podcast. I’m your host, Micalah. And today I have with me Raina Hornaday, who is a veteran renewable energy developer with over 20 years of experience advancing the energy transition across Texas, bringing more than one gigawatt of renewable energy projects into [[Commercial Operation Date|commercial operation]]. As the founder and co-owner of Caprock Renewables and Fortress Microgrid and Caprock DLE, a direct lithium extraction venture developed in partnership with Texas Tech University, Raina leads the development of [[Behind-the-Meter Solar|distributed solar]] generation storage and microgrid infrastructure across the state. Super excited to have you on the podcast, Raina, and we’ll hop right in. So in case I missed anything in your intro, give us a quick introduction to your work and Caprock Renewables in general.
-
-Raina Hornaday: Thank you so much for having me. This is one of my favorite podcasts of all time. So I’m really thankful to be a guest today. Caprock Renewables came from very kind of homegrown roots. My family homesteaded in Eastern New Mexico, 1906. And my dad started Caprock Farms in the seventies. His dad and his grandfather farmed dryland wheat farm, milo, things like that on the high plains of Eastern New Mexico. Starting in 1906 and then until my dad passed away a couple years ago, but he farmed his whole life and was a diehard farmer and loved the land. And he also was the executive director of Eastern Plains Council of Governments. And that gave him the opportunity to put up a small Met Tower on our edge of our farm, which is where the Caprock name comes from. It is the Caprock. There’s lots of Caprocks. It’s not the only Caprock. There’s a town in Texas called Caprock. But we had Caprock Farms and ranches. He put up the Met Tower. He and I would go get the chip, mail it to California, and we retained that data. And I took it to the Renewable Energy Roundup, which is a precursor of CleanTX, a TREIA. It was a TREIA event that was held in Fredericksburg, which I loved so much. And I think it was 2001. And I met with lots of folks there — rainwater catchment folks, but renewable developers. And that’s how the Caprock Wind project that is right there between our farm and ranch in Eastern New Mexico was born. So that project lived its life 20 years. It was decommissioned by Leeward Energy and repowered next door with the same substation. So that’s where Caprock Renewables got its name. I founded it 10 years ago and the goal was to do utility scale solar. We did 150, 200, and 300 megawatt projects in Texas. And during that time, that was really when the utility scale solar assets were being built out in Texas. And I had done this with wind, so it was really interesting to see how similar it was. But these, as you know, people from all over the world, the biggest companies come to do business in renewables in Texas. It’s just the best market. It’s kind of the easiest market, energy only. And so I’m a small developer, boutique shop. Then I started Fortress Microgrid to kind of see how the microgrid industry needs could be met and ended up doing small agrivoltaic projects in the Valley. And so I have one of the biggest projects and then I think one of the smallest projects. So that’s fun and just got into more meaningful, smaller projects. So doing a lot of things now, but that’s kind of how we got here.
-
-Micalah Spenrath: Yeah, thank you so much for that history. So when I investigated, that might be too formal, when I researched Caprock Renewables, it seems like y’all did a lot of work in the South Texas area. So just curious what initially drew you to focus in that region, the South Texas region, but also utility scale projects in general. So you mentioned that the ERCOT market was particularly attractive. I imagine the business case was really persuasive at the time. So taken all together, what really spoke to you about South Texas utility sca…
-
-This is a public episode. If you'd like to discuss this with other subscribers or get access to bonus episodes, visit www.texasenergyandpower.com/subscribe
+- How much of [[Electric Reliability Council of Texas|ERCOT]]'s new storage is under 10 MW because of the study threshold, and would it be larger without it?
+- Do lower price spreads after the battery build-out make sub-10 MW projects unfinanceable without contracts?
+- Will the 2027 Texas legislature set a statewide standard for battery siting or leave it to cities and co-ops?

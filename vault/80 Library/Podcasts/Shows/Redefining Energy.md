@@ -17,7 +17,7 @@ tags:
 status: draft
 generated: true
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 ---
 
 ## Focus
@@ -45,7 +45,7 @@ European lens, pro-renewables, from hosts who work on energy deals.
 - Catalogued episodes: 211
 - Episode notes: 13
 - Transcripts: 13
-- Mined episodes: 0
+- Mined episodes: 10
 
 ## Episodes
 
