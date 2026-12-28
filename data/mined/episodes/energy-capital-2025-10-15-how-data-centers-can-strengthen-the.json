@@ -135,7 +135,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Google first treated user demand as fixed and kept servers idle for rare peaks with room for two failures; fast growth made that so costly that it moved to shifting demand, sharing capacity and serving from the network edge.",
+      "text": "Google first treated user demand as fixed and kept servers idle for rare peaks, with room for one data center out of service and one failure on top; fast growth made that so costly that it moved to shifting demand, sharing capacity and serving from the network edge.",
       "kind": "fact",
       "speaker": "Astrid Atkinson",
       "at": "00:14:32",
@@ -198,6 +198,15 @@
       "confidence": "high"
     },
     {
+      "text": "Texas regulators and ERCOT could pick a few distribution projects that home and business resources might replace, Lewin suggests: private capital would pay for the devices, and the utility's payment, still charged in rates, could be far less than the project would have cost. Atkinson thinks this could work.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:47:50",
+      "quote": "Instead, private capital is going in to pay for resources at people’s homes and businesses",
+      "concepts": ["Distributed Energy Resource", "Performance-Based Regulation"],
+      "confidence": "medium"
+    },
+    {
       "text": "Weak software and data inside utilities block flexible distribution grids more than regulation does, according to Atkinson, who notes that her company sells such software. Most utilities cannot even see what rooftop solar is doing.",
       "kind": "opinion",
       "speaker": "Astrid Atkinson",
@@ -234,7 +243,7 @@
       "confidence": "medium"
     },
     {
-      "text": "New data centers are larger than the whole load of most cooperatives Camus has worked with, so a market that lets them pay for household flexibility would have to reach beyond a single co-op's territory.",
+      "text": "New data centers are larger than the whole load of most cooperatives Camus has worked with. Host Doug Lewin suggests that markets for household flexibility should therefore be linked or broader than one co-op's territory; Atkinson agrees and says ERCOT is in a good position to do this.",
       "kind": "opinion",
       "speaker": "Astrid Atkinson",
       "at": "01:00:48",
@@ -300,7 +309,7 @@
     },
     {
       "metric": "Electric vehicles in Texas",
-      "value": "up to 400,000",
+      "value": "about 400,000",
       "unit": "vehicles",
       "as_of": "2025",
       "region": "Texas",
@@ -345,7 +354,7 @@
     },
     {
       "metric": "Texans served by municipal utilities or cooperatives",
-      "value": "25",
+      "value": "about 25",
       "unit": "percent",
       "as_of": "2025",
       "region": "Texas",
@@ -356,7 +365,7 @@
   "mental_models": [
     {
       "name": "Visibility before control",
-      "explanation": "Before asking whether an operator can control small resources, ask whether it can see them. Monitoring comes first, then local automation, then dispatch, because nobody trusts software to protect equipment it cannot measure.",
+      "explanation": "Before asking whether an operator can control small resources, ask whether it can see them. Atkinson says a more dynamic way of running the grid is hard to envision without that data, since trusting software not to damage a transformer is already a big change for utilities.",
       "speaker": "Astrid Atkinson",
       "at": "00:41:59"
     },
@@ -368,7 +377,7 @@
     },
     {
       "name": "Turn opportunity cost into a payment",
-      "explanation": "When one party loses far more from delay than another loses from cutting use, a market can move money between them. The buyer's cost of waiting sets how much it could offer for flexibility, not the wholesale energy price.",
+      "explanation": "When one party loses far more from delay than another loses from cutting use, a market can move money between them. The buyer's cost of waiting, rather than a fixed program price, sets how much it could offer for flexibility.",
       "speaker": "Astrid Atkinson",
       "at": "00:44:33"
     }
@@ -400,7 +409,7 @@
     {
       "topic": "What holds back flexible distribution grids",
       "position": "Missing software and data are a bigger obstacle today than the way utilities are regulated.",
-      "against": "The view, raised by Lewin and Lynne Kiesling, that changing utility incentives comes first",
+      "against": "The idea that utility regulation has to change first; Atkinson finds Lynne Kiesling's case for judging utilities on total cost useful, but does not think everything about regulation must change",
       "speaker": "Astrid Atkinson",
       "at": "00:50:01"
     },

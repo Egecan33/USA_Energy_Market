@@ -1,7 +1,7 @@
 {
   "episode_id": "hub-and-flow-2025-08-19-youre-gonna-need-a-bigger-boat",
   "one_liner": "US LNG's trade group chief credits the 2025 project boom to restored permitting and buyers who fear missing out, and says neither tariffs, labor nor domestic gas demand will stop it.",
-  "summary": "NGI's Jamison Cocklin interviews Fred Hutchison, CEO of LNG Allies, a trade group for exporters, developers and gas producers, in August 2025, after three US projects had reached final investment decisions that year. Hutchison gives two reasons for the momentum: the end of a hiatus of at least 18 months in Department of Energy approvals, and buyers who see that advanced, permitted projects are selling out. His group's analysis, sent to the National Energy Dominance Council, credits the two Trump terms with 70% of export capacity approved for countries without a free trade agreement, and with faster reviews: about 46 days in the first term and 71 so far in the second, against more than 100 under Obama. He concedes that part of the difference is timing, since many applications were filed from 2015 to 2018 and came ripe by 2020. Asked about bottlenecks, he sees no financing problem, calls labor a mixed bag and notes that some projects avoid it by building modules in Italy, Korea or fabrication yards. Tariffs will affect some economics but are not a deal breaker. On prices, Cocklin notes that capacity operating or being built is near 30 Bcf/d, about what Appalachia produces. Hutchison answers that nearly ten years of exports have not borne out the fears of industrial consumers, and that LNG plants and data centers are large loads that producers can see coming. He grants that the European Union's promise to buy $750 billion of US energy in three years probably does not add up as trade flows, but defends it as a long-term commitment. He offers no price forecast, and the case for higher domestic prices is raised only by the host.",
+  "summary": "NGI's Jamison Cocklin interviews Fred Hutchison, CEO of LNG Allies, a trade group for exporters, developers and gas producers, in August 2025, after three US projects had reached final investment decisions that year. Hutchison gives two reasons for the momentum: the end of a hiatus of at least 18 months in Department of Energy approvals, and buyers who see that advanced, permitted projects are selling out. His group's analysis, sent to the National Energy Dominance Council, credits the two Trump terms with 70% of export capacity approved for countries without a free trade agreement, and with faster reviews: about 46 days in the first term and 71 so far in the second, against more than 100 under Obama. He concedes that part of the difference is timing, since many applications were filed from 2015 to 2018 and came ripe by 2020. Asked about bottlenecks, he sees no financing problem, calls labor a mixed bag and notes that some projects need less of it on site, because floating plants would be built in Korea, liquefaction units come from Italy and other equipment is made in fabrication yards. Tariffs will affect some economics but are not a deal breaker. On prices, Cocklin notes that capacity operating or being built is near 30 Bcf/d, about what Appalachia produces. Hutchison answers that nearly ten years of exports have not borne out the fears of industrial consumers, and that LNG plants and data centers are large loads that producers can see coming. He grants that the European Union's promise to buy $750 billion of US energy in three years probably does not add up as trade flows, but defends it as a long-term commitment. He offers no price forecast, and the case for higher domestic prices is raised only by the host.",
   "why_it_matters": "It is a clear statement of the export industry's case in mid-2025, with checkable dates and counts: how many projects might be sanctioned by August 2026, how long federal reviews take, and why the group thinks domestic gas supply will keep up. The figures on approvals come from the trade group's own analysis, and Hutchison speaks for companies that gain from faster permits.",
   "signal": 3,
   "pillars": [
@@ -151,6 +151,18 @@
       "quote": "Well, so part of it is timing",
       "concepts": [
         "Non-Free Trade Agreement Authorization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By mid-August 2025, three US LNG projects had reached positive final investment decisions that year: Cheniere's mid-scale project, Venture Global's CP2 and Woodside's Louisiana LNG.",
+      "kind": "fact",
+      "speaker": "Jamison Cocklin",
+      "at": "00:11:19",
+      "quote": "Woodside's Louisiana LNG have all reached positive final investment decisions this year",
+      "concepts": [
+        "Final Investment Decision",
+        "Liquefied Natural Gas"
       ],
       "confidence": "high"
     },
@@ -379,7 +391,7 @@
   "mental_models": [
     {
       "name": "Loads that announce themselves",
-      "explanation": "Demand that takes years and billions of dollars to build gives suppliers notice. Whether LNG or data centers strain the gas market depends less on their size than on whether producers and pipelines can respond within that notice.",
+      "explanation": "Demand that takes years and billions of dollars to build gives suppliers notice. LNG plants and large data centers are both of this kind, so the gas market should not be surprised by them.",
       "speaker": "Fred Hutchison",
       "at": "00:19:21"
     },
@@ -504,6 +516,14 @@
     },
     {
       "name": "Baker Hughes",
+      "kind": "company"
+    },
+    {
+      "name": "Cheniere Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Woodside Louisiana LNG",
       "kind": "company"
     }
   ],

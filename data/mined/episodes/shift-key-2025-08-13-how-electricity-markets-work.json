@@ -308,7 +308,7 @@
       "confidence": "high"
     },
     {
-      "text": "Europe clears large zones, usually whole countries, on power exchanges and then pays to redispatch plants when the trades do not fit the grid. That gives up some efficiency for a very large, liquid market, while US regions dispatch precisely but trade poorly across their borders.",
+      "text": "Europe clears large zones, usually whole countries, on power exchanges and then pays to redispatch plants when the trades do not fit the grid. That gives up some efficiency for a very large, liquid market, while US regions dispatch precisely inside but may not make the best use of lines between them.",
       "kind": "mechanism",
       "speaker": "Jesse Jenkins",
       "at": "00:58:02",
@@ -318,6 +318,18 @@
         "Locational Marginal Pricing"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Europe keeps zonal prices partly for political reasons, Jenkins says: nodal prices would make power dearer in consuming areas behind constraints, such as London or Bavaria, and cheaper near the wind farms.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:59:10",
+      "quote": "And so politically, they don't want to do that",
+      "concepts": [
+        "Zonal Electricity Market",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Most US consumers do not face nodal prices: unless they are large users in the wholesale market, prices are averaged across the utility's territory, which is seen as fair but weakens the signal for where solar and batteries are worth most.",
@@ -565,6 +577,6 @@
     "Do inframarginal rents pay for new plants in practice, given the risk and uncertainty Jenkins sets aside? The episode leaves long-run prices for a later lesson.",
     "How should US markets pass local prices to households while keeping the fairness that average rates provide?",
     "Should inertia be paid for as spinning generators leave the system?",
-    "How much is lost at the borders between US market regions because operators do not use shared lines well?"
+    "How much is lost at the borders between US market regions if, as Jenkins suggests, operators may not make the best use of shared lines?"
   ]
 }

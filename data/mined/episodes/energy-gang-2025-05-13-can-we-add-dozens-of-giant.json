@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-gang-2025-05-13-can-we-add-dozens-of-giant",
   "one_liner": "Duke's Tyler Norris explains his estimate that US grids could take up to 76 GW of new load if it cut use for 0.25% of its potential uptime, a first-order result that leaves out transmission limits.",
-  "summary": "Ed Crooks and Amy Myers Jaffe interview Tyler Norris, lead author of Duke University's Rethinking Load Growth paper. Norris says regulators in the Southeast had been told that new load is entirely inflexible, so his team tested what would happen if it were not. Power systems are planned around a few extreme hours. Across 22 balancing authorities with about 95% of US load, new load that gave up 0.25% of its maximum annual use would leave room for up to 76 GW. He calls this a first-order analysis without transmission constraints. Crooks asks whether the flexibility really exists. Norris points to documented demand response at data centers but agrees that it has not been done at scale, and that most of it is on-site generators or batteries, not shifted computing. He says data centers average about 50% utilization in a national laboratory estimate, that AI sites are expected to run higher, and that many requests are oversized. The practical route he expects is interim flexibility: a site accepts curtailment for two to five hours at peak in order to connect sooner, until upgrades are finished. On co-location he separates taking an existing plant away from the grid, which alarmed people, from bringing new on-site resources. Jaffe argues that virtual power plants are already large and can ease local congestion, and Norris adds that electric vehicles need managed charging for the same reason. He insists that the paper is no excuse to stop building wires and plants. For planners the obstacle is rules: new load is treated as fully firm by default, and flexibility only counts once planners can rely on it.",
+  "summary": "Ed Crooks and Amy Myers Jaffe interview Tyler Norris, lead author of Duke University's Rethinking Load Growth paper. Norris says regulators in the Southeast had been told that new load is entirely inflexible, so his team tested what would happen if it were not. Power systems are planned around a few extreme hours. Across 22 balancing authorities with about 95% of US load, new load that gave up 0.25% of its maximum annual use would leave room for up to 76 GW. He calls this a first-order analysis without transmission constraints. The show notes add a 0.5% case, about 42 hours a year, that would allow 98 GW. Crooks asks whether the flexibility really exists. Norris points to documented demand response at data centers but agrees that it has not been done at scale, and that most of it is on-site generators or batteries, not shifted computing. He says data centers average about 50% utilization in a national laboratory estimate, that AI sites are expected to run higher, and that many requests are oversized. The practical route he expects is interim flexibility: a site accepts curtailment for two to five hours at peak in order to connect sooner, until upgrades are finished. On co-location he separates taking an existing plant away from the grid, which alarmed people, from bringing new on-site resources. Jaffe argues that virtual power plants are already large and can ease local congestion, and Norris adds that electric vehicles need managed charging for the same reason. He insists that the paper is no excuse to stop building wires and plants. For planners the obstacle is rules: new load is treated as fully firm by default, and flexibility only counts once planners can rely on it.",
   "why_it_matters": "Crooks calls this the hottest academic energy paper of the year, and the interview makes its limits plain: no transmission constraints, historical data, and flexibility that is assumed, not observed at scale. It also shows where the decision sits, in how utilities and grid operators count flexible load in interconnection and reserve planning.",
   "signal": 4,
   "pillars": [
@@ -96,7 +96,7 @@
       "confidence": "high"
     },
     {
-      "text": "Power systems have large unused headroom because they are planned around a very small number of hours in heat waves and cold snaps, and outside those hours much of the capacity is free.",
+      "text": "Power systems have large unused headroom because they are planned around a very small number of hours in heat waves and cold snaps, and outside those hours there is a lot of room.",
       "kind": "mechanism",
       "speaker": "Tyler Norris",
       "at": "00:04:18",
@@ -216,6 +216,18 @@
       "concepts": [
         "Speed to Power",
         "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Early follow-up results without transmission constraints suggest some systems may have even more headroom than the Duke paper found, Norris says, because the study set aside all available reserve margin above past peaks. Local grid constraints will still limit it.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:42:00",
+      "quote": "there may actually be even more headroom than we estimated in some cases",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "System Headroom"
       ],
       "confidence": "medium"
     },
@@ -372,7 +384,7 @@
   "mental_models": [
     {
       "name": "Plan for the peak, live in the headroom",
-      "explanation": "A grid sized for a few extreme hours is mostly idle the rest of the year. New load that avoids only those hours uses capacity that already exists.",
+      "explanation": "A grid sized for a few extreme hours has a lot of headroom the rest of the year. New load that avoids only those hours uses capacity that already exists.",
       "speaker": "Tyler Norris",
       "at": "00:04:18"
     },

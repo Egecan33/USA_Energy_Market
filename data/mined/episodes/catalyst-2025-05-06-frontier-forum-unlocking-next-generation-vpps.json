@@ -1,7 +1,7 @@
 {
   "episode_id": "catalyst-2025-05-06-frontier-forum-unlocking-next-generation-vpps",
   "one_liner": "Renew Home's CEO argues in a sponsored talk that virtual power plants built on smart thermostats grow larger and stay reliable when customers keep control and shifts are small and continuous, not rare emergency events.",
-  "summary": "This is a partner episode brought by Renew Home, edited from a live event. Latitude Media's Stephen Lacey, not the show's usual host, interviews Renew Home CEO Ben Brown, who sells the product he describes.\n\nBrown contrasts two generations of demand response. Direct load control switched off air conditioner compressors, which frustrated households, and older programs drew perhaps 10 to 20% of customers. The Nest \"Rush Hour Rewards\" program let customers change the thermostat at any time, which brought in more people. That model still served only the 40 to 60 peak hours of a heat wave. Brown now wants small, personalized shifts over hundreds of hours a year, because weather makes more frequent smaller peaks and local distribution limits matter more. He says nearly 75% of new Nest thermostat customers opt in to energy shifting.\n\nHis case for customer control has three parts: people stay engaged, a resource meant to match a gas plant must last 15 years or more, and with very large numbers individual overrides average out. He starts with heating, cooling and water heating because the country already has more than 80 million of each system, and adds batteries and electric vehicles as they spread.\n\nOn cost he cites a Brattle report: a virtual power plant at about 60% of the cost of a gas peaker and 40% of a utility-scale battery. With NRG he is working toward 1 GW in Texas, partly by giving out free or cheap thermostats. He says more than 5 million households have already enrolled, so most markets may have 50 to 300 MW ready, and that utilities find it harder to take a resource seriously below 25 to 50 MW. No measured output per home is given in this edited version.",
+  "summary": "This is a partner episode brought by Renew Home, edited from a live event. Latitude Media's Stephen Lacey, not the show's usual host, interviews Renew Home CEO Ben Brown, who sells the product he describes.\n\nBrown contrasts two generations of demand response. Direct load control switched off air conditioner compressors, which frustrated households, and older programs drew perhaps 10 to 20% of customers. The Nest \"Rush Hour Rewards\" program let customers change the thermostat at any time, which brought in more people. That model still served only maybe 40 to 60 peak hours a year. Brown now wants small, personalized shifts over hundreds of hours a year, because weather makes more frequent smaller peaks and local distribution limits matter more. He says nearly 75% of new Nest thermostat customers opt in to energy shifting.\n\nHis case for customer control has three parts: people stay engaged, a resource meant to match a gas plant must last 15 years or more, and with very large numbers individual overrides average out. He starts with heating, cooling and water heating because the country already has more than 80 million of each system, and adds batteries and electric vehicles as they spread.\n\nOn cost he cites a Brattle report: a virtual power plant at about 60% of the cost of a gas peaker and 40% of a utility-scale battery. With NRG he is working toward 1 GW in Texas, partly by giving out free or cheap thermostats. He says more than 5 million households have already enrolled, so most markets may have 50 to 300 MW ready, and that utilities find it harder to take a resource seriously below 25 to 50 MW. No measured output per home is given in this edited version.",
   "why_it_matters": "It lays out the logic behind moving household flexibility from emergency events to daily operation, and names the scale at which utilities start to care. The adoption figures come from the vendor and count sign-ups, not delivered megawatts, so the open issue for planners is how much capacity those homes provide when the grid needs it.",
   "signal": 2,
   "pillars": [
@@ -103,7 +103,7 @@
       "confidence": "high"
     },
     {
-      "text": "Renew Home says nearly 75% of new Nest thermostat customers opt in to energy shifting, against an industry rate of probably 10 to 20% for demand response programs about 15 years earlier.",
+      "text": "Renew Home says nearly 75% of new Nest thermostat customers opt in to energy shifting, against an industry rate of probably 10 to 20% for demand response programs about 15 years earlier, and that nearly all of them are still engaged years later.",
       "kind": "number",
       "speaker": "Ben Brown",
       "at": "00:08:48",
@@ -115,7 +115,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Perhaps 20 to 40% of enrolled households would trade more comfort for higher rewards; the rest can still take part through smaller changes, so programs should segment customers instead of applying one setting.",
+      "text": "Perhaps 20 to 40% of customers would trade more comfort for higher rewards, while another 40 or 50% could still take part through smaller changes, so programs should segment customers instead of applying one setting.",
       "kind": "opinion",
       "speaker": "Ben Brown",
       "at": "00:08:48",
@@ -161,7 +161,19 @@
       "confidence": "medium"
     },
     {
-      "text": "Citing a Brattle report, Brown says a virtual power plant costs about 60% as much as a gas peaker of similar capacity and about 40% as much as a utility-scale battery, and that the peaker comparison is probably outdated in its favor.",
+      "text": "Brown's first argument for a virtual power plant over a gas peaker is time to market, because a utility may be waiting until 2032 for a turbine.",
+      "kind": "opinion",
+      "speaker": "Ben Brown",
+      "at": "00:15:22",
+      "quote": "if you're still waiting on a turbine for until 2032 that's one",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peaking Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Citing a Brattle report, Brown says a virtual power plant costs about 60% as much as a gas peaker of similar capacity and about 40% as much as a utility-scale battery, and that the peaker figure is probably outdated because gas peakers have become even more expensive to build.",
       "kind": "number",
       "speaker": "Ben Brown",
       "at": "00:15:22",
@@ -217,6 +229,17 @@
       "concepts": [
         "Virtual Power Plant",
         "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brown argues that households need more control over their energy costs as demand grows, or they will become more and more unhappy with rising bills, and sees this as a chance for utilities to build better customer relationships.",
+      "kind": "opinion",
+      "speaker": "Ben Brown",
+      "at": "00:23:28",
+      "quote": "get more and more unhappy with rising energy cost",
+      "concepts": [
+        "Energy Affordability"
       ],
       "confidence": "medium"
     },

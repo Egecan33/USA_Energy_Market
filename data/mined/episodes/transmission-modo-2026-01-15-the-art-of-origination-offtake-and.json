@@ -209,7 +209,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Hourly green certificates would reward pumped hydro and batteries for moving renewable output into scarce hours, a value that annual matching does not show, argues Modo Energy's Ed Porter.",
+      "text": "Hourly green certificates would reward pumped hydro for the flexibility it brings in scarce hours, a value that annual matching does not show, argues Modo Energy's Ed Porter. Brown agrees and adds batteries.",
       "kind": "mechanism",
       "speaker": "Ed Porter",
       "at": "00:26:21",
@@ -283,6 +283,17 @@
       "confidence": "medium"
     },
     {
+      "text": "SSE is not actively pursuing co-located batteries in Great Britain, though Brown thinks it may be doing so at one site in Ireland. He has nothing against the idea and calls it a question of when, not if.",
+      "kind": "fact",
+      "speaker": "Josh Brown",
+      "at": "00:37:00",
+      "quote": "in GB, I don't think we're actively pursuing it",
+      "concepts": [
+        "Co-Located Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Developers of co-located solar and battery sites may underestimate how the two assets interact: if the solar has a CfD and first call on the shared export limit, a trader cannot easily tell how much battery volume it can offer.",
       "kind": "mechanism",
       "speaker": "Josh Brown",
@@ -305,6 +316,18 @@
         "Asset-Backed Trading"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Trading day-ahead spreads on batteries is a growing market in Great Britain and gives an offtaker a way to hedge the battery exposure on its books.",
+      "kind": "mechanism",
+      "speaker": "Josh Brown",
+      "at": "00:41:23",
+      "quote": "trading kind of day ahead spreads on the batteries as a means of hedging out your battery exposure",
+      "concepts": [
+        "Day-Ahead Market",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "When the British day-ahead price clears near zero, CfD-backed volume may not sell there and may instead run within the day and push that price down, while the offtaker still settles its PPA on the higher day-ahead price and takes the loss.",
@@ -397,7 +420,7 @@
     },
     {
       "name": "Floor or keys",
-      "explanation": "A floor gives the owner security while the offtaker must serve the single asset. A toll hands over the keys, with more downside and the freedom to use the asset for a whole portfolio. Choose by who can use that freedom.",
+      "explanation": "A floor gives the owner security while the offtaker must serve the single asset. A toll hands over the keys, with more downside and the freedom to use the asset for a whole portfolio.",
       "speaker": "Josh Brown",
       "at": "00:17:25"
     },

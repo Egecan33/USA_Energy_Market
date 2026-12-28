@@ -1,6 +1,6 @@
 {
   "episode_id": "open-circuit-2025-05-30-the-abundance-agenda-meets-scarcity-politics",
-  "one_liner": "The panel argues that the House's May 2025 repeal of IRA credits would raise power prices more than it would stop solar and storage, and that a second IRA should pay for results and give government the capacity to deliver.",
+  "one_liner": "Jigar Shah argues the House's May 2025 repeal of IRA credits would raise power prices more than it would stop solar and storage; Costa Samaras wants a second IRA to pay for results and build government capacity.",
   "summary": "The House had just passed a reconciliation bill that cut most Inflation Reduction Act credits. Katherine Hamilton walks through it: clean power projects must start within 60 days of passage and be in service before the end of 2028, transferability is cut back, home and vehicle credits end, and new foreign entity rules could take Treasury years to explain. Jigar Shah argues that this hurts affordability more than solar. He expects AI, electric vehicles and heat pumps to need 150 GW by 2030, cites the American Gas Association for no more than 50 GW of new gas by then, and concludes that solar and storage will be built anyway at a higher price. Costa Samaras, a former Biden White House energy adviser, says the credits bought a decade of policy certainty for private investors. Host Stephen Lacey asks why cheap technologies still need support. Hamilton answers that the credit is technology-neutral, Samaras that the market underinvests in clean power, and Shah partly concedes: he has favored an orderly phase-out of wind and solar credits since 2012 and objects to a sudden stop. The panel splits on why the law proved politically weak. Hamilton says members put party before local investment, and Samaras denies that winning over Republican districts was ever the plan. The second half tests the abundance agenda. Samaras supports its focus on outputs and accountability, using a New York subway rebuild that paid for performance, but wants labor and community protections kept. Hamilton and Shah give examples of slow government, including a microgrid credit that expired before final guidance. Shah and Samaras disagree on whether hydrogen credit rules were delayed on purpose. Asked to design a second IRA, Samaras wants delivery plans with contingency, Hamilton a transmission credit and more consumer involvement, and Shah no money for mature technologies. No supporter of the bill takes part.",
   "why_it_matters": "It is a useful record of what clean energy insiders criticized in their own law: slow guidance, too little tolerance for failure, and subsidies that did not taper for technologies already dominating new capacity. The bill described is the House version of May 2025, not the final act, and all three speakers have a stake as investor, policy consultant or former official.",
   "signal": 3,
@@ -27,7 +27,7 @@
     {
       "at": "00:11:53",
       "title": "Senate prospects",
-      "summary": "About eight senators object to parts of the bill, but Hamilton expects a text close to the House version."
+      "summary": "About eight senators object to parts of the bill, but Hamilton expects a text close to the House version, while Shah's Senate contacts call it unworkable and say they must start over."
     },
     {
       "at": "00:15:20",
@@ -130,6 +130,15 @@
       "confidence": "low"
     },
     {
+      "text": "Shah argues that delaying solar and storage is an immediate reliability risk: he says ten states are already deemed close to rolling blackouts, and waiting until 2030 for new gas plants would not protect them in a long spell of heat or cold.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:24:34",
+      "quote": "The way to solve it is to build a bunch of solar and battery storage this year",
+      "concepts": ["Battery Energy Storage System", "Combined-Cycle Gas Turbine"],
+      "confidence": "medium"
+    },
+    {
       "text": "Hamilton defends the technology-neutral credit against the charge that solar is cheap enough: it also covers storage, geothermal, hydropower and nuclear, so removing one technology would mean rewriting the tax code.",
       "kind": "mechanism",
       "speaker": "Katherine Hamilton",
@@ -139,7 +148,7 @@
       "confidence": "high"
     },
     {
-      "text": "Shah says he has pushed to phase out solar and wind tax credits since 2012, partly because about $1.8 billion a year goes to intermediaries that structure tax equity, but argues that a sudden end would leave the country short of power.",
+      "text": "Shah says he has pushed to phase out solar and wind tax credits since 2012, partly because about $1.8 billion a year goes to intermediaries that structure tax equity, a group he says he belongs to, but argues that a sudden end would leave the country short of power.",
       "kind": "opinion",
       "speaker": "Jigar Shah",
       "at": "00:30:40",
@@ -475,21 +484,66 @@
     }
   ],
   "entities": [
-    { "name": "Inflation Reduction Act", "kind": "law" },
-    { "name": "Infrastructure Investment and Jobs Act", "kind": "law" },
-    { "name": "One Big Beautiful Bill Act", "kind": "law" },
-    { "name": "Office of Energy Dominance Financing", "kind": "agency" },
-    { "name": "US Department of the Treasury", "kind": "agency" },
-    { "name": "US Department of Energy", "kind": "agency" },
-    { "name": "Congressional Budget Office", "kind": "agency" },
-    { "name": "American Gas Association", "kind": "organization" },
-    { "name": "Entergy", "kind": "company" },
-    { "name": "Base Power", "kind": "company" },
-    { "name": "Fervo Energy", "kind": "company" },
-    { "name": "Costa Samaras", "kind": "person" },
-    { "name": "Katherine Hamilton", "kind": "person" },
-    { "name": "Jigar Shah", "kind": "person" },
-    { "name": "Stephen Lacey", "kind": "person" }
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Congressional Budget Office",
+      "kind": "agency"
+    },
+    {
+      "name": "American Gas Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Entergy",
+      "kind": "company"
+    },
+    {
+      "name": "Base Power",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Costa Samaras",
+      "kind": "person"
+    },
+    {
+      "name": "Katherine Hamilton",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
   ],
   "references": [
     {

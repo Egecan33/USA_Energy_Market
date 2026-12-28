@@ -2,7 +2,7 @@
   "episode_id": "energy-capital-2025-11-05-information-is-infrastructure-with-nat-bullard",
   "one_liner": "Nat Bullard argues that public filings already hold the answers on load and gas plant cost: Texas utilities forecast 78 GW of data center load by 2030 against ERCOT's 22, and disclosed gas costs understate current quotes.",
   "summary": "Doug Lewin talks with Nat Bullard, co-founder of Halcyon, a company that sells AI search and data drawn from energy filings. Bullard's opening point is that regulatory information is public but unusable at volume, a denial of service attack on getting work done, and that language models can now read it, compare jurisdictions and keep a running record of changes. He then applies this to Texas. ERCOT expects about 22 GW of new data center load by 2030 while transmission service providers expect 78 GW, a figure equal to about 90% of the current summer peak. Bullard thinks the utilities' number is probably too high because they have an incentive to build, and because developers keep several sites alive at once, so the same compute is counted more than once. Both forecasts are official and must in the end collapse into one reality. Lewin explains that Texas Senate Bill 6 led to dockets on load forecasting and financial assurance, with a duty to disclose multiple sites, and Bullard hopes other regulators copy the forced disclosure of duplicates. A long middle section covers China's auto industry, now about 40% of world production, and doubts about whether the US can take part without Chinese or Korean partners. Back on power, Bullard sees no easing in gas turbine supply: demand far exceeds it, and makers remember the last bust. The Halcyon and GridLab cost data show combined-cycle plants averaging over $2,000 per kW. He says these are regulatory disclosures and lower than what buyers are now quoted, and asks what else could provide power if a combined-cycle plant costs $2,500 per kW. This is part one of two.",
-  "why_it_matters": "The gap between 22 and 78 GW in the same state, both official, shows how much a load forecast reflects the role of whoever makes it. For gas costs, Bullard's caution cuts against common use of the data: figures taken from approved filings are verified but trail the market, so a comparison based on them flatters new gas. Halcyon sells this kind of data, and Bullard is its co-founder.",
+  "why_it_matters": "The gap between 22 and 78 GW in the same state, both official, shows how much a load forecast reflects the role of whoever makes it. For gas costs, Bullard's caution cuts against common use of the data: figures taken from regulatory filings are verified but run below what buyers are now being quoted, so a comparison based on them may understate the cost of new gas. Halcyon sells this kind of data, and Bullard is its co-founder.",
   "signal": 3,
   "pillars": [
     "data-analytics",
@@ -309,7 +309,7 @@
       "at": "00:23:40"
     },
     {
-      "metric": "BYD share of Singapore car market",
+      "metric": "BYD share of the Singapore car market, less than four years before it became the country's largest single car brand",
       "value": "0.1",
       "unit": "percent",
       "as_of": "2021-12",
@@ -327,7 +327,7 @@
     },
     {
       "name": "Revealed cost versus quoted cost",
-      "explanation": "Costs disclosed to a regulator are verified but lag, and quotes are current but unverified. Bullard publishes only the first and says openly that they run low, so a user should treat them as a floor rather than today's price.",
+      "explanation": "Costs disclosed to a regulator are verified, and quotes are higher but nobody will put them on record. Bullard publishes only the first and says openly that they run low, so a user should treat them as a floor rather than today's price.",
       "speaker": "Nat Bullard",
       "at": "00:37:26"
     },
@@ -464,7 +464,7 @@
   ],
   "open_questions": [
     "How much of the 78 GW in the transmission providers' forecast is the same compute counted at more than one site?",
-    "How far below current quotes are the disclosed gas plant costs, and how long is the lag?",
+    "How far below current quotes are the disclosed gas plant costs?",
     "Which resources would replace a combined-cycle plant that costs $2,500 per kW, and at what level of reliability?",
     "Will other states adopt a rule that forces developers to disclose duplicate load requests?"
   ]

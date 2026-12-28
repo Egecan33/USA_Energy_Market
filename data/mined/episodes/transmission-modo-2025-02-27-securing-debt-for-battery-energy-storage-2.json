@@ -1,6 +1,6 @@
 {
   "episode_id": "transmission-modo-2025-02-27-securing-debt-for-battery-energy-storage-2",
-  "one_liner": "NORD/LB director Brandon Faber explains how senior lenders size battery debt: contracted revenue brings cheap, deep bank money, while merchant risk means tighter structures, fewer banks and roughly double the margin.",
+  "one_liner": "NORD/LB director Brandon Faber explains how senior lenders size battery debt: contracted revenue brings cheap, deep bank money, while merchant risk means tighter structures, fewer banks and margins of 3% or even 4% instead of under 2%.",
   "summary": "Brandon Faber of the German bank NORD/LB, which says it has financed about 6 GW of batteries in around 25 transactions, describes how a senior lender looks at storage. Senior debt is repaid first and has no upside, so the bank sizes loans on cash flow it can count on and expects repayment or refinancing in roughly five years. NORD/LB entered the market in 2021 with a highly contracted project from a trusted client, which let it concentrate on technology risk. Operating data has since raised its comfort. Faber thinks banks that ignore merchant batteries leave business behind, as wind and solar once followed the same path, but the case must show that debt is still repaid in downside and overbuild scenarios. Such loans are structured with cash sweeps, reserves and coverage tests. Tolls are the most bankable contract, yet they carry their own risks: a bankrupt utility offtaker could leave the battery with no route to market, and missed availability targets can bring penalties or termination, so lenders look for a matching long-term service agreement. A resource adequacy contract in California fixes only part of revenue and leaves roughly 30% to 50% merchant. The bank usually enters near notice to proceed and stays about five years after commercial operation. His advice to developers is to build contracted projects first and merchant ones later. On price, clean contracted deals can be under 2% over SOFR, while a fully merchant project may pay 3% or even 4%. His contrarian view is that the Inflation Reduction Act's credit adders made some projects frothy, with investment tax credits near 50% and little or no equity, although he does not want the credits ended at once.",
   "why_it_matters": "It gives a lender's own checklist for battery projects and an openly stated price for merchant risk, as of early 2025. Developers can read it as an order of work: contract, prove performance, then add merchant exposure. Faber speaks for a bank that earns its living from this debt, the volumes are the bank's own count, and the point about zero-equity projects is an impression from deals he has seen, not a study.",
   "signal": 4,
@@ -201,7 +201,7 @@
       "confidence": "high"
     },
     {
-      "text": "Massachusetts made batteries bankable through its Clean Peak Standard, whose certificates can be sold under contract and can provide significant cash flow; without a way to contract revenue, wide deployment would be hard to finance.",
+      "text": "Massachusetts made batteries bankable through its Clean Peak Standard, whose certificates can be sold under contract and can provide significant cash flow; without a way to contract revenue, wide deployment would be hard to finance. NORD/LB recently financed a large battery there.",
       "kind": "mechanism",
       "speaker": "Brandon Faber",
       "at": "00:21:18",
@@ -298,6 +298,15 @@
       "concepts": [
         "Investment Tax Credit"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Faber expects remarkable growth in battery storage and renewables over the next few years whatever happens in the White House, because of power demand from AI and electrification; he calls this a personal view.",
+      "kind": "forecast",
+      "speaker": "Brandon Faber",
+      "at": "00:35:39",
+      "quote": "will have remarkable growth uh to come over the next few years",
+      "concepts": [],
       "confidence": "medium"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "episode_id": "npm-interconnections-2025-06-01-npm-interconnections-eur-episode-150-data",
   "one_liner": "A May 2025 panel in Hamburg says grid access, at five to seven years in Germany, limits Europe's data centers, and that many remote sites sold as AI-ready have power plans but no customers.",
-  "summary": "This is a recorded panel from New Project Media's European finance forum, with speakers from CBRE, the German Datacenter Association, DataLogix, Greenfield and MetLife. They agree that demand is growing and led by hyperscalers, but describe a pause after DeepSeek and reports of Microsoft canceling contracts. Peter Pohlschröder and Nadine Gelke say German developers are gambling on huge AI sites where no demand has followed, and Gelke expects substantial losses. The main constraint is the grid. Germany quotes five to seven years for a connection, against two to three about six years ago, and generators compete with data centers for the same capacity. Fabio Spucches says some Spanish solar developers with stuck projects are passing their connections to data centers, while Milan's free reservation rules have filled the queue. Jochem Steman argues that a site designed today is outdated when power arrives, since AI hardware changes every 18 months, so operators turn to gas turbines, or in Amsterdam shave their own peaks in return for capacity. Pohlschröder calls on-site fuel cells and gas a costly ten-year bridge. The panel is skeptical of round-the-clock carbon-free supply: he expects renewables to cover about half of annual use. Spucches sees room for corporate power purchase agreements and private wires. On siting, he and Gelke are blunt that the industry follows others to established hubs and needs fiber, water, labor and airports as well as electricity. Kashif Khan of MetLife adds that lenders want a hyperscaler contract, permits and grid already in place. Most speakers sell sites, advice or capital in established markets, which is where they recommend building.",
+  "summary": "This is a recorded panel from New Project Media's European finance forum, with speakers from CBRE, the German Datacenter Association, DataLogix, Greenfield and MetLife. They agree that demand is growing and led by hyperscalers, but describe a pause after DeepSeek and reports of Microsoft canceling contracts. Peter Pohlschröder and Nadine Gelke say German developers are gambling on huge AI sites where no demand has followed, and Gelke expects substantial losses. The main constraint is the grid. Germany quotes five to seven years for a connection, against two to three about six years ago, and generators compete with data centers for the same capacity. Fabio Spucches says some Spanish solar developers with stuck projects are passing their connections to data centers, while Milan's free reservation rules have filled the queue. Jochem Steman argues that a site designed today is outdated when power arrives, since AI hardware changes every 18 months, so operators turn to other power, gas turbines in his US work and small reactors in Europe, or in Amsterdam shave their own peaks in return for capacity. Pohlschröder calls on-site fuel cells and gas a costly ten-year bridge. The panel is skeptical of round-the-clock carbon-free supply: he expects renewables to cover about half of annual use. Spucches sees room for corporate power purchase agreements and private wires. On siting, he and Gelke are blunt that the industry follows others to established hubs and needs fiber, water, labor and airports as well as electricity. Kashif Khan of MetLife adds that lenders want a hyperscaler contract, permits and grid already in place. Most speakers sell sites, advice or capital in established markets, which is where they recommend building. Spucches's firm develops both power generation and data centers and already does private wire supply at some locations, and Pohlschröder also heads digital infrastructure investments at a private bank.",
   "why_it_matters": "For US readers it is mainly a comparison: Europe shows long grid queues, traded connection rights and speculative sites in a more regulated market. Two practices are worth watching, giving capacity to loads that shave their own peaks and moving a stalled solar project's connection to a data center. The figures are speakers' estimates from May 2025, and the transcript is rough in places.",
   "signal": 3,
   "pillars": [
@@ -17,7 +17,7 @@
     },
     {
       "name": "Peter Pohlschröder",
-      "role": "Vice Chairman",
+      "role": "Vice Chairman; also head of digital infrastructure investments at a private bank (name garbled in the transcript as 'Halkovers Alampe')",
       "org": "German Datacenter Association"
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "name": "Fabio Spucches",
-      "role": "CEO",
+      "role": "CEO; the firm develops power generation and, mainly in Italy, the UK, Romania and Bulgaria, data centers",
       "org": "Greenfield"
     },
     {
@@ -96,7 +96,7 @@
       "confidence": "medium"
     },
     {
-      "text": "German developers are proposing data center sites so large they would take decades to build, a gamble on expected AI demand; growth will be strong but by far slower in Germany than many expect.",
+      "text": "Pohlschröder, who heads digital infrastructure investments at a private bank, says German developers are proposing data center sites so large they would take decades to build, a gamble on expected AI demand; growth will be strong but by far slower in Germany than many expect.",
       "kind": "opinion",
       "speaker": "Peter Pohlschröder",
       "at": "00:08:57",
@@ -167,7 +167,7 @@
       "confidence": "medium"
     },
     {
-      "text": "AI hardware changes about every 18 months, so a data center designed today is out of date before slow grid connections arrive, which pushes operators toward other power such as gas turbines.",
+      "text": "AI hardware changes about every 18 months, so a data center designed today is out of date before slow grid connections arrive. That pushes operators toward other power: gas turbines in Steman's US work, and in Europe more and more small modular reactor projects.",
       "kind": "mechanism",
       "speaker": "Jochem Steman",
       "at": "00:16:25",
@@ -295,7 +295,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Demand for corporate power purchase agreements from data centers is growing in Spain, the UK and Germany and could extend to mixed wind and solar deals, while Italy lags with few signed.",
+      "text": "Spucches, whose firm Greenfield develops both power generation and data centers, says demand for corporate power purchase agreements from data centers is growing in Spain, the UK and Germany and could extend to mixed wind and solar deals, while Italy lags with few signed.",
       "kind": "opinion",
       "speaker": "Fabio Spucches",
       "at": "00:35:55",
@@ -318,7 +318,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Private wire supply from generators to data centers is already happening in the US, and developers are adding storage or solar so that sites curtailed at peak can still run.",
+      "text": "Spucches says private wire supply from generators to data centers is already happening in the US and that his own firm Greenfield, which develops both, is doing it at some locations; developers add storage or solar so that sites curtailed at peak can still run.",
       "kind": "fact",
       "speaker": "Fabio Spucches",
       "at": "00:53:36",
@@ -426,7 +426,7 @@
   "mental_models": [
     {
       "name": "Design life against connection time",
-      "explanation": "When the hardware cycle is about 18 months and the grid takes five years or more, a site's design expires before power arrives. Projects need either faster power or designs that can change without new permits.",
+      "explanation": "When the hardware cycle is about 18 months and the grid takes five years or more, a site's design expires before power arrives. That pushes developers toward faster sources of power than the grid.",
       "speaker": "Jochem Steman",
       "at": "00:16:25"
     },

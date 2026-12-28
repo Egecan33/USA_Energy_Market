@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-markets-podcast-2023-07-13-s3e14-the-nuclear-energy-institute-s",
   "one_liner": "The nuclear trade group's Matt Crozat says small reactors change the economics by putting less capital at risk and building in series, and that competitive power markets lack strong enough signals to invest beyond gas.",
-  "summary": "Bryan Lee, a former Exelon employee, interviews Matt Crozat of the Nuclear Energy Institute in July 2023, as Vogtle's first new unit nears operation years late and at a cost of about $35 billion. Crozat avoids the word renaissance but sees demand from utilities with mid-century carbon goals. Vogtle's lesson, he says, is that rebuilding a supply chain and workforce was harder than expected. Smaller reactors put less capital at risk per unit and could lower cost through serial production in place of size, provided the industry does not build one and stop. Pressed on cost overruns and on NuScale losing half its market value, he answers that no small modular project is far enough along to have an overrun, that inflation hits all capital-heavy projects, and that higher interest rates changed investors' view. On waste, he says Yucca Mountain was years from ready, supports siting by consent as in Finland and Sweden, and notes that reprocessing still needs a permanent repository. Policy has shifted in nuclear's favor: state programs stopped a run of early closures, and the Inflation Reduction Act lets any carbon-free plant choose a production or an investment credit. The market discussion is the most useful part. Utilities outside competitive markets are not eager to join them, he says, since they doubt that the rules reward long-term investment. In his own view carbon is priced at zero there, capacity rules keep changing, and the markets are best at optimizing natural gas. The industry group does not push for a carbon tax and prefers technology-neutral credits. Reactor exports build learning and create ties lasting about a century. He doubts that Russia will sabotage the Zaporizhzhia plant, though he calls its conduct outrageous. The interview predates any operating US small modular reactor.",
+  "summary": "Bryan Lee, a former Exelon employee, interviews Matt Crozat of the Nuclear Energy Institute in July 2023, as the first new unit of the Vogtle expansion nears operation; the whole project is years late and its cost has reached about $35 billion. Crozat avoids the word renaissance but sees demand from utilities with mid-century carbon goals. Vogtle's lesson, he says, is that rebuilding a supply chain and workforce was harder than expected. Smaller reactors put less capital at risk per unit and could lower cost through serial production in place of size, provided the industry does not build one and stop. Pressed on cost overruns and on NuScale losing half its market value, he answers that no small modular project is far enough along to have an overrun, that inflation hits all capital-heavy projects, and that higher interest rates changed investors' view. On waste, he says Yucca Mountain was years from ready, supports siting by consent as in Finland and Sweden, and notes that reprocessing still needs a permanent repository. Policy has shifted in nuclear's favor: state programs stopped a run of early closures, and the Inflation Reduction Act lets any carbon-free plant choose a production or an investment credit. The market discussion is the most useful part. Utilities outside competitive markets are not eager to join them, he says, since they doubt that the rules reward long-term investment. In his own view carbon is priced at zero there, capacity rules keep changing, and the markets are best at optimizing natural gas. The industry group does not push for a carbon tax and prefers technology-neutral credits. Reactor exports build learning and create ties lasting about a century. He doubts that Russia will sabotage the Zaporizhzhia plant, though he calls its conduct outrageous. The interview predates any operating US small modular reactor.",
   "why_it_matters": "It records the nuclear industry's own reasoning in mid-2023, before small modular reactors had a cost record, so its promises can be checked against later results. The argument on markets lasts longer: a design built to optimize gas may not call forth capacity that policy wants for other reasons. Crozat represents the industry, and cost objections come only from the host.",
   "signal": 3,
   "pillars": [
@@ -253,6 +253,24 @@
         "Learning Rate"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Crozat doubts that Russia will sabotage the Zaporizhzhia nuclear plant, because it has a long-term interest in selling its own reactors, though he calls its conduct there outrageous.",
+      "kind": "opinion",
+      "speaker": "Matt Crozat",
+      "at": "p0060",
+      "quote": "Russia itself has a very long-term strategic interest in having nuclear energy being a viable strategic outcome",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "The nuclear industry's trade group sees more openness to nuclear energy among younger people, for whom climate change is the main environmental concern; Crozat cites no poll.",
+      "kind": "opinion",
+      "speaker": "Matt Crozat",
+      "at": "p0063",
+      "quote": "a lot of openness towards nuclear energy from the younger generation",
+      "concepts": [],
+      "confidence": "low"
     }
   ],
   "numbers": [
@@ -318,7 +336,7 @@
   ],
   "predictions": [
     {
-      "text": "The first small modular reactor projects will use traditional fuel forms; none will start with spent nuclear fuel.",
+      "text": "The first small modular reactor project will use more traditional fuel forms; Crozat does not expect any developer to start with spent nuclear fuel.",
       "speaker": "Matt Crozat",
       "at": "p0032",
       "quote": "So the first project is going to be in more traditional fuel forms",

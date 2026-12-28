@@ -1,7 +1,7 @@
 {
   "episode_id": "volts-2025-10-01-could-we-get-hyperscalers-to-buy",
   "one_liner": "Ari Matusiak proposes that hyperscalers pay for heat pumps, batteries and solar in homes to free up grid capacity; PG&E's Carla Peterman likes the money but warns that not every upgrade yields capacity a data center can rely on.",
-  "summary": "Recorded at Climate Week 2025, the talk tests a Rewiring America report on data center load. David Roberts sets the need: people blame renewables for rising prices, and households need a role in the story. Ari Matusiak, who runs Rewiring America, says homes should be treated as energy infrastructure. His team works from a projection of 128 GW of load growth in five years, 93 GW of it from data centers, and calculates that household upgrades could supply all 93 GW. The first target is about 6.5 million homes with electric resistance heating, where a heat pump cuts load and bills at once; batteries and solar supply the rest. Hyperscalers would pay for that capacity as they would for new generation, through a utility or third-party program that enrolls homes in batches. He thinks hyperscalers are interested, partly for the social license. Carla Peterman of PG&E is sympathetic but tests the claim. Her utility's grid is used about 45% of the time, and she estimates that each gigawatt of data center load can lower rates 1 to 2%. Its virtual power plants are about 25 MW, while a real crisis needs hundreds. Efficiency shows up reliably in forecasts, but home solar and batteries may not be firm if the household uses them for its own savings. Most PG&E customers heat with gas, so electrifying them adds load instead of freeing capacity. Many homes lack panel capacity, and customers do not buy equipment in order to serve the grid. She supports local trials. Both want the business case to stand without unstable federal money.",
+  "summary": "Recorded at Climate Week 2025, the talk tests a Rewiring America report on data center load. David Roberts sets the need: opponents of clean energy blame renewables for rising prices, and ordinary people need a role in a better story. Ari Matusiak, who runs Rewiring America, says homes should be treated as energy infrastructure. His team works from a projection of 128 GW of load growth in five years, 93 GW of it from data centers, and calculates that household upgrades could supply all 93 GW. The first target is about 6.5 million homes with electric resistance heating, where a heat pump cuts load and bills at once; batteries and solar supply the rest. Hyperscalers would pay for that capacity as they would for new generation, through a utility or third-party program that enrolls homes in batches. He thinks hyperscalers are interested, partly for the social license. Carla Peterman of PG&E is sympathetic but tests the claim. Her utility's grid is used about 45% of the time, and she estimates that each gigawatt of data center load can lower rates 1 to 2%. Its virtual power plants are about 25 MW, while a real crisis needs hundreds. Efficiency shows up reliably in forecasts, but home solar and batteries may not be firm if the household uses them for its own savings. Most PG&E customers heat with gas, so electrifying them adds load instead of freeing capacity. Many homes lack panel capacity, and customers do not buy equipment in order to serve the grid. She supports local trials. Both want the business case to stand without unstable federal money.",
   "why_it_matters": "The idea links two problems usually handled apart: data centers want speed to power, and households want lower bills. Peterman's objections show where it fits and where it does not. By her account it fits homes with electric resistance heat, but frees no capacity where gas heat dominates, and is not firm where home batteries serve the owner first. The 93 GW result is the report authors' own potential calculation, not a program result, and Rewiring America advocates for household electrification.",
   "signal": 4,
   "pillars": [
@@ -89,7 +89,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Rewiring America calculates that household upgrades could provide 100% of the 93 GW of projected US data center load growth, if someone invested in the homes. This is a potential estimate by an advocacy group for electrification.",
+      "text": "Rewiring America calculates that household upgrades could provide 100% of the 93 GW of projected US data center load growth, if someone invested in the homes. This is a potential estimate by an advocacy group for electrification. About a third would come from heat pumps replacing resistance heating and the rest from batteries and solar, by Roberts's summary.",
       "kind": "forecast",
       "speaker": "Ari Matusiak",
       "at": "p0011",
@@ -425,6 +425,15 @@
       "region": "Germany",
       "speaker": "Ari Matusiak",
       "at": "p0047"
+    },
+    {
+      "metric": "Share of the needed data center capacity from heat pumps replacing resistance heating, with the rest from batteries and solar",
+      "value": "about a third",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "p0002"
     }
   ],
   "mental_models": [
@@ -436,7 +445,7 @@
     },
     {
       "name": "Firmness test for household capacity",
-      "explanation": "Before counting a home upgrade as grid capacity, ask whether it lowers demand by itself, as efficiency does, or only when the owner operates it for the grid. The second kind needs a contract or control before anyone else can rely on it.",
+      "explanation": "Before counting a home upgrade as grid capacity, ask whether it lowers demand by itself, as efficiency does, or only when the owner operates it for the grid. The second kind is not firm if the household still needs the grid at some point.",
       "speaker": "Carla Peterman",
       "at": "p0056"
     },
@@ -567,7 +576,7 @@
   ],
   "open_questions": [
     "Who carries the risk if household capacity paid for by a data center does not show up at peak: the utility, the aggregator, the hyperscaler or the home?",
-    "How much of the 93 GW comes from resistance-heat replacement that is firm by itself, and how much from batteries and solar that need control?",
+    "Is the third of the capacity that the report assigns to heat pumps firm by itself, and how would the rest from batteries and solar be controlled?",
     "Has any hyperscaler agreed to pay for household upgrades in exchange for faster interconnection?",
     "Can enrollment move fast enough to matter to a data center, given that the soft costs of reaching each home are the main barrier?",
     "Do such programs scale faster under vertically integrated utilities than in wholesale market regions, as Roberts has heard about VPPs?"

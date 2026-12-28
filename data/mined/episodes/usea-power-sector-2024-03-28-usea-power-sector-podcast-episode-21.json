@@ -1,7 +1,7 @@
 {
   "episode_id": "usea-power-sector-2024-03-28-usea-power-sector-podcast-episode-21",
   "one_liner": "NERC chief engineer Mark Lauby says wind, solar and battery inverters mostly follow the grid's frequency, so as synchronous plants retire, new facilities and above all storage should add grid-forming inverters while pilots test them.",
-  "summary": "In a short interview recorded in November 2023, Herman K. Trabish asks Mark Lauby, chief engineer of the North American Electric Reliability Corporation, about the reliability risk from inverter-based resources. Lauby compares grid frequency to a heartbeat, one for each of four North American interconnections, at 60 cycles a second. Most inverters today, if not all, take their frequency from the grid and supply current. Some have dropped off just when the system needed support, in California, Texas and lately the Midwest. As synchronous machines leave, there is less of a heartbeat to follow. Grid-forming inverters can supply frequency and voltage themselves and imitate the response of spinning machines. The technology is not new, since isolated systems have used it for years, but it has not been run across a large network. Lauby declines to name a safe share of inverter-based resources: 50% can be fine in one place and 30% a problem in another, depending on which synchronous machines are online. He sees some urgency, first for new facilities and above all for storage, which can be dispatched at night and could also provide black start. A NERC technical committee has approved a guideline for storage. He calls a US pilot the next important step, because controls must be coordinated over a wide area and studies must model all three phases. He believes the added cost will not push wind, solar or storage out of the market, but he gives no figure. The harder question he leaves open is having enough energy through long, widespread weather events.",
+  "summary": "In a short interview recorded in November 2023, Herman K. Trabish asks Mark Lauby, chief engineer of the North American Electric Reliability Corporation, about the reliability risk from inverter-based resources. Lauby compares grid frequency to a heartbeat, one for each of four North American interconnections, at 60 cycles a second. Most inverters today, if not all, take their frequency from the grid and supply current. Some have dropped off just when the system needed support, in California, Texas and lately the Midwest. As synchronous machines leave, there is less of a heartbeat to follow. Grid-forming inverters can supply frequency and voltage themselves and imitate the response of spinning machines. The technology is not new, since isolated systems have used it for years, but experience with it at this scale is limited. Lauby declines to name a safe share of inverter-based resources: 50% can be fine in one place and 30% a problem in another, depending on which synchronous machines are online. He sees some urgency, first for new facilities and above all for storage, which can be dispatched at night and could also provide black start. A NERC technical committee has approved a guideline for storage. He calls a US pilot the next important step; controls must be right over a wide area, and studies must model all three phases. He believes the added cost will not push wind, solar or storage out of the market, but he gives no figure. The harder question he leaves open is having enough energy through long, widespread weather events.",
   "why_it_matters": "It is a clear statement from the North American reliability organization that the inverter problem depends on local conditions and not on one national percentage, and that batteries are the natural first place for a fix. It also separates two problems that are often merged: keeping frequency stable, which grid-forming controls address, and having enough energy for long events, which they do not. No cost figures or test results are given, and the interview was recorded in November 2023, four months before its release.",
   "signal": 3,
   "pillars": [
@@ -175,6 +175,17 @@
       "quote": "Now we have to really model all three phases",
       "concepts": [
         "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By late 2023 NERC was working with industry to set up a pilot of grid-forming inverters, which Lauby calls the next important step in the US, and he expects to learn from places with high inverter shares such as Australia, the United Kingdom and Germany.",
+      "kind": "fact",
+      "speaker": "Mark Lauby",
+      "at": "00:13:15",
+      "quote": "we're working with industry to set up a pilot",
+      "concepts": [
+        "Grid-Forming Inverter"
       ],
       "confidence": "high"
     },

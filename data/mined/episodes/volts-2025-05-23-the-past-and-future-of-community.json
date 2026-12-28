@@ -1,6 +1,6 @@
 {
   "episode_id": "volts-2025-05-23-the-past-and-future-of-community",
-  "one_liner": "MCE chief Dawn Weisz says California's community choice agencies can buy cleaner power at lower cost than PG&E most of the time, but wires costs, missing utility data and narrow mandates limit what they can do for bills.",
+  "one_liner": "MCE chief Dawn Weisz says her California community choice agency beats PG&E on price about 75% of the time with cleaner power, but wires costs, missing utility data and narrow mandates limit what it can do for bills.",
   "summary": "David Roberts interviews Dawn Weisz, who helped launch California's first community choice aggregator in Marin in 2010 and still runs it as MCE. She explains the split: MCE, a local government agency, buys the generation, while PG&E keeps the wires, interconnection and billing. Roberts presses her on price. He assumes MCE began cheap because PG&E was stuck with old, costly renewable contracts. Weisz rejects that, saying MCE signed expensive long-term contracts too and its customers also pay an exit fee, the PCIA, that keeps the utility whole. Her explanation is no shareholder profit, modest pay, no guaranteed cost recovery and a public board that makes rate increases harder than at the state commission. She claims savings on about 75% of bills and $97.5 million since 2010. Roberts says he still finds it puzzling. She recounts PG&E's $45 million ballot campaign to stop the model and says the towns that received its mailers still show lower participation 15 years later. Relations are now better, but PG&E does not tell MCE about large coming loads such as data centers. Since wires costs drive rising bills and MCE cannot control them, it works on demand: managed EV charging, batteries and a virtual power plant pilot of 100 homes. Meters with a 72-hour delay force it to install its own devices. Weisz asks regulators to set outcomes and long deadlines, because a mandate to buy one technology within two years lets its owners raise prices. She also supports a regional western market. PG&E's side is not heard.",
   "why_it_matters": "It shows from the inside where a community choice agency's control ends: it can change the generation part of a bill but not the transmission and distribution part, which both speakers call the larger concern now. The remarks on short technology mandates and on meter data are useful for anyone selling supply or flexibility in California. The savings and performance figures are MCE's own.",
   "signal": 4,
@@ -182,7 +182,7 @@
       "confidence": "medium"
     },
     {
-      "text": "PG&E does not tell MCE when it expects large new loads such as data centers, although MCE must buy the generation for them, so MCE runs its own load forecasts.",
+      "text": "PG&E does not tell MCE when it expects large new loads such as data centers, although MCE must buy the generation for them. MCE has always run its own load forecasts.",
       "kind": "fact",
       "speaker": "Dawn Weisz",
       "at": "p0078",
@@ -262,6 +262,17 @@
       "concepts": [
         "Renewable Curtailment",
         "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In some other states, community choice agencies often leave customer service, billing and procurement to one third-party vendor. Weisz calls that a bit more volatile than California's model, where local government agencies are built to stay.",
+      "kind": "opinion",
+      "speaker": "Dawn Weisz",
+      "at": "p0156",
+      "quote": "that's a bit of a more volatile model and it doesn't allow for as much continuity as we've seen in California",
+      "concepts": [
+        "Community Choice Aggregation"
       ],
       "confidence": "medium"
     }

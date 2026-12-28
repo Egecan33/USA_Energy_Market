@@ -55,7 +55,7 @@
   ],
   "claims": [
     {
-      "text": "Hederman said in October 2018 that there had never been a successful cyber attack on a pipeline, so experts drew their lessons from two attacks on the electric system in Ukraine.",
+      "text": "Hederman said in October 2018 that there had never been a successful cyber attack on a pipeline. Much of what is known about attacks on electric systems comes from two incidents in Ukraine, he adds, and pipelines have no comparable case.",
       "kind": "fact",
       "speaker": "Bill Hederman",
       "at": "00:04:18",
@@ -101,7 +101,7 @@
       "confidence": "medium"
     },
     {
-      "text": "New England's gas shortage on some days of the winter of 2017/18 was a contract issue, not a reliability issue: nobody had bought firm winter capacity on the pipelines.",
+      "text": "New England's gas shortage on some days of the winter of 2017/18 was a contract issue, not a reliability issue, in Hederman's view: nobody had bought firm winter capacity on the pipelines. He also says that New England has prevented the building of more pipeline capacity.",
       "kind": "mechanism",
       "speaker": "Bill Hederman",
       "at": "00:07:29",
@@ -185,7 +185,7 @@
       "confidence": "medium"
     },
     {
-      "text": "NERC standards do not apply to low-voltage distribution, so smart meters, connected devices and demand-side systems are open entry points for malware that state regulators must learn to oversee.",
+      "text": "NERC standards do not apply to low-voltage distribution, so smart meters, connected devices and demand-side systems offer many potential entry points for malware that state regulators must learn to oversee.",
       "kind": "mechanism",
       "speaker": "Bill Hederman",
       "at": "00:14:08",
@@ -203,6 +203,17 @@
       "speaker": "Bill Hederman",
       "at": "00:15:15",
       "quote": "it has to be uh audited by uh objective and capable third party",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hederman says a hidden cyber war is already under way, and that the danger of mutually assured chaos has not yet made leaders back off as mutually assured destruction did after the Cuban Missile Crisis. Defense therefore cannot stop until there is some greater agreement.",
+      "kind": "opinion",
+      "speaker": "Bill Hederman",
+      "at": "00:16:16",
+      "quote": "the danger of mutually assured chaos doesn't seem to be rattling the cages of the leaders the same way yet",
       "concepts": [
         "Critical Infrastructure Protection Standard"
       ],
@@ -267,8 +278,8 @@
       "at": "00:07:29"
     },
     {
-      "name": "Maturity matched to consequence",
-      "explanation": "Rate cyber readiness on a zero to five scale through an independent audit, and set the required level by what a breach would do. A small, secure utility may be fine at two while one in a major city should reach four or five. The weakest link is still a way in.",
+      "name": "Maturity level matched to the utility",
+      "explanation": "Rate cyber readiness on a zero to five scale through an independent audit, and do not expect the same level everywhere. Level two may be acceptable for a small, relatively secure utility, while one in Chicago, New York, Los Angeles or Washington might want four or five. The weakest link is still a way in.",
       "speaker": "Bill Hederman",
       "at": "00:15:15"
     }

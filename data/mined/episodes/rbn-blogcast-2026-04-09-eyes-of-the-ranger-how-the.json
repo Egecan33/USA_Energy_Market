@@ -44,7 +44,9 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:02:06",
       "quote": "declared force majeure on March 2, effectively reducing global LNG supply by roughly 20%",
-      "concepts": ["Liquefied Natural Gas"],
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
       "confidence": "high"
     },
     {
@@ -53,7 +55,10 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:02:06",
       "quote": "taking offline two liquefaction trains that are each partially owned by Exxon Mobil",
-      "concepts": ["Liquefaction Train", "Liquefied Natural Gas"],
+      "concepts": [
+        "Liquefaction Train",
+        "Liquefied Natural Gas"
+      ],
       "confidence": "high"
     },
     {
@@ -62,16 +67,21 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:03:22",
       "quote": "Forward Henry Hub prices continue to track with U.S. fundamentals regardless of the international headlines",
-      "concepts": ["Liquefied Natural Gas"],
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
       "confidence": "high"
     },
     {
-      "text": "US gas prices were sheltered from the 2026 world shock because export plants were essentially full, so higher prices abroad could not pull much more gas out of the country.",
+      "text": "US gas prices were sheltered from the 2026 world shock because export plants were essentially full, so higher prices abroad could not pull much more gas out of the country, and because domestic supply stayed strong.",
       "kind": "mechanism",
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:10:39",
       "quote": "Export capacity is essentially maxed out and domestic supply remains strong",
-      "concepts": ["Peak Liquefaction Capacity", "Feedgas"],
+      "concepts": [
+        "Peak Liquefaction Capacity",
+        "Feedgas"
+      ],
       "confidence": "high"
     },
     {
@@ -80,7 +90,10 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:03:22",
       "quote": "Feed gas demand is closer to 19 BCF per day, but actual LNG send-out is lower",
-      "concepts": ["Feedgas", "Peak Liquefaction Capacity"],
+      "concepts": [
+        "Feedgas",
+        "Peak Liquefaction Capacity"
+      ],
       "confidence": "high"
     },
     {
@@ -89,7 +102,10 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:04:25",
       "quote": "In 2025, US LNG exports averaged about 4 BCF per day above long term contract levels",
-      "concepts": ["Sale and Purchase Agreement", "Liquefied Natural Gas"],
+      "concepts": [
+        "Sale and Purchase Agreement",
+        "Liquefied Natural Gas"
+      ],
       "confidence": "medium"
     },
     {
@@ -98,7 +114,9 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:05:29",
       "quote": "all of those cargoes are being marketed by Venture Global, rather than going to the terminal's long-term offtakers",
-      "concepts": ["Sale and Purchase Agreement"],
+      "concepts": [
+        "Sale and Purchase Agreement"
+      ],
       "confidence": "high"
     },
     {
@@ -107,7 +125,10 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:06:31",
       "quote": "these folks can ship cargoes wherever the price signal is strongest, only a small chunk is tied to specific end markets",
-      "concepts": ["Destination Flexibility", "Sale and Purchase Agreement"],
+      "concepts": [
+        "Destination Flexibility",
+        "Sale and Purchase Agreement"
+      ],
       "confidence": "high"
     },
     {
@@ -116,7 +137,9 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:06:31",
       "quote": "the U.S. exported 33 LNG cargoes to Asia, compared to 18 in February",
-      "concepts": ["Destination Flexibility"],
+      "concepts": [
+        "Destination Flexibility"
+      ],
       "confidence": "high"
     },
     {
@@ -125,7 +148,9 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:07:32",
       "quote": "that timeline has been pushed back at least a year",
-      "concepts": ["Liquefaction Train"],
+      "concepts": [
+        "Liquefaction Train"
+      ],
       "confidence": "medium"
     },
     {
@@ -134,7 +159,9 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:08:37",
       "quote": "it is not a one for one replacement for lost or delayed Qatari volumes, given contract structures",
-      "concepts": ["Sale and Purchase Agreement"],
+      "concepts": [
+        "Sale and Purchase Agreement"
+      ],
       "confidence": "medium"
     },
     {
@@ -143,7 +170,10 @@
       "speaker": "Lisa Scheidler and Lindsay Schneider",
       "at": "00:09:37",
       "quote": "that could drive a lot of incremental associated natural gas production, especially in the Permian, and put downward pressure on gas prices",
-      "concepts": ["Associated Natural Gas", "Dry Natural Gas Production"],
+      "concepts": [
+        "Associated Natural Gas",
+        "Dry Natural Gas Production"
+      ],
       "confidence": "medium"
     }
   ],
@@ -298,20 +328,62 @@
   ],
   "new_concepts": [],
   "entities": [
-    { "name": "2026 Iran War", "kind": "event" },
-    { "name": "Strait of Hormuz Closure", "kind": "event" },
-    { "name": "Ras Laffan Attack", "kind": "event" },
-    { "name": "QatarEnergy", "kind": "company" },
-    { "name": "ExxonMobil", "kind": "company" },
-    { "name": "Golden Pass LNG", "kind": "company" },
-    { "name": "Venture Global", "kind": "company" },
-    { "name": "Plaquemines LNG", "kind": "company" },
-    { "name": "Calcasieu Pass LNG", "kind": "company" },
-    { "name": "CP2 LNG", "kind": "company" },
-    { "name": "Henry Hub", "kind": "market" },
-    { "name": "Title Transfer Facility", "kind": "market" },
-    { "name": "Japan Korea Marker", "kind": "market" },
-    { "name": "RBN Energy", "kind": "company" }
+    {
+      "name": "2026 Iran War",
+      "kind": "event"
+    },
+    {
+      "name": "Strait of Hormuz Closure",
+      "kind": "event"
+    },
+    {
+      "name": "Ras Laffan Attack",
+      "kind": "event"
+    },
+    {
+      "name": "QatarEnergy",
+      "kind": "company"
+    },
+    {
+      "name": "ExxonMobil",
+      "kind": "company"
+    },
+    {
+      "name": "Golden Pass LNG",
+      "kind": "company"
+    },
+    {
+      "name": "Venture Global",
+      "kind": "company"
+    },
+    {
+      "name": "Plaquemines LNG",
+      "kind": "company"
+    },
+    {
+      "name": "Calcasieu Pass LNG",
+      "kind": "company"
+    },
+    {
+      "name": "CP2 LNG",
+      "kind": "company"
+    },
+    {
+      "name": "Henry Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Title Transfer Facility",
+      "kind": "market"
+    },
+    {
+      "name": "Japan Korea Marker",
+      "kind": "market"
+    },
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    }
   ],
   "references": [
     {

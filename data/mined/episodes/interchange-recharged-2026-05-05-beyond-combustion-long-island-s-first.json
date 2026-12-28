@@ -2,7 +2,7 @@
   "episode_id": "interchange-recharged-2026-05-05-beyond-combustion-long-island-s-first",
   "one_liner": "National Grid Ventures will test one 250 kW Mainspring linear generator on hydrogen and compressed gas at Northport, arguing that a machine able to switch fuels carries less risk than a big hydrogen turbine while hydrogen is scarce.",
   "summary": "Bridget van Dorsten interviews Shannon Miller, CEO of Mainspring Energy, and Will Hazelip of National Grid Ventures. Miller describes the linear generator as a machine rebuilt around the power electronics used in inverters and EVs. Software adjusts the reaction to each fuel, there is no flame, and temperatures stay low enough to avoid typical NOx emissions. Hazelip gives the reason for the project. National Grid owns about 65% of Long Island's generating capacity, the island is in a non-attainment zone, and New York will need dispatchable emissions-free resources as older plants run less. One 250 kW unit is due to start around September 2026 at the 1,500 MW Northport plant and run for a year on trucked green hydrogen and compressed natural gas, with Stony Brook University measuring the results. The economic argument is about risk more than measured cost. Van Dorsten cites Wood Mackenzie estimates of $3,500 to $4,000 per kW for hydrogen-capable turbines and power at $300 to $900/MWh, mostly because of fuel. Miller answers that a machine able to burn whatever is cheapest will not be stranded. Hazelip adds that a large turbine could be overbuilt if hydrogen takes ten years to arrive. Both stress small units: one can be serviced while the rest run, and installation is mainly a concrete pad and hookups. Hazelip would generally use the units about half the time, and still sees a place for turbines where space is short. Miller says the factory can make 325 MW a year and double in 12 to 15 months. No cost, efficiency or emissions figure for the generator itself is given, and both guests are promoting the project.",
-  "why_it_matters": "It shows how a large plant owner is approaching New York's need for dispatchable zero-emission power: a very small trial with a fuel-flexible machine, not a commitment to hydrogen. The useful idea is the timing risk between a plant and its fuel, which applies to any hydrogen-ready asset. The performance claims come from the manufacturer and its customer, and independent measurements are planned from Stony Brook University during the test year.",
+  "why_it_matters": "It shows how a large plant owner is approaching New York's need for dispatchable zero-emission power: a very small trial with a fuel-flexible machine, not a commitment to hydrogen. The useful idea is the timing risk between a plant and its fuel, which applies to any hydrogen-ready asset. The performance claims come from the manufacturer and its customer, and Stony Brook University, a partner in the project, is to measure emissions and efficiency during the test year.",
   "signal": 3,
   "pillars": [
     "generation",
@@ -257,6 +257,18 @@
         "Speed to Power",
         "Data Center",
         "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As carbon markets develop, a generator that switches fuel in real time could run on hydrogen when the carbon value is high and on natural gas otherwise, provided both fuels are on hand, says Will Hazelip.",
+      "kind": "mechanism",
+      "speaker": "Will Hazelip",
+      "at": "00:22:36",
+      "quote": "it gives you that ability to make the trade-offs in real time",
+      "concepts": [
+        "Carbon Price",
+        "Dual-Fuel Capability"
       ],
       "confidence": "medium"
     }

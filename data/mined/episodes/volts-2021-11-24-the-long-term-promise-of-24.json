@@ -137,7 +137,7 @@
       "confidence": "medium"
     },
     {
-      "text": "The Princeton study did not test a strategy that aims for the largest carbon cut anywhere, because its funder, Google, did not ask for it. The comparison with that strategy therefore stays open.",
+      "text": "The Princeton study did not test a strategy that aims for the largest carbon cut anywhere, because it would have been a lot of extra work and the funder, Google, did not ask or pay for it. The comparison with that strategy therefore stays open.",
       "kind": "fact",
       "speaker": "David Roberts",
       "at": "00:02:48",
@@ -182,11 +182,23 @@
         "Hourly Matching"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "The Princeton report says 24/7 procurement is likely to do for clean firm resources what 100% annual matching helped do for wind and solar: turn expensive alternatives into mainstream affordable options.",
+      "kind": "forecast",
+      "speaker": "David Roberts",
+      "at": "00:13:18",
+      "quote": "24 7 procurement is likely to have similar transformative impacts on clean firm resources",
+      "concepts": [
+        "Clean Firm Power",
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
     {
-      "metric": "Hourly carbon-free score of an average grid customer in the model",
+      "metric": "Baseline hourly carbon-free score of any grid customer in the model, before any buying",
       "value": "64",
       "unit": "percent",
       "as_of": "2021-11",
@@ -195,7 +207,7 @@
       "at": "00:03:54"
     },
     {
-      "metric": "Hourly carbon-free score of an average grid customer in the model",
+      "metric": "Baseline hourly carbon-free score of any grid customer in the model, before any buying",
       "value": "22",
       "unit": "percent",
       "as_of": "2021-11",
@@ -276,7 +288,7 @@
     },
     {
       "name": "Match the cost structure to the running hours",
-      "explanation": "Supply that runs rarely should be cheap to build even if it is costly to run. Supply that is costly to build needs many hours to pay off. This explains why gas with carbon capture beats nuclear for the last few hours in the model.",
+      "explanation": "Supply that runs rarely should be cheap to build even if it is costly to run. This explains why gas with carbon capture beats nuclear for the last few hours in the model.",
       "speaker": "David Roberts",
       "at": "00:08:08"
     }

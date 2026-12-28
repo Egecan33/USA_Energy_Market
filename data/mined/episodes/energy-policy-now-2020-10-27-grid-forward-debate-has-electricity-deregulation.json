@@ -1,6 +1,6 @@
 {
   "episode_id": "energy-policy-now-2020-10-27-grid-forward-debate-has-electricity-deregulation",
-  "one_liner": "In a 2020 debate, a former Alberta regulator and a former Southern Company executive agree on wholesale competition and regulated wires, but split on residential retail choice and on whether markets bring enough capacity.",
+  "one_liner": "In a 2020 debate, a former Alberta regulator and a former Southern Company executive agree on wholesale competition and regulated wires, but split on retail choice for households and on whether regulated utilities innovate enough.",
   "summary": "Andy Stone moderates a short formal debate on whether electricity deregulation leads to better community outcomes. Mark Kolesar, former chairman of the Alberta Utilities Commission, argues yes. Competition gives incentives that regulation can only imitate, he says, and open wholesale markets have cut costs by billions of dollars a year. In US retail choice states about half of commercial and industrial customers had left the utility by a 2016 study, against 2.4% of residential customers. He puts the residential gap down to market design failures that can be fixed, and to households whose bills are too small to be worth the trouble of switching. Bruce Edelston, who spent 25 years at Southern Company, argues no. Electricity is a business affected with a public interest, he says, citing Munn v. Illinois, so states will always shape it, and full deregulation may be impossible. He supports wholesale energy competition but sees two weak points. Residential customers have gained little, with price declines due largely to fuel mix, and energy markets did not bring enough capacity, so capacity markets were added and now collide with state generation policy. The certainty of regulation costs more, he concedes, but works like insurance. On innovation he grants that regulated utilities may be slower. On volatility Kolesar says fixed-price retail contracts move the risk to the retailer. On carbon pricing Edelston says it would still change dispatch and planning under regulation, while Kolesar says a price customers cannot see is only a tax. Both accept capacity markets in some form, and Edelston thinks regulated and restructured systems will probably converge. The planned audience poll failed, so there is no result.",
   "why_it_matters": "It separates the parts of deregulation that even a former vertically integrated utility executive accepts from the parts still in dispute, which makes later arguments about capacity and retail choice easier to place. Each debater speaks from his own career, few sources are named, and the evidence dates from 2020 or earlier.",
   "signal": 3,
@@ -245,6 +245,17 @@
         "Organized Wholesale Market"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Competition for regulated utilities is already arriving almost everywhere through distributed generation and self-supply, Kolesar argues, so regulators have no choice but to work toward an orderly transition to a more competitive market.",
+      "kind": "opinion",
+      "speaker": "Mark Kolesar",
+      "at": "p0015",
+      "quote": "competition for the regulated utility is already happening in electricity markets virtually everywhere",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -279,7 +290,7 @@
   "mental_models": [
     {
       "name": "Four markets, not one",
-      "explanation": "Ask which part is being deregulated: wholesale energy, capacity, retail supply or wires. Agreement is wide on competitive energy and regulated wires, and most of the dispute sits in retail supply and capacity.",
+      "explanation": "Ask which part is being deregulated: wholesale energy, capacity, retail supply or wires. Agreement is wide on competitive energy and regulated wires, and Edelston places the major problems in retail supply and capacity.",
       "speaker": "Bruce Edelston",
       "at": "p0018"
     },
@@ -352,7 +363,8 @@
     "Demand Response",
     "Dynamic Pricing",
     "Voluntary Green Power Procurement",
-    "Security-Constrained Economic Dispatch"
+    "Security-Constrained Economic Dispatch",
+    "Distributed Energy Resource"
   ],
   "new_concepts": [],
   "entities": [

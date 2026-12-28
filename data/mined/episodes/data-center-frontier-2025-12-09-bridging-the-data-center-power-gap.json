@@ -80,6 +80,11 @@
       "summary": "There is no standard rule for flexible load, diesel use brings complaints, and customers say their load cannot be curtailed."
     },
     {
+      "at": "00:29:02",
+      "title": "Recruiting young engineers",
+      "summary": "Asked how to attract graduates, panelists say growth is bringing utilities more candidates and that a sense of purpose draws people in."
+    },
+    {
       "at": "00:32:23",
       "title": "Outlook for the next year",
       "summary": "Panelists expect clearer answers through collaboration, more flexibility rules and attention to fiber limits."
@@ -146,6 +151,17 @@
         "Speed to Power"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Constellation can supply generation capacity to some electric co-ops that have enough transmission and distribution capacity but too little generation, which Kinscherf offers as one more way to power data centers.",
+      "kind": "fact",
+      "speaker": "Bob Kinscherf",
+      "at": "00:08:43",
+      "quote": "they do have the transmission distribution capacity, but they just don't have the generation capacity",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Gas pipeline capacity has become a constraint for data center power in places such as Ohio, where some requests are told to wait for upgrades until 2030, much like the waits quoted by electric utilities.",
@@ -407,7 +423,7 @@
   "mental_models": [
     {
       "name": "The constraint moves along the chain",
-      "explanation": "Fixing one shortage exposes the next. On-site gas avoids the wait for transmission, then meets limits in pipelines and equipment slots, so check every link for its date before trusting a headline delivery time.",
+      "explanation": "Fixing one shortage exposes the next. On-site gas avoids the wait for transmission, then meets limits in pipelines and equipment slots.",
       "speaker": "Bob Kinscherf",
       "at": "00:09:48"
     },

@@ -1,7 +1,7 @@
 {
   "episode_id": "hub-and-flow-2023-05-25-u-s-underground-natural-gas-storage",
   "one_liner": "NGI's Patrick Rau argues in May 2023 that US gas storage has barely grown while demand rose over 40% since 2013, and that rates, though rising, may still be too low to justify enough new capacity.",
-  "summary": "Patrick Rau of Natural Gas Intelligence, speaking alone, asks why US gas storage is suddenly in demand and whether more will be built. Working gas capacity in the lower 48 rose from 4.75 Tcf in 2013 to 4.80 Tcf in 2021, while demand has grown more than 40% since 2013, so storage fell from 63 days of demand to 47. He blames the shale boom, which erased forward price spreads and made supply feel safe. After a primer on depleted fields, aquifers and salt caverns, he sets out why demand for storage has returned. Summer to winter spreads at Henry Hub were 94 cents per MMBtu against a usual 25 cents. Annualized price volatility passed 100% in 2022 against a median of 44%, and storage gains value with volatility as any option does. Extreme weather, LNG exports, Mexican demand and backup for wind and solar add to the need, which he sees as structural. Supply looks thin. EQT, the largest US gas producer, says 400 Bcf more is needed; NGI has not made its own estimate but has no reason to doubt it. Federal data shows only 48 Bcf planned or on hold, none before 2025, plus about 60 Bcf of idled capacity that may not be recoverable. The main obstacle is price: Kinder Morgan, the largest storage owner, says rates still do not justify new building, though a Texas salt cavern developer says they are catching up. Rau concludes that buyers are acquiring existing storage instead, and expects tight capacity to support rates for the rest of the decade.",
+  "summary": "Patrick Rau of Natural Gas Intelligence, speaking alone, asks why US gas storage is suddenly in demand and whether more will be built. Working gas capacity in the lower 48 rose from 4.75 Tcf in 2013 to 4.80 Tcf in 2021, while demand has grown more than 40% since 2013, so storage fell from 63 days of demand to 47. He blames the shale boom, which erased forward price spreads and made supply feel safe. After a primer on depleted fields, aquifers and salt caverns, he sets out why demand for storage has returned. Summer to winter spreads at Henry Hub were 94 cents per MMBtu against a usual 25 cents. Annualized price volatility passed 100% in 2022 against a median of 44%, and storage gains value with volatility as any option does. Extreme weather, LNG exports, Mexican demand and backup for wind and solar add to the need, which he sees as structural. Supply looks thin. EQT, the largest US gas producer, says 400 Bcf more is needed; NGI has not made its own estimate but has no reason to doubt it. Federal data shows only 48 Bcf planned or on hold, none before 2025, plus about 60 Bcf of idled capacity that may not be recoverable. Even if all of it arrived, he says, about 300 Bcf more would still be needed. The main obstacle is price: Kinder Morgan, the largest storage owner, says rates still do not justify new building, though a Texas salt cavern developer says they are catching up. Rau concludes that buyers are acquiring existing storage instead, and expects tight capacity to support rates for the rest of the decade.",
   "why_it_matters": "It gives a compact baseline for US gas storage before the next wave of LNG plants: capacity by type and owner, the size of the claimed shortfall, and the reason price signals had not yet produced construction. The spread and volatility figures date from May 2023. The 400 Bcf need comes from a gas producer and the claim that rates are too low comes from the largest storage owner, so both speak with an interest.",
   "signal": 3,
   "pillars": [
@@ -219,6 +219,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Even if all planned US storage were built and all idle capacity returned to service, about 300 Bcf more would still be needed, Rau says, taking EQT's 400 Bcf as the target. He thinks the realistic gap is far closer to 400 Bcf, or roughly 8 to 9% of current lower 48 capacity.",
+      "kind": "number",
+      "speaker": "Patrick Rau",
+      "at": "00:16:20",
+      "quote": "we're still talking about the need for another 300 or so BCF of incremental capacity",
+      "concepts": [
+        "Working Gas",
+        "Working Gas Design Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Even after recent gains, US storage rates may not justify building new capacity. Kinder Morgan, the largest US storage owner, held that view in early 2023, while a Texas cavern developer said rates were quickly catching up.",
       "kind": "opinion",
       "speaker": "Patrick Rau",
@@ -380,6 +392,15 @@
       "region": "United States",
       "speaker": "Patrick Rau",
       "at": "00:15:12"
+    },
+    {
+      "metric": "Storage still needed if all planned and idle capacity enters service",
+      "value": "about 300",
+      "unit": "Bcf",
+      "as_of": "2023-05",
+      "region": "United States",
+      "speaker": "Patrick Rau",
+      "at": "00:16:20"
     }
   ],
   "mental_models": [

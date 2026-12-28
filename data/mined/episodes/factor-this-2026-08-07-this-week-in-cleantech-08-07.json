@@ -1,7 +1,7 @@
 {
   "episode_id": "factor-this-2026-08-07-this-week-in-cleantech-08-07",
   "one_liner": "A news roundup of August 2026: solar is about to pass coal in China's capacity mix, solar donors claim credit for a Republican's primary defeat, and data centers buy gas-fed fuel cells mainly for speed, with cleaner air as a bonus.",
-  "summary": "Paul Gerke and Mike Casey review five news stories in about fifteen minutes. First, solar is set to pass coal as China's largest source of generating capacity in the third quarter of 2026, although building has slowed after China changed how wind and solar revenue is guaranteed, and solar utilization has slipped to 91.4%. Second, Republican congressman Andy Ogles lost his primary by seven points after a pro-solar group spent $2 million against him. Casey calls it the strongest proof yet that such spending works, and discloses that he is involved with the coalition behind it. Third, the world has reached three terawatts of installed solar, and BloombergNEF expects more than nine by 2036, with developing countries taking a larger share if they can get financing. Fourth, US mining projects such as the Thacker Pass lithium mine are moving faster through federal permitting, driven by Chinese threats to mineral supply more than by clean energy, while what a mine owes its neighbors remains unsettled. Finally, Heather Clancy of Trellis explains why Equinix and Oracle buy Bloom Energy fuel cells. The reason is speed to power. One Equinix site in San Jose will run on fuel cells with the grid as backup. The cells mostly run on natural gas, but the process is chemical and not combustion, so it pollutes less than on-site generators. She thinks lower noise and pollution were a lucky side effect and not the motive, and notes that back orders are long.",
+  "summary": "Paul Gerke and Mike Casey review five news stories in about fifteen minutes. First, solar is set to pass coal as China's largest source of generating capacity in the third quarter of 2026, although building has slowed after China changed how wind and solar revenue is guaranteed, and solar utilization has slipped to 91.4%. Second, Republican congressman Andy Ogles lost his primary by seven points after a pro-solar group spent $2 million against him. Casey calls it the strongest proof yet that such spending works, and discloses that he is involved with the coalition behind it. Third, the world has reached three terawatts of installed solar, and BloombergNEF expects more than nine by 2036, with developing countries taking a larger share if they can get financing. Fourth, US mining projects are moving faster through federal permitting, with 40 on a fast-track list and South32's Hermosa mine in Arizona the first to be expedited under a new process, driven by Chinese threats to mineral supply more than by clean energy, while what a mine owes its neighbors remains unsettled. Finally, Heather Clancy of Trellis explains why Equinix and Oracle buy Bloom Energy fuel cells. The reason is speed to power. One Equinix site in San Jose will run on fuel cells with the grid as backup. The cells mostly run on natural gas, but the process is chemical and not combustion, so it pollutes less than on-site generators. She thinks lower noise and pollution were a lucky side effect and not the motive, and notes that back orders are long.",
   "why_it_matters": "The useful part is Clancy's account of why data centers choose fuel cells: speed first, with cleaner air and less noise used afterwards as an argument to neighbors. The rest repeats other outlets' reporting, so go to the original Bloomberg, Politico, Time and Trellis stories for the figures.",
   "signal": 2,
   "pillars": [
@@ -181,6 +181,17 @@
       "concepts": [
         "Data Center",
         "Data Center Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clancy thinks companies with large distributed loads, such as retailers that cannot get power for a new store, would also look at fuel cells, and notes that Walmart already has many. She says she has not researched the question.",
+      "kind": "opinion",
+      "speaker": "Heather Clancy",
+      "at": "00:15:08",
+      "quote": "anyone with a big distributed load, uh, like think retailers that are now unable to get power for a new store",
+      "concepts": [
+        "Speed to Power"
       ],
       "confidence": "medium"
     },

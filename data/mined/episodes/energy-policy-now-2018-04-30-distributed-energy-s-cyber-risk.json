@@ -1,7 +1,7 @@
 {
   "episode_id": "energy-policy-now-2018-04-30-distributed-energy-s-cyber-risk",
   "one_liner": "Two security experts say in 2018 that distributed energy adds entry points to a grid level that federal cyber standards do not cover, and that small utilities lack the people and money to close the gap.",
-  "summary": "Andy Stone talks with Bill Hederman of the Kleinman Center and Steve Kunsman, who works for ABB and chairs an IEEE cybersecurity subcommittee. Hederman says the threat has moved from hackers playing games to organized crime to nation states, in what he calls a hidden war. Kunsman gives the history: NERC's critical infrastructure standards from 2006, the Aurora generator test in 2007, Stuxnet in 2010, and the attack of December 2015 in Ukraine. There, attackers entered through phishing emails, watched for about six months, then opened breakers and cut power to more than 200,000 customers. Distribution is now more exposed because rooftop solar and demand response need control links that usually run over the internet, which widens the perimeter to defend. The gap is legal as well as technical. Kunsman argues that a posture like the NERC standards would have prevented much of the first Ukrainian attack, but notes that those standards would not have applied to a distribution utility. Hederman doubts there will ever be a national distribution standard. Oversight sits with state commissions, cooperative boards and cities, whose skill varies widely, and Kunsman adds that the small ones are not staffed for the work. Kunsman rejects cutting substations off from communications, since utilities need the data for reliability. He also explains why IT and operations staff disagree: IT puts confidentiality first, while a control room puts availability first. The two men are moderately optimistic. They point to IEEE technical standards and to DOE research that checks commands against the physics of the grid.",
+  "summary": "Andy Stone talks with Bill Hederman of the Kleinman Center and Steve Kunsman, who works for ABB and chairs an IEEE cybersecurity subcommittee. Hederman says the threat has moved from hackers playing games to organized crime to nation states, in what he calls a hidden war. Kunsman gives the history: NERC's critical infrastructure standards from 2006, the Aurora generator test in 2007, Stuxnet in 2010, and the attack of December 2015 in Ukraine. There, attackers entered through phishing emails, watched for about six months, then opened breakers and cut power to more than 200,000 customers. Distribution is now more exposed because rooftop solar and demand response need control links that usually run over the internet, which widens the perimeter to defend. The gap is legal as well as technical. Kunsman argues that a posture like the NERC standards would have prevented much of the first Ukrainian attack, but notes that those standards would not have applied to a distribution utility. Hederman doubts there will be a national distribution standard. Oversight sits with state commissions, cooperative boards and cities, whose skill varies widely, and Kunsman adds that the small ones are not staffed for the work. Kunsman rejects cutting substations off from communications, since utilities need the data for reliability. He also explains why IT and operations staff disagree: IT puts confidentiality first, while a control room puts availability first. The two men are moderately optimistic. They point to IEEE technical standards and to DOE research that checks commands against the physics of the grid.",
   "why_it_matters": "The jurisdiction problem it describes, federal standards for the bulk system and uneven state or local oversight below it, is the lasting part for anyone connecting home batteries, solar and flexible load at scale. The threat history and the state of the standards are from April 2018 and need updating. Kunsman's employer, ABB, sells grid automation and took part in the DOE project he praises, and neither guest gives any figure for the size or cost of distribution-level risk.",
   "signal": 3,
   "pillars": [
@@ -170,6 +170,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Hederman says voluntary action by companies and professionals in the power industry has made a big difference in security, while the military does not want to get involved in civilian systems and those systems do not want it either.",
+      "kind": "opinion",
+      "speaker": "Bill Hederman",
+      "at": "00:16:57",
+      "quote": "voluntary action by both companies in the industry and professionals in the industry has made a big difference",
+      "concepts": [
+        "Grid Cybersecurity"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "FERC's authority over grid security does not reach the distribution level, which is generally overseen by states, so security there depends on state commissions, cooperative boards and municipal systems.",
       "kind": "fact",
       "speaker": "Andy Stone",
@@ -298,7 +309,7 @@
   "mental_models": [
     {
       "name": "Availability first",
-      "explanation": "Office IT protects secrets first and will unplug a system to do so. A control room must keep running with trustworthy data, and secrecy comes last. Security plans for grid equipment fail when they copy the office order.",
+      "explanation": "Office IT protects secrets first and will unplug a system to do so. A control room must keep running with trustworthy data, and secrecy comes last.",
       "speaker": "Steve Kunsman",
       "at": "00:25:55"
     },
@@ -317,14 +328,14 @@
   ],
   "predictions": [
     {
-      "text": "No major cyber attack will succeed against Western power grids in the five years from April 2018, although penetration of systems will continue.",
+      "text": "Asked about the next five years, Hederman does not expect any major successful attack on Western power grids, though he says he does not like to predict that far ahead and is sure that penetration will continue.",
       "speaker": "Bill Hederman",
       "at": "00:31:25",
       "quote": "I do not expect any major uh uh success in in attacking the West's grids",
       "deadline": "2023-04"
     },
     {
-      "text": "The US will not adopt a national cybersecurity standard for electric distribution.",
+      "text": "Hederman doubts that there will be a national cybersecurity standard for US electric distribution.",
       "speaker": "Bill Hederman",
       "at": "00:18:00",
       "quote": "I doubt there will be a national standard",

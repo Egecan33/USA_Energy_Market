@@ -51,7 +51,7 @@
     {
       "at": "00:36:11",
       "title": "The unpaid distribution value",
-      "summary": "Flat distribution charges and zonal settlement hide the value of relieving a crowded local grid."
+      "summary": "Flat distribution charges give no signal for relieving a crowded local grid; whether batteries can reach nodal prices is left open."
     },
     {
       "at": "00:50:40",
@@ -116,7 +116,7 @@
       "confidence": "high"
     },
     {
-      "text": "Solar buyback plans in Texas can lose money for the retailer, which may pay about 14 cents for noon solar that is worth about 4 cents, only to win the customer.",
+      "text": "Solar buyback plans in Texas can lose money for the retailer, which may pay about 14 cents for noon solar that is worth about 4 cents, only to win the customer. Lewin replies that for this reason almost nobody in Texas offers net metering any more.",
       "kind": "mechanism",
       "speaker": "Blake Richetta",
       "at": "00:18:16",
@@ -240,7 +240,7 @@
       "confidence": "medium"
     },
     {
-      "text": "A new Dallas home with a peak of 6 or 7 kW can more than double that with a fast car charger, so a utility could argue for building about 15 kW for each house unless batteries smooth the peak.",
+      "text": "By Richetta's rough estimate a new Dallas home peaks at 6 or 7 kW and a level-two car charger can double that or a little more, so Lewin says a utility could argue for building 15 kW for each house unless batteries smooth the peak.",
       "kind": "mechanism",
       "speaker": "Doug Lewin",
       "at": "00:42:45",
@@ -302,7 +302,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Sonnen does final assembly in Stone Mountain, Georgia to earn the domestic content bonus, but in June 2025 its cells were still made in China and much of its power electronics in Europe.",
+      "text": "Sonnen does final assembly in Stone Mountain, Georgia to earn the domestic content bonus, but in June 2025 its cells were still made in China and some other parts, especially on the inverter side, in the European Union.",
       "kind": "fact",
       "speaker": "Blake Richetta",
       "at": "01:03:31",
@@ -439,6 +439,15 @@
       "region": null,
       "speaker": "Doug Lewin",
       "at": "00:00:07"
+    },
+    {
+      "metric": "Term over which the Solrite price is set, as Lewin states it; Richetta adds a small yearly increase",
+      "value": "25",
+      "unit": "years",
+      "as_of": "2025-06",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "00:16:16"
     }
   ],
   "mental_models": [
@@ -450,7 +459,7 @@
     },
     {
       "name": "Shape load first, then inject",
-      "explanation": "A home battery should first flatten the home's own demand and only then sell to the grid when prices are high. This tells you which use of a stored kilowatt-hour comes first.",
+      "explanation": "A home battery's basic job is to shape the home's own load by shifting solar to later hours; it also injects energy into the grid when price signals make that the better use.",
       "speaker": "Blake Richetta",
       "at": "00:33:04"
     },

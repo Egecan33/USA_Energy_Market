@@ -2,7 +2,7 @@
   "episode_id": "npm-interconnections-2025-05-06-npm-interconnections-us-episode-147-data",
   "one_liner": "Data center owners and a renewables developer say speed to power now outranks price and green goals, but the premium holds for only a few years, and both generation and load are stuck behind slow, opaque utility queues.",
   "summary": "Todd Glass of Wilson Sonsini moderates a New York forum panel with Vantage, Aligned, Blackstone, Blue Owl and Longroad Energy. All of them earn money from data center or power growth. Judith Judson of Vantage, Michael Diverio of Blackstone and Colton Brown of Aligned call the demand real, but Brown adds that much of the load queue will not materialize, and no public list of load requests exists to check against. The bottlenecks come in order. Lauren Edelman of Longroad puts interconnection first, with 2017 queue entries only now starting construction, and says faster study results could cut development time by about 40%. Others add equipment, surprise network upgrades and, in three to four years, generation itself. Diverio describes a mismatch of timelines: customers ask for 2027, a building takes 18 to 24 months, and connections in top markets take five to seven years. On priorities, Judson ranks speed, then cost, then green. A panelist, by context Brown, says they will pay more for quick power, but only for two to five years, not 10 to 30. On site generation is seen as a bridge. Edelman says a project behind the meter has a single point of failure, its one customer, which makes project finance hard, so both sides want their own grid connection. One panelist warns that large upfront payments with no delivery date push data centers behind the meter. Judson argues that steady load can lower rates, and accepts longer commitments and minimum bills if the timing works. Brown asks utilities to say exactly how many hours of flexibility they need. Storage interests the group but has not yet proved its economics at hyperscale sites. Asked what success by 2032 would require, most answer with alignment between utilities, customers and capital, not a technology.",
-  "why_it_matters": "It shows what buyers of power said they would and would not pay for in spring 2025: a premium for early delivery that fades once the grid connection arrives. That limits how much long-lived on-site generation the premium can support. The panel has no utility or consumer voice, so the claim that data centers can lower rates was challenged only by the moderator.",
+  "why_it_matters": "It shows what buyers of power said they would and would not pay for in spring 2025: a premium for early delivery that fades once the grid connection arrives. That limits how much long-lived on-site generation the premium can support. The panel has no utility or consumer voice, and nobody on air challenged the claim that data centers can lower rates.",
   "signal": 3,
   "pillars": [
     "demand-load-growth",
@@ -95,6 +95,17 @@
     }
   ],
   "claims": [
+    {
+      "text": "Between 50 and 70% of the demand behind data center growth still comes from traditional data storage, cloud applications and the digitization of organizations, not from AI, says Michael Diverio of Blackstone, which owns the data center company QTS.",
+      "kind": "number",
+      "speaker": "Michael Diverio",
+      "at": "00:14:33",
+      "quote": "somewhere between 50 and 70 percent of that demand coming from traditional",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
     {
       "text": "Aligned's Colton Brown says data center demand is real but a large part of what sits in utility load queues will not materialize.",
       "kind": "opinion",
@@ -195,7 +206,7 @@
       "confidence": "low"
     },
     {
-      "text": "Interconnection for data centers that used to take one to two years takes five to seven in certain top markets, against 18 to 24 months to build the data center, while customers ask for 2027 delivery; he calls it a misalignment of timelines.",
+      "text": "Interconnection for data centers that used to take one to two years takes five to seven in certain top markets, against 18 to 24 months to build the data center, while customers ask for 2027 delivery. Michael Diverio of Blackstone calls it a misalignment of timelines.",
       "kind": "number",
       "speaker": "Michael Diverio",
       "at": "00:27:04",

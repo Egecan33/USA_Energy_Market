@@ -1,6 +1,6 @@
 {
   "episode_id": "catalyst-2025-11-20-looking-for-a-turnaround-in-transmission",
-  "one_liner": "Rob Gramlich says US transmission has better plans but no proven turnaround: the 2024 uptick was old lines finishing, and data centers will not fund a shared grid that also serves their rivals.",
+  "one_liner": "Rob Gramlich says US transmission has better plans but no proven turnaround: the 2024 uptick was old lines finishing, and data centers have little incentive to fund a shared grid that also serves their rivals.",
   "summary": "A year after a gloomy first interview, Shayle Kann asks Rob Gramlich of Grid Strategies whether data center money has changed US transmission. Gramlich's answer is mixed. New high-voltage line miles rose from only 55 in 2023 to about 880 in 2024, but he says the added lines were begun 10 to 15 years ago. The planning side looks better. SPP approved a 765 kV backbone, MISO, PJM and ERCOT have 765 kV plans, and California has built steadily throughout. Whether FERC Order 1920, with its 20-year regional plans, stays strong depends on commissioners who have not yet shown their hand. Kann asks why transmission has not shared in the AI spending. Gramlich says it is a public good. Hyperscalers want full network service with its reliability, but they compete so hard that none has much reason to pay for a network its rivals would use equally. He therefore wants federal leadership, and he reads the Energy Secretary's request that FERC act on large load access as proof that the administration sees AI needs the grid, although Kann notes the letter says little about building transmission. He treats the cancelled Grain Belt Express loan guarantee as one senator's intervention with the president and still expects the line to go ahead. Interregional lines are the largest gap, since no region-to-region planning body exists. Merchant developers can assemble some by voluntary subscription, but far fewer than would be optimal, so he wants the Manchin-Barrasso permitting bill. Reconductoring and grid-enhancing technologies can add headroom quickly, but do not replace new lines.",
   "why_it_matters": "It warns against reading one good year of line miles as a trend, and gives a clear reason why private AI money goes to on-site generation and not to shared wires. Gramlich's firm works on transmission and he argues for building more of it, so his optimism on specific projects should be weighed as an advocate's view. The items to track are FERC's handling of Order 1920 compliance filings, the 765 kV plans in four regions and any interregional planning rule.",
   "signal": 3,
@@ -175,11 +175,11 @@
       "confidence": "medium"
     },
     {
-      "text": "SPP approved a transmission plan of about $8.6 billion with a 765 kV backbone in November 2025; Gramlich calls it huge but says it was cut back from a version closer to $20 billion.",
+      "text": "SPP approved a transmission plan with a 765 kV backbone shortly before this November 2025 episode. Kann recalls a cost of about $8.6 billion; Gramlich calls the plan huge but says it was cut back from a version closer to $20 billion.",
       "kind": "fact",
       "speaker": "Rob Gramlich",
-      "at": "00:18:59",
-      "quote": "So, you know, it got unfortunately cut back",
+      "at": "00:17:27",
+      "quote": "it might be closer to the 10 billion version rather than the $20 billion version",
       "concepts": [
         "765-Kilovolt Transmission",
         "Integrated Transmission Plan"
@@ -198,7 +198,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Four regions, SPP, MISO, PJM and ERCOT, were planning 765 kV lines in late 2025, the first time in many decades that the highest AC voltage has been planned at this scale.",
+      "text": "Four regions, SPP, MISO, PJM and ERCOT, were planning 765 kV lines in late 2025, the first time in many decades that the highest AC voltage has been planned.",
       "kind": "fact",
       "speaker": "Rob Gramlich",
       "at": "00:21:35",
@@ -284,7 +284,7 @@
       "confidence": "high"
     },
     {
-      "text": "Merchant developers such as Grid United and Invenergy build interregional lines by collecting voluntary subscriptions from utilities along the route or at its ends, going ahead only if enough of them agree to pay.",
+      "text": "Merchant developers such as Grid United and Invenergy are trying to build interregional lines by collecting voluntary subscriptions from utilities along the route or at its ends, going ahead only if enough of them agree to pay.",
       "kind": "mechanism",
       "speaker": "Rob Gramlich",
       "at": "00:28:17",
@@ -305,6 +305,17 @@
         "Merchant Transmission",
         "Interregional Transmission Planning",
         "Transmission Free-Rider Problem"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A new line from Quebec into New England is finally going forward after difficult court decisions and opposition, one of several US lines Gramlich finds promising in late 2025.",
+      "kind": "fact",
+      "speaker": "Rob Gramlich",
+      "at": "00:22:40",
+      "quote": "from Quebec into New England is finally going forward",
+      "concepts": [
+        "Permitting Reform"
       ],
       "confidence": "medium"
     }
@@ -377,13 +388,13 @@
   "mental_models": [
     {
       "name": "Completed miles look backward",
-      "explanation": "Line miles energized in a year reflect decisions made 10 to 15 years before. To judge where transmission is heading, look at approved plans, cost allocation and permits, not at the latest completion count.",
+      "explanation": "Line miles finished in one year can come from projects begun 10 or 15 years before. The jump in 2024 therefore does not show that transmission is turning around now.",
       "speaker": "Rob Gramlich",
       "at": "00:07:05"
     },
     {
       "name": "Rivals do not fund the shared road",
-      "explanation": "When every buyer needs a network but each competes with the others, private money goes to assets one buyer can keep for itself, such as on-site generators. The shared asset needs a public planner or a mandatory cost share.",
+      "explanation": "When every buyer needs a network but each competes hard with the others, none has much incentive to work on an asset its rivals can use just as much. Gramlich calls this a classic public good problem and a reason for government leadership.",
       "speaker": "Rob Gramlich",
       "at": "00:14:42"
     },
@@ -434,7 +445,7 @@
     },
     {
       "topic": "What data centers want from the grid",
-      "position": "Hyperscalers want full network transmission service with its reliability, not a permanent life on their own generators.",
+      "position": "Hyperscalers want full network transmission service with the backup and reliability it provides.",
       "against": "Press coverage that centres on on-site generation options",
       "speaker": "Rob Gramlich",
       "at": "00:10:26"

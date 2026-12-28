@@ -1,8 +1,8 @@
 {
   "episode_id": "currents-2019-04-16-ep58-energy-storage-ppas",
-  "one_liner": "Norton Rose Fulbright's Kat Gamache explains in 2019 why a battery contract cannot be a copied wind or solar PPA: it must settle charging, losses, exact product hours, operator experience and who pays for replacement cells.",
+  "one_liner": "Norton Rose Fulbright's Kat Gamache explains in 2019 why a battery contract cannot be a copied wind or solar PPA: it must settle charging, losses, exact product hours, operator experience and how worn-out batteries are replaced.",
   "summary": "Todd Alexander of the law firm Norton Rose Fulbright interviews his colleague Kat Gamache about power purchase agreements for battery storage, as the market stood in April 2019. She says storage work grew from a trickle to a flood over about a year, and early contracts were drafted almost from scratch. Most US deals then paired batteries with renewables, for two reasons: the investment tax credit applied to storage combined with solar, and the federal PURPA law limits fossil fuel use, which leaves grid-charged batteries in doubt. She then lists what drafters miss. Boilerplate on who may operate or take over the project often asks for years of wind experience, which says little about running a battery. Contracts often fail to say who supplies charging power when the paired plant is down, at what price, and who carries the round-trip losses. Pricing follows the product: a payment per unit in certain hours for shifting energy, or a fixed fee for being available. Her best example is a New England utility that published the cost of a transmission upgrade and asked storage developers to beat it, with precise hours and limits, so bidders could sell other services the rest of the time. Batteries also wear out before a normal contract ends. Some deals give the battery a shorter term, but more developers now plan to replace cells, and lenders worry whether the cash will be there. She advises contracts that allow for newer technology. She considers storage ready for prime time while still changing. The transcript is missing about a minute near 00:16:28.",
-  "why_it_matters": "It is a practical checklist for reading or drafting a storage offtake contract, and most of the items (charging duty, losses, product hours, augmentation cash) do not depend on the year. The market and tax points are dated to 2019. As outside context, the 2022 Inflation Reduction Act later gave standalone storage its own tax credit, which removed one of the two reasons she gives for pairing.",
+  "why_it_matters": "It is a practical checklist for reading or drafting a storage offtake contract, and most of the items (charging duty, losses, product hours, augmentation cash) do not depend on the year. The market and tax points are dated to 2019.",
   "signal": 3,
   "pillars": [
     "storage-flexibility",
@@ -139,7 +139,7 @@
       "confidence": "high"
     },
     {
-      "text": "Storage contract pricing follows the product. A shifting product can pay per unit delivered in set hours, which rewards charging when power is cheap and selling when the buyer values it, while an availability product can pay a flat fee.",
+      "text": "Storage contract pricing follows the product. A shifting product can pay per unit delivered in set hours, which encourages charging at certain times of day and selling when the buyer values the power more, while an availability product can pay a flat fee.",
       "kind": "mechanism",
       "speaker": "Kat Gamache",
       "at": "00:08:59",
@@ -152,7 +152,7 @@
       "confidence": "high"
     },
     {
-      "text": "A New England utility that faced a costly transmission upgrade published its price and asked storage developers to beat it, spelling out the hours, capacity and number of calls it wanted.",
+      "text": "A New England utility that faced a costly transmission upgrade published its price and asked storage developers to beat it, spelling out the times of day, the maximum capacity and how many hours it would call on the battery.",
       "kind": "fact",
       "speaker": "Kat Gamache",
       "at": "00:10:00",
@@ -201,7 +201,7 @@
       "confidence": "high"
     },
     {
-      "text": "Lithium-ion cells wear out before a normal PPA ends. Some contracts give the battery a shorter term than the paired plant, but by 2019 more developers planned to replace the batteries during the term.",
+      "text": "Lithium-ion batteries wear out before a normal PPA ends, in about five to ten years or sooner in some cases. Some contracts give the battery a shorter term than the paired plant, but by 2019 more developers planned to replace the batteries during the term.",
       "kind": "fact",
       "speaker": "Kat Gamache",
       "at": "00:14:24",
@@ -247,6 +247,15 @@
       "region": "United States",
       "speaker": "Kat Gamache",
       "at": "00:07:58"
+    },
+    {
+      "metric": "Time until the batteries in a storage contract need replacing",
+      "value": "5 to 10, sometimes less",
+      "unit": "years",
+      "as_of": "2019",
+      "region": null,
+      "speaker": "Kat Gamache",
+      "at": "00:14:24"
     }
   ],
   "mental_models": [
@@ -340,6 +349,7 @@
     "How large a cash reserve do lenders now require for battery replacement, and how is it sized?",
     "Did federal regulators later settle whether a grid-charged battery can keep PURPA status?",
     "Which operator experience tests do current storage contracts use in place of the old wind ones?",
-    "Did the New England utility choose storage over its transmission upgrade?"
+    "Did the New England utility choose storage over its transmission upgrade?",
+    "Does standalone storage now qualify for its own tax credit, and does that remove one of the two reasons Gamache gives for pairing?"
   ]
 }

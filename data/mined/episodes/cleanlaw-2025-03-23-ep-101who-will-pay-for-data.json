@@ -1,6 +1,6 @@
 {
   "episode_id": "cleanlaw-2025-03-23-ep-101who-will-pay-for-data",
-  "one_liner": "Ari Peskoe and Eliza Martin of Harvard argue that secret utility contracts, state cost allocation and regional transmission rules can move data center costs and risks onto other ratepayers, though the size cannot be seen.",
+  "one_liner": "Ari Peskoe and Eliza Martin of Harvard argue that secret utility contracts, state cost allocation and regional transmission rules can move data center costs and risks onto other ratepayers, though the size is very hard to measure.",
   "summary": "Ari Peskoe and Eliza Martin of Harvard's Electricity Law Initiative present their paper on how utility customers may be paying for Big Tech's power. They begin with incentives. Utilities earn returns on what they build, so they gain from forecasting and serving large growth, and some now project that sales will double or triple in five to ten years. Rate cases first set the total a utility may collect and then divide it among customer classes, in a contested process where the utility holds the information and state commissions are short of money and open to political pressure. Past growth was broad, so everyone shared its cost; now one kind of customer drives it. The authors describe several channels. The first is special contracts, often redacted, that bypass normal rate setting. Their sharpest example is Louisiana, where Entergy plans more than 2 GW of gas plants for a Meta data center and says it need not file the contract, which leaves open who pays if Meta leaves. The second is regional transmission: residential customers in Virginia and Maryland will help pay for $5.1 billion of PJM lines that the authors say are mostly driven by data centers. The third is co-location at nuclear plants, which could raise market prices. Martin's first remedy is to end special contracts. Peskoe's is to make data centers buy from independent generators, so that ratepayers are outside the deal. They admit limits: there is no public accounting of gains or losses, and a Virginia study found data centers roughly covering their costs so far, though it expected that to end. No utility or data center company answers the criticism.",
   "why_it_matters": "The episode turns a general worry about data centers and bills into specific places to look: contract filings, cost allocation between customer classes, regional transmission charges and exit terms if a large customer leaves. It also shows that the evidence is thin because the contracts are hidden, so the claim of a subsidy is an argument from incentives and past cases, not a measured result.",
   "signal": 4,
@@ -72,7 +72,11 @@
       "speaker": "Eliza Martin",
       "at": "00:01:14",
       "quote": "they have an incentive to project that there will be a lot of growth and then try to build that growth",
-      "concepts": ["Rate Base", "Long-Term Load Forecast", "Averch-Johnson Effect"],
+      "concepts": [
+        "Rate Base",
+        "Long-Term Load Forecast",
+        "Averch-Johnson Effect"
+      ],
       "confidence": "high"
     },
     {
@@ -81,7 +85,11 @@
       "speaker": "Eliza Martin",
       "at": "00:00:09",
       "quote": "they expect its system to rise from like 2.8 gigawatts to seven",
-      "concepts": ["Long-Term Load Forecast", "Load Growth", "Data Center"],
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Growth",
+        "Data Center"
+      ],
       "confidence": "medium"
     },
     {
@@ -90,7 +98,11 @@
       "speaker": "Ari Peskoe",
       "at": "00:04:39",
       "quote": "that's just the value of the utility's capital assets",
-      "concepts": ["Revenue Requirement", "Rate Base", "General Rate Case"],
+      "concepts": [
+        "Revenue Requirement",
+        "Rate Base",
+        "General Rate Case"
+      ],
       "confidence": "high"
     },
     {
@@ -99,7 +111,10 @@
       "speaker": "Eliza Martin",
       "at": "00:06:46",
       "quote": "you can end up reducing the amount of money that this group pays and then increasing another group",
-      "concepts": ["Cost-of-Service Study", "Cost Shifting"],
+      "concepts": [
+        "Cost-of-Service Study",
+        "Cost Shifting"
+      ],
       "confidence": "high"
     },
     {
@@ -108,7 +123,11 @@
       "speaker": "Ari Peskoe",
       "at": "00:07:58",
       "quote": "now, you know, we have this growth being driven by data centers, and that seems to change things a little bit",
-      "concepts": ["Cost Causation", "Load Growth", "Data Center"],
+      "concepts": [
+        "Cost Causation",
+        "Load Growth",
+        "Data Center"
+      ],
       "confidence": "medium"
     },
     {
@@ -117,7 +136,10 @@
       "speaker": "Eliza Martin",
       "at": "00:10:05",
       "quote": "state public utility commissions are generally underfunded, I think is fair to say",
-      "concepts": ["General Rate Case", "Consumer Advocate"],
+      "concepts": [
+        "General Rate Case",
+        "Consumer Advocate"
+      ],
       "confidence": "medium"
     },
     {
@@ -126,7 +148,10 @@
       "speaker": "Ari Peskoe",
       "at": "00:13:16",
       "quote": "Duke had come up with a plan to shift the costs of that discount to other Duke rate payers",
-      "concepts": ["Cost Shifting", "Cross-Subsidization"],
+      "concepts": [
+        "Cost Shifting",
+        "Cross-Subsidization"
+      ],
       "confidence": "high"
     },
     {
@@ -135,16 +160,23 @@
       "speaker": "Eliza Martin",
       "at": "00:14:21",
       "quote": "there's no way for a utility to serve these customers without having to build out their infrastructure",
-      "concepts": ["Special Contract", "Cost Shifting", "Data Center"],
+      "concepts": [
+        "Special Contract",
+        "Cost Shifting",
+        "Data Center"
+      ],
       "confidence": "medium"
     },
     {
-      "text": "The size of any data center subsidy cannot be measured, because utilities claim confidentiality for special contracts and regulators in some states release them fully blacked out or without prices and load.",
+      "text": "The size of any data center subsidy is very hard to measure, because utilities claim confidentiality for special contracts and regulators in some states release them fully blacked out or without prices and load.",
       "kind": "fact",
       "speaker": "Eliza Martin",
       "at": "00:16:39",
       "quote": "we know that these exist, but it's really difficult to measure the wealth subsidy that's sort of being offered",
-      "concepts": ["Special Contract", "Cross-Subsidization"],
+      "concepts": [
+        "Special Contract",
+        "Cross-Subsidization"
+      ],
       "confidence": "high"
     },
     {
@@ -153,7 +185,10 @@
       "speaker": "Ari Peskoe",
       "at": "00:18:51",
       "quote": "Entergy has taken the position that it does not have to file this contract with the public service commission",
-      "concepts": ["Special Contract", "Data Center"],
+      "concepts": [
+        "Special Contract",
+        "Data Center"
+      ],
       "confidence": "high"
     },
     {
@@ -162,7 +197,10 @@
       "speaker": "Ari Peskoe",
       "at": "00:20:04",
       "quote": "we don't know the extent to which Meta is going to be on the hook for any of these costs",
-      "concepts": ["Stranded Cost", "Special Contract"],
+      "concepts": [
+        "Stranded Cost",
+        "Special Contract"
+      ],
       "confidence": "medium"
     },
     {
@@ -171,7 +209,10 @@
       "speaker": "Ari Peskoe",
       "at": "00:22:24",
       "quote": "the premise behind the PJM cost allocation process is that new high voltage transmission is broadly beneficial",
-      "concepts": ["Transmission Cost Allocation", "Cost Causation"],
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Cost Causation"
+      ],
       "confidence": "high"
     },
     {
@@ -180,7 +221,10 @@
       "speaker": "Ari Peskoe",
       "at": "00:23:27",
       "quote": "the Maryland utilities will pay about 10% of that $5.1 billion, which is about $500 million",
-      "concepts": ["Transmission Cost Allocation", "Cost Shifting"],
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Cost Shifting"
+      ],
       "confidence": "medium"
     },
     {
@@ -189,7 +233,10 @@
       "speaker": "Eliza Martin",
       "at": "00:25:41",
       "quote": "if you remove that whole chunk of generation assets, then you have higher priced generation that will end up clearing the market",
-      "concepts": ["Co-Location", "Resource Adequacy"],
+      "concepts": [
+        "Co-Location",
+        "Resource Adequacy"
+      ],
       "confidence": "medium"
     },
     {
@@ -198,7 +245,10 @@
       "speaker": "Ari Peskoe",
       "at": "00:28:50",
       "quote": "if data centers are paying for part of the regional transmission system, then perhaps that means the rest of us can pay somewhat less",
-      "concepts": ["Transmission Cost Allocation", "Co-Location"],
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Co-Location"
+      ],
       "confidence": "medium"
     },
     {
@@ -207,8 +257,23 @@
       "speaker": "Eliza Martin",
       "at": "00:28:50",
       "quote": "Get rid of special contracts for data centers",
-      "concepts": ["Special Contract", "Large Load Tariff"],
+      "concepts": [
+        "Special Contract",
+        "Large Load Tariff"
+      ],
       "confidence": "medium"
+    },
+    {
+      "text": "A Mississippi law passed in 2024 to attract a $15 billion Amazon data center says explicitly that regulators have no authority to review the contract between Entergy and Amazon.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:29:53",
+      "quote": "the legislature says explicitly in the law that regulators have no authority to review the contract",
+      "concepts": [
+        "Special Contract",
+        "Data Center"
+      ],
+      "confidence": "high"
     },
     {
       "text": "Requiring data centers to buy from independent generators would keep ratepayers out of the deal, because the two companies would divide the cost and risk between them; utilities still dominate generation in about 35 states and resist this.",
@@ -216,7 +281,10 @@
       "speaker": "Ari Peskoe",
       "at": "00:30:55",
       "quote": "we can protect consumers by requiring the data centers to sign contracts with a generation company that completely takes consumers out of the contract",
-      "concepts": ["Independent Power Producer", "Retail Choice"],
+      "concepts": [
+        "Independent Power Producer",
+        "Retail Choice"
+      ],
       "confidence": "medium"
     },
     {
@@ -225,7 +293,22 @@
       "speaker": "Ari Peskoe",
       "at": "00:33:14",
       "quote": "so far the data centers were paying for their energy costs, but they projected that that was no longer going to hold true in the immediate future",
-      "concepts": ["Cost Shifting", "Large Load Rate Impact"],
+      "concepts": [
+        "Cost Shifting",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Peskoe argues that easy profits from data centers give utilities another reason to delay reforms they already disfavor, such as technologies that get more out of the existing grid and better links between utility systems, because their business model rewards large capital projects.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:35:24",
+      "quote": "it's just another reason to kick the can down the road on some of these hard to achieve reforms",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Data Center"
+      ],
       "confidence": "medium"
     }
   ],
@@ -348,13 +431,13 @@
     },
     {
       "name": "Cost transfer and risk transfer",
-      "explanation": "A deal can be fair on price and still harm others if they carry the loss when the customer leaves or uses less than planned. Check exit terms and minimum payments, not only the rate.",
+      "explanation": "A deal can be fair on price and still harm others if they carry the loss when the customer leaves or uses less than planned. In the Louisiana example the open question is who holds that risk, because the contract terms are unknown.",
       "speaker": "Ari Peskoe",
       "at": "00:18:51"
     },
     {
       "name": "The regulator as a veto point",
-      "explanation": "A commission that rules on one contract may in practice be asked to block an investment the governor has promoted. That pressure helps explain why review can be light even when the law allows more.",
+      "explanation": "A commission that rules on one contract may in practice be asked to block an investment the governor has promoted. That political momentum may give utilities some extra leeway.",
       "speaker": "Ari Peskoe",
       "at": "00:11:11"
     }
@@ -418,23 +501,66 @@
     {
       "name": "Special Contract",
       "definition": "An agreement between a utility and one large customer that sets rates and terms outside the published tariffs, usually filed with the state commission under a claim of confidentiality and reviewed outside a normal rate case.",
-      "aliases": ["electric service agreement", "negotiated rate contract", "secret contract"]
+      "aliases": [
+        "electric service agreement",
+        "negotiated rate contract",
+        "secret contract"
+      ]
     }
   ],
   "entities": [
-    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
-    { "name": "PJM", "kind": "market" },
-    { "name": "Entergy", "kind": "company" },
-    { "name": "Meta", "kind": "company" },
-    { "name": "Duke Energy", "kind": "company" },
-    { "name": "Amazon", "kind": "company" },
-    { "name": "Oncor", "kind": "company" },
-    { "name": "Indiana Michigan Power", "kind": "company" },
-    { "name": "Southern Company", "kind": "company" },
-    { "name": "FirstEnergy", "kind": "company" },
-    { "name": "Harvard Law School", "kind": "organization" },
-    { "name": "Ari Peskoe", "kind": "person" },
-    { "name": "Eliza Martin", "kind": "person" }
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Entergy",
+      "kind": "company"
+    },
+    {
+      "name": "Meta",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Oncor",
+      "kind": "company"
+    },
+    {
+      "name": "Indiana Michigan Power",
+      "kind": "company"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "FirstEnergy",
+      "kind": "company"
+    },
+    {
+      "name": "Harvard Law School",
+      "kind": "organization"
+    },
+    {
+      "name": "Ari Peskoe",
+      "kind": "person"
+    },
+    {
+      "name": "Eliza Martin",
+      "kind": "person"
+    }
   ],
   "references": [
     {

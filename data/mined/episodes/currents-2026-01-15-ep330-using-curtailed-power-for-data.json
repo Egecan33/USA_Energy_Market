@@ -61,7 +61,11 @@
       "speaker": "John Belizaire",
       "at": "00:01:07",
       "quote": "building data center projects that are co-located with those power plants and we consume that excess energy",
-      "concepts": ["Co-Location", "Renewable Curtailment", "Cryptocurrency Mining Load"],
+      "concepts": [
+        "Co-Location",
+        "Renewable Curtailment",
+        "Cryptocurrency Mining Load"
+      ],
       "confidence": "high"
     },
     {
@@ -70,7 +74,9 @@
       "speaker": "John Belizaire",
       "at": "00:02:10",
       "quote": "you can see upwards of 30 to 40% of their power being curtailed",
-      "concepts": ["Renewable Curtailment"],
+      "concepts": [
+        "Renewable Curtailment"
+      ],
       "confidence": "low"
     },
     {
@@ -79,7 +85,10 @@
       "speaker": "John Belizaire",
       "at": "00:03:19",
       "quote": "You will tend to find lots of wind resources really right across the street from each other",
-      "concepts": ["Renewable Curtailment", "Transmission Congestion"],
+      "concepts": [
+        "Renewable Curtailment",
+        "Transmission Congestion"
+      ],
       "confidence": "high"
     },
     {
@@ -88,7 +97,10 @@
       "speaker": "Todd Alexander",
       "at": "00:05:27",
       "quote": "it winds up at some point get overbuilt, and then you don't have transmission and you have curtailment",
-      "concepts": ["Renewable Curtailment", "Transmission Congestion"],
+      "concepts": [
+        "Renewable Curtailment",
+        "Transmission Congestion"
+      ],
       "confidence": "high"
     },
     {
@@ -97,7 +109,9 @@
       "speaker": "John Belizaire",
       "at": "00:04:24",
       "quote": "we calculated something like 250 terawatt-hours of energy is wasted on a global basis every single year",
-      "concepts": ["Renewable Curtailment"],
+      "concepts": [
+        "Renewable Curtailment"
+      ],
       "confidence": "low"
     },
     {
@@ -106,7 +120,10 @@
       "speaker": "John Belizaire",
       "at": "00:06:44",
       "quote": "We pay them the same price, so they're economically indifferent",
-      "concepts": ["Co-Location", "Behind-the-Meter Generation"],
+      "concepts": [
+        "Co-Location",
+        "Behind-the-Meter Generation"
+      ],
       "confidence": "high"
     },
     {
@@ -115,7 +132,11 @@
       "speaker": "John Belizaire",
       "at": "00:06:44",
       "quote": "we can get power in you know 12 to 18 months versus three to five years",
-      "concepts": ["Speed to Power", "Co-Location", "Behind-the-Meter Generation"],
+      "concepts": [
+        "Speed to Power",
+        "Co-Location",
+        "Behind-the-Meter Generation"
+      ],
       "confidence": "low"
     },
     {
@@ -124,7 +145,10 @@
       "speaker": "John Belizaire",
       "at": "00:12:19",
       "quote": "So we want you to bring your own generation",
-      "concepts": ["Behind-the-Meter Gas Generation", "Data Center"],
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center"
+      ],
       "confidence": "medium"
     },
     {
@@ -133,7 +157,11 @@
       "speaker": "John Belizaire",
       "at": "00:15:45",
       "quote": "when the grid does need it, it can signal us to return that power, release it to the grid",
-      "concepts": ["Flexible Data Center", "Demand Response", "Load Flexibility"],
+      "concepts": [
+        "Flexible Data Center",
+        "Demand Response",
+        "Load Flexibility"
+      ],
       "confidence": "medium"
     },
     {
@@ -142,7 +170,10 @@
       "speaker": "John Belizaire",
       "at": "00:17:59",
       "quote": "it won't be ideal for these locations where I may need to take the data center offline",
-      "concepts": ["Flexible Data Center", "AI Inference Workload"],
+      "concepts": [
+        "Flexible Data Center",
+        "AI Inference Workload"
+      ],
       "confidence": "high"
     },
     {
@@ -151,7 +182,11 @@
       "speaker": "John Belizaire",
       "at": "00:19:03",
       "quote": "it actually can do that training, pause, let some power go back to the grid, wake back up again and continue the training",
-      "concepts": ["AI Training Workload", "Temporal Flexibility", "Flexible Data Center"],
+      "concepts": [
+        "AI Training Workload",
+        "Temporal Flexibility",
+        "Flexible Data Center"
+      ],
       "confidence": "medium"
     },
     {
@@ -160,7 +195,10 @@
       "speaker": "John Belizaire",
       "at": "00:25:53",
       "quote": "as soon as you have more power or in AI parlance, more tokens per watt, if you will, you're just gonna use more tokens",
-      "concepts": ["Jevons Paradox", "Load Growth"],
+      "concepts": [
+        "Jevons Paradox",
+        "Load Growth"
+      ],
       "confidence": "medium"
     },
     {
@@ -169,7 +207,10 @@
       "speaker": "John Belizaire",
       "at": "00:21:14",
       "quote": "all of the big announcements you're seeing these big data centers are actually driving the increase of fossil related fuels",
-      "concepts": ["Behind-the-Meter Gas Generation", "Data Center"],
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center"
+      ],
       "confidence": "medium"
     },
     {
@@ -178,7 +219,9 @@
       "speaker": "John Belizaire",
       "at": "00:28:01",
       "quote": "refinance our current projects to unlock equity that can then be recycled or or reinvested into our next set of projects",
-      "concepts": ["Project Finance"],
+      "concepts": [
+        "Project Finance"
+      ],
       "confidence": "medium"
     },
     {
@@ -187,7 +230,11 @@
       "speaker": "John Belizaire",
       "at": "00:31:31",
       "quote": "You might use cash-based credit enhancements and letters of credit",
-      "concepts": ["Letter of Credit", "Power Purchase Agreement", "Collateral Requirement"],
+      "concepts": [
+        "Letter of Credit",
+        "Power Purchase Agreement",
+        "Collateral Requirement"
+      ],
       "confidence": "high"
     },
     {
@@ -196,8 +243,22 @@
       "speaker": "John Belizaire",
       "at": "00:33:41",
       "quote": "Maybe you sell some of your power to the data center and some to the grid or some to another off taker",
-      "concepts": ["Power Purchase Agreement", "Co-Location"],
+      "concepts": [
+        "Power Purchase Agreement",
+        "Co-Location"
+      ],
       "confidence": "medium"
+    },
+    {
+      "text": "A very big surge in new power plants, renewable and non-renewable, is still to come because of the technology wave behind AI, says Belizaire, whose company develops data centers beside power plants.",
+      "kind": "forecast",
+      "speaker": "John Belizaire",
+      "at": "00:33:41",
+      "quote": "you're still going to see a very big surge in the development of power, both renewable and non-renewable on the grid",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "low"
     }
   ],
   "numbers": [
@@ -268,7 +329,7 @@
   "mental_models": [
     {
       "name": "The McDonald's and Burger King problem",
-      "explanation": "Rivals who all search for the best location end up side by side and spoil it for each other. In wind and solar, the best resource area fills with projects until the shared grid connection becomes the limit.",
+      "explanation": "Rivals who all search for the best location end up side by side and spoil it for each other. In wind and solar, the best resource areas fill with projects side by side that all face curtailment. Host Todd Alexander adds the cause: the area gets overbuilt and transmission is missing.",
       "speaker": "John Belizaire",
       "at": "00:03:19"
     },
@@ -330,17 +391,41 @@
     {
       "name": "Jevons Paradox",
       "definition": "The pattern in which making a resource cheaper or more efficient to use raises total consumption of it, applied here to AI chips and electricity demand.",
-      "aliases": ["Jevons principle", "rebound effect"]
+      "aliases": [
+        "Jevons principle",
+        "rebound effect"
+      ]
     }
   ],
   "entities": [
-    { "name": "Soluna Holdings", "kind": "company" },
-    { "name": "Norton Rose Fulbright", "kind": "company" },
-    { "name": "Generate Capital", "kind": "company" },
-    { "name": "Spring Lane Capital", "kind": "company" },
-    { "name": "ERCOT", "kind": "market" },
-    { "name": "John Belizaire", "kind": "person" },
-    { "name": "Todd Alexander", "kind": "person" }
+    {
+      "name": "Soluna Holdings",
+      "kind": "company"
+    },
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "Generate Capital",
+      "kind": "company"
+    },
+    {
+      "name": "Spring Lane Capital",
+      "kind": "company"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "John Belizaire",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Alexander",
+      "kind": "person"
+    }
   ],
   "references": [],
   "open_questions": [

@@ -1,7 +1,7 @@
 {
   "episode_id": "catalyst-2025-06-05-the-gas-turbine-crunch",
   "one_liner": "Turbine consultant Tony Brough says the 2025 gas turbine shortage rests on several real demand drivers, unlike the Enron-era bubble, and that aerospace and oil and gas compete for the same castings and alloys.",
-  "summary": "Shayle Kann asks Tony Brough, president of the consultancy Dora Partners and a former executive at a turbine maker, how the gas turbine market became so tight. Brough begins with history. A bubble from 1998 to 2001 was fed by deregulation and by false signals from Enron; he thinks at least half of that volume was artificial, and orders were cancelled or resold when it burst. Another peak came around 2012. He sees today's peak as driven by real demand, and describes the three large makers, Mitsubishi, Siemens and GE Vernova, as investing with very guarded optimism. The supply chain is wider than power. About half of industrial gas turbines go to oil and gas, and the suppliers of alloys, castings and forgings also serve an aircraft backlog of about 40,000. Lead times run 36 to 48 months, with some makers quoting 60, and customers pay non-refundable deposits of 15 to 25%. Prices are up roughly 30 to 35% in five years, partly because of raw materials. He thinks lead times will not get much worse, since makers do not want to lose customers. He then sorts demand by driver and size. Battery storage and renewables reduce demand for very large units but help those of roughly 15 to 100 MW, coal retirements help every size, and mobile units sell well to utilities and data centers. Kann adds a caution: demand can be real while many data center projects are speculative. Brough answers that several drivers together make this cycle less risky for makers. On technology, he expects slow further gains from about 62% combined-cycle efficiency and doubts that hydrogen fuel will be available at scale. In a later introduction to a re-release, Kann says the crunch has only become worse.",
+  "summary": "Shayle Kann asks Tony Brough, president of the consultancy Dora Partners and a former executive at a turbine maker, how the gas turbine market became so tight. Brough begins with history. A bubble from 1998 to 2001 was fed by deregulation and by false signals from Enron; he thinks at least half of that volume was artificial, and orders were cancelled or resold when it burst. Another peak came around 2012. He sees today's peak as driven by real demand, and describes the three large makers, Mitsubishi, Siemens and GE Vernova, as investing with very guarded optimism. The supply chain is wider than power. About half of industrial gas turbines go to oil and gas, and the suppliers of alloys, castings and forgings also serve an aircraft backlog of about 40,000. Lead times run 36 to 48 months, with some makers quoting 60, and customers pay non-refundable deposits of 15 to 25%. Prices are up roughly 30 to 35% in five years, partly because of raw materials. He thinks lead times will not get much worse, since makers do not want to lose customers. He then sorts demand by driver and size. Battery storage and renewables reduce demand for very large units, but storage slightly helps units of 40 to 100 MW and renewables help those of about 15 to 100 MW; coal retirements help every size, and mobile units sell well to utilities and data centers. Kann adds a caution: demand can be real while many data center projects are speculative. Brough answers that several drivers together make this cycle less risky for makers. On technology, he expects slow further gains from about 62% combined-cycle efficiency and doubts that hydrogen fuel will be available at scale. In a later introduction to a re-release, Kann says the crunch has only become worse.",
   "why_it_matters": "It explains why turbine lead times cannot be read from the power sector alone: the limits sit in alloys, castings and forgings that aircraft and oil and gas also need. The split by turbine size is useful too, because storage and renewables hurt one part of the market and help another. Brough's view that lead times were near their peak was given in mid-2025, and the host's own later introduction says that the shortage had tightened since.",
   "signal": 4,
   "pillars": [
@@ -154,7 +154,7 @@
       "confidence": "high"
     },
     {
-      "text": "Brough, who tracks turbine prices, says they rose about 30 to 35% over the five years to 2025, and calls the $2,500/kW that Kann recalls a NextEra executive giving for a new gas plant a bit aggressive.",
+      "text": "Brough, who tracks prices closely, says the price is up about 30 to 35% over the five years to 2025, without saying whether he means the turbine or a whole combined-cycle plant, and calls the $2,500/kW that Kann recalls a NextEra executive giving for a new gas plant a bit aggressive.",
       "kind": "number",
       "speaker": "Anthony Brough",
       "at": "00:19:46",
@@ -335,7 +335,7 @@
       "at": "00:20:52"
     },
     {
-      "metric": "Price increase over the last five years",
+      "metric": "Price increase over the last five years; Brough does not say whether for the turbine or a whole combined-cycle plant",
       "value": "around 30 to 35",
       "unit": "percent",
       "as_of": "2025",
@@ -559,6 +559,7 @@
     }
   ],
   "open_questions": [
+    "Does Brough's 30 to 35% price rise over five years describe the turbine alone or a whole combined-cycle plant? He gives it right after discussing plant cost per kW.",
     "How much of the rise in gas plant cost is the turbine and how much is construction and other equipment?",
     "Did lead times stay near 48 months, or did the later rush of data center orders push them further?",
     "How many turbine reservations are held for data centers that will not be built?",

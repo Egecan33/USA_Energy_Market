@@ -139,7 +139,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Sending data from 100 million devices every two seconds, as frequency regulation might need, runs into scaling limits, so most of Energy Web's applications use data shared every 5 to 15 minutes.",
+      "text": "Sending data from 100 million devices every two seconds, as frequency regulation might need, runs into scaling limits, though Morris thinks engineers can solve that; most of Energy Web's time-sensitive applications use data shared every 5 to 15 minutes.",
       "kind": "mechanism",
       "speaker": "Jesse Morris",
       "at": "p0037",
@@ -163,7 +163,20 @@
       "confidence": "medium"
     },
     {
-      "text": "RMI analysis that Morris worked on found that commercial batteries bought to avoid demand charges sat unused for 95% of the year, mainly because they were not allowed to earn money in other markets.",
+      "text": "Energy Web says its device identities were already in use in California's Flex Alert voluntary demand response program, alongside its Australian project and an electric vehicle system in Western Europe, but it has no five-year record of them running in an enterprise environment.",
+      "kind": "fact",
+      "speaker": "Jesse Morris",
+      "at": "p0091",
+      "quote": "we're using these identities now for the Flex Alert system",
+      "concepts": [
+        "Device Digital Identity",
+        "Flex Alert",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "RMI analysis that Morris worked on found that commercial batteries bought to avoid demand charges sat unused for 95% of the year, with one primary reason being that they were not allowed to earn money in other markets.",
       "kind": "number",
       "speaker": "Jesse Morris",
       "at": "p0073",
@@ -200,7 +213,7 @@
       "confidence": "high"
     },
     {
-      "text": "The proceedings behind FERC Order 2222 were almost entirely legal and regulatory, with little discussion of the technology needed to make distributed resources visible and trusted, in Morris's experience of contributing to them.",
+      "text": "The proceedings behind FERC Order 2222 were very much legal and regulatory, with little discussion of the technology needed to make distributed resources visible and trusted, in Morris's experience of contributing to them.",
       "kind": "opinion",
       "speaker": "Jesse Morris",
       "at": "p0081",
@@ -282,6 +295,18 @@
         "Virtual Power Plant"
       ],
       "confidence": "low"
+    },
+    {
+      "text": "Morris expects some of this networked use of customer devices to happen in at least some places before 2030, and he watches Australia most closely because it is close to 100% renewables on several days a year and its energy prices are rising.",
+      "kind": "forecast",
+      "speaker": "Jesse Morris",
+      "at": "p0126",
+      "quote": "we're going to see some of this happen, certainly before 2030",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Load Flexibility"
+      ],
+      "confidence": "low"
     }
   ],
   "numbers": [
@@ -313,7 +338,7 @@
       "at": "p0069"
     },
     {
-      "metric": "Interval of data sharing in most Energy Web applications",
+      "metric": "Interval of data sharing in most of Energy Web's time-sensitive applications",
       "value": "5 to 15",
       "unit": "minutes",
       "as_of": "2022",

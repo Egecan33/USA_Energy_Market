@@ -1,8 +1,8 @@
 {
   "episode_id": "usea-power-sector-2024-01-10-usea-power-sector-podcast-episode-11",
   "one_liner": "In January 2024 former FERC chair Neil Chatterjee calls Order 2023 a first step on queues, sees the states' role in cost allocation as the big question for the planning rule, and says a NERC study freezes interregional reform.",
-  "summary": "Herman Trabish interviews Neil Chatterjee, former FERC chair and now an adviser at the law firm Hogan Lovells, in January 2024. Chatterjee says FERC has the authority to reform planning and interconnection, though every action will be challenged in court. He notes that states which opposed him on capacity market price rules welcomed his orders on storage and distributed resources. He thinks FERC works best with five members and worries at three, because the 2017 loss of quorum lasted about seven months and left a painful backlog. Still, he expects the current three to move a lot forward, and says new members could slow them. On queues he calls Order 2023 a great first step, notes that many grid operators already run cluster studies, and adds that load requests are now being delayed, cut or refused too. On the coming rule for regional transmission planning, he thinks a wider set of benefits is likely to be considered. He sees the big question as the role of states in cost allocation, which Commissioner Christie cares about most. A unanimous vote would make the rule more durable, but he expects a legal challenge in any case. The rule would cover only a new class of long-term regional projects, not existing reliability and economic planning. He defends starting from reliability benefits as common ground and argues that building many small local projects is arguably the most expensive way to expand the grid. Interregional reform must wait, in his view: Congress ordered a study by NERC, and it would be very hard for either Congress or FERC to act before it is finished.",
-  "why_it_matters": "It is an insider's view, given before the planning rule was issued, of what Commissioner Christie's vote would turn on: the states' voice in cost allocation. It also describes how a study ordered by Congress can freeze action by the agency that already has the power to act. The interview is short and polite, and his forecasts are now old enough to be checked.",
+  "summary": "Herman Trabish interviews Neil Chatterjee, former FERC chair and now an adviser at the law firm Hogan Lovells, in January 2024. Chatterjee says FERC has the authority to reform planning and interconnection, though everything it does is open to legal scrutiny. He notes that states which opposed him on capacity market price rules welcomed his orders on storage and distributed resources. He thinks FERC works best with five members and worries at three, because the 2017 loss of quorum lasted about seven months and left a painful backlog. Still, he expects the current three to move a lot forward, and says new members could slow them. On queues he calls Order 2023 a great first step, notes that many grid operators already run cluster studies, and adds that load requests are now being delayed, cut or refused too. On the coming rule for regional transmission planning, he thinks a wider set of benefits is likely to be considered. He sees the big question as the role of states in cost allocation, which Commissioner Christie cares about most. A unanimous vote would make the rule more durable, but he expects a legal challenge in any case. The rule would cover only a new class of long-term regional projects, not existing reliability and economic planning. He defends starting from reliability benefits as common ground and argues that building many small local projects is arguably the most expensive way to expand the grid. He supported Senator Hickenlooper's BIG WIRES Act, which looked at minimum transfer capacity between regions. Even so, interregional reform must wait, in his view: Congress ordered a study by NERC, and it would be very hard for either Congress or FERC to act before it is finished.",
+  "why_it_matters": "It is an insider's view, given before the planning rule was issued, of what Commissioner Christie's vote would turn on: the states' voice in cost allocation. It also describes how a study ordered by Congress can freeze action by an agency that, in his view, already has the power to act. The interview is short and polite, and his forecasts are now old enough to be checked.",
   "signal": 3,
   "pillars": [
     "transmission-interconnection",
@@ -49,7 +49,7 @@
   ],
   "claims": [
     {
-      "text": "States that attacked FERC under Chatterjee for overriding their policies with the minimum offer price rule supported Orders 841 and 2222, which some incumbents saw as reaching into state distribution authority.",
+      "text": "States that were unhappy with FERC under Chatterjee for overriding their policies with the minimum offer price rule supported Orders 841 and 2222, which some incumbents saw as reaching into state distribution authority.",
       "kind": "fact",
       "speaker": "Neil Chatterjee",
       "at": "00:01:13",
@@ -94,7 +94,7 @@
       "confidence": "high"
     },
     {
-      "text": "FERC Order 2023 should help interconnection queues but is only a first step, since many grid operators and large transmission owners had already adopted cluster studies.",
+      "text": "Chatterjee expects FERC Order 2023 to have a positive effect on interconnection queues and calls it a great first step. He notes separately that many grid operators and large transmission owners had already adopted cluster studies.",
       "kind": "opinion",
       "speaker": "Neil Chatterjee",
       "at": "00:06:11",
@@ -186,6 +186,17 @@
         "Interregional Transmission Planning"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Chatterjee says he publicly supported Senator Hickenlooper's BIG WIRES Act, which looked at minimum transfer capacity between regions, and considers it necessary for resilience to look at the issue.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:14:53",
+      "quote": "I was publicly supportive of Senator Hickenlooper's Big Wires Act",
+      "concepts": [
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "high"
     }
   ],
   "numbers": [
@@ -220,7 +231,7 @@
   "mental_models": [
     {
       "name": "A mandated study is a freeze",
-      "explanation": "When a legislature orders a study of a question, both it and the agency tend to wait for the result, even if the agency could act on its own. A study in place of a rule therefore also buys delay.",
+      "explanation": "When a legislature orders a study of a question, both it and the agency tend to wait for the result, even if the agency could act on its own. That a study in place of a rule can buy delay is the miner's inference; Chatterjee speaks only of the NERC study.",
       "speaker": "Neil Chatterjee",
       "at": "00:15:54"
     },
@@ -237,7 +248,7 @@
       "speaker": "Neil Chatterjee",
       "at": "00:09:32",
       "quote": "early as late first quarter or early second quarter of 2024",
-      "deadline": "2024-06-30"
+      "deadline": null
     },
     {
       "text": "FERC's regional transmission planning rule will be challenged in court even if commissioners approve it unanimously.",

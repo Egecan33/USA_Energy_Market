@@ -2,7 +2,7 @@
   "episode_id": "energy-evolution-2026-06-09-how-battery-storage-is-transforming-the",
   "one_liner": "A storage trade group head says market rules, as in PJM, are now a key barrier to fast battery growth, while Form Energy's CEO argues that multi-day grid events need storage far cheaper than lithium-ion.",
   "summary": "Dan Testa of S&P Global presents two interviews about US battery storage; the first was recorded in March 2026 and the second appears to come from the same conference. Both guests sell or represent storage, and no buyer or critic is heard. Testa sets the scale: 17.75 GW of large batteries added in 2025, up 52%, and developer plans for 185 GW through 2030, although other forecasts say 93 to 104 GW. Noah Roberts of the Energy Storage Coalition, a trade group, says US storage grew 15-fold in five years and should pass 500 GWh around 2030. He describes lithium iron phosphate cells covering up to eight hours, a move from solar pairing to standalone sites after tax law changed, and spread from Texas and California to the Midwest and East. He says US system production now exceeds domestic demand and that cell capacity could reach 100 GWh by early 2027. A key barrier, in his view, is detailed market rules that treat every resource as generation. He names PJM, which has under 1 GW online and whose draft large load rules would not really accommodate storage. Mateo Jaramillo of Form Energy then argues that lithium-ion is three to four times too expensive for weather events lasting four to five days. Form's iron-air battery is meant to discharge for 100 hours. Its first customer delivery came at the end of 2025, and it announced a 300 MW, 30 GWh project with Xcel and Google. So far it sells to regulated utilities. Third-party project finance must wait for years of field data, and he expects wholesale markets to need at least a few years to pay for this kind of reliability.",
-  "why_it_matters": "It separates two storage businesses that are often discussed together: daily shifting with lithium cells, which is already scaling, and multi-day reliability, which has one announced large project and little operating record. Both guests put the next step in market design, so PJM's treatment of storage in its large load rules is a concrete thing to watch. The growth and factory figures come from a trade group and a manufacturer and should be checked.",
+  "why_it_matters": "It separates two storage businesses that are often discussed together: daily shifting with lithium cells, which is already scaling, and multi-day reliability, which has two announced projects, of 300 MW and 120 MW, and little operating record. Both guests put the next step in market design, so PJM's treatment of storage in its large load rules is a concrete thing to watch. The growth and factory figures come from a trade group and a manufacturer and should be checked.",
   "signal": 3,
   "pillars": [
     "storage-flexibility",
@@ -303,6 +303,17 @@
         "Capacity Market"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "The tax law that cut back renewable credits left those for storage in place. Form Energy's CEO says his company made its case to federal officials as a reliability asset and as a US manufacturer with 85% domestic content and no reliance on China.",
+      "kind": "fact",
+      "speaker": "Mateo Jaramillo",
+      "at": "00:22:37",
+      "quote": "storage, I think properly was sort of put in the category of those, let's call them baseload or reliability type assets",
+      "concepts": [
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -433,7 +444,7 @@
     },
     {
       "name": "Cheapest megawatt replaces the most expensive",
-      "explanation": "Storage does not make energy. It moves low-cost supply into high-cost hours, so its value depends on the gap between the two and on how much of the existing system stands idle.",
+      "explanation": "Storage moves low-cost supply into high-cost hours: each megawatt built takes the cheapest megawatt and replaces the most expensive one with it, which Roberts also links to better use of the grid.",
       "speaker": "Noah Roberts",
       "at": "00:05:24"
     },

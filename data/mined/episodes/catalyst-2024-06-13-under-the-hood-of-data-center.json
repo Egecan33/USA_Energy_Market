@@ -2,7 +2,7 @@
   "episode_id": "catalyst-2024-06-13-under-the-hood-of-data-center",
   "one_liner": "Former Microsoft energy chief Brian Janous says data center demand is real even after removing zombie requests, and that data centers can connect sooner by using on-site assets to stay off the system peak.",
   "summary": "Shayle Kann talks with Brian Janous, who ran energy at Microsoft for almost 12 years and co-founded Cloverleaf Infrastructure, which develops sites for large power users. Janous describes how the question changed after 2022. A cloud region used to need a few hundred megawatts, while AI training must sit on one campus or close together, so companies began looking for single points on the grid that could supply a gigawatt. That led them to AEP and its 765-kilovolt lines. He says AEP's queue of 80 to 90 GW is far above real demand, but that the real part almost certainly exceeds 10 GW, which is still huge. The binding problem is peak: 10 GW of firm load needs at least 10 GW of new peak capacity plus reserves. Janous doubts that training will be widely curtailed, because expensive servers need high utilization, though avoiding a few peak hours a year may be possible. He rejects going off-grid this decade, since that mostly means moving from the power grid to the gas grid. He prefers two other routes. Data centers already own generators and batteries that could serve the grid, as in Dublin, where new data centers must be dispatchable to get a connection. Utilities can also get more from existing lines, which goes against their habit of growing rate base but helps them win customers. On climate, he says the hyperscalers' targets are probably not achievable on the timelines they set and that clean power now ranks behind getting power at all. More efficient chips will not help, he argues, because companies will use the savings to build more powerful models at the same site.",
-  "why_it_matters": "It frames large load connection as a peak problem that can be negotiated, with Dublin as a working case of dispatchability in return for a connection. The recording is from June 2024, so its queue and forecast figures are a dated snapshot. Janous now develops sites for large loads and talks with utilities about these solutions, which gives him an interest in the view that flexibility and better use of existing lines are the answer.",
+  "why_it_matters": "It frames large load connection as a peak problem that can be negotiated, with Dublin as a working case of dispatchability in return for a connection. The recording is from June 2024, so its queue and forecast figures are a dated snapshot. Janous now develops sites for large loads and talks with utilities about these solutions, which gives him an interest in the view that flexibility and better use of existing lines are the answer. Janous also mentions that a portfolio company of Kann's firm, Energy Impact Partners, works on the behind-the-meter approach he recommends.",
   "signal": 4,
   "pillars": [
     "demand-load-growth",
@@ -168,7 +168,7 @@
       "confidence": "high"
     },
     {
-      "text": "The utility's problem is peak, not energy: connecting 10 GW of firm around-the-clock load raises system peak by 10 GW and requires that much new peak capacity plus a reserve margin.",
+      "text": "The utility's problem with new data centers is system peak: connecting 10 GW of firm around-the-clock load raises system peak by 10 GW and requires that much new peak capacity plus a reserve margin.",
       "kind": "mechanism",
       "speaker": "Brian Janous",
       "at": "00:25:39",
@@ -235,7 +235,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Many utilities have no tariff for dispatchable large load, so attracting multi-gigawatt customers requires regulatory innovation in service levels and in how the utility recovers its costs.",
+      "text": "Not every utility has a tariff for dispatchable load, so attracting multi-gigawatt customers requires regulatory innovation in service levels and in how the utility recovers its costs.",
       "kind": "opinion",
       "speaker": "Brian Janous",
       "at": "00:34:08",

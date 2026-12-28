@@ -1,7 +1,7 @@
 {
   "episode_id": "npm-interconnections-2025-08-19-npm-interconnections-us-episode-161-putting",
   "one_liner": "A powered-land developer, a data center builder and a lender explain what scale changes: gas on site as interim power, much more equity per building, and doubt about what a rural training site is worth after its first lease.",
-  "summary": "This is the recording of a webinar held on August 12, 2025 by New Project Media, a data vendor that opens with a product pitch. Kyle Younker moderates Craig McKesson of Takanock, which develops powered land with on-site gas, Bill Thomas of CleanArc, which builds hyperscale data centers, and Syed Ahmed of Apterra, Apollo's infrastructure lending platform. Thomas reads Texas Senate Bill 6 as a response to queues that no longer make sense: about 150 GW of load under study in Texas against a summer peak near 84 GW. The aim, he says, is to make developers accountable for costs and for what they report. McKesson describes a model in which on-site turbines serve the data center for three to five years and then become a grid resource once utility power arrives. Thomas adds that diesel backup does not scale and expects gas engines to replace it. On siting, Ahmed says he would find it hard to lend beyond the first lease on a rural training site, while inference and cloud sites near customers can earn credit for extensions. More generally, he says later value depends on whether power stays scarce. On capital, Thomas says his planned building grew from 24 MW to 134.4 MW, costs rose perhaps 40%, leverage fell and the equity needed rose eight to ten times in about three years. Ahmed says banks alone cannot cover this and that new AI tenants lack the credit of the hyperscalers. The panel splits on renewables: Ahmed doubts they can carry a data center around the clock, while Thomas says the industry has an electron problem and cannot be picky. McKesson says that for hyperscale customers, being online two or three years early justifies the cost of on-site power today.",
+  "summary": "This is the recording of a webinar held on August 12, 2025 by New Project Media, a data vendor that opens with a product pitch. Kyle Younker moderates Craig McKesson of Takanock, which develops powered land with on-site gas, Bill Thomas of CleanArc, which builds hyperscale data centers, and Syed Ahmed of Apterra, Apollo's infrastructure lending platform. Thomas reads Texas Senate Bill 6 as a response to queues that no longer make sense: about 150 GW of load under study in Texas against a summer peak near 84 GW. The aim, he says, is to make developers accountable for costs and for what they report. McKesson describes a model in which on-site turbines serve the data center for three to five years and then become a grid resource once utility power arrives. Thomas adds that diesel backup does not scale and expects gas engines to replace it. On siting, Ahmed says he would find it hard to lend beyond the first lease on a rural training site, while inference and cloud sites near customers can earn credit for extensions. More generally, he says later value depends on whether power stays scarce. On capital, Thomas says his planned building grew from 24 MW to 134.4 MW, costs rose perhaps 40%, leverage fell and the equity needed rose eight to ten times in about three years. Ahmed says banks alone cannot cover this and that new AI tenants lack the credit of the hyperscalers. On renewables, Ahmed doubts they can carry a data center around the clock, while Thomas says the industry has an electron problem and cannot be picky; in closing, all three speak in favor of renewables. McKesson says that for hyperscale customers, being online two or three years early justifies the cost of on-site power today.",
   "why_it_matters": "It shows what lenders and developers were weighing in mid-2025: lease length, tenant credit and residual value, not only megawatts. The useful warning is Ahmed's. If power stops being scarce, through new sources or on-site generation, the premium on a site that merely has power may fade. The panelists sell powered land, data centers and debt, and most of their figures are rough recollections, so treat the numbers as indications of direction.",
   "signal": 3,
   "pillars": [
@@ -97,7 +97,7 @@
       "confidence": "high"
     },
     {
-      "text": "Takanock builds with natural gas turbines in 40 MW blocks for 500 MW to gigawatt campuses. McKesson compares that with fuel cells of about 300 to 350 kW each, which would mean far more units to maintain.",
+      "text": "Takanock is looking at natural gas turbines in 40 MW blocks for 500 MW to gigawatt campuses. McKesson compares that with fuel cells of about 300 to 350 kW each, which would mean far more units to maintain.",
       "kind": "number",
       "speaker": "Craig McKesson",
       "at": "00:16:34",
@@ -265,6 +265,15 @@
       "at": "00:52:43",
       "quote": "you typically the customer is in charge of all the power costs",
       "concepts": ["Behind-the-Meter Gas Generation", "Speed to Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renewables still have a place in the US power fleet, because they put electrons on the grid quickly and more or less in the most economical way, Bill Thomas says. Craig McKesson agrees and calls the answer a hybrid of renewable and traditional sources.",
+      "kind": "opinion",
+      "speaker": "Bill Thomas",
+      "at": "00:54:58",
+      "quote": "renewables definitely have a place",
+      "concepts": ["Speed to Power"],
       "confidence": "medium"
     }
   ],

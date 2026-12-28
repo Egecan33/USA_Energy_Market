@@ -167,6 +167,18 @@
       "confidence": "high"
     },
     {
+      "text": "Powell says most US households that install solar have low or moderate incomes, despite what people think. She gives no source, and Sunrun hopes to use the tax credit adder for such customers.",
+      "kind": "fact",
+      "speaker": "Mary Powell",
+      "at": "p0062",
+      "quote": "the majority of households installing solar are low and modern income households in the United States",
+      "concepts": [
+        "Low-Income Communities Bonus Credit",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "Critics of net metering argue that when solar owners wipe out their bills, the fixed costs of the grid fall on customers who cannot afford solar. Roberts presents this as the critics' case, not as his own finding.",
       "kind": "mechanism",
       "speaker": "David Roberts",
@@ -392,7 +404,7 @@
     },
     {
       "name": "Graceful degradation",
-      "explanation": "A resource made of many small units loses a little capacity when some fail, while a single large unit loses all of it. Reliability planning should compare how resources fail, not only their size.",
+      "explanation": "A resource made of many small units loses a little capacity when some fail, while a single large unit loses all of it. Roberts uses the system architecture term \"degrades gracefully\" for a virtual power plant, against a gas plant with one point of failure.",
       "speaker": "David Roberts",
       "at": "p0084"
     }
@@ -535,8 +547,9 @@
   "open_questions": [
     "How large is the cost shift from net metering once added electric load is counted? Powell gives no figure.",
     "How many megawatts did the 2023 PG&E battery program deliver at peak, and how many customers took part?",
-    "How should solar owners be paid when they defer a grid project? Both speakers say no clear mechanism exists.",
+    "How should solar owners be paid when they defer a grid project? Roberts knows of no mechanism, and Powell says it can happen but does not describe one.",
     "What will it cost Sunrun to remove and recycle the systems it owns?",
-    "Which utilities still block meter collars, and on what grounds?"
+    "Which utilities still block meter collars, and on what grounds?",
+    "Do low and moderate income households make up most US solar adopters, as Powell says without a source?"
   ]
 }

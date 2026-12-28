@@ -1,7 +1,7 @@
 {
   "episode_id": "open-circuit-2025-08-13-the-latitude-stage-solving-the-ai",
   "one_liner": "Rob Gramlich and EPRI's Anuja Ratnayake agree AI load is real but utility queues overstate it; the planning problem is sudden, clustered, low-diversity growth, eased by firm commitments, flexible load and proactive transmission.",
-  "summary": "Stephen Lacey moderates a June 2025 conference panel with Rob Gramlich, president of the consultancy Grid Strategies, and Anuja Ratnayake, who runs EPRI's DC Flex project. Gramlich puts new US load at about 120 GW by 2030, roughly half from data centers and half of that from AI, after 25 years of growth near half a percent a year. Ratnayake splits the question in two. The energy need for AI is real, she says, but a single utility's queue is not, because developers file in several places. EPRI's answer is to weight each request by how far the project has moved from filing to land, equipment and engineering study. Gramlich adds that states are turning to firm financial commitments, which settle the forecast and protect other customers. On supply, both see gas growing alongside wind, solar and storage, and Ratnayake notes most gas pipelines are fully subscribed. She worries that data centers, who value speed over cost, will reset prices for equipment that utilities buy at least cost. They differ on co-location. Gramlich is bearish because reliability comes from pooling many resources; Ratnayake thinks it will happen but cannot be the whole answer. They also differ on flexibility. She says data centers could connect faster by responding in about 300 peak hours a year with computing, cooling or backup power, while he hears that hyperscalers want power all 8,760 hours and looks first to the wider system. Transmission is the shared limit. Her worry is stranded assets and lost load diversity, since one industry could make up 60% of some local peaks. His is rising retail rates, which cost governors their seats 25 years ago.",
+  "summary": "Stephen Lacey moderates a June 2025 conference panel with Rob Gramlich, president of the consultancy Grid Strategies, and Anuja Ratnayake, who runs EPRI's DC Flex project. Gramlich puts new US load at about 120 GW by 2030, roughly half from data centers and half of that from AI, after 25 years of growth near half a percent a year. Ratnayake splits the question in two. The energy need for AI is real, she says, but a single utility's queue is not, because developers file in several places. EPRI's answer is to weight each request by how far the project has moved from filing to land, equipment and engineering study. Gramlich adds that states are turning to firm financial commitments, which settle the forecast and protect other customers. On supply, Gramlich wants wind, solar, storage and gas all to grow, while Ratnayake says the firm generation this load needs comes largely from gas, and notes that most gas pipelines are fully subscribed. She worries that data centers, who value speed over cost, will reset prices for equipment that utilities buy at least cost. They differ on co-location. Gramlich is bearish because reliability comes from pooling many resources; Ratnayake thinks it will happen but cannot be the whole answer. They also differ on flexibility. She says data centers could connect faster by responding in about 300 peak hours a year with computing, cooling or backup power, while he hears that hyperscalers want power all 8,760 hours and looks first to the wider system. Transmission is the shared limit. Her worry is stranded assets and lost load diversity, since one industry could make up 60% of some local peaks. His is rising retail rates, which cost governors their seats 25 years ago.",
   "why_it_matters": "It gives planners two usable tools: a way to discount a load queue by project stage, and a definition of data center flexibility measured in peak hours. It also names a risk that totals hide, the loss of load diversity when one industry dominates a local peak. Both speakers have a stake: Gramlich's firm advises on transmission and has large-load clients, and Ratnayake leads the project that promotes flexible data centers.",
   "signal": 4,
   "pillars": [
@@ -251,6 +251,15 @@
       "confidence": "medium"
     },
     {
+      "text": "Gramlich's answer for affordable load growth is proactive transmission planning, 3 to 20 years ahead, which was the idea behind FERC Order 1920. It would capture economies of scale that incremental, reactive building misses, though sudden load growth leaves little time.",
+      "kind": "opinion",
+      "speaker": "Rob Gramlich",
+      "at": "00:33:09",
+      "quote": "we're doing transmission in the most expensive way possible which is incremental and reactive",
+      "concepts": ["Long-Term Regional Transmission Planning", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
       "text": "Past load growth came from a mass market whose uses offset each other. Growth led by one industry removes that load diversity, and some local planners may face a peak that is up to 60% a single industry.",
       "kind": "mechanism",
       "speaker": "Anuja Ratnayake",
@@ -419,6 +428,7 @@
   ],
   "concepts": [
     "Load Growth",
+    "Long-Term Regional Transmission Planning",
     "Data Center",
     "Hyperscale Data Center",
     "Forecast Bias",

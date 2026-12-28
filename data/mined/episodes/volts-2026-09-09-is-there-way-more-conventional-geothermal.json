@@ -328,7 +328,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Zanskar's CEO says geothermal would already beat other power sources without subsidies, using current drilling technology and the company's own cost of capital, if developers knew exactly where to drill and never missed. That makes exploration risk the cost to remove.",
+      "text": "Zanskar's CEO says geothermal would already beat other power sources without subsidies, using current drilling technology and the company's own cost of capital, if developers knew exactly where to drill and never missed.",
       "kind": "opinion",
       "speaker": "Carl Hoiland",
       "at": "p0145",
@@ -347,6 +347,17 @@
       "quote": "For geothermal to scale, it needs access to public lands",
       "concepts": [
         "Federal Permitting Nexus",
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Permeable rock may exist much deeper than expected: very deep scientific wells such as those in Germany and Russia, at 10 km or more, ran into water that their teams did not expect. Edwards therefore will not rule out geothermal systems even in Iowa, where nobody has drilled below a certain depth.",
+      "kind": "mechanism",
+      "speaker": "Joel Edwards",
+      "at": "p0137",
+      "quote": "they all ran into conditions that they didn’t expect particularly those wells ran into water",
+      "concepts": [
         "Hydrothermal Geothermal Power"
       ],
       "confidence": "medium"
@@ -505,6 +516,15 @@
       "region": null,
       "speaker": "Joel Edwards",
       "at": "p0143"
+    },
+    {
+      "metric": "Time since a greenfield geothermal power plant was last turned on",
+      "value": "about 10",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Carl Hoiland",
+      "at": "p0154"
     }
   ],
   "mental_models": [
@@ -561,7 +581,7 @@
     {
       "topic": "Conventional versus enhanced geothermal on cost",
       "position": "Natural permeability gives higher flow and lower cost than anything engineered so far, so conventional sites sit lower on the cost curve.",
-      "against": "The view that enhanced geothermal is the main route to scale; no named opponent",
+      "against": "Enhanced geothermal, which makes its own permeability by fracturing. Nobody on the show argues for it; Hoiland says he does not doubt that it works, only where it fits on the cost curve",
       "speaker": "Carl Hoiland",
       "at": "p0075"
     }

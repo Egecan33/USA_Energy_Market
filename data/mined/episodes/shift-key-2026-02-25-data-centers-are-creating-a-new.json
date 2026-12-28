@@ -1,7 +1,7 @@
 {
   "episode_id": "shift-key-2026-02-25-data-centers-are-creating-a-new",
   "one_liner": "Former Meta energy strategist Peter Freed says data centers now bridge to the grid with on-site gas plus batteries, a build-out that may stay invisible to grid statistics and that treats renewables as an added complication.",
-  "summary": "Robinson Meyer interviews Peter Freed, a founding partner at the Near Horizon Group who ran energy strategy at Meta from 2014 to 2024. The talk was recorded for a webinar of Heatmap Pro, which sells data on local opposition to such projects. Freed says some of the speculative projects of 2024 and 2025 are falling apart over permitting, community opposition and financing, and he believes maybe 10% of proposed campuses will be fully built. He never saw power as the key bottleneck. Developers are using many kinds of gas generation, while skilled electricians, breakers and transformers are short. The trend he now considers confirmed is behind-the-meter gas, almost all of it a bridge to a later grid connection and, in the projects he knows, sized for the full load. Fully private plants are not reported to anyone, so the demand can stay out of grid statistics. Batteries are added to gas to reach the reliability data centers want, and adding renewables to that mix is mostly seen as a complication, with exceptions such as Google and Intersect. Batteries at the fence line can also supply most of the flexibility the industry discusses, without touching the computers. If that approach spreads, he argues, the system will need more energy, which would favor renewables. A second opening is bringing your own capacity where a utility has wires but not enough market capacity. On finance, demand comes from about six companies, and capital is concentrating among a few very large and relatively cautious providers. He expects wider technology choices after 2030 only if people invest now, and he has not seen that happen at the needed scale.",
+  "summary": "Robinson Meyer interviews Peter Freed, a founding partner at the Near Horizon Group who ran energy strategy at Meta from 2014 to 2024. The talk was recorded for a webinar of Heatmap Pro, which sells data on local opposition to such projects. Freed says some of the speculative projects of 2024 and 2025 are falling apart over permitting, community opposition and financing, and he believes maybe 10% of proposed campuses will be fully built. He never saw power as the key bottleneck. Developers are using many kinds of gas generation, while skilled electricians, breakers and transformers are short. The trend he now considers confirmed is behind-the-meter gas, almost all of it a bridge to a later grid connection and, in the projects he knows, sized for the full load. Fully private plants are not reported to anyone, so the demand can stay out of grid statistics. Batteries are added to gas to reach the reliability data centers want, and adding renewables to that mix is mostly seen as a complication, with exceptions such as Google and Intersect. Batteries at the fence line can also supply much of the flexibility the industry discusses, without touching the computers. If that approach spreads, he argues, the system will need more energy, which would favor renewables. A second opening is bringing your own capacity where a utility has wires but not enough market capacity. On finance, demand comes from about six companies, and capital is concentrating among a few very large and relatively cautious providers. He expects wider technology choices after 2030 only if people invest now, and he has not seen that happen at the needed scale.",
   "why_it_matters": "Anyone who tracks data center load through grid data alone may miss part of it, because private gas plants that run before the grid connection do not report. It also splits the storage story from the renewables story: batteries win with gas in the near term, while wind and solar need a separate case, such as supplying capacity through the market. Freed speaks from projects he has seen and gives no totals, so the size of the gas build-out is not established here.",
   "signal": 4,
   "pillars": [
@@ -302,6 +302,17 @@
         "Resource Adequacy"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Asked which policy would slow the growth of behind-the-meter gas, Freed says he would not restrict it but would speed up the alternatives, above all transmission building and permitting reform.",
+      "kind": "opinion",
+      "speaker": "Peter Freed",
+      "at": "00:54:12",
+      "quote": "rather than slowing that down, I would think about speeding the other stuff up",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -372,7 +383,7 @@
   "mental_models": [
     {
       "name": "Bridge to grid, then three exits",
-      "explanation": "Treat on-site generation as temporary and ask which exit it will take once the grid connection arrives: moved to another site, kept as backup, or offered to the grid. The answer shapes the choice of equipment, and Freed sees small, less efficient engines as the ones that may move on.",
+      "explanation": "Treat on-site generation as temporary and ask which exit it will take once the grid connection arrives: moved to another site, kept as backup, or offered to the grid. Freed sees small, less efficient engines as the ones that may move on.",
       "speaker": "Peter Freed",
       "at": "00:22:59"
     },

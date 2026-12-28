@@ -2,7 +2,7 @@
   "episode_id": "energy-capital-2026-01-31-texas-got-tested-grid-stayed-upright",
   "one_liner": "Winter Storm Fern was a milder test than Uri. Josh Rhodes and Matt Boms credit winterized plants, new solar and batteries for a calm ERCOT weekend, and name gas supply and resistance heating as the weak points.",
   "summary": "Hosts Josh Rhodes and Matt Boms review how the Texas grid came through Winter Storm Fern in late January 2026. Before the storm, a forecast in the low 80s of gigawatts looked very tight. Demand then came in lower, which Boms puts down to a shorter and less extreme storm, closed schools and people working from home. The grid never went past the first emergency step. Both hosts credit power plant winterization and the capacity added since Uri. Batteries discharged about 7 GW around 8 a.m. on Monday, bridged the hour before sunrise and then switched to charging as solar arrived and prices turned negative. Rhodes defends price spikes as a feature of an energy-only market and warns that batteries reduce their own margins as more are built. Gas remains his worry. He says Uri cut Permian production by about 85% for a day or two against about 11% in Fern, and that a storm as bad as Uri would concern him much more. Information on pipelines that stay inside Texas is, in his words, still opaque. On the demand side, Boms says about 12 GW of electric resistance heating drives winter peaks and calls heat pumps an easy fix, while both want a residential demand response program. The outages Rhodes describes came from ice and falling trees on local lines in East Texas, not from the bulk grid. They close on a DOE order about backup generation at large loads. Rhodes says the people it would have affected had no idea how it would work, and that a crisis is not the best time to make policy. Both hosts favour a mixed fleet, so this is a friendly reading of the evidence.",
-  "why_it_matters": "Fern gives real operating evidence of what batteries do on a Texas winter morning, but not proof that the grid would pass a storm like Uri, since both hosts say it was milder and demand came in below forecast. The gaps they name are ones to track before the next winter: visibility into intrastate gas, a residential demand response program that missed this season, and unclear rules for using backup generation at large loads. Boms represents the Texas Advanced Energy Business Alliance, a trade group for advanced energy companies. That is not said in this episode and comes from outside it.",
+  "why_it_matters": "Fern gives real operating evidence of what batteries do on a Texas winter morning, but not proof that the grid would pass a storm like Uri, since both hosts say it was milder and demand came in below forecast. The gaps they name are ones to track before the next winter: visibility into intrastate gas, a residential demand response program that missed this season, and unclear rules for using backup generation at large loads. Boms represents the Texas Advanced Energy Business Alliance, a trade group for advanced energy companies. That is not said in this episode and comes from outside it. Rhodes closes by saying that the views are his own and not those of the University of Texas, IdeaSmiths, Austin Energy or Columbia University.",
   "signal": 3,
   "pillars": [
     "reliability-resilience",
@@ -108,7 +108,7 @@
       "confidence": "medium"
     },
     {
-      "text": "ERCOT batteries discharged about 7 GW around 8 a.m. on the Monday of Winter Storm Fern, covering the winter peak hour just before sunrise.",
+      "text": "ERCOT batteries discharged about 7 GW around 8 a.m. on the Monday of Winter Storm Fern, helping cover the morning ramp before solar output arrived.",
       "kind": "number",
       "speaker": "Matt Boms",
       "at": "00:06:04",
@@ -228,7 +228,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Resistance heating persists in Texas because builders meet the minimum code and landlords choose the cheapest unit, while tenants and later owners pay the winter bills.",
+      "text": "Resistance heating persists in Texas because builders meet only the minimum code and installers in rentals choose the cheapest unit, while occupants pay the winter bills. Rhodes makes the rental point and Boms the building code point.",
       "kind": "mechanism",
       "speaker": "Josh Rhodes",
       "at": "00:13:54",
@@ -272,6 +272,15 @@
       "concepts": [
         "Gas-Electric Coordination"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rhodes says his own research shows that renewables have saved tens of billions of dollars in wholesale electricity costs since they were first built in earnest, and that they acted as a hedge when natural gas prices tripled in 2022.",
+      "kind": "fact",
+      "speaker": "Josh Rhodes",
+      "at": "00:18:09",
+      "quote": "renewables to save tens of billions of dollars in electric wholesale costs",
+      "concepts": [],
       "confidence": "medium"
     },
     {

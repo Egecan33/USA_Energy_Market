@@ -1,83 +1,499 @@
 {
   "episode_id": "currents-2022-07-21-ep194-new-pjm-regulations-and-ferc",
-  "one_liner": "Norton Rose Fulbright's Bob Shapiro explains how PJM's 2022 queue overhaul and FERC's proposed rule both move from first come, first served to clustered, first-ready studies, which speeds review but favors deep pockets.",
+  "one_liner": "Norton Rose Fulbright's Bob Shapiro explains how PJM's 2022 queue overhaul and FERC's proposed rule both move from first come, first served to clustered, first-ready studies, meant to speed review but favoring deep pockets.",
   "summary": "Todd Alexander opens with a change he sees in the law firm's clients: the right to connect and its cost now drive investment decisions as much as, or more than, power contracts. His partner Bob Shapiro compares two filings made about two weeks earlier, in mid 2022. PJM asked FERC to approve a rebuilt interconnection process from January 2023, and FERC proposed a national rule for all regulated utilities and grid operators except ERCOT. Both replace first come, first served, where a developer needed little proof to hold a place, with first ready, first served. Projects that apply in the same window are studied together in clusters. In PJM there are three studies, and after a study a project has 30 days to post more money and prove site control or drop out automatically. Existing requests go through a transition: those with a facilities study keep the old rules, those with less than $5 million in upgrade costs get an individual fast track, and others wait for clusters that may not start until 2025 or 2026. FERC's version stresses commercial readiness more, such as a signed term sheet or a win in a utility solicitation, though money can replace such proof. It also adds a 150-day study deadline with a $500 daily penalty, which PJM's version lacks. Shapiro says developers with more money clearly gain, and Alexander notes that clusters can share an upgrade that once fell on the first mover. The cost of sharing is dependence: if one project withdraws, the others may pay more, or may no longer need the line at all. Shapiro thinks clusters are a rational way to speed studies, but finds the penalty too small and expects FERC's rule to take effect only sometime in 2024.",
   "why_it_matters": "It is a clear before and after of US interconnection rules at the moment they were rewritten, with the deposits and tests that decide which projects survive. It describes proposals as of July 2022, not final rules, so check any figure against the approved PJM tariff and FERC's final order. The speakers are partners in a law firm whose clients invest in these projects.",
   "signal": 4,
-  "pillars": ["transmission-interconnection", "regulation-institutions", "project-finance-development", "regional-markets"],
+  "pillars": [
+    "transmission-interconnection",
+    "regulation-institutions",
+    "project-finance-development",
+    "regional-markets"
+  ],
   "guests": [
-    {"name": "Bob Shapiro", "role": "Partner, Washington office", "org": "Norton Rose Fulbright"}
+    {
+      "name": "Bob Shapiro",
+      "role": "Partner, Washington office",
+      "org": "Norton Rose Fulbright"
+    }
   ],
   "sections": [
-    {"at": "00:00:04", "title": "Interconnection now drives investment", "summary": "Clients say the right and cost to connect weigh as much as power contracts."},
-    {"at": "00:01:14", "title": "Two proposals with one aim", "summary": "PJM's filing covers 13 states and could start in January 2023; FERC's proposed rule covers the country except ERCOT."},
-    {"at": "00:03:25", "title": "First ready, first served and clusters", "summary": "More money, more site control and group studies replace individual studies in order of filing."},
-    {"at": "00:06:04", "title": "PJM's three studies and decision points", "summary": "Costs are refined and allocated at each phase, and projects that do not commit within 30 days leave the queue."},
-    {"at": "00:08:38", "title": "Transition rules", "summary": "Existing requests are split by study status, upgrade cost and filing date."},
-    {"at": "00:13:22", "title": "Winners, losers and shared fate", "summary": "Deep pockets gain, site control must be shown repeatedly, and cluster members depend on each other."},
-    {"at": "00:16:44", "title": "How FERC's proposal differs", "summary": "FERC adds commercial readiness tests, payments in place of proof, study deadlines and small penalties."},
-    {"at": "00:23:20", "title": "Will it work?", "summary": "Shapiro calls clusters a rational way to move faster but wants larger penalties."}
+    {
+      "at": "00:00:04",
+      "title": "Interconnection now drives investment",
+      "summary": "Clients say the right and cost to connect weigh as much as power contracts."
+    },
+    {
+      "at": "00:01:14",
+      "title": "Two proposals with one aim",
+      "summary": "PJM's filing covers 13 states and could start in January 2023; FERC's proposed rule covers the country except ERCOT."
+    },
+    {
+      "at": "00:03:25",
+      "title": "First ready, first served and clusters",
+      "summary": "More money, more site control and group studies replace individual studies in order of filing."
+    },
+    {
+      "at": "00:06:04",
+      "title": "PJM's three studies and decision points",
+      "summary": "Costs are refined and allocated at each phase, and projects that do not commit within 30 days leave the queue."
+    },
+    {
+      "at": "00:08:38",
+      "title": "Transition rules",
+      "summary": "Existing requests are split by study status, upgrade cost and filing date."
+    },
+    {
+      "at": "00:13:22",
+      "title": "Winners, losers and shared fate",
+      "summary": "Deep pockets gain, site control must be shown repeatedly, and cluster members depend on each other."
+    },
+    {
+      "at": "00:16:44",
+      "title": "How FERC's proposal differs",
+      "summary": "FERC adds commercial readiness tests, payments in place of proof, study deadlines and small penalties."
+    },
+    {
+      "at": "00:23:20",
+      "title": "Will it work?",
+      "summary": "Shapiro calls clusters a rational way to move faster but wants larger penalties."
+    }
   ],
   "claims": [
-    {"text": "By mid 2022, clients told Norton Rose Fulbright that interconnection rights and costs drove investment decisions as much as or more than access to contracts such as PPAs and hedges, a change from earlier decades.", "kind": "fact", "speaker": "Todd Alexander", "at": "00:00:04", "quote": "interconnection rights and the costs to interconnect are driving their investment decisions as much or more than their ability to obtain contracted off takes", "concepts": ["Generator Interconnection", "Power Purchase Agreement"], "confidence": "medium"},
-    {"text": "PJM's 2022 filing and FERC's proposed rule both replace first come, first served interconnection, which needed little proof that a project would be built, with first ready, first served, which demands more money, site control and progress.", "kind": "mechanism", "speaker": "Bob Shapiro", "at": "00:03:25", "quote": "to move into a first ready first to serve approach, which basically means that you have more money to put up", "concepts": ["First-Ready First-Served Process", "Serial Interconnection Study"], "confidence": "high"},
-    {"text": "In a cluster study, all projects that apply for interconnection within one window are studied together, and each cluster is resolved before the next one, instead of one study per project in order of filing.", "kind": "mechanism", "speaker": "Bob Shapiro", "at": "00:05:01", "quote": "all projects that apply for interconnection within a study window will be studied together", "concepts": ["Cluster Study", "Interconnection Queue"], "confidence": "high"},
-    {"text": "PJM's proposal estimates upgrade cost for the whole cluster first, then allocates a share to each project by its location and size, then sets the final figure that leads to an interconnection agreement.", "kind": "mechanism", "speaker": "Bob Shapiro", "at": "00:06:04", "quote": "allocates a percentage based on your where your project is and how big your project is and what the total costs of the upgrades are", "concepts": ["Cluster Study", "Network Upgrade", "Large Generator Interconnection Agreement"], "confidence": "high"},
-    {"text": "Under PJM's 2022 proposal, a project has 30 days after a study phase to post more money and prove site control again; if it does not, it is withdrawn from the queue automatically.", "kind": "fact", "speaker": "Bob Shapiro", "at": "00:07:31", "quote": "if they don't do it within 30 days, they are automatically withdrawn from the the queue", "concepts": ["Interconnection Queue", "Site Control", "Commercial Readiness Deposit"], "confidence": "high"},
-    {"text": "In PJM's proposed transition, existing projects without a facilities study would be restudied, and those allocated less than $5 million of network upgrades would get an individual fast track in 2023 and 2024 instead of joining a cluster.", "kind": "fact", "speaker": "Bob Shapiro", "at": "00:08:38", "quote": "less than 5 million for network upgrade cost allocation, you will be in the so-called fast track", "concepts": ["Network Upgrade", "Interconnection Queue"], "confidence": "high"},
-    {"text": "PJM proposed study deposits of $75,000 to $400,000 per project, depending on size in megawatts.", "kind": "number", "speaker": "Bob Shapiro", "at": "00:10:54", "quote": "the study deposit would be between $75,000 and $400,000 per project", "concepts": ["Cluster Study"], "confidence": "high"},
-    {"text": "PJM's proposal lets a project withdraw with its money back if a later study raises its upgrade cost by more than 20% and by more than $10,000 per MW over the prior study.", "kind": "fact", "speaker": "Bob Shapiro", "at": "00:12:18", "quote": "more than 20% higher than the prior, then the prior study, and by more than $10,000 per megawatt", "concepts": ["Withdrawal Penalty", "Network Upgrade"], "confidence": "high"},
-    {"text": "PJM proposed to end the right to suspend a project for up to three years, because a project that pauses and returns can force a restudy of the whole cluster.", "kind": "mechanism", "speaker": "Bob Shapiro", "at": "00:12:18", "quote": "we're dropping that suspension because it had too deleterious effect on the whole cluster process", "concepts": ["Cluster Restudy", "Cluster Study"], "confidence": "high"},
-    {"text": "Developers with more capital gain most from the 2022 interconnection reforms, because they can post larger deposits and even pay in place of site control; less financed developers will have more trouble.", "kind": "opinion", "speaker": "Bob Shapiro", "at": "00:13:22", "quote": "deeper pockets definitely have the advantage for sure", "concepts": ["Commercial Readiness Deposit", "Site Control"], "confidence": "high"},
-    {"text": "Under PJM's older rules site control was shown once, loosely, at the initial request and could later lapse; the 2022 proposal requires proof at every step, so land options must run for longer periods.", "kind": "fact", "speaker": "Bob Shapiro", "at": "00:14:29", "quote": "now you're gonna have to show it um at every step", "concepts": ["Site Control"], "confidence": "high"},
-    {"text": "A withdrawal in a cluster can raise the remaining projects' share of a shared transmission upgrade, or remove the need for the upgrade altogether, so its effect cannot be known in advance.", "kind": "mechanism", "speaker": "Bob Shapiro", "at": "00:15:36", "quote": "they still need to build a hundred million transmission line, your allocation could be higher", "concepts": ["Cluster Restudy", "Network Upgrade"], "confidence": "high"},
-    {"text": "Clusters can be fairer than studying projects one by one, because the first project to need a $100 million upgrade could pay all of it while one filing six months later might pay $2 million, in Alexander's example.", "kind": "mechanism", "speaker": "Todd Alexander", "at": "00:16:44", "quote": "I could get stuck footing the bill for the full hundred million", "concepts": ["Participant Funding", "Serial Interconnection Study", "Cluster Study"], "confidence": "medium"},
-    {"text": "FERC's 2022 proposal asks for commercial evidence before an interconnection agreement, such as a binding term sheet, a sale of at least five years or selection in a utility solicitation, but lets developers pay instead.", "kind": "fact", "speaker": "Bob Shapiro", "at": "00:18:48", "quote": "an executed binding term sheet for a contract based on the sale of the completed facility", "concepts": ["Commercial Readiness Deposit", "Large Generator Interconnection Agreement"], "confidence": "high"},
-    {"text": "Under FERC's 2022 proposal a developer without site control could pay $10,000 per MW instead, with a floor of $500,000 and a ceiling of $2 million, on top of study deposits.", "kind": "number", "speaker": "Bob Shapiro", "at": "00:19:59", "quote": "you have to put up $10,000 a megawatt, subject to a floor of $500,000 on the ceiling of $2 million", "concepts": ["Site Control"], "confidence": "high"},
-    {"text": "FERC proposed a firm 150-day deadline for interconnection studies with a $500 per day penalty on the transmission provider, where PJM offered only reasonable efforts; Shapiro thinks the penalty is too small.", "kind": "fact", "speaker": "Bob Shapiro", "at": "00:22:10", "quote": "the RTO has to pay $500 a day for delay, um, which doesn't sound like much", "concepts": ["Cluster Study", "Interconnection Queue"], "confidence": "high"},
-    {"text": "FERC's proposed interconnection rule would not cover ERCOT, which is outside its jurisdiction, but would bind municipal utilities and cooperatives that use the interconnected grid through reciprocity tariffs.", "kind": "fact", "speaker": "Bob Shapiro", "at": "00:02:23", "quote": "FERC doesn't have jurisdiction over ERCOT", "concepts": ["Open Access Transmission Tariff"], "confidence": "high"}
+    {
+      "text": "By mid 2022, clients told Norton Rose Fulbright that interconnection rights and costs drove investment decisions as much as or more than access to contracts such as PPAs and hedges, a change from earlier decades.",
+      "kind": "fact",
+      "speaker": "Todd Alexander",
+      "at": "00:00:04",
+      "quote": "interconnection rights and the costs to interconnect are driving their investment decisions as much or more than their ability to obtain contracted off takes",
+      "concepts": [
+        "Generator Interconnection",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's 2022 filing and FERC's proposed rule both replace first come, first served interconnection, which needed little proof that a project would be built, with first ready, first served, which demands more money, site control and progress.",
+      "kind": "mechanism",
+      "speaker": "Bob Shapiro",
+      "at": "00:03:25",
+      "quote": "to move into a first ready first to serve approach, which basically means that you have more money to put up",
+      "concepts": [
+        "First-Ready First-Served Process",
+        "Serial Interconnection Study"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In a cluster study, all projects that apply for interconnection within one window are studied together, and each cluster is resolved before the next one, instead of one study per project in order of filing.",
+      "kind": "mechanism",
+      "speaker": "Bob Shapiro",
+      "at": "00:05:01",
+      "quote": "all projects that apply for interconnection within a study window will be studied together",
+      "concepts": [
+        "Cluster Study",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's proposal estimates upgrade cost for the whole cluster first, then allocates a share to each project by its location and size, then sets the final figure that leads to an interconnection agreement.",
+      "kind": "mechanism",
+      "speaker": "Bob Shapiro",
+      "at": "00:06:04",
+      "quote": "allocates a percentage based on your where your project is and how big your project is and what the total costs of the upgrades are",
+      "concepts": [
+        "Cluster Study",
+        "Network Upgrade",
+        "Large Generator Interconnection Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under PJM's 2022 proposal, a project has 30 days after a study phase to post more money and prove site control again; if it does not, it is withdrawn from the queue automatically.",
+      "kind": "fact",
+      "speaker": "Bob Shapiro",
+      "at": "00:07:31",
+      "quote": "if they don't do it within 30 days, they are automatically withdrawn from the the queue",
+      "concepts": [
+        "Interconnection Queue",
+        "Site Control",
+        "Commercial Readiness Deposit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In PJM's proposed transition, existing projects without a facilities study would be restudied, and those allocated less than $5 million of network upgrades would get an individual fast track in 2023 and 2024 instead of joining a cluster.",
+      "kind": "fact",
+      "speaker": "Bob Shapiro",
+      "at": "00:08:38",
+      "quote": "less than 5 million for network upgrade cost allocation, you will be in the so-called fast track",
+      "concepts": [
+        "Network Upgrade",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM proposed study deposits of $75,000 to $400,000 per project, depending on size in megawatts.",
+      "kind": "number",
+      "speaker": "Bob Shapiro",
+      "at": "00:10:54",
+      "quote": "the study deposit would be between $75,000 and $400,000 per project",
+      "concepts": [
+        "Cluster Study"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's proposal lets a project withdraw with its money back if a later study raises its upgrade cost by more than 20% and by more than $10,000 per MW over the prior study.",
+      "kind": "fact",
+      "speaker": "Bob Shapiro",
+      "at": "00:12:18",
+      "quote": "more than 20% higher than the prior, then the prior study, and by more than $10,000 per megawatt",
+      "concepts": [
+        "Withdrawal Penalty",
+        "Network Upgrade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM proposed to end the right to suspend a project for up to three years, because a project that pauses and returns can force a restudy of the whole cluster.",
+      "kind": "mechanism",
+      "speaker": "Bob Shapiro",
+      "at": "00:12:18",
+      "quote": "we're dropping that suspension because it had too deleterious effect on the whole cluster process",
+      "concepts": [
+        "Cluster Restudy",
+        "Cluster Study"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Developers with more capital gain most from the 2022 interconnection reforms, because they can post larger deposits and even pay in place of site control; less financed developers will have more trouble.",
+      "kind": "opinion",
+      "speaker": "Bob Shapiro",
+      "at": "00:13:22",
+      "quote": "deeper pockets definitely have the advantage for sure",
+      "concepts": [
+        "Commercial Readiness Deposit",
+        "Site Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under PJM's older rules site control was shown once, loosely, at the initial request and could later lapse; the 2022 proposal requires proof at every step, so land options must run for longer periods.",
+      "kind": "fact",
+      "speaker": "Bob Shapiro",
+      "at": "00:14:29",
+      "quote": "now you're gonna have to show it um at every step",
+      "concepts": [
+        "Site Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A withdrawal in a cluster can raise the remaining projects' share of a shared transmission upgrade, or remove the need for the upgrade altogether, so its effect cannot be known in advance.",
+      "kind": "mechanism",
+      "speaker": "Bob Shapiro",
+      "at": "00:15:36",
+      "quote": "they still need to build a hundred million transmission line, your allocation could be higher",
+      "concepts": [
+        "Cluster Restudy",
+        "Network Upgrade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clusters can be fairer than studying projects one by one, because the first project to need a $100 million upgrade could pay all of it while one filing six months later might pay $2 million, in Alexander's example.",
+      "kind": "mechanism",
+      "speaker": "Todd Alexander",
+      "at": "00:16:44",
+      "quote": "I could get stuck footing the bill for the full hundred million",
+      "concepts": [
+        "Participant Funding",
+        "Serial Interconnection Study",
+        "Cluster Study"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC's 2022 proposal asks for commercial evidence before an interconnection agreement, such as a binding term sheet, a sale of at least five years or selection in a utility solicitation, but lets developers pay instead.",
+      "kind": "fact",
+      "speaker": "Bob Shapiro",
+      "at": "00:18:48",
+      "quote": "an executed binding term sheet for a contract based on the sale of the completed facility",
+      "concepts": [
+        "Commercial Readiness Deposit",
+        "Large Generator Interconnection Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under FERC's 2022 proposal a developer without site control could pay $10,000 per MW instead, with a floor of $500,000 and a ceiling of $2 million, on top of study deposits.",
+      "kind": "number",
+      "speaker": "Bob Shapiro",
+      "at": "00:19:59",
+      "quote": "you have to put up $10,000 a megawatt, subject to a floor of $500,000 on the ceiling of $2 million",
+      "concepts": [
+        "Site Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC's 2022 proposal, unlike PJM's, would still let a project suspend for up to three years, but counted from the commercial operation date in its original request, not from a later date.",
+      "kind": "fact",
+      "speaker": "Bob Shapiro",
+      "at": "00:21:00",
+      "quote": "You still get the three year up to three years to suspend, but the three years is based on the COD date you put in your initial request",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC proposed a firm 150-day deadline for interconnection studies with a $500 per day penalty on the transmission provider, where PJM offered only reasonable efforts; Shapiro thinks the penalty is too small.",
+      "kind": "fact",
+      "speaker": "Bob Shapiro",
+      "at": "00:22:10",
+      "quote": "the RTO has to pay $500 a day for delay, um, which doesn't sound like much",
+      "concepts": [
+        "Cluster Study",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC's proposed interconnection rule would not cover ERCOT, which is outside its jurisdiction, but would bind municipal utilities and cooperatives that use the interconnected grid through reciprocity tariffs.",
+      "kind": "fact",
+      "speaker": "Bob Shapiro",
+      "at": "00:02:23",
+      "quote": "FERC doesn't have jurisdiction over ERCOT",
+      "concepts": [
+        "Open Access Transmission Tariff"
+      ],
+      "confidence": "high"
+    }
   ],
   "numbers": [
-    {"metric": "PJM system size, approximate", "value": "about 200,000", "unit": "MW", "as_of": "2022", "region": "PJM", "speaker": "Bob Shapiro", "at": "00:03:25"},
-    {"metric": "Time to post money and prove site control after a PJM study phase, proposed", "value": "30", "unit": "days", "as_of": "2022-07", "region": "PJM", "speaker": "Bob Shapiro", "at": "00:07:31"},
-    {"metric": "Network upgrade allocation below which an existing project gets PJM's fast track, proposed", "value": "5", "unit": "million $", "as_of": "2022-07", "region": "PJM", "speaker": "Bob Shapiro", "at": "00:08:38"},
-    {"metric": "PJM study deposit per project, proposed", "value": "75,000 to 400,000", "unit": "$", "as_of": "2022-07", "region": "PJM", "speaker": "Bob Shapiro", "at": "00:10:54"},
-    {"metric": "Cost increase that allows withdrawal with a refund in PJM, proposed; both tests apply", "value": "more than 20 percent and more than 10,000 $/MW", "unit": null, "as_of": "2022-07", "region": "PJM", "speaker": "Bob Shapiro", "at": "00:12:18"},
-    {"metric": "FERC payment in place of site control, proposed", "value": "10,000, with a floor of 500,000 and a ceiling of 2 million in total", "unit": "$/MW", "as_of": "2022-07", "region": "United States", "speaker": "Bob Shapiro", "at": "00:19:59"},
-    {"metric": "FERC study deposit for projects up to 80 MW, proposed", "value": "35,000 plus 1,000 per MW", "unit": "$", "as_of": "2022-07", "region": "United States", "speaker": "Bob Shapiro", "at": "00:19:59"},
-    {"metric": "FERC study deposit for projects of 80 to 200 MW, proposed", "value": "150,000", "unit": "$", "as_of": "2022-07", "region": "United States", "speaker": "Bob Shapiro", "at": "00:19:59"},
-    {"metric": "FERC study deposit for projects above 200 MW, proposed", "value": "250,000", "unit": "$", "as_of": "2022-07", "region": "United States", "speaker": "Bob Shapiro", "at": "00:19:59"},
-    {"metric": "FERC study deadline, proposed", "value": "150", "unit": "days", "as_of": "2022-07", "region": "United States", "speaker": "Bob Shapiro", "at": "00:22:10"},
-    {"metric": "FERC penalty for late studies, proposed", "value": "500", "unit": "$/day", "as_of": "2022-07", "region": "United States", "speaker": "Bob Shapiro", "at": "00:22:10"}
+    {
+      "metric": "PJM system size, approximate",
+      "value": "about 200,000",
+      "unit": "MW",
+      "as_of": "2022",
+      "region": "PJM",
+      "speaker": "Bob Shapiro",
+      "at": "00:03:25"
+    },
+    {
+      "metric": "Time to post money and prove site control after a PJM study phase, proposed",
+      "value": "30",
+      "unit": "days",
+      "as_of": "2022-07",
+      "region": "PJM",
+      "speaker": "Bob Shapiro",
+      "at": "00:07:31"
+    },
+    {
+      "metric": "Network upgrade allocation below which an existing project gets PJM's fast track, proposed",
+      "value": "5",
+      "unit": "million $",
+      "as_of": "2022-07",
+      "region": "PJM",
+      "speaker": "Bob Shapiro",
+      "at": "00:08:38"
+    },
+    {
+      "metric": "PJM study deposit per project, proposed",
+      "value": "75,000 to 400,000",
+      "unit": "$",
+      "as_of": "2022-07",
+      "region": "PJM",
+      "speaker": "Bob Shapiro",
+      "at": "00:10:54"
+    },
+    {
+      "metric": "Cost increase that allows withdrawal with a refund in PJM, proposed; both tests apply",
+      "value": "more than 20 percent and more than 10,000 $/MW",
+      "unit": null,
+      "as_of": "2022-07",
+      "region": "PJM",
+      "speaker": "Bob Shapiro",
+      "at": "00:12:18"
+    },
+    {
+      "metric": "FERC payment in place of site control, proposed",
+      "value": "10,000, with a floor of 500,000 and a ceiling of 2 million in total",
+      "unit": "$/MW",
+      "as_of": "2022-07",
+      "region": "United States",
+      "speaker": "Bob Shapiro",
+      "at": "00:19:59"
+    },
+    {
+      "metric": "FERC study deposit for projects up to 80 MW, proposed",
+      "value": "35,000 plus 1,000 per MW",
+      "unit": "$",
+      "as_of": "2022-07",
+      "region": "United States",
+      "speaker": "Bob Shapiro",
+      "at": "00:19:59"
+    },
+    {
+      "metric": "FERC study deposit for projects of 80 to 200 MW, proposed",
+      "value": "150,000",
+      "unit": "$",
+      "as_of": "2022-07",
+      "region": "United States",
+      "speaker": "Bob Shapiro",
+      "at": "00:19:59"
+    },
+    {
+      "metric": "FERC study deposit for projects above 200 MW, proposed",
+      "value": "250,000",
+      "unit": "$",
+      "as_of": "2022-07",
+      "region": "United States",
+      "speaker": "Bob Shapiro",
+      "at": "00:19:59"
+    },
+    {
+      "metric": "FERC study deadline, proposed",
+      "value": "150",
+      "unit": "days",
+      "as_of": "2022-07",
+      "region": "United States",
+      "speaker": "Bob Shapiro",
+      "at": "00:22:10"
+    },
+    {
+      "metric": "FERC penalty for late studies, proposed",
+      "value": "500",
+      "unit": "$/day",
+      "as_of": "2022-07",
+      "region": "United States",
+      "speaker": "Bob Shapiro",
+      "at": "00:22:10"
+    }
   ],
   "mental_models": [
-    {"name": "First ready, not first in line", "explanation": "When places in a queue are cheap, the queue fills with options rather than projects. Asking for rising deposits and repeated proof at each gate turns the queue into a test of commitment, at the price of favoring those with capital.", "speaker": "Bob Shapiro", "at": "00:03:25"},
-    {"name": "Shared cost, shared fate", "explanation": "Pooling projects spreads an upgrade that would otherwise fall on the first mover, but it ties each project to its neighbors. One exit can raise the others' bill or remove it.", "speaker": "Bob Shapiro", "at": "00:15:36"}
+    {
+      "name": "First ready, not first in line",
+      "explanation": "When places in a queue are cheap, the queue fills with options rather than projects. Asking for rising deposits and repeated proof at each gate turns the queue into a test of commitment, at the price of favoring those with capital.",
+      "speaker": "Bob Shapiro",
+      "at": "00:03:25"
+    },
+    {
+      "name": "Shared cost, shared fate",
+      "explanation": "Pooling projects spreads an upgrade that would otherwise fall on the first mover, but it ties each project to its neighbors. One exit can raise the others' bill or remove it. The cost-sharing half is Todd Alexander's point, which Shapiro accepts; the dependence half is Shapiro's.",
+      "speaker": "Bob Shapiro",
+      "at": "00:15:36"
+    }
   ],
   "predictions": [
-    {"text": "PJM plans to have its interconnection overhaul accepted by the end of 2022 and in effect from January 1, 2023, though FERC may modify it.", "speaker": "Bob Shapiro", "at": "00:02:23", "quote": "The plan is to get this accepted by the end of the year and into effect in January", "deadline": "2023-01-01"},
-    {"text": "FERC's final interconnection rule will probably not be effective until sometime in 2024.", "speaker": "Bob Shapiro", "at": "00:22:10", "quote": "this final rule to be effective until probably you know, sometime in 2024", "deadline": "2024-12-31"},
-    {"text": "Existing PJM projects that miss the fast track probably will not start their cluster studies until 2025.", "speaker": "Bob Shapiro", "at": "00:09:45", "quote": "you probably won't get to start your studies until 2025", "deadline": "2025"}
+    {
+      "text": "PJM plans to have its interconnection overhaul accepted by the end of 2022 and in effect from January 1, 2023, though FERC may modify it.",
+      "speaker": "Bob Shapiro",
+      "at": "00:02:23",
+      "quote": "The plan is to get this accepted by the end of the year and into effect in January",
+      "deadline": "2023-01-01"
+    },
+    {
+      "text": "FERC's final interconnection rule will probably not be effective until sometime in 2024.",
+      "speaker": "Bob Shapiro",
+      "at": "00:22:10",
+      "quote": "this final rule to be effective until probably you know, sometime in 2024",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "Existing PJM projects that miss the fast track probably will not start their cluster studies until 2025.",
+      "speaker": "Bob Shapiro",
+      "at": "00:09:45",
+      "quote": "you probably won't get to start your studies until 2025",
+      "deadline": "2025"
+    }
   ],
   "disagreements": [
-    {"topic": "Size of the penalty for late studies", "position": "The first-ever penalty is welcome, but $500 a day is too low to force transmission owners to meet deadlines.", "against": "FERC's proposed penalty level", "speaker": "Bob Shapiro", "at": "00:24:25"},
-    {"topic": "Whether a developer controlled its own fate under single studies", "position": "Developers never fully controlled their outcome, even when projects were studied one at a time.", "against": "Todd Alexander's description of the old system as one where it was up to the developer", "speaker": "Bob Shapiro", "at": "00:15:36"}
+    {
+      "topic": "Size of the penalty for late studies",
+      "position": "The first-ever penalty is welcome, but $500 a day is too low to force transmission owners to meet deadlines.",
+      "against": "FERC's proposed penalty level",
+      "speaker": "Bob Shapiro",
+      "at": "00:24:25"
+    },
+    {
+      "topic": "Whether a developer controlled its own fate under single studies",
+      "position": "Developers never fully controlled their outcome, even when projects were studied one at a time.",
+      "against": "Todd Alexander's description of the old system as one where it was up to the developer",
+      "speaker": "Bob Shapiro",
+      "at": "00:15:36"
+    }
   ],
-  "concepts": ["Generator Interconnection", "Interconnection Queue", "First-Ready First-Served Process", "Serial Interconnection Study", "Cluster Study", "Cluster Restudy", "Commercial Readiness Deposit", "Site Control", "Network Upgrade", "Withdrawal Penalty", "Interconnection Facilities Study", "Large Generator Interconnection Agreement", "Participant Funding", "Open Access Transmission Tariff", "Power Purchase Agreement"],
+  "concepts": [
+    "Generator Interconnection",
+    "Interconnection Queue",
+    "First-Ready First-Served Process",
+    "Serial Interconnection Study",
+    "Cluster Study",
+    "Cluster Restudy",
+    "Commercial Readiness Deposit",
+    "Site Control",
+    "Network Upgrade",
+    "Withdrawal Penalty",
+    "Interconnection Facilities Study",
+    "Large Generator Interconnection Agreement",
+    "Participant Funding",
+    "Open Access Transmission Tariff",
+    "Power Purchase Agreement"
+  ],
   "new_concepts": [],
   "entities": [
-    {"name": "PJM Interconnection", "kind": "market"},
-    {"name": "Electric Reliability Council of Texas", "kind": "market"},
-    {"name": "Federal Energy Regulatory Commission", "kind": "agency"},
-    {"name": "Norton Rose Fulbright", "kind": "company"},
-    {"name": "Public Service Company of Colorado", "kind": "company"},
-    {"name": "Bob Shapiro", "kind": "person"},
-    {"name": "Todd Alexander", "kind": "person"},
-    {"name": "FERC 2022 Notice of Proposed Rulemaking on Generator Interconnection", "kind": "law"}
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "Public Service Company of Colorado",
+      "kind": "company"
+    },
+    {
+      "name": "Bob Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Alexander",
+      "kind": "person"
+    },
+    {
+      "name": "FERC 2022 Notice of Proposed Rulemaking on Generator Interconnection",
+      "kind": "law"
+    }
   ],
   "references": [
-    {"kind": "other", "title": "PJM filing to reform its interconnection process (2022)", "author": "PJM", "at": "00:01:14"},
-    {"kind": "other", "title": "FERC notice of proposed rulemaking on generator interconnection (2022)", "author": "FERC", "at": "00:02:23"}
+    {
+      "kind": "other",
+      "title": "PJM filing to reform its interconnection process (2022)",
+      "author": "PJM",
+      "at": "00:01:14"
+    },
+    {
+      "kind": "other",
+      "title": "FERC notice of proposed rulemaking on generator interconnection (2022)",
+      "author": "FERC",
+      "at": "00:02:23"
+    }
   ],
   "open_questions": [
     "How much more money must a PJM developer put at risk than before? Shapiro had not made the comparison, but said it is substantially more at every level.",

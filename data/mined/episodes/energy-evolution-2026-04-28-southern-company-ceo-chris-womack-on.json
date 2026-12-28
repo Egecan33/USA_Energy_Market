@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-evolution-2026-04-28-southern-company-ceo-chris-womack-on",
   "one_liner": "Southern Company CEO Chris Womack argues that a vertically integrated utility can make data center growth benefit existing customers through negotiated contracts, and calls PJM's price caps the sign of a failed market.",
-  "summary": "Dan Testa interviewed Southern Company CEO Chris Womack in March 2026, so this is the utility's own case. Womack says the Iran war had minimal effect on the company and that Henry Hub prices stayed stable. Southern raised its five-year capital plan to $81 billion and received a Department of Energy loan package that Testa puts at $26.5 billion; Womack says the loans support similar projects and save customers about $7 billion over their life. His central claim is that growth helps existing customers. Southern has no formal large load tariff and negotiates each data center contract so that no cost or risk moves to other customers. About 10 GW of large load contracts had been signed at the time of the fourth quarter call, and more than 3 GW since. The pipeline grew from about 50 to 75 GW, but he says much of that is customers shopping in several places and will not all be built. Asked about market structure, he admits bias and says PJM's caps and collars show a market that has failed, while an integrated utility offers certainty. He is confident that the industry can meet demand, and ties it to winning the AI race against China. On coal, plants due to retire within a couple of years will now run into the next decade, which he calls compatible with clean air because the company meets its compliance targets. He wants more large and small reactors. Testa closes by noting that defending the integrated model is Womack's job, and that forecasts will change.",
-  "why_it_matters": "It gives the scale of one large utility's bet on data centers and shows how far a pipeline can stand above signed contracts: 75 GW of interest against a little over 13 GW signed. Womack's claim that growth helps keep bills low rests on private contracts for which he gives no figures, so rate cases will show whether it holds.",
+  "summary": "Dan Testa interviewed Southern Company CEO Chris Womack in March 2026, so this is the utility's own case. Womack says the Iran war had minimal effect on the company and that Henry Hub prices stayed stable. Southern raised its five-year capital plan to $81 billion and received a Department of Energy loan package that Testa puts at $26.5 billion; Womack says the loans support similar projects and save customers about $7 billion over their life. His central claim is that growth helps existing customers. Southern has no formal large load tariff and negotiates each data center contract so that no cost or risk moves to other customers. About 10 GW of large load contracts had been signed at the time of the fourth quarter call, and more than 3 GW since. The pipeline grew from about 50 to 75 GW, but he says much of that is customers shopping in several places and will not all be built. Asked about market structure, he admits bias and says PJM's caps and collars show a market that has failed, while an integrated utility offers certainty. He is confident that the industry can meet demand, and ties it to winning the AI race against China. On emissions, he says a utility can keep the air clean and meet demand at the same time, and points to compliance targets the company has met. Coal plants due to retire within a couple of years will now run into the next decade. He wants more large and small reactors. Testa closes by noting that defending the integrated model is Womack's job, and that forecasts will change.",
+  "why_it_matters": "It gives the scale of one large utility's bet on data centers and shows how far a pipeline can stand above signed contracts: 75 GW of interest against a little over 13 GW signed. Womack's claim that growth helps keep bills low rests on privately negotiated contracts for which he gives no figures.",
   "signal": 3,
   "pillars": [
     "utilities-finance",
@@ -205,12 +205,23 @@
       "confidence": "high"
     },
     {
-      "text": "Womack says a utility can meet growing demand and emission rules at the same time, and measures this by compliance with the requirements placed on the company rather than by a carbon goal.",
+      "text": "Womack says a utility can meet growing demand and emission rules at the same time, and points to the targets and compliance requirements the company has met. He names no emission goal of his own.",
       "kind": "opinion",
       "speaker": "Chris Womack",
       "at": "00:16:58",
       "quote": "We've met all the targets, we've met all the compliance requirements that have been placed on us",
       "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Womack is confident that the US power industry can build enough to meet the growth in electricity demand, but says some regulatory constructs will have to shift and ties the effort to winning the AI race as a national goal.",
+      "kind": "opinion",
+      "speaker": "Chris Womack",
+      "at": "00:14:50",
+      "quote": "There will have to be adjustments to recognize and meet this growing demand, but I'm confident of the industry's ability to respond to this moment",
+      "concepts": [
+        "Load Growth"
+      ],
       "confidence": "medium"
     },
     {
@@ -329,13 +340,13 @@
   "mental_models": [
     {
       "name": "Pipeline is interest, contracts are load",
-      "explanation": "Read a utility's data center numbers in layers: total interest, late-stage talks and signed agreements. The first layer counts the same project in several territories, so only the last layer should drive building plans.",
+      "explanation": "Read a utility's data center numbers in layers: total interest, late-stage talks and signed agreements. The first layer counts projects that are being shopped in several territories, so Southern risk-adjusts it and expects only part of it to turn into contracts.",
       "speaker": "Chris Womack",
       "at": "00:09:03"
     },
     {
-      "name": "Growth spreads fixed costs only if the contract says so",
-      "explanation": "New large customers help existing ones when their price covers what they cause and adds something toward shared costs. Womack treats the contract, its price and its risk terms, as the place where that is decided.",
+      "name": "Growth helps existing customers through the contract",
+      "explanation": "Womack treats the negotiated contract, its price and its structure, as the place where growth is made to benefit existing customers: new large loads pay their fair share and no risk is spread to other customer classes.",
       "speaker": "Chris Womack",
       "at": "00:05:48"
     }

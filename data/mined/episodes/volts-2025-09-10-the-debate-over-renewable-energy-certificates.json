@@ -1,7 +1,7 @@
 {
   "episode_id": "volts-2025-09-10-the-debate-over-renewable-energy-certificates",
   "one_liner": "Two market insiders argue that making hourly, local matching of renewable certificates mandatory could push companies away from the long-term contracts that get projects built, and want impact disclosed instead.",
-  "summary": "David Roberts discusses the first major revision in a decade of the Greenhouse Gas Protocol's electricity rules with Michael Leggett of Ever.green, which sells renewable energy certificates (RECs), and Peggy Kellen of the Center for Resource Solutions, who sits on the working group in her own capacity. The voluntary US market is large: Leggett puts it at over 300,000 buyers. About 800 of them use long-term contracts, and those account for about half the volume and, in his view, most of the impact. Spot purchases, by contrast, do little to get anything new built. Critics call the system inaccurate because a certificate can come from any time and place. Both guests reply that nobody can claim physical delivery, so finer matching does not make a usage claim true, and that accuracy should be about emissions. The 24/7 camp led by Google would match each certificate to the hour and grid of use. Leggett says this makes long contracts harder, because a company could no longer pool load across regions and would hold surplus certificates in some hours, so buyers would wait for the spot market. He argues that models showing lower emissions assume additionality and high participation that the draft does not require. Kellen says a mandate now might push important voluntary buyers out, though she supports more granular data. The rival idea, emissionality, would credit certificates by emissions avoided. The working group backed taking that forward by a wider margin than hourly matching, yet the protocol's board dropped it from the public draft, which Leggett calls an enormous mistake. Both prefer disclosure of time, place and impact, with recognition programs built on top.",
+  "summary": "David Roberts discusses the first major revision in a decade of the Greenhouse Gas Protocol's electricity rules with Michael Leggett of Ever.green, which sells renewable energy certificates (RECs), and Peggy Kellen of the Center for Resource Solutions, who sits on the working group in her own capacity. The voluntary US market is large: Leggett puts it at over 300,000 buyers. About 800 of them use long-term contracts, and those account for about half the volume and, in his view, most of the impact. Spot purchases, by contrast, do little to get anything new built. Critics call the system inaccurate because a certificate can come from any time and place. Both guests reply that nobody can claim physical delivery, so finer matching does not make a usage claim true; Leggett adds that accuracy should be about emissions. The 24/7 camp led by Google would match each certificate to the hour and grid of use. Leggett says this makes long contracts harder, because a company could no longer pool load across regions and would hold surplus certificates in some hours, so buyers would wait for the spot market. He argues that models showing lower emissions assume additionality and high participation that the draft does not require. Kellen says a mandate now might push important voluntary buyers out, though she supports more granular data. The rival idea, emissionality, would credit certificates by emissions avoided. Leggett says the working group backed taking a broader version, consequential impact accounting, to public comment by a wider margin than hourly matching, yet the protocol's board dropped it, which he calls an enormous mistake. Both prefer disclosure of time, place and impact, with recognition programs built on top.",
   "why_it_matters": "The rule decides what counts as clean power in corporate reports, and through that which contracts companies sign. The practical test the episode offers is whether a rule makes long-term offtake easier or harder, since that is what lenders to new projects look at. Leggett's company earns its living from long-term certificate deals, and no one from the 24/7 side was on the episode; Roberts presented that case himself.",
   "signal": 4,
   "pillars": [
@@ -40,7 +40,7 @@
     {
       "at": "p0044",
       "title": "Is the system inaccurate",
-      "summary": "The guests say physical use can never be claimed, so accuracy should mean emissions impact."
+      "summary": "Both guests say physical use can never be claimed; Leggett says accuracy should mean emissions impact."
     },
     {
       "at": "p0058",
@@ -107,7 +107,7 @@
       "confidence": "medium"
     },
     {
-      "text": "A company's most useful act in the certificate market is to reduce project risk: a 10 to 20 year commitment to buy at agreed terms helps lenders and investors decide to fund a 25 to 30 year asset, while a one-time spot purchase does much less.",
+      "text": "One of the most useful things a company can do in the certificate market is to reduce project risk: a 10 to 20 year commitment to buy at agreed terms helps lenders and investors decide to fund a 25 to 30 year asset, while a one-time spot purchase does much less.",
       "kind": "mechanism",
       "speaker": "Michael Leggett",
       "at": "p0037",
@@ -315,6 +315,30 @@
         "Power Purchase Agreement",
         "Unbundled Renewable Energy Certificate",
         "Voluntary Green Power Procurement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Leggett thinks more US certificates now move through power purchase agreements than not, a line crossed only recently, and he says this happened with very little incentive.",
+      "kind": "fact",
+      "speaker": "Michael Leggett",
+      "at": "p0110",
+      "quote": "more RECs are going through PPAs than not in the US",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Kellen prefers a commitment to frequent updates of the protocol over a fixed phase-in schedule: once every tracking system issues hourly certificates that customers can easily buy, the standard could move toward hourly matching.",
+      "kind": "opinion",
+      "speaker": "Peggy Kellen",
+      "at": "p0117",
+      "quote": "then maybe it's not a feasibility issue and it's a non-issue and we can move towards that level of matching",
+      "concepts": [
+        "Hourly Matching",
+        "Granular Certificate"
       ],
       "confidence": "medium"
     }

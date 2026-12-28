@@ -76,7 +76,11 @@
       "speaker": "John Tsoukalis",
       "at": "p0006",
       "quote": "our estimate of operational benefits from being part of a regional wholesale market for power",
-      "concepts": ["Regional Transmission Organization", "Security-Constrained Unit Commitment", "Security-Constrained Economic Dispatch"],
+      "concepts": [
+        "Regional Transmission Organization",
+        "Security-Constrained Unit Commitment",
+        "Security-Constrained Economic Dispatch"
+      ],
       "confidence": "medium"
     },
     {
@@ -85,7 +89,10 @@
       "speaker": "John Tsoukalis",
       "at": "p0006",
       "quote": "they could save almost $200 million a year by creating a similar market in the Southeast",
-      "concepts": ["Regional Transmission Organization", "Power Pooling"],
+      "concepts": [
+        "Regional Transmission Organization",
+        "Power Pooling"
+      ],
       "confidence": "medium"
     },
     {
@@ -94,7 +101,11 @@
       "speaker": "Andrew Levitt",
       "at": "p0010",
       "quote": "that's really nothing to do with the policy outlook in PJM. It's just about weather",
-      "concepts": ["Power Pooling", "Resource Adequacy", "Winter Storm Elliott"],
+      "concepts": [
+        "Power Pooling",
+        "Resource Adequacy",
+        "Winter Storm Elliott"
+      ],
       "confidence": "high"
     },
     {
@@ -103,7 +114,10 @@
       "speaker": "John Tsoukalis",
       "at": "p0008",
       "quote": "these kinds of regional markets work best when you have larger footprints",
-      "concepts": ["Power Pooling", "Regional Transmission Organization"],
+      "concepts": [
+        "Power Pooling",
+        "Regional Transmission Organization"
+      ],
       "confidence": "high"
     },
     {
@@ -112,7 +126,11 @@
       "speaker": "John Tsoukalis",
       "at": "p0017",
       "quote": "resource adequacy market would give you exactly the same benefits we studied",
-      "concepts": ["Day-Ahead Market", "Resource Adequacy", "Power Pooling"],
+      "concepts": [
+        "Day-Ahead Market",
+        "Resource Adequacy",
+        "Power Pooling"
+      ],
       "confidence": "medium"
     },
     {
@@ -121,7 +139,22 @@
       "speaker": "John Tsoukalis",
       "at": "p0017",
       "quote": "It's been 25 years since any state has moved all the way from the traditional vertically integrated model to a fully deregulated one",
-      "concepts": ["Electricity Restructuring", "Vertically Integrated Utility"],
+      "concepts": [
+        "Electricity Restructuring",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Brattle recommended that South Carolina pass a law with broad principles and leave the choice of reform to the Public Service Commission after a public hearing.",
+      "kind": "fact",
+      "speaker": "John Tsoukalis",
+      "at": "p0018",
+      "quote": "create a process and empower the PSC to have a public hearing on it and let the PSC decide what is the best way forward",
+      "concepts": [
+        "Public Utility Commission",
+        "Electricity Restructuring"
+      ],
       "confidence": "high"
     },
     {
@@ -130,7 +163,11 @@
       "speaker": "Andrew Levitt",
       "at": "p0020",
       "quote": "RTOs are perfectly compatible with the traditional cost-of-service regulation model for utilities",
-      "concepts": ["Regional Transmission Organization", "Cost-of-Service Regulation", "Vertically Integrated Utility"],
+      "concepts": [
+        "Regional Transmission Organization",
+        "Cost-of-Service Regulation",
+        "Vertically Integrated Utility"
+      ],
       "confidence": "high"
     },
     {
@@ -139,7 +176,11 @@
       "speaker": "Andrew Levitt",
       "at": "p0021",
       "quote": "I'm saving a bunch of money on capacity because now I'm getting a share of PJM summer capacity peak",
-      "concepts": ["Coincident Peak", "Resource Adequacy", "Electric Cooperative"],
+      "concepts": [
+        "Coincident Peak",
+        "Resource Adequacy",
+        "Electric Cooperative"
+      ],
       "confidence": "medium"
     },
     {
@@ -148,7 +189,9 @@
       "speaker": "Andrew Levitt",
       "at": "p0022",
       "quote": "the super spot market of 15-minute and faster trades, but it's automatically matching buyers and sellers",
-      "concepts": ["Power Pooling"],
+      "concepts": [
+        "Power Pooling"
+      ],
       "confidence": "medium"
     },
     {
@@ -157,7 +200,9 @@
       "speaker": "John Tsoukalis",
       "at": "p0024",
       "quote": "you can't really do retail choice unless you have competitive wholesale markets that are working already",
-      "concepts": ["Retail Choice"],
+      "concepts": [
+        "Retail Choice"
+      ],
       "confidence": "high"
     },
     {
@@ -166,7 +211,10 @@
       "speaker": "John Tsoukalis",
       "at": "p0027",
       "quote": "most residential customers are still on the provider of last resort, the incumbent utility",
-      "concepts": ["Retail Choice", "Default Service"],
+      "concepts": [
+        "Retail Choice",
+        "Default Service"
+      ],
       "confidence": "medium"
     },
     {
@@ -175,7 +223,12 @@
       "speaker": "John Tsoukalis",
       "at": "p0029",
       "quote": "you got to make sure that they're not leaving behind a bunch of costs for everyone else to pay for",
-      "concepts": ["Retail Choice", "Exit Fee", "Cost Shifting", "Stranded Cost"],
+      "concepts": [
+        "Retail Choice",
+        "Exit Fee",
+        "Cost Shifting",
+        "Stranded Cost"
+      ],
       "confidence": "high"
     },
     {
@@ -184,7 +237,10 @@
       "speaker": "Andrew Levitt",
       "at": "p0034",
       "quote": "the energy hedge cost is on the order of 10% or more on the energy side",
-      "concepts": ["Demand Response", "Retail Choice"],
+      "concepts": [
+        "Demand Response",
+        "Retail Choice"
+      ],
       "confidence": "low"
     },
     {
@@ -193,7 +249,9 @@
       "speaker": "Andrew Levitt",
       "at": "p0042",
       "quote": "If the marginal price is zero, any load – what that means, I mean, by definition is any load facing that that price can increase their consumption",
-      "concepts": ["Locational Marginal Pricing"],
+      "concepts": [
+        "Locational Marginal Pricing"
+      ],
       "confidence": "high"
     },
     {
@@ -202,7 +260,10 @@
       "speaker": "Andrew Levitt",
       "at": "p0043",
       "quote": "we should recognize that the long-term contracts exist. And we should encourage that and have designs that recognize and encourage that",
-      "concepts": ["Power Purchase Agreement", "Locational Marginal Pricing"],
+      "concepts": [
+        "Power Purchase Agreement",
+        "Locational Marginal Pricing"
+      ],
       "confidence": "medium"
     },
     {
@@ -211,7 +272,9 @@
       "speaker": "John Tsoukalis",
       "at": "p0045",
       "quote": "There's tremendous competitive benefits that have come from the wholesale market just because everything is transparent",
-      "concepts": ["Locational Marginal Pricing"],
+      "concepts": [
+        "Locational Marginal Pricing"
+      ],
       "confidence": "medium"
     },
     {
@@ -220,7 +283,10 @@
       "speaker": "Andrew Levitt",
       "at": "p0057",
       "quote": "they had a shared-savings approach",
-      "concepts": ["Locational Marginal Pricing", "Power Pooling"],
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Power Pooling"
+      ],
       "confidence": "medium"
     },
     {
@@ -229,7 +295,10 @@
       "speaker": "John Tsoukalis",
       "at": "p0052",
       "quote": "I think there is a little bit of a give-an-inch-take-a-mile mentality that probably infiltrates some of this discussion",
-      "concepts": ["Electricity Restructuring", "Vertically Integrated Utility"],
+      "concepts": [
+        "Electricity Restructuring",
+        "Vertically Integrated Utility"
+      ],
       "confidence": "low"
     }
   ],
@@ -298,7 +367,7 @@
     },
     {
       "name": "Start at the beginning of the path",
-      "explanation": "Reforms depend on each other: shared operation first, then wholesale competition, then choices about retail. Skipping ahead fails because later steps rely on prices that the earlier ones create.",
+      "explanation": "Reforms depend on each other: shared operation first, then wholesale competition, then choices about retail. Skipping ahead does not work, because retail choice needs a competitive wholesale market that is already working.",
       "speaker": "John Tsoukalis",
       "at": "p0024"
     },
@@ -371,26 +440,78 @@
     {
       "name": "Power Pooling",
       "definition": "An arrangement in which several utilities share generation, reserves or dispatch over a wide area to lower cost and the capacity each must hold, with or without a regional transmission organization.",
-      "aliases": ["power pool", "regional pooling", "joint dispatch arrangement"]
+      "aliases": [
+        "power pool",
+        "regional pooling",
+        "joint dispatch arrangement"
+      ]
     }
   ],
   "entities": [
-    { "name": "The Brattle Group", "kind": "company" },
-    { "name": "PJM", "kind": "market" },
-    { "name": "Southeast Energy Exchange Market", "kind": "market" },
-    { "name": "Energy Imbalance Market", "kind": "market" },
-    { "name": "Extended Day-Ahead Market", "kind": "market" },
-    { "name": "Southwest Power Pool", "kind": "market" },
-    { "name": "Western Resource Adequacy Program", "kind": "organization" },
-    { "name": "South Carolina Act 187", "kind": "law" },
-    { "name": "Santee Cooper", "kind": "company" },
-    { "name": "Duke Energy", "kind": "company" },
-    { "name": "East Kentucky Power Cooperative", "kind": "company" },
-    { "name": "Winter Storm Elliott", "kind": "event" },
-    { "name": "William Hogan", "kind": "person" },
-    { "name": "John Tsoukalis", "kind": "person" },
-    { "name": "Andrew Levitt", "kind": "person" },
-    { "name": "Bryan Lee", "kind": "person" }
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Southeast Energy Exchange Market",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Imbalance Market",
+      "kind": "market"
+    },
+    {
+      "name": "Extended Day-Ahead Market",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Western Resource Adequacy Program",
+      "kind": "organization"
+    },
+    {
+      "name": "South Carolina Act 187",
+      "kind": "law"
+    },
+    {
+      "name": "Santee Cooper",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "East Kentucky Power Cooperative",
+      "kind": "company"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "William Hogan",
+      "kind": "person"
+    },
+    {
+      "name": "John Tsoukalis",
+      "kind": "person"
+    },
+    {
+      "name": "Andrew Levitt",
+      "kind": "person"
+    },
+    {
+      "name": "Bryan Lee",
+      "kind": "person"
+    }
   ],
   "references": [
     {
