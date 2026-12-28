@@ -229,11 +229,11 @@ Five of the six put a soft reserve requirement inside the dispatch, so a shortag
 | Market | Curve shape | Top reserve price in the rule | Additive across products? | Energy offer cap | Source date |
 |---|---|---|---|---|---|
 | ERCOT | Sloped per product, together equal to a fixed AORDC above 3,000 MW | Reserve prices capped at VOLL, \$5,000 | Co-optimized | \$5,000 day-ahead, \$2,000 real-time | Nodal Protocols 2026-12-01. Corrected 2026-12-28 |
-| PJM | 2 steps per service | \$850; sync price capped at \$1,700 | Yes, capped | \$2,000 | M11 Rev. 137, 2026-07-28 |
+| PJM | 2 steps per service | \$850; sync price capped at \$1,700 | Yes, capped | \$2,000 | M11 Rev. 138, 2026-12-01 |
 | MISO | Flat \$600 from the requirement down to the MSSC; below it $35{,}000\times$ LOLP, held between \$1,100 and \$6,000. Corrected 2026-12-28 | \$6,000 ORDC; LMP cap \$10,000 | Yes, sum capped at VOLL | \$1,000, up to \$2,000 if verified | Schedule 28 (46.0.0), 2026-08-04; BPM-002-r27, 2026-09-30 |
 | NYISO | Steps by location | \$750 NYCA 30-min and 10-min, \$775 spin | Yes, cascaded | not read | MST pages 2026-09-16 |
 | ISO-NE | Constants (RCPF) | \$1,500 ten-minute | Yes, cascaded | not read | MR1 pages 2026-11-01 |
-| SPP | Factor × cap | \$1,100 contingency; \$600 regulation | Yes, stated as additive | \$1,000 safety net; \$2,000 virtual | Protocols v120, 2026-10-16 |
+| SPP | Factor × cap | \$1,100 contingency; \$600 regulation | Yes, stated as additive | \$1,000 safety net; \$2,000 virtual | Protocols v121, 2026-11-03 |
 | CAISO | Not confirmed | Not confirmed | Not confirmed | Not confirmed | Tariff unreachable |
 
 Sources in each calculation below. FERC requires the trigger everywhere it has jurisdiction: "Each Commission-approved independent system operator and regional transmission organization must trigger shortage pricing for any interval in which a shortage of energy or operating reserves is indicated during the pricing of resources for that interval" **[P]** — [18 CFR 35.28(g)(1)(iv)(A)](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-18?part=35&section=35.28).
@@ -242,7 +242,7 @@ Sources in each calculation below. FERC requires the trigger everywhere it has j
 
 #### Calculation 2.1: PJM reserve penalty factors and shortage LMP
 
-1. **What it produces, who pays.** Three prices every five minutes: SRMCP (synchronized), NSRMCP (non-synchronized), SecRMCP (30-minute secondary). Assigned resources are paid the clearing price where they are located **[P]** — [PJM Manual 11 Rev. 137, section 4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf). Charges and lost opportunity cost credits follow Manual 28 sections 6, 7 and 19 **[P]** — [PJM Manual 28 Rev. 104](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf). The LMP rises through the same shadow prices.
+1. **What it produces, who pays.** Three prices every five minutes: SRMCP (synchronized), NSRMCP (non-synchronized), SecRMCP (30-minute secondary). Assigned resources are paid the clearing price where they are located **[P]** — [PJM Manual 11 Rev. 138, section 4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf). Charges and lost opportunity cost credits follow Manual 28 sections 6, 7 and 19 **[P]** — [PJM Manual 28 Rev. 105](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf). The LMP rises through the same shadow prices.
 
 2. **Formula** **[P]** — [M11 sections 2.8, 2.9, 4.3, 4.3.3, 4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf).
 
@@ -291,7 +291,7 @@ $$
 
 #### Calculation 2.2: MISO ORDC and the other reserve demand curves
 
-1. **What it produces, who pays.** MCPs for Regulating, Spinning and Supplemental Reserve, Up and Down Ramp Capability and Short-Term Reserve, for each Reserve Zone and dispatch interval. Under scarcity, "the Demand Curve sets the price and the supply curve determines the amount supplied". Settlement in the Market Settlements guide: amounts are paid to the Asset Owner and costs distributed by the Cost Distribution charge types **[P]** — [BPM-002-r26 section 5.2](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), [MS-OP-029-r59, effective 2026-07-01](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip).
+1. **What it produces, who pays.** MCPs for Regulating, Spinning and Supplemental Reserve, Up and Down Ramp Capability and Short-Term Reserve, for each Reserve Zone and dispatch interval. Under scarcity, "the Demand Curve sets the price and the supply curve determines the amount supplied". Settlement in the Market Settlements guide: amounts are paid to the Asset Owner and costs distributed by the Cost Distribution charge types **[P]** — [BPM-002-r27 section 5.2](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), [MS-OP-029-r61, effective 2026-11-11](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip).
 
 2. **Formula** **[P]** — [Tariff Schedule 28](https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf) Section III (46.0.0, effective 2026-08-04) for the curve, BPM-002-r27 section 5.2.3 for the price sums. The cases form is how I write the prose rule. Corrected 2026-12-28: LOLP enters only below the MSSC. The earlier version took the higher of \$600 and $35{,}000\times$ LOLP between the MSSC and the requirement, where the tariff sets a flat \$600. The tariff names the LOLP curve but prints no table; MISO charted it in its [filing of 2026-06-01, PDF p. 18](https://cdn.misoenergy.org/2026-06-01%20Docket%20No.%20ER26-2705-000761282.pdf).
 
@@ -325,7 +325,7 @@ $$
 | System VOLL | \$35,000, ORDC scaling, from a composite \$36,888 | \$/MWh |
 | $MSSC$ | Most severe single contingency | MW |
 
-3. **Source and wording.** "There are two kinds of Value of Lost Load: (1) Value of Lost Load – Pricing (Pricing VOLL), which defaults to \$10,000/MWh to be used as a price cap and an administrative price; and (2) Value of Lost Load - System (System VOLL) which shall be equal to \$35,000/MWh to be used to scale the ORDC." Circuit breakers cut Pricing VOLL to \$5,000 after four hours of EEA3 load shedding or when shortage persists at the day-ahead close, then to \$2,000 at a further close. The \$600 step is the \$500 minimum Tier I emergency floor plus the \$100 contingency reserve offer cap. Revision r26, effective 2025-09-30, says it "contains updates for VOLL and UDE" **[P]** — [BPM-002-r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip). The monitor confirms that MISO reformed the curves "to reflect a value of lost load of \$35,000 per MWh, capped at \$10,000 per MWh for deep shortages" **[S]** — [MISO IMM, 2025 State of the Market](https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf).
+3. **Source and wording.** "There are two kinds of Value of Lost Load: (1) Value of Lost Load – Pricing (Pricing VOLL), which defaults to \$10,000/MWh to be used as a price cap and an administrative price; and (2) Value of Lost Load - System (System VOLL) which shall be equal to \$35,000/MWh to be used to scale the ORDC." Circuit breakers cut Pricing VOLL to \$5,000 after four hours of EEA3 load shedding or when shortage persists at the day-ahead close, then to \$2,000 at a further close. The \$600 step is the \$500 minimum Tier I emergency floor plus the \$100 contingency reserve offer cap. Revision r26, effective 2025-09-30, brought them in ("updates for VOLL and UDE"), and r27, effective 2026-09-30, keeps them **[P]** — [BPM-002-r27, section 5.2.1, PDF pp. 208-209](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip). The monitor confirms that MISO reformed the curves "to reflect a value of lost load of \$35,000 per MWh, capped at \$10,000 per MWh for deep shortages" **[S]** — [MISO IMM, 2025 State of the Market](https://www.potomaceconomics.com/wp-content/uploads/2026/07/2025-State-of-the-Market-Report.pdf).
 
    Two errors in the document set, so nobody copies them. Attachment D section 7.3.7 still says VOLL "is currently set at \$3,500 per MWh". Section 5.2.2.1 gives the minimum Tier II floor as \$1,100 in one sentence where section 5.2 gives \$1,000; \$1,000 plus \$100 is what yields the \$1,100 step **[P]** — same zip.
 
@@ -483,7 +483,7 @@ $$
 
 #### Calculation 2.5: SPP scarcity pricing
 
-1. **What it produces, who pays.** Demand curve prices for Contingency Reserve, Regulation-Up, Regulation-Down, Ramp Capability Up and Down, and Uncertainty Reserve, in both DA Market and RTBM, on a Balancing Authority Area or Reserve Zone basis **[P]** — [SPP Integrated Marketplace Protocols v120, 2026-10-16, section 4.1.5](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip).
+1. **What it produces, who pays.** Demand curve prices for Contingency Reserve, Regulation-Up, Regulation-Down, Ramp Capability Up and Down, and Uncertainty Reserve, in both DA Market and RTBM, on a Balancing Authority Area or Reserve Zone basis **[P]** — [SPP Integrated Marketplace Protocols v121, 2026-11-03, section 4.1.5](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip).
 
 2. **Formula** **[P]** — sections 4.1.5, 4.1.5.2, 4.1.5.3, 8.2.5.
 
@@ -567,7 +567,7 @@ $$
 | 2026-09-16 | NYISO | Rate Schedule 3 and 4 pages carry this date, docket ER25-2382-002; the monitor said in May 2026 that uncertainty reserves were planned for 2026 under Balancing Intermittency | [P] MST; [S] MMU |
 | 2026-10-16 | SPP | Protocols version 120 | [P] Protocols |
 | 2026-11-01 | ISO-NE | Market Rule 1 pages carry this date, docket ER26-105-000. I did not determine what that docket changed | [P] MR1 |
-| 2026-12-01 | PJM | Regulation Phase 2 now planned, delayed from 2026-10-01 | [P] IMM Q2 2026 |
+| 2026-12-01 | PJM | Regulation Phase 2 in force: RegUp and RegDn, delayed from 2026-10-01. Updated 2026-12-28 | [P] M11 Rev. 138, M28 Rev. 105; IMM Q2 2026 |
 
 #### Live endpoint tests, 2026-11-01, about 21:30 Istanbul time
 
@@ -620,7 +620,7 @@ A unit that can sell a MW as energy or as reserve must earn the same either way,
 
 #### Calculation 3.1: the opportunity cost identity
 
-1. **What it produces, who pays.** One solve gives both the LMP and the reserve prices, so no separate lost opportunity payment is needed for marginal units. MISO states this directly: "The recovery of both Offered cost and Opportunity Costs via Market Clearing Prices is inherent in the simultaneously co-optimized SCED and SCED-Pricing formulations; thus, the separate calculation of Opportunity Costs is unnecessary" **[P]** — [BPM-002-r26, section 5.2](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip).
+1. **What it produces, who pays.** One solve gives both the LMP and the reserve prices, so no separate lost opportunity payment is needed for marginal units. MISO states this directly: "The recovery of both Offered cost and Opportunity Costs via Market Clearing Prices is inherent in the simultaneously co-optimized SCED and SCED-Pricing formulations; thus, the separate calculation of Opportunity Costs is unnecessary" **[P]** — [BPM-002-r27, section 5.2](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip).
 
 2. **Formula.** Single location, one reserve product, stepped shortage. Dual variables in brackets.
 
@@ -736,7 +736,7 @@ Two regimes from E3 show why it is tested only on units strictly inside their li
 ## How is regulation paid: capacity and mileage under FERC Order 755, performance scores, and the PJM regulation market redesign?
 
 ### Takeaway
-Order 755 requires a capacity payment that includes the marginal unit's opportunity cost plus a performance payment for service actually provided; PJM, NYISO, MISO and SPP each implement it differently, ISO-NE's and CAISO's rules could not be read, and Turkey pays SFK capacity with an energy refund and no mileage. PJM removed RegA and RegD on 2025-10-01, and separate up and down markets, first set for 2026-10-01, are now planned for **2026-12-01**, so they are not live today.
+Order 755 requires a capacity payment that includes the marginal unit's opportunity cost plus a performance payment for service actually provided; PJM, NYISO, MISO and SPP each implement it differently, ISO-NE's and CAISO's rules could not be read, and Turkey pays SFK capacity with an energy refund and no mileage. PJM removed RegA and RegD on 2025-10-01 and has bought separate up and down products since **2026-12-01**, first set for 2026-10-01 (updated 2026-12-28).
 
 ### Cited Findings
 
@@ -769,11 +769,11 @@ $$
 
 7. **Closest Turkish calculation.** SFK capacity, Art. 26 and 27. Same first term, no second term.
 
-#### Calculation 4.2: PJM regulation today (Phase 1 rules, since 2025-10-01)
+#### Calculation 4.2: PJM regulation (one product from 2025-10-01 to 2026-11-30, RegUp and RegDn since 2026-12-01)
 
-1. **What it produces, who pays.** RMCP, RMMCP and RMCCP every five minutes, in \$/MW. Resources earn credits on assigned MW scaled by performance. "Cost of Regulation service is charged to the Load Serving Entity's real-time load ratio share" **[P]** — [M11 Rev. 137, section 3.10](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf). The half-hourly requirement is 550 effective MW nonramp, 650 shoulder, 750 ramp; the weighted clearing price was \$136.40 per MW and total cost \$138.61 per MW in January to June 2026 **[P]** — [IMM Q2 2026, section 10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf).
+1. **What it produces, who pays.** RMCP, RMMCP and RMCCP every five minutes, in \$/MW. Resources earn credits on assigned MW scaled by performance. "Cost of Regulation is charged by product to the Load Serving Entity's real-time load ratio share" **[P]** — [M11 Rev. 138, section 3.10, PDF p. 111](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf). Since 2026-12-01 each product has its own requirement, offers, clearing, prices, score and mileage ratio, so the formulas below run once per product; only the lost opportunity cost credit is one sum per resource, and self-scheduled regulation gets none. Capability and mileage credits are charged by obligation share per product, lost opportunity cost credits by share of net purchases **[P]**, [M28 Rev. 105, sections 4.1 to 4.3, PDF pp. 32-43](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf). Updated 2026-12-28. From 2025-10-01 to 2026-11-30 there was one product. Its half-hourly requirement was 550 effective MW nonramp, 650 shoulder, 750 ramp; the weighted clearing price was \$136.40 per MW and total cost \$138.61 per MW in January to June 2026 **[P]** — [IMM Q2 2026, section 10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf).
 
-2. **Formula** **[P]** — [M11 sections 3.5, 3.6.2, 3.7.1 to 3.7.6, 3.8.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) (equations read from the page images), [M28 Rev. 104, section 4.2](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf), [M12 Rev. 57, section 4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m12.pdf).
+2. **Formula** **[P]** — [M11 sections 3.5, 3.6.2, 3.7.1 to 3.7.6, 3.8.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) (equations read from the page images), [M28 Rev. 105, section 4.2](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf), [M12 Rev. 58, section 4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m12.pdf).
 
    Clearing:
 
@@ -826,7 +826,7 @@ $$
 | Term | Meaning | Unit |
 |---|---|---|
 | $PS^{hist}_r$ | Historic score: rolling average of the last 200 intervals operated, blended with qualification score early on | 0 to 1 |
-| $PS_{r,t}$ | Actual score for the interval. Below 25%, zero credit and zero LOC | 0 to 1 |
+| $PS_{r,t}$ | Actual score for the interval. Below 25%, zero credit and zero LOC. Since 2026-12-01 the credit test is per product, and with both products assigned the LOC test uses their MW-weighted average score | 0 to 1 |
 | $HistMileage$ | Rolling 30-day daily average of signal mileage | $\Delta$MW/MW |
 | $CapOffer,MileOffer$ | Capability and mileage offers | \$/MW, \$/$\Delta$MW |
 | $M_t,M^{hist}$ | Five-minute requested mileage, daily historic requested mileage | $\Delta$MW/MW |
@@ -836,7 +836,7 @@ $$
 | $S_i,R_i$ | Signal and response, MW, 10-second samples, with a 10-second latency allowance | MW |
 | 12 | Five-minute intervals in an hour | none |
 
-3. **Source and wording.** "Mileage is the absolute summation of movement requested by the Regulation control signal a resource is following in a given time period." "One full cycle of movement from a full raise movement to a full lower movement and back to neutral represents four miles." "First the Regulation Market Mileage Clearing Price (RMMCP) is calculated by finding the maximum adjusted mileage offer ... Next, the RMMCP is subtracted from the RMCP to calculate the Regulation Market Capability Clearing Price (RMCCP), which is the residual." "Should a Market Clearing Engine be unable to fulfill both the Regulation and Reserve Requirements, Regulation receives the higher priority" **[P]** — [M11 Rev. 137](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf). M11 still uses the older label RMPCP in section 2 and the new label RMMCP in section 3. The M12 equation image contains a stray word ("1/n false"), which I treat as a typo.
+3. **Source and wording.** "Mileage is the absolute summation of movement requested by the Regulation control signal a resource is following in a given time period." "One full cycle of movement from a full raise movement to a full lower movement and back to neutral represents four miles." "First the Regulation Market Mileage Clearing Price (RMMCP) is calculated for each product by finding the highest adjusted mileage offer price ... Next, the RMMCP is subtracted from the RMCP to calculate the Regulation Market Capability Clearing Price (RMCCP) for each product, which is the residual between the RMCP and RMMCP." "Should a Market Clearing Engine be unable to fulfill both the Regulation and Reserve Requirements, Regulation receives the higher priority" **[P]** — [M11 Rev. 138](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf). M11 Rev. 137 still used the older label RMPCP in section 2 and the new label RMMCP in section 3; Rev. 138 uses only RMMCP. The M12 Rev. 57 equation image contains a stray word ("1/n false"), which I treat as a typo.
 
 4. **How it differs between markets.** PJM's uniform price is per effective MW and includes LOC in the clearing rank, then pays an after-the-fact LOC credit on top where needed. Order 755 described this split: PJM includes an ex ante estimate in the clearing price and also makes ex post make-whole payments, while ISO-NE then paid opportunity cost by resource **[P]** — [Order 755, 76 FR 67261](https://www.govinfo.gov/content/pkg/FR-2011-10-31/pdf/2011-27622.pdf).
 
@@ -872,27 +872,27 @@ $$
 
    New: $EffMW=MW\cdot PS^{hist}$ for all resources, with no benefit factor (M11 section 3.7.2).
 
-| Item | Before 2025-10-01 | Phase 1, from 2025-10-01 | Phase 2, planned 2026-12-01 |
+| Item | Before 2025-10-01 | Phase 1, from 2025-10-01 | Phase 2, since 2026-12-01 (added 2026-12-28) |
 |---|---|---|---|
-| Signals | RegA slow, RegD fast | One signal | Separate up and down markets |
-| Clearing period | Hour | Half hour | Not read |
-| Conversion | Marginal benefit factor and MRTS | None | Not read |
-| Performance | Equal thirds: delay, correlation, precision | Precision only, M12 formula | Not read |
-| LOC | Without ramp tracking | Tracking Ramp-Limited Desired MW | IMM asks for fixes first |
+| Signals | RegA slow, RegD fast | One signal | One signal split at zero into two products: RegUp above, RegDn below |
+| Clearing period | Hour | Half hour | Half hour, per product |
+| Conversion | Marginal benefit factor and MRTS | None | None; $EffMW=MW\cdot PS^{hist}$ per product |
+| Performance | Equal thirds: delay, correlation, precision | Precision only, M12 formula | The same formula, one score per product |
+| LOC | Without ramp tracking | Tracking Ramp-Limited Desired MW | One sum per resource over both products, with a set point adjusted for the signal's bias (M28 Rev. 105, section 4.2.2, PDF pp. 34-39) |
 
 3. **Source and wording.** All **[P]** unless noted.
    - Filing Docket ER24-1772-000, 2024-04-16; accepted 2024-06-14, 187 FERC ¶ 61,173, per the [IMM 2025 report, section 10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec10.pdf).
    - Phase 1 in M11 Rev. 136, 2025-10-01.
-   - **Date correction.** The IMM's annual report says "Phase 2, to be implemented on October 1, 2026". Its later report says "The Phase 2 implementation has been delayed until December 1, 2026" — [IMM Q2 2026, section 10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf). M11 Rev. 137 of 2026-07-28 contains no Phase 2 text, and I found nothing dated after the IMM report that moves the date again.
+   - **Date correction.** The IMM's annual report says "Phase 2, to be implemented on October 1, 2026". Its later report says "The Phase 2 implementation has been delayed until December 1, 2026" — [IMM Q2 2026, section 10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf). M11 Rev. 137 of 2026-07-28 had no Phase 2 text. M11 Rev. 138, M12 Rev. 58 and M28 Rev. 105, all effective 2026-12-01, put Phase 2 in force on that date (read 2026-12-28).
    - The monitor's view of Phase 1: "The post-October 1, 2025, market results include an improved approach to opportunity cost but include an incorrect definition of opportunity cost that has significant effects on prices. The definition of performance is also incorrect." And: "the Phase 1 changes introduced new issues that are significantly increasing market prices above the efficient and competitive level."
    - The performance dispute: identical unit behaviour gets different scores depending on the average signal. In the IMM's example, a 100 MW unit scores 0.8450 under the IMM's method and 0.6981 under PJM's when the average signal is 2.7 MW, and 0.7249 if signal and response both shift up 10 MW — [IMM 2025, p. 621](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2025/2025-som-pjm-sec10.pdf).
    - The old flaw: when the MBF was below 1, RegD "were paid too much", "up to 1,000 times the correct price" — same source, p. 622.
 
-4. **How it differs between markets.** SPP already has separate up and down regulation; PJM's Phase 2 moves toward that.
+4. **How it differs between markets.** SPP has had separate up and down regulation for longer; PJM has it since 2026-12-01.
 
 5. **Worked example** **[C]**. The IMM's own figures. A 1.0 MW RegD resource offering \$2 with MBF 0.5 and score 1.0 gives $1.0\times 0.5\times 1.0=0.5$ effective MW and $\$2/0.5=$ **\$4 per effective MW**. At MBF 0.001, 1 MW of RegD is 0.001 effective MW, so paying it as 1 MW overpays 1,000 times.
 
-6. **Published data.** Same feeds as 4.2. Series cross the 2025-10-01 break: hourly before, half-hourly clearing after.
+6. **Published data.** Same feeds as 4.2. Series cross two breaks: hourly clearing before 2025-10-01 and half-hourly after, and one product until 2026-11-30, then RegUp and RegDn.
 
 7. **Closest Turkish calculation.** None needed: Turkey has one SFK product. The IMM's score dispute does have a Turkish parallel: Art. 29 decides "sağladı" or "sağlamadı" by tolerance, and the same question of how to scale error against signal size applies.
 
@@ -945,7 +945,7 @@ $$
 
 #### Calculation 4.5: MISO regulation and mileage
 
-1. **What it produces, who pays.** Regulating Reserve MCP day-ahead and real-time, Regulation Mileage MCP in real time only. The Real-Time Regulation Amount nets real-time against day-ahead, and adds mileage terms **[P]** — [MS-OP-029-r59, D.18, effective 2026-07-01](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip).
+1. **What it produces, who pays.** Regulating Reserve MCP day-ahead and real-time, Regulation Mileage MCP in real time only. The Real-Time Regulation Amount nets real-time against day-ahead, and adds mileage terms **[P]** — [MS-OP-029-r61, D.18, effective 2026-11-11](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip).
 
 2. **Formula** **[P]**.
 
@@ -968,7 +968,7 @@ $$
 
    $f$ is the Regulation Deployment Factor, updated monthly from the ratio of deployed mileage to cleared capacity. The negative signs on credits follow MISO's formula as printed.
 
-3. **Source.** BPM-002-r26 sections on Regulating Reserve offers and 5.2.3. "A Regulation Mileage MCP is calculated ONLY for the Real-Time market."
+3. **Source.** BPM-002-r27 sections on Regulating Reserve offers and 5.2.3. "A Regulation Mileage MCP is calculated ONLY for the Real-Time market."
 
 4. **How it differs between markets.** MISO embeds expected mileage cost into the offer and then settles extra mileage above cleared MW, and charges for undeployed mileage. So the base payment is on capacity and mileage pays at the margin. PJM pays mileage on all MW.
 
@@ -984,7 +984,7 @@ $$
 
 #### Calculation 4.6: SPP mileage
 
-1. **What it produces, who pays.** Actual Regulation-Up and Regulation-Down Mileage per dispatch interval, used in settlement **[P]** — [Protocols v120, section 4.5.5](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip).
+1. **What it produces, who pays.** Actual Regulation-Up and Regulation-Down Mileage per dispatch interval, used in settlement **[P]** — [Protocols v121, section 4.5.5, PDF pp. 234-236](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip).
 
 2. **Formula** **[P]**.
 
@@ -1008,14 +1008,14 @@ $$
 ### Inferences
 - **"Pay for performance" means different things.** PJM's score scales both capacity and mileage, so one 0.8 interval costs 20% of everything. MISO's capacity payment has no such multiplier in D.18, and accuracy works through a separate failure test.
 - **A US regulation revenue model needs the score and the ratio, not just the price.** Averages like \$136.40 overstate what a low-scoring unit gets.
-- **For a battery entering PJM, the real date risk is December 2026.** A single-signal backtest will not carry past the Phase 2 start, and with no published Phase 2 manual text in Rev. 137 the mechanics are still unknown here.
+- **For a battery in PJM, 2026-12-01 is the break.** A one-product backtest does not carry past the Phase 2 start: from that day each product has its own requirement, price, score and mileage ratio (M11 Rev. 138, M28 Rev. 105). Updated 2026-12-28.
 - **The IMM's two critiques work in opposite directions on who benefits.** Fixing LOC would lower the prices fast resources receive. Fixing the performance denominator would raise scores for slow or neutral-signal hours. I have not quantified either.
 
 ### Gaps
 - ISO-NE Section III.14 was not in either Market Rule file I could open. Regulation capacity and service payments are unconfirmed there.
 - CAISO's mileage multiplier and mileage clearing could not be read.
 - ERCOT: no primary text on whether regulation pays for movement. 18 CFR 35.28(g) applies to Commission-approved ISOs and RTOs, and ERCOT's rules come from the Texas commission, so I expect Order 755 does not bind it, but I did not confirm that from a document.
-- PJM Phase 2 rules: design documents, the reason for the delay, and any FERC filing on it.
+- PJM Phase 2: the reason for the delay, and the megawatt requirement per product, which M12 Rev. 58 leaves to a table on PJM's website (section 4.3.3, PDF p. 40). The rules themselves were read on 2026-12-28.
 - The current value of MISO's Regulation Deployment Factor and of NYISO's Regulation Movement Multiplier.
 
 ## How is demand response paid, including the Order 745 net benefits test?
@@ -1086,7 +1086,7 @@ $$
 DRTP=P_{th}\times\frac{FPI_c}{FPI_h}
 $$
 
-3. **Source.** Each market's own text as cited. NYISO: "The Net Benefits Test shall establish the threshold price below which the dispatch of Energy from Demand Side Resources is not cost-effective", with four steps, MST 4.5.7.1 **[P]**. MISO: "The Net Benefits Price Threshold (NBPT) is a single value applicable for an entire month and is posted no later than the 15th of the prior month" and it is the Energy Offer Price Floor for DRR Type I and II **[P]** — [BPM-026-r14](https://cdn.misoenergy.org/BPM-026%20Demand%20Response49596.zip), [BPM-002-r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip).
+3. **Source.** Each market's own text as cited. NYISO: "The Net Benefits Test shall establish the threshold price below which the dispatch of Energy from Demand Side Resources is not cost-effective", with four steps, MST 4.5.7.1 **[P]**. MISO: "The Net Benefits Price Threshold (NBPT) is a single value applicable for an entire month and is posted no later than the 15th of the prior month" and it is the Energy Offer Price Floor for DRR Type I and II **[P]** — [BPM-026-r14](https://cdn.misoenergy.org/BPM-026%20Demand%20Response49596.zip), [BPM-002-r27](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip).
 
 4. **How it differs between markets.**
 

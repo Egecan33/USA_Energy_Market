@@ -13,7 +13,7 @@ tags:
 - pillar/storage-flexibility
 status: draft
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 as_of: '2026-11-04'
 sources:
 - https://www.govinfo.gov/content/pkg/FR-2011-03-24/pdf/2011-6490.pdf
@@ -93,7 +93,7 @@ $$
 
 For a small $d$ the condition becomes $\Delta P/P>\Delta Q/Q$: the percentage fall in price must exceed the percentage fall in billing units. On a supply curve $P(x)$ the threshold $x^*$ is where supply elasticity equals one, $P(x^*)=x^*P'(x^*)$ (note 12, Calculation 5.1; algebra re-derived in note 17).
 
-Each RTO turns that into one \$/MWh number per month, posted by the 15th of the prior month. PJM takes the same calendar month's offers from the prior year, scales 85% of each offer by forward-over-spot fuel prices ([[Henry Hub]], [[New York Harbor]] No. 2 oil, and a coal mix of 20% Powder River, 50% [[Northern Appalachia]], 30% [[Central Appalachia]]), averages daily supply curves, fits them by non-linear least squares and finds the point where "the price elasticity of supply is equal to 1" ([M11 §10.3.4, PDF pp.191-192](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf)). [[Southwest Power Pool|SPP]] fits ([SPP NBT documentation, 2012](https://www.spp.org/documents/31617/Net%20Benefits%20Test%20Documentation%20and%20History.pdf)):
+Each RTO turns that into one \$/MWh number per month, posted by the 15th of the prior month. PJM takes the same calendar month's offers from the prior year, scales 85% of each offer by forward-over-spot fuel prices ([[Henry Hub]], [[New York Harbor]] No. 2 oil, and a coal mix of 20% Powder River, 50% [[Northern Appalachia]], 30% [[Central Appalachia]]), averages daily supply curves, fits them by non-linear least squares and finds the point where "the price elasticity of supply is equal to 1" ([M11 §10.3.4, PDF pp.193-194](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf)). [[Southwest Power Pool|SPP]] fits ([SPP NBT documentation, 2012](https://www.spp.org/documents/31617/Net%20Benefits%20Test%20Documentation%20and%20History.pdf)):
 
 $$
 P(x)=A+Bx+Cx^2+Dx^3+e^{Fx+G}

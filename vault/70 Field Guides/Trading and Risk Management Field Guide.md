@@ -742,7 +742,7 @@ Research limits shape this guide. Web search ran out after four queries in this 
 12. Potomac Economics, 2025 State of the Market Report for NYISO. https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf
 13. [[Southwest Power Pool|SPP]] Market Monitoring Unit, 2025 Annual State of the Market Report. https://www.spp.org/Documents/76798/2025_Annual_State_of_the_Market_Report.pdf
 14. [[PJM Interconnection|PJM]] Manual 6, Financial Transmission Rights, Rev. 35, effective 2026-09-24. https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf
-15. PJM Manual 28, Operating Agreement Accounting, Rev. 104. https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
+15. PJM Manual 28, Operating Agreement Accounting, Rev. 105, effective 2026-12-01. https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
 16. PJM [[Open Access Transmission Tariff]], merged, including [[PJM Attachment Q|Attachment Q]]. https://www.pjm.com/pjmfiles/directory/merged-tariffs/oatt.pdf
 17. PJM Operating Agreement, merged, including Schedule 1. https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf
 18. PJM, FTR market page and 2026/27 auction files. https://www.pjm.com/markets-and-operations/ftr

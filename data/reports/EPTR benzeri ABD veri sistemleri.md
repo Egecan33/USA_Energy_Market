@@ -82,7 +82,7 @@ Kaynaklar [API Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/dat
 
 [Data Miner](https://www.pjm.com/markets-and-operations/etools/data-miner-2/data-availability) PJM'in kamu verisini topladığı depodur. API kökü `https://api.pjm.com/api/v1/`, kimlik başlığı `Ocp-Apim-Subscription-Key`, her feed için `/<feed>` ve `/<feed>/metadata` uçları vardır ([API Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf)) **[B]**. Key, EPİAŞ'taki TGT'nin işini görür. Üye olmayan kullanıcı ayrıca PJM'e e-postayla iç kullanım teyidi verir. Dakikada 6 bağlantı ve çağrı başına 50.000 satır, en çok 300.000 satır/dk eder; [Bus Model](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-bus-model-updates/lmp-bus-model.xlsx) ölçeğinde 14.098 × 288 = 4.060.224 satır olduğundan bir günlük 5 dakikalık nodal veri üye olmayana 13,5 dakika sürer. Hesap doğrulama notunda tekrarlandı, gerçek satır sayısı ölçülmedi. Bus sayısı PJM'in 2026-09-16 tarihli dosyasından 2026-12-28'de yeniden sayıldı; önceki 14.099 başlık satırını da saymıştı **[C]**.
 
-Günlük döngü [M11 rev. 137](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) ile sabittir **[B]**. D-1 11:00 EPT'de pencere kapanır; RSC 48 saatlik ufukta karma tamsayılı commitment yapar, SPD lineer programla dispatch ve LMP üretir, SFT AC contingency kontrolünden çıkan kısıtları SPD'ye geri besler, sonuç 13:30'dan önce `da_hrl_lmps` olarak çıkar. RT tarafında RT SCED her 5 dakikada dispatch eder, LPC aynı vakayı fast-start üniteler için integer relaxation ile yeniden fiyatlar, IT SCED iki saatlik ileri bakışla `five_min_itsced_lmps` üretir. EPTR'de bu ileri fiyatın karşılığı yoktur.
+Günlük döngü [M11 rev. 138](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) (yürürlük 2026-12-01) ile sabittir **[B]**. D-1 11:00 EPT'de pencere kapanır; RSC 48 saatlik ufukta karma tamsayılı commitment yapar, SPD lineer programla dispatch ve LMP üretir, SFT AC contingency kontrolünden çıkan kısıtları SPD'ye geri besler, sonuç 13:30'dan önce `da_hrl_lmps` olarak çıkar. RT tarafında RT SCED her 5 dakikada dispatch eder, LPC aynı vakayı fast-start üniteler için integer relaxation ile yeniden fiyatlar, IT SCED iki saatlik ileri bakışla `five_min_itsced_lmps` üretir. EPTR'de bu ileri fiyatın karşılığı yoktur.
 
 Aynı RT fiyatı üç durumdan geçer: `rt_unverified_fivemin_lmps`, doğrulanmış `rt_fivemin_hrl_lmps` ve `rt_hrl_lmps`, ay kapanışında `rt_fivemin_mnt_lmps` ile `rt_da_monthly_lmps`. Son adımın ayın dördüncü iş günü geldiği bilgisi en son 2018 tarihli [sürüm notunda](https://www.pjm.com/markets-and-operations/etools/data-miner-2/data-miner-2-release-notes.aspx) teyitlidir; 2025-11-19 sürümü bu alanı değiştirdi ve yeni metin okunamadı. Revizyon feed içindedir: `row_is_current` süzülmezse sorgu çift sayabilir. Saatlik LMP 731, 5 dakikalık LMP 186 gün sonra arşive geçer; arşiv sorgusu tek UTC takvim yılında kalır, sıralanamaz ve pnode ile süzülemez ([Historic Data Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-historic-data-guide.pdf)) **[B]**. `_ept` alanları yaz saatini izlediğinden zaman anahtarı `datetime_beginning_utc` olmalıdır. Data Miner daha önce hesapladığı sonuç kümesini yeniden verebilir; `gridstatus` bunun için sayfa başına `totalRows` kontrol eder ve `DataMinerSnapshotMismatch` atar ([CHANGELOG](https://github.com/gridstatus/gridstatus/blob/main/CHANGELOG.md)) **[İ]**.
 
@@ -94,7 +94,7 @@ MISO'nun üç kanalı vardır. `docs.misoenergy.org` üzerindeki statik dosyalar
 
 Dosya tarafında dizin listesi yoktur, ad inşa edilir. Günlük dosyalar 2023-01-01'de başlar, öncesi aylık ZIP'lerde 2005-04'e iner **[C]**. En sinsi tuzak ad tarihinin anlamıdır: `20261030_da_bc.xls` piyasa günü 10/31, `20261030_rt_pbc.csv` 10/29, `20261030_da_expost_lmp.csv` 10/30 demektir **[C]**. Saatler yıl boyu EST'dir, bu yüzden Mart ile Kasım arasında HE1 yerel saatte 01:00 ile 02:00'dır. `INTERVAL` etiketi aralık sonudur: 00:05 ile 01:00 etiketlerinin ortalaması prelim dosyadaki HE1'i 2.628 nodun hepsinde 0,005 içinde verdi, 00:00 ile 00:55 etiketleri ise $17,58'e kadar saptı **[C]**.
 
-MISO iki DA fiyatı yayımlar. SCED ex-ante fiyatı üretir, SCED-Pricing ex-post fiyatı üretir ve settlement yalnız ex-post kullanır ([BPM-002 r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip)) **[B]**. Bu K.PTF ile PTF ilişkisi değildir: K.PTF aynı fiyatın erken koşusudur, ex-ante ve ex-post iki ayrı fiyatlama yöntemidir. 2026-11-01 DA'da 63.072 nod-saatin 39.963'ü en az yarım sent farklıydı, ortalama fark $0,071, en büyük fark $2,53 **[C]**. RT'de prelim D+1 öğlene kadar, final beşinci iş günü 17:00 EST'ye kadar çıkar; canlı örneklerde final D+4'te geldi. Final çıkınca prelim dosya silinir, yani revizyon ölçmek isteyen her gün kendisi kopyalamalıdır **[C]**. Sonradan düzeltmeler "July 15 2026 Pricing Correction" gibi adlı paketlerle gelir ([Market Reports](https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/)) **[B]**. Her gün S7, S14, S55 ve S105 ile yeniden hesaplanır; dispute için 120 gün, resettlement için bir yıl sınırı vardır ([BPM-005 r29](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)) **[B]**. Bu GDDK'ya en yakın yapıdır, ama aylık değil günlük ve takvimlidir.
+MISO iki DA fiyatı yayımlar. SCED ex-ante fiyatı üretir, SCED-Pricing ex-post fiyatı üretir ve settlement yalnız ex-post kullanır ([BPM-002 r27](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip)) **[B]**. Bu K.PTF ile PTF ilişkisi değildir: K.PTF aynı fiyatın erken koşusudur, ex-ante ve ex-post iki ayrı fiyatlama yöntemidir. 2026-11-01 DA'da 63.072 nod-saatin 39.963'ü en az yarım sent farklıydı, ortalama fark $0,071, en büyük fark $2,53 **[C]**. RT'de prelim D+1 öğlene kadar, final beşinci iş günü 17:00 EST'ye kadar çıkar; canlı örneklerde final D+4'te geldi. Final çıkınca prelim dosya silinir, yani revizyon ölçmek isteyen her gün kendisi kopyalamalıdır **[C]**. Sonradan düzeltmeler "July 15 2026 Pricing Correction" gibi adlı paketlerle gelir ([Market Reports](https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/)) **[B]**. Her gün S7, S14, S55 ve S105 ile yeniden hesaplanır; dispute için 120 gün, resettlement için bir yıl sınırı vardır ([BPM-005 r29](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)) **[B]**. Bu GDDK'ya en yakın yapıdır, ama aylık değil günlük ve takvimlidir.
 
 Data Exchange gerçek zamanlı değildir: veriler günde bir yenilenir, DA yaklaşık 18:45 GMT, RT yaklaşık 08:45 GMT. MISO "correct" değer olarak API'yi işaret eder, Market Reports dosyaları tek seferlik görüntüdür. Dış erişim için [SSS](https://help.misoenergy.org/knowledgebase/article/KA-01489/en-us) açıktır: IP'ler whitelist edilir, "We do not provide global access otherwise" **[B]**. Doğru CA deposuyla iki host da Azure Application Gateway'den 403 döndürdü **[C]**. Python'un varsayılan deposunda GlobalSign Root R46 olmadığından önce TLS hatası görülür, ağ araya girmesi yoktur **[C]**. MISO raporları siteden kaldırma planını [durdurdu](https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/), ama aynı SSS hâlâ "will eventually discontinue" diyor ve iki metin de tarihsiz **[B]**. Türkiye'den çalışan iki nodal fiyat kanalından biri bu plana bağlıdır, diğeri ISO-NE'dir.
 
@@ -124,7 +124,7 @@ Tablonun kuralları [§25.506](https://www.law.cornell.edu/regulations/texas/16-
 
 SPP'nin [Public Data Access](https://www.spp.org/Documents/28853/SPP%20Public%20Data%20Access%2020230707.pdf) belgesi açıktır: "Programmatic (API) access to public data is via FTP". [Data Guide v36](https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip) (2026-09-17) her rapor için Portal ve FTP yolu verir **[B]**. `gridstatus`'un kullandığı `file-browser-api` belgesizdir ve SPP resmî arayüz dışındaki erişimi "neither supported nor encouraged" diye niteler ([Interfaces guide](https://www.spp.org/media/2598/spp-system-interfaces-stakeholder-reference-guide.pdf)) **[B]**. Yani bir eptr2 benzeri SPP'de anahtar eşleme değil, katalog ve ayrıştırıcı katmanı olur. Veri host'ları Türkiye'den zaman aşımına düştü, neden bilinmiyor **[C]**.
 
-Takvim [Protocols 119](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip) ile sabittir: DA 09:30 CPT'de kapanır, dispatch sonucu 13:00'e kadar, LMP ve MCP ondan sonra çıkar, DA RUC 13:45'e kadar başlar, RTBM 5 dakikada bir çalışır ve LMP interval bitiminden yaklaşık 5 dakika önce yayımlanır. SCED iki bağımsız çözüm üretir: settlement MW'ı dispatch çözümünden, fiyat ise pricing çözümünden gelir **[B]**. PTF tek takastan çıktığı için Türkiye'de bunun karşılığı yoktur. Geç fiyat düzeltmesinde eşik nettir: bildirim işletme gününden beş iş günü sonra 17:00'yi geçerse SPP FERC onayı ister. Statement'lar S7, S53 ve S120'de gelir, resettlement 330 güne kadar uzanır, fatura haftalıktır.
+Takvim [Protocols 121](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) (2026-11-03) ile sabittir: DA 09:30 CPT'de kapanır, dispatch sonucu 13:00'e kadar, LMP ve MCP ondan sonra çıkar, DA RUC en geç 13:45'te veya DA sonuçlarından 45 dakika sonra, hangisi geçse, başlar, RTBM 5 dakikada bir çalışır ve LMP interval bitiminden yaklaşık 5 dakika önce yayımlanır. SCED iki bağımsız çözüm üretir: settlement MW'ı dispatch çözümünden, fiyat ise pricing çözümünden gelir **[B]**. PTF tek takastan çıktığı için Türkiye'de bunun karşılığı yoktur. Geç fiyat düzeltmesinde eşik nettir: bildirim işletme gününden beş iş günü sonra 17:00'yi geçerse SPP FERC onayı ister. Statement'lar S7, S53 ve S120'de gelir, resettlement 330 güne kadar uzanır, fatura haftalıktır.
 
 Dosya tuzakları SPP'nin kendi örneklerinde görülür **[B, C]**. Bazı başlıklarda baştaki boşluk vardır (` NSI`), tarih biçimi dosyaya göre değişir, `TCR_REF_PRICES_*` boru ayraçlıdır ve başlık satırı taşımaz, `Interval` aralık sonudur. Tek gün `RTBM-LMP-DAILY-BUS` 248,7 MB ve 2,59 milyon satırdır. `RAMP_SHARING.csv` gibi dosyalar üzerine yazılır, günlük yük dosyaları yıllık özetten sonra silinir. `SL_to_Pnode_to_Zone_with_Area.csv` tarih kolonu taşısa da tarih tutmaz: 296.791 satırın hepsi 12/31/2999'da biter, eski eşlemeyi kullanıcı saklamalıdır. 2026-04-01'den beri `SPP` tek alan değildir: RTO West ile [`SWPW`](https://www.spp.org/western-services/rto-expansion/) geldi, MEC alana göre değişir ve `BAA` her anahtarın parçası olmalıdır. [WEIS](https://www.spp.org/western-services/weis/) aynı gün bitti.
 
@@ -384,7 +384,7 @@ $$
 
 $t$ saat, $g$ kaynak, $u_{g,t}\in\{0,1\}$ açık/kapalı, $v_{g,t}\in\{0,1\}$ start bayrağı, $p_{g,s,t}$ offer segmenti $s$ üzerinde temizlenen MW, $r^{a}_{g,t}$ rezerv ürünü $a$ MW'ı, $SU_g$ start-up teklifi (\$/start), $NL_g$ no-load teklifi (\$/h), $c_{g,s}$ enerji teklifi (\$/MWh), $\rho^{a}_{g,t}$ rezerv teklifi (\$/MWh), $B_{d,s}$ talep bid değeri (\$/MWh), $q_{d,s,t}$ temizlenen talep MW'ı, $\Pi$ gevşetilen kısıtların ceza maliyeti, $\ell$ kayıp oranı, $S_{i,k}$ bara $i$'nin kısıt $k$ üzerindeki shift factor'ü, $F_k$ MW limiti, $R^{a}_{t}$ rezerv gereksinimi, $UT_g$ saat cinsinden asgari çalışma süresidir. Ramp, asgari duruş, azami start ve enerji limitleri de kısıttır. Alt limit satırı bir ilk nottaki hatayı düzeltir: enerji eksi aşağı rezerv $P^{\min}$'in altına inemez, MISO metni de budur (`ClearedEnergy − ClearedRegRes1 ≥ On*MinLimit − MinLimitViolation`).
 
-**Kaynak.** [MISO BPM-002 r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), yürürlük 2025-09-30, Attachment B §4.1, §4.2.5.1, §7.2.1.2, §7.2.1.4 **[B]**. PJM aşamaları için [OA Sch. 1 §2.6(a)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), yürürlük 2023-06-01 **[B]**.
+**Kaynak.** [MISO BPM-002 r27](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), yürürlük 2026-09-30, Attachment B §4.1, §4.2.5.1, §7.2.1.2, §7.2.1.4 **[B]**. PJM aşamaları için [OA Sch. 1 §2.6(a)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), yürürlük 2023-06-01 **[B]**.
 
 **Piyasalar arası fark.** MISO tüm modeli Attachment B (DA), C (reliability) ve D (RT) içinde yayımlar. PJM üç aşama çalıştırır: Resource Scheduling and Commitment, TPS testini de yapan daha kısıtlı ikinci aşama, Scheduling Pricing and Dispatch. Virtual bid'ler PJM, MISO, SPP, NYISO ve ISO-NE DA takasına girer **[B]**. ERCOT ve CAISO'nun takas modeli okunmadı.
 
@@ -412,7 +412,7 @@ $$
 
 $ATM$ Achievable Target MW, $SE$ state estimator çıkışı (MW), $RR$ ramp hızı (MW/dk).
 
-**Kaynak.** [PJM M11 Rev. 137](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf), yürürlük 2026-07-28, §2.5.3.1, §2.5.3.3 (ATM, PDF s. 61) **[B]**. BPM-002 r26 Attachment B §6.1 **[B]**.
+**Kaynak.** [PJM M11 Rev. 138](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf), yürürlük 2026-12-01, §2.5.3.1, §2.5.3.3 (ATM, PDF s. 61) **[B]**. BPM-002 r27 Attachment B §6.1 **[B]**.
 
 **Piyasalar arası fark.**
 
@@ -461,7 +461,7 @@ $$
 
 $c_i$ \$/MWh, $g_i$, $d_i$, $F_k$ MW, $S_{i,k}$ boyutsuz, $\lambda$ ve $\mu_k$ \$/MWh'tir. Üç bileşenli yayımlanan kimlik $LMP_i=MEC_r+MCC_i+MLC_i$'dir, NYISO yazımıyla $\gamma_i=\lambda_R+\gamma_{Li}+\gamma_{Ci}$, $\gamma_{Li}=(DF_i-1)\lambda_R$, $DF_i=1-\partial L/\partial P_i$, $\gamma_{Ci}=-\sum_{k}GF_{ik}\mu_k$.
 
-**Kaynak.** BPM-002 r26 §5.1.1, denklem 5-1 ile 5-9, PDF s. 185-188 **[B]**. [NYISO MST](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) §2.18, §17.1.1, yürürlük 2026-09-16 **[B]**. SPP Protocols §4.5.3.1 **[B]**. PJM ve ISO-NE metinleri kimliği sözle verir ([OA Sch. 1 §2.5(c)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), [MR1 III.2.5(a)](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf)), PJM'in bileşen formülü ne M11'de ne OA'da yazılıdır **[B]**.
+**Kaynak.** BPM-002 r27 §5.1.1, denklem 5-1 ile 5-9, PDF s. 197-202 **[B]**. [NYISO MST](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf) §2.18, §17.1.1, yürürlük 2026-09-16 **[B]**. SPP Protocols §4.5.3.1 **[B]**. PJM ve ISO-NE metinleri kimliği sözle verir ([OA Sch. 1 §2.5(c)](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), [MR1 III.2.5(a)](https://www.iso-ne.com/static-assets/documents/2014/12/mr1_sec_1_12.pdf)), PJM'in bileşen formülü ne M11'de ne OA'da yazılıdır **[B]**.
 
 **Piyasalar arası fark.** Bileşen ISO'lar arasında karşılaştırılamaz, çünkü referans ve işaret değişir.
 
@@ -520,7 +520,7 @@ $$
 
 $LF_i$ marjinal kayıp faktörü, $DF_i=1-LF_i$ teslim faktörüdür, ikisi de boyutsuzdur. $r_k$ MW/MW², $f_k$ ve $P_i$ MW'tır.
 
-**Kaynak.** BPM-002 r26 §5.1.1.1, denklem 5-5, 5-6 **[B]**. NYISO MST §17.1.1, §17.2.1.2 **[B]**. SPP §4.5.3.1.1 **[B]**. PJM iadesi [M28 Rev. 104](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) §9.4, yürürlük 2026-03-01 **[B]**. Faktör 2 sonucu ikinci dereceden kayıp ve bağlayıcı olmayan kısıt için cebirle ve tam doğrusal olmayan çözümle doğrulandı. PJM'in kayıp duyarlılık formülü bulunamadı.
+**Kaynak.** BPM-002 r27 §5.1.1.1, denklem 5-5, 5-6 **[B]**. NYISO MST §17.1.1, §17.2.1.2 **[B]**. SPP §4.5.3.1.1 **[B]**. PJM iadesi [M28 Rev. 105](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) §9.4, yürürlük 2026-12-01 **[B]**. Faktör 2 sonucu ikinci dereceden kayıp ve bağlayıcı olmayan kısıt için cebirle ve tam doğrusal olmayan çözümle doğrulandı. PJM'in kayıp duyarlılık formülü bulunamadı.
 
 **Piyasalar arası fark.** PJM, MISO, SPP, NYISO ve ISO-NE kayıp bileşeni yayımlar. NYISO kaybı Marcy'ye, diğerleri dağıtılmış yüke bağlar. ERCOT LMP raporlarında kayıp alanı yoktur **[B]**, "ERCOT ignores losses" ifadesi Grid Status rehberindendir **[İ]**.
 
@@ -562,7 +562,7 @@ $$
 
 $W_i$ nod $i$'nin boyutsuz ağırlığıdır, MEC değişmez.
 
-**Kaynak.** BPM-002 r26 §5.1.2, denklem 5-12 **[B]**. MR1 III.2.8(b), yürürlük 2026-11-01 **[B]**. [PJM LMP Hub Definitions](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-hub-definitions.xlsx), güncelleme 2026-09-16 **[C]**.
+**Kaynak.** BPM-002 r27 §5.1.2, denklem 5-12 **[B]**. MR1 III.2.8(b), yürürlük 2026-11-01 **[B]**. [PJM LMP Hub Definitions](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-hub-definitions.xlsx), güncelleme 2026-09-16 **[C]**.
 
 **Piyasalar arası fark.** MISO'da ağırlıklar çoğu hub için sabittir, ARR hub'ları load zone tarzı ağırlık kullanır. ISO-NE hub'ı aritmetik ortalamadır. SPP ağırlığı hub kurulurken belirler (§4.3.1). PJM'de 12 hub vardır ve ağırlıklar `agg_definitions` içinde `bus_pnode_factor` alanındadır, örneğin `AEP GEN HUB` 25 bara. NYISO tarifesinde hub yoktur, settlement 11 iç zone üzerinden yürür. ERCOT `settlementPointType` alanı verir, ağırlıklar okunamadı. CAISO `TH_SP15_GEN-APND` gibi hub'lar **[İ]**.
 
@@ -584,7 +584,7 @@ $$
 
 $D_i$ bara $i$'deki yük (MW). NYISO bileşen bazında yazar: $\gamma_{Z_j}=\lambda_R+\gamma_{L,Z_j}+\gamma_{C,Z_j}$.
 
-**Kaynak.** BPM-002 r26 §5.1.3, denklem 5-13 **[B]**. NYISO MST §17.1.5 **[B]**; tarife metni kongestion terimini $\gamma_{Li}$ ile basar, bunu dizgi hatası olarak okuyoruz. M28 Rev. 104 §3 **[B]**.
+**Kaynak.** BPM-002 r27 §5.1.3, denklem 5-13 **[B]**. NYISO MST §17.1.5 **[B]**; tarife metni kongestion terimini $\gamma_{Li}$ ile basar, bunu dizgi hatası olarak okuyoruz. M28 Rev. 105 §3 **[B]**.
 
 **Piyasalar arası fark.** MISO'da ağırlık tüm gün için sabittir ve işletme gününden yedi gün önceki 24 saatlik State Estimator ortalamasından gelir, yani zone fiyatı o günün yük şeklini yansıtmaz. PJM'de Residual Metered Load agregaları vardır, DA faktörleri varsayılan olarak final RT faktörleridir. NYISO zone içinde yükle ağırlıklandırır. ERCOT Load Zone formülü [Nodal Protocols Section 6](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx) §6.6.1.2'dedir (2026-12-01 metni, s. 6-142; 2026-12-28'de okundu) **[B]**; formül metni burada verilmedi.
 
@@ -604,9 +604,9 @@ $$
 LMP^{RT}_{hour}=\frac{\sum_{y}\tau_y\,LMP_y}{\sum_{y}\tau_y}
 $$
 
-$\tau_y$ aralık $y$'nin dakikası. 12 temiz aralıkta bu basit ortalamadır. Eksik aralığın ağırlığı MISO'da son başarılı veya sonraki başarılı aralığa taşınır.
+$\tau_y$ aralık $y$'nin dakikası. 12 temiz aralıkta bu basit ortalamadır. Eksik aralığın ağırlığı MISO'da son başarılı veya sonraki başarılı aralığa taşınır; saatin içinde tek aralık eksikse iki komşusu ağırlığı paylaşır, yani 12:25 yoksa 12:20 ve 12:30 aralıkları 7,5'er dakika sayılır.
 
-**Kaynak.** BPM-002 r26 §9.1.5.1 **[B]**. [MS-OP-029 r59](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip), yürürlük 2026-07-01, PDF s. 190, 193 **[B]**. M28 Rev. 104 §1A.1, PDF s. 18 **[B]**. MR1 III.2.5(b) **[B]**.
+**Kaynak.** BPM-002 r27 §9.1.5.1, PDF s. 321 **[B]**. [MS-OP-029 r61](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip), yürürlük 2026-11-11, PDF s. 190, 193 **[B]**. M28 Rev. 105 §1A.1, PDF s. 18 **[B]**. MR1 III.2.5(b) **[B]**.
 
 **Piyasalar arası fark.** PJM, MISO, SPP, NYISO ve ISO-NE üreticiyi aralık bazında hesaplaştırır. Yük PJM ve MISO'da fiilen saatlik ortalamadan hesaplaşır. SPP ve NYISO yükü aralık bazında, ISO-NE ise 5 dakikalık sayacı olan Load Asset'leri aralık bazında hesaplaştırır. ERCOT 15 dakikadır **[İ]**.
 
@@ -656,7 +656,7 @@ $$
 
 $SU_g$ \$, $NL_g$ \$/h, $P^{\max}_g$ MW, $MRT_g$ saat. $MRT=1$ iken iki biçim aynıdır. Start terimi yalnız asgari çalışma süresi boyunca geçerlidir.
 
-**Kaynak.** [OA Sch. 1 §2.2, §2.2A](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), yürürlük 2021-09-01 ve 2022-05-01 **[B]**. M11 Rev. 137 §2.1, §2.7.1, PDF s. 68-69 **[B]**. MR1 III.2.4, PDF s. 105 **[B]**. SPP §3.1.1, v120a PDF s. 44-45, metin yürürlüktedir **[B]**.
+**Kaynak.** [OA Sch. 1 §2.2, §2.2A](https://www.pjm.com/pjmfiles/directory/merged-tariffs/oa.pdf), yürürlük 2021-09-01 ve 2022-05-01 **[B]**. M11 Rev. 138 §2.1, §2.7.1, PDF s. 69-70 **[B]**. MR1 III.2.4, PDF s. 105 **[B]**. SPP Protocols 121 §3.1.1, PDF s. 42-45 **[B]**.
 
 **Piyasalar arası fark.**
 
@@ -693,7 +693,7 @@ $$
 
 $N_r$ yukarı yuvarlanmış asgari çalışma (saat), $X_g$ ünitenin gerçek konveks olmayan uygulanabilir kümesi, $C_g$ maliyeti, $D$ yük (MW). Optimal maliyet ile bu maksimum arasındaki fark duality gap'tir.
 
-**Kaynak.** BPM-002 r26 §4.3, §5, §5.1, Attachment B §7, §7.1.2, §7.2.1.1, §7.2.1.4 **[B]**. MS-OP-029 r59 **[B]**.
+**Kaynak.** BPM-002 r27 §4.3, §5, §5.1, Attachment B §7, §7.1.2, §7.2.1.1, §7.2.1.4 **[B]**. MS-OP-029 r61 **[B]**.
 
 **Piyasalar arası fark.** MISO'da ex-ante ve ex-post ikisi de yayımlanır. PJM fiyatı tahmini koşullar ve son onaylı SCED çözümüyle LPC'de hesaplar. NYISO ex ante hesaplar. ISO-NE fiyatı State Estimator'ın aralık gerçekleşmesine dayandırır. SPP'de dispatch çözümü DLMP, pricing çözümü LMP verir. ERCOT'ta RDPA'nın karşı-gerçek çalıştırması bir pricing çalıştırmasına en yakın şeydir **[B, İ]**.
 
@@ -719,7 +719,7 @@ $$
 
 $Q^{exp}$ LMP'de Desired MW, $Q^{disp}$ SCED set point, $Q^{meter}$ 5 dakikalık sayaç MW'ı. Tutarlar aralık bazındadır.
 
-**Kaynak.** M28 Rev. 104 §5.2.9, PDF s. 60-61 **[B]**.
+**Kaynak.** M28 Rev. 105 §5.2.9, PDF s. 64-65 **[B]**.
 
 **Piyasalar arası fark.** PJM'in rezerv versiyonları ayrıdır: Synchronized Reserve LOC. NYISO'da DAMAP ve BPCG (S10, S12), MISO'da RSG ve RT_PV_MWP, SPP'de make-whole vardır.
 
@@ -748,7 +748,7 @@ $$
 
 Kıtlıkta MCP talep eğrisi basamağı $V$'ye eşittir ve rezervden enerjiye geçen ünite için $\lambda=c+V-\rho$ olur. $c$ enerji teklifi, $\rho$ rezerv teklifi, $V$ eğri değeri, hepsi \$/MWh.
 
-**Kaynak.** OA Sch. 1 §2.5(a) **[B]**. M11 Rev. 137 §2.9, §4.3.3 **[B]**. [Order 825](https://www.govinfo.gov/content/pkg/FR-2016-06-30/pdf/2016-15196.pdf) ve [18 CFR 35.28(g)(1)(iv)(A)](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-18?part=35&section=35.28): kıtlık fiyatı "for any interval in which a shortage of energy or operating reserves is indicated during the pricing of resources for that interval" **[B]**. Tetik sayaç gerçeği değil, pricing çalıştırmasıdır. Bu yüzden PJM'de short görünen 2.330 RT SCED aralığından yalnız 102'si kıtlık fiyatı üretti.
+**Kaynak.** OA Sch. 1 §2.5(a) **[B]**. M11 Rev. 138 §2.9, §4.3.3 **[B]**. [Order 825](https://www.govinfo.gov/content/pkg/FR-2016-06-30/pdf/2016-15196.pdf) ve [18 CFR 35.28(g)(1)(iv)(A)](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-18?part=35&section=35.28): kıtlık fiyatı "for any interval in which a shortage of energy or operating reserves is indicated during the pricing of resources for that interval" **[B]**. Tetik sayaç gerçeği değil, pricing çalıştırmasıdır. Bu yüzden PJM'de short görünen 2.330 RT SCED aralığından yalnız 102'si kıtlık fiyatı üretti.
 
 **Piyasalar arası fark.** Tam talep eğrisi matematiği R1 ile R8 arasındadır. PJM basamak \$850 ve \$300, energy bileşeni tavanı \$3.700. MISO VOLL \$10.000. ISO-NE RCPF \$250, \$1.000, \$250, \$1.500, \$50. ERCOT 2025-12-05'ten beri eğimli ASDC kullanır **[İ]**; System Lambda ve rezerv fiyatları VOLL'de, \$5.000'de durur ([Nodal Protocols §6.5.7.3(14)(d)](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx)) **[B]**. Offer cap gün öncesi tekliflerde \$5.000, gerçek zamanlı tekliflerde \$2.000'dir ([§4.4.11, s. 4-78](https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx), 2026-12-01 metni) **[B]**.
 
@@ -778,7 +778,7 @@ $$
 
 $c_g$ sunulan artımsal offer, $\hat c_g$ doğrulanmış maliyet bazlı offer (\$/MWh). Doğrulanmış maliyet yoksa iç cap \$1.000'dir.
 
-**Kaynak.** [Order 831, 81 FR 87770](https://www.govinfo.gov/content/pkg/FR-2016-12-05/pdf/2016-28320.pdf) **[B]**. M11 Rev. 137 §2.7.4, §2.9, PDF s. 74 **[B]**.
+**Kaynak.** [Order 831, 81 FR 87770](https://www.govinfo.gov/content/pkg/FR-2016-12-05/pdf/2016-28320.pdf) **[B]**. M11 Rev. 138 §2.7.4, §2.9, PDF s. 71, 75 **[B]**.
 
 **Piyasalar arası fark.**
 
@@ -848,7 +848,7 @@ $$
 
 $S_i$ etkin MW, $D$ kısıtı çözmek için gereken MW, $n$ tedarikçi sayısı, $dfax$ ünitenin kısıt üzerindeki dağılım faktörüdür.
 
-**Kaynak.** OA Sch. 1 §6.4.1(e)-(f), yürürlük 2026-05-26, PDF s. 452 **[B]**. M11 Rev. 137 §3.4, PDF s. 95 ve §2.17, PDF s. 81 **[B]**. Denklem M11'de Regulation için yazılıdır, enerjiye uygulanması bizim okumamızdır. Effective Cost denklemini M11 "can be approximated" diye verir.
+**Kaynak.** OA Sch. 1 §6.4.1(e)-(f), yürürlük 2026-05-26, PDF s. 452 **[B]**. M11 Rev. 138 §3.4, PDF s. 96-97 ve §2.17, PDF s. 81 **[B]**. Denklem M11'de Regulation için yazılıdır, enerjiye uygulanması bizim okumamızdır. Effective Cost denklemini M11 "can be approximated" diye verir.
 
 **Piyasalar arası fark.** Enerji TPS'i DA'nın ikinci aşamasında ve IT SCED'de, Regulation TPS'i ASO'da çalışır. MISO pivotal testi yalnız bir alan tanımlamak için kullanır: NCA, yılda 500 saatten çok bağlayıcı kısıt ve en az bir pivotal tedarikçi ister. ISO-NE yapısal ve davranışsal testi birleştirir (F17).
 
@@ -927,7 +927,7 @@ $$
 
 Eşit reaktanslı üçgende tek bağlayıcı kısıtla $LMP_1=2LMP_2-LMP_3$.
 
-**Kaynak.** Floor'lar F14'tedir. Ceza faktörleri: PJM M11 §2.17, PDF s. 81: DA dispatch \$30.000, DA pricing \$2.000, RT iki çalıştırma \$2.000 **[B]**. NYISO MST §17.1.4: \$200, \$350, \$600, \$1.500, \$2.500, \$4.000 altı basamaklı ve Identified Facilities için \$100, \$250 iki basamaklı eğri **[B]**. ISO-NE Minimum Generation Emergency'de fiyatlar Energy Offer Floor'a çekilir (MR1 III.2.5(c)) **[B]**. Potomac: ERCOT'ta 2025 RT kapasitesinin yüzde 35'i \$0 veya altında teklif edildi, nedeni PTC **[İ]**.
+**Kaynak.** Floor'lar F14'tedir. Ceza faktörleri: PJM M11 Rev. 138 §2.17, PDF s. 81: DA dispatch \$30.000, DA pricing \$2.000, RT iki çalıştırma \$2.000 **[B]**. NYISO MST §17.1.4: \$200, \$350, \$600, \$1.500, \$2.500, \$4.000 altı basamaklı ve Identified Facilities için \$100, \$250 iki basamaklı eğri **[B]**. ISO-NE Minimum Generation Emergency'de fiyatlar Energy Offer Floor'a çekilir (MR1 III.2.5(c)) **[B]**. Potomac: ERCOT'ta 2025 RT kapasitesinin yüzde 35'i \$0 veya altında teklif edildi, nedeni PTC **[İ]**.
 
 **Piyasalar arası fark.** Floor offer'ı bağlar, LMP'yi bağlamaz.
 
@@ -949,7 +949,7 @@ $$
 
 ISO-NE saat etiketi yerel Eastern'dır ve tekrar eden saat `02X` olur. Etiket DST fold ile çözülmelidir, `int(hour)` ile değil.
 
-**Kaynak.** Canlı dosyalar **[C]**. BPM-002 PDF s. 25: kapı saatleri EPT, dosya saatleri EST **[B]**. Alan adları [gridstatus](https://github.com/gridstatus/gridstatus) **[İ]**.
+**Kaynak.** Canlı dosyalar **[C]**. BPM-002 r27 PDF s. 37: kapı saatleri EPT, dosya saatleri EST **[B]**. Alan adları [gridstatus](https://github.com/gridstatus/gridstatus) **[İ]**.
 
 **Piyasalar arası fark.** ISO-NE: DST bitiş günü 25 saat, `02X`. MISO: yıl boyu EST, 24 saat. PJM `datetime_beginning_utc`, SPP fiyat dosyalarında `GMTIntervalEnd` (aralığın sonu), CAISO `INTERVALSTARTTIME_GMT`, NYISO `Time Zone` kolonu, ERCOT'ta NP4-190-CD ve NP6-905-CD için `DSTFlag`, NP6-788-CD için `repeatHourFlag` ([API tanımı](https://raw.githubusercontent.com/ercot/api-specs/main/pubapi/pubapi-apim-api.json)).
 
@@ -1121,7 +1121,7 @@ $$
 
 $q^{DA}_{g,h}$ DA'da temizlenen MWh, 12 aralığa düz yayıldığı için MW gibi okunur. $q^{RT}_{g,i}$ aralık ortalaması MW. $\lambda$ \$/MWh. $1/12$ aralık başına saattir ve MW × \$/MWh'i \$'a çevirir. $W$ çekiş, $I$ enjeksiyon (MW). $\pi^E,\pi^C,\pi^L$ sistem enerjisi, congestion ve kayıp bileşenleridir.
 
-**Kaynak.** [M28 Rev. 104](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf), yürürlük 2026-03-01, §1A.1, §3.8, §8.2.1, PDF s. 28-29, 90-91 **[B]**.
+**Kaynak.** [M28 Rev. 105](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf), yürürlük 2026-12-01, §1A.1, §3.8, §8.2.1, PDF s. 28-29, 94-95 **[B]**.
 
 **Piyasalar arası fark.**
 
@@ -1135,7 +1135,7 @@ $q^{DA}_{g,h}$ DA'da temizlenen MWh, 12 aralığa düz yayıldığı için MW gi
 | ERCOT | Hub: `RTEIAMT` $=-RTSPP\times(SSSK+DAEP+RTQQEP-SSSR-DAES-RTQQES)/4$. Load Zone buna metered load'u ayrı bir fiyatla ($RTSPPEW$), Resource Node metered üretimi meter price ile (S6) ekler | Ücret pozitif | 15 dk, tek SPP satırı. $DAEP$, $DAES$: DA alış ve satış; $RTQQEP$, $RTQQES$: trade alış ve satış; $SSSK$, $SSSR$: self-schedule; hepsi MW ([§6.6.3.1-6.6.3.3](https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx), s. 6-167 ile 6-187) **[B]** |
 | CAISO | Üç katman, S4 | Belgeye göre değişir | BPA aktarımı **[İ]** |
 
-Kaynaklar: [MS-OP-029 r59](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) B.1.4, D.1, D.25; [SPP Guide 3.1](https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip) §2.6, §2.7.1, yayım 2026-09-18; NYISO MST §4.5.2.1.1-2; MR1 III.3.2.1(d),(g).
+Kaynaklar: [MS-OP-029 r61](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) B.1.4, D.1, D.25; [SPP Guide 3.1](https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip) §2.6, §2.7.1, yayım 2026-09-18; NYISO MST §4.5.2.1.1-2; MR1 III.3.2.1(d),(g).
 
 **Örnek (temsilî, PJM biçimi).** Santral 100 MW'ı DA'da \$50,00'dan temizledi (energy 46, congestion 3, loss 1), sonra fiyat yükselirken programın altında kaldı.
 
@@ -1161,7 +1161,7 @@ $$
 
 $D^{DA}_h$ temizlenen talep ve decrement bid MWh'i, $D^{RT}_h$ kayıptan arındırılmış RT yük MWh'i, $\phi_{EDC,h}$ boyutsuz kayıp faktörü (toplam iletim kaybı bölü kayıp dahil toplam yük), $Q^{InSchedule}_h$ kayıp dahil yük sorumluluğu (MWh), $\lambda_z$ yük agregası veya zone LMP'sidir. Kayıp arındırılır, çünkü LMP zaten kayıp bileşeni taşır.
 
-**Kaynak.** M28 Rev. 104 §1A.1, §3.4, §3.8, PDF s. 18, 24-29 **[B]**.
+**Kaynak.** M28 Rev. 105 §1A.1, §3.4, §3.8, PDF s. 18, 24-29 **[B]**.
 
 **Piyasalar arası fark.** PJM'de saatlik miktar 5 dakikalık fiyatlara düz yayılır, yani yük saatin basit ortalamasını öder. MISO `RT_ASSET_EN_HR` $=\sum_{CN}[\text{RT\_ASSET\_VOL}\times\text{RT\_LMP\_EN}+\text{FOA\_LOAD\_ADJ}]$, hacim × saatlik fiyat. SPP üreticiyle aynı satır, 5 dakikalık determinant. NYISO $(AEW_{icz}-DAS_{hcz})\,LBMP^{RT}_{iz}\,S_i/3600$, RTD aralığı ve Load Zone. ISO-NE 5 dakikalık sayacı olan Load Asset'te aralık bazında, saatlik sayaçta düz profil **[B]**.
 
@@ -1189,7 +1189,7 @@ $$
 
 $q_h$ nod $n$'de temizlenen virtual MWh'tir.
 
-**Kaynak.** MS-OP-029 r59 B.13, D.17, yürürlük 2026-07-01 **[B]**. SPP Guide 3.1 §2.6.3, §2.7.3 **[B]**. M28 §3.3, §5.3.1, §5.3.2.4-5 **[B]**. MR1 III.3.2.1(a) **[B]**.
+**Kaynak.** MS-OP-029 r61 B.13, D.17, yürürlük 2026-11-11 **[B]**. SPP Guide 3.1 §2.6.3, §2.7.3 **[B]**. M28 §3.3, §5.3.1, §5.3.2.4-5 **[B]**. MR1 III.3.2.1(a) **[B]**.
 
 **Piyasalar arası fark.** PJM'de ayrıca UTC vardır ve yalnız kaynak-hedef congestion farkını öder (H9). NYISO metni Load Zone için yazılıdır. Uplift payı keskin ayrılır: PJM DEC'e DA Operating Reserve oranını, iki tarafa deviation oranını yükler, MISO virtual'ı `DDC_NDL_VIRT_VOL` içine alır. ISO-NE izleyicisi NCPC'nin sapmaya aşırı yazılmasını virtual hacmin yükün yaklaşık yüzde 11'inde kalmasına bağlar, NYISO ve MISO'da bu pay yüzde 14 ile 31'dir ([EMM 2025](https://www.potomaceconomics.com/wp-content/uploads/2026/06/ISO-NE-2025-EMM-Report_Final.pdf), PDF s. 24) **[İ]**.
 
@@ -1467,7 +1467,7 @@ $$
 
 $URD$ gerçek ortalama MW eksi ramp'lı Setpoint ortalaması (MW), $P^{\max}$ RTBM Maximum Emergency limiti (MW), LMP mutlak değerle alınır. Blok DR Economic limiti, depolama şarj ve deşarj limitinin büyüğünü kullanır.
 
-**Kaynak.** [SPP Protocols v120](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip) §4.4.4.1, PDF s. 207-209, 2026-10-16 **[B]**. Guide 3.1 §2.7.40-41, PDF s. 374-375, 396 **[B]**. Cümle v108'de (2024-07-16) yok, v110'da (2025-01-21) var; v109 kontrol edilmedi.
+**Kaynak.** [SPP Protocols v121](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) §4.4.4.1, PDF s. 207-209, 2026-11-03 **[B]**. Guide 3.1 §2.7.40-41, PDF s. 374-375, 396 **[B]**. Cümle v108'de (2024-07-16) yok, v110'da (2025-01-21) var; v109 kontrol edilmedi.
 
 **Piyasalar arası fark.** S12 tablosu.
 
@@ -1527,7 +1527,7 @@ $$
 
 `AVG_SP` ortalama setpoint (MW), `RT_RR` ramp (MW/dk), `RAMP_ADJ` paylaşılan ramp düzeltmesi, `RES_LP_VOL` profilli hacim (enjeksiyonda negatif), `LMP_CC` congestion bileşeni, `EEW`, `EWP` depolama aşırı çekiş hacmi ve fiyatı. Dispatchable Intermittent Resource yüzde 4 ve tek aralık kullanır.
 
-**Kaynak.** MS-OP-031 r48 §D.3, §E.1, yürürlük 2026-06-01, PDF s. 25, 33-38 **[B]**. MS-OP-029 r59 D.24-D.26, yürürlük 2026-07-01 **[B]**.
+**Kaynak.** MS-OP-031 r51 §D.3, §E.1, yürürlük 2026-12-01, PDF s. 25, 33-38, 124 **[B]**. MS-OP-029 r61 D.24-D.26, yürürlük 2026-11-11 **[B]**.
 
 **Piyasalar arası fark.** Önce kalıcılığı test eden ve enerji ödemesini yöne göre kesen tek ISO'dur. Kısa kalmanın balancing dışındaki doğrudan maliyeti yalnız congestion terimidir ve yalnız pozitifken doğar.
 
@@ -1575,7 +1575,7 @@ $$
 
 $MW^{ref}$ yüzde 10'dan fazla dispatch dışıysa ramp limitli desired MW, yüzde 20'den fazlaysa dispatch LMP desired MW, ünite düştüyse, çalışmadıysa veya dispatch edilemiyorsa DA program MW'ıdır. ISO-NE, saatlik: $Dev=|\text{sayaç}-\text{Desired Dispatch Point}|$, DDP'nin yüzde 5'i veya 5 MWh altında 0.
 
-**Kaynak.** M28 §5.3.2.3, PDF s. 64-65 **[B]**. [ISO-NE Appendix F](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf) §III.F.3.2, yürürlük 2026-11-01 **[B]**.
+**Kaynak.** M28 Rev. 105 §5.3.2.3, PDF s. 68-69 **[B]**. [ISO-NE Appendix F](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf) §III.F.3.2, yürürlük 2026-11-01 **[B]**.
 
 **Piyasalar arası fark.** İki test de uçurumdur: bant içinde sapma sıfır, dışında tamamı sayılır. SPP ve KÜPST yalnız aşımı sayar. "5 MWh'ten az" ifadesi tam 5,000'in değerlendirildiği anlamına gelir.
 
@@ -1642,7 +1642,7 @@ $$
 
 $Offer$ start, no-load ve enerji offer'ı (\$). $V^{DA}$, $V^{Bal}$ DA ve balancing piyasa değeri, $C^{DA\,OR}$ ödenmiş DA kredisi, $R$ ürün bazında maliyet üstü rezerv geliri, $MRNO$ Market Revenue Neutrality Offset, $C^{React}$ reaktif make-whole (\$). $D$ talep, $DEC$ decrement, $UTC$ sink'teki UTC, $X$ ihracat, $LR$ DA load response (MW). $seg$ işletme segmenti, $r$ RTO, East, West. Withdrawal sapması "her zone, hub ve arayüz için ayrı" hesaplanır, aynı zone'daki uzun ve kısa pozisyon netleşir. H1 2026 oranları (\$/MWh, günlük oranların ortalaması): RTO reliability 1,471; East reliability 0,036; RTO deviation 1,288; East deviation 0,958; West deviation 0,034; LOC 0,875; DD LOC 0,002.
 
-**Kaynak.** M28 §5.2.1, §5.3.1-5.3.2.5, PDF s. 44-49, 61-66 **[B]**. Monitor Q2 2026 Tablo 4-13, 4-14 **[İ]**.
+**Kaynak.** M28 Rev. 105 §5.2.1, §5.3.1-5.3.2.5, PDF s. 47-53, 66-71 **[B]**. Monitor Q2 2026 Tablo 4-13, 4-14 **[İ]**.
 
 **Piyasalar arası fark.** S15 ile S20. PJM on ayrı oran hesaplar.
 
@@ -1664,7 +1664,7 @@ $$
 
 Dispatch Differential biçimi F12'dedir. $LOC\ Dev$ son offer'daki desired MW eksi gerçek MW'tır.
 
-**Kaynak.** M28 §5.2.6, §5.2.9, PDF s. 53-61 **[B]**. M11 §2.1, §2.7 **[B]**.
+**Kaynak.** M28 Rev. 105 §5.2.6, §5.2.9, PDF s. 56-61, 64-65 **[B]**. M11 §2.1, §2.7 **[B]**.
 
 **Örnek (temsilî).** S13'ün 3. saati, C fast-start: composite $50+1.000/(50\times1)+200/50=\$74$. Pricing A 60, B 40, C 12, LMP \$74. C $20\times74=\$1.480$ alır, make-whole \$720'ye iner. B 32 MW'ta tutulur, \$74'te 40 ister: pricing RAC $40\times39=\$1.560$, dispatch RAC $32\times39=\$1.248$, DDLOC **\$312**. Piyasa dışı toplam \$1.032, ama saatin her MWh'i \$35 yerine \$74 öder. LOC: 40 MW kesinti, LMP \$62, offer \$45: aralık başına \$56,67, saatte **\$680,00**. Offset: DA hedefi \$1.000, BOR hedefi \$400, offset \$600, DA kredisi **\$400**.
 
@@ -1694,9 +1694,9 @@ $$
 MISO\_DDC\_RATE=\frac{DDC\_CREDIT}{\max(MISO\_DDC\_DEV\_VOL+HEADROOM,\ ECON\_COM\_CAP\_VOL)},\qquad DDC\_DIST=DDC\_DEV\_VOL\times MISO\_DDC\_RATE
 $$
 
-CMC Constraint Management Charge, DDC Day-Ahead Deviation and Headroom Charge, VLR Voltage and Local Reliability. `DDC_DEV_VOL` Asset Owner net pozitif sapması (MWh), `HEADROOM` RAC taahhütlü ünitelerin azami dispatch'i eksi çıkış ve rezervi (MWh), `ECON_COM_CAP_VOL` ekonomik taahhütlü kapasite (MWh).
+CMC Constraint Management Charge, DDC Day-Ahead Deviation and Headroom Charge, VLR Voltage and Local Reliability. `DDC_DEV_VOL` Asset Owner net pozitif sapması (MWh), `HEADROOM` RAC taahhütlü ünitelerin azami dispatch'i eksi çıkış ve rezervi (MWh), `ECON_COM_CAP_VOL` ekonomik taahhütlü kapasite (MWh). MS-OP-029 r61'den beri (yürürlük 2026-11-11, docket ER26-3755-000) bildirim son saatindeki kapasite sapması beş gün öncesi miktarı toplamaz; enerji + regülasyon + spinning + supplemental ile enerji + short-term reserve toplamlarından büyüğünü alır. Daha eski günlerin settlement'ında eski toplam geçerlidir. 2026-12-28'de okundu.
 
-**Kaynak.** MS-OP-029 r59 B.11-B.12, D.14-D.15, PDF s. 304-305 **[B]**. MS-OP-031 r48 §D.7 **[B]**.
+**Kaynak.** MS-OP-029 r61 B.11-B.12, D.14-D.15, PDF s. 298-307 **[B]**. MS-OP-031 r51 §D.7, PDF s. 49 **[B]**.
 
 **Piyasalar arası fark.** DA'da netleşme günlük, RT'de Commitment Period bazındadır. İlk geçişte toplanamayan RT RSG ikinci geçişe, sonra load ratio share ile RNU'ya gider.
 
@@ -1716,9 +1716,9 @@ $$
 RT\_PV\_MWP\_HR=\sum_{Asset}\big[DA\_MAP\cdot PERF\_FCT\cdot RR\_FCT+RTORSGP\cdot PERF\_FCT\cdot RR\_FCT\big]
 $$
 
-`DA_MAP` enerji, regülasyon, spinning, supplemental, DRC, URC ve STR katkılarının toplamıdır, MISO işaretinde ödeme negatif olduğu için MIN ile sıfırda kesilir. `RTORSGP` gelir katkıları eksi maliyet, aynı kesme. `PERF_FCT` kaynağın dispatch'i ne kadar izlediğine göre uygun saatlik pay. `RR_FCT` tanımı bulunamadı.
+`DA_MAP` enerji, regülasyon, spinning, supplemental, DRC, URC ve STR katkılarının toplamıdır, MISO işaretinde ödeme negatif olduğu için MIN ile sıfırda kesilir. `RTORSGP` gelir katkıları eksi maliyet, aynı kesme. `PERF_FCT` kaynağın dispatch'i ne kadar izlediğine göre uygun saatlik pay. Performans oranı %80'in üstündeyse 1, %20'nin altındaysa 0, arada doğrusaldır. `RR_FCT`, zaman ağırlıklı RT ramp hızının DA ramp hızına oranıdır ve 0 ile 1 arasında tutulur. Manual redispatch sırasında ikisi de 1'dir.
 
-**Kaynak.** MS-OP-029 r59 D.16.3, PDF s. 322, yürürlük 2026-07-01 **[B]**.
+**Kaynak.** MS-OP-029 r61 D.16.3, PDF s. 322, yürürlük 2026-11-11 **[B]**. Çarpanlar: MS-OP-031 r51 §D.8.3-D.8.4, PDF s. 104-109, yürürlük 2026-12-01 **[B]**, 2026-12-28'de okundu.
 
 **Örnek (temsilî).** DA_MAP −\$400, RTORSGP 0, iki faktör 1: MISO işaretiyle \$400. PERF_FCT 0,75: \$300.
 
@@ -1874,7 +1874,7 @@ $$
 
 $W$, $I$ çekiş ve enjeksiyon (MWh), $\pi^C$ congestion bileşeni, $\mu_k$ shadow price (\$/MWh), $F^{\max}_k$ limit (MW), $Q_f$ FTR miktarı (MW), $TA$ hedef tahsis (\$). İkinci eşitlik limitlere uyan kayıpsız dispatch için geçerlidir.
 
-**Kaynak.** M28 §8.1, §8.4, §8.4.2-8.4.4, PDF s. 93-96 **[B]**.
+**Kaynak.** M28 Rev. 105 §8.1, §8.4, §8.4.2-8.4.4, PDF s. 92, 97-100 **[B]**.
 
 **Piyasalar arası fark.**
 
@@ -1903,7 +1903,7 @@ $$
 BC_i=\sum_n\Big[\frac{(W^{RT}_{n,i}-W^{DA}_n)-(I^{RT}_{n,i}-I^{DA}_n)}{12}\Big]\pi^{C,RT}_{n,i}+\text{explicit}+\text{inadvertent}+JOA+\text{pseudo-tie iadesi}
 $$
 
-**Kaynak.** M28 §8.2.1, §8.4.5-6, PDF s. 89-97 **[B]**.
+**Kaynak.** M28 Rev. 105 §8.2.1, §8.4.5-6, PDF s. 92-95, 100-101 **[B]**.
 
 **Piyasalar arası fark.** ISO-NE RT Congestion Revenue'yu aynı aylık FTR havuzuna ekler, RT açığı FTR ödemesini düşürür. PJM FTR sahibini RT açığından korur. MISO'da `MISO_RT_HR_CG_FND` FTR fonlamasını besler. Bu fark bir FTR değerleme modelinin ISO'lar arasında taşınamayacağı anlamına gelir.
 
@@ -1937,7 +1937,7 @@ $$
 
 $r$ hat direnç terimi (1/MW), $f$ akış (MW), `RT_OCL` fazla toplanan kayıp (\$), `WDR_MTR` çekiş sayacı (MWh), $MLC\_ASSET=(SCLD\_GEN-WDR\_MTR)\times RT\_LMP\_LS$.
 
-**Kaynak.** M28 §9.4, s. 106 **[B]**. MS-OP-029 D.2, s. 194-202 **[B]**. SPP Guide §2.7.20 **[B]**. MR1 III.3.2.1(j)-(m) **[B]**.
+**Kaynak.** M28 Rev. 105 §9.4, s. 110 **[B]**. MS-OP-029 r61 D.2, s. 194-202 **[B]**. SPP Guide §2.7.20 **[B]**. MR1 III.3.2.1(j)-(m) **[B]**.
 
 **Piyasalar arası fark.** PJM tek havuzdur. MISO'da havuz faktörü sonra load ratio. SPP'de Settlement Area havuzları artı hub ve dış arayüz için BA havuzu. NYISO "Residual Loss Payment". ISO-NE'de katılımcı ikili işlemini bu yükümlülüğe seçebilir.
 
@@ -1971,7 +1971,7 @@ $$
 
 İlki NYISO (saatlik, pozitif müşteriye ödeme), ikincisi SPP (günlük), üçüncü ve dördüncüsü MISO. EC toplam enerji ücreti, CC congestion, OCL fazla toplanan kayıp, FIN_LS finansal program kaybı, NI net inadvertent (\$). SPP `RtSlHrlyQty` üretim, yük, interchange ve virtual MWh'lerini pozitif sayar.
 
-**Kaynak.** NYISO OATT §6.1.8 Rate Schedule 1 **[B]**. SPP Guide §2.10, s. 784 **[B]**. MS-OP-029 D.13, s. 253-261 **[B]**.
+**Kaynak.** NYISO OATT §6.1.8 Rate Schedule 1 **[B]**. SPP Guide §2.10, s. 784 **[B]**. MS-OP-029 r61 D.13, s. 253-262 **[B]**.
 
 **Piyasalar arası fark.** SPP tabanı tüm piyasa faaliyetidir, MISO RNU load ratio share, NYISO Withdrawal Billing Units. PJM'de genel artık satırı bulunamadı. ERCOT RENA formülü doğrulanmadı.
 
@@ -2025,7 +2025,7 @@ $\bar\lambda$ aylık ağırlıklı RT LMP'dir. Yük ağırlıklısı RTO geneli,
 | ERCOT | True-Up için interval sayaç verisi: BUSIDRRQ profilli ESI ID'lerin %99'u, en az 20 tanesi olan her sayaç okuma kurumunda %90 | DA ekstresi ve faturası 2. iş günü; ödeme faturadan sonraki 2. banka iş günü | RT Initial 5. gün, Final 55. gün, True-Up 180. gün (iş günü değilse izleyen iş günü) | True-Up en geç 365. gün **[B]** |
 | CAISO | T+7B gönderim (BPA, 2022) **[İ]**; T+9B'de eksik üretim verisi beklenen enerjiyle dolar | Fatura her Çarşamba, vade 4 iş günü sonra | T+9B ve T+70B her zaman; T+11M, T+21M, T+24M (234, 446, 512 iş günü) gerekirse | T+24M'den sonra yalnız Governing Board veya FERC **[B]** |
 
-Kaynaklar: M29 §1.1, M28 §3.9, §12.1; [BPM-005 r29](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) §2, §2.20.5, yürürlük 2026-07-12; SPP v120 §4.5.11-12; MST §7.2, §7.4.1; MR1 III.3.6-3.7. ERCOT: [Section 9](https://www.ercot.com/files/docs/2023/06/01/09-120126_Nodal.docx), 2026-12-01 metni, s. 9-5 ile 9-20; gün, aksi yazmıyorsa takvim günüdür. CAISO: [Section 11](https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf) 11.29.7.1 ve 11.29.10, 2026-07-22 metni, PDF s. 169-173 ve 189-190. İkisi de 2026-12-28'de okundu. BPA'nın 2018'de gösterdiği T+3B ile T+36M arası liste yalnız 2018-2020 işlem günleri içindir (11.29.7.4).
+Kaynaklar: M29 §1.1, M28 §3.9, §12.1; [BPM-005 r29](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) §2, §2.20.5, yürürlük 2026-07-12; SPP v121 §4.5.11-12; MST §7.2, §7.4.1; MR1 III.3.6-3.7. ERCOT: [Section 9](https://www.ercot.com/files/docs/2023/06/01/09-120126_Nodal.docx), 2026-12-01 metni, s. 9-5 ile 9-20; gün, aksi yazmıyorsa takvim günüdür. CAISO: [Section 11](https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf) 11.29.7.1 ve 11.29.10, 2026-07-22 metni, PDF s. 169-173 ve 189-190. İkisi de 2026-12-28'de okundu. BPA'nın 2018'de gösterdiği T+3B ile T+36M arası liste yalnız 2018-2020 işlem günleri içindir (11.29.7.4).
 
 **Örnek (temsilî).** 100 MW saat, \$40,00, MISO: S7 96,0 MWh \$3.840,00; S14 aynı, artış \$0; S55 99,0 MWh, artış +\$120,00; S105 98,5 MWh, artış **−\$20,00**. PJM sayaç düzeltmesi: tie +12 MWh \$41,20, üretim −4 MWh \$38,75: $494,40-155,00=$ **\$339,40**.
 
@@ -2160,11 +2160,11 @@ SecRMCP=\pi_{30},\quad NSRMCP=\min(\pi_{30}+\pi_{PR},1.275),\quad
 SRMCP=\min(\pi_{30}+\pi_{PR}+\pi_{SR},1.700)
 $$
 
-$LSC$ en büyük tek contingency, $G^{largest}$ en büyük gaz contingency'si, $a$ ek ağır yük rezervi; MW. $s$ üç gereğin her biri, $\pi$ ilgili kısıtın \$/MW-saat duali. [M11 Rev.137, 2026-07-28, §2.8–2.9, §4.3–4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) **[B]**. $k_t=1{,}20$ için tarih 2026-01-09; bu işletme ayarı [IMM Q2 2026 §10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf)'dan gelir **[İ]**, manuelin tablosu tek LSC yazar. M11'de lokasyon fiyatlarının üst üste binmesine ilişkin “greater of” cümlesi de vardır; burada basit RTO cap'i gösteriliyor.
+$LSC$ en büyük tek contingency, $G^{largest}$ en büyük gaz contingency'si, $a$ ek ağır yük rezervi; MW. $s$ üç gereğin her biri, $\pi$ ilgili kısıtın \$/MW-saat duali. [M11 Rev.138, 2026-12-01, §2.8–2.9, §4.3–4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf) **[B]**. $k_t=1{,}20$ için tarih 2026-01-09; bu işletme ayarı [IMM Q2 2026 §10](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec10.pdf)'dan gelir **[İ]**, manuelin tablosu tek LSC yazar. M11'de lokasyon fiyatlarının üst üste binmesine ilişkin “greater of” cümlesi de vardır; burada basit RTO cap'i gösteriliyor.
 
 **Örnek.** LSC 1.210 MW ve 1,20 çarpanıyla SR 1.452, PR 2.178, M30 3.000 MW. $\pi_{SR}=850$, $\pi_{PR}=850$, $\pi_{30}=300$ ise ham sync 2.000, capped sync **1.700**, non-sync **1.150**, secondary **300**. Marjinal teklif \$35 ve sıfır AS teklifiyle enerji bileşeni **2.035 \$/MWh** olur: tavanlar rezerve ödenen fiyatı sınırlar, LMP'yi sınırlamaz ([PJM, 2023-03-07, s. 4-6](https://www.pjm.com/-/media/DotCom/markets-ops/energy/real-time/reserve-shortage-pricing-paper.pdf) **[B]**). 2026-12-28'de 1.735'ten düzeltildi. 100 MW sync'in beş dakikalık ödemesi 100 × 1.700 / 12 = **14.166,67 dolar**. 2.000 enerji offer cap'i artı 1.700, sistem enerji bileşeninde 3.700 dolar verir; nodun congestion/loss'u ayrıca eklenir. PJM 3.700 tavanını optimizasyonun dışında, pricing run (LPC) sonucuna uygular ([IMM Q3 2026 §3, PDF s. 130](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q3-som-pjm-sec3.pdf) **[İ]**, 2026-12-28'de okundu).
 
-**Settlement.** [M28 Rev.104, §6.2–6.3](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) **[B]**:
+**Settlement.** [M28 Rev.105, §6.2–6.3](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) **[B]**:
 
 $$
 C^{DA}=Q^{DA}SRMCP^{DA},\quad C^{Bal}_i=(Q^{cap}_i-Q^{DA})SRMCP_i^{RT}/12
@@ -2184,7 +2184,7 @@ $LRS$ yük oranı, $Q^{tot}$ toplam assignment (RT sıfırsa DA); bilateral rese
 
 #### R5. MISO: aynı VOLL iki farklı iş yapar
 
-[BPM-002 r26, 2025-09-30, §5.2.2–5.2.5](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) **[B]**:
+[BPM-002 r27, 2026-09-30, §5.2.2–5.2.5](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip) **[B]**:
 
 $$
 ORDC(R)=\begin{cases}0&R\ge Req\\600&MSSC\le R<Req\\\min\{6.000,\max[1.100,35.000\,LOLP(R)]\}&R<MSSC\end{cases}
@@ -2196,7 +2196,7 @@ $$
 MCP_{REG}=OR+RS+RR+GOR+GRS,\quad MCP_{SPIN,G}=OR+RS+GOR+GRS,\quad MCP_{SUPP,G}=OR+GOR
 $$
 
-$OR$ tüm operating reserve, $RS$ regulation+spin, $RR$ regulation, $GOR,GRS$ generation minimumlarının duali. Demand spin/supp için generation minimumları çıkar. Regulating Reserve eğrisi $\max(100,MonthlyPeakerProxy)$; 2026-08-04'ten beri Reg+Spin fiyatı her eksiklikte 98 dolar, up-ramp 5 ile 96 dolar arası (zone minimum 20). STR takas edilen MW'a göre altı basamaktır: 2.500 MW altında 500, 2.600'e kadar 478, 2.800'e kadar 434, 2.900'e kadar 394, 3.000'e kadar 393, oradan gereğe kadar 100 dolar ([Schedule 28 §V, §VI, §VIII](https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf) **[B]**). 2026-12-28'de düzeltildi; eski değerler sırasıyla 65 ve 98, 5 ve 100 dolardı. Gereğin karşılandığı bölüm sıfırdır.
+$OR$ tüm operating reserve, $RS$ regulation+spin, $RR$ regulation, $GOR,GRS$ generation minimumlarının duali. Demand spin/supp için generation minimumları çıkar. Regulating Reserve eğrisi $\max(100,MonthlyPeakerProxy)$; 2026-08-04'ten beri Reg+Spin fiyatı her eksiklikte 98 dolar, up-ramp 5 ile 96 dolar arası (zone minimum 20). STR takas edilen MW'a göre altı basamaktır: 2.500 MW altında 500, 2.600'e kadar 478, 2.800'e kadar 434, 2.900'e kadar 394, 3.000'e kadar 393, oradan gereğe kadar 100 dolar ([Schedule 28 §V, §VI, §VIII](https://docs.misoenergy.org/miso12-legalcontent/Schedule_28_-_Demand_Curves_for_Operating_Reserve_and_Regulating_Reserve.pdf) **[B]**). 2026-12-28'de düzeltildi; eski değerler sırasıyla 65 ve 98, 5 ve 100 dolardı. BPM-002 r27 eski Reg+Spin (PDF s. 219) ve up-ramp (s. 220) değerlerini hâlâ basar; geçerli olan tarife ekidir. Gereğin karşılandığı bölüm sıfırdır.
 
 **Yayımlanmış örnek.** 1.475 MW yük; iki 800 MW ünite, 50 MW regulation, 100 MW reg+spin, 150 MW total reserve. Hi GHS ile BPM §5.2.5.2 yeniden çözüldü: G1 675, G2 800 MW; G1 reserve 50 reg + 50 spin + 25 supp, eksik 25 MW. $OR=1.100$, $RS=0$, $RR=1$; regulation **1.101**, spin/supp **1.100**, LMP **1.117 dolar**. Bir MW daha yük, 20 dolar enerji ekler, 3 dolar supp tasarruf eder, 1.100 dolar eksik rezerv ekler: 20 − 3 + 1.100 = 1.117.
 
@@ -2246,7 +2246,7 @@ $$
 
 #### R8. SPP ve CAISO'nun kanıt sınırı
 
-[SPP Protocols v120, 2026-10-16, §4.1.5 ve §8.2.5](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip) **[B]**:
+[SPP Protocols v121, 2026-11-03, §4.1.5 ve §8.2.5](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) **[B]**:
 
 $$
 P^{CR}=F^{CR}(1.000+100),\quad
@@ -2285,7 +2285,9 @@ $\nu_i$ MW kapasite kısıtının, $\kappa_i$ reserve sunma limitinin dualidir; 
 
 #### R10. PJM regulation: effective MW, mileage ve performans
 
-[M11 Rev.137 §3.5–3.10](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf), [M12 Rev.57, 2026-04-22, §4.4.5](https://www.pjm.com/-/media/DotCom/documents/manuals/m12.pdf), [M28 §4.2](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf) **[B]**. [Order 755](https://www.govinfo.gov/content/pkg/FR-2011-10-31/pdf/2011-27622.pdf) capacity ödemesinin marjinal fırsat maliyetini, performance ödemesinin doğru izlenen hizmeti içermesini ister. Bu her ISO'da aynı denklem demek değildir.
+[M11 Rev.138 §3.1, §3.5–3.10, PDF s. 86-87, 97-111](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf), [M12 Rev.58 §4.4.5, PDF s. 47-48](https://www.pjm.com/-/media/DotCom/documents/manuals/m12.pdf), [M28 Rev.105 §4.2–4.3, PDF s. 32-43](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf), üçünün de yürürlüğü 2026-12-01 **[B]**. [Order 755](https://www.govinfo.gov/content/pkg/FR-2011-10-31/pdf/2011-27622.pdf) capacity ödemesinin marjinal fırsat maliyetini, performance ödemesinin doğru izlenen hizmeti içermesini ister. Bu her ISO'da aynı denklem demek değildir.
+
+2026-12-01'den beri PJM iki ürün alır: RegUp ve RegDn. Tek sinyal sıfırdan bölünür; RegUp kaynağı sıfırın üstünü, RegDn kaynağı altını, ikisi birden atanan kaynak tamamını izler. Her ürünün kendi gereği, teklifi, clearing'i, fiyatı, skoru ve mileage oranı vardır; aşağıdaki formüller ürün başına bir kez çalışır, yalnız LOC kredisi kaynak başına tek toplamdır. 2025-10-01 ile 2026-11-30 arasında tek ürün vardı; o günler için formüller bir kez çalışır.
 
 $$
 M=\sum_i|Reg_i-Reg_{i-1}|,\quad
@@ -2302,7 +2304,7 @@ $$
 \bar S=\frac1n\sum|S_i|,\quad PS=1-\frac1n\sum_i\frac{|R_i-S_i|}{0{,}5\bar S+0{,}5AReg}
 $$
 
-Sinyal $S$, yanıt $R$, assignment $AReg$ MW. Skor %25 altındaysa kredi ve LOC sıfır. Beş dakikalık kredi:
+Sinyal $S$, yanıt $R$, assignment $AReg$ MW. Bir üründe skor %25 altındaysa o ürünün clearing price kredisi sıfır. LOC de skor %25 altındaysa sıfırdır; iki ürün birden atanmışsa MW ağırlıklı ortalama skora bakılır. Beş dakikalık kredi:
 
 $$
 C^{cap}=MW\,PS\,RMCCP/12,\quad C^{mile}=MW\,PS\,(M_t/M^{hist})RMMCP/12
@@ -2317,11 +2319,11 @@ $$
 C^{LOC}=\max\{(Offer+OC^{intra}+OC^{shoulder})/12-C^{cap}-C^{mile},0\}
 $$
 
-$SP$ reg setpoint, $D^{lmp}$ önceki desired MW'den tracking ramp ile erişilen desired MW; $OC$ ilgili kayıp enerji marjlarıdır. Böylece tek bir basit “LMP eksi maliyet” tüm shoulder ve ramp hesabının yerine geçmez. Yük ödemeyi LSE RT load ratio share ile taşır.
+$SP$ reg setpoint (Rev.105 bunu sinyalin aralıkta yukarı veya aşağı ne kadar kaydığına göre düzeltir), $D^{lmp}$ önceki desired MW'den tracking ramp ile erişilen desired MW; $OC$ ilgili kayıp enerji marjlarıdır. Böylece tek bir basit “LMP eksi maliyet” tüm shoulder ve ramp hesabının yerine geçmez. LOC kredisinde $Offer$, $C^{cap}$ ve $C^{mile}$ RegUp ile RegDn tutarlarının toplamıdır; self-scheduled regulation bu krediyi almaz. Yük, capability ve mileage kredilerini her ürünün obligation payıyla (ikili işlemlere göre düzeltilmiş load ratio share), LOC kredilerini net regulation alım payıyla öder.
 
-**Örnek.** Historic mileage 12. R1: 200 MW, skor 0,95, cap offer 18, mileage 0,10, LOC 0 → rank 20,2105. R4: 100, 0,90, 30, 0,05, 8 → 42,8889. R2:150,0,85,25,0,05,20 →53,6471. R5:60,0,92,60,0,02,0 →65,4783. R3:200,0,80,15,0,02,45 →75,30. 550 effective MW gereğinde ilk dördü 462,7, R3 kalan 87,3 effective MW'ı karşılar. RMCP **75,30**, RMMCP **1,26316**, RMCCP **74,03684**. R1 gerçek skor 0,93 ve mileage ratio 1,15 ile 1.147,57+22,51=**1.170,09 dolar/beş dakika** alır. Sinyal örnekleri 10; 10; 8; 6; 7; 9, yanıtlar 9; 9,5; 8; 5; 6,5; 8,5 olduğunda, $AReg=10$ için skor **0,93636**.
+**Örnek (tek ürün).** Historic mileage 12. R1: 200 MW, skor 0,95, cap offer 18, mileage 0,10, LOC 0 → rank 20,2105. R4: 100, 0,90, 30, 0,05, 8 → 42,8889. R2:150,0,85,25,0,05,20 →53,6471. R5:60,0,92,60,0,02,0 →65,4783. R3:200,0,80,15,0,02,45 →75,30. 550 effective MW gereğinde ilk dördü 462,7, R3 kalan 87,3 effective MW'ı karşılar. RMCP **75,30**, RMMCP **1,26316**, RMCCP **74,03684**. R1 gerçek skor 0,93 ve mileage ratio 1,15 ile 1.147,57+22,51=**1.170,09 dolar/beş dakika** alır. Sinyal örnekleri 10; 10; 8; 6; 7; 9, yanıtlar 9; 9,5; 8; 5; 6,5; 8,5 olduğunda, $AReg=10$ için skor **0,93636**.
 
-**Tasarım tarihi.** 2025-10-01'den itibaren tek sinyal, yarım saatlik clearing, precision-only skor. Eski Reg D'nin $EffMW=MW\,PS\,MBF$ kuralı artık güncel değildir. 1 MW, skor 1, MBF 0,5 ve 2 dolar teklif eski sistemde 0,5 effective MW ve 4 dolar/effective MW demekti. Reg Up/Reg Dn Phase 2 için 2026-12-01 planı, Temmuz tarihli IMM bilgisidir; bu rapor sonrası go-live doğrulaması yapılmadı. IMM hem LOC hem skor tanımını eleştirir; operatör kuralıyla monitorün önerisi ayrı tutuldu. Veri `ancillary_services_fivemin_hrl`, `reg_zone_prelim_bill`; Türkiye'de SKB ve ikili KS vardır, mileage yoktur.
+**Tasarım tarihi.** 2025-10-01 ile 2026-11-30 arasında tek sinyal ve tek ürün, yarım saatlik clearing, precision-only skor. Eski Reg D'nin $EffMW=MW\,PS\,MBF$ kuralı artık güncel değildir. 1 MW, skor 1, MBF 0,5 ve 2 dolar teklif eski sistemde 0,5 effective MW ve 4 dolar/effective MW demekti. RegUp ve RegDn ayrımı (Phase 2) 2026-12-01'den beri yürürlüktedir (M11 Rev.138, M28 Rev.105). 2026-12-28'de düzeltildi; ilk metin bunu yalnız plan olarak biliyordu. Fiyat ve kredi serileri bu tarihte tek üründen iki ürüne ayrılır. IMM hem LOC hem skor tanımını eleştirir; operatör kuralıyla monitorün önerisi ayrı tutuldu. Veri `ancillary_services_fivemin_hrl`, `reg_zone_prelim_bill`; Türkiye'de SKB ve ikili KS vardır, mileage yoktur.
 
 #### R11. NYISO, MISO ve SPP regulation'ı aynı ödeme değildir
 
@@ -2342,7 +2344,7 @@ $$
 
 $MM$ tarihsel movement multiplier, $Move$ altı saniyelik talimatların mutlak hareketi ($\Delta MW$), $PI$ performans indeksi, $PSF$ ödeme ölçekleme faktörü; $RTRinc$ RT assignment'ın DA üstündeki kısmı, $RTRcap$ toplam RT MW. $\Delta t$ saat. 30 MW DA=RT, DA fiyatı 14, RT 12, $Move=40$, hareket fiyatı 0,30, $PI=0,90$, $PSF=0$: beş dakikalık capacity 35, movement 10,80, performance charge −3,85; toplam **41,95 dolar**. PJM'deki az ödeme yerine burada 1,1 katsayılı geri alış vardır.
 
-**MISO.** [BPM-002 §5.2.3](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), [MS-OP-029 r59, 2026-07-01, D.18](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) **[B]**:
+**MISO.** [BPM-002 r27 §5.2.3](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip), [MS-OP-029 r61, 2026-11-11, D.18](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip) **[B]**:
 
 $$
 Offer^{Reg}=Offer^{cap}+fOffer^{mile},\quad MCP^{mile}=\max_{eligible\ cleared}Offer_r^{mile}
@@ -2359,7 +2361,7 @@ $$
 
 Son satır MISO'nun charge-positive işaretidir; undeployed mileage charge ve mileage make-whole da vardır. $f$ aylık deployment factor. 2026-10-30 HE1 EST'nin DA 18,98, RT prelim 15,47, mileage 0,99 fiyatlarıyla temsilî 50 MW DA, 40 MW RT, 10 ek mileage hacmi: 949 −154,70 +9,90 = **804,20 dolar**, undeployment ve make-whole hariç. `REGMILEAGEMCP` yalnız RT'dedir.
 
-**SPP.** [v120 §4.5.5](https://www.spp.org/Documents/78065/Integrated%20Marketplace%20Protocols%20120.zip) **[B]**: dört saniyelik telemetry'den enerji ve contingency rampı çıkarılır. $t$ örnek sayısı, $O$ MW:
+**SPP.** [v121 §4.5.5, PDF s. 234-236](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) **[B]**: dört saniyelik telemetry'den enerji ve contingency rampı çıkarılır. $t$ örnek sayısı, $O$ MW:
 
 $$
 O_t^{Reg}=O_t^{tele}-O_0-t\Delta E/75-t\Delta CR/150
@@ -3535,7 +3537,7 @@ $$
 Adder_{10\%}=\begin{cases}\min(0{,}10Offer,100,2.000-Offer)&Offer<2.000\\0&Offer\ge2.000\end{cases}
 $$
 
-Heat input MMBtu/saat, MW'a bölünür→MMBtu/MWh; PF actual/theoretical fuel-burn oranıdır. H2'nin 2.220@300MWve 4.900@700MWnoktaları→incremental**6,70**, full-load average 7,0 değildir. PF 1,02, fuel 1,34+delivery 0,30, adders 2+0,5→offer**13,70776**, %10 sonrası**15,078536 dolar/MWh**. M15 §2.2.3'ün fuel cost tanımında bazı adder'ları yeniden saymasıyla §2.3.2 arasında metinsel uyuşmazlık not edildi; burada adder'lar bir kere sayıldı. Gerçek Fuel Cost Policy, metered heat curve ve offer eligibility gerekir.
+Heat input MMBtu/saat, MW'a bölünür→MMBtu/MWh; PF actual/theoretical fuel-burn oranıdır. H2'nin 2.220@300MWve 4.900@700MWnoktaları→incremental**6,70**, full-load average 7,0 değildir. PF 1,02, fuel 1,34+delivery 0,30, adders 2+0,5→offer**13,70776**, %10 sonrası**15,078536 dolar/MWh**. M15 Rev. 50 (yürürlük 2026-12-01, PDF s. 24, 27) adder'ları hâlâ §2.2.3'teki toplam fuel cost'un içine koyar ve §2.3.2 formülünde yeniden ekler; §2.2.4 onları bir kere sayar, bu örnek de öyle yapar. Gerçek Fuel Cost Policy, metered heat curve ve offer eligibility gerekir.
 
 Tek bus dispatch LP'si$\min\sum c_ip_i$, $\sum p_i=L$, $0\le p_i\le\bar p_i$; balance duali LMP'dir. Örnekte iki unit: 600 MW@20,400 MW@50, yük 800→dispatch 600/200, LMP**50**. İki ayrı bus'ın gazı 1,34/6,27 ve HR 7, VOM 2 ise, kısıt varlığında local cost**11,38/45,89**olabilir. LMP/gaz oranından network rent'i çıkarmadan“marjinalheat-rate”çıkarılamaz.
 

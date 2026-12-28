@@ -13,7 +13,7 @@ Three limits apply to everything below. Read them first.
 
 1. **No data host of either operator was reachable from here.** This machine geolocates to TR. ERCOT restricts all non-US traffic, and SPP's data hosts drop TCP from this network. Every price, file and header below comes from documents or SPP's own sample files, not from a live pull. I did not use a proxy or VPN to get around either block.
 2. **The web search budget ran out partway through.** The session limit was reached, and the harness said not to replace search by fetching through third-party readers, proxies or archives. So I stopped using the public archive at that point. Pages tagged [P-a] were fetched before that. Everything after came from sites I could reach directly: `developer.ercot.com`, GitHub, `spp.org`, the ERCOT market monitor, Cornell LII and PyPI.
-3. **ERCOT's Nodal Protocols were not read for the first version of this note.** Update 2026-12-28: parts of Sections 2, 4 and 6 (edition of 2026-12-01) have since been read from another network, and the lines that carry that date rest on them. Everything else below still stands as of 2026-11-01. The protocols are `.docx` files on `www.ercot.com`, which is blocked. So ERCOT's exact settlement formulas stay in Gaps, while SPP's formulas are verified from Protocols 119 and the Settlements Calculation Guide. The two markets are therefore not documented to the same depth here.
+3. **ERCOT's Nodal Protocols were not read for the first version of this note.** Update 2026-12-28: parts of Sections 2, 4 and 6 (edition of 2026-12-01) have since been read from another network, and the lines that carry that date rest on them. Everything else below still stands as of 2026-11-01. The protocols are `.docx` files on `www.ercot.com`, which is blocked. So ERCOT's exact settlement formulas stay in Gaps, while SPP's formulas are verified from the Protocols (read in edition 119, checked again on 2026-12-28 in edition 121, in force since 2026-11-03) and the Settlements Calculation Guide. The two markets are therefore not documented to the same depth here.
 
 ## What public data systems does each operator run, and how do you start pulling from each?
 
@@ -135,7 +135,7 @@ All six rows **[P-a]**: [965](http://web.archive.org/web/20261022044946/https://
 
 **S4. Settlements public reports.** Portal `groups/public-settlements-reports`, FTP `Settlements/reports/`. Make Whole Payment (36-month rolling daily totals, "most current run type values"), Zonal and Resource Uplift (added for FERC Order 844), Over Collected Losses, Operating Reserve Allocation, Revenue Neutrality Uplift, Excess Congestion Fund, Rate and Price Matrix, calendars. XLSX **[P]** — [Settlements guide](https://www.spp.org/Documents/73981/Settlements_Public_Data_Guide_v2.11_20250602.pdf)
 
-**S5. OASIS.** `http://www.oasis.oati.com/SWPP/index.html`, linked from SPP's site and hosted by OATI **[P]** — [SPP Markets page](https://www.spp.org/markets-operations/). Transmission service site. SPP posts FERC-approved violation relaxation limits there, plus further items at least monthly **[P]** — [Protocols 119, 4.1.4](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip). Unreachable here **[L]**, so what is public without a certificate is unconfirmed.
+**S5. OASIS.** `http://www.oasis.oati.com/SWPP/index.html`, linked from SPP's site and hosted by OATI **[P]** — [SPP Markets page](https://www.spp.org/markets-operations/). Transmission service site. SPP posts FERC-approved violation relaxation limits there, plus further items at least monthly **[P]** — [Protocols 121, 4.1.4](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip). Unreachable here **[L]**, so what is public without a certificate is unconfirmed.
 
 **S6. Transoutage and Price Contour Map.** Transoutage is "a public website that displays active and historic transmission outage data", with URL commands: `https://transoutage.spp.org/report.aspx?download=true`, `history=true`, `includenulls=true`, CSV **[P]** — [Transoutage Specifications](https://www.spp.org/Documents/69654/Transoutage%20Specifications.pdf). Map at `https://pricecontourmap.spp.org/pricecontourmap/` **[P]** — guide.
 
@@ -162,7 +162,7 @@ Both markets run a day-ahead auction, a reliability commitment and a 5-minute di
 
 ### Cited Findings
 
-**SPP: which process creates which file** **[P]** — [Protocols 119](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip) (Sections 3.1.1, 4.3, 4.4, 4.5) and [Data Guide v36](https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip)
+**SPP: which process creates which file** **[P]** — [Protocols 121](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip) (Sections 3.1.1, 4.3, 4.4, 4.5) and [Data Guide v36](https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip)
 
 | Step, CPT | What happens | Public output |
 |---|---|---|
@@ -178,7 +178,7 @@ Both markets run a day-ahead auction, a reliability commitment and a 5-minute di
 | D+90 | Masked offers | `DA-ENERGY-OFFERS`, `RTBM-ENERGY-OFFERS`, OR offers |
 | 2 weeks late | State estimator model snapshots, NDA for viewing | `StateEstimator_*.raw`, PSSE v31 |
 
-- **Two solutions, one set of quantities.** SPP's SCED "produces both a dispatch solution and a pricing solution", run independently. MW in settlement come from dispatch; prices come from pricing, "except where specified as DLMP" **[P]** — [Protocols 119, 3.1.1](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip). No Turkish equivalent exists, because PTF comes from a single clearing.
+- **Two solutions, one set of quantities.** SPP's SCED "produces both a dispatch solution and a pricing solution", run independently. MW in settlement come from dispatch; prices come from pricing, "except where specified as DLMP" **[P]** — [Protocols 121, 3.1.1](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip). No Turkish equivalent exists, because PTF comes from a single clearing.
 - **MDFC** files give LMP and MCP forecasts from multi-day studies **[P]** — guide. EPTR publishes nothing similar. Useful as a free price forecast.
 
 **ERCOT: which process creates which report**
@@ -205,9 +205,9 @@ Both markets run a day-ahead auction, a reliability commitment and a 5-minute di
 | Finest node | None | Electrical Bus | PNode, one to one with a Node |
 | Map file | `uevcb` lists | NP4-160-SG Settlement Points List and Electrical Buses Mapping | `SL_to_Pnode_to_Zone_with_Area.csv`, `Hub_Definitions.csv`, `Interface_Definitions.csv` |
 
-Sources: **[P]** — [EWS LMP message](https://developer.ercot.com/applications/ews/Market%20Information%20Messages/Market%20LMPs%2C%20SPPs%2C%20Price%20Corrected%20LMPs%20and%20Price%20Corrected%20SPPs/), [Protocols 119, 4.5.1](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip), [Data Guide samples](https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip); **[P-c]** — [ercot.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/ercot.py), [ercot_60d_utils.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/ercot_60d_utils.py). gridstatus also uses the location types `Load Zone DC Tie`, `Load Zone Energy Weighted` and `Load Zone DC Tie Energy Weighted` **[P-c]**.
+Sources: **[P]** — [EWS LMP message](https://developer.ercot.com/applications/ews/Market%20Information%20Messages/Market%20LMPs%2C%20SPPs%2C%20Price%20Corrected%20LMPs%20and%20Price%20Corrected%20SPPs/), [Protocols 121, 4.5.1](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip), [Data Guide samples](https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip); **[P-c]** — [ercot.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/ercot.py), [ercot_60d_utils.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/ercot_60d_utils.py). gridstatus also uses the location types `Load Zone DC Tie`, `Load Zone Energy Weighted` and `Load Zone DC Tie Energy Weighted` **[P-c]**.
 
-- **SPP naming rule.** Settlement Location names are uppercase alphanumeric, at most 25 characters, and unique. Source and sink names at most 14. Applies to assets and name changes from 2016-06-01 **[P]** — [Protocols 119, 6.7](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
+- **SPP naming rule.** Settlement Location names are uppercase alphanumeric, at most 25 characters, and unique. Source and sink names at most 14. Applies to assets and name changes from 2016-06-01 **[P]** — [Protocols 121, 6.7](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
 - **How SPP IDs change.** New hubs are posted at least 45 days ahead. Hub changes or terminations are posted within 30 days of deciding. A terminated PNode inside a hub is not a "modification" needing approval **[P]** — same, 4.5.1.3.1. Model updates follow a set timeline, Appendix E **[P]** — [Protocols list](https://www.spp.org/spp-documents-filings/?id=21024)
 - **The mapping file has date columns but not history.** In the sample, 296,791 rows across 1,565 Settlement Locations all end on 12/31/2999, and no location has more than one effective date **[L, computed]**. So old mappings are not there. Keep your own dated copies.
 - Sample counts: 1,565 Settlement Locations (284,398 INT rows, 7,797 LOAD, 3,370 HUB, 1,200 RES, 26 NONBID), 35,234 child PNodes, Reserve Zones 1, 2, 3, 4, 5 and 21; zone 21 is mainly WACM, WAUW, PRPA, so it is the West **[L, computed]** — [samples](https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip)
@@ -223,7 +223,7 @@ Sources: **[P]** — [EWS LMP message](https://developer.ercot.com/applications/
 | Real-time price | SMF final after 4-hour reconciliation | Published each interval; may be estimated or corrected | SCED LMP then 15-minute SPP; corrections in NP4-197-M |
 | Settlement | Preliminary by the 11th, final by the 15th, then GDDK up to 12 periods | S7 (day 7), S53, S120 final scheduled, then R<ddd> | Not read; see Gaps |
 
-**SPP statements** **[P]** — [Protocols 119, 4.5.11](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip):
+**SPP statements** **[P]** — [Protocols 121, 4.5.11](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip):
 - Meter data due by noon on day 4 for S7, day 48 for S53, day 110 for S120.
 - Statements post at the end of day 7, 53, 120, or the next Business Day.
 - S53 and S120 "reflect the net changes" on the previous statement.
@@ -232,7 +232,7 @@ Sources: **[P]** — [EWS LMP message](https://developer.ercot.com/applications/
 - Invoices are weekly, posted by 08:00 CPT.
 - Compare Turkey's monthly cycle. SPP settles daily and bills weekly, and its 365-day outer limit is similar to Turkey's 12-month correction window.
 
-**SPP price corrections** **[P]** — [Protocols 119, 7.2](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip):
+**SPP price corrections** **[P]** — [Protocols 121, 7.2](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip):
 - Only for Software or Data Errors under Tariff Attachment AE Section 8.4, and only with "significant" DA or RTBM impact. SPP has sole discretion.
 - Notice later than 17:00 five business days after the operating day means "SPP shall request Commission approval", after review by the stakeholder group, MOPC and Board.
 - DA: recalculate LMPs, MCPs and cleared amounts, keeping the original commitment. RTBM: recalculate prices, keeping cleared Operating Reserve amounts.
@@ -280,7 +280,7 @@ Conventions as in the baseline. "Sample" means SPP's published sample files, rea
 
 #### 1. SPP LMP and components
 
-- Formula: LMP_i = MEC_b + MLC_i + MCC_i, for PNode i in BAA b **[P]** — [Protocols 119, 4.5.3.1](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
+- Formula: LMP_i = MEC_b + MLC_i + MCC_i, for PNode i in BAA b **[P]** — [Protocols 121, 4.5.3.1](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
 - Loss: MLC_i = −MLSF_i × MEC_b, with MLSF_i = ∂(SPP Losses)/∂P_i **[P]** — same.
 - Congestion: MCC_i = −Σ_k (Sens_ik × SP_k), with Sens_ik = ∂Flow_k/∂P_i and SP_k the constraint's shadow price **[P]** — same.
 - Energy: MEC is the LMP at the Reference Bus, the "applicable network Distributed Load Bus". MCC and MLC are zero there **[P]** — same.
@@ -296,7 +296,7 @@ Turkish reading: MEC is like PTF, one price per area. Turkey has MCC zero by con
 
 #### 2. SPP hub and load prices
 
-- LMP_Hub_j = Σ_k (W_k × LMP_k), and likewise for MCC and MLC. Weights are pre-determined and fixed and "must sum to 1.0" **[P]** — [Protocols 119, 4.5.4.1](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
+- LMP_Hub_j = Σ_k (W_k × LMP_k), and likewise for MCC and MLC. Weights are pre-determined and fixed and "must sum to 1.0" **[P]** — [Protocols 121, 4.5.4.1](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
 - `Hub_Definitions.csv` gives raw weights that do not sum to 1, so normalize: P = Σ(w × LMP) / Σw.
 - Load APNode prices use market-specific weights under 4.1.2.1.6 **[P]** — same, 4.5.4.2.
 
@@ -315,7 +315,7 @@ Four reproduce exactly. The last two miss slightly, which may mean hour-varying 
 
 #### 3. SPP operating reserve prices (Turkish: PFK, SFK)
 
-- MCPs are by Reserve Zone, and "price-cascading" sums shadow prices **[P]** — [Protocols 119, 4.5.3.2](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip):
+- MCPs are by Reserve Zone, and "price-cascading" sums shadow prices **[P]** — [Protocols 121, 4.5.3.2](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip):
   - Reg-Up MCP = SP(Reg-Up) + SP(Reg-Up + Spin) + SP(Operating Reserve)
   - Spin MCP = SP(Reg-Up + Spin) + SP(Operating Reserve)
   - Supplemental MCP = SP(Operating Reserve)
@@ -327,7 +327,7 @@ Four reproduce exactly. The last two miss slightly, which may mean hour-varying 
 
 #### 4. SPP scarcity pricing
 
-- Offer caps and floors **[P]** — [Protocols 119, 8.2.5](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip): Safety-Net Energy Offer Cap $1,000/MWh; Virtual and Import/Export $2,000/MWh; Reg-Up and Reg-Down $500/MW; Contingency Reserve $100/MW; Uncertainty $1,000/MW; Energy floor −$500/MWh.
+- Offer caps and floors **[P]** — [Protocols 121, 8.2.5](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip): Safety-Net Energy Offer Cap $1,000/MWh; Virtual and Import/Export $2,000/MWh; Reg-Up and Reg-Down $500/MW; Contingency Reserve $100/MW; Uncertainty $1,000/MW; Energy floor −$500/MWh.
 - Operating reserve scarcity top = Safety-Net Cap + Contingency Reserve Cap = 1,000 + 100 = **$1,100**. Reg-Up top = 500 + 100 = **$600** **[P]** — same, 4.1.5.
 - Sample curves on 2026-01-30 fit both **[L, checked]**: OR for SPP 101 MW at $275, 201 MW at $550, 1,555 MW at $1,100; for SWPW 27.182, 54.364, 326.19 MW at the same prices.
 - Reg-Up, requirement 343 MW: factor 0.30 gives 102.9 MW at $174; 0.50 gives 171.5 MW at $348; 0.70 gives 240.1 MW at $522; 0.80 gives 274.4 MW at $600; 0.90 gives 308.7 MW at $600. Each breakpoint = factor × requirement **[L, computed]**.
@@ -350,10 +350,10 @@ The 5 MWh shortfall is bought back at the RT LMP, with no multiplier. In Turkey 
 
 #### 6. SPP deviation and uplift
 
-- **SPP's KÜPST analogue is the Uninstructed Resource Deviation (URD) charge.** URD = actual average MW over the Dispatch Interval − average ramped MW Setpoint Instruction. A charge applies in any interval where |URD| exceeds the Operating Tolerance, unless the resource is exempt **[P]** — [Protocols 119, 4.4.4.1](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
+- **SPP's KÜPST analogue is the Uninstructed Resource Deviation (URD) charge.** URD = actual average MW over the Dispatch Interval − average ramped MW Setpoint Instruction. A charge applies in any interval where |URD| exceeds the Operating Tolerance, unless the resource is exempt **[P]** — [Protocols 121, 4.4.4.1](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
 - Formula: RtURD5minAmt = (|URD| − ResOpTol) × |RtLmp| / 12 if |URD| > ResOpTol and not exempt, otherwise 0 **[P]** — [Settlements Calculation Guide 3.3a, 2.7.40](https://www.spp.org/Documents/78119/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.3a.zip)
-- Operating Tolerance: if the RTBM Maximum Emergency Capacity Operating Limit is above 50 MW, 5% of that limit, minimum 5 MW and maximum 20 MW. At or below 50 MW, 10% of the limit. Similar rules cover demand response and storage ("MSR") **[P]** — [Protocols 119, 4.4.4.1(4)](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
-- Where the money goes: distributed to Asset Owners by real-time load ratio share within each BAA, where the share is metered load plus exports **[P]** — [Guide 2.7.41](https://www.spp.org/Documents/78119/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.3a.zip). Out-of-tolerance URD also takes a share of RUC make-whole costs **[P]** — [Protocols 119, 4.4.4.1(3)](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
+- Operating Tolerance: if the RTBM Maximum Emergency Capacity Operating Limit is above 50 MW, 5% of that limit, minimum 5 MW and maximum 20 MW. At or below 50 MW, 10% of the limit. Similar rules cover demand response and storage ("MSR") **[P]** — [Protocols 121, 4.4.4.1(4)](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
+- Where the money goes: distributed to Asset Owners by real-time load ratio share within each BAA, where the share is metered load plus exports **[P]** — [Guide 2.7.41](https://www.spp.org/Documents/78119/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.3a.zip). Out-of-tolerance URD also takes a share of RUC make-whole costs **[P]** — [Protocols 121, 4.4.4.1(3)](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
 - Separately, a "Cost Disallowance" removes make-whole eligibility for energy above Desired Dispatch when a resource runs outside tolerance **[P]** — [Guide 3.3a](https://www.spp.org/Documents/78119/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.3a.zip)
 - The URD amount is not in SPP's public settlement reports: the Settlements Public Data Guide has no mention of it **[L, text search]** — [Settlements guide](https://www.spp.org/Documents/73981/Settlements_Public_Data_Guide_v2.11_20250602.pdf)
 
@@ -378,7 +378,7 @@ This comes on top of energy settlement, where the 30 MW deviation already settle
 | Public | Not published, computed | Not published |
 
 - **Revenue neutrality (Turkish: Sıfır Bakiye):** RtRnuHrlyAmt = −ΣRtRnuSppDistRate_d × RtSlHrlyQty. The rate is the daily revenue inadequacy divided by daily market quantity. Quantity is generation, load, interchange and cleared virtuals, all positive **[P]** — same, 2.10. Illustrative: $90,000 of inadequacy over 3,000,000 MWh of activity gives $0.03/MWh, so a 1,000 MWh participant pays $30.
-- **Make-whole (Turkish: Fark Tutarı):** resources committed by SPP are guaranteed DA revenue at least equal to offer cost **[P]** — [Protocols 119, 4.3.1.3](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
+- **Make-whole (Turkish: Fark Tutarı):** resources committed by SPP are guaranteed DA revenue at least equal to offer cost **[P]** — [Protocols 121, 4.3.1.3](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
 
 #### 7. ERCOT offer caps and peaker net margin
 
@@ -659,7 +659,7 @@ ERCOT's RTC+B on 2025-12-05 was a major data break: 28 products added to the Pub
 - Summer 2026 size and prices: West average load 3,435 MW, peak 5,049 MW; West DA $42.32/MWh, RT $43.98/MWh; East DA $37.26/MWh, RT $35.82/MWh; West gas hub Cheyenne $2.04/MMBtu; West generation 32% coal, 23% hydro, 14% wind **[P]** — same.
 - Data keys: BAA values `SPP` and `SWPW`; West hubs in the sample include `SWPW_HUB`, `LAP_HUB`, `CRSP_HUB`; Reserve Zone 21 is West **[L, computed]**. West generation history starts at `2026-04-01T06:05:00Z`, in `GenMix365_SWPW.csv` **[P]**, and in client code **[P-c]** — [spp.py](https://github.com/gridstatus/gridstatus/blob/main/gridstatus/spp.py)
 - DC ties get their own shadow prices, in `DA-DC-TIEFLOW` and `RT-DC-TIEFLOW`, with `DIRECTION` such as `EW`. A West DC Tie TCR product exists **[P]** — samples, [Settlements Guide](https://www.spp.org/Documents/78119/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.3a.zip)
-- Reserves differ: East is in SPP's Reserve Sharing Group; West is in the Northwest Power Pool's **[P]** — [Protocols 119, 4.4.3.5](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
+- Reserves differ: East is in SPP's Reserve Sharing Group; West is in the Northwest Power Pool's **[P]** — [Protocols 121, 4.4.3.5](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
 - Client warning: East and West rolling files can be one interval apart, so summing them needs an intersection on time **[P-c]** — [CHANGELOG](https://github.com/gridstatus/gridstatus/blob/main/CHANGELOG.md)
 
 ### Inferences
@@ -685,8 +685,8 @@ ERCOT's transparency rules are Texas rules. PUCT Substantive Rule §25.506 sets 
 - EMIL cites both Protocols and the rule: "PUCT Substantive Rule §25.506" on NP3-965-ER and NP3-966-ER **[P-a]** — [EMIL snapshot](http://web.archive.org/web/20261022044946/https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER)
 - Offer caps are also state rule: [16 TAC §25.509](https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-509) **[P]**. Forced-outage reporting duties are in §25.506(d) **[P]**.
 - The PUCT also directs market programs by rule, for example 16 TAC §25.520 of February 2026 **[P]** — [IMM](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf)
-- ERCOT's rulebook changes through NPRRs, seen in `NPRR1188`, `NPRR1290`, `NPRR1323` **[P]** — [EWS revisions](https://developer.ercot.com/applications/ews/Document%20Revisions/). SPP's change through Revision Requests (`RR655` and others) inside a FERC tariff **[P]** — [Protocols 119](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
-- SPP data content shows the FERC link: Uplift and Operator Initiated Commitment reports exist because of "FERC Order 844" **[P]** — [Settlements guide](https://www.spp.org/Documents/73981/Settlements_Public_Data_Guide_v2.11_20250602.pdf), [Data Guide](https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip). Late price corrections need "Commission approval" **[P]** — [Protocols 119, 7.2.1.1](https://www.spp.org/Documents/77252/Integrated%20Marketplace%20Protocols%20119%20-%20Active%20Version.zip)
+- ERCOT's rulebook changes through NPRRs, seen in `NPRR1188`, `NPRR1290`, `NPRR1323` **[P]** — [EWS revisions](https://developer.ercot.com/applications/ews/Document%20Revisions/). SPP's change through Revision Requests (`RR655` and others) inside a FERC tariff **[P]** — [Protocols 121](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
+- SPP data content shows the FERC link: Uplift and Operator Initiated Commitment reports exist because of "FERC Order 844" **[P]** — [Settlements guide](https://www.spp.org/Documents/73981/Settlements_Public_Data_Guide_v2.11_20250602.pdf), [Data Guide](https://www.spp.org/Documents/75871/SPP%20Markets%20Public%20Data%20Guide%20and%20Samples%20v36%201.zip). Late price corrections need "Commission approval" **[P]** — [Protocols 121, 7.2.1.1](https://www.spp.org/Documents/78244/Integrated%20Marketplace%20Procots%20121%20-%20Active%20Version.zip)
 
 | Item | ERCOT | SPP | Turkey |
 |---|---|---|---|

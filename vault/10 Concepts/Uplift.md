@@ -20,7 +20,7 @@ tags:
 - pillar/wholesale-design
 status: draft
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 as_of: '2026-11-04'
 sources:
 - https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf
@@ -41,7 +41,7 @@ Uplift exists because one marginal price cannot pay a unit whose costs are lumpy
 
 Every US [[Organized Wholesale Market|organized market]] computes the same quantity: as-offered cost minus market revenue, floored at zero, over a netting window. They differ in three ways ([[Wholesale Power Market Design Field Guide]]; `data/research_notes/EPTR benzeri ABD veri sistemleri/11-calc-settlement-uplift.md`, Q4):
 
-1. **The netting window.** A loss in one window cannot be offset by a profit in another. PJM nets by operating segment within the day ([PJM Manual 28 §5.2.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf)). [[Midcontinent Independent System Operator|MISO]] nets across the whole day in day-ahead and by Commitment Period in real time ([MISO BPM-005, MS-OP-029 r59](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)). NYISO's day-ahead guarantee nets across the whole day ([NYISO MST Attachment C §18.2.2](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf)).
+1. **The netting window.** A loss in one window cannot be offset by a profit in another. PJM nets by operating segment within the day ([PJM Manual 28 §5.2.1](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf)). [[Midcontinent Independent System Operator|MISO]] nets across the whole day in day-ahead and by Commitment Period in real time ([MISO BPM-005, MS-OP-029 r61](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)). NYISO's day-ahead guarantee nets across the whole day ([NYISO MST Attachment C §18.2.2](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf)).
 2. **Who pays.** Day-ahead credits generally fall on day-ahead withdrawals. Real-time credits fall either on the participants whose deviations made the commitment necessary, or on all real-time load and exports when the commitment was for reliability. In PJM the Balancing [[Operating Reserve]] Cost Analysis (BORCA) decides which ([M28 §5.3](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf)).
 3. **Which deviations count.** PJM computes withdrawal deviations separately for each zone, hub and interface, so a long and a short position in the same zone offset ([M28 §5.3.2.4-5](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf)). SPP counts eight types of deviation MWh, including a resource's change of operating limits ([SPP Settlements Guide 3.1 §2.7.10](https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip)).
 
@@ -76,7 +76,7 @@ $$
 - $q_t$: energy produced, MWh.
 - $\mathrm{LMP}_t$: price at the unit's node, \$/MWh.
 
-[[PJM Interconnection|PJM]]'s real-time version, the Balancing [[Operating Reserve]] (BOR) credit, nets every other revenue stream the unit received in the segment ([M28 §5.2.1, PDF p.49](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf), Rev. 104, effective 2026-03-01; confirmed term by term in `17-verification-calc-a.md`):
+[[PJM Interconnection|PJM]]'s real-time version, the Balancing [[Operating Reserve]] (BOR) credit, nets every other revenue stream the unit received in the segment ([M28 §5.2.1, PDF pp.52-53](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf), Rev. 105, effective 2026-12-01, same terms as Rev. 104, which `17-verification-calc-a.md` confirmed term by term):
 
 $$
 \mathrm{BOR}_{u,seg}=\max\Bigl(\sum_{i\in seg}\mathrm{Offer}^{RT}_{u,i}-V^{DA}-V^{Bal}-C^{DA\,OR}-R^{SR}-R^{[[Non-Synchronized Reserve|NSR]]}-R^{Sec}+\mathrm{MRNO}-C^{React},\ 0\Bigr)
@@ -94,7 +94,7 @@ $$
 \mathrm{Rate}^{dev}_{r,d}=\frac{\mathrm{Credits}^{dev}_{r,d}}{\sum_p \mathrm{Dev}_{p,r,d}},\qquad \mathrm{Charge}_{p,r,d}=\mathrm{Rate}^{dev}_{r,d}\times \mathrm{Dev}_{p,r,d}
 $$
 
-with $r$ a region ([[Regional Transmission Organization|RTO]], East or West), $d$ a day, $p$ a participant, $\mathrm{Dev}$ in MWh and the rate in \$/MWh ([M28 §5.3.1-5.3.2.5, PDF pp.61-66](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf)). PJM runs ten separate rates with an RTO, East and West split ([PJM IMM Q2 2026 §4, Table 4-13, p.16](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf)).
+with $r$ a region ([[Regional Transmission Organization|RTO]], East or West), $d$ a day, $p$ a participant, $\mathrm{Dev}$ in MWh and the rate in \$/MWh ([M28 §5.3.1-5.3.2.5, PDF pp.66-71](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf)). PJM runs ten separate rates with an RTO, East and West split ([PJM IMM Q2 2026 §4, Table 4-13, p.16](https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec4.pdf)).
 
 The other markets use the same structure under their own names: [[Midcontinent Independent System Operator|MISO]]'s `DA_ASOF_MWP` and `RT_ASOF_MWP` (MS-OP-029 B.11-B.12, D.14-D.15), [[ISO New England|ISO-NE]]'s DA and RT [[Net Commitment Period Compensation|NCPC]] ([Appendix F §III.F.2](https://www.iso-ne.com/static-assets/documents/regulatory/tariff/sect_3/mr1_append_f.pdf)), NYISO's [[Bid Production Cost Guarantee|BPCG]], which also subtracts net [[Ancillary Service|ancillary services]] revenue ([MST §18.2.2.1](https://nyisoviewer.etariff.biz/ViewerDocLibrary/MasterTariffs/9FullTariffNYISOMST.pdf)), and [[Southwest Power Pool|SPP]]'s `RtMwpBaaDistRate` ([Guide 3.1 §2.6.12-13](https://www.spp.org/Documents/78118/Integrated%20Marketplace%20Settlements%20Calculation%20Guide%203.1.zip)).
 

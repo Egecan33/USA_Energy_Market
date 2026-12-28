@@ -14,7 +14,7 @@ tags:
 - pillar/transmission-interconnection
 status: draft
 created: '2026-11-02'
-updated: '2026-11-04'
+updated: '2026-12-28'
 as_of: '2026-11-04'
 sources:
 - https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf
@@ -46,7 +46,7 @@ Three consequences follow.
 
 1. **Congestion creates money.** Load pays its own high LMP on every MWh and generators on the cheap side are paid their low LMP, so the market collects more than it pays out. That surplus is [[Congestion Revenue|congestion revenue]]. In [[PJM Interconnection|PJM]] it is returned to load through [[Auction Revenue Right|auction revenue rights]] (ARRs) and to whoever holds [[Financial Transmission Right|FTRs]]; [[Electric Reliability Council of Texas|ERCOT]] calls the rights CRRs and NYISO calls them TCCs ([ERCOT IMM 2025 SOM](https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf); [[Trading and Risk Management Field Guide]]).
 2. **Day-ahead and real time differ.** FTRs pay on day-ahead congestion. When real-time limits are lower than day-ahead ones, the [[Real-Time Market|real-time market]] collects less than it owes on day-ahead positions, producing negative [[Balancing Congestion|balancing congestion]]. PJM charges balancing congestion to real-time load plus exports ([M28 §8.4.6](https://www.pjm.com/-/media/DotCom/documents/manuals/m28.pdf)).
-3. **When the dispatch cannot relieve a constraint, a penalty sets the price.** PJM sets "the Congestion Price ... to the specified transmission constraint penalty factor in the event a transmission constraint cannot be controlled below the penalty factor value", with defaults of \$30,000/MWh in the day-ahead dispatch run and \$2,000/MWh in the day-ahead [[Pricing Run|pricing run]] and both real-time runs ([M11 Rev. 137, §2.2, §2.17](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf)). NYISO caps the shadow price at a Transmission Shortage Cost with steps to \$4,000/MWh (note 10). This is how congestion, not offers, can take an LMP above the \$2,000/MWh [[Hard Offer Cap|offer cap]]. See [[Transmission Constraint Penalty Factor]].
+3. **When the dispatch cannot relieve a constraint, a penalty sets the price.** PJM sets "the Congestion Price ... to the specified transmission constraint penalty factor in the event a transmission constraint cannot be controlled below the penalty factor value", with defaults of \$30,000/MWh in the day-ahead dispatch run and \$2,000/MWh in the day-ahead [[Pricing Run|pricing run]] and both real-time runs ([M11 Rev. 138, §2.2, §2.17, PDF pp.22, 81](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf)). NYISO caps the shadow price at a Transmission Shortage Cost with steps to \$4,000/MWh (note 10). This is how congestion, not offers, can take an LMP above the \$2,000/MWh [[Hard Offer Cap|offer cap]]. See [[Transmission Constraint Penalty Factor]].
 
 Non-market regions see congestion too, but as curtailed transactions and redispatch costs inside a utility's books, not as a published price. [[Grid Strategies]] scales [[Regional Transmission Organization|RTO]] data by [[Peak Demand|peak load]] to estimate them, so the national total is an estimate ([Grid Strategies](https://gridstrategiesllc.com/project/transmission-congestion-in-the-u-s/)).
 

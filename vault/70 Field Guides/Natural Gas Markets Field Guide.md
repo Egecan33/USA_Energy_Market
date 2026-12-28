@@ -6,7 +6,7 @@ pillars: [natural-gas]
 tags: [pillar/natural-gas]
 status: draft
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-12-28
 as_of: 2026-11-01
 sources: []
 ---
@@ -706,7 +706,7 @@ Reliability bodies and market monitors
 87. NERC, State of Reliability 2026, technical assessment. https://www.nerc.com/globalassets/programs/rapa/pa/nerc_sor_2026_technical_assessment.pdf
 88. [[Monitoring Analytics|PJM market monitor]], [[Winter Storm Fern]] analysis, Apr. 8, 2026. https://www.pjm.com/-/media/DotCom/committees-groups/committees/mic/2026/20260408/20260408-item-09---winter-storm-fern-analysis---imm.pdf
 89. Monitoring Analytics, Q2 2026 State of the Market for PJM, Section 1. https://www.monitoringanalytics.com/reports/PJM_State_of_the_Market/2026/2026q2-som-pjm-sec1.pdf
-90. PJM, Manual 11, Rev. 137. https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf
+90. PJM, Manual 11, Rev. 138, effective 2026-12-01. https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf
 91. [[Potomac Economics]], 2025 State of the Market for NYISO. https://www.potomaceconomics.com/wp-content/uploads/2026/05/NYISO-2025-SOM-Report__5-19-2026-final.pdf
 92. Potomac Economics, 2025 State of the Market for [[Electric Reliability Council of Texas|ERCOT]]. https://www.potomaceconomics.com/wp-content/uploads/2026/06/2025-State-of-the-Market-Report-for-ERCOT.pdf
 93. Potomac Economics, MISO [[Independent Market Monitor|IMM]] Quarterly Report, Winter 2026. https://www.potomaceconomics.com/wp-content/uploads/2026/03/IMM-Quarterly-Report_Winter-2026-MSC.pdf

@@ -526,7 +526,7 @@ PJM: the monitor's quarterly and annual State of the Market reports, the [[Long-
 4. [PJM, 2028/2029 planning parameters workbook, 2026](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-planning-period-parameters-for-base-residual-auction.xlsx)
 5. [PJM, RPM Auction Schedule workbook](https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/rpm-auction-schedule.xlsx)
 6. [PJM Manual 18, Rev. 63, Sept. 24, 2026](https://www.pjm.com/-/media/DotCom/documents/manuals/m18.pdf)
-7. [PJM Manual 11, Rev. 137, July 28, 2026](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf)
+7. [PJM Manual 11, Rev. 138, December 1, 2026](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf)
 8. [PJM Manual 19](https://www.pjm.com/-/media/DotCom/documents/manuals/m19.pdf)
 9. [FERC, 196 FERC ¶ 61,245, Sept. 29, 2026, ER26-3380 and EL26-108](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9154/20260929-er26-3380-000.pdf)
 10. [FERC, 197 FERC ¶ 61,019, Oct. 9, 2026, ER26-3515](https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9207/20261009-er26-3515-000.pdf)

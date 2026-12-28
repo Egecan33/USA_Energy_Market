@@ -254,7 +254,7 @@ Main files, with live `Last-Modified` where I fetched them **[L]**:
 Market Reports traps:
 - **Name dates are inconsistent.** `20261030_da_bc.xls` says "Market Date: 10/31/2026, Publish Date: 10/30/2026", `20261030_rt_pbc.csv` says Market Date 10/29/2026, while `20261030_da_expost_lmp.csv` is market date 10/30 **[L]**.
 - **Prelim files disappear.** The catalog holds only 5 `rt_lmp_prelim` files, and the 10/27 prelim was gone once final was posted **[L]**. Scrape daily if you want to measure revisions.
-- **All hours are EST, every day of the year.** The header says "All Hours-Ending are Eastern Standard Time (EST)", and the 2026-11-01 file still has HE1 to HE24 **[L]**, while market deadlines are in EPT **[P]** — [BPM-002 r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip). From March to November, HE1 is 01:00 to 02:00 local clock time.
+- **All hours are EST, every day of the year.** The header says "All Hours-Ending are Eastern Standard Time (EST)", and the 2026-11-01 file still has HE1 to HE24 **[L]**, while market deadlines are in EPT **[P]** — [BPM-002 r27](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip). From March to November, HE1 is 01:00 to 02:00 local clock time.
 - **Mixed formats.** Old binary `.xls` needs `xlrd`, and files carry title rows above the header **[L]**.
 - **Huge files.** "Some files due to their size will not open on MS Excel" **[P]** — [Pricing Reports guide](https://docs.misoenergy.org/marketreports/Day-Ahead%20Market%20ExPost%20LMPs_MISO%20Pricing%20Reports%20Readers%20Guide.pdf)
 - **Reader's guides age.** Several are from 2013 to 2018, and the Pricing guide still calls ELMP "new" **[L]**.
@@ -301,7 +301,7 @@ Market Reports traps:
 
 **14. Market Portal (Market User Interface, MUI), MISO**
 - **URL:** I did not find a public URL. My guesses `markets.misoenergy.org` and `markets.midwestiso.org` have no DNS record **[L]**.
-- **Covers:** submission of bilateral transactions, offers, demand bids and virtuals; "the focal point for posting unrestricted (public) information and private information to authorized MPs" **[P]** — [BPM-002 r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip). Settlement statements and SAC screens hang off it **[P]** — [BPM-005 r29](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)
+- **Covers:** submission of bilateral transactions, offers, demand bids and virtuals; "the focal point for posting unrestricted (public) information and private information to authorized MPs" **[P]** — [BPM-002 r27](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip). Settlement statements and SAC screens hang off it **[P]** — [BPM-005 r29](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)
 - **Geography:** MISO.
 - **Price granularity, history, delay:** participant views, not public. DA awards at 13:30 EPT D-1 **[P]** — BPM-002.
 - **Access:** market participants.
@@ -314,7 +314,7 @@ Market Reports traps:
 
 **15. OASIS, MISO (hosted by OATI)**
 - **URL:** `https://www.oasis.oati.com/MISO/`, timed out **[L]**.
-- **Covers:** transmission service. Rules sit in [BPM-013](https://www.misoenergy.org/legal/rules-manuals-and-agreements/business-practice-manuals/), which I did not read. MISO also posts price-finalization exceptions on OASIS: a Market Implementation Error or Emergency System Condition notice extends the deadline **[P]** — [BPM-002 r26](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip)
+- **Covers:** transmission service. Rules sit in [BPM-013](https://www.misoenergy.org/legal/rules-manuals-and-agreements/business-practice-manuals/), which I did not read. MISO also posts price-finalization exceptions on OASIS: a Market Implementation Error or Emergency System Condition notice extends the deadline **[P]** — [BPM-002 r27](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip)
 - **Geography:** MISO transmission system.
 - **Price granularity, history, delay, access, interface, authentication, rate limits, licence:** not confirmed, because I could not reach the host.
 - **Python:** none known.
@@ -390,7 +390,7 @@ Both markets run a commitment pass and then a dispatch or pricing pass day-ahead
 
 ### Cited Findings
 
-#### PJM daily cycle (Manual 11 revision 137, effective 2026-07-28) **[P]** — [M11](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf)
+#### PJM daily cycle (Manual 11 revision 138, effective 2026-12-01) **[P]** — [M11](https://www.pjm.com/-/media/DotCom/documents/manuals/m11.pdf)
 
 | Time (EPT) | Step | Dataset created |
 |---|---|---|
@@ -409,7 +409,7 @@ Both markets run a commitment pass and then a dispatch or pricing pass day-ahead
 
 The last row comes from the [release notes](https://www.pjm.com/markets-and-operations/etools/data-miner-2/data-miner-2-release-notes.aspx) for release 18.05 (2018) **[P]**. Release 25.11 (2025-11-19) says this feed's "update availability will be updated" **[P]**, and I could not read the new wording, so treat the fourth business day as last confirmed in 2018.
 
-#### MISO daily cycle (BPM-002 r26, effective 2025-09-30) **[P]** — [BPM-002](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip)
+#### MISO daily cycle (BPM-002 r27, effective 2026-09-30) **[P]** — [BPM-002](https://cdn.misoenergy.org/BPM-002%20Energy%20and%20Operating%20Reserve%20Markets49546.zip)
 
 | Time | Step | Dataset created |
 |---|---|---|
@@ -442,7 +442,7 @@ The last row comes from the [release notes](https://www.pjm.com/markets-and-oper
 | Unit link | No public unit ID. Pnode subtype GEN plus station and equipment text | CPNode names are public, while offer data is masked |
 | FTR effect | Deleted pnodes are remapped to electrically equivalent ones, with a posted list | Asset owner to CPNode changes can invalidate financial schedules |
 
-Sources **[P]**: [API Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf), [LMP Model page](https://www.pjm.com/markets-and-operations/energy/lmp-model-info.aspx), [M06 §8.7](https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf), [BPM-010 r22](https://cdn.misoenergy.org/BPM-010%20Network%20and%20Commerical%20Models49557.zip), [MS-OP-029 r59 in BPM-005](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip). The September 2026 PJM workbook opens with "Buses Added", for example pnode 2156122235, AEP, CAMDENAV 69 KV DYNEER **[L]** — [update file](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-bus-model-updates/2026/20260916-network-model-update.xlsx)
+Sources **[P]**: [API Guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.pdf), [LMP Model page](https://www.pjm.com/markets-and-operations/energy/lmp-model-info.aspx), [M06 §8.7](https://www.pjm.com/-/media/DotCom/documents/manuals/m06.pdf), [BPM-010 r22](https://cdn.misoenergy.org/BPM-010%20Network%20and%20Commerical%20Models49557.zip), [MS-OP-029 r61 in BPM-005](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip). The September 2026 PJM workbook opens with "Buses Added", for example pnode 2156122235, AEP, CAMDENAV 69 KV DYNEER **[L]** — [update file](https://www.pjm.com/-/media/DotCom/markets-ops/energy/lmp-model-info/lmp-bus-model-updates/2026/20260916-network-model-update.xlsx)
 
 #### Preliminary, final, corrections and versions
 
@@ -581,7 +581,7 @@ MEC came to 27.18 at all 2,628 nodes, so the identity holds exactly in the data 
 - Offers run from −$500 to $1,000/MWh soft cap, verified up to $2,000 hard cap **[P]** — same source.
 - Binding constraint values come from Transmission Constraint Demand Curves, two $/MW and flow pairs per constraint **[P]** — same source. Live: `PC1` 2000 **[L]**.
 
-**5. Settlement.** **[P]** — [MS-OP-029 r59 in BPM-005](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)
+**5. Settlement.** **[P]** — [MS-OP-029 r61 in BPM-005](https://cdn.misoenergy.org/BPM-005%20Market%20Settlements49550.zip)
 - DA_ASSET_EN, hourly: net scheduled volume × DA ex-post LMP.
 - RT_ASSET_EN, hourly, load side: hourly RT LMP × (billable meter + RT FBT + LBA residual load − DA asset volume + RT carved-out GFA − DA carved-out GFA).
 - Generation side is by Dispatch Interval: Non-Excessive Energy at LMP (RT_ASM_NXE), and Excessive Energy above the threshold at min(ex-post LMP, offer at target) (RT_ASM_EXE).
