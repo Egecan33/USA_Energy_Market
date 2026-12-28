@@ -1,0 +1,379 @@
+{
+  "doc_id": "eia-2026-annual-energy-outlook",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "EIA's 11 cases project U.S. electricity use growing 0.9% to 1.6% a year through 2050 with data centers a major factor, while gas resource, technology cost and EPA rule assumptions shape the generation mix.",
+  "summary": "The Annual Energy Outlook 2026 runs a baseline and ten side cases through EIA's National Energy Modeling System to 2050. EIA says the results are not predictions. It renamed the Reference case the Counterfactual Baseline because readers kept taking it for the most likely case. Most cases, including the baseline, hold laws and rules as of December 2025, so the 2024 power plant carbon rule and the vehicle tailpipe standards stay in force there.\n\nTotal energy use stays flat or falls slightly in most cases, but electricity does not. After 15 nearly flat years, demand rose 2.1% a year over the last five, and EIA projects 0.9% to 1.6% a year through 2050. Electric vehicles and data center servers supply 50% to 80% of that growth. Generation rises 25% to 50% and capacity 50% to 90%.\n\nGas, wind and solar reach around 80% of generation in most cases, from about 60% in 2025. Wind additions are very sensitive to gas prices, solar less so. Coal falls below 1% of generation with the 2024 rules and to about 5% without them. Nuclear stays flat in most cases, and EIA explains that its model is not built to judge technologies still in development.\n\nDry gas production rises from 107 Bcf/d in 2025 to 133 to 151 Bcf/d in most cases, with LNG exports the fastest-growing source of demand. Henry Hub prices increase through the early 2030s, remaining between $5 and $6 per MMBtu in most cases. Crude output drifts down to 12.4 to 12.7 million b/d in most cases. Removing the vehicle rules cuts the electric share of light-duty vehicles in 2050 from about 40% to 46% down to about 18%, and lifts oil use, Brent prices and LNG exports.",
+  "why_it_matters": "This is the federal set of long-term cases, prepared for federal, state and local governments, industry and other planners. Its value lies in the differences between cases: how much of the 2050 picture turns on gas geology, on EPA rules for power plants and vehicles, and on the assumed growth of AI servers. Quoting the baseline as EIA's forecast misreads it, by EIA's own account.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "natural-gas",
+    "oil-refined-products",
+    "coal-nuclear-fuel"
+  ],
+  "question": "How could U.S. energy demand, supply, prices and the electricity mix develop through 2050 under different assumptions about growth, oil and gas resources, technology costs, data center demand and federal rules?",
+  "method": "All 33 pages of the narrative were read. The projections come from the National Energy Modeling System (NEMS), an open source modular energy-economy model, linked to S&P Global Market Intelligence's August 2025 macroeconomic model. EIA compares a Counterfactual Baseline (laws and regulations as of December 2025) with ten side cases: high and low economic growth, high and low oil and gas supply, high and low zero-carbon technology cost, high electricity demand, Alternative Electricity, Alternative Transportation, and a combination of the last two. Data tables, case descriptions and assumptions are published separately and are not part of this text.",
+  "findings": [
+    {
+      "text": "EIA describes the AEO2026 results as modeled projections of what could happen under given assumptions, not predictions. The Counterfactual Baseline, formerly the Reference case, holds laws and regulations as of December 2025 and should not be regarded as the most likely case. EIA renamed it because it was often misread as the preferred or most likely one.",
+      "kind": "fact",
+      "page": 7,
+      "quote": "It should not be regarded as the most likely of the cases.",
+      "concepts": [
+        "Counterfactual Baseline",
+        "National Energy Modeling System"
+      ]
+    },
+    {
+      "text": "U.S. electricity demand rose 2.1% a year on average over the last five years, after 15 years of nearly flat consumption. Across the AEO2026 cases it grows 0.9% to 1.6% a year through 2050, below the recent pace. EIA names data center server energy use as a major factor.",
+      "kind": "forecast",
+      "page": 17,
+      "quote": "We project electricity consumption will continue growing through 2050\nat a rate of 0.9% to 1.6%, with data center server energy use a major factor.",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ]
+    },
+    {
+      "text": "In the High Electricity Demand case, data center servers alone use 818 billion kWh in 2050, 84% more than in the Counterfactual Baseline. That case assumes the installed stock of AI servers keeps growing exponentially through 2050, while server efficiency improves only at historical rates. It is the high-demand side case, not the baseline.",
+      "kind": "forecast",
+      "page": 17,
+      "quote": "These assumptions lead data center server energy use alone to grow to 818 billion kilowatthours in 2050\nin the High Electricity Demand case.",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ]
+    },
+    {
+      "text": "Electric vehicles and data center servers account for 50% to 80% of the growth in U.S. electricity demand by 2050 across the cases, but for only 10% to 25% of total demand in 2050. Overall demand grows 25% to 50% by 2050.",
+      "kind": "forecast",
+      "page": 18,
+      "quote": "with EV and data center server demand accounting for\nbetween 50% and 80% of that growth.",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Electric Vehicle Charging Load"
+      ]
+    },
+    {
+      "text": "The timing of new load changes what customers pay for. With far fewer EVs (Alternative Transportation), more demand falls in the afternoon and early evening peak, so distribution takes a larger share of total electricity costs: grid investment follows peak growth but is spread over smaller sales. With more data center load (High Electricity Demand), servers run steadily all day and average generation costs rise to recover new capacity and higher operating costs.",
+      "kind": "mechanism",
+      "page": 18,
+      "quote": "because transmission and distribution investment is tied to growth in peak demand but shared over the\nsmaller total sales.",
+      "concepts": [
+        "Load Factor",
+        "Electric Vehicle Charging Load",
+        "Data Center"
+      ]
+    },
+    {
+      "text": "To serve generation that grows 25% to 50% through 2050, total installed U.S. generating capacity rises 50% to 90% across the cases. EIA explains that cases with more wind and solar generally need more total capacity, because dispatchable plants are still needed when wind and solar output is low.",
+      "kind": "forecast",
+      "page": 19,
+      "quote": "total installed electric generating\ncapacity increases between 50% and 90% across modeled cases.",
+      "concepts": [
+        "Capacity Factor",
+        "Load Growth"
+      ]
+    },
+    {
+      "text": "Natural gas, wind and solar together rise from about 60% of U.S. generation in 2025 to around 80% in most cases by 2050. In the Counterfactual Baseline the 2050 shares are about 40% gas, 20% wind and 20% solar. Gas generation grows in absolute terms while its share generally stays flat.",
+      "kind": "forecast",
+      "page": 19,
+      "quote": "natural gas accounts for about 40%, wind for 20%, and solar for 20% in 2050.",
+      "concepts": [
+        "Counterfactual Baseline",
+        "Power Burn"
+      ]
+    },
+    {
+      "text": "Wind additions through 2050 are over five times larger in the Low Oil and Gas Supply case (expensive gas) than in the High Oil and Gas Supply case (cheap gas). Solar additions vary only by a factor of two, partly because solar tends to suppress midday power prices, which limits what it can earn.",
+      "kind": "mechanism",
+      "page": 20,
+      "quote": "with over five times more additions in the Low Oil and Gas\nSupply case than in the High Oil and Gas Supply case.",
+      "concepts": [
+        "Value Factor",
+        "Overnight Capital Cost"
+      ]
+    },
+    {
+      "text": "Coal's share of U.S. generation falls from 16% in 2025 to less than 1% by 2050 in cases that keep the 2024 greenhouse gas rules for power plants, and to about 5% in cases without them. Power sector coal use falls from 388 million short tons in 2025 to nearly nothing with the rules and to about 150 million without.",
+      "kind": "forecast",
+      "page": 19,
+      "quote": "coal’s share declines to less than 1% by 2050; in cases where these regulations are not\nin place, its share declines to about 5% over the same period.",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Thermal Coal"
+      ]
+    },
+    {
+      "text": "EIA projects 100 to 125 GW of U.S. coal retirements by 2050, about 65% to 80% of the fleet, in cases that keep the 2024 power plant rules, and about 70 GW without them. With the rules, about 25 to 40 GW converts to gas and coal co-firing before retiring by 2038.",
+      "kind": "forecast",
+      "page": 20,
+      "quote": "We project between 100 gigawatts (GW) and 125 GW of coal capacity retirements by 2050",
+      "concepts": [
+        "Planned Coal Retirement"
+      ]
+    },
+    {
+      "text": "Removing the 2024 power plant rule reduces the amount of new gas capacity EIA projects, from about 430 GW in the Counterfactual Baseline to about 365 GW in the Alternative Electricity case. Without the rule, new gas turbines are no longer held to a maximum 40% annual capacity factor, so fewer are needed to cover the same demand.",
+      "kind": "mechanism",
+      "page": 20,
+      "quote": "would not be limited to a maximum 40% annual capacity factor, so fewer turbines are needed\nto cover the same demand.",
+      "concepts": [
+        "Capacity Factor",
+        "Combustion Turbine",
+        "Combined-Cycle Gas Turbine"
+      ]
+    },
+    {
+      "text": "Dry U.S. gas production rises from 107 Bcf/d in 2025 to 133 to 151 Bcf/d by 2050 in most cases. Geology is the big uncertainty: the Low Oil and Gas Supply case ends at 82 Bcf/d and the High case at 174 Bcf/d. The largest growth is in the East region, home to the Appalachian Basin, and needs new infrastructure to reach the Gulf Coast.",
+      "kind": "forecast",
+      "page": 27,
+      "quote": "increasing from 107 billion cubic feet per day (Bcf/d) in 2025 to between\n133 Bcf/d and 151 Bcf/d by 2050 in most of our cases.",
+      "concepts": [
+        "Dry Natural Gas Production",
+        "Associated Natural Gas"
+      ]
+    },
+    {
+      "text": "LNG exports are the fastest-growing source of U.S. gas demand in all cases, according to EIA. They rise from 14.9 Bcf/d in 2025 to 29.6 to 37.9 Bcf/d by 2050 in most cases, with export capacity expected to reach 27.7 Bcf/d by 2030. Exports decline only in the Low Oil and Gas Supply case, where just 40% to 50% of export capacity is used after 2030.",
+      "kind": "forecast",
+      "page": 29,
+      "quote": "resulting in LNG export\nvolumes ranging from 29.6 Bcf/d to 37.9 Bcf/d by 2050.",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Peak Liquefaction Capacity"
+      ]
+    },
+    {
+      "text": "Henry Hub prices increase through the early 2030s, remaining between $5 and $6 per MMBtu in most cases, and decline after 2040. Production keeps growing after that, mostly low-cost associated gas from the Permian. That page does not state the base year of these dollars.",
+      "kind": "forecast",
+      "page": 28,
+      "quote": "remaining between $5/MMBtu and $6/MMBtu at the Henry Hub benchmark in most cases.",
+      "concepts": [
+        "Associated Natural Gas",
+        "Liquefied Natural Gas"
+      ]
+    },
+    {
+      "text": "A modeling change raised EIA's projected gas use. AEO2026 groups the hours of the year by net load instead of gross load. Solar is then less available in the high-price hours and less economical to build relative to gas. Power sector gas use is 38.1 to 50.4 Bcf/d in 2050 in most cases, against 35.2 Bcf/d in 2025.",
+      "kind": "mechanism",
+      "page": 28,
+      "quote": "Refining the definition of time slices to cluster hours by net load rather\nthan gross load results in solar being less available during time slices with high electricity prices",
+      "concepts": [
+        "Net Load",
+        "Power Burn",
+        "National Energy Modeling System"
+      ]
+    },
+    {
+      "text": "U.S. crude oil production ends between 12.4 and 12.7 million b/d in 2050 in most cases, against 13.6 million b/d in 2025. The High and Low Oil and Gas Supply cases reach 18.7 and 6.4 million b/d. Brent stays below $70 per barrel in real 2025 dollars through 2030, which holds output down through the mid-2030s in nearly all cases. EIA also projects that producers move to less economical Tier 2 acreage as prime acreage runs out.",
+      "kind": "forecast",
+      "page": 24,
+      "quote": "U.S. crude oil production will hover between 12.4 million barrels per day\n (b/d) and 12.7 million b/d in 2050, compared with 13.6 million b/d produced in 2025.",
+      "concepts": [
+        "Prime Acreage Depletion"
+      ]
+    },
+    {
+      "text": "The United States stays a net exporter of petroleum through 2050 in all but one case. The exception is the Low Oil and Gas Supply case, where net imports reach 8.3 million b/d in 2050. Refinery throughput stays above 14.7 million b/d and utilization above 84% in all cases. The export results assume that global liquid fuels demand keeps increasing through 2050.",
+      "kind": "forecast",
+      "page": 26,
+      "quote": "We project that the United States will remain a net exporter of petroleum through 2050 in all but one of\nour cases.",
+      "concepts": [
+        "Refinery Utilization"
+      ]
+    },
+    {
+      "text": "Without the EPA tailpipe standards for model years 2027 to 2032, electric vehicles are about 18% of U.S. light-duty vehicles on the road in 2050, against about 40% to 46% in cases that keep them. All cases already include the early end of the clean vehicle tax credits.",
+      "kind": "forecast",
+      "page": 14,
+      "quote": "Electric vehicle share of the light-duty vehicle stock decreases from about 40%–46% in 2050 in\nour cases that incorporate those policies to about 18% in cases that eliminate them.",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ]
+    },
+    {
+      "text": "Vehicle rules reach into power and gas markets. In the Alternative Transportation case, 2050 liquid fuels use is 3 million b/d higher than in the Counterfactual Baseline, electricity sales are 9% lower and LNG exports are 21% higher, because Brent prices, which influence LNG prices, rise while less gas is burned for power.",
+      "kind": "forecast",
+      "page": 15,
+      "quote": "We also project 21% more LNG exports in the Alternative Transportation case than in the Counterfactual\nBaseline case.",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Electric Vehicle Charging Load",
+        "Power Burn"
+      ]
+    },
+    {
+      "text": "Nuclear capacity stays flat in most cases and its share of generation falls from 17% in 2025 to 12% to 15% by 2050. New plants become economical only in the 2040s of the Low Oil and Gas Supply case. EIA says NEMS is not optimized to project the competitiveness of technologies still in development, such as microreactors, fusion and small modular reactors other than light water designs. Future outlooks will account for programs behind the White House goal of 400 GW by 2050 as firm plans emerge.",
+      "kind": "forecast",
+      "page": 31,
+      "quote": "is not optimized to project the\neconomic competitiveness of technologies still experimental or undergoing development",
+      "concepts": [
+        "Small Modular Reactor",
+        "National Energy Modeling System"
+      ]
+    },
+    {
+      "text": "Energy-related CO2 emissions fall 11% to 38% between 2025 and 2050 across all cases. The smallest cut is in the Combination case, without the 2024 power plant and vehicle rules. The lowest emissions come in the Low Oil and Gas Supply case, where high fuel prices cut demand. Carbon capture peaks around 2040 in most cases and then declines rapidly as 45Q credits expire.",
+      "kind": "forecast",
+      "page": 33,
+      "quote": "decline between 11% and 38%. Some cases see",
+      "concepts": [
+        "Carbon Capture and Storage"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The baseline is the control, not the forecast",
+      "explanation": "EIA builds the Counterfactual Baseline as an experimental control. The information is in the gap between it and a side case, which isolates one assumption: gas resources, technology cost, a rule or a load path. A single number from the baseline carries every rule in force in December 2025 with it."
+    },
+    {
+      "name": "Sales turn fast, the stock turns slowly",
+      "explanation": "Light-duty battery electric vehicles reach 50% of sales by 2032 in most cases, but need another 28 years to reach 46% of vehicles on the road, because vehicles last 18 to 28 years on average. A change in what people buy takes decades to appear in fuel and power demand."
+    },
+    {
+      "name": "Peak drives grid cost, sales carry it",
+      "explanation": "Transmission and distribution investment follows peak growth, while its cost is shared over total sales. The system load factor (average load divided by peak load) therefore shapes rates. Load that charges overnight or runs flat spreads the cost differently from load that adds to the evening peak."
+    },
+    {
+      "name": "A capacity factor cap creates capacity",
+      "explanation": "When a rule limits how many hours a plant may run, serving the same energy takes more plants. In the outlook, taking away the 40% limit lowers projected gas additions from about 430 GW to about 365 GW. Capacity built and fuel burned can move in opposite directions."
+    },
+    {
+      "name": "How a model groups hours can decide what it builds",
+      "explanation": "Grouping hours by net load rather than gross load separates sunny low-price hours from scarce high-price hours. Solar looks less valuable and gas more so, with no change in cost assumptions. Part of any difference between two editions of an outlook may be method, not news."
+    }
+  ],
+  "limitations": [
+    "The results are conditional projections. EIA says the outcomes are not predictions, and most cases consider only laws, regulations and events as of December 2025.",
+    "The Counterfactual Baseline keeps the April 2024 power plant carbon rule and the 2027 and later vehicle standards in force. Readers who expect these rules to change should use the Alternative cases instead.",
+    "Apart from the Combination case, each side case changes one group of assumptions. The ranges therefore do not cover several surprises at once, such as high data center demand with low gas supply.",
+    "GDP growth is limited to three S&P Global paths (1.2%, 1.7% and 2.2% a year). EIA says it is still developing the ability to model growth further outside that range.",
+    "'Most cases' usually leaves out the High and Low Oil and Gas Supply cases, which set the real width of the oil and gas ranges.",
+    "AEO2026 changed its hour grouping and its LNG export method, so differences from earlier outlooks are partly methodological. The narrative does not quantify either effect.",
+    "The narrative gives no electricity price projection in figures, and the values behind most charts are only in the separate data tables.",
+    "The text calls LNG exports the fastest-growing source of gas demand across all cases, but also says they decline in the Low Oil and Gas Supply case (p.29).",
+    "Covered in the report but not turned into findings: regional renewables and co-located storage (p.21), coal exports (p.22), freight trucks and aviation (p.13-14), geothermal, which reaches about 1% of generation in 2050, and hydrogen (p.32).",
+    "The data center figures cover server energy use. Space cooling for data centers is mentioned as extra commercial demand but is not quantified."
+  ],
+  "implications": [
+    "A utility or developer quoting 'EIA's data center forecast' should name the case. 818 billion kWh in 2050 is the High Electricity Demand case; the 84% gap implies roughly 445 billion kWh in the Counterfactual Baseline (our arithmetic).",
+    "Long-term gas views depend more on resource and technology assumptions than on the policy cases: production in 2050 spans 82 to 174 Bcf/d on geology but 133 to 151 Bcf/d in most other cases.",
+    "If the 2024 power plant rule goes away, the outlook points to slower coal retirement and to less new gas capacity, not more.",
+    "EIA places the fastest growth in data center server use in the South Atlantic and West South Central census divisions, home to Virginia and Texas. The narrative gives no regional growth rates."
+  ],
+  "concepts": [
+    "Counterfactual Baseline",
+    "National Energy Modeling System",
+    "Load Growth",
+    "Data Center",
+    "Electric Vehicle Charging Load",
+    "Load Factor",
+    "Capacity Factor",
+    "Net Load",
+    "Power Burn",
+    "Value Factor",
+    "Overnight Capital Cost",
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine",
+    "Planned Coal Retirement",
+    "Thermal Coal",
+    "Liquefied Natural Gas",
+    "Peak Liquefaction Capacity",
+    "Dry Natural Gas Production",
+    "Associated Natural Gas",
+    "Prime Acreage Depletion",
+    "Refinery Utilization",
+    "Small Modular Reactor",
+    "Carbon Capture and Storage"
+  ],
+  "new_concepts": [
+    {
+      "name": "Prime Acreage Depletion",
+      "definition": "The exhaustion of the most productive and easily extracted areas of a shale play, which moves producers to Tier 2 acreage with higher costs or lower recovery.",
+      "aliases": [
+        "prime acreage",
+        "Tier 2 acreage"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Tristan Abbey",
+      "kind": "person"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Carbon Pollution Standards",
+      "kind": "law"
+    },
+    {
+      "name": "Clean Air Act",
+      "kind": "law"
+    },
+    {
+      "name": "Henry Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Brent Crude Oil",
+      "kind": "market"
+    },
+    {
+      "name": "Permian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Appalachian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "S&P Global",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "title": "Short-Term Energy Outlook",
+      "author": "U.S. Energy Information Administration",
+      "year": null
+    },
+    {
+      "title": "Annual Energy Outlook Retrospective",
+      "author": "U.S. Energy Information Administration",
+      "year": null
+    },
+    {
+      "title": "Report on the implementation of the One Big Beautiful Bill Act in the AEO2026 cases (exact title not given)",
+      "author": "U.S. Energy Information Administration",
+      "year": null
+    }
+  ],
+  "open_questions": [
+    "Will the April 2024 power plant carbon rule and the 2027 and later vehicle standards stay in force, and which AEO2026 case then fits best?",
+    "How much of the higher gas use in AEO2026 comes from the new hour grouping rather than from demand growth?",
+    "What would the cases show if high data center demand and low gas supply happened together?",
+    "How will EIA represent the 400 GW nuclear goal and advanced reactors once projects report construction plans?",
+    "Is recent demand growth of 2.1% a year the start of a faster path or a spike that fades to the projected 0.9% to 1.6%?"
+  ]
+}

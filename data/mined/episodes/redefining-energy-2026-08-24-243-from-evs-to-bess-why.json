@@ -1,8 +1,8 @@
 {
   "episode_id": "redefining-energy-2026-08-24-243-from-evs-to-bess-why",
-  "one_liner": "Laurent Segalen argues that one standard LFP cell made batteries investable at every scale, so transport electrification will drive power demand more than data centers, with batteries as the buffer that spares the grid.",
-  "summary": "Laurent Segalen and Gerard Reid introduce an interview that Jonathan Gifford recorded with Segalen at a solar and storage summit in Brussels. They begin with how fast storage has grown: nine years after Tesla's Hornsdale battery in South Australia, lithium iron phosphate cells hold about 95% of the grid storage market, and Segalen expects global capacity to go from 300 GW at the end of 2025 to 500 GW a year later. In the interview he says that a renewable grid is balanced in only two ways, by space, meaning bigger grids, and by time, meaning batteries, and that the battery side is now proven and financeable. He expects transport, not data centers, to be the main driver of power demand over the next decade. Trucks will move faster than cars because their owners compare costs, and maintenance savings count as much as fuel. Charging networks have started to make money in Norway. He rejects the fear that truck charging will break the grid, because batteries at each level, from the transmission system to the charging depot, act as buffers. As an investor he likes small systems behind the meter that replace diesel generators, all built from the same prismatic cell. He is scornful of hydrogen for transport, which he prices at several times oil. He also doubts the scale of data center demand, since efficiency beat such forecasts before and only half of announced sites are under construction. Back in the studio, Reid expects long-duration storage to speed up data center connections, and Segalen expects grid operators to force batteries on data centers to smooth sudden load loss.",
-  "why_it_matters": "The outlook is European and comes from an investor in the sector, but two ideas carry over to the United States: storage at a site can stand in for a larger grid connection, and data centers may have to install batteries to control how fast their load appears and disappears. Treat the market shares and growth figures as talking points, since they are quoted from memory and the transcript is rough.",
+  "one_liner": "Laurent Segalen argues that cheap, standard LFP cells have made batteries investable from 100 kW to 500 MW, and that electric transport, buffered by batteries at every grid level, will drive power demand more than data centers.",
+  "summary": "Laurent Segalen and Gerard Reid introduce an interview that Jonathan Gifford recorded with Segalen at a solar and storage summit in Brussels. They begin with how fast storage has grown: nine years after Tesla's Hornsdale battery in South Australia, lithium iron phosphate cells hold about 95% of the grid storage market, and Segalen expects global capacity to go from 300 GW at the end of 2025 to 500 GW a year later. In the interview he says that a renewable grid is balanced in only two ways, by space, meaning bigger grids, and by time, meaning batteries, and that the battery side is now proven and financeable. He expects transport, not data centers, to be the main driver of power demand over the next decade. Trucks will move faster than cars because their owners compare costs, and maintenance can cost them more than fuel. Charging networks have started to make money in Norway. He rejects the fear that truck charging will break the grid, because batteries at each level, from the transmission system to the charging depot, act as buffers. As an investor he likes small systems behind the meter that replace diesel generators, all built from the same prismatic cell. He is scornful of hydrogen for transport, which he prices at several times oil. He also doubts the scale of data center demand, since efficiency beat such forecasts before and only half of announced sites are under construction. Back in the studio, Reid expects long-duration storage to speed up data center connections, and Segalen expects grid operators to force batteries on data centers to smooth sudden load loss.",
+  "why_it_matters": "The outlook is mainly European and comes from an investor who puts money into batteries behind the meter. The useful ideas are that storage at a site can stand in for a larger grid connection, and that data centers may be made to install batteries to control how fast their load appears and disappears, which Segalen draws from a US event. Treat the market shares and growth figures as talking points, since most are given without a source and the transcript is rough.",
   "signal": 2,
   "pillars": [
     "storage-flexibility",
@@ -99,6 +99,17 @@
       "confidence": "medium"
     },
     {
+      "text": "All of the additional electricity generated in the world came from renewable sources, according to Segalen's reading of the latest Ember report, so more variable supply has to be balanced.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:04:34",
+      "quote": "one hundred percent of the additional electricity in the world come from renob energy",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "A grid with much variable renewable power can be balanced in two ways: across space, with more interconnectors and larger networks, or across time, with batteries.",
       "kind": "mechanism",
       "speaker": "Laurent Segalen",
@@ -123,7 +134,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Truck fleets can turn electric in about ten years against twenty for cars, because truck buyers decide on cost alone, and lower maintenance matters as much as cheaper fuel.",
+      "text": "Truck fleets can turn over in probably about ten years against twenty for cars, because truck buyers decide on cost alone, and electric trucks need much less maintenance, which sometimes costs more than the fuel.",
       "kind": "mechanism",
       "speaker": "Laurent Segalen",
       "at": "00:06:47",
@@ -134,7 +145,7 @@
       "confidence": "medium"
     },
     {
-      "text": "The main electric vehicle charging networks in Norway made money for the first time in 2025, so charging takes about two to three years to turn profitable once vehicles are common.",
+      "text": "The main electric vehicle charging networks in Norway, where every new car is electric, made money for the first time in 2025; Segalen says charging takes two to three years to become profitable, and elsewhere in the talk 18 months after ramp-up.",
       "kind": "fact",
       "speaker": "Laurent Segalen",
       "at": "00:06:47",
@@ -177,7 +188,7 @@
         "Behind-the-Meter Storage",
         "Electric Vehicle Charging Load"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "The 314 Ah prismatic LFP cell works like a building block: the same product goes into a battery of a few hundred cells or many thousands, which cuts cost and makes performance easier to understand.",
@@ -212,6 +223,15 @@
       "confidence": "low"
     },
     {
+      "text": "Segalen says the momentum behind hydrogen in transport came from lobbying: he puts the yearly budget of the trade group Hydrogen Europe at 70 million euros and says the fossil fuel industry finances it.",
+      "kind": "opinion",
+      "speaker": "Laurent Segalen",
+      "at": "00:14:35",
+      "quote": "They have a budget of seventy million euro per year",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
       "text": "Only about half of the US data centers announced for 2026 are being built, because transformers and turbines are short.",
       "kind": "number",
       "speaker": "Laurent Segalen",
@@ -222,6 +242,18 @@
         "Speculative Load"
       ],
       "confidence": "low"
+    },
+    {
+      "text": "Data center demand will come but be smaller than people think, Segalen argues, because chips may gain efficiency as light bulbs did and because a forecast 25 years ago that the internet would use half the world's power never came true.",
+      "kind": "opinion",
+      "speaker": "Laurent Segalen",
+      "at": "00:15:37",
+      "quote": "I don't think it's going to be as big or as transformational as people think it will be",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Existing equipment that electrifies low-temperature heat, below about 200 degrees Celsius, could cut half of industrial gas use in sectors such as food processing and hospitals.",
@@ -235,7 +267,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Long-duration storage at a data center can speed its grid connection or let an existing one be upgraded, because the owner promises the operator less stress on the grid.",
+      "text": "Long-duration storage, which Reid puts at 24 hours, can speed a data center's grid connection or let an existing one be upgraded, because the owner promises the operator less stress on the grid.",
       "kind": "mechanism",
       "speaker": "Gerard Reid",
       "at": "00:18:15",
@@ -255,6 +287,18 @@
       "quote": "hundreds of mega what of load disappeared within one second",
       "concepts": [
         "Load Ride-Through",
+        "Data Center",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Next-generation data centers place storage at the chip, the rack, the building entrance and the transformer, first to secure power quality for their own microchips and then to meet the needs of the grid operator, Reid says.",
+      "kind": "mechanism",
+      "speaker": "Gerard Reid",
+      "at": "00:19:33",
+      "quote": "You have storage everywhere. Because if you have any form of microchip today, what you need to do is to make sure they have the highest quality of power",
+      "concepts": [
         "Data Center",
         "Behind-the-Meter Storage"
       ],
@@ -308,6 +352,15 @@
       "at": "00:02:21"
     },
     {
+      "metric": "Global battery storage energy expected at the end of 2026",
+      "value": "about 1",
+      "unit": "TWh",
+      "as_of": "2026-12-31",
+      "region": "World",
+      "speaker": "Laurent Segalen",
+      "at": "00:02:21"
+    },
+    {
       "metric": "Growth in power sold through electric vehicle charging, 2025 over 2024",
       "value": "45",
       "unit": "percent",
@@ -329,7 +382,7 @@
       "metric": "Cummins write-off on hydrogen systems, as stated",
       "value": "500 million",
       "unit": "$",
-      "as_of": "2026",
+      "as_of": null,
       "region": null,
       "speaker": "Laurent Segalen",
       "at": "00:13:54"
@@ -338,13 +391,13 @@
   "mental_models": [
     {
       "name": "Space and time",
-      "explanation": "Every fix for variable supply either moves power to another place or to another hour. Compare a transmission line and a battery as two answers to the same question.",
+      "explanation": "There are two ways to balance a grid with much variable supply: move power across space with bigger grids and more interconnectors, or across time with batteries.",
       "speaker": "Laurent Segalen",
       "at": "00:04:34"
     },
     {
       "name": "The standard cell as a building block",
-      "explanation": "When one mass-produced unit serves small and large systems alike, demand from every segment lowers the same cost curve and lenders need to understand only one product.",
+      "explanation": "One mass-produced cell can be stacked by the hundreds for a small battery or by the thousands for a large one. Because the product is always the same, prices fall and people understand it better.",
       "speaker": "Laurent Segalen",
       "at": "00:12:16"
     }
@@ -370,13 +423,6 @@
       "at": "00:02:54",
       "quote": "I think it's going to be much quickerness because these are exponential technologies",
       "deadline": "2030-12-31"
-    },
-    {
-      "text": "Data center power demand will arrive but will be smaller and less transformational than people expect.",
-      "speaker": "Laurent Segalen",
-      "at": "00:15:37",
-      "quote": "I don't think it's going to be as big or as transformational as people think it will be",
-      "deadline": null
     }
   ],
   "disagreements": [

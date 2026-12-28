@@ -1,8 +1,8 @@
 {
   "episode_id": "rbn-blogcast-2026-05-20-we-are-the-champions-nextera-energy",
   "one_liner": "RBN expects a merged NextEra and Dominion to build tens of gigawatts of gas plants for data centers by the early 2030s, adding a few Bcf/d of gas demand, even as FPL still plans to end gas use by 2045.",
-  "summary": "RBN's Housley Carr looks at the merger that NextEra Energy and Dominion announced on May 18, 2026, an all-stock deal worth more than $66 billion, and asks what it means for gas. He starts with what each side brings. Florida Power & Light (FPL) is the largest US electric utility and the largest single user of gas, with pipeline contracts of about 2.2 Bcf/d. NextEra Energy Resources is the largest independent developer. Dominion's Virginia utility serves the world's densest cluster of data centers. Together they run about 110 GW and say they could add 115 to 150 GW by 2032. The utilities' own resource plans hold about 15 GW of new gas, much of it after 2032, so Carr looks to the wholesale side for the rest. There, NextEra plans to let data centers bring their own generation in two steps. The first is a quick mix of solar, batteries and small gas engines within about 18 months, backed by the grid. The second, mostly in 2030 to 2032, adds combined-cycle plants that take over most of the supply. Carr concludes that this means tens of gigawatts of gas plants and at least a few Bcf/d of demand, and that the approach should spare other customers the cost. Texas and Louisiana can lean on pipelines already planned for LNG, while Virginia needs new capacity such as Transco's Power Express. His caveat is FPL's pledge to have a carbon-free fleet by 2045 without offsets, which would cut deeply into Southeast pipeline use if it holds.",
-  "why_it_matters": "It converts a corporate merger into gas and pipeline demand, and it separates what is filed in resource plans, about 15 GW, from what is RBN's own inference about data center supply. The two-step pattern of engines first and combined cycle later is worth tracking as a template for large loads. The company gave no split of its 130 GW by technology, so the gas figures are estimates, and the deal still needed four state approvals.",
+  "summary": "RBN's Housley Carr looks at the merger that NextEra Energy and Dominion announced on May 18, 2026, an all-stock deal worth more than $66 billion, and asks what it means for gas. He starts with what each side brings. Florida Power & Light (FPL) is the largest US electric utility and the largest single user of gas, with pipeline contracts of about 2.2 Bcf/d. NextEra Energy Resources is the largest independent developer. Dominion's Virginia utility serves the world's densest cluster of data centers. Together they run about 110 GW and expect to add 115 to 150 GW by 2032, without saying how much of it is gas. The utilities' own resource plans hold about 15 GW of new gas, much of it after 2032, so Carr looks to the wholesale side for the rest. There, NextEra's strategy is for data centers to bring their own generation in two steps. The first is a quick mix of solar, batteries and small gas engines within about 18 months, backed by the grid. The second, mostly in 2030 to 2032, adds combined-cycle plants that take over most of the supply. Carr concludes that this means tens of gigawatts of gas plants and at least a few Bcf/d of demand, and that the approach should spare other customers the cost. Texas and Louisiana can lean on pipelines already planned for LNG, while Virginia needs new capacity such as Transco's Power Express. His caveat is FPL's pledge to have a carbon-free fleet by 2045 without offsets, which would have major effects on Southeast gas pipelines if it survives. He calls green hydrogen as a substitute for gas not really practical.",
+  "why_it_matters": "It converts a corporate merger into gas and pipeline demand, and it separates what is filed in resource plans, about 15 GW, from what is RBN's own expectation about plants for data centers. The companies gave no split of their 130 GW by technology, so the gas figures are estimates without a shown calculation, and the deal still needed approval from four state commissions. RBN sells gas and pipeline market research and consulting.",
   "signal": 3,
   "pillars": [
     "natural-gas",
@@ -40,7 +40,7 @@
     {
       "at": "00:10:37",
       "title": "The Real Zero caveat",
-      "summary": "FPL's plan for a carbon-free fleet by 2045 would reverse its role as the largest gas user."
+      "summary": "FPL, the largest gas user, still plans a carbon-free fleet by 2045, with major effects on Southeast pipelines if it holds."
     }
   ],
   "claims": [
@@ -79,7 +79,7 @@
       "confidence": "high"
     },
     {
-      "text": "FPL and the Dominion utilities hold a substantial share of existing and planned pipeline capacity into the lower half of the East Coast, which gives the merged company an advantage in supplying new gas plants there.",
+      "text": "FPL and the Dominion utilities have locked up a substantial share of the existing and planned gas pipeline capacity that serves the lower half of the East Coast.",
       "kind": "fact",
       "speaker": "Housley Carr",
       "at": "00:04:26",
@@ -90,7 +90,7 @@
       "confidence": "medium"
     },
     {
-      "text": "NextEra and Dominion together run about 110 GW and say they could add 115 to 150 GW by 2032, about 130 GW in six years, mostly solar, batteries and gas, without giving a split by technology.",
+      "text": "NextEra and Dominion together run about 110 GW and expect to add 115 to 150 GW by 2032, about 130 GW in six years, mostly solar, batteries and gas and maybe some nuclear, without giving a split by technology.",
       "kind": "number",
       "speaker": "Housley Carr",
       "at": "00:05:35",
@@ -115,7 +115,31 @@
       "confidence": "high"
     },
     {
-      "text": "In the first step of NextEra's plan for data centers, the hook, solar, batteries and small gas engines are installed within about 18 months, with the utility grid as backup.",
+      "text": "Dominion Energy Virginia announced on May 7, 2026 a 3 GW combined-cycle gas plant in Cumberland County, its largest ever, to start in 2033-34, and its resource plan has a second of similar size following in 2037-38.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:06:56",
+      "quote": "the utility announced plans for a 3 Gigawatts combined cycle facility, the utility's largest ever, in Cumberland County, Virginia",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the past couple of years NextEra has signed agreements with turbine maker GE Vernova, utilities and technology companies including Google and Meta to speed up power projects for data centers across the US.",
+      "kind": "fact",
+      "speaker": "Housley Carr",
+      "at": "00:04:26",
+      "quote": "aimed at quickly advancing the development of power projects to support massive data center plans",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the first step of NextEra's strategy for data centers, the hook, solar, batteries and small gas engines would provide much of the power within about 18 months, with the utility grid as backup.",
       "kind": "mechanism",
       "speaker": "Housley Carr",
       "at": "00:08:06",
@@ -125,10 +149,10 @@
         "Reciprocating Internal Combustion Engine",
         "Speed to Power"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "In the second step, the hub, mostly in 2030 to 2032, NextEra adds combined-cycle plants that with on-site solar and batteries supply nearly all of a data center's needs, while the engines and the grid become backup.",
+      "text": "In the second step, the hub, mostly in 2030 to 2032, NextEra would add larger, more efficient combined-cycle plants that with on-site solar and batteries supply nearly all of the data centers' needs, while the engines and the grid move to a minor role.",
       "kind": "mechanism",
       "speaker": "Housley Carr",
       "at": "00:08:06",
@@ -138,7 +162,7 @@
         "Combined-Cycle Gas Turbine",
         "Data Center"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "RBN expects generation built for data centers under the bring-your-own model to help keep homes and small businesses from paying for data center supply.",
@@ -153,7 +177,7 @@
       "confidence": "medium"
     },
     {
-      "text": "New pipeline needs differ by region: Texas and Louisiana data centers can largely use gas lines already planned for LNG, while Virginia needs new capacity.",
+      "text": "New pipeline needs differ by region: gas for data centers in Texas and Louisiana can probably come in large part from lines already planned for LNG terminals and other users, while hotspots like Virginia need more capacity.",
       "kind": "mechanism",
       "speaker": "Housley Carr",
       "at": "00:09:17",
@@ -176,7 +200,7 @@
       "confidence": "high"
     },
     {
-      "text": "FPL's 2022 pledge to run a carbon-free fleet by 2045 without offsets, using nuclear, solar and batteries, still stood in May 2026 and would remove the largest gas customer from Southeast pipelines.",
+      "text": "FPL's 2022 pledge to run a carbon-free fleet by 2045 without offsets, using nuclear, solar and batteries, still stood in May 2026; if it survives, RBN expects major implications for Southeast gas pipelines.",
       "kind": "fact",
       "speaker": "Housley Carr",
       "at": "00:10:37",
@@ -252,6 +276,24 @@
       "at": "00:06:56"
     },
     {
+      "metric": "Solar capacity FPL plans to add over ten years",
+      "value": "some 12",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "Florida",
+      "speaker": "Housley Carr",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Battery storage FPL plans to add over ten years",
+      "value": "7.5",
+      "unit": "GW",
+      "as_of": "2026-05",
+      "region": "Florida",
+      "speaker": "Housley Carr",
+      "at": "00:05:35"
+    },
+    {
       "metric": "Offshore wind being installed by Dominion Energy Virginia",
       "value": "2.6",
       "unit": "GW",
@@ -273,7 +315,7 @@
   "mental_models": [
     {
       "name": "Hook and hub",
-      "explanation": "Win a large customer with what can be built fast, then replace it with what runs cheaply. Fast engines and batteries become backup once an efficient plant arrives, so the first gas burn at a data center site understates the later one.",
+      "explanation": "NextEra's name for serving a data center in two steps. The hook is what can be built fast: solar, batteries, small gas engines and a grid connection. The hub comes later with larger, more efficient combined-cycle plants, after which the engines and the grid take a back seat.",
       "speaker": "Housley Carr",
       "at": "00:08:06"
     }
@@ -284,17 +326,17 @@
       "speaker": "Housley Carr",
       "at": "00:09:17",
       "quote": "tens of gigawatts of both battery storage and gas-fired combined cycle plants to specifically support data centers",
-      "deadline": "2033-12-31"
+      "deadline": "2033"
     },
     {
-      "text": "NextEra and Dominion's new gas plants will require at least a few Bcf/d of additional gas demand.",
+      "text": "The new gas plants NextEra and Dominion build for data centers will likely require at least a few Bcf/d of additional gas.",
       "speaker": "Housley Carr",
       "at": "00:09:17",
       "quote": "that new gas-fired generation will likely require at least a few BCF per day of incremental gas demand",
-      "deadline": "2033-12-31"
+      "deadline": null
     },
     {
-      "text": "The NextEra and Dominion merger will close within 12 to 18 months of its May 2026 announcement.",
+      "text": "The NextEra and Dominion merger is expected to close within 12 to 18 months of its May 18, 2026 announcement.",
       "speaker": "Housley Carr",
       "at": "00:01:05",
       "quote": "The massive deal is expected to close in 12 to 18 months",
@@ -398,12 +440,19 @@
       "title": "Ten-year integrated resource plans of FPL and the Dominion utilities",
       "author": "FPL and Dominion Energy",
       "at": "00:05:35"
+    },
+    {
+      "kind": "other",
+      "title": "NextEra Energy investor conference of December 2025, on the hook and hub approach",
+      "author": "NextEra Energy",
+      "at": "00:08:06"
     }
   ],
   "open_questions": [
     "What share of the planned 115 to 150 GW will be gas-fired, once the companies give a split?",
     "Will FPL keep its 2045 carbon-free goal while planning 4 GW of new gas turbines?",
     "What conditions will the four state commissions attach to the merger?",
-    "Do bring-your-own plants really keep network and backup costs away from other customers?"
+    "Do bring-your-own plants really keep network and backup costs away from other customers?",
+    "How did RBN arrive at tens of gigawatts of gas plants and a few Bcf/d, given that the companies published no split?"
   ]
 }

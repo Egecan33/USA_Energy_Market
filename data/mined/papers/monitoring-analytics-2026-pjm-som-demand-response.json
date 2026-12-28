@@ -1,0 +1,487 @@
+{
+  "doc_id": "monitoring-analytics-2026-pjm-som-demand-response",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "PJM demand response revenue rose 240.6% to $523.6 million in 2025 on capacity prices, yet by the monitor's metric resources gave about 70% of expected cuts in the June and July events and 49.3% in August.",
+  "summary": "Monitoring Analytics, PJM's independent market monitor, reviews demand response for 2025 and argues that the current programs do not give PJM a functional demand side.\n\nPayments rose sharply while delivery fell short. Total revenue rose from $153.7 million in 2024 to $523.6 million, and 87.9% of it came from emergency demand response, mainly capacity payments. PJM called pre-emergency resources on June 23-25, July 28-29 and August 11. The monitor compares actual with expected reductions and finds about 70% delivery in June and July and 49.3% in August. None of these events triggered a Performance Assessment Interval, so no event penalties applied. Tests for the previous delivery year, 2024/2025, looked better in total, at 103% of commitments, but netting hid 933 MW of shortfalls.\n\nThe monitor objects to the rules more than to the idea. PJM measures load against a customer's peak load contribution, so load that was already low counts as a response. The accreditation method assumes full performance. Most resources set strike prices above $1,000 per MWh, and energy payments to demand response are uplift, not covered by market prices. Resources have no nodal location, no daily energy offer requirement and an hourly metering standard.\n\nIt offers two routes. Demand response can stay on the supply side if it meets obligations like those of generation. The preferred end state puts customers on the demand side, where they pay for metered use and avoid capacity and energy charges by using less.\n\nThe section also covers economic demand response, price responsive demand, peak shaving and distributed energy aggregation. It calls energy efficiency payments a subsidy, which ends on June 1, 2026. This is the view of a monitor that is a party in several of the FERC cases it describes. Most of its recommendations are marked not adopted, and PJM's and providers' arguments appear only through its account.",
+  "why_it_matters": "Demand response supplied 4.5% of PJM's cleared capacity for 2025/2026. The report shows how the performance figure for those megawatts depends on the baseline chosen, and that no event penalty applies when PJM calls them outside a Performance Assessment Interval. Anyone using PJM's reported demand response performance should ask which metric stands behind it.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "capacity-adequacy",
+    "regional-markets",
+    "wholesale-design"
+  ],
+  "question": "How large, how well paid and how dependable was demand response in PJM's capacity, energy and ancillary service markets in 2025, and do the rules treat it as a real substitute for generation?",
+  "method": "Annual market monitoring report, read in full (Section 6, 50 pages). It uses PJM settlement, registration, auction and event data, with credits and MWh downloaded on January 13, 2026 and open to later billing changes. Event performance is the monitor's own metric, (CBL - metered load)/(CBL - FSL), where CBL estimates load without the event. Concentration is measured with HHI at parent company level. The rest is rule analysis and recommendations, each with a priority, the year first reported and an adoption status. There is no causal estimate of price or reliability effects. Figures are charts without readable values in the extracted text.",
+  "findings": [
+    {
+      "text": "Total PJM demand response revenue rose by $369.9 million, or 240.6%, from $153.7 million in 2024 to $523.6 million in 2025, mainly because of capacity prices. Emergency demand response, which includes capacity revenue, was 87.9% of the total. The economic program was 4.6%, synchronized reserve 3.7% and regulation 3.8%.",
+      "kind": "number",
+      "page": 9,
+      "quote": "increased by $369.9 million, 240.6 percent, from $153.7\nmillion in 2024 to $523.6 million in 2025, primarily\ndue to increases in capacity market prices and revenue.",
+      "concepts": [
+        "Demand Response",
+        "Emergency Demand Response",
+        "Capacity Market"
+      ]
+    },
+    {
+      "text": "Capacity revenue paid to PJM demand resources rose from $116.6 million in 2024 to $438.1 million in 2025 as the RTO price in the Base Residual Auction went from $28.92/MW-day for 2024/2025 to $269.92/MW-day for 2025/2026. The new price applied only from June, so monthly payments moved from about $10 million to about $55 million within the calendar year.",
+      "kind": "number",
+      "page": 13,
+      "quote": "from $116.6 million in 2024 to $438.1 million in 2025.",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Market",
+        "Demand Response"
+      ]
+    },
+    {
+      "text": "Cleared demand response in PJM fell 22.3%, from 8,064.7 MW UCAP in 2024/2025 to 6,265.9 MW in 2025/2026, and from 5.2% to 4.5% of cleared capacity. The ICAP behind those clearings rose from 7,220.0 MW to 8,137.5 MW. PJM moved demand response to ELCC accreditation in 2025/2026, with a 76% class rating in the base auction. The miner links the two figures through that change; the report does not spell it out.",
+      "kind": "number",
+      "page": 12,
+      "quote": "UCAP MW in PJM decreased by 1,798.8 MW, or 22.3",
+      "concepts": [
+        "Unforced Capacity",
+        "Effective Load Carrying Capability",
+        "Installed Capacity Rating",
+        "Demand Response"
+      ]
+    },
+    {
+      "text": "From 2025/2026 PJM calculates a demand resource's Accredited UCAP as its Nominated Value times its ELCC class rating. Before that it was the Forecast Pool Requirement times Nominated Value. The monitor says the class rating is significantly overstated, because it assumes the full amount sold responds when called and, unlike for generation, applies no resource specific performance adjustment.",
+      "kind": "mechanism",
+      "page": 17,
+      "quote": "assumes they provide 100 percent performance at",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "ELCC Class Rating",
+        "Forecast Pool Requirement",
+        "Capacity Accreditation"
+      ]
+    },
+    {
+      "text": "PJM proposed raising demand response's ELCC rating from 76% to 94% while widening its availability window to all hours, since the old window did not match projected winter loss of load risk. The monitor backed the wider window but opposed the rating. It says the proposed changes would add $880.7 million in value with no physical change. FERC accepted the 24-hour window and a revised Winter Peak Load definition on May 5, 2025, effective with 2027/2028.",
+      "kind": "number",
+      "page": 17,
+      "quote": "from 76 percent to 94 percent, an increase of 24 percent",
+      "concepts": [
+        "ELCC Class Rating",
+        "Effective Load Carrying Capability",
+        "Winter Risk Share",
+        "Demand Response"
+      ]
+    },
+    {
+      "text": "By the monitor's metric, dispatched demand resources in PJM delivered 70.0% of expected reductions on June 23-25, 2025 (25,796 of 36,842 MWh), 69.9% on July 28-29 (14,994 of 21,458 MWh) and 49.3% on August 11 (744 of 1,510 MWh, BGE zone only).",
+      "kind": "number",
+      "page": 30,
+      "quote": "Based on this metric, demand resources provided 69.3",
+      "concepts": [
+        "Emergency Demand Response",
+        "Customer Baseline",
+        "Firm Service Level"
+      ]
+    },
+    {
+      "text": "PJM and its monitor measure demand response performance differently. PJM uses (PLC - metered load)/ICAP, so load that was already low before the call counts as a response, and it leaves out sites whose load rose above their PLC. The monitor wants (CBL - metered load)/(CBL - FSL), which counts only the change from estimated load without the event. It says resources in Winter Storm Elliott were deemed to have generally met commitments with very little added reduction.",
+      "kind": "mechanism",
+      "page": 2,
+      "quote": "metric should be (CBL – Metered load)/(CBL – FSL).",
+      "concepts": [
+        "Peak Load Contribution",
+        "Customer Baseline",
+        "Firm Service Level"
+      ]
+    },
+    {
+      "text": "The monitor says PJM's rules let providers keep bankrupt, closed or permanently shrunken customers registered as demand response. If the old firm service level is at or above the new peak load, the site is credited with a 100% reduction for doing nothing. Three proposals that included language to remove bankrupt customers failed in a June 2017 stakeholder vote, and the MW involved are confidential.",
+      "kind": "opinion",
+      "page": 22,
+      "quote": "have and continue to register bankrupt customers as",
+      "concepts": [
+        "Firm Service Level",
+        "Curtailment Service Provider",
+        "Emergency Demand Response"
+      ]
+    },
+    {
+      "text": "Since July 30, 2023, calling demand response in PJM no longer triggers a Performance Assessment Interval, and there is no event penalty outside one. None of the summer 2025 events triggered an interval. Providers can rely on a load management test for the year instead of event results, which the monitor says weakens the incentive to perform.",
+      "kind": "mechanism",
+      "page": 30,
+      "quote": "There are no penalties for demand resources failing",
+      "concepts": [
+        "Performance Assessment Interval",
+        "Emergency Demand Response",
+        "Load Management Test"
+      ]
+    },
+    {
+      "text": "PJM's demand response tests for 2024/2025 netted to 103% of commitments, but individual resources fell 933 MW UCAP short. Curtailment service providers tested at 94% and utility-run programs at 167%, so utility over performance offset the rest. Test penalties came to $18.2 million, or 15.5% of demand response capacity revenue for the delivery year.",
+      "kind": "number",
+      "page": 24,
+      "quote": "Test results for the 2024/2025 Delivery Year when netted, demonstrate an overall capability of 103 percent of the\nRPM commitment. Underlying this are 933 MW UCAP of testing deficiencies assessed to individual resources.",
+      "concepts": [
+        "Load Management Test",
+        "Curtailment Service Provider",
+        "Demand Response"
+      ]
+    },
+    {
+      "text": "Almost all emergency demand response in PJM sets a high strike price. In the full program option for 2025/2026, 98.0% of nominated MW has a minimum dispatch price above $1,000 per MWh, and 43.8% sits between $1,550 and the $1,849 maximum. The monitor says PJM does not require these resources to verify offers above $1,000, as FERC Order 831 requires for energy offers in general. It adds that whether FERC meant to exempt them is not clear (page 39).",
+      "kind": "number",
+      "page": 25,
+      "quote": "Almost all registrations, 99.7 percent of locations and 98.0 percent\nof nominated MW have a dispatch price above $1,000 per MWh.",
+      "concepts": [
+        "Demand Response Strike Price",
+        "Emergency Demand Response",
+        "Soft Offer Cap"
+      ]
+    },
+    {
+      "text": "Emergency energy payments for the summer 2025 events in PJM were $34.7 million for June 23-25, $23.7 million for July 28-29 and $1.4 million for August 11. Average payments were $1,096, $1,121 and $1,696 per MWh. Real-time LMP covered 51%, 18% and 11% of them, and make whole credits covered the rest. Capacity payments, averaging $55.5 million a month in 2025/2026, came on top.",
+      "kind": "number",
+      "page": 32,
+      "quote": "sufficient to cover 51 percent of the total emergency",
+      "concepts": [
+        "Uplift",
+        "Emergency Demand Response",
+        "Demand Response Strike Price",
+        "Locational Marginal Pricing"
+      ]
+    },
+    {
+      "text": "PJM's default is a 30 minute response, but exceptions cover more than half the megawatts. For 2025/2026 PJM approved longer lead times for 4,357.8 MW, or 54.5% of nominated MW, most of it citing possible manufacturing damage. In June and July 2025 PJM called only the 60 and 120 minute resources, not the 30 minute ones.",
+      "kind": "number",
+      "page": 14,
+      "quote": "PJM approved 4,926 locations, or 23.4 percent of all locations, which have 4,357.8 nominated MW, or\n54.5 percent of all nominated MW, for exceptions to the 30 minute lead time rule",
+      "concepts": [
+        "Emergency Demand Response",
+        "Demand Response"
+      ]
+    },
+    {
+      "text": "Industrial and manufacturing sites hold 48.5% of the 7,999.6 MW nominated as demand response in PJM for 2025/2026. Data centers account for 281.0 MW (3.5%) at 53 locations, and data centers with crypto mining for another 115.2 MW. Onsite generation backs 15.8% of nominated MW, and 84.5% of that runs on diesel.",
+      "kind": "number",
+      "page": 15,
+      "quote": "Data Center                                                                          281.0            3.5%              53            0.3%",
+      "concepts": [
+        "Demand Response",
+        "Data Center",
+        "Behind-the-Meter Generation"
+      ]
+    },
+    {
+      "text": "Demand resources in PJM are registered by zone and address, not to a node, and can be called only by zone or by a subzone defined in advance by zip code. The monitor argues this is inconsistent with a nodal market. When several zones are called together, a provider can comply by cutting load far from where relief is needed.",
+      "kind": "mechanism",
+      "page": 19,
+      "quote": "because demand resources are not registered to a node.",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Demand Response",
+        "Pricing Node"
+      ]
+    },
+    {
+      "text": "PJM's economic demand response reported 413,524 MWh of reductions in 2025, up 68.3%, and earned $24.1 million, up 98.8%, or $58.30 per MWh. It rests on few sellers: only five service providers submitted settlements, and the HHI was 8938. Registered capacity averaged 3,155 MW, but the monitor warns this does not show what is available, since registrants need not offer any MW.",
+      "kind": "number",
+      "page": 33,
+      "quote": "The HHI for\neconomic demand response in 2025 increased by 254, 2.9 percent, from 8684 in 2024 to 8938 in 2025.",
+      "concepts": [
+        "Economic Demand Response",
+        "Herfindahl-Hirschman Index",
+        "Curtailment Service Provider"
+      ]
+    },
+    {
+      "text": "Under FERC Order 745, PJM pays economic demand response the full zonal LMP when it exceeds a monthly net benefits threshold, which averaged $25.87 per MWh in 2025. The highest zonal price was above the threshold in 94.8% of hours. The monitor would drop the test and pay LMP less the generation part of the retail rate. It sees the benefit in the customer's choice not to consume, not in lower market prices.",
+      "kind": "number",
+      "page": 40,
+      "quote": "In 2025, the highest zonal LMP in PJM was higher than the NBT threshold price\n8,307 hours out of 8,760 hours, or 94.8 percent of all hours.",
+      "concepts": [
+        "Net Benefits Test",
+        "Economic Demand Response",
+        "Locational Marginal Pricing"
+      ]
+    },
+    {
+      "text": "Price responsive demand in PJM must cut load in a Performance Assessment Interval only if the local real-time LMP reaches its own strike price. The monitor says that offering at $1,849 per MWh makes the product effectively worthless in almost all circumstances. It covered 224 MW in 2025/2026 with credits of $19.1 million.",
+      "kind": "opinion",
+      "page": 27,
+      "quote": "renders the PRD resources effectively worthless under",
+      "concepts": [
+        "Price Responsive Demand",
+        "Performance Assessment Interval",
+        "Demand Response Strike Price"
+      ]
+    },
+    {
+      "text": "FERC ruled on November 5, 2024 that PJM stops paying energy efficiency the capacity price from 2026/2027. Since the 2016 auctions PJM had paid that price without counting energy efficiency as capacity, which the monitor calls a subsidy and uplift. Paid volume fell 80.6% to 1,493.2 MW in 2025/2026, yet payments rose from $130.8 million to $148.0 million.",
+      "kind": "fact",
+      "page": 41,
+      "quote": "EE should no longer be paid the capacity market clearing price effective with the 2026/2027\nDelivery Year.",
+      "concepts": [
+        "Energy Efficiency Resource",
+        "Uplift",
+        "Capacity Market"
+      ]
+    },
+    {
+      "text": "FERC has proposed, but by this report not imposed, penalties on American Efficient, a large seller of energy efficiency. The December 16, 2024 show cause order proposes a $722 million civil penalty and disgorgement of $253 million over an alleged scheme to manipulate the PJM and MISO capacity markets. The company asked a federal court to review the order, and the report describes that case as pending.",
+      "kind": "fact",
+      "page": 42,
+      "quote": "not be required to pay a civil penalty of $722 million",
+      "concepts": [
+        "Energy Efficiency Resource",
+        "Capacity Market"
+      ]
+    },
+    {
+      "text": "The monitor's preferred end state moves demand response from the supply side to the demand side. Customers would avoid capacity and energy charges by using less in high load and high price hours, pay only for metered use, and need no counterfactual baseline. Service providers could still sell help under private contracts. The proposal was first reported in 2014 and has not been adopted.",
+      "kind": "opinion",
+      "page": 7,
+      "quote": "be no counterfactual measurement and verification.",
+      "concepts": [
+        "Demand Response",
+        "Peak Load Contribution",
+        "Customer Baseline"
+      ]
+    },
+    {
+      "text": "PJM's Peak Shaving Adjustment already lets demand response lower the capacity load forecast, but the monitor says it fails on incentives. The saving is spread over all load in the zone instead of going to the customers who cut. It says the fix is retail rate design, which belongs to state regulators and not to FERC.",
+      "kind": "mechanism",
+      "page": 48,
+      "quote": "This eliminates the incentive for individual customers to",
+      "concepts": [
+        "Peak Shaving Adjustment",
+        "Rate Design",
+        "Variable Resource Requirement Curve"
+      ]
+    },
+    {
+      "text": "PJM's market model for aggregated distributed resources under FERC Order 2222 is delayed to February 2, 2028. The monitor flags a loophole: an aggregation could clear as demand response, which is exempt from capacity market power mitigation, and add generation later. It also opposes utilities acting as aggregators and paying net metering customers twice for ancillary services.",
+      "kind": "opinion",
+      "page": 48,
+      "quote": "Model to February 2, 2028. PJM is currently developing",
+      "concepts": [
+        "DER Aggregation",
+        "Market Power Mitigation",
+        "Double Compensation",
+        "Net Energy Metering"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The baseline decides the performance",
+      "explanation": "Measured against peak load contribution, a site whose load was already low has performed without doing anything. Measured against estimated load for that hour, only the change counts. Before comparing performance figures, ask what the load is subtracted from."
+    },
+    {
+      "name": "The substitute test",
+      "explanation": "The monitor asks whether demand response sold as capacity carries duties like those of a generator: an identifiable MW drop, a daily energy offer, cost checks on high offers, availability in every hour, a nodal location, five minute metering and accreditation from actual performance. Where a duty is missing, it does not accept that the MW replaces generation."
+    },
+    {
+      "name": "Buy less instead of selling a reduction",
+      "explanation": "A customer that simply uses less pays less, and a meter proves it. A customer that sells a reduction needs an estimate of what it would have used. The monitor prefers the first form because it removes the counterfactual."
+    },
+    {
+      "name": "Netting hides individual shortfalls",
+      "explanation": "A portfolio can test above 100% while many of its resources fail, because surplus from some covers others. The surplus is not owed in a real event, so the netted figure overstates what will show up."
+    }
+  ],
+  "limitations": [
+    "This is the market monitor's own assessment, and Monitoring Analytics is a party in several cases it describes, including complaints against energy efficiency sellers and comments opposing PJM and provider proposals. Words such as overstated, subsidy and inferior are its judgments.",
+    "PJM's and providers' arguments appear only in the monitor's summary. FERC has accepted some rules the monitor opposed in part, such as the 2025 demand response filing and a DER model that allows multinodal aggregation.",
+    "The event metric relies on the customer baseline (CBL), an estimate of load without the event. The monitor itself criticizes baseline estimates elsewhere in the section.",
+    "Credits and MWh were downloaded on January 13, 2026 and may change with later billing.",
+    "Calendar 2025 revenue mixes five months at 2024/2025 capacity prices with seven months at 2025/2026 prices, so it is not a full year at either level.",
+    "The headline emergency revenue of $460.3 million appears to leave out make whole credits. By the miner's arithmetic, $438.1 million of capacity revenue plus $22.2 million of LMP based event credits comes within $0.1 million of it, while Tables 6-34 to 6-36 add $37.5 million of make whole credits.",
+    "Charts carry no readable values in the extracted text, so revenue by year before 2024 and hourly event profiles are not captured."
+  ],
+  "implications": [
+    "When citing demand response performance in PJM, name the metric and the event. Netted tests showed 103% for 2024/2025, while the June and July 2025 events, in the next delivery year, showed about 70% by the monitor's measure.",
+    "Compare demand response volumes across 2024/2025 and 2025/2026 in ICAP as well as UCAP, because the accreditation method changed between the two years.",
+    "Data centers are still a small part of registered demand response in PJM, at 281.0 MW nominated for 2025/2026, or 396.2 MW with crypto mining sites (the sum is the miner's).",
+    "Watch the 2027/2028 delivery year, when the compliance window for demand response expands to 24 hours a day."
+  ],
+  "concepts": [
+    "Demand Response",
+    "Emergency Demand Response",
+    "Economic Demand Response",
+    "Price Responsive Demand",
+    "Curtailment Service Provider",
+    "Customer Baseline",
+    "Firm Service Level",
+    "Guaranteed Load Drop",
+    "Peak Load Contribution",
+    "Effective Load Carrying Capability",
+    "Performance Assessment Interval",
+    "Net Benefits Test",
+    "Uplift",
+    "Herfindahl-Hirschman Index",
+    "Statistical Sampling",
+    "Independent Market Monitor",
+    "Synchronized Reserve",
+    "Frequency Regulation",
+    "DER Aggregation",
+    "Double Compensation",
+    "Energy Efficiency Resource",
+    "Peak Shaving Adjustment",
+    "Load Management Test",
+    "Demand Response Strike Price"
+  ],
+  "new_concepts": [
+    {
+      "name": "Energy Efficiency Resource",
+      "definition": "A PJM category for efficiency projects paid the capacity clearing price, excluded from the auction itself since the 2016/2017 delivery year and ended effective with 2026/2027.",
+      "aliases": [
+        "EE resource",
+        "EE addback"
+      ]
+    },
+    {
+      "name": "Peak Shaving Adjustment",
+      "definition": "A PJM option in which committed load cuts on hot, humid days lower the zonal peak load forecast used in the capacity auction instead of being sold as supply.",
+      "aliases": []
+    },
+    {
+      "name": "Load Management Test",
+      "definition": "PJM's scheduled two hour test of capacity demand response registrations that were not dispatched in the delivery year, with a daily penalty rate for shortfalls.",
+      "aliases": [
+        "demand response test"
+      ]
+    },
+    {
+      "name": "Demand Response Strike Price",
+      "definition": "The price per MWh that a demand response seller sets in advance. Emergency resources are paid the higher of this price and LMP, and price responsive demand need not respond while LMP is below it.",
+      "aliases": [
+        "minimum dispatch price",
+        "emergency strike price"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "FERC Order 745",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 831",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "FERC v. Electric Power Supply Association",
+      "kind": "law"
+    },
+    {
+      "name": "PJM Reliability Assurance Agreement",
+      "kind": "law"
+    },
+    {
+      "name": "American Efficient",
+      "kind": "company"
+    },
+    {
+      "name": "Voltus",
+      "kind": "company"
+    },
+    {
+      "name": "Voltus and Mission:data v. PJM",
+      "kind": "law"
+    },
+    {
+      "name": "Enerwise v. PJM",
+      "kind": "law"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "title": "PJM Manual 18: PJM Capacity Market, Rev. 62",
+      "author": "PJM",
+      "year": 2025
+    },
+    {
+      "title": "PJM Manual 11: Energy & Ancillary Services Market Operations, Rev. 136",
+      "author": "PJM",
+      "year": 2025
+    },
+    {
+      "title": "Proposal to Extend Demand Resource Availability Window and Revise Calculation of Demand Resource Winter Nominated Value, Docket No. ER25-1525-000",
+      "author": "PJM",
+      "year": 2025
+    },
+    {
+      "title": "DR Availability Window: Additional DR ELCC Information",
+      "author": "PJM",
+      "year": 2024
+    },
+    {
+      "title": "DR Availability Window - IMM Proposal",
+      "author": "Monitoring Analytics",
+      "year": 2025
+    },
+    {
+      "title": "2025-2026 BRA ELCC Class Ratings",
+      "author": "PJM",
+      "year": 2024
+    },
+    {
+      "title": "Order Accepting Tariff Revisions Subject to Condition, Docket No. ER23-1996-000",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2023
+    },
+    {
+      "title": "Complaint of Voltus, Inc. and Mission:data, Docket No. EL26-4-000",
+      "author": "Voltus, Inc. and Mission:data",
+      "year": 2025
+    },
+    {
+      "title": "Complaint of the Independent Market Monitor for PJM, Docket No. EL25-87",
+      "author": "Monitoring Analytics",
+      "year": 2025
+    },
+    {
+      "title": "Economic Load Response Regulation Only Participants, Docket No. ER26-846-000",
+      "author": "PJM",
+      "year": 2025
+    },
+    {
+      "title": "Maryland/Mid-Atlantic Technical Reference Manual Version 10",
+      "author": "Northeast Energy Efficiency Partnerships",
+      "year": 2020
+    }
+  ],
+  "open_questions": [
+    "Does the headline demand response revenue leave out the $37.5 million of make whole credits for the 2025 events? Tables 6-34 to 6-36 and the revenue totals on page 9 fit together only that way.",
+    "Why do the payment tables count more relief than the performance tables? For June 23-25 they show 31,642 MWh paid against 25,796 MWh of actual reduction (pages 30 and 33).",
+    "Several figures in the text do not match the tables and need checking: demand response as a share of the 2025/2026 actual reserve margin (29.4% against 32.4%, page 20), the rise in test shortfalls (134% in the text, about 138% from 391.4 to 933.4 MW, pages 23 and 24), and the fall in real-time economic charges (0.1% against 32.8%, page 37).",
+    "What ELCC rating will demand response get for 2027/2028, now that FERC has accepted the wider availability window? The report gives PJM's proposed 94% but no final rating.",
+    "Can aggregators use statistical sampling for homes that already have interval meters? Voltus and Mission:data asked FERC on October 8, 2025 to make PJM allow it, and the monitor opposed the idea on October 28.",
+    "Will FERC accept PJM's December 2025 proposal to let demand response sell regulation by injecting power? The monitor opposes it, and FERC sent a deficiency letter on February 13, 2026."
+  ]
+}

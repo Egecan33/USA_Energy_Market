@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-gang-2025-09-24-as-the-pressure-for-climate-action",
-  "one_liner": "At Climate Week 2025, Barclays' Will Thompson says power access, not AI returns, is the limit on hyperscaler spending, while Helen Clarkson warns that the US is falling behind a decarbonizing world.",
-  "summary": "Ed Crooks opens Wood Mackenzie's Climate Week coverage with two short interviews. Will Thompson of Barclays says investors have moved from climate to AI load. He cites DOE estimates that data centers used 4.4% of US power in 2024 and could reach 9% to 12% by 2030, and he reads DeepSeek's efficient model as a sign that reasoning raises inference demand, not that demand will shrink. The real risk to hyperscaler spending, he argues, is a power wall: capacity under construction has flattened while the project pipeline keeps growing. He blames two decades of flat demand, crowded primary markets, thin grid investment, permitting, a four year wait for gas turbines, three to four year waits for large transformers and a single US supplier of the steel they need. Developers respond with their own generation, as xAI has in Memphis and Meta plans in Ohio, and states such as Texas now require on-site backup. That raises near-term emissions, since most of these plants burn gas while companies still claim annual renewable matching. Helen Clarkson of the Climate Group then defends Climate Week as the place where countries prepare for COP30. She expects a smaller summit focused on implementation, sees a widening gap between the US and faster movers such as China and Pakistan, and says campaigners need several messages about daily life and the cost of inaction, without dropping the word climate.",
-  "why_it_matters": "The first half dates the moment when bank analysts began to treat electricity supply, not AI returns, as the constraint on data center growth, and it lists the equipment bottlenecks behind it. The numbers are round and second-hand, so use DOE and manufacturer sources instead. The second half is mostly about climate diplomacy and adds little for US power markets.",
+  "one_liner": "At Climate Week 2025, Barclays' Will Thompson says power access, more than AI returns, may be the risk to hyperscaler spending, while Helen Clarkson warns that the US is falling behind a decarbonizing world.",
+  "summary": "Ed Crooks opens Wood Mackenzie's Climate Week coverage with two short interviews. Will Thompson of Barclays says investors have moved from climate to AI load. He cites DOE estimates that data centers used 4.4% of US power in 2024 and could reach 9% to 12% by 2030, and he reads DeepSeek's efficient model as a sign that reasoning raises inference demand, not that demand will shrink. Crooks raises the fear of a bubble and stranded assets. Thompson grants that nobody knows the return on generative AI, but argues that the bigger risk to hyperscaler spending may be a power wall: capacity under construction has flattened while the project pipeline keeps growing. He blames two decades of flat demand, crowded primary markets, thin grid investment, permitting, three to four year waits for large transformers and a single US supplier of the steel they need, and Crooks adds a four year wait for gas turbines. Developers respond with their own generation, as xAI has in Memphis and Meta plans in Ohio, and states such as Texas push for on-site backup. That raises near-term emissions, since most of these plants burn gas while companies still claim annual renewable matching. Helen Clarkson of the Climate Group, which runs the event and works with Google on round-the-clock clean power, then defends Climate Week as the place where countries prepare for COP30. She expects a smaller summit focused on implementation, sees a widening gap between the US and faster movers such as China and Pakistan, and says campaigners need several messages about daily life and the cost of inaction, without dropping the word climate.",
+  "why_it_matters": "The first half records how a Barclays analyst saw data center growth in September 2025, with electricity supply more than AI returns as the constraint, and it lists the equipment bottlenecks behind it. The numbers are round and mostly second-hand. The second half is mostly about climate diplomacy and adds little for US power markets.",
   "signal": 2,
   "pillars": [
     "demand-load-growth",
@@ -71,7 +71,7 @@
   ],
   "claims": [
     {
-      "text": "DOE put data centers at about 4.4% of US electricity demand in 2024, rising to roughly 9% to 12% by 2030, as Thompson recalls the figures; Barclays considers that range consistent with its own view.",
+      "text": "DOE put data centers at about 4.4% of US electricity demand in 2024, potentially growing to 9% to 12%, as Thompson recalls the figures (by 2030, according to the show notes); he says the range fits how Barclays sees the market.",
       "kind": "number",
       "speaker": "Will Thompson",
       "at": "00:03:37",
@@ -96,7 +96,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Access to power, not the return on AI, is the main risk to hyperscaler capital spending, because the companies treat AI as an existential threat to their business and will keep investing.",
+      "text": "The risk to hyperscaler capital spending may be access to power more than the return on AI, because the companies seem to treat AI as an existential risk to their business models and are putting everything they have behind it.",
       "kind": "opinion",
       "speaker": "Will Thompson",
       "at": "00:05:39",
@@ -120,7 +120,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Hyperscalers are moving to on-site power because the grid cannot serve them in time: xAI did so at its Colossus sites in Memphis, and Meta is building a 1 GW data center in Ohio that will run largely on distributed generation.",
+      "text": "Hyperscalers are moving some projects to on-site power, which Thompson reads as a sign that they cannot get the grid power they need: xAI did so at its Colossus sites in Memphis, and Meta is building a 1 GW data center in Ohio that will run largely on distributed generation.",
       "kind": "fact",
       "speaker": "Will Thompson",
       "at": "00:07:41",
@@ -130,7 +130,7 @@
         "Hyperscale Data Center",
         "Speed to Power"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "US electricity demand was flat for about two decades despite economic growth because of LED lighting, better appliances and industrial efficiency; Thompson thinks those easy gains are now used up.",
@@ -165,7 +165,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Average US electricity bills were rising by about 7% in 2025, and the resulting anger fed political resistance to data centers even among Republicans such as Florida governor Ron DeSantis.",
+      "text": "Average US electricity bills were rising by about 7% in 2025, while political resistance to data centers was appearing in several areas and from Republicans such as Florida governor Ron DeSantis.",
       "kind": "number",
       "speaker": "Ed Crooks",
       "at": "00:10:21",
@@ -239,7 +239,7 @@
       "confidence": "low"
     },
     {
-      "text": "Leaving climate policy will cost US businesses competitiveness, because the rest of the world is decarbonizing faster and the US will eventually have to catch up.",
+      "text": "Moving away from climate policy may hurt the competitiveness of US businesses, because the rest of the world is decarbonizing faster and the US will at some point need to catch up.",
       "kind": "opinion",
       "speaker": "Helen Clarkson",
       "at": "00:28:01",
@@ -248,6 +248,38 @@
         "Electrification"
       ],
       "confidence": "low"
+    },
+    {
+      "text": "Whoever wins the energy race can win the AI race, so hyperscalers care less about the cost of electricity than about when they can get it.",
+      "kind": "opinion",
+      "speaker": "Will Thompson",
+      "at": "00:15:58",
+      "quote": "the hyperscalers are less sensitive around the cost of of electricity and more focused on when can I get it",
+      "concepts": [
+        "Speed to Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clarkson cites research, not named on air, that smart use of AI in logistics, supply chains and building management could bring about three times the savings; the Climate Group she leads works with Google on round-the-clock clean power.",
+      "kind": "number",
+      "speaker": "Helen Clarkson",
+      "at": "00:30:25",
+      "quote": "you could get about three times the number of savings through smart use of AI",
+      "concepts": [
+        "Hourly Matching"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Reaching net zero is expensive, but not doing it costs far more, both in money and in risk, and Clarkson says climate advocates have let that argument drop off the agenda.",
+      "kind": "opinion",
+      "speaker": "Helen Clarkson",
+      "at": "00:33:56",
+      "quote": "we can agree that it's expensive. Not doing it is way more expensive",
+      "concepts": [],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -343,14 +375,14 @@
   ],
   "predictions": [
     {
-      "text": "Whichever country wins the race to build energy supply will win the race for AI.",
-      "speaker": "Will Thompson",
-      "at": "00:15:58",
-      "quote": "I think whoever wins the energy race can win the",
-      "deadline": null
+      "text": "The COP30 climate summit in Belem in November 2025 will be smaller, partly because of capacity constraints.",
+      "speaker": "Helen Clarkson",
+      "at": "00:24:13",
+      "quote": "even though I think the cop will be smaller and that some of that is capacity constraints",
+      "deadline": "2025-11-30"
     },
     {
-      "text": "Local opposition and higher prices will make data center growth a highly politicized issue in the United States.",
+      "text": "Thompson worries that local opposition and higher prices will make data center growth a highly politicized issue in the United States.",
       "speaker": "Will Thompson",
       "at": "00:11:29",
       "quote": "I do worry that this will get highly politicized",
@@ -473,6 +505,7 @@
   ],
   "open_questions": [
     "Is the plateau in data center construction caused by power shortages, or by land, labor and financing?",
+    "What do the threefold savings from AI that Clarkson mentions refer to, and which research is it?",
     "How much would on-site gas generation for data centers add to US emissions by 2030?",
     "How far are the large technology companies from round-the-clock clean power on the grids where they operate?",
     "Can a second US supplier of grain-oriented electrical steel shorten transformer waits?"

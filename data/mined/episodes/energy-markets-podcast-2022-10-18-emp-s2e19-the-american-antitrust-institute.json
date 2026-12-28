@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-markets-podcast-2022-10-18-emp-s2e19-the-american-antitrust-institute",
   "one_liner": "Economist Diana Moss argues that FERC in 2022 was retreating from 25 years of pro-competition policy, by backing a utility right of first refusal on transmission and leaving pipeline self-dealing unchecked.",
-  "summary": "Bryan Lee interviews Diana Moss, president of the American Antitrust Institute and a FERC economist in the 1990s, about her September 2022 paper. She says FERC's open access rules, RTO orders and merger guidelines grew from a bipartisan view that scale economies in generation were spent and that competition would serve ratepayers. Two current cases go the other way. FERC's transmission proposal would give incumbent utilities a right of first refusal over new lines, and its gas pipeline review does not commit to stop relying on contracts between a pipeline and its own affiliates as proof of need. She calls both out of line with President Biden's executive order on competition, and blames agency culture, technical complexity and a push for clean energy that fits poorly with vertically integrated utilities. She then explains the core problem. A utility that owns generation and wires has both the ability and the incentive to use the wires to block rivals. FERC could have forced a separation in the 1990s but chose conduct rules and RTOs, and later mergers, from about 150 utilities to fewer than 50, made the incentive stronger. The same conflict now reaches rooftop solar and customer data. The two disagree on retail choice: she calls it a failure, Lee points to Texas, where utilities are kept out of retail sales, and she accepts that exception. The last part covers technology firms and Lina Khan's FTC, where a petition asks for a study of utility practices.",
-  "why_it_matters": "It gives the economic reasoning behind the fight over the transmission right of first refusal, which continued into FERC's later planning rule and state laws. The point that conduct rules leave the incentive to discriminate in place is a useful test for any market where one company owns both wires and power plants. Moss speaks for an advocacy group that supports stronger enforcement, and FERC's side is not represented.",
+  "summary": "Bryan Lee interviews Diana Moss, president of the American Antitrust Institute and a FERC economist in the 1990s, about her September 2022 paper. She says FERC's open access rules, RTO orders and merger guidelines grew from a bipartisan view that scale economies in generation were spent and that competition would serve ratepayers. Two current cases go the other way. FERC's transmission proposal would give incumbent utilities a right of first refusal over new lines, and its gas pipeline review does not commit to stop relying on contracts between a pipeline and its own affiliates as proof of need. She calls both out of line with President Biden's executive order on competition, and blames agency culture, technical complexity and a push for clean energy that fits poorly with vertically integrated utilities. She then explains the core problem. A utility that owns generation and wires has both the ability and the incentive to use the wires to block rivals. FERC could have forced a separation in the 1990s but chose conduct rules and RTOs, and later mergers, from about 150 utilities to fewer than 50, in some cases made the incentive stronger. The same conflict now reaches rooftop solar and customer data. The two disagree on retail choice: she calls it a failure, Lee points to Texas, where utilities are kept out of retail sales, and she accepts that exception. The last part covers technology firms and Lina Khan's FTC, where a petition asks for a study of utility practices.",
+  "why_it_matters": "It gives the economic reasoning behind the fight over the transmission right of first refusal. The point that conduct rules leave the incentive to discriminate in place is a useful test for any market where one company owns both wires and power plants. Moss speaks for an advocacy group that wants stronger enforcement; asked where its funding comes from, she described only its mission. Lee worked at FERC and was for years the media consultant of the Retail Energy Supply Association, which bears on his defense of retail choice. FERC's side is not represented.",
   "signal": 3,
   "pillars": [
     "regulation-institutions",
@@ -87,7 +87,7 @@
       "confidence": "medium"
     },
     {
-      "text": "FERC turned to competition in the 1990s because economies of scale in generation were exhausted, transmission could be expanded and gas pipeline markets had developed, so regulated monopoly was no longer the cheapest structure for wholesale supply.",
+      "text": "FERC turned to competition in the 1990s because economies of scale in generation were exhausted, transmission could be built and gas pipeline markets had developed, which chipped away at the natural monopoly model in wholesale supply.",
       "kind": "mechanism",
       "speaker": "Diana Moss",
       "at": "p0010",
@@ -167,7 +167,7 @@
       "confidence": "high"
     },
     {
-      "text": "FERC debated forcing utilities to separate generation from transmission in the 1990s and chose rules on conduct instead, so the incentive to favor their own plants remains, above all where no RTO controls the grid.",
+      "text": "FERC debated forcing utilities to separate generation from transmission in the 1990s and chose rules on conduct instead. The incentive to shut out rivals exists today: RTOs control the grid in some regions, while others remain bilateral markets dominated by large utilities.",
       "kind": "fact",
       "speaker": "Diana Moss",
       "at": "p0030",
@@ -180,7 +180,7 @@
       "confidence": "high"
     },
     {
-      "text": "Utility mergers strengthen the incentive to exercise market power, because a larger footprint of transmission and generation raises the gain from keeping rivals out.",
+      "text": "Some utility mergers strengthen the incentive to exercise market power, because they create larger entities with a wider reach in transmission and generation.",
       "kind": "mechanism",
       "speaker": "Diana Moss",
       "at": "p0030",
@@ -192,7 +192,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Utility control of the distribution system can block competitors behind the meter too, as SolarCity alleged about rooftop solar in its case against Salt River Project in Arizona.",
+      "text": "Utility control of the distribution system can be used against competitors behind the meter too: SolarCity alleged in a case against Salt River Project that it was being shut out of the rooftop solar market in Arizona.",
       "kind": "fact",
       "speaker": "Diana Moss",
       "at": "p0032",
@@ -227,7 +227,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Texas retail competition works because utilities run only the wires and every new customer must choose a competitive supplier; in about a dozen other states the utility still sells default service at wholesale cost, which small rivals cannot beat.",
+      "text": "Texas retail competition works because utilities run only the wires and every new customer must choose a competitive supplier; in about a dozen other states the utility still sells default service at wholesale cost, which small rivals cannot beat. Lee long consulted for the retail suppliers' association.",
       "kind": "mechanism",
       "speaker": "Bryan Lee",
       "at": "p0036",
@@ -253,7 +253,7 @@
       "confidence": "high"
     },
     {
-      "text": "Public interest groups petitioned the FTC in 2022 to investigate utility practices, and the likely tool is a 6(b) industry study; Moss advises limiting it to competition and consumer protection, without the lobbying complaints.",
+      "text": "By October 2022 public interest groups had petitioned the FTC to investigate utility practices, with a 6(b) industry study as the goal. Moss notes that without the dark money and lobbying concerns, a much smaller set of competition and consumer issues would remain.",
       "kind": "opinion",
       "speaker": "Diana Moss",
       "at": "p0051",
@@ -294,13 +294,13 @@
   "mental_models": [
     {
       "name": "Ability and incentive",
-      "explanation": "To judge whether an integrated firm will harm rivals, ask two separate questions: can it use the asset it controls against them, and would it gain by doing so. Rules on conduct limit the first, only separation removes the second.",
+      "explanation": "To judge whether an integrated firm with market power will harm rivals, ask two questions: can it use the asset it controls against them, and would it gain by doing so. Separating the businesses is what would disconnect the incentive.",
       "speaker": "Diana Moss",
       "at": "p0029"
     },
     {
       "name": "Conduct remedy or structural remedy",
-      "explanation": "A regulator can police how a company behaves or change what it owns. Conduct rules avoid a breakup but need permanent, complex oversight, as open access and RTO governance show.",
+      "explanation": "A regulator can police how a company behaves or change what it owns. FERC chose conduct rules over a spinoff of generation, which grew into what Moss calls a very complex and controversial form of regulation through RTOs.",
       "speaker": "Diana Moss",
       "at": "p0030"
     },
@@ -313,7 +313,7 @@
   ],
   "predictions": [
     {
-      "text": "The electric industry will always keep some natural monopoly characteristics, so competition will grow mainly at its edges.",
+      "text": "The electric industry will never reach a point where it has no natural monopoly characteristics.",
       "speaker": "Diana Moss",
       "at": "p0033",
       "quote": "I don't think we'll ever get to the point where this industry will not have natural monopoly characteristics",
@@ -323,7 +323,7 @@
   "disagreements": [
     {
       "topic": "Transmission right of first refusal",
-      "position": "It protects incumbent monopolies and raises cost for ratepayers, so FERC should not restore it.",
+      "position": "It works directly against independent transmission companies and against the benefits that competition brings to ratepayers.",
       "against": "FERC's 2022 transmission planning proposal, which would let incumbent utilities claim new projects",
       "speaker": "Diana Moss",
       "at": "p0012"

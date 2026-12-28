@@ -1,0 +1,368 @@
+{
+  "doc_id": "potomac-economics-2026-ercot-som-2025",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "ERCOT's market monitor finds surplus reserves and almost no shortage pricing in 2025, and argues that oversized reserve targets and out-of-market programs weaken the price signals an energy-only market relies on.",
+  "summary": "Potomac Economics, the Independent Market Monitor (IMM) for ERCOT, describes a 2025 market with surplus supply. About 14.8 GW of capacity entered, mostly storage and solar. Average load rose 6.1% while peak load fell 1.8%. The all-in price rose 13.8% to about $38/MWh although gas rose 61%, price spikes were 40% less frequent, and the ORDC adder was worth about $0.02/MWh.\n\nStorage passed 17,000 MW and 31,500 MWh. Ancillary service prices fell, revenue per unit of storage capacity dropped almost 37%, and owners moved toward energy arbitrage and longer duration. Real-time co-optimization (RTC) went live on December 5, 2025 and, on less than three months of data, has run without major dysfunctions.\n\nThe IMM's main criticism is of design and operations. It calculates that ERCOT's 2026 methodology buys 140% more ECRS and non-spin reserve than a 1-in-10 load-shed standard requires. It objects to reserve demand curves tied to a fixed aggregate curve, to heavier reliability unit commitment (up 176%), and to firm fuel, emergency response and proposed residential programs that pay outside the market. In its view these reduce the shortage revenue that supports new dispatchable plants. Net revenue for a combustion turbine was $52.59/kW-year against a $140 planning CONE; the IMM says such years occur often and are not a threat to resource adequacy.\n\nCongestion costs rose 26% day ahead and 32% in real time, and only about 9% of them were between the four 2003 load zones. Competition improved, but the IMM expects large load growth to reverse that and wants system-level mitigation. It does not call the surplus permanent: the 2030 forecasts of 138 to 148 GW exceed what current installed capacity can serve, so it suggests a resource adequacy limit in load interconnection.",
+  "why_it_matters": "This is the market monitor's annual record of how solar and storage changed ERCOT price formation: shortage pricing, ancillary service prices and storage revenue per MW all fell in 2025. It also lists the rules the monitor wants changed, which bear on reserve prices (demand curves, non-spin duration), zonal settlement (load zones), transmission charges (4CP) and winter fuel payments. The monitor judges several measures that it proposed or sponsored itself, so the measurements and the design advice should be read separately.",
+  "signal": 5,
+  "pillars": [
+    "regional-markets",
+    "wholesale-design",
+    "storage-flexibility",
+    "capacity-adequacy",
+    "trading-risk"
+  ],
+  "question": "How did ERCOT's energy, ancillary service, day-ahead, congestion and commitment outcomes perform in 2025, were they competitive, and which market design changes does the monitor recommend?",
+  "method": "Annual market monitoring review using ERCOT operating, offer, settlement and outage data, mostly for 2021-2025, with an appendix on RTC from December 5, 2025 through February 2026. Descriptive statistics are combined with the IMM's own models: SCED re-runs that release ECRS to price its deployment rules; a stochastic model of load-shed probability at different reserve levels; a one-for-one subtraction of new load from 2025 reserves; net revenue and peaker net margin calculations compared with CONE; pivotal supplier, outage and output gap tests for market power; and k-means clustering of nodes for alternative load zones. Some figures come from others and are cited as such, for example Brattle's estimates for residential demand response.",
+  "findings": [
+    {
+      "text": "ERCOT's real-time all-in cost of electricity rose 13.8%, from about $34/MWh in 2024 to $38/MWh in 2025, while the average daily gas index price rose 61%. The implied heat rate (power price divided by gas price) fell 28% to its lowest annual average in five years. The all-in figure is energy plus ancillary services and uplift per MWh of load; in 2025 ancillary services were $0.39/MWh and uplift $1.38/MWh, or $668 million (p. 25). The IMM attributes the gap between gas and power prices to surplus supply: gas peakers were needed less often and shortage pricing was rare (p. 13).",
+      "kind": "number",
+      "page": 23,
+      "quote": "real-time market increased 13.8%, from $34 per MWh to $38 per MWh",
+      "concepts": ["Implied Heat Rate", "Uplift", "Ancillary Service", "Energy-Only Market"]
+    },
+    {
+      "text": "Shortage pricing almost vanished from 2025 prices. The ORDC adder was active (at least $0.01/MWh) in only 57 hours, less than 8% of the 2021-2024 annual average, and added about $0.02/MWh to the average real-time energy price. RTC replaced it with ancillary service demand curves on December 5, 2025. Price spikes, defined as 15-minute intervals above an 18 MMBtu/MWh implied heat rate, were 40% less frequent than in 2024, and 30% of them fell in the evening solar ramp-down (pp. 27-28).",
+      "kind": "number",
+      "page": 30,
+      "quote": "In 2025, the ORDC was active for only 57 hours",
+      "concepts": ["Operating Reserve Demand Curve", "Scarcity Pricing", "Net Load Ramp", "Ancillary Service Demand Curve"]
+    },
+    {
+      "text": "The IMM estimates that ERCOT could take more than 3 GW of new load without shortage hours exceeding their earlier annual average. The test subtracts new load one for one from 2025 physical responsive capability (PRC), which the IMM calls very conservative. PRC was below 6,500 MW for only 102 hours in 2025 and has not been below 3,000 MW since 2023, against an average of 82 hours from 2016 through 2021 (p. 47). ERCOT's own monthly outlook reports (MORA) for 2025 imply a minimum annual loss of load probability of about 49%, which the IMM calls implausibly high; most of that comes from the January-March reports, before the method changed (p. 129).",
+      "kind": "number",
+      "page": 49,
+      "quote": "we found that ERCOT could accommodate more than 3 GW of new load without the frequency of shortages exceeding the 2016 to 2022 annual average",
+      "concepts": ["Physical Responsive Capability", "Operating Reserve", "Loss of Load Probability", "Resource Adequacy"]
+    },
+    {
+      "text": "About 14.8 GW of new capacity entered ERCOT in 2025, mostly storage and solar. Average load rose 6.1% (12.3% in the West zone) while peak load fell 1.8%. Solar rose from 10.4% to 13.9% of generation and gas fell from 44.3% to 41.1% (p. 39). Solar's average captured price was $21/MWh and wind's $19/MWh, and solar's capacity factor in the daily net peak load interval was 1.7% against 29.3% for wind (p. 42).",
+      "kind": "number",
+      "page": 37,
+      "quote": "approximately 14.8 GW of new capacity entered commercial operation, including 6.2 GW of solar, 7.3 GW of energy storage resources (ESRs), 1.2 GW of wind, and 280 MW of combustion turbines",
+      "concepts": ["Market Value of Renewable Generation", "Net Load", "Battery Energy Storage System", "Renewable Curtailment"]
+    },
+    {
+      "text": "ERCOT storage capacity grew almost 80% in 2025 to more than 17,000 MW and 31,500 MWh, and average duration rose from 1.67 to 1.83 hours, which the IMM links to a shift from ancillary services to energy arbitrage (p. 35). The highest hourly average of aggregate net discharge was 2,390 MW, up 191% from 2024 (p. 45); that is a yearly average for one hour of the day, not the fleet's maximum output. 55% of storage energy offers were priced at $0-100/MWh (46% in 2024) and 18% at the system-wide offer cap (32% in 2024) (p. 46).",
+      "kind": "number",
+      "page": 12,
+      "quote": "The installed capacity of ESRs increased to more than 17,000 MW and 31,500 MWh by the end of 2025, up almost 80% from the end of 2024",
+      "concepts": ["Battery Energy Storage System", "Storage Duration", "System-Wide Offer Cap", "Ancillary Service Saturation"]
+    },
+    {
+      "text": "Annual revenue per unit of ERCOT storage capacity fell almost 37% in 2025. Net energy revenue rose 57% after charging costs, but ancillary services revenue fell by more than 37% because added storage raised supply and lowered prices, so total net storage revenue grew only about 8% on a much larger fleet (p. 45). The IMM says economic fundamentals point to lower revenue per unit as ancillary markets saturate and arbitrage spreads tighten, and notes that Winter Storm Uri in 2021 and the ECRS launch in 2023 distort the year-over-year trend.",
+      "kind": "number",
+      "page": 44,
+      "quote": "falling by almost 37% from 2024 after normalization for the larger volume of ESR capacity in the market",
+      "concepts": ["Ancillary Service Saturation", "Battery Cannibalization", "Battery Energy Storage System"]
+    },
+    {
+      "text": "A duration rule multiplies the opportunity cost of reserves for storage. With a four-hour requirement, a battery that can discharge 4 MW for an hour can sell only 1 MW of non-spin reserve, while thermal units trade energy for reserve 1 to 1. The IMM concludes the market will tend to take reserves from thermal units and energy from batteries, which drains state of charge. In 2025 non-spin was the most expensive ancillary service on average for the first time, and from RTC go-live through February 2026 it cleared at four times ECRS and eight times responsive reserve on average (pp. 62-63, 167). The IMM wants a one-hour rule; NPRR 1309, approved by ERCOT's Technical Advisory Committee, would set two hours once DRRS is implemented (p. 65).",
+      "kind": "mechanism",
+      "page": 149,
+      "quote": "a four-hour obligation produces an opportunity cost for selling reserves that is four times the prevailing energy price",
+      "concepts": ["Duration Requirement", "Non-Spinning Reserve Service", "ERCOT Contingency Reserve Service", "Responsive Reserve Service", "Dispatchable Reliability Reserve Service"]
+    },
+    {
+      "text": "By the IMM's stochastic model, ERCOT's 2026 ancillary service methodology targets about 5.1 GW of ECRS plus non-spin on average, against roughly 2.1 GW needed for a 1-in-10 probability of firm load shed; about 2 GW of the target adds no reliability value (p. 70). The IMM attributes the excess to three inputs: targeting a Watch (reserves under 3,000 MW) instead of load shed (under 1,500 MW), about 43%; using six-hour instead of one-hour forecast error, 57%; and crediting batteries at four hours instead of one, 29%. ERCOT raised reserves over concern that load, renewable and state-of-charge errors could produce very low reserves (p. 48); the IMM answers that such risk would show up as shortage hours, which have fallen (p. 49).",
+      "kind": "number",
+      "page": 69,
+      "quote": "which procures 140% more than required to satisfy the 1-in-10 reliability standard for load shed",
+      "concepts": ["Operating Reserve", "Loss of Load Expectation", "Conservative Operations", "Non-Spinning Reserve Service", "ERCOT Contingency Reserve Service"]
+    },
+    {
+      "text": "From December 5, 2025 through February 2026 ERCOT's real-time market bought nearly 1,400 MW more non-spin than its own plan, on average. Commission policy makes the individual up-reserve demand curves add up to a fixed aggregate curve defined to 10,000 MW. When the ancillary service plan is smaller than that, the leftover volume is assigned to the non-spin curve (p. 165). The IMM recommends removing the aggregation rule and building each curve from the marginal reliability value of its product (p. 147).",
+      "kind": "mechanism",
+      "page": 166,
+      "quote": "ERCOT procured nearly 1,400 MW of NSRS above the NSRS plan, on average",
+      "concepts": ["Ancillary Service Demand Curve", "Operating Reserve Demand Curve", "Non-Spinning Reserve Service", "Real-Time Co-Optimization"]
+    },
+    {
+      "text": "The IMM argues that firm fuel payments, emergency response service, the proposed residential demand response program (NPRR 1296) and forward capacity procurement (NPRR 1315) share one flaw: they pay for supply or demand cuts outside the energy and ancillary markets and so reduce the shortage revenue investors need. For the residential program it cites Brattle, engaged by ERCOT, which estimates $1.5 billion of suppressed generator revenue; the latest proposal would try to offset some or all of this through a price adder, which the IMM finds implausible (p. 56). It accepts that out-of-market contracts are necessary when the market does not solve a local constraint (p. 110), and that firm fuel payments can deliver meaningful reliability benefits (p. 116). ERCOT argues that its $15/MWh floor on reserve shortages makes operator commitments less likely; the IMM counts that floor among the measures that raise costs (p. 71).",
+      "kind": "opinion",
+      "page": 20,
+      "quote": "they compensate entities outside of the energy and ancillary service markets to provide additional supply or reduce demand during tight conditions",
+      "concepts": ["Energy-Only Market", "Scarcity Pricing", "Demand Response", "Emergency Response Service", "Firm Fuel Supply Service", "Contract for Capacity"]
+    },
+    {
+      "text": "Reliability unit commitment rose 176% to 5,129 resource-hours in 2025, and about 77% of commitments were for congestion. Make-whole payments exceeded $21 million against $4.5 million of claw-backs (p. 99). The reliability deployment price adder works system-wide, so it does not correct the local price suppression these commitments cause (p. 17). Battery operating plans overstated state of charge by 874 MWh on average, which has been suggested as one factor (p. 107). Annual totals were 202 to 613 resource-hours in 2017-2020 and in the thousands every year since 2021 (p. 103). Separately, reliability must-run and mobile units near San Antonio cost about $68 million of uplift in 2025, with maximum aggregate output under 40 MW (p. 109).",
+      "kind": "number",
+      "page": 16,
+      "quote": "operators issued RUC instructions for 5,129 resource-hours in 2025, a 176% increase from 2024",
+      "concepts": ["Reliability Unit Commitment", "Uplift", "Reliability Deployment Price Adder", "Reliability Must-Run", "Conservative Operations"]
+    },
+    {
+      "text": "The IMM estimates that ERCOT's manual ECRS deployment rules caused excess real-time costs of about $12 billion in 2023, $720 million in 2024 and $90 million in 2025. The 2025 figure covers 23 events and compares actual dispatch with a simulation that releases all ECRS, valued as system lambda times load (pp. 33-34). The IMM says the fall came mainly from new solar and storage supply rather than from changes in ERCOT's practice. RTC removed the need for manual ECRS deployment.",
+      "kind": "number",
+      "page": 156,
+      "quote": "falling to $720 million in 2024 and $90 million in 2025",
+      "concepts": ["ERCOT Contingency Reserve Service", "Real-Time Co-Optimization", "Scarcity Pricing"]
+    },
+    {
+      "text": "From go-live on December 5, 2025 through February 2026, RTC commonly moved more than 10% of ancillary awards between resources within one dispatch interval, measured in the sunrise and sunset interval with the largest change each day (pp. 163-164). Unit commitments were 80% below the same period a year earlier, but the IMM says the data are too short to assess the effect definitively (pp. 167-168). The day-ahead premium for ancillary services was very high; RTC's first day and Winter Storm Fern (January 21-27, 2026) account for 57-75% of the premium for energy and up-reserves. The IMM expects the premium to be significantly lower in the 2026 annual average.",
+      "kind": "forecast",
+      "page": 163,
+      "quote": "We expect this premium to diminish over the year and to be significantly lower in the 2026 annual average",
+      "concepts": ["Real-Time Co-Optimization", "Day-Ahead to Real-Time Spread", "Virtual Ancillary Position", "Reliability Unit Commitment"]
+    },
+    {
+      "text": "Congestion costs rose 26% day ahead and 32% in real time in 2025 (p. 15), and roughly 9% of them were between load zones, down from 11% in 2024. The IMM names higher gas prices, North zone congestion managed with unit commitments, and West zone growth that outran transmission as the main drivers. The West zone combines the export-constrained Panhandle with the import-constrained Permian Basin and had the highest average price, $41.59/MWh against $36.94/MWh for ERCOT, excluding adders (p. 23). The IMM shows a seven-zone alternative; any new map takes effect at least four years after approval, and ERCOT has not said it will revise the zones (p. 153). Hours of violated constraints fell to 64, the lowest annual total (p. 85).",
+      "kind": "number",
+      "page": 94,
+      "quote": "In 2025, roughly 9% of congestion costs were interzonal, down from 11% in 2024",
+      "concepts": ["Transmission Congestion", "Load Zone", "Locational Marginal Pricing", "Shadow Price", "Generic Transmission Constraint"]
+    },
+    {
+      "text": "ERCOT's day-ahead market cleared 62% of real-time load in 2025, while the IMM says other US RTOs clear more than 90%. The average day-ahead premium was $1.17/MWh and the average absolute difference from real time $12/MWh, the lowest since 2020 (p. 73). Three-part offers served only 36% of real-time load; the IMM finds low thermal participation hard to explain given the steady premium (pp. 14-15). Point-to-point obligations paid 10.9% more in real time than they cost day ahead, up from a 7.5% margin in 2024 (p. 77), and their bid volume has grown 258% in a decade, so the IMM supports a small fee on uncompetitive bids.",
+      "kind": "number",
+      "page": 72,
+      "quote": "The day-ahead market cleared 62% of real-time load in 2025",
+      "concepts": ["Day-Ahead Market", "Day-Ahead to Real-Time Spread", "Point-to-Point Obligation", "Price Convergence", "Financial Transmission Right"]
+    },
+    {
+      "text": "2025 net revenues were too low to justify new gas plants on that year alone: $52.59/kW-year for a combustion turbine and $82.96 for a combined cycle, against a planning CONE of $140. By location, a combustion turbine could earn roughly $59 in Houston and up to $177 in the West (p. 119). The IMM says years like 2024 and 2025 occur often and do not threaten adequacy, because tighter years, such as 2021 and 2023, can produce revenues well above CONE. An accelerated Brattle study could put ERCOT's CONE above $200 (p. 124). The peaker net margin was almost $79/kW, below the $315 level (three times the legacy $105 CONE) that would cut the offer cap from $5,000 to $2,000/MWh.",
+      "kind": "number",
+      "page": 125,
+      "quote": "Net revenues for a CT were $52.59 per kW-year and $82.96 per kW-year for a CC generator",
+      "concepts": ["Generator Net Revenue", "Cost of New Entry", "Peaker Net Margin", "System-Wide Offer Cap", "Energy-Only Market"]
+    },
+    {
+      "text": "The IMM says that price signals alone would need an extraordinarily high value of lost load to meet ERCOT's reliability standard (loss of load expectation of 0.1 events a year plus limits on duration and magnitude), and that energy-only markets can struggle to satisfy such a standard (pp. 121, 127). It asks the Commission to say whether the standard is binding or aspirational. For the reserve demand curves it recommends a value of $35,000 to $40,000/MWh for shallow shortages even if deep shortages stay capped at $5,000 (p. 21). ERCOT was due to file its 2026 assessment results in August 2026, with market design options if it is unlikely to meet the standard in 2029 (p. 127).",
+      "kind": "opinion",
+      "page": 128,
+      "quote": "through price signals alone would imply an operational VOLL that is extraordinarily high",
+      "concepts": ["Value of Lost Load", "Loss of Load Expectation", "Reliability Standard Assessment", "Energy-Only Market", "Ancillary Service Demand Curve"]
+    },
+    {
+      "text": "ERCOT's preliminary load forecast shows a 367,790 MW peak by 2032, more than four times the 85,508 MW record. The IMM did not analyze it here because it came out shortly before the report's deadline. The executive summary cites 2030 load of 138 to 148 GW in the base and adjusted forecasts and up to 209 GW in the high scenario, and says a rise of 60% or more cannot be served by current installed capacity (p. 18). It suggests a resource adequacy limit in the load interconnection process, set by simulated reserve levels or by a cap on market revenue at a multiple of CONE, that defers excess load to later years instead of denying it (p. 19).",
+      "kind": "forecast",
+      "page": 132,
+      "quote": "demand of 367,790 MW in the ERCOT Region by 2032, which would more than quadruple",
+      "concepts": ["Long-Term Load Forecast", "Large Load Interconnection", "Resource Adequacy", "Adjusted Load Forecast"]
+    },
+    {
+      "text": "Structural market power in ERCOT declined: at least one supplier was pivotal in 10.3% of all hours in 2025 against 42.5% in 2022, and in 35% of the top quartile of net load hours against over 90% (p. 135). A footnote says the method was changed before publication and now flags fewer pivotal hours. An output gap, a sign of possible economic withholding, appeared in over 80% of hours, though the quantities were relatively low; the IMM calls withholding \"low overall, but not trivial\" and says the level of market power and the moderate evidence of potential economic withholding are cause for concern (p. 141). The IMM sees no concern about physical withholding by large suppliers (p. 135). The IMM expects load growth to reverse the trend, says even 20 GW of new net load could materially increase uncompetitive conditions, and recommends a system-level conduct and impact test like those of MISO, NYISO and ISO-NE (pp. 137, 149).",
+      "kind": "number",
+      "page": 136,
+      "quote": "existed in 10.3% of all hours in 2025, compared to 23.1% in 2024, 36.1% in 2023, and 42.5%",
+      "concepts": ["Pivotal Supplier", "Economic Withholding", "Output Gap", "Market Power Mitigation", "Physical Withholding"]
+    },
+    {
+      "text": "Many cryptocurrency mines moved from dispatchable load status to ERCOT's emergency response service (ERS). Mining demand peaked at 4,600 MW in 2025 (p. 53), yet average load registered as controllable fell 41% to about 240 MW (p. 51). Mines were almost 56% of ERS volume in summer 2025 and exceeded 64% by spring 2026. ERS procurement averaged 1,666 MW per hour in the 2025 program year, up 45%, at $4.36/MWh, down 41%. The IMM argues ERS pays mines to do what high prices would make them do anyway, and wants them back in dispatch; nodal pricing for controllable loads (NPRR 1188) is scheduled for January 2027 (p. 52).",
+      "kind": "number",
+      "page": 54,
+      "quote": "through the fall and into spring 2026 and now exceeds 64% of total ERS volume",
+      "concepts": ["Cryptocurrency Mining Load", "Emergency Response Service", "Controllable Load Resource", "Demand Response"]
+    },
+    {
+      "text": "The report's only new recommendation is to redesign the Firm Fuel Supply Service, which has a fixed $54 million budget. A rule approved in February 2026 admits gas plants with firm transport contracts. The IMM says this likely adds very little reliability, since gas supply and transport are limited in a winter storm and firm contracts mostly move gas between generators. It wants eligibility limited to stored fuel, one clearing price, a yearly risk-based budget and a charge for non-delivery. In February 2025 the service deployed four resources and at most 470 MW without a visible reserve shortage, but the IMM says poor transparency on the intrastate gas network makes the need hard to judge (p. 113).",
+      "kind": "mechanism",
+      "page": 145,
+      "quote": "capability will be fully utilized so firm contracting will largely simply shift the gas between generators rather than increasing the total amount of available gas during an event",
+      "concepts": ["Firm Fuel Supply Service", "Firm Fuel", "Dual-Fuel Capability"]
+    },
+    {
+      "text": "The IMM wants ERCOT to stop allocating transmission costs by four coincident summer peaks (4CP). It argues that congestion through the year and evolving load patterns, not peak demand, now primarily drive upgrades, and that flexible loads such as crypto mines can avoid charges by cutting use at expected peaks. It supports an annual load ratio share, or a hybrid with one-hour floating peaks. The cost at stake is growing: ERCOT endorsed just over $14 billion of transmission projects in 2025 against $3.78 billion in 2024 (p. 134). SB 6 orders a review of 4CP, and the Commission had not approved a rule when the report was written (p. 92).",
+      "kind": "opinion",
+      "page": 155,
+      "quote": "Today, peak demand does not primarily drive transmission upgrades",
+      "concepts": ["Four Coincident Peak", "Transmission Cost Allocation", "Cost Causation", "Cryptocurrency Mining Load"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Shortage hours as the test of surplus",
+      "explanation": "The IMM judges the current surplus by how often operating reserves (PRC) fall below 3,000 MW. To test headroom, subtract new load from last year's hourly reserves one for one and count the shortage hours again (pp. 47-49)."
+    },
+    {
+      "name": "Out-of-market fixes create the next gap",
+      "explanation": "In an energy-only market, investment depends on expected shortage revenue. A program that pays for supply or demand cuts outside the market lowers that revenue, so more gaps appear and more programs follow. This is the IMM's argument against the current set of ERCOT programs (p. 20)."
+    },
+    {
+      "name": "Duration rule times energy price",
+      "explanation": "For a battery, the opportunity cost of selling one MW of reserve is about the required hours multiplied by the energy price: four hours means four times the prevailing energy price. For a thermal unit the trade is 1 to 1 (p. 149)."
+    },
+    {
+      "name": "Implied heat rate as a tightness gauge",
+      "explanation": "Divide the power price by the gas price. A high result means even inefficient units can profit; a low one means only the most efficient generators are in the money. Zero-marginal-cost output pulls it down and shortage pricing pushes it up (p. 26)."
+    },
+    {
+      "name": "CONE is a life-cycle benchmark",
+      "explanation": "Net revenue is not expected to reach the cost of new entry every year. Low years discourage investment, supply tightens, shortage pricing raises revenue and entry resumes. One low year is therefore not evidence of an adequacy problem (p. 125)."
+    },
+    {
+      "name": "Two kinds of value of lost load",
+      "explanation": "Implied VOLL is what a policy choice such as a 1-in-10 standard amounts to; operational VOLL is the number used to set shortage prices. The two can differ substantially. An energy-only market would need a very high value to satisfy a given reliability standard through shortage prices alone (p. 121)."
+    },
+    {
+      "name": "Averaging hides congestion",
+      "explanation": "Loads pay a zonal average of nodal prices. When congestion lies between zones, the zonal price signals it. When it lies inside a zone, the average hides it and weakens the signal for siting, consumption and transmission upgrades (pp. 93, 152)."
+    },
+    {
+      "name": "Pivotal is not the same as motivated",
+      "explanation": "A supplier is pivotal when load and reserves cannot be met without it. Whether it gains from raising prices also depends on its contracts: a small seller with only spot sales can have more incentive than a large one with long-term sales (pp. 136, 138)."
+    }
+  ],
+  "limitations": [
+    "The author is ERCOT's Independent Market Monitor. The report assesses rules the IMM proposed or sponsored (for example NPRR 1230 and NPRR 1268) and repeats its own recommendations, so design conclusions are advocacy. ERCOT's and stakeholders' counterarguments appear only in the IMM's words.",
+    "All 175 pages of extracted text were read, but charts and most tables extracted as unreadable glyphs. Zonal price history, annual ancillary service prices, the RUC and settlement tables, pivotal supplier shares by zone, RTC price convergence and the annual cost table are not used here.",
+    "The surplus finding rests on 2025 conditions. The IMM notes that neither 2024 nor 2025 had as many extreme hot days as 2023 (p. 32) and cites milder weather as one reason for fewer pivotal hours (p. 18).",
+    "RTC results cover December 5, 2025 through February 2026 only, a window that includes Winter Storm Fern. The IMM itself says this is too short to assess the effect on unit commitments definitively (p. 167).",
+    "The pivotal supplier method was tightened before publication and lowers the frequency of flagged hours (p. 136, footnote 79). The report does not show how much of the difference from earlier reports comes from the method.",
+    "The 140% over-procurement, the $90 million ECRS cost and the 3 GW headroom are IMM model or simulation results, not observed quantities. The 49% loss of load probability is inferred by the IMM from ERCOT's monthly reports.",
+    "Internal inconsistencies remain in the source. The executive summary says regulation volumes slightly decreased (p. 14), while the ancillary chapter reports Reg-Up up 7.4% and Reg-Down up 3.3% (p. 59). The headroom comparison period is 2016-2021 on p. 12 and 2016-2022 on p. 49. Page 35 lists the South zone twice in the shares of new capacity; p. 38 gives 22% for the West and 16% for the South.",
+    "The report gives no analysis of the newest ERCOT load forecast, which it defers to the stakeholder process (p. 132)."
+  ],
+  "implications": [
+    "The IMM's open recommendations from prior years are: reserve demand curves based on each product's marginal reliability value and a revised reserve methodology (2024-1), one-hour non-spin duration (2024-2), system-level market power mitigation (2024-3), real-time offer requirements with penalties and competitive proxy prices (2024-4), a multi-interval real-time market (2022-1), an uncertainty product, now DRRS (2021-2), new load zones (2020-3), a point-to-point bid fee (2020-4), separate pricing of reserve sub-products (2019-2) and replacing 4CP (2015-1).",
+    "Recommendations retired as addressed or folded into others include ECRS deployment, which RTC largely resolved, and the small fish rule for generators under 5% of installed capacity, which the Commission removed from June 1, 2026 (pp. 138, 156-157).",
+    "Reader's inference: storage revenue models for ERCOT should not carry past ancillary income per MW forward, since the report shows ancillary revenue falling as the fleet grew and energy arbitrage taking a larger share.",
+    "Reader's inference: a trader watching non-spin prices should follow three rule choices the report ties to them, namely the size of the ancillary service plan, the four-hour duration rule and the assignment of leftover aggregate-curve volume to non-spin.",
+    "Reader's inference: a change of load zones would move settlement prices most where one zone mixes surplus and deficit areas, as in the West, but the four-year delay after approval puts it beyond near-term hedges.",
+    "Report the surplus and the load outlook together. The IMM says ERCOT can take several GW of new load now, and also that the 2030 forecasts cannot be served by current installed capacity."
+  ],
+  "concepts": [
+    "Energy-Only Market",
+    "Scarcity Pricing",
+    "Operating Reserve",
+    "Operating Reserve Demand Curve",
+    "Ancillary Service Demand Curve",
+    "Real-Time Co-Optimization",
+    "Ancillary Service",
+    "Ancillary Service Saturation",
+    "Non-Spinning Reserve Service",
+    "ERCOT Contingency Reserve Service",
+    "Responsive Reserve Service",
+    "Duration Requirement",
+    "Battery Energy Storage System",
+    "Storage Duration",
+    "Physical Responsive Capability",
+    "Conservative Operations",
+    "Reliability Unit Commitment",
+    "Reliability Deployment Price Adder",
+    "Reliability Must-Run",
+    "Uplift",
+    "Implied Heat Rate",
+    "Net Load",
+    "Day-Ahead Market",
+    "Day-Ahead to Real-Time Spread",
+    "Point-to-Point Obligation",
+    "Financial Transmission Right",
+    "Transmission Congestion",
+    "Load Zone",
+    "Generic Transmission Constraint",
+    "Four Coincident Peak",
+    "Transmission Cost Allocation",
+    "Generator Net Revenue",
+    "Cost of New Entry",
+    "Peaker Net Margin",
+    "Value of Lost Load",
+    "Loss of Load Expectation",
+    "Loss of Load Probability",
+    "Reliability Standard Assessment",
+    "Resource Adequacy",
+    "Pivotal Supplier",
+    "Output Gap",
+    "Economic Withholding",
+    "Market Power Mitigation",
+    "Voluntary Mitigation Plan",
+    "Emergency Response Service",
+    "Controllable Load Resource",
+    "Cryptocurrency Mining Load",
+    "Aggregate Distributed Energy Resource",
+    "Large Load Demand Management Service",
+    "Firm Fuel Supply Service",
+    "Dispatchable Reliability Reserve Service",
+    "Contract for Capacity",
+    "Multi-Interval Real-Time Market",
+    "Long-Term Load Forecast",
+    "Large Load Interconnection"
+  ],
+  "new_concepts": [
+    {
+      "name": "Firm Fuel Supply Service",
+      "definition": "ERCOT winter program, started in 2022, that pays selected generators a seasonal amount (mid-November to mid-March) to keep firm fuel available for up to 48 hours of operation during fuel supply disruptions.",
+      "aliases": ["FFSS"]
+    },
+    {
+      "name": "Dispatchable Reliability Reserve Service",
+      "definition": "ERCOT ancillary service directed by Texas House Bill 1500 to cover forecast uncertainty with resources that can start within about two hours; it carries a statutory four-hour duration requirement.",
+      "aliases": ["DRRS"]
+    },
+    {
+      "name": "Load Zone",
+      "definition": "A group of load nodes settled at one load-weighted average of their nodal prices. ERCOT's four competitive zones (North, West, South, Houston) date from 2003.",
+      "aliases": ["load zones", "ERCOT load zone"]
+    },
+    {
+      "name": "Generic Transmission Constraint",
+      "definition": "An ERCOT limit on flow across a group of transmission elements, based on offline studies, used to manage stability or voltage limits that real-time contingency analysis does not show.",
+      "aliases": ["GTC", "GTCs"]
+    },
+    {
+      "name": "Output Gap",
+      "definition": "Energy that committed resources did not produce although it would have been economic by a substantial margin at the real-time price; market monitors use it to screen for economic withholding.",
+      "aliases": ["incremental output gap", "mitigated output gap"]
+    },
+    {
+      "name": "Contract for Capacity",
+      "definition": "ERCOT out-of-market contract sought through a request for proposals to cover an anticipated shortfall without a prior notice that a resource will suspend operations; NPRR 1315 would extend its study period to two years.",
+      "aliases": ["C4C", "contracts for capacity"]
+    }
+  ],
+  "entities": [
+    {"name": "Electric Reliability Council of Texas", "kind": "market"},
+    {"name": "Potomac Economics", "kind": "company"},
+    {"name": "Public Utility Commission of Texas", "kind": "agency"},
+    {"name": "The Brattle Group", "kind": "company"},
+    {"name": "ERCOT West Load Zone", "kind": "market"},
+    {"name": "Permian Basin", "kind": "market"},
+    {"name": "ERCOT RTC+B Go-Live", "kind": "event"},
+    {"name": "Winter Storm Uri", "kind": "event"},
+    {"name": "Winter Storm Fern", "kind": "event"},
+    {"name": "Texas Senate Bill 6", "kind": "law"},
+    {"name": "Texas House Bill 1500", "kind": "law"},
+    {"name": "Texas Senate Bill 3", "kind": "law"},
+    {"name": "Texas Reliability Standard Rule", "kind": "law"},
+    {"name": "16 TAC §25.194", "kind": "law"},
+    {"name": "16 TAC §25.192", "kind": "law"},
+    {"name": "NPRR 1186", "kind": "law"},
+    {"name": "NPRR 1188", "kind": "law"},
+    {"name": "NPRR 1230", "kind": "law"},
+    {"name": "NPRR 1269", "kind": "law"},
+    {"name": "NPRR 1296", "kind": "law"},
+    {"name": "NPRR 1309", "kind": "law"},
+    {"name": "NPRR 1315", "kind": "law"},
+    {"name": "Luminant", "kind": "company"},
+    {"name": "Calpine", "kind": "company"},
+    {"name": "CPS Energy", "kind": "company"},
+    {"name": "Life Cycle Power", "kind": "company"},
+    {"name": "PowerGem", "kind": "company"},
+    {"name": "Southwest Power Pool", "kind": "market"}
+  ],
+  "references": [
+    {"title": "2024 State of the Market Report for the ERCOT Electricity Markets", "author": "Potomac Economics", "year": null},
+    {"title": "2023 State of the Market Report for the ERCOT Electricity Markets", "author": "Potomac Economics", "year": null},
+    {"title": "Brattle Report on Residential Demand Response in ERCOT", "author": "The Brattle Group", "year": null},
+    {"title": "2025 Annual Report of Demand Response in the ERCOT Region", "author": "ERCOT", "year": 2026},
+    {"title": "Capacity, Demand and Reserves Report, December 2025", "author": "ERCOT", "year": 2025},
+    {"title": "Report on Existing and Potential Electric System Constraints and Needs", "author": "ERCOT", "year": 2025},
+    {"title": "Preliminary Long-Term Load Forecast (PUCT Project 58777)", "author": "ERCOT", "year": null},
+    {"title": "2024 Regional Transmission Plan", "author": "ERCOT", "year": null},
+    {"title": "IMM Comments on Project 58484 (transmission cost allocation)", "author": "Potomac Economics", "year": null},
+    {"title": "IMM Comments in Project 58434 (Firm Fuel Supply Service)", "author": "Potomac Economics", "year": null},
+    {"title": "Discussion on Recent Trends in Reliability Unit Commitment (RUC)", "author": "ERCOT", "year": 2025},
+    {"title": "2024 Annual Technology Baseline: Utility-Scale Battery Storage", "author": "National Renewable Energy Laboratory", "year": 2024}
+  ],
+  "open_questions": [
+    "How do the three effects behind the 140% over-procurement (43%, 57% and 29%) combine? By the miner's own arithmetic they add to 129% and compound to about 190%, and the report does not show the steps (pp. 69-70, 148).",
+    "How much of the fall in shortage hours comes from the larger reserve purchases themselves? The IMM removes unit commitments and still finds only 1.2 hours under 3,000 MW in 2025 (p. 49), but shows no matching test without the larger ancillary service plan.",
+    "Why is the general 2025 combustion turbine net revenue of $52.59/kW-year (p. 125) below both the Houston figure of roughly $59 and the West figure of up to $177 (p. 119)? The report does not explain which gas price or location the lower number uses.",
+    "What does a 21% increase in CRR profitability mean when the 2024 result was a net loss of 1.5% (pp. 80, 89)? The report does not define the measure.",
+    "Will the Commission treat the reliability standard as binding or as a benchmark, and which market design options follow from the 2026 assessment (p. 128)?",
+    "Should aggregated home batteries stay modeled as load resources with zonal dispatch, or move to a nodal storage model with state of charge (p. 57)?",
+    "What reserve level or multiple of CONE should cap new load interconnection each year, and is a gas supply limit also needed for data centers that bring their own generation (p. 19)?"
+  ]
+}

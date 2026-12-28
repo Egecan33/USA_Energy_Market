@@ -2,7 +2,7 @@
   "episode_id": "transmission-modo-2024-10-03-bess-and-the-german-energy-market",
   "one_liner": "Germany's grid batteries rest on merchant income from renewable swings, not central contracts, says Fluence's Lars Stephan; the open risk in 2024 is a capacity market that rates storage poorly.",
   "summary": "Quentin Scrimshire of Modo Energy asks Lars Stephan, who works on policy for the battery supplier Fluence, to explain the German power market. Germany sits in the middle of a linked European grid, has one price zone, and wants 80% renewable power by 2030, up from 52%. That means about 215 GW of solar and heavy new wind, with the best wind in the north and many load centers in the south. Stephan says this makes the case for batteries, because their income comes from balancing renewables and not from a narrow product or a central tender. He counts 1.4 GW of utility-scale storage and 8.1 GW in homes. Utility-scale storage has three parts: batteries owned by grid operators, which let lines run closer to their limits; batteries paired with solar under a state auction with 20-year payments; and merchant projects, the largest group, which earn from frequency services and from day-ahead and intraday trading. In the intraday market a battery can trade ten to fifteen times the energy it physically delivers. Revenue data is thin. He repeats optimizer figures of over 200,000 euros per MW for 2023 and says some of these numbers may be marketing. The policy question is capacity. Germany has closed its nuclear plants, wants to end coal by 2038 at the latest, and has cut a 25 GW plan for gas peakers to 15 GW. The government prefers a hybrid of central and decentralized capacity markets, and it admits that poor de-rating of storage could push batteries out. Stephan expects home batteries to help absorb wind power, but sees no major effect on the case for large ones. He warns newcomers that local rules, with about 800 distribution operators, can sink a project at the start.",
-  "why_it_matters": "It is a clear map of how a large battery market can grow without central procurement, and of where that model could be disturbed: a new capacity mechanism, subsidized hydrogen-ready gas plants and de-rating rules. Stephan himself compares the old German idea of scarcity pricing with ERCOT and the decentralized capacity option with California, which makes it useful for comparing US designs. The view comes from the sell side. Fluence supplies batteries and built some of the grid-operator projects described, it paid for the 2030 forecast he quotes, and Modo was about to launch in Germany.",
+  "why_it_matters": "It is a clear map of how a large battery market can grow without central procurement, and of where that model could be disturbed: a new capacity mechanism, subsidized hydrogen-ready gas plants and de-rating rules. Stephan himself compares the old German idea of scarcity pricing with ERCOT and the decentralized capacity option with California, which makes it useful for comparing US designs. The view comes from the sell side. Fluence supplies batteries and is building some of the grid-operator projects described, it paid for the 2030 forecast he quotes, and Modo was about to launch in Germany.",
   "signal": 4,
   "pillars": [
     "storage-flexibility",
@@ -70,6 +70,17 @@
     }
   ],
   "claims": [
+    {
+      "text": "Germany sits in the middle of a large interconnected European grid, while Britain is in many ways an electrical island. Stephan says this may be why storage grew faster in the UK and Ireland, but that Europe has now reached a tipping point.",
+      "kind": "opinion",
+      "speaker": "Lars Stephan",
+      "at": "00:07:30",
+      "quote": "maybe also why the UK or Irish storage market had been developing faster than the European one",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
     {
       "text": "In late 2024 Germany had 1.4 GW (1.7 GWh) of utility-scale battery storage and 8.1 GW (12.7 GWh) of residential batteries, which Stephan calls definitely the largest home battery fleet in Europe and probably in the world.",
       "kind": "number",
@@ -151,7 +162,7 @@
       "confidence": "high"
     },
     {
-      "text": "German grid operators use their own batteries, called grid boosters, to run transmission lines above their usual limit: if a line fails, the battery steps in. So far these batteries take no part in the market, although Amprion plans to add market income. Three projects totaling 450 MW are under construction, and Amprion has approval for another 500 MW.",
+      "text": "German grid operators use their own batteries, called grid boosters, to run transmission lines above their usual limit: if a line fails, the battery steps in. So far these batteries take no part in the market, although Amprion plans to add market income. Stephan's company, Fluence, is building three projects totaling 450 MW, and Amprion has approval for another 500 MW.",
       "kind": "mechanism",
       "speaker": "Lars Stephan",
       "at": "00:24:08",
@@ -200,7 +211,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Optimizers claimed that a two-hour German battery earned more than 200,000 euros per MW in 2023, and 38,000 euros per MW in May 2024 alone. Stephan says he does not necessarily trust the figures and suspects a lot of marketing.",
+      "text": "Optimizers claimed more than 200,000 euros per MW for a two-hour German battery in 2023, when gas crisis volatility still helped, and one said it could have realized 38,000 euros per MW in May 2024 and 19,000 in June. Stephan says he does not necessarily trust the figures and suspects a lot of marketing.",
       "kind": "number",
       "speaker": "Lars Stephan",
       "at": "00:30:30",
@@ -424,7 +435,7 @@
   "mental_models": [
     {
       "name": "The battery as an airbag for the grid",
-      "explanation": "Grid operators normally hold back line capacity in case another line fails. A battery that reacts at once after a fault lets them use that reserve every day, so storage can stand in for new wires.",
+      "explanation": "Grid operators normally hold back line capacity in case another line fails. A battery that reacts at once after a fault lets them use that reserve every day.",
       "speaker": "Lars Stephan",
       "at": "00:24:08"
     },

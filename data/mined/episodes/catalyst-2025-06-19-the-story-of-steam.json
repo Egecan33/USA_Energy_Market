@@ -1,8 +1,8 @@
 {
   "episode_id": "catalyst-2025-06-19-the-story-of-steam",
-  "one_liner": "Boiler maker Addison Stark argues that industrial steam will electrify through standard air-source heat pumps, because chasing waste heat turns every project into costly one-off engineering.",
-  "summary": "Shayle Kann talks with Addison Stark, who runs AtmosZero, a heat pump boiler startup backed by Kann's own fund. Stark starts with why steam matters. Condensing steam delivers a great deal of heat from compact equipment, nearly all of it below about 225 C, and boilers have kept the same form since 1867 because they were factory-built and easy to install. He puts steam at about half of industrial heat. Its cost is mostly fuel, 70% to 90% of operating cost, so cheap US gas is hard to beat, although in food and drink steam is a small part of product cost. The available electric choice is the resistance boiler, only 1% to 2% of the market but growing at about 26% a year, and it raises steam cost two to three times. Heat pumps deliver two to three units of heat per unit of power, yet have stayed a niche for 30 years. Stark blames waste heat. Capturing it raises efficiency a little but needs large custom heat exchangers, and temperature, timing and location differ at every plant, so nothing can be repeated. His company draws heat from air, accepts lower efficiency and a harder temperature lift, and aims for a standard product. He leaves room for thermal storage at very large sites with time-varying power prices or their own renewables, and sees heat pumps for smaller sites below 200 C that pay ordinary tariffs. In Europe, dear gas and supply security strengthen the case.",
-  "why_it_matters": "It gives a usable rule for when industrial heat becomes electric load: compare the electricity to gas price ratio with the heat pump's efficiency, then ask whether the site can shift load in time. The waste heat argument is a good check on many project pitches. Stark sells the air-source option and Kann's firm is an investor, so the case against waste heat needs an independent cost comparison.",
+  "one_liner": "Boiler maker Addison Stark argues that standard air-source heat pumps are the scalable way to electrify low-temperature industrial steam, because chasing waste heat makes every project costly one-off engineering.",
+  "summary": "Shayle Kann talks with Addison Stark, who runs AtmosZero, a heat pump boiler startup backed by Kann's own fund. Stark starts with why steam matters. Condensing steam delivers a great deal of heat from compact equipment, nearly all of it below about 225 C, and factory-built boilers have kept the same basic form since 1867. He puts steam at about half of industrial heat. Its cost is mostly fuel, 70% to 90% of operating cost, so cheap US gas is hard to beat, although in food and drink steam is a small part of product cost. The available electric choice is the resistance boiler, only 1% to 2% of the market but growing at about 26% a year, and it raises steam cost two to three times. Heat pumps deliver two to three units of heat per unit of power, yet have stayed a niche for 30 years. Stark blames waste heat. Capturing it raises efficiency a little but needs large custom heat exchangers, and temperature, timing and location differ at every plant, so nothing can be repeated. His company draws heat from air and aims for a standard product; he concedes that this lowers efficiency and needs a costlier, multi-stage machine, and gives no cost or efficiency figure for his own units. He leaves room for thermal storage at very large sites with time-varying power prices or their own renewables, and sees heat pumps for smaller sites below 200 C that pay ordinary tariffs. In Europe, dear gas and supply security strengthen the case.",
+  "why_it_matters": "It suggests a rule for when industrial heat becomes electric load: compare the electricity to gas price ratio with the heat pump's efficiency, then ask whether the site can shift load in time. The waste heat argument is a good check on many project pitches. Stark sells the air-source option and Kann's firm is an investor, so the case against waste heat needs an independent cost comparison.",
   "signal": 4,
   "pillars": [
     "demand-load-growth",
@@ -104,7 +104,7 @@
       "confidence": "medium"
     },
     {
-      "text": "In food and beverage plants steam is often the largest on-site emission source but only a small part of product cost, which leaves room to pay more for cleaner steam.",
+      "text": "In food and beverage plants the boiler is often the most important on-site emission source, but steam is only a small part of product cost, which Stark says leaves room for innovation.",
       "kind": "mechanism",
       "speaker": "Addison Stark",
       "at": "00:11:16",
@@ -135,6 +135,17 @@
       "concepts": [
         "Electric Boiler",
         "Electricity-to-Gas Price Ratio"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Biomass and renewable gas are the other available replacements for fossil steam, but they depend on local supply and in the US raise fuel cost about as much as a resistance boiler does.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:16:11",
+      "quote": "similarly large increases in opex as well just because the fuel cost is much more expensive than natural gas",
+      "concepts": [
+        "Industrial Steam"
       ],
       "confidence": "medium"
     },
@@ -199,7 +210,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Drawing heat from air lowers a heat pump's efficiency because the temperature lift is larger, and it requires stacking two stages to reach steam temperature, in exchange for a standard factory product.",
+      "text": "Drawing heat from air lowers a heat pump's efficiency because the temperature lift is larger, and the higher lift needs a multi-stage machine that itself costs more; Stark's bet is that a repeatable product saves more capital than that.",
       "kind": "mechanism",
       "speaker": "Addison Stark",
       "at": "00:24:45",
@@ -255,7 +266,7 @@
       "value": "about half",
       "unit": "share",
       "as_of": "2025",
-      "region": "Global",
+      "region": null,
       "speaker": "Addison Stark",
       "at": "00:03:16"
     },
@@ -282,7 +293,7 @@
       "value": "about 17",
       "unit": "billion $/year",
       "as_of": "2025",
-      "region": "Global",
+      "region": null,
       "speaker": "Addison Stark",
       "at": "00:14:11"
     },
@@ -291,7 +302,7 @@
       "value": "6",
       "unit": "percent/year",
       "as_of": "2025",
-      "region": "Global",
+      "region": null,
       "speaker": "Addison Stark",
       "at": "00:14:11"
     },
@@ -300,7 +311,7 @@
       "value": "about 26",
       "unit": "percent/year",
       "as_of": "2025",
-      "region": "Global",
+      "region": null,
       "speaker": "Addison Stark",
       "at": "00:14:11"
     },
@@ -309,7 +320,7 @@
       "value": "about 1 to 2",
       "unit": "percent",
       "as_of": "2025",
-      "region": "Global",
+      "region": null,
       "speaker": "Addison Stark",
       "at": "00:14:11"
     },
@@ -350,7 +361,7 @@
     },
     {
       "name": "Efficiency against the price ratio",
-      "explanation": "Electric heat competes with gas when its coefficient of performance is at least as large as the ratio of electricity price to gas price per unit of energy. Where it falls short, only time-shifting to cheap hours closes the gap.",
+      "explanation": "Electric heat closes the gap with cheap gas in one of two ways: a coefficient of performance high enough to cover the difference between electricity and gas prices, or heat storage charged when power is cheap. Which one fits depends on site size, temperature and access to time-varying prices.",
       "speaker": "Addison Stark",
       "at": "00:26:35"
     }
@@ -469,7 +480,7 @@
     }
   ],
   "open_questions": [
-    "Is steam half of industrial heat, as said on air, or about 30% in the US, as the episode description says, and what does each figure count?",
+    "Is steam half of industrial heat, as Stark says, half of industrial energy use, as Kann says, or about 30% of US industrial heat, as the episode description says, and what does each figure count?",
     "At what US ratio of electricity to gas prices does an air-source steam heat pump break even without subsidy?",
     "How much capital does a standard air-source unit save compared with a waste heat design at the same site?",
     "How much electric load would appear if US plants below 10 MW of heat demand switched to heat pumps, and at what hours?"

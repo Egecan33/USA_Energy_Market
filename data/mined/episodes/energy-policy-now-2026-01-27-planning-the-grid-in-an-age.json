@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-policy-now-2026-01-27-planning-the-grid-in-an-age",
   "one_liner": "E3's Shana Ramirez and Arne Olson argue large load planning is a risk management problem, not a forecasting one: count loads when money is committed and scale their collateral to the utility's exposure.",
-  "summary": "Andy Stone talks with Shana Ramirez and Arne Olson of E3 about their December 2025 paper on forecasting large loads. The starting point is that PJM cut its demand outlook in January 2026, weeks after an auction priced on booming demand. Olson explains why large loads break normal forecasting. A utility with a million customers can lean on the law of large numbers, but one 250 MW customer is a yes or no event worth about two years of organic growth. The uncertainty has several layers: speculative developers, unknown future compute efficiency, and duplicate requests, because the only way to learn whether a site works is to ask for a study. E3 suggests counting load only once money is down or a service agreement is signed. Olson says the old bias toward building early made sense when the cost of being wrong was small and growth caught up, but the sums are now large enough to reverse it. The pair prefer a range of scenarios to a point forecast, while accepting that a capacity auction needs a single number to clear. Demand response is a hedge against forecast error, though data centers are less flexible than the hype suggests and usually switch to on-site fossil generation. Because these customers barely respond to price, faster connection in exchange for non-firm service works better than rate design. Financial symmetry is their main governance idea: a load's commitment should rise in step with the utility's exposure, from almost nothing at the inquiry stage to collateral and construction payments later. Both expect a messy five years with some stranded spending.",
-  "why_it_matters": "It gives a usable rule for judging large load tariffs and load forecasts: ask what each party would lose at every stage if the project disappeared. It also explains why RTO queues and forecasts overstate demand without anyone acting in bad faith, since repeated requests are the only way to find a site. E3 advises utilities, developers and regulators, so the framing suits its clients, but the mechanisms are stated clearly enough to test.",
+  "summary": "Andy Stone talks with Shana Ramirez and Arne Olson of E3 about their December 2025 paper on forecasting large loads. The starting point is that PJM cut its demand outlook in January 2026, weeks after an auction priced on booming demand. Olson explains why large loads break normal forecasting. A utility with a million customers can lean on the law of large numbers, but one 250 MW customer is a yes or no event worth about two years of organic growth. The uncertainty has several layers: speculative developers, unknown future compute efficiency, and duplicate requests, because the only way to learn whether a site works is to ask for a study. E3 suggests counting load only once money is down or a service agreement is signed. Olson says the old bias toward building early made sense when the cost of being wrong was small and growth caught up, but the sums are now large enough to turn that logic partly on its head. The pair prefer a range of scenarios to a point forecast, while accepting that a capacity auction needs a single number to clear. Demand response is a hedge against forecast error, though data centers are less flexible than the hype suggests and, when curtailed, will most likely lean on on-site fossil generation. While the rush lasts these customers are not very price sensitive, so faster connection and non-firm service can motivate them more than price signals. Financial symmetry is their main governance idea: a load's commitment should rise in step with the utility's exposure, from almost nothing at the inquiry stage to collateral and construction payments later. Ramirez expects the pace of projected growth to slow in time because of physical limits; Olson expects a messy five years in which some utilities spend money on loads that go away, and a wave of fossil plant investment that need not lock in gas use.",
+  "why_it_matters": "It gives a usable rule for judging large load tariffs and load forecasts: ask what each party would lose at every stage if the project disappeared. It also gives two reasons why queues overstate demand: speculative developers who may never build, and serious ones who must file many requests because asking is the only way to learn what a site costs. E3 is a consultancy with clients in this industry and is discussing its own paper, and it offers no data on how much requested load is duplicated.",
   "signal": 3,
   "pillars": [
     "demand-load-growth",
@@ -95,7 +95,7 @@
       "confidence": "high"
     },
     {
-      "text": "A data center can be built in under a year while the transmission and generation to serve it take 3 to 10 years, so a fast arrival or sudden exit leaves a mismatch that is costly to unwind.",
+      "text": "A data center can be built in under a year while some of the transmission and generation to serve it can take 3 to 10 years, so a fast arrival or sudden exit leaves a mismatch that is costly to unwind.",
       "kind": "mechanism",
       "speaker": "Shana Ramirez",
       "at": "00:05:32",
@@ -113,7 +113,7 @@
       "confidence": "high"
     },
     {
-      "text": "For a utility with a million customers and 5,000 MW of peak load, organic growth of 1% to 2% adds 100 to 200 MW a year at most, so one 250 MW customer equals about two years of growth.",
+      "text": "In Olson's illustration, for a utility with a million customers and 5,000 MW of peak load, organic growth of 1% to 2% adds 100 to 200 MW a year at most, so one 250 MW customer equals about two years of growth.",
       "kind": "number",
       "speaker": "Arne Olson",
       "at": "00:06:38",
@@ -131,7 +131,7 @@
       "confidence": "high"
     },
     {
-      "text": "Developers file about 10 requests for every one or two data centers they intend to build because utilities publish no guide to cheap locations and the only way to learn a site's cost is to ask for a study.",
+      "text": "Developers might file 10 requests for every one or two data centers they intend to build, because there is no good guide to cheap locations and the only way to learn a site's cost is to ask for a study.",
       "kind": "mechanism",
       "speaker": "Arne Olson",
       "at": "00:11:00",
@@ -185,7 +185,7 @@
       "confidence": "high"
     },
     {
-      "text": "RTOs use scenarios for long-term transmission planning, but a capacity auction needs a quantity to clear against, so the sloped demand curve is the only place where load uncertainty enters.",
+      "text": "RTOs use scenarios for long-term transmission planning, but a capacity auction needs a quantity to clear against, so the operator buys for a fixed expected load and at most the sloped demand curve reflects some of the uncertainty.",
       "kind": "mechanism",
       "speaker": "Arne Olson",
       "at": "00:25:18",
@@ -212,7 +212,7 @@
       "confidence": "medium"
     },
     {
-      "text": "AI data centers have less flexibility than the public discussion suggests because they have customer contracts and downtime is expensive; when they do reduce grid use, on-site and mostly fossil generation usually takes over.",
+      "text": "AI data centers have less flexibility than the public discussion suggests because they have customer contracts and downtime is expensive; when they do reduce grid use, they will most likely rely on on-site generation, which for now is mostly fossil.",
       "kind": "fact",
       "speaker": "Shana Ramirez",
       "at": "00:28:40",
@@ -264,6 +264,15 @@
       "quote": "then you can use those natural gas plants less and less over time",
       "concepts": ["Capacity Factor", "Resource Adequacy"],
       "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers behave as in a land rush: they say power is the constraint on growth and would take as much as can be delivered, because being late could threaten the business, which Olson says cannot be true without limit.",
+      "kind": "opinion",
+      "speaker": "Arne Olson",
+      "at": "00:13:06",
+      "quote": "There has to be a limit to their appetite at some point",
+      "concepts": ["Data Center", "Speed to Power"],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -271,7 +280,7 @@
     { "metric": "Time to build a data center", "value": "less than 1", "unit": "year", "as_of": "2026", "region": "United States", "speaker": "Shana Ramirez", "at": "00:05:32" },
     { "metric": "Time to build transmission and generation for a large load", "value": "3 to 10", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "Shana Ramirez", "at": "00:05:32" },
     { "metric": "Annual organic growth of a hypothetical 5,000 MW utility with a million customers", "value": "100 to 200", "unit": "MW per year", "as_of": "2026", "region": "United States", "speaker": "Arne Olson", "at": "00:06:38" },
-    { "metric": "Requests filed per one or two data centers actually intended", "value": "10", "unit": "requests", "as_of": "2026", "region": "United States", "speaker": "Arne Olson", "at": "00:11:00" },
+    { "metric": "Requests a developer might file per one or two data centers actually intended, illustrative", "value": "10", "unit": "requests", "as_of": "2026", "region": "United States", "speaker": "Arne Olson", "at": "00:11:00" },
     { "metric": "Time from first plan to service for a high-voltage line", "value": "10 or more", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "Arne Olson", "at": "00:19:29" },
     { "metric": "Age of the Idaho to Oregon transmission project, now under construction", "value": "19", "unit": "years", "as_of": "2026-01", "region": "Idaho and Oregon", "speaker": "Arne Olson", "at": "00:19:29" },
     { "metric": "Typical time to develop a power plant", "value": "4 to 6", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "Arne Olson", "at": "00:19:29" }
@@ -279,7 +288,7 @@
   "mental_models": [
     {
       "name": "Law of large numbers versus the binary customer",
-      "explanation": "Statistics can forecast many small customers but not one customer the size of two years of growth. When a few yes or no decisions dominate the total, plan for each outcome instead of averaging them.",
+      "explanation": "Statistics can forecast many small customers but not one customer the size of two years of growth. When a few yes or no decisions dominate the total, the normal range of outcomes a planner relies on no longer applies.",
       "speaker": "Arne Olson",
       "at": "00:07:39"
     },

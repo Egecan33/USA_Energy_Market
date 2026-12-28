@@ -1,0 +1,236 @@
+{
+  "doc_id": "lbnl-2026-land-based-wind",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "Berkeley Lab reports 6.9 GW of new US wind in 2025, a 161 GW fleet and a 10.3% generation share, with average installed cost at $2,100/kW and 2025 market value running from $15/MWh in SPP to $69/MWh in ISO-NE.",
+  "summary": "This is the 2026 figure file of Berkeley Lab's yearly US wind data review. It is a set of 73 slides with short titles and notes and no written analysis, and the report says it neither comments on nor recommends any policy. Most charts did not come through in the text, so this extraction rests on slide titles, a few tables and the notes.\n\nThe US added 6.9 GW of wind in 2025 for a total of 161 GW. Texas led with 1,718 MW. China added 120.5 GW of the 165 GW built worldwide. Wind supplied 10.3% of US generation, and its share of load reached 38% in SPP and 23% in ERCOT.\n\nThe average new land-based turbine was rated at 3.8 MW, with a 102-meter hub height and a 141-meter rotor, on incomplete data. GE held 57% of the US turbine market by MW. Plants built in 2024 ran at a 37.1% capacity factor in 2025, against 34% for the fleet built from 1998 to 2024. Among the grid operators, curtailment was highest in SPP at 9%.\n\nTurbine prices averaged $1,100/kW and installed projects $2,100/kW in 2025. For 2024 and 2025 projects, cost was lowest in ERCOT ($1,760/kW) and highest in PJM ($2,840/kW). These cost figures are preliminary.\n\nThe wholesale market value of wind in 2025 was lowest in SPP, at $15/MWh, and highest in ISO-NE, at $69/MWh. Queues held 196 GW of land-based and 23 GW of offshore wind.",
+  "why_it_matters": "It is a yearly public reference for US wind, and it puts build rate, cost, output and market value side by side. The regional spread is the useful part: estimated market value per MWh in ISO-NE was more than four times that in SPP in 2025 (ratio calculated here). Because the text holds only headline values, the companion data file is needed for trends and for power contract prices.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "project-finance-development",
+    "transmission-interconnection"
+  ],
+  "question": "How did US wind installations, technology, performance, cost, contract prices and market value stand through 2025?",
+  "method": "Compiled data on US wind turbines above 100 kW, with emphasis on 2025. Sources include the American Clean Power Association (ACP), EIA, FERC, grid operators, Hitachi, federal aviation filings, trade statistics and Berkeley Lab's own samples. Installation and industry slides often include offshore wind; the other sections cover land-based wind only. Market value combines hourly local wholesale energy prices, hourly wind output and capacity value where available. The value factor compares wind with a flat 24x7 block across all price points in a region. All 73 pages were read, but the charts did not extract, so only values stated in titles, tables and notes are used.",
+  "findings": [
+    {
+      "text": "The US added 6.9 GW of wind power in 2025, which brought the total to 161 GW. Slides in this section often count both land-based and offshore wind.",
+      "kind": "number",
+      "page": 7,
+      "quote": "6.9 GW added in 2025, cumulative total of 161 GW",
+      "concepts": ["Onshore Wind Power"]
+    },
+    {
+      "text": "China built 120.5 GW of the 165 GW of wind added worldwide in 2025 and had 640 GW at year end. The US was second in both lists, with 6.9 GW added and 161 GW in total, just ahead of India (6.4 GW) in additions.",
+      "kind": "number",
+      "page": 9,
+      "quote": "United States         6.9   United States          161",
+      "concepts": ["Onshore Wind Power"]
+    },
+    {
+      "text": "Wind made up 10.3% of US electricity generation in 2025. A state table puts it at 11.4% when measured against electricity sales instead.",
+      "kind": "number",
+      "page": 10,
+      "quote": "U.S. wind generation share of 10.3% in 2025",
+      "concepts": ["Onshore Wind Power"]
+    },
+    {
+      "text": "Texas had the largest wind fleet at the end of 2025 (44,465 MW) and added the most in the year (1,718 MW), ahead of Wyoming (983 MW) and Oklahoma (818 MW). Iowa had the highest wind share of in-state generation, at 58.5%.",
+      "kind": "number",
+      "page": 12,
+      "quote": "Texas               1,718 Texas                    44,465   Iowa               58.5%",
+      "concepts": ["Onshore Wind Power"]
+    },
+    {
+      "text": "Measured against load, wind reached 38% in SPP and 23% in ERCOT in 2025.",
+      "kind": "number",
+      "page": 13,
+      "quote": "SPP wind share was 38% in 2025, ERCOT was 23%",
+      "concepts": ["Onshore Wind Power"]
+    },
+    {
+      "text": "Online wind hybrid or co-located projects total 5,860 MW of wind with 1,300 MW of storage, 1,030 MW of solar and 185 MW of fossil capacity. The 24 wind and storage projects have batteries equal to 25% of wind capacity and 1.4 hours of duration, against 58% and 3.2 hours for 436 solar and storage projects.",
+      "kind": "number",
+      "page": 15,
+      "quote": "wind hybrids total 5,860 MW wind, 1,300 MW storage, 1,030 MW solar, 185 MW fossil",
+      "concepts": ["Hybrid Power Plant", "Co-Located Storage", "Storage Duration"]
+    },
+    {
+      "text": "At the end of 2025, the interconnection queues reviewed held 196 GW of land-based wind and 23 GW of offshore wind. Another slide (p.21) counts 18.6 GW of hybrid wind plants in the queues, mostly in the West, MISO, CAISO and ERCOT.",
+      "kind": "number",
+      "page": 17,
+      "quote": "2025 land-based wind = 196 GW, offshore wind = 23 GW",
+      "concepts": ["Interconnection Queue", "Offshore Wind Power"]
+    },
+    {
+      "text": "GE supplied 57% of US wind turbine capacity in 2025, measured by MW.",
+      "kind": "number",
+      "page": 23,
+      "quote": "GE market share = 57% in 2025",
+      "concepts": ["Onshore Wind Power"]
+    },
+    {
+      "text": "Tracked imports of wind-powered generating sets, nacelles, towers, generators, gearboxes, blades and hubs were an estimated $4.1 billion in 2025. The figure misses imports outside the tracked trade categories, and category definitions changed over time.",
+      "kind": "number",
+      "page": 27,
+      "quote": "generators & parts, gearboxes & parts, blades & hubs: $4.1B in 2025",
+      "concepts": ["Onshore Wind Power"]
+    },
+    {
+      "text": "The average land-based turbine installed in 2025 had a capacity of 3.8 MW, a hub height of 102 meters and a rotor diameter of 141 meters. Data for 2025 are incomplete.",
+      "kind": "number",
+      "page": 35,
+      "quote": "Average turbine capacity (3.8 MW in 2025), hub height (102 m), and rotor diameter (141 m)",
+      "concepts": ["Onshore Wind Power", "Specific Power"]
+    },
+    {
+      "text": "Specific power is a turbine's capacity divided by the area its rotor sweeps. A larger rotor for the same generator lowers specific power, and lower specific power leads to higher capacity factors.",
+      "kind": "mechanism",
+      "page": 36,
+      "quote": "lower specific power leads to higher capacity factors",
+      "concepts": ["Specific Power", "Capacity Factor"]
+    },
+    {
+      "text": "Partial repowering, in which existing turbines are retrofitted, covered 349 MW of project capacity in 2025. Its upfront cost averaged $1,180/kW across all years in the sample (p.54).",
+      "kind": "number",
+      "page": 40,
+      "quote": "Figure shows wind project capacity repowered each year, 349 MW in 2025",
+      "concepts": ["Wind Repowering"]
+    },
+    {
+      "text": "Wind projects built in 2024 ran at a 37.1% capacity factor in calendar year 2025. The fleet built from 1998 to 2024 averaged 34%.",
+      "kind": "number",
+      "page": 42,
+      "quote": "37.1% for projects built in 2024, 34% fleet-wide for 1998-2024 projects",
+      "concepts": ["Capacity Factor", "Onshore Wind Power"]
+    },
+    {
+      "text": "Among the regional grid operators, wind curtailment in 2025 was highest in SPP at 9%.",
+      "kind": "number",
+      "page": 46,
+      "quote": "highest in SPP at 9% in 2025",
+      "concepts": ["Renewable Curtailment"]
+    },
+    {
+      "text": "Reported wind turbine prices averaged $1,100/kW across sources in 2025.",
+      "kind": "number",
+      "page": 50,
+      "quote": "$1,100/kW average across sources in 2025",
+      "concepts": ["Installed Wind Project Cost"]
+    },
+    {
+      "text": "Installed wind project cost averaged $2,100/kW in 2025. Berkeley Lab warns that EIA's cost estimates for projects completed in 2024 and 2025 are still preliminary and may not match the final figures.",
+      "kind": "number",
+      "page": 51,
+      "quote": "Installed wind power project costs over time: $2,100/kW average in 2025",
+      "concepts": ["Installed Wind Project Cost"]
+    },
+    {
+      "text": "For projects completed in 2024 and 2025, installed cost was lowest in ERCOT at $1,760/kW and highest in PJM at $2,840/kW. Levelized cost of energy was also lowest in ERCOT and highest in PJM (p.63). The cost inputs are preliminary.",
+      "kind": "number",
+      "page": 52,
+      "quote": "Lowest in ERCOT at $1,760/kW; highest in PJM at $2,840/kW",
+      "concepts": ["Installed Wind Project Cost", "Levelized Cost of Energy"]
+    },
+    {
+      "text": "The wholesale market value of wind in 2025 ranged from $15/MWh in SPP to $69/MWh in ISO-NE. It counts hourly local energy prices, hourly wind output and capacity value where available.",
+      "kind": "number",
+      "page": 68,
+      "quote": "lowest in SPP at $15/MWh, highest in ISO-NE at $69/MWh",
+      "concepts": ["Market Value of Renewable Generation"]
+    },
+    {
+      "text": "Berkeley Lab splits the gap between wind's market value and that of a flat round-the-clock block into three causes: wind's output profile, transmission congestion and curtailment. The size of the reduction in 2025 varied by region. The amounts are in a chart that did not extract.",
+      "kind": "mechanism",
+      "page": 71,
+      "quote": "Grid-system market value of wind as impacted by output profile, transmission congestion, and curtailment",
+      "concepts": ["Value Factor", "Market Value of Renewable Generation", "Renewable Curtailment"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Value factor: compare with a flat block",
+      "explanation": "Divide wind's average wholesale market value by the average price of a flat 24x7 block across the region. The result takes out the general price level and leaves what wind loses or gains through when and where it produces and how often it is curtailed."
+    },
+    {
+      "name": "Specific power as a design choice",
+      "explanation": "Divide turbine capacity by swept rotor area. A lower number means more rotor for each unit of generator and a higher capacity factor, so compare turbines on this ratio and not on nameplate size alone."
+    },
+    {
+      "name": "Cost, output and value have to be read by region",
+      "explanation": "In 2025 ERCOT had the lowest installed cost and SPP the lowest market value, while PJM had the highest cost and ISO-NE the highest value. A national average for one of these measures says little about whether a project pays in a given region (inference from the slides)."
+    }
+  ],
+  "limitations": [
+    "This is a figure file. It has no narrative explanation of causes, and most chart values did not extract. Trends over time, power purchase agreement prices, levelized cost values, value factors and operating costs are therefore missing here.",
+    "Installed cost data for 2024 and 2025 projects are preliminary in scope and accuracy, and turbine data for 2025 are incomplete.",
+    "Slides in the installation and industry sections often mix land-based and offshore wind, so the totals are not purely land-based.",
+    "Berkeley Lab says the operating cost sample is limited and does not include all operating costs. Some cost data points are hidden to protect confidentiality.",
+    "The levelized cost estimates include accelerated depreciation but leave out the production tax credit, so they should not be compared directly with contract prices that may reflect it.",
+    "Market value is an estimate from wholesale prices and output, not project revenue. Capacity value is included only where available.",
+    "The work was funded by the US Department of Energy. The document says it does not comment on or recommend programs or policies."
+  ],
+  "implications": [
+    "Quote wind cost and value with the region and year. The 2025 averages hide a range of $1,760 to $2,840/kW in cost and $15 to $69/MWh in value.",
+    "Use the companion data file at windreport.lbl.gov for contract prices, levelized cost, value factors and curtailment by region before drawing conclusions about trends.",
+    "Check whether a wind total includes offshore capacity before comparing it with another source.",
+    "Treat 2024 and 2025 cost figures as provisional and recheck them in the next edition."
+  ],
+  "concepts": [
+    "Onshore Wind Power",
+    "Offshore Wind Power",
+    "Specific Power",
+    "Installed Wind Project Cost",
+    "Wind Repowering",
+    "Capacity Factor",
+    "Renewable Curtailment",
+    "Market Value of Renewable Generation",
+    "Value Factor",
+    "Levelized Cost of Energy",
+    "Power Purchase Agreement",
+    "Interconnection Queue",
+    "Hybrid Power Plant",
+    "Co-Located Storage",
+    "Storage Duration",
+    "Hub-Height Wind Speed"
+  ],
+  "new_concepts": [
+    {
+      "name": "Specific Power",
+      "definition": "A wind turbine's rated capacity divided by the area its rotor sweeps, usually in watts per square meter. Lower values give higher capacity factors.",
+      "aliases": ["wind turbine specific power", "low specific power turbine"]
+    },
+    {
+      "name": "Installed Wind Project Cost",
+      "definition": "The upfront cost of building a wind project per unit of capacity, usually in dollars per kilowatt, including turbines and the rest of the plant.",
+      "aliases": ["wind CapEx", "wind installed cost"]
+    }
+  ],
+  "entities": [
+    { "name": "Lawrence Berkeley National Laboratory", "kind": "organization" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "American Clean Power Association", "kind": "organization" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "ISO New England", "kind": "market" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "GE Vernova", "kind": "company" },
+    { "name": "LevelTen Energy", "kind": "company" },
+    { "name": "Trio", "kind": "company" },
+    { "name": "Ryan Wiser", "kind": "person" }
+  ],
+  "references": [
+    { "title": "Land-Based Wind Energy Technology Data Update: 2026 Edition, data file and visualizations", "author": "Lawrence Berkeley National Laboratory", "year": 2026 }
+  ],
+  "open_questions": [
+    "How have wind contract prices and levelized cost moved since 2024? The slides show them only as charts.",
+    "How much of SPP's low market value comes from output profile, congestion and curtailment respectively?",
+    "What explains the $1,080/kW gap between installed costs in ERCOT and PJM (difference calculated here)? The slides give no reason.",
+    "How will the preliminary 2024 and 2025 cost figures change when EIA publishes final data?"
+  ]
+}

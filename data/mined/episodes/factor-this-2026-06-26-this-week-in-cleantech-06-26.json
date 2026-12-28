@@ -1,8 +1,8 @@
 {
   "episode_id": "factor-this-2026-06-26-this-week-in-cleantech-06-26",
   "one_liner": "A weekly news roundup whose best point is that the 16 GW virtual power plant offer from Sunrun, Tesla and Renew Home is a sales pitch for existing devices, not new capacity, and still needs willing utilities.",
-  "summary": "Paul Gerke and Mike Casey run through five stories from late June 2026. The Department of Energy announced $17.5 billion in conditional loans to help utilities buy long-lead parts for up to ten Westinghouse reactors of 1.1 GW, with each partner putting in $500 million first; Gerke objects to the energy secretary's claim that this is not risky, given Vogtle's seven-year delay. A report from Ember finds that Spanish homes save about 10 euros a month because gas now sets the power price 9% of the time, down from 52% in 2021, while Italy stands at 75%. Germany added as much wind and solar but gained less, since it replaced coal and nuclear and not gas. California draws few data centers: industrial power costs more than twice the national average, connections are slow, and backup generation above 100 MW is certified as a power plant. Local resistance is rising across the country. A Works in Progress essay says the US is short of connections, not electricity; 72% of requests since 2000 were withdrawn, and Gerke says newer data shows over 75% and a wait of 60 months. Guest Emily Pontecorvo of Heatmap then explains that Sunrun, Tesla and Renew Home say they can offer 16 GW from home batteries, solar and thermostats. She calls it a strategic announcement. Virtual power plants have been used only in rare events, one customer she knows was paid $50 to $100 for an event, and rules and data sharing must change before data centers can rely on them.",
-  "why_it_matters": "The Spain and Germany comparison is a compact lesson for US states: renewables lower bills when they push gas off the margin, not simply when they grow. The 16 GW figure should be read as enrolled or reachable devices, not accredited capacity.",
+  "summary": "Paul Gerke and Mike Casey run through five stories from late June 2026. The Department of Energy announced $17.5 billion in conditional loans to help utilities buy long-lead parts for up to ten Westinghouse reactors of 1.1 GW, with each partner putting in $500 million first; Gerke objects to the energy secretary's claim that this is not risky, given Vogtle's seven-year delay. A report from Ember finds that Spanish homes save about 10 euros a month because gas now sets the power price 9% of the time, down from 52% in 2021, while Italy stands at 75%. Germany raised its wind and solar share even more, from 28% to 45%, but gained less, since it mostly replaced coal and nuclear and not gas. Spain is not immune either: gas still sets the price in key peak hours, and storage is slow to arrive. California draws few data centers: industrial power costs more than twice the national average, connections are slow, and backup generation above 100 MW is certified as a power plant. Local resistance is rising across the country. A Works in Progress essay says the US is short of connections, not electricity; 72% of requests since 2000 were withdrawn, and Gerke says newer data shows over 75% and a wait of 60 months. Guest Emily Pontecorvo of Heatmap then explains that Sunrun, Tesla and Renew Home say they can offer 16 GW from home batteries, solar and thermostats. She calls it a strategic announcement. Virtual power plants have been used only in rare events, one customer she knows was promised $50 to $100 for an event, and rules and data sharing probably have to change before utilities and data centers take up the offer at scale.",
+  "why_it_matters": "The Spain and Germany comparison shows that renewables lower bills most when they push gas off the margin, not simply when they grow. The 16 GW figure is the companies' own; nobody on the show says how it was counted or how much of it a grid operator would credit.",
   "signal": 2,
   "pillars": [
     "storage-flexibility",
@@ -158,7 +158,7 @@
       "confidence": "medium"
     },
     {
-      "text": "US data centers are held back more by the grid connection process than by lack of generation: in a first-come line, projects that later withdraw force costly restudies of all those behind them.",
+      "text": "A Works in Progress essay, as Casey sums it up, argues that US data centers are held back by the grid connection process and not by a lack of electricity: in a first-come line, projects that later withdraw force costly restudies of all those behind them.",
       "kind": "mechanism",
       "speaker": "Mike Casey",
       "at": "00:11:10",
@@ -168,7 +168,7 @@
         "Serial Interconnection Study",
         "Cluster Restudy"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "US power plants spent about 60 months in the interconnection queue as of 2025, up from 55 months in 2023, and more than 75% of requests are withdrawn.",
@@ -194,7 +194,7 @@
       "confidence": "high"
     },
     {
-      "text": "Virtual power plants have so far played a small role, called on during heat waves, and their owners now want them used every day and sold to serve data center demand.",
+      "text": "Virtual power plants have so far played a small role, called on during heat waves, and Sunrun, Tesla and Renew Home now say they can run every day and help meet data center demand.",
       "kind": "fact",
       "speaker": "Emily Pontecorvo",
       "at": "00:14:38",
@@ -218,7 +218,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Large use of virtual power plants by utilities and data centers still needs rule changes and data sharing between devices and utilities, so the 2026 offer will take time to find buyers.",
+      "text": "Large use of virtual power plants by utilities and data centers probably still needs rule changes and better data sharing between devices and utilities, so Pontecorvo expects the 2026 offer to take a while to find buyers.",
       "kind": "opinion",
       "speaker": "Emily Pontecorvo",
       "at": "00:16:58",
@@ -227,7 +227,30 @@
         "Virtual Power Plant",
         "DER Aggregation"
       ],
-      "confidence": "high"
+      "confidence": "medium"
+    },
+    {
+      "text": "Spain is less exposed to gas shocks but far from immune: gas plants still set the price in key peak hours, and slow storage deployment keeps the grid from absorbing excess renewable power.",
+      "kind": "fact",
+      "speaker": "Paul Gerke",
+      "at": "00:06:39",
+      "quote": "Slow storage deployment means the grid can't fully soak up excess renewables yet",
+      "concepts": [
+        "Merit Order",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sunrun's solar leases often require customers to let the company call on their devices for virtual power plant events, Pontecorvo thinks; she does not know the terms for customers who buy.",
+      "kind": "fact",
+      "speaker": "Emily Pontecorvo",
+      "at": "00:15:57",
+      "quote": "often in the lease terms that is one of their requirements",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
     }
   ],
   "numbers": [
@@ -316,7 +339,7 @@
       "metric": "Connection requests since 2000 that were withdrawn",
       "value": "72",
       "unit": "percent",
-      "as_of": "2023",
+      "as_of": null,
       "region": "United States",
       "speaker": "Mike Casey",
       "at": "00:11:10"
@@ -357,7 +380,7 @@
       "deadline": null
     },
     {
-      "text": "The federal loans could help put ten large US reactors under construction by 2030 and possibly three years earlier.",
+      "text": "With the federal loans the administration could reach its goal of ten new large US reactors under construction by 2030, potentially three years ahead of schedule.",
       "speaker": "Mike Casey",
       "at": "00:03:01",
       "quote": "10 new large scale reactors under construction by 2030, potentially three years ahead of schedule",
@@ -393,6 +416,7 @@
     "First-of-a-Kind Plant",
     "Energy Affordability",
     "Merit Order",
+    "Battery Energy Storage System",
     "Data Center",
     "Load Interconnection Queue",
     "Data Center Moratorium",

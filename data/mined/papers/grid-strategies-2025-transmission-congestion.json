@@ -1,0 +1,356 @@
+{
+  "doc_id": "grid-strategies-2025-transmission-congestion",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "Grid Strategies estimates US transmission congestion costs at $17.1 billion in 2025, up from $12.3 billion in 2024, with about a third of the total scaled up from RTO data to regions that publish none.",
+  "summary": "The report adds up the congestion costs that market monitors publish for the seven US organized markets and scales the total by peak load to cover the rest of the country. The result for 2025 is $17.1 billion, against $12.3 billion in 2024. Adjusted for inflation, the yearly average rose from roughly $9.2 billion in 2016-2020 to $16.1 billion in 2021-2025. The authors read this as a trend of the 2020s and not one bad year.\n\nThey name three drivers for 2025: slow growth of the transmission grid, extreme weather and higher natural gas prices. PJM had the largest total, $3.17 billion, with a July peak as summer heat pushed demand beyond the transfer capability from low-cost generation in the west. In MISO, higher gas prices and simultaneous outages raised costs. In ERCOT, load growth in the West zone raised congestion, and in New York City line outages did.\n\nFor remedies, the report calls for more regional and interregional lines, noting that only 411 miles of new high-capacity transmission were completed in 2025 against a need it puts at about 5,000 miles a year. As faster measures it proposes batteries and advanced transmission technologies such as dynamic line ratings, topology optimization and high-performance conductors, with cost and savings examples from PPL and MISO.\n\nThe appendices define the metric. Congestion rent is the price difference between two points multiplied by the power flowing between them. It is the figure market monitors commonly report, but it is not the production cost of congestion, it is not the value of building a given line, and hedges can return part of it to customers. Congestion between regions is not counted at all.",
+  "why_it_matters": "It is a single national time series for congestion, built from market monitor reports, with the RTO table and the scaling method shown. Its use depends on the caveats in the appendices: about a third of the 2025 figure is an extrapolation, congestion rents are not the same as the cost paid by customers, and interregional congestion is left out. The driver sections describe transfer limits, summer heat, gas prices and outages market by market, but do not say how much each added to the total.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "grid-fundamentals",
+    "wholesale-design",
+    "trading-risk"
+  ],
+  "question": "How large were US transmission congestion costs in 2025, what drove them, and which measures would reduce them?",
+  "method": "All 21 pages read. The authors take annual congestion costs from the market monitor reports of ERCOT, ISO-NE, MISO, NYISO, PJM, SPP and CAISO for 2016-2025 (Table C1). They estimate a national total by scaling the RTO sum according to the peak load of those regions compared with total US load (Table C2). NYISO figures cover the day-ahead market only, and CAISO is a proxy that combines day-ahead congestion with real-time congestion imbalance offset charges. Causes and remedies come from the monitors' reports, a draft Department of Energy needs study, laboratory studies and industry reports, not from new modelling.",
+  "findings": [
+    {
+      "text": "US congestion costs are estimated at $17,092 million in 2025, up from $12,295 million in 2024. The seven RTOs reported $11,582 million of that; the rest comes from scaling RTO costs by peak load to the whole country. About a third of the national figure is therefore extrapolated (miner's arithmetic).",
+      "kind": "number",
+      "page": 3,
+      "quote": "In 2025, U.S. grid congestion costs are estimated to exceed $17 billion, up from $12\nbillion in",
+      "concepts": [
+        "Transmission Congestion",
+        "Congestion Revenue"
+      ]
+    },
+    {
+      "text": "Adjusted for inflation, average annual congestion costs rose from roughly $9.2 billion in 2016-2020 to $16.1 billion in 2021-2025. The report calls this almost doubling; the two figures imply an increase of about 75% (miner's arithmetic). The year-by-year tables appear to be in nominal dollars, because their simple averages are lower ($7.1 billion and $15.0 billion).",
+      "kind": "number",
+      "page": 3,
+      "quote": "average annual congestion costs rose from roughly $9.2 billion for 2016-2020 to $16.1\nbillion for 2021-2025, almost doubling.",
+      "concepts": [
+        "Transmission Congestion"
+      ]
+    },
+    {
+      "text": "By market, 2025 against 2024 in $ million: PJM 3,174 (1,754), ERCOT 2,499 (1,900), SPP 2,192 (1,800), MISO 2,054 (1,800), CAISO 923 (734), NYISO 681 (306) and ISO-NE 60 (37). The highest RTO total in the series is still 2022, at $13,374 million, which the report links largely to the surge in gas prices after the start of the war in Ukraine.",
+      "kind": "number",
+      "page": 19,
+      "quote": "PJM              1,024       698      1,310       583        529       995      2,500     1,068      1,754     3,174",
+      "concepts": [
+        "Transmission Congestion",
+        "PJM Interconnection"
+      ]
+    },
+    {
+      "text": "Congestion cost is defined as a rent: the price difference between two locations multiplied by the power flowing between them. In the worked example a 2,000 MW line links a $10/MWh node to a $50/MWh node, so the cost is ($50 - $10) x 2,000 MWh = $80,000. If the line is doubled to 4,000 MW it no longer binds, both nodes price at $10/MWh and the cost falls to zero.",
+      "kind": "mechanism",
+      "page": 16,
+      "quote": "The congestion cost\nequals the price difference between the two nodes multiplied by the flow on the\nconstrained line, which in this case is $80,000.",
+      "concepts": [
+        "Congestion Revenue",
+        "Marginal Congestion Component",
+        "Merit Order"
+      ]
+    },
+    {
+      "text": "The report itself limits what the number means. High congestion costs do not always become higher costs for load, because financial transmission rights and auction revenue rights can hedge consumers and redistribute the rents. Congestion rents are also not a direct measure of the value of expanding a specific line, and they are not the production cost of congestion. Congestion between regions is not included in the national estimate, because market monitor data covers congestion inside regions only.",
+      "kind": "mechanism",
+      "page": 18,
+      "quote": "Furthermore, high observed congestion costs do not always translate directly into\nhigher costs borne by load.",
+      "concepts": [
+        "Financial Transmission Right",
+        "Auction Revenue Right",
+        "Congestion Revenue",
+        "Transmission Congestion"
+      ]
+    },
+    {
+      "text": "The report argues that lines between regions are worth most. Citing Lawrence Berkeley National Laboratory and a draft Department of Energy study, it puts the potential value of links across the interconnections at or above $30/MWh, against $17-18/MWh for the highest valued link inside a region (New York City to the rest of New York). Roughly half of all congestion is concentrated in 5% of hours, which the report says suits interregional lines. It adds that FERC Orders 1000 and 1920 require regional planning but leave interregional planning secondary.",
+      "kind": "number",
+      "page": 9,
+      "quote": "the most valuable connections. Cross-interconnect connections have potential value at\nor above $30/MWh, versus just $17-$18/MWh for the highest valued intraregional links",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Transmission Congestion"
+      ]
+    },
+    {
+      "text": "SPP's expansion into the Western Interconnection, completed in April 2026, made a missing link visible. The new West area and the existing East area are joined by two systems with a combined capacity of 310 MW. Since launch the West area has had significant congestion, and two emergency energy declarations followed from the inability to move energy between the two. The report expects the new price transparency to help track that cost.",
+      "kind": "fact",
+      "page": 11,
+      "quote": "two systems with a combined capacity of 310 MWs",
+      "concepts": [
+        "Transmission Congestion",
+        "SPP Western Expansion"
+      ]
+    },
+    {
+      "text": "In PJM the 2025 increase came largely from summer heat, not winter storms. Heat waves in late June and mid to late July pushed demand past the transfer capability from low-cost generation in the west to eastern load centers such as Dominion. PJM dispatched out of merit and declared maximum generation conditions across ten days in June and July. Congestion peaked at $608.9 million in July.",
+      "kind": "mechanism",
+      "page": 6,
+      "quote": "This heat-driven stress drove congestion prices in\nPJM to a peak of $608.9 million in July.",
+      "concepts": [
+        "Transmission Congestion",
+        "Merit Order",
+        "Peak Demand"
+      ]
+    },
+    {
+      "text": "In MISO, gas rose 58% at Henry Hub and 53% at Chicago Citygates in 2025, and gas units set the marginal price most of the time. Real-time congestion costs grew 23% to $2.2 billion and day-ahead congestion 27% to $1.6 billion. MISO's market monitor notes that congestion costs tend to scale with gas prices, because higher-cost gas generation is needed in constrained areas. The all-in price of electricity in MISO rose 67% to an average of $53/MWh.",
+      "kind": "mechanism",
+      "page": 6,
+      "quote": "a result, real-time congestion costs grew 23% year-over-year to $2.2 billion,15 while dayahead congestion rose 27% to $1.6 billion.",
+      "concepts": [
+        "Transmission Congestion",
+        "Henry Hub",
+        "Midcontinent Independent System Operator"
+      ]
+    },
+    {
+      "text": "Outages were a separate cause. The report says simultaneous transmission and generation outages drove $625 million, or 28%, of the year-over-year increase in MISO congestion, although 28% matches the $2.2 billion total rather than the increase (see limitations). In New York City, day-ahead congestion rose 195%, from $52 million in 2024 to over $150 million in 2025, largely because of two major line outages. The report says most RTOs lack robust workflows to reduce the economic impact of outages.",
+      "kind": "number",
+      "page": 7,
+      "quote": "In New York City, day-ahead congestion costs surged by 195% from $52\nmillion in 2024 to over $150 million in 2025",
+      "concepts": [
+        "Transmission Congestion",
+        "Planned Outage"
+      ]
+    },
+    {
+      "text": "In ERCOT, congestion prices in the West zone rose 27% from 2024 to 2025 and average load there grew over 12%, largely from cryptomining and Permian oil and gas. System-wide real-time congestion costs rose 32%, ending a three-year decline. ERCOT and the Texas commission have approved a 765 kV backbone plan of nearly $33 billion, not expected online until the early 2030s.",
+      "kind": "number",
+      "page": 5,
+      "quote": "and pushed real-time congestion costs up 32% year-over-year across all of ERCOT.",
+      "concepts": [
+        "Transmission Congestion",
+        "ERCOT West Load Zone"
+      ]
+    },
+    {
+      "text": "Batteries relieve local constraints but not regional shortfalls. ERCOT constraint violations fell to 64 constraint-hours in 2025, a record low (previous low: 271 in 2016), in part because battery capacity grew around 80% to 17 GW. Total ERCOT congestion still rose in the same year.",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "Batteries are effective at relieving\nlocal constraints but cannot solve the problem of congestion caused by region-wide\ntransmission shortfalls.",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Transmission Congestion"
+      ]
+    },
+    {
+      "text": "Only 411 miles of new high-capacity transmission were completed in the US in 2025, against about 5,000 miles a year that Grid Strategies says are needed to serve growing demand. Both figures trace back to the firm's own work.",
+      "kind": "number",
+      "page": 8,
+      "quote": "In 2025, 411 miles of new, high-capacity\ntransmission were completed in the U.S., far short of the approximately 5,000 miles\nof new, high-capacity transmission needed each year",
+      "concepts": [
+        "Regional Transmission Planning"
+      ]
+    },
+    {
+      "text": "MISO's market monitor estimates that consistent use of ambient-adjusted and emergency line ratings could have avoided over $300 million of congestion in 2025, roughly 15% of real-time congestion costs, with about two-thirds of the savings in 23 facilities. FERC Order 881 requires ambient-adjusted ratings, but MISO filed in March 2025 for an extension to 2028, citing software delays.",
+      "kind": "number",
+      "page": 13,
+      "quote": "could have avoided over $300 million in\ncongestion costs in 2025, representing roughly 15% of the overall real-time congestion\ncosts.",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Ambient-Adjusted Line Rating"
+      ]
+    },
+    {
+      "text": "Topology changes can be cheap and concentrated. MISO's Economic Reconfiguration Request process produced $95 million of market benefits between January and August 2026 with only 5 reconfigurations. FERC approved a similar SPP process on August 19, 2026.",
+      "kind": "number",
+      "page": 13,
+      "quote": "process achieved $95 million in market benefits between January and August with only\n5 implemented reconfigurations.",
+      "concepts": [
+        "Topology Optimization",
+        "Grid-Enhancing Technology"
+      ]
+    },
+    {
+      "text": "A central cost example is PPL's 2022 dynamic line rating project: under $1 million and less than a year, against $20 million for reconductoring and $40-60 million for a rebuild, with $20-60 million of congestion saved a year. It also cites a Brattle report saying that grid-enhancing technologies can free more than 20% of capacity on existing lines and cut congestion costs in half.",
+      "kind": "number",
+      "page": 12,
+      "quote": "Electric Utilities deployed DLR for less than $1 million, compared to $20 million for\nreconductoring and $40–$60 million for rebuilding transmission.",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Reconductoring",
+        "Grid-Enhancing Technology"
+      ]
+    },
+    {
+      "text": "The Southeast has no organized market and no public wholesale price data, so its congestion can only be modelled. The report cites production cost modelling by LBNL and the National Laboratory of the Rockies: the links of the SERTP region to its neighbors averaged $8.14/MWh and the FRCC-SERTP link $7.98/MWh, with 2022 the highest year because of elevated gas prices. These are model results, not market prices.",
+      "kind": "number",
+      "page": 10,
+      "quote": "region’s links to its neighbors averaged $8.14/MWh",
+      "concepts": [
+        "Transmission Congestion",
+        "Interregional Transmission Planning",
+        "Production Cost Model"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Congestion rent = price gap x flow",
+      "explanation": "The reported cost grows with the price gap between two places and with the power that crosses the constraint. The report says higher gas prices widen the gap between low-cost and high-cost areas. It follows (miner's inference) that a rise in congestion cost alone does not prove that the grid became tighter."
+    },
+    {
+      "name": "Local fix against regional shortfall",
+      "explanation": "Batteries act on local constraints. ERCOT shows the limit: constraint violations fell to a record low while total congestion rose. The report says batteries are not a substitute for broader transmission expansion, and that advanced transmission technologies can relieve congestion quickly or act as a bridge while larger projects are built."
+    },
+    {
+      "name": "Fix the few facilities first",
+      "explanation": "Benefits are concentrated. In MISO, about two-thirds of the estimated savings from better line ratings sit in 23 facilities, and 5 reconfigurations produced $95 million. Targeted deployment can capture most of the value without a system-wide programme."
+    }
+  ],
+  "limitations": [
+    "About a third of the 2025 total is not observed. It comes from scaling RTO costs by peak load to regions with no public congestion data. The report argues non-RTO regions may have even higher relative costs but does not show it.",
+    "Interregional congestion is excluded, NYISO covers day-ahead congestion only and CAISO is a proxy, so markets are not fully comparable.",
+    "Two statements in the key findings do not match Table C2. The text says costs never exceeded $8 billion before 2021, but the table shows $8,776 million in 2018. It says the last five years were all over $12 billion, but the table shows $11,521 million in 2023. The conclusion's wording (five years above $10 billion) does fit.",
+    "The caption of Figure 1 says 2025 was slightly higher than 2024, while the table shows an increase from $12,295 million to $17,092 million, about 39% (miner's arithmetic).",
+    "MISO figures need care. The text describes $625 million as 28% of the year-over-year increase, but it matches about 28% of the $2.2 billion total. The text gives $2.2 billion for real-time congestion and Table C1 gives $2,054 million.",
+    "The key findings say high congestion is not a temporary effect of weather or high gas prices, yet extreme weather and gas prices are two of the three drivers named for 2025.",
+    "The report was prepared for the Connected Grid Initiative by a consulting firm that says it helps advance grid integration solutions. It argues for transmission and grid technology, and some of its evidence is its own earlier work.",
+    "There is no measurement of how much of the 2025 increase each driver caused."
+  ],
+  "implications": [
+    "Use the RTO table for market comparisons and call the national total an estimate, scaled by peak load.",
+    "Before using a rise in congestion cost as a case for a new line, separate gas prices and outages from a lasting lack of capacity.",
+    "Do not read congestion cost as customer cost: rights holders receive part of it back, and the report does not say how much.",
+    "Line ratings and reconfiguration are the near-term levers in the report, with MISO's own market monitor as the source for the largest savings estimate."
+  ],
+  "concepts": [
+    "Transmission Congestion",
+    "Congestion Revenue",
+    "Grid-Enhancing Technology",
+    "Dynamic Line Rating",
+    "Topology Optimization",
+    "Reconductoring",
+    "Interregional Transmission Planning",
+    "Financial Transmission Right",
+    "Auction Revenue Right",
+    "Battery Energy Storage System"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Grid Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Potomac Economics",
+      "kind": "company"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1000",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 881",
+      "kind": "law"
+    },
+    {
+      "name": "SPP Western Expansion",
+      "kind": "event"
+    },
+    {
+      "name": "Connected Grid Initiative",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "title": "National Transmission Needs Study: Draft for Consultation and Public Comment",
+      "author": "U.S. Department of Energy",
+      "year": 2026
+    },
+    {
+      "title": "Electric transmission value and its drivers in United States power markets",
+      "author": "Lawrence Berkeley National Laboratory",
+      "year": 2025
+    },
+    {
+      "title": "2025 State of the Market Report for the MISO Electricity Markets",
+      "author": "Potomac Economics",
+      "year": 2026
+    },
+    {
+      "title": "2025 State of the Markets Report for the ERCOT Electricity Markets",
+      "author": "Potomac Economics",
+      "year": 2026
+    },
+    {
+      "title": "2025 State of the Market Report for PJM",
+      "author": "Monitoring Analytics",
+      "year": 2026
+    },
+    {
+      "title": "State of the Market 2025",
+      "author": "SPP Market Monitoring Unit",
+      "year": 2026
+    },
+    {
+      "title": "Building a Better Grid: How Grid Enhancing Technologies Complement Transmission Buildouts",
+      "author": "The Brattle Group",
+      "year": 2023
+    },
+    {
+      "title": "Fewer New Miles Rev. 1",
+      "author": "Grid Strategies",
+      "year": 2025
+    }
+  ],
+  "open_questions": [
+    "How much of the 2025 increase came from gas prices, how much from outages and how much from lasting grid limits?",
+    "What share of congestion rents returns to customers through financial transmission rights and auction revenue rights in each market?",
+    "How large is congestion between regions, which this estimate leaves out?",
+    "Does the scaling by peak load overstate or understate congestion in regions without an RTO?",
+    "Will price data from SPP's new western market, where the two areas are linked by only 310 MW, support a case for more transfer capacity?"
+  ]
+}

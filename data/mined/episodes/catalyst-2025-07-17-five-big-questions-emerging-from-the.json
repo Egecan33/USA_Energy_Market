@@ -1,98 +1,616 @@
 {
   "episode_id": "catalyst-2025-07-17-five-big-questions-emerging-from-the",
-  "one_liner": "Two weeks after the One Big Beautiful Bill, Kann and Lubershane argue that unsettled foreign entity and safe harbor rules threaten US clean energy more than the loss of tax credits itself.",
-  "summary": "Shayle Kann and Andy Lubershane of Energy Impact Partners pick five questions left open by the July 2025 budget law. The largest is the foreign entity of concern rule, which cuts across project credits and the 45X manufacturing credit. Solar projects can cope because panel supply has already spread beyond China, though ingots and wafers have not. Batteries are harder: cathode and anode material make up more than half the cost of some cells, and 60% of components must come from outside China from 2026. The second is the start of construction. An executive order told Treasury to rewrite the safe harbor rules within 45 days, so developers wait. If the old 5% test survives, large developers with cash will lock in several years of projects. Lubershane estimates that good wind and solar would go from about $25/MWh with credits to $40 to $45 without them. That crosses the marginal cost of gas generation, so the market shrinks but does not vanish. Kann adds that credits available to some projects and not others may do more harm than none. Third, longer credits for nuclear, geothermal and carbon capture change little before 2030, because those resources are added for other reasons than cost. Fourth, hydrogen gained time to start construction but still must meet strict clean power rules while competing with data centers that care less about price, so a few large projects will go ahead. Fifth, consumer electric vehicles are delayed rather than stopped, while commercial fleets, which buy on cost, are set back by years.",
-  "why_it_matters": "It captures how investors read the law in the weeks before Treasury's August 2025 guidance, including a clear price test for unsubsidized renewables: whether they beat the fuel cost of gas plants that already exist. That test can be rerun with current gas prices and power contracts. Some dates given for the construction deadline are inexact and should be checked against the statute.",
+  "one_liner": "Two weeks after the One Big Beautiful Bill, Kann and Lubershane name foreign entity and safe harbor rules as the big open questions, and Kann says patchy access to credits may hurt solar more than a clean repeal.",
+  "summary": "Shayle Kann and Andy Lubershane of Energy Impact Partners pick five questions left open by the July 2025 budget law. The largest is the foreign entity of concern rule, which cuts across project credits and the 45X manufacturing credit. Solar projects can cope because panel supply has already spread beyond China, though ingots and wafers have not. Batteries are harder: in nickel-based cells the cathode material is roughly half the cost and the mostly Chinese anode another 10 to 15%, while 60% of components must come from outside China from 2026. The second is the start of construction. An executive order told Treasury to look again at the safe harbor rules within 45 days, and Lubershane expects developers to wait until then. If the old 5% test survives, large developers with cash will lock in several years of projects. Lubershane estimates that good wind and solar would go from about $25/MWh with credits to $40 to $45 without them. That takes them from below the marginal cost of gas generation to close to the line, so the market shrinks but does not vanish. Kann adds that credits available to some projects and not others may do more harm than none. Third, longer credits for nuclear, geothermal and carbon capture change little within five years, because nuclear is slow and these resources are added for other reasons than cost, though Kann notes they need the credits more than wind and solar do. Fourth, hydrogen gained time to start construction but still must meet strict clean power rules while competing with data centers that care less about price, so a few large projects will go ahead. Fifth, consumer electric vehicles are delayed rather than stopped, while commercial fleets, which buy on cost, are set back by a few years in Kann's guess.",
+  "why_it_matters": "It captures how two partners at an energy investment firm read the law while Treasury's 45-day review was still open, including a clear price test for unsubsidized renewables: whether they beat the fuel cost of gas plants that already exist. That test can be rerun with current gas prices and power contracts. The deadlines are quoted in conversation and should be checked against the statute.",
   "signal": 3,
-  "pillars": ["federal-policy-tax", "generation", "project-finance-development", "storage-flexibility"],
+  "pillars": [
+    "federal-policy-tax",
+    "generation",
+    "project-finance-development",
+    "storage-flexibility"
+  ],
   "guests": [
-    {"name": "Andy Lubershane", "role": "Partner and head of research", "org": "Energy Impact Partners"}
+    {
+      "name": "Andy Lubershane",
+      "role": "Partner and head of research",
+      "org": "Energy Impact Partners"
+    }
   ],
   "sections": [
-    {"at": "00:05:02", "title": "Foreign entity restrictions across the credits", "summary": "The rules touch project and manufacturing credits and matter differently for wind, solar and batteries."},
-    {"at": "00:09:11", "title": "Wafers, cathodes and US factories", "summary": "Rising non-Chinese content thresholds strain solar cell and battery cell manufacturing."},
-    {"at": "00:16:04", "title": "Start of construction and the 45-day wait", "summary": "An executive order put safe harbor rules in doubt and froze developers' plans."},
-    {"at": "00:23:55", "title": "Wind and solar without credits", "summary": "Partial availability of credits may be worse than none; unsubsidized costs sit near the cost of gas."},
-    {"at": "00:27:04", "title": "Nuclear, geothermal and carbon capture", "summary": "Longer credits help but do not change what gets built within five years."},
-    {"at": "00:31:42", "title": "Hydrogen's extra two years", "summary": "More time to start construction meets strict power sourcing rules and expensive clean power."},
-    {"at": "00:39:20", "title": "Electric vehicles", "summary": "Consumer demand holds up without the credit while commercial fleets are set back."}
+    {
+      "at": "00:05:02",
+      "title": "Foreign entity restrictions across the credits",
+      "summary": "The rules touch project and manufacturing credits and matter differently for wind, solar and batteries."
+    },
+    {
+      "at": "00:09:11",
+      "title": "Wafers, cathodes and US factories",
+      "summary": "Rising non-Chinese content thresholds strain solar cell and battery cell manufacturing."
+    },
+    {
+      "at": "00:16:04",
+      "title": "Start of construction and the 45-day wait",
+      "summary": "An executive order put safe harbor rules in doubt and froze developers' plans."
+    },
+    {
+      "at": "00:23:55",
+      "title": "Wind and solar without credits",
+      "summary": "Partial availability of credits may be worse than none; unsubsidized costs sit near the cost of gas."
+    },
+    {
+      "at": "00:27:04",
+      "title": "Nuclear, geothermal and carbon capture",
+      "summary": "Longer credits help but do not change what gets built within five years."
+    },
+    {
+      "at": "00:31:42",
+      "title": "Hydrogen's extra two years",
+      "summary": "More time to start construction meets strict power sourcing rules and expensive clean power."
+    },
+    {
+      "at": "00:39:20",
+      "title": "Electric vehicles",
+      "summary": "Consumer demand holds up without the credit while commercial fleets are set back."
+    }
   ],
   "claims": [
-    {"text": "Foreign entity rules are the largest open question in the 2025 budget law, because they apply to the investment and production credits for projects and storage and to the 45X manufacturing credit.", "kind": "opinion", "speaker": "Andy Lubershane", "at": "00:05:02", "quote": "I think fiak is the biggest question mark because it's so omnipresent", "concepts": ["Prohibited Foreign Entity", "Investment Tax Credit", "Production Tax Credit"], "confidence": "medium"},
-    {"text": "US solar projects can mostly meet foreign entity rules because years of tariffs have already moved panel supply out of China to India and Southeast Asia.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:07:43", "quote": "most solar projects already can figure out a way to avoid that restriction", "concepts": ["Prohibited Foreign Entity", "Antidumping and Countervailing Duty"], "confidence": "medium"},
-    {"text": "Ingot and wafer manufacturing is the step in the clean energy supply chain most concentrated in China, and together the two make up roughly a third of the cost of a solar cell.", "kind": "fact", "speaker": "Andy Lubershane", "at": "00:09:11", "quote": "the ingot and wafer manufacturing steps are like ballpark somewhere around a third of the cost of a complete cell", "concepts": ["Prohibited Foreign Entity", "Material Assistance Cost Ratio"], "confidence": "medium"},
-    {"text": "A US solar cell factory needs 50% of component cost from outside foreign entities of concern in 2026 and 85% by 2029 to keep its credit, so Chinese wafers are workable at first and then become a problem.", "kind": "number", "speaker": "Andy Lubershane", "at": "00:09:11", "quote": "by 2029 you need 85% non-FOC components and so that could present a problem", "concepts": ["Material Assistance Cost Ratio", "Material Assistance Threshold Percentage"], "confidence": "medium"},
-    {"text": "US battery cell makers face a 60% non-Chinese component threshold from 2026, while cathode material is about half the cost of a nickel-based cell and mostly Chinese graphite anodes add 10 to 15%.", "kind": "number", "speaker": "Andy Lubershane", "at": "00:12:16", "quote": "starting in 2026, you need 60% non China uh components in your battery cells", "concepts": ["Material Assistance Threshold Percentage", "Battery Energy Storage System"], "confidence": "medium"},
-    {"text": "The 2025 law kept the 45X manufacturing credit into the early 2030s while ending most credits that create demand for its products, so whether to finish a US battery or solar factory became hard to judge.", "kind": "mechanism", "speaker": "Shayle Kann", "at": "00:10:55", "quote": "keeps 45x which is the manufacturing tax credits all the way through the early 2030s", "concepts": ["Prohibited Foreign Entity"], "confidence": "medium"},
-    {"text": "Ford said in July 2025 that it would go ahead with a $3 billion lithium iron phosphate battery plant in Michigan using licensed CATL technology, and that it saw a way to comply with the foreign entity rules.", "kind": "fact", "speaker": "Andy Lubershane", "at": "00:14:17", "quote": "We're moving ahead with this $3 billion battery plant in Michigan", "concepts": ["Lithium Iron Phosphate Battery", "Prohibited Foreign Entity"], "confidence": "medium"},
-    {"text": "Kann says wind and solar projects could avoid a strict in-service date by starting construction by the end of 2026. The enacted law set the cutoff at 12 months after signing, July 4, 2026, so his date is off.", "kind": "fact", "speaker": "Shayle Kann", "at": "00:16:04", "quote": "you can commence construction by the end of 2026 and then not be subject to a restrictive placed in service date", "concepts": ["Beginning of Construction", "Placed-in-Service Date"], "confidence": "low"},
-    {"text": "An executive order issued just after the July 2025 law directed Treasury to revisit the start of construction rules within 45 days, which left US wind and solar developers unsure what would qualify and likely to wait.", "kind": "fact", "speaker": "Andy Lubershane", "at": "00:19:17", "quote": "I don't think that much happens I think people kind of sit on their hands", "concepts": ["Beginning of Construction", "Five Percent Safe Harbor"], "confidence": "high"},
-    {"text": "Safe harbor by buying 5% of project cost favors large developers, which have the cash to stock inverters or modules and enough projects to be sure of using them.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:19:17", "quote": "which favors the bigger you know, more well- capitalized developers", "concepts": ["Five Percent Safe Harbor", "Safe-Harbored Pipeline"], "confidence": "high"},
-    {"text": "US wind additions fell from about 12 GW in 2012 to almost nothing in 2013 when developers expected the tax credit to expire, the steepest of the industry's boom and bust cycles.", "kind": "number", "speaker": "Andy Lubershane", "at": "00:19:17", "quote": "in 2012 when everyone was expecting the tax credits to expire and then nothing basically in 2013", "concepts": ["Production Tax Credit", "Onshore Wind Power"], "confidence": "medium"},
-    {"text": "A period in which some solar projects hold a tax credit of 30% or more and others hold none may shrink the market more than a clean repeal, because prices cannot settle at one level.", "kind": "opinion", "speaker": "Shayle Kann", "at": "00:23:55", "quote": "that to me actually might be more of a risk to the overall scale of the market than if you just had certainty one direction or the other", "concepts": ["Investment Tax Credit", "Technology-Neutral Credit Phase-Out"], "confidence": "medium"},
-    {"text": "Good US wind and solar projects priced at about $25/MWh with tax credits would cost about $40 to $45/MWh without them.", "kind": "number", "speaker": "Andy Lubershane", "at": "00:25:03", "quote": "you take away that subsidy, you probably go back up to, you know, 40 to $45 a megawatt hour in both cases", "concepts": ["Levelized Cost of Energy", "Production Tax Credit"], "confidence": "medium"},
-    {"text": "At $25/MWh, wind and solar pay for themselves by displacing fuel at existing gas plants; at $40 to $45 they no longer clearly do, so they are built only where the extra energy is needed.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:25:03", "quote": "you'll make money solely off the avoided cost of burning gas at existing natural gas power plants", "concepts": ["Short-Run Marginal Cost", "Avoided Cost", "Levelized Cost of Energy"], "confidence": "high"},
-    {"text": "New nuclear will not look cheap next to gas on paper; it is built as a hedge against limits on gas supply and for clean power, and it does not crowd out wind or solar.", "kind": "opinion", "speaker": "Andy Lubershane", "at": "00:28:32", "quote": "we turn to nuclear as a hedge against natural gas resource constraints", "concepts": ["Levelized Cost of Energy", "Small Modular Reactor"], "confidence": "medium"},
-    {"text": "The 2025 law gave clean hydrogen projects until the end of 2027 to start construction but left the strict rules on new, deliverable and time-matched clean power in place.", "kind": "fact", "speaker": "Shayle Kann", "at": "00:32:51", "quote": "those really strict guidelines for the three pillars still apply", "concepts": ["Three Pillars Rule", "Hourly Matching", "Beginning of Construction"], "confidence": "high"},
-    {"text": "Clean hydrogen producers need the cheapest clean power and are very price sensitive, so they are outbid by data centers for the new renewable supply that the tax credit rules require.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:34:53", "quote": "Anyone making hydrogen is not going to be a price insensitive buyer. They're very price sensitive", "concepts": ["Three Pillars Rule", "Data Center"], "confidence": "medium"},
-    {"text": "Battery factories kept their tax credit partly because they were built fast enough to create jobs in Republican districts, while slow hydrogen rules left few projects and no comparable supporters.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:36:13", "quote": "building constituencies for those tax credits because they are hiring jobs in specific locations", "concepts": [], "confidence": "medium"},
-    {"text": "Ending the $7,500 consumer credit delays US electric vehicle adoption without changing its course, because at about 10% of new sales buyers are still less price sensitive than average.", "kind": "opinion", "speaker": "Andy Lubershane", "at": "00:39:20", "quote": "this changes the the timing of the curve, but I don't think it changes the shape of the curve all that much", "concepts": ["Electric Vehicle Charging Load", "Electrification"], "confidence": "medium"},
-    {"text": "Losing the credit of up to $40,000 hurts medium and heavy duty electric vehicles more than the end of the consumer credit hurts cars, because the commercial market had little foothold when the 2025 law passed.", "kind": "mechanism", "speaker": "Shayle Kann", "at": "00:42:41", "quote": "you're sort of battering that market when it doesn't yet have solid footing", "concepts": ["Electric Vehicle Charging Load"], "confidence": "medium"},
-    {"text": "Blocking California's Clean Air Act waiver matters for electric trucks as much as lost credits do, because California and the states that follow it had set zero-emission mandates for commercial vehicles.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:41:02", "quote": "I think that makes a big difference too at the same time as you're losing the tax credit", "concepts": ["Electric Vehicle Charging Load"], "confidence": "medium"}
+    {
+      "text": "Foreign entity rules are the largest open question in the 2025 budget law, because they apply to the investment and production credits for projects and storage and to the 45X manufacturing credit.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:05:02",
+      "quote": "I think fiak is the biggest question mark because it's so omnipresent",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US solar projects can mostly meet foreign entity rules because years of tariffs have already moved panel supply out of China to India and Southeast Asia.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:07:43",
+      "quote": "most solar projects already can figure out a way to avoid that restriction",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Antidumping and Countervailing Duty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ingot and wafer manufacturing is probably the step in the clean energy supply chain most concentrated in China, and together the two make up roughly a third of the cost of a solar cell.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:09:11",
+      "quote": "the ingot and wafer manufacturing steps are like ballpark somewhere around a third of the cost of a complete cell",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Material Assistance Cost Ratio"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A US solar cell factory needs 50% of component cost from outside foreign entities of concern in 2026 and 85% by 2029 to keep its credit, so Chinese wafers are workable at first and then become a problem.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:09:11",
+      "quote": "by 2029 you need 85% non-FOC components and so that could present a problem",
+      "concepts": [
+        "Material Assistance Cost Ratio",
+        "Material Assistance Threshold Percentage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US battery cell makers face a 60% non-Chinese component threshold from 2026, while cathode material is about half the cost of a nickel-based cell and mostly Chinese graphite anodes add 10 to 15%.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:12:16",
+      "quote": "starting in 2026, you need 60% non China uh components in your battery cells",
+      "concepts": [
+        "Material Assistance Threshold Percentage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 law kept the 45X manufacturing credit into the early 2030s while removing or shortening many of the credits that create demand for its products and adding foreign entity limits, so whether to build a planned US battery or solar factory became hard to judge.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:10:55",
+      "quote": "keeps 45x which is the manufacturing tax credits all the way through the early 2030s",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ford said in July 2025 that it would go ahead with a $3 billion lithium iron phosphate battery plant in Michigan using licensed CATL technology, and that it saw a way to comply with the foreign entity rules.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:14:17",
+      "quote": "We're moving ahead with this $3 billion battery plant in Michigan",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kann says wind and solar projects could avoid a strict in-service date by starting construction by the end of 2026. The date is given in passing, and Treasury's rules on what counts as construction were still open.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:16:04",
+      "quote": "you can commence construction by the end of 2026 and then not be subject to a restrictive placed in service date",
+      "concepts": [
+        "Beginning of Construction",
+        "Placed-in-Service Date"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "An executive order issued just after the July 2025 law directed Treasury to revisit the start of construction rules within 45 days, which left US wind and solar developers unsure what would qualify and likely to wait.",
+      "kind": "fact",
+      "speaker": "Andy Lubershane",
+      "at": "00:19:17",
+      "quote": "I don't think that much happens I think people kind of sit on their hands",
+      "concepts": [
+        "Beginning of Construction",
+        "Five Percent Safe Harbor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Safe harbor by buying 5% of project cost favors large developers, which have the cash to stock inverters or modules and enough projects to be sure of using them.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:19:17",
+      "quote": "which favors the bigger you know, more well- capitalized developers",
+      "concepts": [
+        "Five Percent Safe Harbor",
+        "Safe-Harbored Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US wind additions fell from about 12 GW in 2012 to almost nothing in 2013 when developers expected the tax credit to expire, a drop Lubershane, then a wind analyst, calls as steep as possible and does not expect to see again.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:19:17",
+      "quote": "we went from like 12 gawatts of wind build because in 2012 when everyone was expecting the tax credits to expire and then nothing basically in 2013",
+      "concepts": [
+        "Production Tax Credit",
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tax credits improve US wind and solar economics a great deal, but it is unclear how much they matter to near-term building, because demand for power is strong and the bottleneck has been interconnection.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:21:19",
+      "quote": "previously the bottleneck has been interconnection like you pointed out. It really hasn't been demand",
+      "concepts": [
+        "Load Growth",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A period in which some solar projects hold a tax credit of 30% or more and others hold none may be a bigger risk to the size of the market than a clean repeal, to which prices would adjust once.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:23:55",
+      "quote": "that to me actually might be more of a risk to the overall scale of the market than if you just had certainty one direction or the other",
+      "concepts": [
+        "Investment Tax Credit",
+        "Technology-Neutral Credit Phase-Out"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Good US wind and solar projects priced at about $25/MWh with tax credits would cost about $40 to $45/MWh without them.",
+      "kind": "number",
+      "speaker": "Andy Lubershane",
+      "at": "00:25:03",
+      "quote": "you take away that subsidy, you probably go back up to, you know, 40 to $45 a megawatt hour in both cases",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "At $25/MWh, wind and solar pay for themselves by displacing fuel at existing gas plants; at $40 to $45 they no longer clearly do, so they are built only where the extra energy is needed.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:25:03",
+      "quote": "you'll make money solely off the avoided cost of burning gas at existing natural gas power plants",
+      "concepts": [
+        "Short-Run Marginal Cost",
+        "Avoided Cost",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New nuclear will not look cheap next to gas on paper unless gas supply is seriously constrained; it is built as a hedge against limits on gas supply and for clean power, and it does not crowd out wind or solar.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:28:32",
+      "quote": "we turn to nuclear as a hedge against natural gas resource constraints",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Geothermal in the US is limited to western areas such as Nevada and California, where solar without subsidy will probably stay cheaper per unit of energy than subsidized geothermal for a long time. It is added for capacity, not to compete with solar.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:28:32",
+      "quote": "probably solar is still cheaper on a levelized cost of energy basis than geothermal, even subsidized",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nuclear and geothermal need tax credits more than wind and solar do, because they cost more in the near and medium term, so extending their credits has a stronger economic and political case.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:30:34",
+      "quote": "nuclear and geothermal really do need the tax credits I think like more so they are more expensive resources",
+      "concepts": [
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 law gave clean hydrogen projects until the end of 2027 to start construction but left the strict rules on new, deliverable and time-matched clean power in place.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:32:51",
+      "quote": "those really strict guidelines for the three pillars still apply",
+      "concepts": [
+        "Three Pillars Rule",
+        "Hourly Matching",
+        "Beginning of Construction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clean hydrogen producers need the cheapest clean power and are very price sensitive, so they are at a disadvantage against data centers, which care little about price, when buying the new clean supply that the tax credit rules require.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:34:53",
+      "quote": "Anyone making hydrogen is not going to be a price insensitive buyer. They're very price sensitive",
+      "concepts": [
+        "Three Pillars Rule",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery factories were built fast enough to create jobs and political defenders for their tax credit, while slow and strict hydrogen rules left few projects and, apart from the hydrogen hubs, few supporters.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:36:13",
+      "quote": "building constituencies for those tax credits because they are hiring jobs in specific locations",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ending the $7,500 consumer credit delays US electric vehicle adoption without changing its course, because at about 10% of new sales buyers are still less price sensitive than average.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:39:20",
+      "quote": "this changes the the timing of the curve, but I don't think it changes the shape of the curve all that much",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Losing the credit of up to $40,000 hurts medium and heavy duty electric vehicles more than the end of the consumer credit hurts cars, because the commercial market had little foothold when the 2025 law passed.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:42:41",
+      "quote": "you're sort of battering that market when it doesn't yet have solid footing",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Blocking California's Clean Air Act waiver, which states were contesting in court in July 2025, would hurt electric trucks on top of the lost credits, because California and the states that follow it had set zero-emission mandates for commercial vehicles. Lubershane thinks those targets were probably too ambitious.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:41:02",
+      "quote": "I think that makes a big difference too at the same time as you're losing the tax credit",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    }
   ],
   "numbers": [
-    {"metric": "Ingot and wafer share of a solar cell's cost", "value": "around one third", "unit": "share of cost", "as_of": "2025", "region": "Global", "speaker": "Andy Lubershane", "at": "00:09:11"},
-    {"metric": "Non-FEOC component threshold for solar manufacturing credits, 2026", "value": "50", "unit": "percent", "as_of": "2026", "region": "United States", "speaker": "Andy Lubershane", "at": "00:09:11"},
-    {"metric": "Non-FEOC component threshold for solar manufacturing credits, 2029", "value": "85", "unit": "percent", "as_of": "2029", "region": "United States", "speaker": "Andy Lubershane", "at": "00:09:11"},
-    {"metric": "Non-Chinese component threshold for battery cells, 2026", "value": "60", "unit": "percent", "as_of": "2026", "region": "United States", "speaker": "Andy Lubershane", "at": "00:12:16"},
-    {"metric": "Cathode active material share of the cost of a nickel manganese cobalt cell", "value": "roughly half", "unit": "share of cost", "as_of": "2025", "region": "Global", "speaker": "Andy Lubershane", "at": "00:12:16"},
-    {"metric": "Investment in Ford's Michigan battery plant", "value": "3", "unit": "$ billion", "as_of": "2025-07", "region": "Michigan", "speaker": "Andy Lubershane", "at": "00:14:17"},
-    {"metric": "US wind additions in 2012", "value": "12", "unit": "GW", "as_of": "2012", "region": "United States", "speaker": "Andy Lubershane", "at": "00:19:17"},
-    {"metric": "Good wind and solar cost with tax credits", "value": "25", "unit": "$/MWh", "as_of": "2025", "region": "United States", "speaker": "Andy Lubershane", "at": "00:25:03"},
-    {"metric": "Good wind and solar cost without tax credits", "value": "40 to 45", "unit": "$/MWh", "as_of": "2025", "region": "United States", "speaker": "Andy Lubershane", "at": "00:25:03"},
-    {"metric": "Maximum clean hydrogen production credit", "value": "3", "unit": "$/kg", "as_of": "2025", "region": "United States", "speaker": "Shayle Kann", "at": "00:31:42"},
-    {"metric": "Electric share of new US vehicle purchases", "value": "around 10", "unit": "percent", "as_of": "2025", "region": "United States", "speaker": "Andy Lubershane", "at": "00:39:20"},
-    {"metric": "Consumer electric vehicle tax credit", "value": "7,500", "unit": "$ per vehicle", "as_of": "2025-07", "region": "United States", "speaker": "Andy Lubershane", "at": "00:39:20"},
-    {"metric": "Tax credit for medium and heavy duty electric vehicles", "value": "40,000", "unit": "$ per vehicle", "as_of": "2025-07", "region": "United States", "speaker": "Shayle Kann", "at": "00:42:41"}
+    {
+      "metric": "Ingot and wafer share of a solar cell's cost",
+      "value": "around one third",
+      "unit": "share of cost",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Andy Lubershane",
+      "at": "00:09:11"
+    },
+    {
+      "metric": "Non-FEOC component threshold for solar manufacturing credits, 2026",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:09:11"
+    },
+    {
+      "metric": "Non-FEOC component threshold for solar manufacturing credits, 2029",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2029",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:09:11"
+    },
+    {
+      "metric": "Non-Chinese component threshold for battery cells, 2026",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:12:16"
+    },
+    {
+      "metric": "Cathode active material share of the cost of a nickel manganese cobalt cell",
+      "value": "roughly half",
+      "unit": "share of cost",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Andy Lubershane",
+      "at": "00:12:16"
+    },
+    {
+      "metric": "Investment in Ford's Michigan battery plant",
+      "value": "3",
+      "unit": "$ billion",
+      "as_of": "2025-07",
+      "region": "Michigan",
+      "speaker": "Andy Lubershane",
+      "at": "00:14:17"
+    },
+    {
+      "metric": "US wind additions in 2012",
+      "value": "12",
+      "unit": "GW",
+      "as_of": "2012",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:19:17"
+    },
+    {
+      "metric": "Good wind and solar cost with tax credits",
+      "value": "25",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:25:03"
+    },
+    {
+      "metric": "Good wind and solar cost without tax credits",
+      "value": "40 to 45",
+      "unit": "$/MWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:25:03"
+    },
+    {
+      "metric": "Maximum clean hydrogen production credit",
+      "value": "3",
+      "unit": "$/kg",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:31:42"
+    },
+    {
+      "metric": "Electric share of new US vehicle purchases",
+      "value": "around 10",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:39:20"
+    },
+    {
+      "metric": "Consumer electric vehicle tax credit",
+      "value": "7,500",
+      "unit": "$ per vehicle",
+      "as_of": "2025-07",
+      "region": "United States",
+      "speaker": "Andy Lubershane",
+      "at": "00:39:20"
+    },
+    {
+      "metric": "Tax credit for medium and heavy duty electric vehicles",
+      "value": "40,000",
+      "unit": "$ per vehicle",
+      "as_of": "2025-07",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:42:41"
+    }
   ],
   "mental_models": [
-    {"name": "The fuel-saver line", "explanation": "Compare a new wind or solar project with the fuel cost of gas plants that already exist. Below that line it pays for itself whatever load does; above it, someone must want the additional energy, so load growth and contracts decide what is built.", "speaker": "Andy Lubershane", "at": "00:25:03"},
-    {"name": "Half a subsidy can be worse than none", "explanation": "If some projects hold a large credit and others none, buyers and sellers cannot agree on a market price and wait. A full repeal causes one repricing; uneven eligibility causes a long period of indecision.", "speaker": "Shayle Kann", "at": "00:23:55"},
-    {"name": "Credits survive when factories exist", "explanation": "A subsidy lasts if it creates visible jobs in enough districts before the politics change. Rules that take years to write leave a credit with no one to defend it.", "speaker": "Andy Lubershane", "at": "00:36:13"}
+    {
+      "name": "The fuel-saver line",
+      "explanation": "Compare a new wind or solar project with the fuel cost of gas plants that already exist. Below that line it pays for itself whatever load does; above it, someone must want the additional energy, so load growth and contracts decide what is built.",
+      "speaker": "Andy Lubershane",
+      "at": "00:25:03"
+    },
+    {
+      "name": "Half a subsidy may be worse than none",
+      "explanation": "A full repeal is one shock: every project is repriced, some die and the market settles at a smaller size. If some projects hold a large credit and others none, that settling never gets a clear starting point.",
+      "speaker": "Shayle Kann",
+      "at": "00:23:55"
+    },
+    {
+      "name": "Credits survive when factories exist",
+      "explanation": "A subsidy lasts if it creates visible jobs in enough districts before the politics change. Rules that take years to write leave a credit with few defenders, as with hydrogen outside its hubs.",
+      "speaker": "Andy Lubershane",
+      "at": "00:36:13"
+    }
   ],
   "predictions": [
-    {"text": "If Treasury keeps safe harbor rules close to past practice, US wind and solar additions will stay solid for another three to four years.", "speaker": "Andy Lubershane", "at": "00:20:19", "quote": "I think we'll still see, you know, probably another 3 four years", "deadline": "2029"},
-    {"text": "New US nuclear capacity at scale will come online in 2035 or later, with little in the early 2030s.", "speaker": "Andy Lubershane", "at": "00:28:32", "quote": "we're talking 2035 and beyond when we'd when we'd actually have new nuclear power at at scale coming online", "deadline": "2035"},
-    {"text": "The extended hydrogen credit will lead to more than one or two US clean hydrogen projects but far fewer than 100, mostly large ones.", "speaker": "Shayle Kann", "at": "00:36:13", "quote": "It's not one or two projects that can figure out how to source enough clean power, but it's probably not 100 projects either", "deadline": "2027-12-31"}
+    {
+      "text": "If Treasury keeps safe harbor rules close to past practice, US wind and solar additions will stay solid for another three to four years.",
+      "speaker": "Andy Lubershane",
+      "at": "00:19:17",
+      "quote": "I think we'll still see, you know, probably another 3 four years",
+      "deadline": "2029"
+    },
+    {
+      "text": "New US nuclear capacity at scale will come online in 2035 or later, with little in the early 2030s.",
+      "speaker": "Andy Lubershane",
+      "at": "00:28:32",
+      "quote": "we're talking 2035 and beyond when we'd when we'd actually have new nuclear power at at scale coming online",
+      "deadline": "2035"
+    },
+    {
+      "text": "The extended hydrogen credit will lead to more than one or two US clean hydrogen projects but far fewer than 100, mostly large ones.",
+      "speaker": "Shayle Kann",
+      "at": "00:36:13",
+      "quote": "It's not one or two projects that can figure out how to source enough clean power, but it's probably not 100 projects either",
+      "deadline": "2027-12-31"
+    }
   ],
   "disagreements": [
-    {"topic": "What most threatens US solar after the 2025 law", "position": "Uncertain and uneven eligibility for credits does more damage than their full removal would.", "against": "The common view that solar's main risk is the expiry of the tax credits", "speaker": "Shayle Kann", "at": "00:23:55"},
-    {"topic": "Whether longer nuclear and geothermal credits displace wind and solar", "position": "They do not, because nuclear and geothermal are added as hedges and capacity rather than as cheaper energy.", "against": "The view that uneven credit expiry will shift the generation mix toward nuclear and geothermal", "speaker": "Andy Lubershane", "at": "00:28:32"}
+    {
+      "topic": "What most threatens US solar after the 2025 law",
+      "position": "Uncertain and uneven eligibility for credits may do more damage than their full removal would.",
+      "against": "The many who argue that solar would be fairly robust to the end of the tax credits",
+      "speaker": "Shayle Kann",
+      "at": "00:23:55"
+    },
+    {
+      "topic": "Whether longer nuclear and geothermal credits displace wind and solar",
+      "position": "They do not, because nuclear and geothermal are added as hedges and capacity rather than as cheaper energy.",
+      "against": "Kann's question whether credits that outlast those of wind and solar will change how much nuclear and geothermal gets built; he agrees the practical effect may be small",
+      "speaker": "Andy Lubershane",
+      "at": "00:28:32"
+    }
   ],
-  "concepts": ["Prohibited Foreign Entity", "Material Assistance Cost Ratio", "Material Assistance Threshold Percentage", "Beginning of Construction", "Five Percent Safe Harbor", "Safe-Harbored Pipeline", "Placed-in-Service Date", "Investment Tax Credit", "Production Tax Credit", "Technology-Neutral Credit Phase-Out", "Levelized Cost of Energy", "Short-Run Marginal Cost", "Avoided Cost", "Antidumping and Countervailing Duty", "Lithium Iron Phosphate Battery", "Carbon Capture and Storage", "Enhanced Geothermal System", "Hourly Matching", "Three Pillars Rule", "Electric Vehicle Charging Load", "Electrification"],
+  "concepts": [
+    "Prohibited Foreign Entity",
+    "Material Assistance Cost Ratio",
+    "Material Assistance Threshold Percentage",
+    "Beginning of Construction",
+    "Five Percent Safe Harbor",
+    "Safe-Harbored Pipeline",
+    "Placed-in-Service Date",
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Technology-Neutral Credit Phase-Out",
+    "Levelized Cost of Energy",
+    "Short-Run Marginal Cost",
+    "Avoided Cost",
+    "Antidumping and Countervailing Duty",
+    "Lithium Iron Phosphate Battery",
+    "Carbon Capture and Storage",
+    "Enhanced Geothermal System",
+    "Hourly Matching",
+    "Three Pillars Rule",
+    "Electric Vehicle Charging Load",
+    "Electrification"
+  ],
   "new_concepts": [
-    {"name": "Three Pillars Rule", "definition": "The US clean hydrogen tax credit conditions that electricity used by an electrolyzer come from new clean generation, be deliverable in the same region, and be matched in time with consumption.", "aliases": ["three pillars", "45V three pillars", "additionality, deliverability and time matching"]}
+    {
+      "name": "Three Pillars Rule",
+      "definition": "The US clean hydrogen tax credit conditions that electricity used by an electrolyzer come from new clean generation, be deliverable in the same region, and be matched in time with consumption.",
+      "aliases": [
+        "three pillars",
+        "45V three pillars",
+        "additionality, deliverability and time matching"
+      ]
+    }
   ],
   "entities": [
-    {"name": "One Big Beautiful Bill Act", "kind": "law"},
-    {"name": "Inflation Reduction Act", "kind": "law"},
-    {"name": "Executive Order 14315", "kind": "law"},
-    {"name": "Advanced Manufacturing Production Credit", "kind": "law"},
-    {"name": "Clean Hydrogen Production Credit", "kind": "law"},
-    {"name": "US Department of the Treasury", "kind": "agency"},
-    {"name": "Energy Impact Partners", "kind": "company"},
-    {"name": "Andy Lubershane", "kind": "person"},
-    {"name": "Shayle Kann", "kind": "person"},
-    {"name": "Ford", "kind": "company"},
-    {"name": "CATL", "kind": "company"}
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Executive Order 14315",
+      "kind": "law"
+    },
+    {
+      "name": "Advanced Manufacturing Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Clean Hydrogen Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Andy Lubershane",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Ford",
+      "kind": "company"
+    },
+    {
+      "name": "CATL",
+      "kind": "company"
+    }
   ],
   "references": [
-    {"kind": "other", "title": "Ford Says Battery Plant's Tax Break Survived Republican Attacks", "author": "The New York Times", "at": "00:14:17"}
+    {
+      "kind": "other",
+      "title": "Ford Says Battery Plant's Tax Break Survived Republican Attacks",
+      "author": "The New York Times",
+      "at": "00:14:17"
+    }
   ],
   "open_questions": [
     "How did Treasury's final start of construction guidance change the 5% safe harbor for wind and solar of different sizes?",
     "With current gas prices, does unsubsidized wind or solar at $40 to $45/MWh still beat the fuel cost of existing gas plants?",
     "Can US battery cell makers find enough non-Chinese cathode and graphite supply to meet thresholds that rise each year?",
-    "How many clean hydrogen projects start construction before the end of 2027 under the three pillars?"
+    "How many clean hydrogen projects start construction before the end of 2027 under the three pillars?",
+    "Is the end of 2026 the correct start of construction cutoff for wind and solar in the enacted law, as Kann says?"
   ]
 }

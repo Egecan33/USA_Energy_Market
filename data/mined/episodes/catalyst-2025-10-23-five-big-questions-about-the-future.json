@@ -1,80 +1,481 @@
 {
   "episode_id": "catalyst-2025-10-23-five-big-questions-about-the-future",
-  "one_liner": "Shayle Kann and Andy Lubershane bet that US power stays supply-constrained through 2030, and that nuclear, enhanced geothermal and grid-enhancing technologies will each scale slower than their hype.",
-  "summary": "Two partners at Energy Impact Partners work through five questions raised by AI-driven load growth. First, could the shortage flip to a glut? Lubershane finds it nearly impossible to picture within five years, but if it happens the cause would be demand, where forecasts for 2035 differ by an order of magnitude, not supply, where the grid can add only tens of gigawatts this decade. The candidates are a loss of investor confidence in AI, faster algorithmic efficiency, inference moving onto devices, or data centers leaving the grid. Both bet the market is still tight in 2030. Second, the winners are equipment makers and utilities, while the losers are electricity consumers and above all new industrial loads such as smelters, which pay more and wait behind data centers for sites. Third, they reject a Cambrian explosion of reactor designs: nuclear costs fall only through repetition, so each region can support one or two designs, probably those already furthest along, as in gas turbines. Fourth, Fervo's Cape Station will be a real milestone for enhanced geothermal, but subsurface risk, a complex supply chain and competition with oil and gas for crews put the inflection in the 2030s. Fifth, advanced conductors and dynamic line ratings look obvious yet move slowly, because transmission is the most conservative part of utilities and one uprated line forces studies and substation upgrades. Lubershane's closing point covers all three technologies: an inflection in this industry means one to two, then two to three, reaching tenfold only over a decade or two.",
-  "why_it_matters": "It offers testable bets, dated October 2025, on whether scarcity lasts to 2030 and when enhanced geothermal takes off, along with reasons that can be checked as events unfold. Both speakers invest in energy technology companies, so their caution on reactor start-ups and grid-enhancing technologies runs against their own interest and carries more weight than their optimism on demand.",
+  "one_liner": "Shayle Kann and Andy Lubershane bet that US power stays supply-constrained through 2030, that only a few reactor designs will win, and that enhanced geothermal and grid-enhancing technologies will scale slower than hoped.",
+  "summary": "Two partners at Energy Impact Partners work through five questions raised by AI-driven load growth. First, could the shortage flip to a glut? Lubershane finds it nearly impossible to picture within five years, but if it happens the cause would be demand, where forecasts for 2035 differ by an order of magnitude, not supply, where the grid can add only tens of gigawatts this decade. The candidates are a loss of investor confidence in AI, faster algorithmic efficiency, inference moving onto devices, or data centers leaving the grid. Both bet the market is still tight in 2030. Second, the winners are equipment makers and utilities, while the losers are electricity consumers and above all new industrial loads such as smelters, which pay more and wait behind data centers for sites. Third, they reject a Cambrian explosion of reactor designs: nuclear costs fall only through repetition, so each region can support one or two designs, probably those already furthest along, as in gas turbines. Fourth, Fervo's Cape Station would be a real milestone for enhanced geothermal if it succeeds, but subsurface risk, a complex supply chain and competition with oil and gas for crews put the inflection in the 2030s. Fifth, advanced conductors and dynamic line ratings look obvious yet move slowly, because transmission is the most conservative part of utilities and one uprated line forces studies and substation upgrades. Lubershane's closing point, made about grid-enhancing technologies and probably geothermal too, is that an inflection means one to two, then two to three, reaching tenfold only over a decade or two.",
+  "why_it_matters": "It offers testable bets, dated October 2025, on whether scarcity lasts to 2030 and when enhanced geothermal takes off, along with reasons that can be checked as events unfold. Both speakers are partners at Energy Impact Partners, which invests in energy technology, and they do not say which of the technologies discussed they hold stakes in.",
   "signal": 3,
-  "pillars": ["demand-load-growth", "generation", "transmission-interconnection"],
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "transmission-interconnection"
+  ],
   "guests": [
-    {"name": "Andy Lubershane", "role": "Partner and head of research", "org": "Energy Impact Partners"}
+    {
+      "name": "Andy Lubershane",
+      "role": "Partner and head of research",
+      "org": "Energy Impact Partners"
+    }
   ],
   "sections": [
-    {"at": "00:02:55", "title": "When could the shortage flip", "summary": "Demand uncertainty, not supply, is the only plausible route from scarcity to surplus."},
-    {"at": "00:11:20", "title": "On-device inference and off-grid data centers", "summary": "Kann names two shocks that could cut grid demand; Lubershane sees off-grid sites as the main supply-side escape."},
-    {"at": "00:14:02", "title": "Winners and losers", "summary": "Equipment suppliers and utilities gain while consumers and new industrial loads lose on price and siting."},
-    {"at": "00:19:35", "title": "Nuclear: many designs or few", "summary": "Both expect consolidation on one or two reactor designs in each region."},
-    {"at": "00:27:10", "title": "Enhanced geothermal after Cape Station", "summary": "Success would prove the concept, but scaling will be slower than solar's."},
-    {"at": "00:34:45", "title": "Grid-enhancing technologies", "summary": "Advanced conductors and dynamic line ratings face conservative utilities and hidden system complexity."},
-    {"at": "00:40:14", "title": "What an inflection point means in power", "summary": "New grid technology builds over decades instead of jumping tenfold."}
+    {
+      "at": "00:02:55",
+      "title": "When could the shortage flip",
+      "summary": "Demand uncertainty, not supply, is the only plausible route from scarcity to surplus."
+    },
+    {
+      "at": "00:11:20",
+      "title": "On-device inference and off-grid data centers",
+      "summary": "Kann names two shocks that could cut grid demand; Lubershane sees off-grid sites as the main supply-side escape."
+    },
+    {
+      "at": "00:14:02",
+      "title": "Winners and losers",
+      "summary": "Equipment suppliers and utilities gain while consumers and new industrial loads lose on price and siting."
+    },
+    {
+      "at": "00:19:35",
+      "title": "Nuclear: many designs or few",
+      "summary": "Both expect consolidation on one or two reactor designs in each region."
+    },
+    {
+      "at": "00:27:10",
+      "title": "Enhanced geothermal after Cape Station",
+      "summary": "Success would prove the concept, but scaling will be slower than solar's."
+    },
+    {
+      "at": "00:34:45",
+      "title": "Grid-enhancing technologies",
+      "summary": "Advanced conductors and dynamic line ratings face conservative utilities and hidden system complexity."
+    },
+    {
+      "at": "00:40:14",
+      "title": "What an inflection point means in power",
+      "summary": "New grid technology builds over decades instead of jumping tenfold."
+    }
   ],
   "claims": [
-    {"text": "Forecasts of power demand from AI in 2035 differ by an order of magnitude, which makes demand, not supply, the main source of uncertainty in the power balance.", "kind": "opinion", "speaker": "Shayle Kann", "at": "00:06:17", "quote": "there are huge margins between those forecasts because nobody actually knows", "concepts": ["Long-Term Load Forecast", "Data Center"], "confidence": "medium"},
-    {"text": "A reversal from power scarcity to surplus is more likely to come from demand than from supply, because uncertainty is concentrated in how much energy data centers will use.", "kind": "opinion", "speaker": "Andy Lubershane", "at": "00:04:20", "quote": "I think demand is more likely because there's there's a lot more uncertainty on the demand side of the equation", "concepts": ["Load Growth", "Data Center"], "confidence": "medium"},
-    {"text": "The AI investment boom could lose investor confidence quickly, as economic bubbles do, and that is one of the few ways US power demand growth could fall short suddenly.", "kind": "opinion", "speaker": "Andy Lubershane", "at": "00:09:20", "quote": "economic bubbles are the sorts of things that can pop quickly and surprisingly", "concepts": ["Load Growth", "Speculative Load"], "confidence": "medium"},
-    {"text": "Better AI algorithms can cut the energy needed for the same output tenfold or more, but the DeepSeek episode suggests that efficiency has so far led to more use instead of less load.", "kind": "mechanism", "speaker": "Shayle Kann", "at": "00:11:20", "quote": "it's way more efficient, so so we're just going to do more", "concepts": ["AI Training Workload", "AI Inference Workload"], "confidence": "medium"},
-    {"text": "Widespread inference on phones and other devices would weaken the case for new AI data centers, because inference is expected to drive the next wave of them.", "kind": "mechanism", "speaker": "Shayle Kann", "at": "00:11:20", "quote": "inference actually doesn't drive the next big wave of AI data centers", "concepts": ["AI Inference Workload", "Data Center"], "confidence": "low"},
-    {"text": "The US grid can add tens of gigawatts of capacity in the rest of the 2020s but not hundreds, so serving much more data center load would mean bypassing the grid.", "kind": "forecast", "speaker": "Andy Lubershane", "at": "00:13:01", "quote": "we can add a a certain number of tens of gigawatts through the remainder of the decade, but we're not adding hundreds of gigawatts", "concepts": ["Off-Grid Data Center", "Speed to Power"], "confidence": "medium"},
-    {"text": "It is easier to run new fiber to off-grid, solar-powered data centers in the US Southwest than to build interregional transmission lines to load elsewhere.", "kind": "opinion", "speaker": "Andy Lubershane", "at": "00:14:02", "quote": "It's way easier to imagine building lots of new fiber", "concepts": ["Off-Grid Data Center"], "confidence": "medium"},
-    {"text": "New industrial loads such as aluminum smelters lose most from the data center boom: they pay more for power and face harder siting, because data center developers have already pursued most sites that can host about 100 MW.", "kind": "mechanism", "speaker": "Shayle Kann", "at": "00:17:58", "quote": "there's very little chance that one of the 100 data center real estate developers has not already tried to find that site and buy it", "concepts": ["Large Load", "Load Interconnection Queue"], "confidence": "medium"},
-    {"text": "A single well-contracted data center can lower costs for a utility's other customers, but the combined pressure of many on every part of the power system raises prices everywhere.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:16:10", "quote": "all this pressure collectively on the power system and on on the supply demand balance for every element of that system is causing prices to go up", "concepts": ["Large Load Rate Impact", "Energy Affordability"], "confidence": "medium"},
-    {"text": "A US nuclear revival cannot support many competing reactor designs, because costs fall only with scale in the supply chain and repeated construction; one or two designs in each region is the workable number.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:23:14", "quote": "that's only going to happen if you pick one or two designs basically per region and you just deploy the hell out of them", "concepts": ["Learning Rate", "Small Modular Reactor"], "confidence": "medium"},
-    {"text": "Three suppliers, GE, Mitsubishi and Siemens, control more than 70% of the gas turbine market, which is a reasonable guide to how concentrated the reactor market will become.", "kind": "opinion", "speaker": "Shayle Kann", "at": "00:23:14", "quote": "there is an oligopoly of gas turbine suppliers", "concepts": ["Combined-Cycle Gas Turbine", "Small Modular Reactor"], "confidence": "medium"},
-    {"text": "Fervo's Cape Station, the first commercial enhanced geothermal project, was expected in October 2025 to have 100 MW of a roughly 400 MW project online in 2026.", "kind": "fact", "speaker": "Shayle Kann", "at": "00:27:10", "quote": "they hope to have 100 megawatts out of a I think it's a 400 megawatt project online in 2026", "concepts": ["Enhanced Geothermal System"], "confidence": "medium"},
-    {"text": "Enhanced geothermal will scale more slowly than solar did after 2008, because drilling and exploration risk remains site-specific and a more complex supply chain has to be mobilized.", "kind": "forecast", "speaker": "Andy Lubershane", "at": "00:31:20", "quote": "I think that geothermal will inherently take more time", "concepts": ["Enhanced Geothermal System", "Learning Rate"], "confidence": "medium"},
-    {"text": "Enhanced geothermal depends on oil and gas crews, so high oil and gas prices slow it by bidding skilled workers away, and a weak oil and gas market helps it.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:32:43", "quote": "harder to convince drillers to to go to work in your geothermal field", "concepts": ["Enhanced Geothermal System"], "confidence": "medium"},
-    {"text": "Reconductoring with advanced conductors can raise the capacity of an existing transmission corridor without taller towers or anything else that would trigger new permits.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:34:45", "quote": "You can swap out the old conductors for new conductors um without changing the height of the towers", "concepts": ["Advanced Conductor", "Reconductoring"], "confidence": "high"},
-    {"text": "Static transmission ratings assume near worst-case weather for a season, so rating lines in real time by temperature, sag and wind often allows more power over the same line.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:36:46", "quote": "carry more power over that line than your static conservative rating would allow", "concepts": ["Dynamic Line Rating", "Transmission Line Rating"], "confidence": "high"},
-    {"text": "Grid-enhancing technologies spread slowly partly because raising the capacity of one line changes flows across the system and may require substation upgrades at both ends, so the pitch understates the work.", "kind": "mechanism", "speaker": "Andy Lubershane", "at": "00:40:14", "quote": "you also need to upgrade the substations at both ends", "concepts": ["Grid-Enhancing Technology", "Reconductoring"], "confidence": "high"},
-    {"text": "New technology in electricity rarely has a sudden breakout; once it gains momentum it can grow for a decade or two, reaching tenfold in small steps.", "kind": "opinion", "speaker": "Andy Lubershane", "at": "00:42:07", "quote": "Inflection point does not mean 1 to 10. It means one to two and then two to three", "concepts": ["Grid-Enhancing Technology"], "confidence": "medium"}
+    {
+      "text": "Forecasts of power demand from AI in 2035 are very far apart, with uncertainty Kann puts at an order of magnitude, because nobody knows how much will be used.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:06:17",
+      "quote": "there are huge margins between those forecasts because nobody actually knows",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A reversal from power scarcity to surplus is more likely to come from demand than from supply, because uncertainty is concentrated in how much energy data centers will use.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:04:20",
+      "quote": "I think demand is more likely because there's there's a lot more uncertainty on the demand side of the equation",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The AI investment boom could lose investor confidence quickly, as economic bubbles do, and that is one way US power demand growth could fall short suddenly. Lubershane takes no position on whether AI is a bubble.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:09:20",
+      "quote": "economic bubbles are the sorts of things that can pop quickly and surprisingly",
+      "concepts": [
+        "Load Growth",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Better AI algorithms might cut the energy needed for the same output tenfold or more, as Lubershane notes, but for Kann the DeepSeek episode suggests that efficiency has so far led to more use instead of less load.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:11:20",
+      "quote": "it's way more efficient, so so we're just going to do more",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Widespread inference on phones and other devices would weaken the case for new AI data centers, because inference is expected to drive the next wave of them.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:11:20",
+      "quote": "inference actually doesn't drive the next big wave of AI data centers",
+      "concepts": [
+        "AI Inference Workload",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The US grid can add tens of gigawatts of capacity in the rest of the 2020s but not hundreds, so serving much more data center load would mean bypassing the grid.",
+      "kind": "forecast",
+      "speaker": "Andy Lubershane",
+      "at": "00:13:01",
+      "quote": "we can add a a certain number of tens of gigawatts through the remainder of the decade, but we're not adding hundreds of gigawatts",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "It is easier to run new fiber to off-grid, solar-powered data centers in the US Southwest than to build interregional transmission lines to load elsewhere.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:14:02",
+      "quote": "It's way easier to imagine building lots of new fiber",
+      "concepts": [
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New industrial loads such as aluminum smelters lose most from the data center boom: they pay more for power and face harder siting, because data center developers have already pursued most sites that can host about 100 MW.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:17:58",
+      "quote": "there's very little chance that one of the 100 data center real estate developers has not already tried to find that site and buy it",
+      "concepts": [
+        "Large Load",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New factories could suit off-grid, mostly solar-powered sites in the US Southwest even better than data centers do, because they are less sensitive to latency and need only workers and a transport route. No such large off-grid load had been built as of October 2025.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:19:35",
+      "quote": "lend themselves to to doing that even better than data centers",
+      "concepts": [
+        "Off-Grid Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A single well-contracted data center can lower costs for a utility's other customers, but the combined pressure of many on every part of the power system raises prices everywhere.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:16:10",
+      "quote": "all this pressure collectively on the power system and on on the supply demand balance for every element of that system is causing prices to go up",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Worldwide only a few reactor designs are gaining traction, above all Westinghouse's AP1000, with China driving the build-out and still buying Western technology for it. Lubershane expects the same pattern wherever nuclear revives.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:21:13",
+      "quote": "there's just a few reactor designs that are getting traction",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A US nuclear revival cannot support many competing reactor designs, because costs fall only with scale in the supply chain and repeated construction; one or two designs in each region is the workable number.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:23:14",
+      "quote": "that's only going to happen if you pick one or two designs basically per region and you just deploy the hell out of them",
+      "concepts": [
+        "Learning Rate",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three suppliers, GE, Mitsubishi and Siemens, control more than 70% of the gas turbine market, which is a reasonable guide to how concentrated the reactor market will become.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:23:14",
+      "quote": "there is an oligopoly of gas turbine suppliers",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fervo hoped in October 2025 that Cape Station, the first commercial enhanced geothermal project, would have 100 MW of a roughly 400 MW project online in 2026.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:27:10",
+      "quote": "they hope to have 100 megawatts out of a I think it's a 400 megawatt project online in 2026",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Enhanced geothermal will scale more slowly than solar did after 2008, because drilling and exploration risk remains site-specific and a more complex supply chain has to be mobilized.",
+      "kind": "forecast",
+      "speaker": "Andy Lubershane",
+      "at": "00:31:20",
+      "quote": "I think that geothermal will inherently take more time",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Enhanced geothermal depends on oil and gas crews, so high oil and gas prices slow it by bidding skilled workers away, and a weak oil and gas market helps it.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:32:43",
+      "quote": "harder to convince drillers to to go to work in your geothermal field",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reconductoring with advanced conductors can raise the capacity of an existing transmission corridor without taller towers or anything else that would trigger new permits.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:34:45",
+      "quote": "You can swap out the old conductors for new conductors um without changing the height of the towers",
+      "concepts": [
+        "Advanced Conductor",
+        "Reconductoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Static transmission ratings assume near worst-case weather for a season, so rating lines in real time by temperature, sag and wind often allows more power over the same line.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:36:46",
+      "quote": "carry more power over that line than your static conservative rating would allow",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Transmission Line Rating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid-enhancing technologies spread slowly partly because raising the capacity of one line changes flows across the system and may require substation upgrades at both ends, so the pitch understates the work.",
+      "kind": "mechanism",
+      "speaker": "Andy Lubershane",
+      "at": "00:40:14",
+      "quote": "you also need to upgrade the substations at both ends",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Reconductoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New technology in electricity rarely has a sudden breakout; once it gains momentum it can grow for a decade or two, reaching tenfold in small steps.",
+      "kind": "opinion",
+      "speaker": "Andy Lubershane",
+      "at": "00:42:07",
+      "quote": "Inflection point does not mean 1 to 10. It means one to two and then two to three",
+      "concepts": [
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    }
   ],
   "numbers": [
-    {"metric": "AI data center capital spending announced when Sequoia's payback question was posed", "value": "600", "unit": "$ billion", "as_of": "2024", "region": "Global", "speaker": "Shayle Kann", "at": "00:06:17"},
-    {"metric": "Gas turbine market share of GE, Mitsubishi and Siemens", "value": "more than 70", "unit": "percent", "as_of": "2025", "region": "Global", "speaker": "Shayle Kann", "at": "00:23:14"},
-    {"metric": "Reactor developers in the DOE reactor pilot program", "value": "11", "unit": "projects", "as_of": "2025-10", "region": "United States", "speaker": "Shayle Kann", "at": "00:19:35"},
-    {"metric": "Cape Station capacity expected online in 2026", "value": "100", "unit": "MW", "as_of": "2025-10", "region": "Utah", "speaker": "Shayle Kann", "at": "00:27:10"},
-    {"metric": "Cape Station project size, as recalled", "value": "400", "unit": "MW", "as_of": "2025-10", "region": "Utah", "speaker": "Shayle Kann", "at": "00:28:16"}
+    {
+      "metric": "AI data center capital spending announced when Sequoia's payback question was posed",
+      "value": "600",
+      "unit": "$ billion",
+      "as_of": "2024",
+      "region": "Global",
+      "speaker": "Shayle Kann",
+      "at": "00:06:17"
+    },
+    {
+      "metric": "Gas turbine market share of GE, Mitsubishi and Siemens",
+      "value": "more than 70",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Shayle Kann",
+      "at": "00:23:14"
+    },
+    {
+      "metric": "Reactor developers in the DOE reactor pilot program",
+      "value": "11",
+      "unit": "projects",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:19:35"
+    },
+    {
+      "metric": "Cape Station capacity expected online in 2026",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Shayle Kann",
+      "at": "00:27:10"
+    },
+    {
+      "metric": "Cape Station project size, as recalled",
+      "value": "400",
+      "unit": "MW",
+      "as_of": "2025-10",
+      "region": null,
+      "speaker": "Shayle Kann",
+      "at": "00:27:10"
+    }
   ],
   "mental_models": [
-    {"name": "Look for the side with order-of-magnitude uncertainty", "explanation": "To judge how a tight market could reverse, compare the range of outcomes on each side. If supply can vary by tens of gigawatts and demand by hundreds, any large surprise will come from demand.", "speaker": "Andy Lubershane", "at": "00:13:01"},
-    {"name": "Inflection means one to two", "explanation": "In electricity, a proven technology moves from one to two, then two to three, then five, because each step needs validation and crews. Plan for ten or twenty years to reach tenfold, and do not read a slow second year as failure.", "speaker": "Andy Lubershane", "at": "00:42:07"},
-    {"name": "Complex machines end as oligopolies", "explanation": "Products that need deep institutional knowledge, large supply chains and strict safety approval, such as gas turbines, aircraft and reactors, settle on a few suppliers. The likely survivors are those furthest along with a balance sheet behind them.", "speaker": "Shayle Kann", "at": "00:23:14"}
+    {
+      "name": "Look for the side with order-of-magnitude uncertainty",
+      "explanation": "To judge how a tight market could reverse, compare the range of outcomes on each side. If supply can only grow by tens of gigawatts while demand is uncertain by an order of magnitude, a large surprise is more likely to come from demand.",
+      "speaker": "Andy Lubershane",
+      "at": "00:13:01"
+    },
+    {
+      "name": "Inflection means one to two",
+      "explanation": "In electricity, an inflection moves a technology from one to two, then two to three, then three to five. Reaching tenfold takes ten to twenty years.",
+      "speaker": "Andy Lubershane",
+      "at": "00:42:07"
+    },
+    {
+      "name": "Complex machines end as oligopolies",
+      "explanation": "Products that need deep institutional knowledge, large supply chains and strict safety approval, such as gas turbines, aircraft and reactors, settle on a few suppliers. Kann takes gas turbines as the guide and Lubershane adds aviation. The likely survivors are those furthest along with a balance sheet behind them.",
+      "speaker": "Shayle Kann",
+      "at": "00:23:14"
+    }
   ],
   "predictions": [
-    {"text": "The US electricity supply and demand balance will not have shifted meaningfully back toward surplus by 2030.", "speaker": "Andy Lubershane", "at": "00:14:02", "quote": "Yeah, I bet no as well", "deadline": "2030-12-31"},
-    {"text": "Enhanced geothermal will take off in the 2030s more than in the late 2020s.", "speaker": "Andy Lubershane", "at": "00:31:20", "quote": "geothermal will really be positioned to take off more so in the 2030s than in the late 2020s", "deadline": "2030-12-31"},
-    {"text": "Makers of basic power equipment such as transformers, switchgear and turbines will do well for at least five years from October 2025.", "speaker": "Andy Lubershane", "at": "00:15:04", "quote": "I think we'll be for for at least 5 years to come", "deadline": "2030-10"},
-    {"text": "The nuclear revival will not bring a wide range of new reactor designs into commercial use; only a few will be deployed.", "speaker": "Andy Lubershane", "at": "00:21:13", "quote": "There there just can't be a Cambrian explosion of new reactors", "deadline": null}
+    {
+      "text": "The US electricity supply and demand balance will not have shifted meaningfully back toward surplus by 2030.",
+      "speaker": "Andy Lubershane",
+      "at": "00:14:02",
+      "quote": "Yeah, I bet no as well",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Enhanced geothermal will take off in the 2030s more than in the late 2020s.",
+      "speaker": "Andy Lubershane",
+      "at": "00:31:20",
+      "quote": "geothermal will really be positioned to take off more so in the 2030s than in the late 2020s",
+      "deadline": null
+    },
+    {
+      "text": "Makers of basic power equipment such as transformers, switchgear and turbines will do well for at least five years from October 2025.",
+      "speaker": "Andy Lubershane",
+      "at": "00:15:04",
+      "quote": "I think we'll be for for at least 5 years to come",
+      "deadline": "2030-10"
+    },
+    {
+      "text": "The nuclear revival will not bring a wide range of new reactor designs into commercial use; only a few will be deployed.",
+      "speaker": "Andy Lubershane",
+      "at": "00:21:13",
+      "quote": "There there just can't be a Cambrian explosion of new reactors",
+      "deadline": null
+    }
   ],
   "disagreements": [
-    {"topic": "How many reactor designs can succeed", "position": "Most reactor start-ups will not survive, because each region has room for only one or two designs.", "against": "Venture investors and the dozens of start-ups backing separate advanced reactor designs", "speaker": "Andy Lubershane", "at": "00:21:13"},
-    {"topic": "Whether grid-enhancing technologies are a no-brainer", "position": "They are worth deploying, but system studies, substation work and utility caution make adoption inherently slow.", "against": "Advocates who present grid-enhancing technologies as cheap, quick and without downside", "speaker": "Andy Lubershane", "at": "00:38:48"}
+    {
+      "topic": "How many reactor designs can succeed",
+      "position": "Most reactor start-ups will not survive, because each region has room for only one or two designs.",
+      "against": "Venture investors and the dozens of start-ups backing separate advanced reactor designs",
+      "speaker": "Andy Lubershane",
+      "at": "00:21:13"
+    },
+    {
+      "topic": "Whether grid-enhancing technologies are a no-brainer",
+      "position": "They are worth deploying, but system studies, substation work and utility caution make adoption inherently slow.",
+      "against": "Advocates who present grid-enhancing technologies as cheap, quick and without downside",
+      "speaker": "Andy Lubershane",
+      "at": "00:38:48"
+    }
   ],
-  "concepts": ["Load Growth", "Long-Term Load Forecast", "Data Center", "AI Inference Workload", "AI Training Workload", "Off-Grid Data Center", "Speculative Load", "Large Load", "Large Load Rate Impact", "Load Interconnection Queue", "Small Modular Reactor", "Learning Rate", "Enhanced Geothermal System", "Grid-Enhancing Technology", "Advanced Conductor", "Reconductoring", "Dynamic Line Rating", "Transmission Line Rating"],
+  "concepts": [
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Data Center",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Off-Grid Data Center",
+    "Speculative Load",
+    "Large Load",
+    "Large Load Rate Impact",
+    "Load Interconnection Queue",
+    "Small Modular Reactor",
+    "Learning Rate",
+    "Enhanced Geothermal System",
+    "Grid-Enhancing Technology",
+    "Advanced Conductor",
+    "Reconductoring",
+    "Dynamic Line Rating",
+    "Transmission Line Rating"
+  ],
   "new_concepts": [],
   "entities": [
-    {"name": "Shayle Kann", "kind": "person"},
-    {"name": "Andy Lubershane", "kind": "person"},
-    {"name": "Energy Impact Partners", "kind": "company"},
-    {"name": "Fervo Energy", "kind": "company"},
-    {"name": "Cape Station First Power", "kind": "event"},
-    {"name": "Westinghouse Electric Company", "kind": "company"},
-    {"name": "GE Vernova Hitachi Nuclear Energy", "kind": "company"},
-    {"name": "Oklo", "kind": "company"}
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Andy Lubershane",
+      "kind": "person"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Cape Station First Power",
+      "kind": "event"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova Hitachi Nuclear Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Oklo",
+      "kind": "company"
+    }
   ],
   "references": [
-    {"kind": "other", "title": "Steel for Fuel: Why does nobody know how much energy AI will consume?", "author": "Andy Lubershane", "at": "00:07:48"},
-    {"kind": "other", "title": "The $600 billion question", "author": "David Cahn, Sequoia", "at": "00:06:17"},
-    {"kind": "paper", "title": "Analysis of off-grid solar microgrids for large loads in the US Southwest", "author": "Scale Microgrids and Stripe", "at": "00:19:35"}
+    {
+      "kind": "other",
+      "title": "Steel for Fuel: Why does nobody know how much energy AI will consume?",
+      "author": "Andy Lubershane",
+      "at": "00:07:48"
+    },
+    {
+      "kind": "other",
+      "title": "The $600 billion question",
+      "author": "David Cahn, Sequoia",
+      "at": "00:06:17"
+    },
+    {
+      "kind": "paper",
+      "title": "Analysis of off-grid solar microgrids for large loads in the US Southwest",
+      "author": "Scale Microgrids and Stripe",
+      "at": "00:19:35"
+    }
   ],
   "open_questions": [
     "What load forecast error by 2028 would show that the supply shortage is easing sooner than both speakers expect?",

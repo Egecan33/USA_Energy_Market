@@ -1,8 +1,8 @@
 {
   "episode_id": "catalyst-2025-07-03-fresh-intel-from-state-utility-regulatory",
-  "one_liner": "State filings read by Nat Bullard's Halcyon show single data center requests that rival whole utilities, and new gas plants priced near $2,230 per kW, about twice the federal benchmark, so retail rates look set to climb.",
-  "summary": "Shayle Kann and Nat Bullard, co-founder of Halcyon, tour state utility filings that few people read. In Pennsylvania the commission called a rare hearing of all its members on large load interconnection, where Duquesne Light reported four advanced projects that could add 40 percent to its demand. Rappahannock Electric Cooperative in Virginia, with a 1.2 GW summer peak, cited requests about four times that size. Every such case raises two questions: who pays for the grid built for a few customers, and who pays if they never arrive. Bullard says one has to go back to the 1930s for a comparable physical and regulatory change, and notes that data centers are a development business, where many projects fail, though demand forecasts are rarely treated that way. Existing industry is pushing back. Nucor intervened in East Kentucky Power Cooperative's data center tariff case, and Kann warns that factories and truck charging now compete for the same scarce sites against buyers who barely notice the power price. Whether the new tariffs charge a real premium is unknown, since most are pending or redacted. The talk then turns to rates. Small utilities reset rarely, so increases arrive as jumps, such as a 21.5 percent request in a Vermont village. Both expect rates to rise as tax credits that held costs down are withdrawn and wires, transformers and labor get dearer. Halcyon's survey of more than 100 planned gas plants, about 55 GW, puts costs near $2,230 to $2,240 per kW by 2031 and 2032, close to the NextEra chief's $2,400 and far above the federal benchmark of $1,100 to $1,200. A one-customer tariff for Antora in South Dakota ends the tour.",
-  "why_it_matters": "The gas cost figure is the most useful item: it is drawn from more than 100 plants in filings, supports a widely repeated executive estimate and shows that planning models using the 2024 federal benchmark understate new gas by half. The filings also show how thin the public record is on whether data centers really pay a premium. Bullard sells tools that search these filings, and several utility numbers here are quoted from memory.",
+  "one_liner": "State filings read by Nat Bullard's Halcyon show data center requests larger than whole small utilities, and new gas plants priced near $2,230 per kW, about twice the federal benchmark, feeding a shared worry about rising retail rates.",
+  "summary": "Shayle Kann and Nat Bullard, co-founder of Halcyon, tour state utility filings that few people read. In Pennsylvania the commission called a rare hearing of all its members on large load interconnection, where Duquesne Light reported four advanced projects that could add 40 percent to its demand. Rappahannock Electric Cooperative in Virginia, with a 1.2 GW summer peak, cited requests about four times that size. Every such case raises two questions: who pays for the grid built for a few customers, and who pays if they never arrive. Bullard says one probably has to go back to the 1930s for a comparable physical and regulatory change, and notes that data centers are a development business, where not every project gets built, though the demand side is rarely asked about that. Existing industry is pushing back. Nucor intervened in East Kentucky Power Cooperative's data center tariff case, and Kann warns that factories and truck charging now compete for the same scarce sites. Bullard adds that data centers are far less exposed to the power price than a steelmaker. Whether the new tariffs charge a real premium is unknown, since most are pending or redacted. The talk then turns to rates. Small utilities reset rarely, so increases arrive as jumps, such as a 21.5 percent request in a Vermont village. Both worry that rates will keep rising. Bullard points to federal support being withdrawn and to the cost of transformers, wires and labor. Halcyon's survey of more than 100 planned gas plants, about 55 GW, puts costs near $2,230 to $2,240 per kW by 2031 and 2032, close to the NextEra chief's $2,400 and far above the federal benchmark of $1,100 to $1,200. A proposed one-customer tariff for Antora in South Dakota ends the tour.",
+  "why_it_matters": "The gas cost figure is the most useful item: it is drawn from more than 100 plants in filings, roughly supports the NextEra chief's widely repeated estimate, and is about twice the EIA's 2024 benchmark. The filings also show how thin the public record is on whether data centers really pay a premium. Bullard's company builds tools that search these filings, and Kann is a venture investor who says he is looking for bets on rising rates.",
   "signal": 3,
   "pillars": [
     "demand-load-growth",
@@ -117,7 +117,7 @@
       "confidence": "high"
     },
     {
-      "text": "The closest US precedent for data center growth in 2025, counting both physical and regulatory change, is the 1930s, when government-built generation and transmission in the West rose together with new loads such as smelters.",
+      "text": "The closest US precedent for data center growth in 2025, counting both physical and regulatory change, is probably the 1930s, when government-built generation and transmission in the West rose together with new loads such as smelters.",
       "kind": "opinion",
       "speaker": "Nat Bullard",
       "at": "00:11:28",
@@ -129,7 +129,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Data centers are a development business in which many announced projects will not be built, but utilities and regulators have not usually asked load developers the completion questions they ask power plant developers.",
+      "text": "Data centers are a development business in which not every announced project will be built, but utilities and regulators have not usually asked load developers the completion questions they ask power plant developers.",
       "kind": "opinion",
       "speaker": "Nat Bullard",
       "at": "00:13:26",
@@ -141,7 +141,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Steelmaker Nucor, which calls itself the largest load in eastern Kentucky, intervened in East Kentucky Power Cooperative's data center tariff case to protect its position as an existing large customer.",
+      "text": "Steelmaker Nucor, which calls itself the largest load in eastern Kentucky, intervened in East Kentucky Power Cooperative's data center tariff case because the case affects it as an existing large customer.",
       "kind": "fact",
       "speaker": "Nat Bullard",
       "at": "00:14:34",
@@ -165,7 +165,7 @@
       "confidence": "medium"
     },
     {
-      "text": "A 30 percent rise in the power price would change the cost of steel from an electric arc furnace, but matters little to a data center, above all one training AI models, where speed is worth more than power cost.",
+      "text": "A 30 percent rise in the power price would change the cost of steel from an electric arc furnace, but matters much less to a data center, above all one training AI models, where speed is worth more than power cost.",
       "kind": "mechanism",
       "speaker": "Nat Bullard",
       "at": "00:17:47",
@@ -213,6 +213,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Rate increases are inherently regressive, because they weigh more on people with fixed and lower incomes, so many small utilities raising rates at once would be a mess.",
+      "kind": "opinion",
+      "speaker": "Nat Bullard",
+      "at": "00:24:33",
+      "quote": "The impact of rates inherently hit people on fixed incomes and lower incomes higher",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Great River Utility Operating Company in Mississippi moved to scrap all rate tiers and residential discounts for water and sewer in favor of one flat statewide rate, perhaps tripling the bill of customers on the lowest tier.",
       "kind": "fact",
       "speaker": "Nat Bullard",
@@ -224,7 +235,7 @@
       "confidence": "medium"
     },
     {
-      "text": "US retail electricity rates are likely to rise for years because tax credits that spread costs to the federal budget are being withdrawn while labor, transformers and wires stay expensive.",
+      "text": "Bullard worries that US retail electricity rates will rise over the next five to ten years, because support that spread costs across the federal budget is being taken away while labor and transformers stay expensive.",
       "kind": "forecast",
       "speaker": "Nat Bullard",
       "at": "00:26:04",
@@ -244,6 +255,17 @@
       "concepts": [
         "Delivery Charge",
         "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed energy resources and energy efficiency are candidate venture bets on rising power rates, though efficiency has been unloved in technology and venture circles.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:27:49",
+      "quote": "energy efficiency, which is a category that has just ended up very unloved in sort of tech and venture circles",
+      "concepts": [
+        "Energy Efficiency"
       ],
       "confidence": "medium"
     },
@@ -272,7 +294,7 @@
       "confidence": "high"
     },
     {
-      "text": "Household energy efficiency failed to scale in the first clean technology wave because using less feels like a loss, so real savings impressed customers less than a home solar contract did.",
+      "text": "Household energy efficiency produced no scaling success Bullard can recall from the first clean technology wave. Real savings impressed customers less than a home solar contract did, and he thinks the feeling of getting less is probably part of the problem.",
       "kind": "opinion",
       "speaker": "Nat Bullard",
       "at": "00:28:51",
@@ -283,7 +305,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Otter Tail Power designed a South Dakota tariff that applies to one customer, thermal storage company Antora, which shows that small companies in small territories can also win custom rates.",
+      "text": "Otter Tail Power has designed a South Dakota tariff that would apply to basically one customer, Antora, a startup that also received a state grant. It was still under review in mid-2025 with few public details, but Bullard reads it as a sign that a custom tariff is not only for the biggest companies.",
       "kind": "fact",
       "speaker": "Nat Bullard",
       "at": "00:33:38",
@@ -324,6 +346,15 @@
       "at": "00:08:24"
     },
     {
+      "metric": "Annual US load growth in the 1950s",
+      "value": "close to 10",
+      "unit": "percent per year",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Nat Bullard",
+      "at": "00:11:28"
+    },
+    {
       "metric": "Rate increase requested by a Vermont village utility",
       "value": "21.5",
       "unit": "percent",
@@ -336,7 +367,7 @@
       "metric": "New gas plant cost cited by NextEra's CEO at CERAWeek",
       "value": "about 2,400",
       "unit": "$/kW",
-      "as_of": "2025-03",
+      "as_of": "2025",
       "region": "United States",
       "speaker": "Nat Bullard",
       "at": "00:30:53"
@@ -378,20 +409,20 @@
     },
     {
       "name": "Willingness to pay decides who gets scarce grid",
-      "explanation": "When interconnection is scarce and one class of buyer barely feels the power price, that class outbids others for sites unless regulators ration by rule. Price-sensitive industry loses first.",
+      "explanation": "When interconnection is scarce and one class of buyer barely feels the power price, that class can outbid price-sensitive industry for sites.",
       "speaker": "Nat Bullard",
       "at": "00:17:47"
     },
     {
       "name": "Disclosure as denial of service",
-      "explanation": "Public information can be hidden by volume and format. A filing released as thousands of page images meets the rule while keeping its content out of reach, so the edge goes to whoever can process it.",
+      "explanation": "Public information can be hidden by volume and format. A filing released as thousands of page images meets the rule while keeping its content hard to reach.",
       "speaker": "Nat Bullard",
       "at": "00:35:38"
     }
   ],
   "predictions": [
     {
-      "text": "US electricity rates will rise broadly for a sustained period.",
+      "text": "US electricity rates will be somewhat inflationary across the board for a while.",
       "speaker": "Shayle Kann",
       "at": "00:27:49",
       "quote": "my conviction is growing stronger and stronger that rates are going to be somewhat inflationary broadly across the board",
@@ -528,7 +559,8 @@
   "open_questions": [
     "Do approved data center tariffs charge more than standard industrial rates in the same territory, and by how much?",
     "Is the Rappahannock figure of four times peak a single request or the sum of several?",
-    "How will the $2,230 per kW average for gas plants move as projects now in filings sign turbine and construction contracts?",
-    "Which rules would keep room for manufacturers when interconnection capacity is scarce?"
+    "How will the figure of about $2,230 per kW for gas plants move as projects now in filings sign turbine and construction contracts?",
+    "Which rules would keep room for manufacturers when interconnection capacity is scarce?",
+    "Which Vermont village utility asked for 21.5 percent? The transcript garbles the name, and Ludlow is only a likely reading."
   ]
 }

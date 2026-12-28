@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-capital-2025-04-03-a-conservative-case-for-clean-energy",
-  "one_liner": "Former North Carolina energy chair John Szoka says limits on wind and solar siting break conservative rules on property and markets, and that slow permitting blocks every kind of new supply.",
-  "summary": "Doug Lewin interviews John Szoka, a retired Army officer and former Republican energy chair in the North Carolina House who now leads the Conservative Energy Network. Szoka entered office in 2013 believing solar was garbage kept alive by subsidy, and changed his mind after six months of study prompted by a lobbyist he trusted. His case rests on free markets, affordability and property rights. He applies it to Texas Senate Bill 819, then a day from its Senate hearing, and to a North Carolina draft on wind notices: if conservatives favor all sources, they should not tell a farmer what to build on his land. In Texas he shows skeptics the ERCOT app at midday, when wind and solar can supply most of the power because they are cheapest. He counts more than a thousand restrictive county rules, against about 200 five years earlier, and blames misinformation. He then argues that the US has lost the habit of building, and cites a PJM utility that needed 19 years for nine miles of line. On national security, he says state monopoly law stopped Fort Bragg from generating its own power. He describes House Bill 951, the 2021 North Carolina law that joined carbon targets at least cost with performance-based rates that the utility has not used. On the Inflation Reduction Act he would keep the parts with a bipartisan history, dislikes ten-year open-ended credits, and notes that all energy is subsidized, so subsidies should be balanced and then left to the market.",
-  "why_it_matters": "It records how a conservative advocate argues for wind, solar and storage inside Republican legislatures, which decide siting rules in the states with the most growth. The rise he reports in county restrictions is a development risk that market data does not show. Szoka leads an advocacy network and most figures are quoted from memory, so treat the numbers as leads to verify.",
+  "one_liner": "Former North Carolina energy chair John Szoka says limits on wind and solar siting break conservative rules on property and markets, and that layers of review slow the lines and plants the US needs now.",
+  "summary": "Doug Lewin interviews John Szoka, a retired Army officer and former Republican energy chair in the North Carolina House who now leads the Conservative Energy Network. Szoka entered office in 2013 believing solar was garbage kept alive by subsidy, and changed his mind after six months of study prompted by a lobbyist he trusted. His case rests on free markets, affordability and property rights. He applies it to Texas Senate Bill 819, then a day from its Senate hearing, and to a North Carolina draft on wind notices: if conservatives favor all sources, they should not tell a farmer what to build on his land. In Texas he shows skeptics the ERCOT app at midday, when wind and solar can supply most of the power because they are cheapest. By his rough count there are more than a thousand restrictive county rules, against about 200 five years earlier, and he blames misinformation. He then argues that the US has lost the habit of building, and cites a PJM utility that needed 19 years for nine miles of line. On national security, he says state monopoly law stopped Fort Bragg from generating its own power. He describes House Bill 951, the 2021 North Carolina law that joined carbon targets at least cost with performance-based rates that the utility has not used. On the Inflation Reduction Act he would keep the parts with a bipartisan history, dislikes the open-ended cost of ten-year credits while granting that new supply chains need that long, and notes that all energy is subsidized, so subsidies should be balanced and then left to the market.",
+  "why_it_matters": "It records how a conservative advocate argues for wind, solar and storage inside Republican legislatures, which decide siting rules. The rise he reports in county restrictions points to a development risk worth checking. Szoka leads an advocacy network, Lewin openly opposes the Texas bill, and most figures are quoted from memory, so treat the numbers as leads to verify.",
   "signal": 3,
   "pillars": [
     "regulation-institutions",
@@ -32,7 +32,7 @@
     {
       "at": "00:09:08",
       "title": "Senate Bill 819 and property rights",
-      "summary": "Texas would restrict wind and solar on private land in ways it would never accept for oil and gas."
+      "summary": "Lewin says Texas would restrict wind and solar on private land in ways it would not accept for oil and gas, and Szoka agrees."
     },
     {
       "at": "00:17:14",
@@ -102,18 +102,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Texas Senate Bill 819 would restrict wind and solar on private land, although Texas regulates oil and gas on private land very lightly.",
+      "text": "Lewin argues that Texas Senate Bill 819 would restrict wind and solar on private land, although Texas regulates oil and gas on private land very lightly.",
       "kind": "opinion",
       "speaker": "Doug Lewin",
       "at": "00:09:08",
-      "quote": "if anybody put forward a bill and said, you've got to ask anybody within 20 miles if you can earn money from a gas well on your land",
+      "quote": "the Texas legislature, barely regulates that at all, very, very lightly",
       "concepts": [
         "Renewable Siting Restriction"
       ],
       "confidence": "medium"
     },
     {
-      "text": "Szoka argues that solar should worry rural neighbors less than a housing subdivision, because panels can be removed and the land farmed again, and wind can be farmed around.",
+      "text": "Szoka argues that solar, unlike a housing subdivision, is reversible, because panels can be removed and the land farmed again, and that wind turbines can be farmed around.",
       "kind": "opinion",
       "speaker": "John Szoka",
       "at": "00:14:28",
@@ -125,23 +125,33 @@
       "confidence": "medium"
     },
     {
-      "text": "Wind, solar and storage account for a little more than $20 billion in Texas landowner payments and local taxes, with about $50 billion in sight.",
+      "text": "Lewin puts landowner payments and local taxes from renewable projects in Texas at a little more than $20 billion, with about $50 billion in sight; he gives no time period.",
       "kind": "number",
       "speaker": "Doug Lewin",
       "at": "00:15:55",
       "quote": "a little more than $20 billion. in landowner payments, local government tax payments, with a line of sight to about 50 billion",
       "concepts": [
-        "Onshore Wind Power",
-        "Battery Energy Storage System"
+        "Onshore Wind Power"
       ],
       "confidence": "medium"
     },
     {
-      "text": "County moratoriums and very restrictive ordinances on renewable energy grew from about 200 around 2020 to more than 1,000 in early 2025.",
+      "text": "By Szoka's rough estimate, US county moratoriums and very restrictive ordinances on renewable energy grew from about 200 five years earlier to more than 1,000 in early 2025.",
       "kind": "number",
       "speaker": "John Szoka",
       "at": "00:25:07",
       "quote": "200 county moratoriums and really restrictive ordinances five years ago to there's over a thousand today",
+      "concepts": [
+        "Renewable Siting Restriction"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Lawmakers who want more gas, nuclear or geothermal should support those sources directly instead of blocking wind and solar; Lewin contrasts the Texas Energy Fund with Senate Bill 388, which would require a megawatt of gas for every megawatt of wind and solar.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "00:27:08",
+      "quote": "you have to have a megawatt of gas for every megawatt wind and solar",
       "concepts": [
         "Renewable Siting Restriction"
       ],
@@ -157,7 +167,7 @@
       "confidence": "medium"
     },
     {
-      "text": "A major PJM utility reported that a nine-mile high-voltage line took 19 years to build because of approvals, and Szoka says ten years is common even in good conditions.",
+      "text": "A major PJM utility reported that a nine-mile high-voltage line took 19 years to build because of approvals, and Szoka says ten years is what a line takes even in the best case.",
       "kind": "number",
       "speaker": "John Szoka",
       "at": "00:34:53",
@@ -169,8 +179,8 @@
       "confidence": "medium"
     },
     {
-      "text": "Texas can build transmission faster than other regions because lines inside ERCOT avoid some federal processes and vetoes by neighboring states.",
-      "kind": "mechanism",
+      "text": "Lewin says Texas can build transmission faster because lines inside ERCOT avoid some federal processes and vetoes by other states, a claim that he says the high-voltage backbone decision will test.",
+      "kind": "opinion",
       "speaker": "Doug Lewin",
       "at": "00:35:37",
       "quote": "We can build transmission faster in the state and that's going to be put to the test",
@@ -205,6 +215,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Szoka would have the Defense Department override state utility law on federal land so that bases can generate their own power, which he says was not its policy in 2013 or in 2025.",
+      "kind": "opinion",
+      "speaker": "John Szoka",
+      "at": "00:47:18",
+      "quote": "Defense overrides your state law on federal property",
+      "concepts": [
+        "Microgrid",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "The microgrid at Fort Cavazos in Texas saved taxpayers tens of millions of dollars during Winter Storm Uri by running on its own generation.",
       "kind": "number",
       "speaker": "Doug Lewin",
@@ -228,7 +250,19 @@
       "confidence": "low"
     },
     {
-      "text": "A Republican legislature in North Carolina set carbon reduction targets in law, with neutrality by 2050 at least cost, and left the state utilities commission to judge the utility's recurring plan.",
+      "text": "The utility model that pays a return on capital worked for electrifying America, but Szoka doubts that it still serves rate payers as well as another model could, and says he does not know what should replace it.",
+      "kind": "opinion",
+      "speaker": "John Szoka",
+      "at": "00:53:32",
+      "quote": "I don't think it really serves the needs of rate payers as well as a different model could",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Republican legislature and a Democratic governor in North Carolina set carbon targets in law, with a cut by 2030 (70% in the show notes; the figure is lost in the transcript) and neutrality by 2050 at least cost, judged by the state utilities commission.",
       "kind": "fact",
       "speaker": "John Szoka",
       "at": "00:53:32",
@@ -249,7 +283,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Ten-year uncapped credits made the Inflation Reduction Act's cost uncontrollable: Szoka recalls a budget office estimate of about $280 billion at passage and more than $1 trillion by 2025.",
+      "text": "Ten-year credits left the Inflation Reduction Act's cost uncontrolled: Szoka recalls a budget office estimate of about $280 billion at passage and more than $1 trillion later. He grants that new supply chains, such as advanced nuclear, take that long to build.",
       "kind": "number",
       "speaker": "John Szoka",
       "at": "00:59:46",
@@ -269,6 +303,15 @@
       "concepts": [
         "Production Tax Credit"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New factories in Texas, such as an $850 million plant announced for Rockdale, probably would not last without the Inflation Reduction Act's payments for components made in the United States.",
+      "kind": "opinion",
+      "speaker": "Doug Lewin",
+      "at": "01:02:26",
+      "quote": "those kinds of plants probably don't stick around if the IRA provisions",
+      "concepts": [],
       "confidence": "medium"
     }
   ],
@@ -292,7 +335,7 @@
       "at": "00:25:07"
     },
     {
-      "metric": "Landowner and local tax payments from Texas renewables and storage",
+      "metric": "Landowner and local tax payments from Texas renewable projects, period not given",
       "value": "a little more than 20, with about 50 in sight",
       "unit": "billion $",
       "as_of": "2025-03",
@@ -323,7 +366,7 @@
       "value": "5 to 10",
       "unit": "percent",
       "as_of": "2025",
-      "region": "North Carolina",
+      "region": null,
       "speaker": "John Szoka",
       "at": "00:41:18"
     },
@@ -335,18 +378,27 @@
       "region": "United States",
       "speaker": "John Szoka",
       "at": "00:59:46"
+    },
+    {
+      "metric": "Budget office cost estimate for the Inflation Reduction Act, latest as recalled",
+      "value": "over 1",
+      "unit": "trillion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "John Szoka",
+      "at": "00:59:46"
     }
   ],
   "mental_models": [
     {
       "name": "Principles before facts",
-      "explanation": "To persuade a skeptic, first agree on shared principles, then show one fact that fits them and conflicts with the belief, and ask why the person believes it. Leading with facts alone tends to harden the view.",
+      "explanation": "To persuade a skeptic, first agree on shared principles, then show one fact that fits them and conflicts with the belief, and ask why the person believes it. Facts pushed at someone do not work without patience, humor and a story.",
       "speaker": "John Szoka",
       "at": "00:10:50"
     },
     {
       "name": "Stomp on the match",
-      "explanation": "Correct a false claim when it first appears in one county or caucus. Once it has spread through local rules, the same correction costs far more.",
+      "explanation": "Answer a false claim early, as you would stamp out a match before the forest burns. Once misinformation has spread, the effort needed is far larger.",
       "speaker": "John Szoka",
       "at": "00:26:32"
     }
@@ -362,8 +414,8 @@
     },
     {
       "topic": "Subsidies for renewables",
-      "position": "Every energy source in the US is subsidized, so removing only wind and solar support would pick losers.",
-      "against": "Critics who say only wind and solar depend on subsidies",
+      "position": "Every energy source in the US is subsidized, so policy should balance the subsidies, let markets choose and stop paying for what fails.",
+      "against": "Critics who describe wind and solar as heavily subsidized and leave out oil and gas",
       "speaker": "John Szoka",
       "at": "01:00:59"
     }
@@ -383,7 +435,8 @@
     "Winter Storm Uri",
     "Performance-Based Regulation",
     "Integrated Resource Plan",
-    "Public Utility Commission"
+    "Public Utility Commission",
+    "Cost-of-Service Regulation"
   ],
   "new_concepts": [
     {

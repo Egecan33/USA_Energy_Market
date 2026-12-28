@@ -1,8 +1,8 @@
 {
   "episode_id": "rbn-blogcast-2026-09-02-electric-avenue-how-chevrons-project-kilby",
   "one_liner": "Chevron's Project Kilby would turn cheap Permian gas into 20 years of contracted power for one Microsoft data center, a 2.7 GW off-grid plant that acts on Waha prices like a new pipeline but rests on a single buyer.",
-  "summary": "This is a narrated RBN Energy blog, credited to an author whose name the machine transcript renders as Thomas Biricree, so passages are attributed to Unclear speaker. It describes Project Kilby, a gas-fired power plant in Reeves County, Texas, that Chevron plans to build behind the meter for a Microsoft data center under a 20-year agreement. The developer is Energy Forge One, an equal joint venture between Chevron and a power company founded by Engine No. 1 with GE Vernova. A final investment decision is expected by the end of 2026, first power in 2028 and full output of about 2.7 GW near 2031. The blog's argument is that both sides solve a bottleneck. Chevron holds gas that often sells at very low or negative prices at Waha because pipelines are full, and it already owns land, gathering systems and long experience running power for its fields. Microsoft gets firm power without waiting for an ERCOT connection, though an application for one has been filed. At full output the plant would burn about 350 million cubic feet a day, roughly a tenth of Chevron's US gas production, which affects Waha much as a new pipeline would. ExxonMobil has chosen the opposite path: selling low-carbon gas and carbon storage to data centers without building plants. Texas Pacific Land gains as well, through surface acreage and exclusive rights to supply brackish water. The blog ends with the risks. Microsoft is the only customer, air and water permits are pending, turbines are scarce, costs are not final, and Chevron has never built a plant like this.",
-  "why_it_matters": "If oil producers can sell electricity instead of stranded gas, part of the Permian's surplus stays in the basin and Waha gets a steady local buyer that does not depend on LNG cycles. It also moves large loads outside ERCOT planning, at least at first. The project had no final investment decision, no published cost and pending permits as of September 2026, so the numbers are plans.",
+  "summary": "This is a narrated RBN Energy blog, credited to an author whose name the machine transcript renders as Thomas Biricree, so passages are attributed to Unclear speaker. It describes Project Kilby, a gas-fired power plant in Reeves County, Texas, that Chevron plans to build behind the meter for a Microsoft data center under a 20-year agreement. The developer is Energy Forge One, an equal joint venture between Chevron and a power company founded by Engine No. 1 with GE Vernova. A final investment decision is expected by the end of 2026, first power in 2028 and full output of about 2.7 GW near 2031. The blog's argument is that both sides solve a bottleneck. Chevron holds gas that often sells at very low or negative prices at Waha because pipelines are full, and it already owns land, gathering systems and has run about 5 GW of power assets for its fields. Microsoft gets firm power without waiting for an ERCOT connection, though an application for one has been filed. At full output the plant would burn about 350 million cubic feet a day, roughly a tenth of Chevron's US gas production, which affects Waha much as a new, smaller pipeline would. ExxonMobil has chosen the opposite path: selling low-carbon gas and carbon storage to data centers without building plants. Texas Pacific Land gains as well, through surface acreage and exclusive rights to supply brackish water. Chevron hopes to repeat the model in the DJ Basin and the Bakken. The blog ends with the risks. Microsoft is the only customer, air and water permits are pending, turbines are scarce, costs are not final, and Chevron has never built a plant like this.",
+  "why_it_matters": "If oil producers can sell electricity instead of stranded gas, part of the Permian's surplus stays in the basin and Waha gets a steady local buyer that does not depend on LNG cycles. The project had no final investment decision, no final cost and pending permits as of September 2026, so the numbers are plans, and the blog relies largely on what the companies say.",
   "signal": 3,
   "pillars": [
     "natural-gas",
@@ -46,7 +46,7 @@
   ],
   "claims": [
     {
-      "text": "Chevron's Project Kilby is a gas-fired, behind-the-meter power plant in West Texas, built to supply one Microsoft-operated data center under a 20-year agreement.",
+      "text": "Chevron's Project Kilby is a planned gas-fired, behind-the-meter power plant in West Texas, meant to supply one Microsoft-operated data center under a 20-year agreement.",
       "kind": "fact",
       "speaker": "Unclear speaker",
       "at": "00:00:02",
@@ -79,7 +79,7 @@
       "confidence": "high"
     },
     {
-      "text": "On-site power lets a Permian producer avoid pipeline limits: gas that sells at low or negative prices at Waha becomes fuel for a long-term contract with stable revenue.",
+      "text": "On-site power could let a Permian producer avoid pipeline limits: Chevron aims to turn gas that sells at low or negative prices at Waha into fuel for a long-term contract with stable revenue.",
       "kind": "mechanism",
       "speaker": "Unclear speaker",
       "at": "00:02:03",
@@ -89,7 +89,7 @@
         "Takeaway Capacity",
         "Behind-the-Meter Gas Generation"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Chevron already runs about 5 GW of power assets for its oil and gas operations and owns much of the land, gathering and compression that Kilby needs, which should cut cost and construction time.",
@@ -152,7 +152,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Gas demand from data center power plants is smaller than an LNG terminal's, but it is contracted for decades at high utilization and does not follow LNG cycles, industrial demand or drilling, so it steadies regional gas prices.",
+      "text": "Gas demand from data center power plants is smaller than an LNG terminal's, but it is contracted for the long term at high utilization and does not follow LNG cycles, industrial demand or drilling, so it stabilizes Permian gas economics.",
       "kind": "mechanism",
       "speaker": "Unclear speaker",
       "at": "00:06:29",
@@ -172,6 +172,17 @@
       "quote": "the facility is designed to run on non-potable, brackish groundwater",
       "concepts": [
         "Produced Water"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chevron's long-term strategy is to replicate Project Kilby, potentially across the Permian and in other US basins where it produces, including the DJ Basin in Colorado and the Bakken in North Dakota.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:06:29",
+      "quote": "Chevron's long-term strategy is built around replication",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
       ],
       "confidence": "medium"
     },
@@ -206,6 +217,17 @@
       "quote": "with major air and water permits still pending and high carbon dioxide, or CO2, emissions drawing scrutiny",
       "concepts": [],
       "confidence": "high"
+    },
+    {
+      "text": "Execution risk at Kilby is significant: Chevron must deliver a 2.67 GW modular plant on schedule despite turbine delivery bottlenecks, something it has not done before, and later margins depend on stable Permian gas supply and costs.",
+      "kind": "opinion",
+      "speaker": "Unclear speaker",
+      "at": "00:08:31",
+      "quote": "Kilby's capital and execution risk is significant",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
     }
   ],
   "numbers": [
@@ -226,6 +248,15 @@
       "region": "Permian Basin",
       "speaker": "Unclear speaker",
       "at": "00:05:22"
+    },
+    {
+      "metric": "Typical gas burn of a 2.67 GW gas plant",
+      "value": "0.35 to 0.40",
+      "unit": "Bcf/day",
+      "as_of": null,
+      "region": null,
+      "speaker": "Unclear speaker",
+      "at": "00:06:29"
     },
     {
       "metric": "Kilby gas burn as a share of Chevron's US gas output",
@@ -276,13 +307,13 @@
   "mental_models": [
     {
       "name": "On-site load as takeaway capacity",
-      "explanation": "In a basin short of pipelines, a large plant that burns gas at the source relieves the same constraint as a new pipe. Compare its daily burn with pipeline additions when judging the effect on local prices.",
+      "explanation": "In a basin short of pipelines, a large plant that burns gas at the source relieves the same constraint as a new pipe..",
       "speaker": "Unclear speaker",
       "at": "00:05:22"
     },
     {
       "name": "Sell electrons or sell molecules",
-      "explanation": "A gas producer courting data centers can own the plant, earning more margin with construction and customer risk, or supply fuel and carbon services with less capital and less upside. Chevron and ExxonMobil mark the two ends.",
+      "explanation": "A gas producer courting data centers can own the plant, earning more margin but taking construction, operating and customer risk, or supply fuel and carbon services and avoid that capital intensity and risk. Chevron and ExxonMobil mark the two ends.",
       "speaker": "Unclear speaker",
       "at": "00:04:12"
     }
@@ -296,10 +327,17 @@
       "deadline": "2026-12-31"
     },
     {
-      "text": "Project Kilby will deliver first power in 2028 and reach full capacity around 2031.",
+      "text": "Project Kilby will deliver first power in 2028.",
       "speaker": "Unclear speaker",
       "at": "00:02:03",
-      "quote": "first power expected in 2028 and full capacity likely in 2031",
+      "quote": "first power expected in 2028",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "Project Kilby will reach full capacity around 2031.",
+      "speaker": "Unclear speaker",
+      "at": "00:02:03",
+      "quote": "full capacity likely in 2031",
       "deadline": "2031-12-31"
     }
   ],
@@ -385,8 +423,9 @@
   "references": [],
   "open_questions": [
     "What will Kilby cost per kilowatt, and does the Microsoft price cover it if gas at Waha rises once new pipelines open?",
-    "Burning 350 MMcf a day for 2.7 GW implies a heat rate near 5,600 Btu per kWh, better than any plant in service. Is the plant expected to run below full output, or is the burn understated?",
+    "Is the stated gas burn right? Our own arithmetic, not the blog's, puts 350 MMcf a day for 2.7 GW at a heat rate of roughly 5,400 to 5,600 Btu per kWh, which looks very low. Is the plant expected to run below full output, or is the burn understated?",
     "How will the data center stay reliable without a grid connection in the first years?",
-    "Would an ERCOT connection for Kilby count as new load, new generation or both?"
+    "Would an ERCOT connection for Kilby count as new load, new generation or both?",
+    "What is the name of Chevron's joint venture partner? The machine transcript renders it as Julent and ULAN, so it is left unnamed here."
   ]
 }

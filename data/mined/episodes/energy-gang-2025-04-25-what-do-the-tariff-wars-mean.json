@@ -2,7 +2,7 @@
   "episode_id": "energy-gang-2025-04-25-what-do-the-tariff-wars-mean",
   "one_liner": "Weeks after the April 2025 tariffs, Zitara's Shyam Srinivasan says Chinese overproduction has made batteries cheap enough to absorb much of a tariff, while SEIA's Abigail Ross Hopper sees planned US factories pausing.",
   "summary": "Recorded live at Wood Mackenzie's solar and storage summit in April 2025, the episode asks how solar and storage companies act when tariffs and tax credits are both in doubt. Srinivasan says the tariffs were predictable and buyers prepared for them. Those with strong balance sheets stockpiled solar panels; batteries were stockpiled less because they degrade. The two uncertainties pull in opposite directions: tax credit risk says build now, tariff risk says wait. Contracted projects are moving, while some corporate buyers and unbuilt factories pause. On batteries, Srinivasan turns the usual story around. Chinese factories, with state support, expanded for electric car demand that did not arrive, and that overcapacity drove prices down. He cites an analysis by Fractal's Judy McElroy showing that next year's batteries would still be cheaper with tariffs up to 75%. He thinks US cell production at scale is very hard, and that trying to make LFP without CATL's help makes no sense today. On solar, Hopper says the US has 50 GW of module capacity but only 2 GW of cells, and that upstream factories need certainty about both the manufacturing credit and demand. On Congress, she expects the tax credits to survive with changes, possibly to their term and to foreign ownership rules, with a bill more likely before the August break than in May. Srinivasan is certain storage would thrive without the investment tax credit. Hopper is more careful: losing it would bring a material fall in deployment that hits smaller companies hardest.",
-  "why_it_matters": "It records what the solar trade group's chief expected from Congress in April 2025, which makes it useful for scoring industry judgment. Outside knowledge, not in the episode: the tax law signed in July 2025 ended wind and solar credits much sooner than she expected. Both guests have a stake, since SEIA lobbies for the credits and Zitara sells battery software and is advertised in the episode.",
+  "why_it_matters": "It records what the solar trade group's chief expected from Congress in April 2025, which makes it useful for scoring industry judgment. Checked 2026-12-28 against IRS Notice 2025-42: the tax law of July 4, 2025 ends the credits for wind and solar placed in service after 2027, unless construction begins by July 4, 2026. That is a harder cut than she expected. Both guests have a stake, since SEIA lobbies for the credits and Zitara sells battery software and is advertised in the episode.",
   "signal": 3,
   "pillars": [
     "federal-policy-tax",
@@ -51,7 +51,7 @@
     {
       "at": "00:21:18",
       "title": "What Congress will do to the tax credits",
-      "summary": "Hopper expects survival with shorter terms and foreign entity limits, most likely by August."
+      "summary": "Hopper expects survival with changes, possibly to the length of the term, plus foreign entity limits, most likely by August."
     },
     {
       "at": "00:25:40",
@@ -238,6 +238,17 @@
       "quote": "the cells themselves are a less significant portion of that project cost",
       "concepts": [
         "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US government funded the invention of LFP battery chemistry and the work that made it usable in vehicles and on the grid, Srinivasan says, but the country lacked the persistence to bring it to scale, and China did so.",
+      "kind": "opinion",
+      "speaker": "Shyam Srinivasan",
+      "at": "00:20:16",
+      "quote": "the American government funded the production invention of LFP",
+      "concepts": [
+        "Lithium Iron Phosphate Battery"
       ],
       "confidence": "medium"
     },

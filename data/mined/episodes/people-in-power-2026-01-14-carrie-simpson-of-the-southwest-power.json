@@ -2,7 +2,7 @@
   "episode_id": "people-in-power-2026-01-14-carrie-simpson-of-the-southwest-power",
   "one_liner": "SPP markets chief Carrie Simpson explains two separate western offers: an RTO that spans both interconnections from April 2026, and Markets+, a contract day-ahead market due in October 2027.",
   "summary": "Abigail Sawyer interviews Carrie Simpson, vice president of markets at the Southwest Power Pool, three months before SPP's regional transmission organization expands into the West. Simpson starts with bilateral trading, where a trader called neighbors to find a price, and contrasts it with a central operator that clears bids and offers for a whole region, now the norm for about two-thirds of US load. She then separates two products that people often confuse. The RTO brings a tariff, transmission planning, cost allocation, balancing authority services and the integrated marketplace. In April 2026 it takes in parts of Wyoming, Colorado, Utah and Arizona, and SPP will clear one market on both sides of the DC ties. Markets+ is a different day-ahead and real-time market sold as a contract service, designed by western parties and without the other RTO services. She describes its phases like building a house: governance, then design and a FERC-approved tariff, then construction backed by $150 million of collateral from about 11 funders, then launch in October 2027, when participants repay the cost through administrative charges. Participants themselves asked for day-ahead and real-time markets as one package and for one resource adequacy standard, which the Western Resource Adequacy Program already provided. On seams, she argues that the West already has at least 38 between balancing authorities, so consolidation reduces friction even with two markets. SPP's experience with 34 GW of wind shaped the design, while solar and batteries are where it still has to learn.",
-  "why_it_matters": "It is a clear, first-hand map of what SPP is selling in the West, which matters for anyone tracking the choice between Markets+ and CAISO's Extended Day-Ahead Market. The funding model, the bundled design and the gap for Xcel's Colorado utility between April 2026 and October 2027 are concrete commercial details. Simpson runs the product she describes, so her view that the hurdles are mostly gone and that seams are manageable is a seller's view.",
+  "why_it_matters": "It is a clear, first-hand map of what SPP is selling in the West, which matters for anyone tracking the choice between Markets+ and CAISO's Extended Day-Ahead Market. The funding model, the bundled design and the gap for Xcel's Colorado utility between April 2026 and October 2027 are concrete commercial details. Simpson runs the product she describes and once worked for Xcel Energy Colorado, a Markets+ funder, so her view that the hurdles are mostly gone and that seams are manageable is a seller's view.",
   "signal": 3,
   "pillars": [
     "regional-markets",
@@ -13,7 +13,7 @@
   "guests": [
     {
       "name": "Carrie Simpson",
-      "role": "Vice president of markets",
+      "role": "Vice president of markets; formerly at Enron, Invenergy and Xcel Energy Colorado",
       "org": "Southwest Power Pool"
     }
   ],
@@ -188,7 +188,7 @@
       "confidence": "high"
     },
     {
-      "text": "Once Markets+ goes live in October 2027, everyone taking part repays its development cost through the market's administrative charge, so early funders carry the credit risk and later users share the bill.",
+      "text": "Once Markets+ goes live in October 2027, everyone taking part in the market helps pay off its development cost through the market's administrative charge, not only the parties that posted collateral.",
       "kind": "mechanism",
       "speaker": "Carrie Simpson",
       "at": "00:16:29",
@@ -292,7 +292,7 @@
       "confidence": "high"
     },
     {
-      "text": "SPP's Western Energy Imbalance Service market ends in April 2026 because almost all its members join the RTO. Xcel Energy's Colorado utility is the exception and has signed on to fund and join Markets+ in 2027.",
+      "text": "SPP's Western Energy Imbalance Service market ends in April 2026 because nearly all its members join the RTO. Xcel Energy's Colorado utility is the exception; it has filed to join Markets+, signed the phase two funding and is due to enter in the first wave.",
       "kind": "fact",
       "speaker": "Carrie Simpson",
       "at": "00:33:34",
@@ -313,6 +313,29 @@
         "Market Seam"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Simpson says most of the hurdles to western regional markets, such as fear of working with a broader market, have gone, because of experience with imbalance markets and because changing portfolios make diversity more valuable.",
+      "kind": "opinion",
+      "speaker": "Carrie Simpson",
+      "at": "00:36:22",
+      "quote": "a lot of those hurdles that may have existed",
+      "concepts": [
+        "Organized Wholesale Market"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "CAISO's Extended Day-Ahead Market is described by those involved as a la carte: a utility can stay in the imbalance market without the day-ahead market and bring its own form of resource adequacy. Markets+ is more all in.",
+      "kind": "fact",
+      "speaker": "Abigail Sawyer",
+      "at": "00:28:11",
+      "quote": "you can be in the energy and balance market and not join the day ahead",
+      "concepts": [
+        "Day-Ahead Market",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -401,7 +424,7 @@
   "mental_models": [
     {
       "name": "Two swimming pools joined by hoses",
-      "explanation": "The Eastern and Western Interconnections are separate pools of synchronized power, and the DC ties are hoses between them. One market can price both, but the hoses limit how much can move.",
+      "explanation": "The Eastern and Western Interconnections are electrically separate, like two swimming pools side by side, and the DC ties are hoses that can move power between them. SPP will clear one market across both.",
       "speaker": "Carrie Simpson",
       "at": "00:06:08"
     },
@@ -413,7 +436,7 @@
     },
     {
       "name": "Count the seams that already exist",
-      "explanation": "The right baseline for a new market boundary is the number of boundaries in place today, not a single perfect market. Two large markets can still mean fewer seams than dozens of balancing authorities.",
+      "explanation": "Judge a new market boundary against the boundaries in place today. The West already has at least 38 between balancing authorities, and what matters is more efficiency between neighbors, whatever the number of markets.",
       "speaker": "Carrie Simpson",
       "at": "00:24:42"
     }

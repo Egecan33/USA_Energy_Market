@@ -1,8 +1,8 @@
 {
   "episode_id": "open-circuit-2025-07-18-what-can-ag-tech-learn-from",
   "one_liner": "Michael Grunwald argues that crop-based biofuels only look clean because carbon accounts leave out land use, and that US aviation fuel subsidies now write that omission into law.",
-  "summary": "Stephen Lacey, Jigar Shah and Katherine Hamilton interview Michael Grunwald about his book on food and climate. The energy content sits in the first half. Grunwald follows Tim Searchinger, a wetlands lawyer who read the federal study that rated ethanol about 20% better than gasoline. The gain came entirely from counting the carbon that corn absorbs while it grows. But the field was already absorbing carbon as a food crop, so growing fuel there pushes food onto new land, often forest or wetland that stores carbon. With land counted, Searchinger's published estimate made corn ethanol about twice as bad as gasoline. Grunwald then asks why policy did not follow. California's fuel standard and the European directive both had officials who accepted the science but judged it politically impossible, and Hamilton says cellulosic fuels never got past the corn lobby. The pattern returns with aviation fuel. Corn and soy did not qualify under honest models, so the 2025 budget law added subsidies and told agencies not to count land use. Shah adds that most demand will come from European blending rules, and that a federal study found paying for direct air capture about as cheap as the fuel. Grunwald's rule is that energy should not dump its problems on land, given that an acre of solar moves a car far further than an acre of corn. The second half covers farming: yields matter more than small or regenerative methods, beef dominates land use, and Denmark's reform joins an emissions tax to support for higher yields. The energy lesson offered is to research widely, accept failures and then deploy what works.",
-  "why_it_matters": "Low-carbon fuel credits are priced on life cycle scores, so whether land use is inside the model decides which fuels earn money. The episode explains how that choice became political in California, Europe and Washington, which helps in judging how durable credit values for corn and soy fuels are. It is an author's account built around one critic of biofuels, and nobody on the show argues the industry's side.",
+  "summary": "Stephen Lacey, Jigar Shah and Katherine Hamilton interview Michael Grunwald about his book on food and climate. The energy content sits in the first half. Grunwald follows Tim Searchinger, a wetlands lawyer who read the federal study that rated ethanol about 20% better than gasoline. The gain came entirely from counting the carbon that corn absorbs while it grows. But the field was already absorbing carbon as a food crop, so growing fuel there pushes food onto new land, often forest or wetland that stores carbon. With land counted, Searchinger's published estimate made corn ethanol about twice as bad as gasoline. Grunwald then asks why policy did not follow. California's fuel standard and the European directive both had officials who accepted the science but judged it politically impossible, and Hamilton says cellulosic fuels never got past the corn lobby. The pattern returns with aviation fuel. Grunwald says that even in scoring fights where the agriculture department pushed to play land use down, corn did not pencil out and soy barely did, so the 2025 budget law added subsidies and told agencies not to count land use. Shah adds that most demand will come from European blending rules, and recalls from work on a federal report that paying for direct air capture came out about as cheap as the fuel. Grunwald's rule is that energy should not dump its problems on land, given that an acre of solar moves a car far further than an acre of corn. The second half covers farming: yields matter more than small or regenerative methods, beef dominates land use, and Denmark's reform joins an emissions tax to support for higher yields. The energy lesson offered is to research widely, accept failures and then deploy what works.",
+  "why_it_matters": "Whether land use is inside the life cycle model decides which fuels count as clean and earn support. The episode explains how that choice became political in California, Europe and Washington. It is an author's account built around one critic of biofuels, and nobody on the show argues the industry's side.",
   "signal": 3,
   "pillars": [
     "environmental-markets",
@@ -70,7 +70,7 @@
   ],
   "claims": [
     {
-      "text": "The Argonne National Laboratory study behind early US ethanol policy rated corn ethanol about 20% better for the climate than gasoline, even though producing it emits more than producing gasoline.",
+      "text": "The Argonne National Laboratory study that Tim Searchinger read when a new ethanol mandate was proposed rated corn ethanol about 20% better for the climate than gasoline, even though producing it emits more than producing gasoline.",
       "kind": "fact",
       "speaker": "Michael Grunwald",
       "at": "00:07:21",
@@ -107,18 +107,6 @@
       "confidence": "high"
     },
     {
-      "text": "Tim Searchinger's paper in Science found corn ethanol about twice as bad for the climate as fossil fuel once land use was included.",
-      "kind": "number",
-      "speaker": "Michael Grunwald",
-      "at": "00:15:52",
-      "quote": "it was about twice as bad when you incorporated the land use",
-      "concepts": [
-        "Indirect Land Use Change",
-        "Fuel Ethanol"
-      ],
-      "confidence": "medium"
-    },
-    {
       "text": "Cellulosic ethanol made from farm and wood waste did not take off in the US, partly because the corn ethanol industry was too large to compete with; the Jennings, Louisiana plant was bought by BP and later closed.",
       "kind": "fact",
       "speaker": "Katherine Hamilton",
@@ -142,11 +130,11 @@
       "confidence": "medium"
     },
     {
-      "text": "The US loan programs office turned down fuel projects that had good carbon intensity scores in California, because a national laboratory's life cycle review rated them worse for the planet.",
+      "text": "The US loan programs office turned down ethanol projects that had good carbon intensity scores in California, because a national laboratory's life cycle review rated them worse for the planet, says its former director Jigar Shah.",
       "kind": "fact",
       "speaker": "Jigar Shah",
       "at": "00:12:02",
-      "quote": "there were lots of people who had great scores on their carbon intensity score in California",
+      "quote": "this is worse for the planet. You're not getting a loan",
       "concepts": [
         "Carbon Intensity",
         "Fuel Pathway",
@@ -163,6 +151,18 @@
       "concepts": [
         "Low Carbon Fuel Standard Credit",
         "Indirect Land Use Change"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tim Searchinger's paper in Science found corn ethanol about twice as bad for the climate as fossil fuel once land use was included.",
+      "kind": "number",
+      "speaker": "Michael Grunwald",
+      "at": "00:15:52",
+      "quote": "it was about twice as bad when you incorporated the land use",
+      "concepts": [
+        "Indirect Land Use Change",
+        "Fuel Ethanol"
       ],
       "confidence": "medium"
     },
@@ -203,7 +203,7 @@
       "confidence": "medium"
     },
     {
-      "text": "European rules do not allow food crops in sustainable aviation fuel and cap them in road fuel, which Grunwald reads as an admission that crop fuels are a problem.",
+      "text": "European rules do not allow crops in sustainable aviation fuel and cap them in road fuel, which Grunwald reads as an admission that crop fuels are a problem.",
       "kind": "fact",
       "speaker": "Michael Grunwald",
       "at": "00:21:15",
@@ -215,7 +215,29 @@
       "confidence": "medium"
     },
     {
-      "text": "Work on the federal sustainable aviation fuel liftoff report suggested that burning ordinary jet fuel and paying about $400 a ton for direct air capture credits was about as cheap as using the alternative fuel.",
+      "text": "Biofuels already take up about as much land as Texas, while livestock takes about 50 times that and all agriculture about 75 times.",
+      "kind": "number",
+      "speaker": "Michael Grunwald",
+      "at": "00:21:15",
+      "quote": "are already eating about a Texas worth of the earth",
+      "concepts": [
+        "Indirect Land Use Change"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hamilton says that Twelve, a company her firm works with, makes electrochemical fuel from CO2, water and renewable power with up to a thousand times less water and 30 times less land; these are vendor figures.",
+      "kind": "fact",
+      "speaker": "Katherine Hamilton",
+      "at": "00:21:15",
+      "quote": "they use up to a thousand times less water, 30 times less land",
+      "concepts": [
+        "Sustainable Aviation Fuel"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Work on the federal sustainable aviation fuel liftoff report suggested, as he recalls it, that burning ordinary jet fuel and paying about $400 a ton for direct air capture credits was about as cheap as using the alternative fuel.",
       "kind": "number",
       "speaker": "Jigar Shah",
       "at": "00:22:47",
@@ -223,18 +245,6 @@
       "concepts": [
         "Direct Air Capture",
         "Sustainable Aviation Fuel"
-      ],
-      "confidence": "medium"
-    },
-    {
-      "text": "One acre of solar panels supplies as much energy for driving as about 100 acres of corn ethanol, and electric vehicle efficiency widens the gap to roughly 250 miles for each ethanol mile.",
-      "kind": "number",
-      "speaker": "Michael Grunwald",
-      "at": "00:24:50",
-      "quote": "it would run about 250 miles for every mile of",
-      "concepts": [
-        "Fuel Ethanol",
-        "Electrification"
       ],
       "confidence": "medium"
     },
@@ -251,14 +261,58 @@
       "confidence": "medium"
     },
     {
-      "text": "Biofuels already take up about as much land as Texas, while livestock takes about 50 times that and all agriculture about 75 times.",
+      "text": "One acre of solar panels supplies as much energy for driving as about 100 acres of corn ethanol, and electric vehicle efficiency widens the gap to roughly 250 miles for each ethanol mile.",
       "kind": "number",
       "speaker": "Michael Grunwald",
-      "at": "00:21:15",
-      "quote": "are already eating about a Texas worth of the earth",
+      "at": "00:24:50",
+      "quote": "it would run about 250 miles for every mile of",
+      "concepts": [
+        "Fuel Ethanol",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Farm yield per acre is the main climate lever in agriculture, because a farm that makes less food per acre needs more acres, and that expansion clears forest; low-yield regenerative or local farms can therefore do more climate harm than intensive ones.",
+      "kind": "mechanism",
+      "speaker": "Michael Grunwald",
+      "at": "00:39:18",
+      "quote": "you need to make more food per acre because otherwise you're going to need more acres to make the same amount of food",
       "concepts": [
         "Indirect Land Use Change"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Denmark passed a farm reform that combines a tax on agricultural emissions, the return of about a million acres to nature and public support for higher yields and cleaner technology.",
+      "kind": "fact",
+      "speaker": "Michael Grunwald",
+      "at": "00:48:30",
+      "quote": "a law that's going to require a million acres of Danish farmland to return to nature",
+      "concepts": [
+        "Carbon Price",
+        "Carbon Leakage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Biden administration put $20 billion into climate-smart agriculture, mostly aimed at storing carbon in farm soil through regenerative practices, an idea whose science Grunwald calls terrible.",
+      "kind": "opinion",
+      "speaker": "Michael Grunwald",
+      "at": "00:51:35",
+      "quote": "I think the science on that is terrible",
+      "concepts": [
+        "Carbon Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The lesson from clean energy for food technology is that government paid for research and early deployment before the market was interested, as the $90 billion in the Obama stimulus did, and that failures such as Solyndra have to be accepted as part of it.",
+      "kind": "opinion",
+      "speaker": "Michael Grunwald",
+      "at": "00:53:38",
+      "quote": "so that the market could get more interested",
+      "concepts": [],
       "confidence": "medium"
     },
     {
@@ -274,15 +328,12 @@
       "confidence": "medium"
     },
     {
-      "text": "Denmark passed a farm reform that combines a tax on agricultural emissions, the return of about a million acres to nature and public support for higher yields and cleaner technology.",
-      "kind": "fact",
+      "text": "The United States uses half of its agricultural land for beef, which provides 3% of the country's calories, although beef eaten per person has fallen by a third over 50 years as people switched to chicken.",
+      "kind": "number",
       "speaker": "Michael Grunwald",
-      "at": "00:48:30",
-      "quote": "a law that's going to require a million acres of Danish farmland to return to nature",
-      "concepts": [
-        "Carbon Price",
-        "Carbon Leakage"
-      ],
+      "at": "00:59:16",
+      "quote": "we use half our agricultural land for beef that provides 3% of our calories",
+      "concepts": [],
       "confidence": "medium"
     }
   ],
@@ -327,7 +378,7 @@
       "metric": "Direct air capture credit price used in the comparison with aviation fuel",
       "value": "400",
       "unit": "$/ton",
-      "as_of": "2024",
+      "as_of": null,
       "region": "United States",
       "speaker": "Jigar Shah",
       "at": "00:22:47"
@@ -369,6 +420,15 @@
       "at": "00:46:45"
     },
     {
+      "metric": "Biden administration funding for climate-smart agriculture",
+      "value": "20 billion",
+      "unit": "$",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Michael Grunwald",
+      "at": "00:51:35"
+    },
+    {
       "metric": "Clean energy funding in the Obama stimulus",
       "value": "90 billion",
       "unit": "$",
@@ -376,26 +436,35 @@
       "region": "United States",
       "speaker": "Michael Grunwald",
       "at": "00:53:38"
+    },
+    {
+      "metric": "Beef's share of US agricultural land",
+      "value": "half",
+      "unit": "share",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Michael Grunwald",
+      "at": "00:59:16"
     }
   ],
   "mental_models": [
+    {
+      "name": "Analytical problem, then political problem",
+      "explanation": "Energy mostly knows what works, so its problem is political; food did not yet know what to measure. He draws the order from it: first find out what works, then deploy once policy allows.",
+      "speaker": "Michael Grunwald",
+      "at": "00:07:21"
+    },
+    {
+      "name": "The boundary decides the score",
+      "explanation": "When a subsidy depends on a life cycle model, lobbying moves to what the model may count. The reusable check, an inference from his account: look at the accounting boundary, and who set it, before trusting a carbon intensity number.",
+      "speaker": "Michael Grunwald",
+      "at": "00:18:23"
+    },
     {
       "name": "Land is not free",
       "explanation": "Every acre has a carbon opportunity cost: what it could store or grow if it were not used for this purpose. A fuel or farm practice that looks clean on its own acre can be harmful once the displaced use is counted.",
       "speaker": "Michael Grunwald",
       "at": "00:56:49"
-    },
-    {
-      "name": "The boundary decides the score",
-      "explanation": "When a subsidy depends on a life cycle model, lobbying moves to what the model may count. Check the accounting boundary, and who set it, before trusting a carbon intensity number.",
-      "speaker": "Michael Grunwald",
-      "at": "00:18:23"
-    },
-    {
-      "name": "Analytical problem, then political problem",
-      "explanation": "Energy mostly knows what works, so its problem is political; food did not yet know what to measure. Naming which kind of problem a sector has tells you whether to fund analysis or to push deployment.",
-      "speaker": "Michael Grunwald",
-      "at": "00:07:21"
     }
   ],
   "predictions": [
@@ -410,7 +479,7 @@
   "disagreements": [
     {
       "topic": "Whether crop-based fuels are a climate solution",
-      "position": "They are worse than fossil fuel once the displaced land use is counted, and they should not be subsidized.",
+      "position": "They are worse than fossil fuel once the displaced land use is counted, there are better alternatives, and they should not take up any land.",
       "against": "The corn and soy lobby, the US Department of Agriculture under Secretary Vilsack, and the 2025 budget law",
       "speaker": "Michael Grunwald",
       "at": "00:18:23"

@@ -1,8 +1,8 @@
 {
   "episode_id": "catalyst-2025-08-28-the-mechanics-of-data-center-flexibility",
-  "one_liner": "Emerald AI's Varun Sivaram explains how pausing, slowing or moving AI jobs can cut a data center's load by 25% for a few hours, and says customer contracts and operator trust, more than hardware, decide how far it goes.",
+  "one_liner": "Emerald AI's Varun Sivaram explains how pausing, slowing or moving AI jobs cut a test cluster's load by 25% for three hours, and says the open questions are a new customer contract and the trust of grid operators.",
   "summary": "Shayle Kann asks Varun Sivaram, founder of Emerald AI, how a data center can actually become flexible. They begin with why operators assume the worst. An interconnection study asks whether a 400 MW site could draw its full request on the hottest day with a line out, at any time over seven to ten years. Real use is lower and erratic: training runs ramp by tens or hundreds of megawatts and dip at checkpoints, inference follows daily habits, and a site changes jobs over its life. Because nobody can predict the draw, Sivaram thinks the cautious study is right unless the load is controlled. Backup diesel is limited by air permits, so his firm works on the computing itself. Jobs can be paused, slowed by lowering chip clock speed, given fewer chips, or moved to another site. The difficulty is hitting an exact megawatt limit while keeping each user's performance promise. In a Phoenix test with Oracle, NVIDIA, EPRI and Salt River Project, a GPU cluster cut demand 25% for three hours, and one run reached 40% while still meeting the performance terms. Databricks' chief AI scientist judged that only about 10% of a typical cluster's work cannot be interrupted. The target is 100 to 200 hours a year, which fits the headroom estimate in Tyler Norris's Duke study. Sivaram sees two gates. Customers must accept a contract with mild power caps less than 1% of the time, which he expects because computing is scarce. Operators must see larger demonstrations, backed by an accurate simulator and a failsafe. Later the same tools could shift load weekly or daily.",
-  "why_it_matters": "It turns the general claim that data centers can be flexible into parts that can be checked: which jobs move, by how much, for how long, and who accepts the interruption. Anyone judging a flexible interconnection offer can ask the same questions. Sivaram sells this software and NVIDIA is his largest investor, and the evidence is one cluster test, so the step from a cluster to a whole campus was still unproven at the time.",
+  "why_it_matters": "It turns the general claim that data centers can be flexible into parts that can be checked: which jobs move, by how much, for how long, and who accepts the interruption. Sivaram sells this software, NVIDIA is his largest investor, and Tyler Norris, whose headroom study he relies on, advises his company. The evidence is one cluster test that the partners published themselves, and whole-site operation was still a plan at the time.",
   "signal": 4,
   "pillars": [
     "demand-load-growth",
@@ -72,8 +72,8 @@
       "confidence": "high"
     },
     {
-      "text": "Data centers often use less than their rated capacity because they ramp up over years and keep a buffer; a data hall in an intensive training run may be only about 75% utilized.",
-      "kind": "number",
+      "text": "Data centers often use less than their rated capacity because they ramp up over years and keep a buffer; Sivaram offers 75% use of a data hall during an intensive training run as an illustration, not as a measured figure.",
+      "kind": "mechanism",
       "speaker": "Varun Sivaram",
       "at": "00:07:56",
       "quote": "you may only be utilizing this data hall 75% let's say",
@@ -121,7 +121,7 @@
       "confidence": "high"
     },
     {
-      "text": "The share of data center power lost to cooling and other non-computing uses has fallen from about a third to 10 to 20% in new AI sites, so any large cut in demand now has to come from the computers.",
+      "text": "The share of data center power lost to cooling and other non-computing uses has fallen from about a third to 10 to 20% in newer AI sites, which is why Emerald AI targets the computing load itself.",
       "kind": "number",
       "speaker": "Varun Sivaram",
       "at": "00:05:02",
@@ -133,7 +133,7 @@
       "confidence": "high"
     },
     {
-      "text": "Sivaram says AI power demand has more than doubled every year for several years, because computing demand grows about fourfold a year and outruns gains in chip efficiency.",
+      "text": "Sivaram says power demand from data centers has more than doubled every year for several years, which he presents as an AI trend, because computing demand grows more than fourfold a year and outruns gains in chip efficiency.",
       "kind": "number",
       "speaker": "Varun Sivaram",
       "at": "00:10:54",
@@ -207,7 +207,19 @@
       "confidence": "medium"
     },
     {
-      "text": "Sivaram cites Tyler Norris's study as finding about 100 GW of spare US grid capacity if data centers cut load by around 25% for about two hours at a time, up to 200 hours a year.",
+      "text": "In August 2025 Google announced agreements with two utilities, Michigan Power and the Tennessee Valley Authority, to offer demand response from its data centers by making workloads flexible.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:02:47",
+      "quote": "they've partnered with two utilities, Michigan Power and TVA, to introduce demand response via workload flexibility",
+      "concepts": [
+        "Demand Response",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sivaram cites a study by Tyler Norris, an adviser to his company, as finding about 100 GW of spare US grid capacity if data centers cut load by around 25% for about two hours at a time, up to 200 hours a year. The show notes give 98 GW for a 0.5% cut in yearly load.",
       "kind": "number",
       "speaker": "Varun Sivaram",
       "at": "00:23:09",
@@ -219,6 +231,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Sivaram puts latent US demand from AI data centers at 50 to 100 GW and says it will not get built unless the sites can be flexible, which is why he expects customers to accept terms they refused before.",
+      "kind": "opinion",
+      "speaker": "Varun Sivaram",
+      "at": "00:23:09",
+      "quote": "It's just not going to get built unless you have this capability of flexibility",
+      "concepts": [
+        "Flexible Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "In a 2025 Phoenix test at an Oracle data center, with NVIDIA, EPRI and Salt River Project, a GPU cluster held a 25% power reduction for three hours on representative AI workloads, and one run reached 40% within the performance terms.",
       "kind": "number",
       "speaker": "Varun Sivaram",
@@ -228,7 +252,7 @@
         "Flexible Data Center",
         "Demand Response"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Databricks' chief AI scientist expected only about 10% of the work on a representative cluster to be impossible to pause or delay, which leaves most of the load available for some adjustment.",
@@ -239,6 +263,17 @@
       "concepts": [
         "Temporal Flexibility",
         "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Computing flexibility can be combined with a limited amount of batteries, so that much of a data center's consumption goes offline for a short time.",
+      "kind": "mechanism",
+      "speaker": "Varun Sivaram",
+      "at": "00:28:48",
+      "quote": "You can get computational load flexibility alongside let's say some limited deployment of batteries",
+      "concepts": [
+        "Flexible Data Center"
       ],
       "confidence": "medium"
     },
@@ -255,7 +290,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Even latency-sensitive AI services can move some work within about 500 miles for less than 1% of the year, because the added delay is under 50 milliseconds.",
+      "text": "Sivaram says the head of one AI company with a very latency-sensitive product, an interactive world model, could accept moving some work within about 500 miles for less than 1% of the year, because the added delay is under 50 milliseconds.",
       "kind": "number",
       "speaker": "Varun Sivaram",
       "at": "00:30:17",
@@ -378,11 +413,11 @@
   ],
   "predictions": [
     {
-      "text": "Emerald AI will reach commercial scale, with whole data centers able to flex their power, in early 2026.",
+      "text": "Emerald AI plans to reach commercial scale, with whole data centers able to flex their power, early in 2026.",
       "speaker": "Varun Sivaram",
       "at": "00:33:22",
       "quote": "we at Emerald AI plan to hit commercial scale early next year",
-      "deadline": "2026-06-30"
+      "deadline": "2026"
     },
     {
       "text": "Data centers will grow from about 4% of US electricity use in 2025 to 12% by the end of the decade.",
@@ -392,7 +427,7 @@
       "deadline": "2030-12-31"
     },
     {
-      "text": "AI data centers could reach as much as 25% of US electricity load by 2035 and become the country's largest user.",
+      "text": "AI data centers could reach 50 GW or more and as much as 25% of US electricity load by 2035 and beyond, becoming by far the country's largest user.",
       "speaker": "Varun Sivaram",
       "at": "00:27:00",
       "quote": "to 25% of American load by 2035 and beyond",
@@ -505,6 +540,7 @@
     "Does the 25% reduction hold for a whole campus with paying customers, and not only for a test cluster?",
     "What penalty applies when a flexible data center misses its megawatt limit in a real emergency?",
     "How many AI customers have signed contracts that allow power caps, and at what discount?",
-    "How much of a data center's load would need batteries or on-site generation to cover the part that cannot be paused?"
+    "How much of a data center's load would need batteries or on-site generation to cover the part that cannot be paused?",
+    "Which limit applies to the power caps? Sivaram speaks of less than 1% of the time and also of up to 200 hours a year, which is more than 2% of a year."
   ]
 }

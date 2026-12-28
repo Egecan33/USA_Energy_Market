@@ -1,8 +1,8 @@
 {
   "episode_id": "catalyst-2026-02-19-the-rise-of-grid-power-electronics",
-  "one_liner": "Heron Power's Drew Baglino argues that silicon carbide, scaled up by electric cars, now makes solid-state transformers practical at grid voltage, replacing passive equipment at solar plants, data centers and substations.",
-  "summary": "Shayle Kann, an investor in the company, interviews Drew Baglino, a 17-year Tesla veteran who founded Heron Power to build solid-state transformers. Baglino starts with physics. Everything on one circuit affects everything else unless a device in the middle decouples the flow, and power electronics are that device. They improved for five decades in voltage, current and switching speed, first in motor drives and DC links, then in consumer electronics, solar inverters and cars. Silicon carbide was a tiny business in 2010; electric vehicles scaled it because a slightly costlier inverter saved much more in battery. The grid missed this. It still runs on slow mechanical switches and fixed-ratio transformers, many from the 1970s. The two then explain why transformers remain scarce: demand has more than doubled since 2019, a possible efficiency rule and tariffs made factory investment risky, and incumbents remember past busts. Heron's product moves the transformer from 60 Hz to about 100 kHz, which shrinks it 50 to 100 times and puts control on both sides. At solar and battery sites that removes the step-up transformer and much of the protection gear, and splits the plant into blocks of 100 to 200 kW, so a fault costs little. Baglino claims a 5 to 6 percent gain in project value. In data centers the device would go from 34 kV straight to 800 volts DC at the rack and remove about 70 percent of the electrical equipment, which matters most because electricians and time are scarce. On the utility grid he expects it to bundle functions now bought separately, such as voltage correction and fault isolation, and to raise the use of existing wires, which he calls the route to lower rates.",
-  "why_it_matters": "It explains why a transformer shortage has lasted six years and what would have to be true for a different device to end it. The useful part for an analyst is the split between markets: reliability and simpler maintenance sell the device to solar and storage owners, labor and floor space sell it to data centers, and utilization is the longer-term utility case. Baglino sells the product and Kann has invested in it, so cost, efficiency and value figures are vendor claims without field data yet.",
+  "one_liner": "Heron Power's Drew Baglino argues that silicon carbide, scaled up by electric cars, now makes solid-state transformers practical at grid voltage, able to replace passive equipment at solar plants, data centers and substations.",
+  "summary": "Shayle Kann, an investor in the company, interviews Drew Baglino, a 17-year Tesla veteran who founded Heron Power to build solid-state transformers. Baglino starts with physics. Everything on one circuit affects everything else unless a device in the middle decouples the flow, and power electronics are that device. They improved for four or five decades in voltage, current and switching speed, first in motor drives and DC links, then in consumer electronics, solar inverters and cars. Silicon carbide was a tiny business in 2010; electric vehicles scaled it because a slightly costlier inverter saved much more in battery. The grid missed this. It still runs on slow mechanical switches and fixed-ratio transformers, many from the 1970s. The two then explain why transformers remain scarce: demand has more than doubled since 2019, a possible efficiency rule and tariffs made factory investment risky, and incumbents remember past busts. Heron's product moves the transformer from 60 Hz to about 100 kHz, which shrinks it 50 to 100 times and puts control on both sides. At solar and battery sites that removes the medium-voltage transformer on each inverter skid and some of the protection gear, and splits the plant into blocks of 100 to 200 kW, so a fault costs little. Baglino claims a 5 to 6 percent gain in project value, after Kann warns that the better device does not always win in electricity. In data centers the device would go from 34 kV straight to 800 volts DC at the rack and remove about 70 percent of the electrical equipment, which matters most because electricians and time are scarce. On the utility grid he expects it to bundle functions now bought separately, such as voltage correction and fault isolation, and to raise the use of existing wires, which he calls the route to lower rates.",
+  "why_it_matters": "It explains why the transformer shortage that began in the Covid period has not cleared. The useful part for an analyst is the split between markets: reliability and simpler maintenance sell the device to solar and storage owners, labor and floor space sell it to data centers, and utilization is the longer-term utility case. Baglino sells the product and Kann has invested in it, so cost, efficiency and value figures are vendor claims, and no field data was offered on air.",
   "signal": 4,
   "pillars": [
     "grid-fundamentals",
@@ -62,7 +62,7 @@
   ],
   "claims": [
     {
-      "text": "On an electric grid everything connected to one circuit affects everything else on it almost instantly, unless a device in the middle decouples the flow. Power electronics are that device: they start and stop current many thousands of times per second.",
+      "text": "On an electric grid everything connected to one circuit affects everything else on it almost instantly, unless a device in the middle decouples the flow. Power electronics are that device: modern ones can start and stop current up to millions of times per second.",
       "kind": "mechanism",
       "speaker": "Drew Baglino",
       "at": "00:05:36",
@@ -173,7 +173,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Established transformer makers are expanding cautiously, by about two times instead of five, because past boom and bust cycles taught them that an undersupplied market pays better than an oversupplied one.",
+      "text": "Established transformer makers are expanding cautiously, loosely by two times rather than five in Kann's telling, because past boom and bust cycles taught them that an undersupplied market pays better than an oversupplied one.",
       "kind": "mechanism",
       "speaker": "Shayle Kann",
       "at": "00:26:21",
@@ -200,6 +200,17 @@
       "speaker": "Drew Baglino",
       "at": "00:34:36",
       "quote": "if you have a fault, you only lose like 100 kilowatts",
+      "concepts": [
+        "Solid-State Transformer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Being technically better does not decide what wins in electricity, so a new grid device has to be judged by the net outcome customers care about, which for solar and storage Kann thinks is reliability first.",
+      "kind": "opinion",
+      "speaker": "Shayle Kann",
+      "at": "00:36:11",
+      "quote": "better isn't always what wins in the electricity market",
       "concepts": [
         "Solid-State Transformer"
       ],
@@ -287,6 +298,15 @@
         "Revenue Requirement"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Electrical circuits can oscillate when a change is not damped. Resonant converters use that behavior for more efficient switching, but on a grid the oscillations can end in instability, which Baglino says is what happened in Spain.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:49:56",
+      "quote": "you can get oscillations that end up with grids going unstable like what happened in Spain",
+      "concepts": [],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -298,6 +318,15 @@
       "region": "United States",
       "speaker": "Shayle Kann",
       "at": "00:02:19"
+    },
+    {
+      "metric": "Growth in demand for power transformers since 2019",
+      "value": "over 100 (more than double)",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Baglino",
+      "at": "00:22:32"
     },
     {
       "metric": "Growth in demand for generation step-up transformers since 2019",
@@ -322,7 +351,7 @@
       "value": "99 to 99.3",
       "unit": "percent",
       "as_of": "2026",
-      "region": "United States",
+      "region": null,
       "speaker": "Drew Baglino",
       "at": "00:23:47"
     },
@@ -331,7 +360,7 @@
       "value": "about 97 to 97.5",
       "unit": "percent",
       "as_of": "2026",
-      "region": "United States",
+      "region": null,
       "speaker": "Drew Baglino",
       "at": "00:33:28"
     },
@@ -340,7 +369,7 @@
       "value": "97.5 to 98",
       "unit": "percent",
       "as_of": "2026",
-      "region": "United States",
+      "region": null,
       "speaker": "Drew Baglino",
       "at": "00:36:11"
     },
@@ -349,9 +378,18 @@
       "value": "1 to 1.4",
       "unit": "percent per year",
       "as_of": "2026",
-      "region": "United States",
+      "region": null,
       "speaker": "Drew Baglino",
       "at": "00:38:03"
+    },
+    {
+      "metric": "Heron's claimed efficiency gain over inverter plus transformer",
+      "value": "about 1",
+      "unit": "percentage point",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Drew Baglino",
+      "at": "00:39:22"
     },
     {
       "metric": "Claimed project value gain from Heron's converter",
@@ -375,7 +413,7 @@
   "mental_models": [
     {
       "name": "A consumer market scales the part, the grid inherits it",
-      "explanation": "Utilities rarely pay for early versions of a component. A bigger, faster market such as electric cars carries it down the cost curve, and the grid case opens once voltage and price cross a threshold.",
+      "explanation": "A bigger market such as electric cars builds the supply chain for a component first, and higher-voltage versions for grid use follow. Silicon carbide went from LEDs to 600-volt car devices to grid equipment this way.",
       "speaker": "Drew Baglino",
       "at": "00:13:59"
     },
@@ -387,9 +425,15 @@
     },
     {
       "name": "Undersupply suits incumbents",
-      "explanation": "Producers scarred by past busts expand to what they are certain to sell. Each is better off in a tight market, so shortages in mature equipment last longer than demand forecasts suggest.",
+      "explanation": "Producers scarred by past busts expand to what they are certain to sell. Each is better off in a tight market, so by the time new capacity arrives demand has moved up again.",
       "speaker": "Shayle Kann",
       "at": "00:26:21"
+    },
+    {
+      "name": "Fixed river split against a controllable one",
+      "explanation": "Today's grid is like a river whose branches always split in the same proportion: 100 units become 10 and 90, 200 become 20 and 180. Power electronics let the operator choose any split.",
+      "speaker": "Drew Baglino",
+      "at": "00:46:55"
     }
   ],
   "predictions": [
@@ -461,7 +505,7 @@
     },
     {
       "name": "Transformer Lead Time",
-      "definition": "The wait between ordering and receiving a transformer, stretched to years since 2020 by load growth, replacement demand and limited factory and steel capacity.",
+      "definition": "The wait between ordering and receiving a transformer, stretched since the Covid period by load growth, replacement demand and limited factory and steel capacity.",
       "aliases": [
         "transformer shortage"
       ]

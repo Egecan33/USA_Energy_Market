@@ -1,0 +1,416 @@
+{
+  "doc_id": "doe-2025-large-load-directive",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "The Energy Secretary proposes that FERC assert jurisdiction over loads above 20 MW that connect directly to transmission, with generator-style studies and 100% responsibility for assigned network upgrades.",
+  "summary": "In a letter dated October 23, 2025, Energy Secretary Chris Wright uses section 403 of the DOE Organization Act to send FERC an advance notice of proposed rulemaking (ANOPR) on large load interconnection. He concedes that FERC has historically not exerted jurisdiction over load interconnections, but says it is his view that connecting large loads directly to the interstate transmission system falls squarely within it. He asks for final action no later than April 30, 2026.\n\nThe ANOPR first traces open access from Order No. 888 through generator interconnection in Orders No. 2003, 845 and 2023. It then argues that large loads now need standardized procedures and agreements too, and gives four legal grounds: load interconnection is a critical component of open access transmission service; it is a practice directly affecting wholesale rates; the proposal leaves retail sales and generation siting to the States; and a contrary view would conflict with the Federal Power Act's core purposes.\n\nFourteen principles follow. The reforms would cover new loads above 20 MW, and hybrid facilities whose load is above 20 MW, connected directly to transmission. Load and hybrids would be studied with generation where practicable, post standardized deposits, face readiness rules and withdrawal penalties, and be responsible for 100% of the network upgrades assigned to them. Hybrids would be studied on requested injection and withdrawal rights. Curtailable loads, and hybrids that are curtailable and dispatchable, would get expedited studies. An existing generator that partly suspends to serve a co-located load would first need a reliability study.\n\nMuch is left open for comment: the threshold itself, upgrade crediting, penalties, a 60-day study target, resource adequacy and the transition for loads already in study. The document is a proposal and contains no cost or bill estimates.",
+  "why_it_matters": "This is the primary text of DOE's position on who governs large load interconnection. By the letter's own account FERC has not historically exerted this jurisdiction, so the principles serve as a checklist against which any later FERC rule, RTO filing or utility tariff can be compared: threshold, study method, upgrade cost, transmission and ancillary charges, and treatment of co-located generation.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "transmission-interconnection",
+    "regulation-institutions"
+  ],
+  "question": "Should FERC assert jurisdiction over the interconnection of large loads to the interstate transmission system, and on what principles should it standardize that process?",
+  "method": "Read all 16 pages: a two-page cover letter from the Secretary and a 14-page ANOPR. It is a legal and policy proposal, built on the Federal Power Act, FERC orders and Supreme Court precedent, that sets out 14 principles and requests comment. It contains no dataset, modelling or cost estimate; its demand growth statements cite NERC's 2024 Long-Term Reliability Assessment and a July 2025 DOE report. Page numbers here are the extracted text's page markers; the ANOPR's own page numbers run two lower.",
+  "findings": [
+    {
+      "text": "On October 23, 2025 the Energy Secretary directed FERC, under section 403 of the DOE Organization Act, to initiate rulemaking procedures on large load interconnection and to consider an attached ANOPR. He asked for final action no later than April 30, 2026. The letter cites 42 U.S.C. 7173(b), under which FERC must consider and take final action on a Secretary's proposal within the reasonable time limits the Secretary sets.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "forward to your consideration and final action (no later than April 30, 2026)",
+      "concepts": [
+        "Section 403 Proposal",
+        "Large Load Interconnection"
+      ]
+    },
+    {
+      "text": "The Secretary acknowledges that FERC has historically not exerted jurisdiction over load interconnections. His stated view is that interconnecting large loads directly to the interstate transmission system, to access that system and the electricity transmitted over it, falls squarely within FERC's jurisdiction. This is DOE's legal position, not a court or FERC ruling.",
+      "kind": "opinion",
+      "page": 1,
+      "quote": "Historically, the Commission has\nnot exerted jurisdiction over load interconnections. It is my view that the interconnection\nof large loads directly to the interstate transmission system",
+      "concepts": [
+        "Large Load Interconnection",
+        "Federal-State Jurisdictional Divide"
+      ]
+    },
+    {
+      "text": "The ANOPR rests the need for reform on demand growth. Citing NERC's 2024 Long-Term Reliability Assessment (updated July 2025), it says US demand growth is higher than at any point in the past two decades. It names home and vehicle electrification as drivers too, but singles out large commercial and industrial load, most notably data centers, whose size and connection speed, NERC says, present unique challenges for forecasting and system planning. The document gives no MW or percentage growth figure.",
+      "kind": "fact",
+      "page": 4,
+      "quote": "now higher than at any point in the past two decades",
+      "concepts": [
+        "Load Growth",
+        "Large Load",
+        "Long-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "Proposed scope: new loads greater than 20 MW, and hybrid facilities (load sharing a point of interconnection with new or existing generation) where the load is greater than 20 MW. The figure mirrors FERC's threshold for large generators. Only interconnections made directly to transmission facilities would be covered, using FERC's seven-factor test to separate transmission from local distribution. DOE seeks comment on other thresholds and on whether a threshold is needed at all.",
+      "kind": "fact",
+      "page": 12,
+      "quote": "should only apply to new loads greater than 20 MW and, for hybrid facilities, where the",
+      "concepts": [
+        "Large Load",
+        "Large Load Interconnection",
+        "Co-Location",
+        "Seven-Factor Test"
+      ]
+    },
+    {
+      "text": "DOE offers four legal grounds for FERC jurisdiction: (1) large load interconnection, like generator interconnection, is a critical component of open access transmission service; (2) it is a practice directly affecting FERC-jurisdictional wholesale rates; (3) the proposal does not impinge on States' authority over retail sales; and (4) a contrary view would conflict with the Federal Power Act's core purposes, because a large load connects in order to obtain transmission service.",
+      "kind": "opinion",
+      "page": 11,
+      "quote": "There are at least four legal justifications for the Commission's jurisdiction over\n\nsuch interconnections.",
+      "concepts": [
+        "Affecting Jurisdiction",
+        "Federal-State Jurisdictional Divide",
+        "Undue Discrimination",
+        "Large Load Interconnection"
+      ]
+    },
+    {
+      "text": "The ANOPR draws a line around state authority. It says the proposal exerts no jurisdiction over retail sales to a large load, even when that load is an end-use customer, and that nothing in it governs the siting, expansion or modification of generation, which stays with the States under section 201(b)(1) of the Federal Power Act.",
+      "kind": "opinion",
+      "page": 11,
+      "quote": "the proposal does not exert jurisdiction over any retail sales to the\n\nlarge load.",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Large Load Interconnection"
+      ]
+    },
+    {
+      "text": "The ANOPR quotes both sides of New York v. FERC (2002). The Supreme Court said the Federal Power Act authorizes FERC jurisdiction over interstate transmission whether the power goes to a reseller or directly to a consumer. It also held that, even assuming FERC has authority over the transmission component of bundled retail sales, it had discretion to decline that jurisdiction in Order No. 888, partly because the jurisdictional issues were complicated. The broader view the ANOPR quotes, that Congress granted FERC jurisdiction over all interstate transmission without qualification, comes from Justice Thomas's partial dissent, joined by Justices Scalia and Kennedy.",
+      "kind": "fact",
+      "page": 6,
+      "quote": "nevertheless conclude that the agency had discretion to decline to assert such jurisdiction",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Functional Unbundling",
+        "Open Access Transmission Tariff"
+      ]
+    },
+    {
+      "text": "Principle 3: to the extent practicable, load and hybrid facilities should be studied together with generating facilities. DOE's reasoning is that siting a large load at or near a new generator's point of interconnection could reduce the network upgrades that either would need alone.",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "loads and generating facilities and thereby minimize the need for costly network",
+      "concepts": [
+        "Co-Location",
+        "Network Upgrade",
+        "Point of Interconnection",
+        "Large Load Interconnection"
+      ]
+    },
+    {
+      "text": "Principle 4: load and hybrid facilities should be subject to standardized study deposits, readiness requirements and withdrawal penalties, as generators are. The stated purpose is to deter speculative projects and give transmission providers better information for demand forecasts. DOE asks how far the existing generator rules can be adopted and whether further commitments or financial penalties are appropriate.",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "provisions deter speculative projects and provide transmission providers with more useful",
+      "concepts": [
+        "Speculative Load",
+        "Commercial Readiness Deposit",
+        "Withdrawal Penalty",
+        "Long-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "Principles 5 and 6: a hybrid facility should be studied on the injection and withdrawal rights it requests. In the ANOPR's example, a 500 MW load paired with a 600 MW generator may seek no withdrawal rights and 100 MW of injection rights. DOE says this gives an incentive to co-locate with new generation. The hybrid must install system protection that prevents unauthorized injections or withdrawals above those rights. DOE seeks comment on technical minimums and on whether and how to penalize violations.",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "and a 600 MW generating facility may seek no withdrawal rights and 100 MW of",
+      "concepts": [
+        "Co-Location",
+        "Injection and Withdrawal Rights",
+        "Large Load Interconnection"
+      ]
+    },
+    {
+      "text": "Principle 7 trades speed for control. Interconnection studies should be expedited for large loads that agree to be curtailable and for hybrids that agree to be curtailable and dispatchable, provided the system operator's control is sufficient to integrate the facility into operations and planning. DOE asks whether a serial study process should be used and whether such studies can be completed in 60 days; the 60 days is a question for comment, not a proposed deadline.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "hybrid facilities that agree to be curtailable and dispatchable should be expedited.",
+      "concepts": [
+        "Load Flexibility",
+        "Non-Firm Load Service",
+        "Serial Interconnection Study",
+        "Large Load Interconnection"
+      ]
+    },
+    {
+      "text": "Principle 8: load and hybrid facilities should be responsible for 100% of the network upgrades assigned to them through interconnection studies. DOE leaves open whether those costs should be offset through a crediting mechanism and over how many years. Principle 9 adds that an interconnection customer that is not the transmission owner should have the same, or an equivalent, option to build that generator customers have.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "load and hybrid facilities should be responsible for 100% of the network\n\nupgrades that they are assigned through the interconnection studies.",
+      "concepts": [
+        "Network Upgrade",
+        "Participant Funding",
+        "Transmission Cost Allocation"
+      ]
+    },
+    {
+      "text": "Principle 10 covers existing plants that turn to co-located load. A generator seeking a partial suspension to serve a new load at the same site must go through an SSR/RMR-type reliability study covering conditions, including forecasted load growth, at least three years after the proposed suspension date. The suspension could proceed only after any needed upgrades are in service, and the generating facility would be responsible for those upgrades. DOE invites comment on whether and how resource adequacy should be considered.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "conditions, including forecasted load growth, at least three years after the proposed\n\nsuspension date.",
+      "concepts": [
+        "Reliability Must-Run",
+        "Co-Location",
+        "Network Upgrade",
+        "Resource Adequacy"
+      ]
+    },
+    {
+      "text": "Principles 11 and 12 use two different billing bases, both applied to the utility serving the load. Transmission service would be charged on withdrawal rights. Ancillary services would be charged on peak demand with no consideration of co-located generation, while that co-located generation would be fully compensated for the ancillary services it provides.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "responsible for ancillary services based on peak demand, without consideration of any\n\nco-located generation.",
+      "concepts": [
+        "Ancillary Service",
+        "Co-Location",
+        "Injection and Withdrawal Rights",
+        "Transmission Cost Allocation"
+      ]
+    },
+    {
+      "text": "The closing principles leave implementation open. DOE seeks comment on transition plans, including for large loads already being studied. Utilities serving large loads must meet NERC standards and open access tariff provisions, and NERC should review whether new registration categories or new or modified standards are needed. The ANOPR adds that it is not intended to discourage public utilities from making their own section 205 filings on these issues.",
+      "kind": "fact",
+      "page": 16,
+      "quote": "This proposal is not intended in any way to discourage public utilities from\n\nmaking filings to address these and similar issues under FPA section 205.",
+      "concepts": [
+        "Section 205 Filing Right",
+        "Large Load Interconnection",
+        "Bulk Electric System"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Load as the mirror image of generation",
+      "explanation": "The ANOPR takes the tools FERC built for generators (a 20 MW threshold, standardized procedures, deposits, readiness rules, withdrawal penalties, option to build) and applies them to load. Reading each principle next to its generator counterpart shows what is carried over and what is left as a question."
+    },
+    {
+      "name": "Study the rights, not the nameplate",
+      "explanation": "For a site that combines load and generation, the relevant size is what it may inject into or withdraw from the grid. A 500 MW load with a 600 MW generator can present as 100 MW of injection, provided protection equipment enforces the limit."
+    },
+    {
+      "name": "Speed in exchange for control",
+      "explanation": "A large load that accepts curtailment, or a hybrid that accepts curtailment and dispatch, earns a faster study because the operator can rely on controlling it in operations and planning."
+    }
+  ],
+  "limitations": [
+    "This is a proposal by the Energy Secretary for FERC to consider. It is not a FERC rule, it records no FERC decision, and the letter cites DOE procedures stating that such proposals are not final agency action.",
+    "It is advocacy for a wider federal role written by the agency that wants it, and the letter ties it to the Administration's goals of reviving domestic manufacturing and driving American AI innovation (p. 2). The jurisdictional grounds are asserted in a few paragraphs, and the document itself notes that FERC has not exerted this jurisdiction before and that the Supreme Court left FERC discretion to decline jurisdiction over bundled retail transmission.",
+    "There are no estimates of cost, bill impact, MW affected or study time saved. The claim that joint studies minimize costly upgrades is reasoning, not measured evidence.",
+    "Several central terms are not specified, such as how peak demand would be measured for ancillary charges or what level of operator control is sufficient for an expedited study.",
+    "The extracted text is a scan with recognition errors, and footnotes 5, 6 and 8 are missing from it."
+  ],
+  "implications": [
+    "Compare any later FERC action, RTO filing or large load tariff with the 14 principles one by one, and separate what DOE proposed from what it only asked about.",
+    "Under these principles the 20 MW line, a direct transmission connection and new status decide coverage, so a load connected at distribution level or already in service would appear to fall outside the proposed scope.",
+    "Co-located projects would need to look at three separate items: requested injection and withdrawal rights, transmission charges based on withdrawal rights, and ancillary charges based on peak demand without credit for on-site generation.",
+    "Existing generators considering a partial suspension to serve on-site load would face a reliability study and responsibility for resulting upgrades before the change could proceed."
+  ],
+  "concepts": [
+    "Section 403 Proposal",
+    "Large Load",
+    "Large Load Interconnection",
+    "Federal-State Jurisdictional Divide",
+    "Affecting Jurisdiction",
+    "Undue Discrimination",
+    "Open Access Transmission Tariff",
+    "Functional Unbundling",
+    "Seven-Factor Test",
+    "Generator Interconnection",
+    "Large Generator Interconnection Procedures",
+    "Large Generator Interconnection Agreement",
+    "Co-Location",
+    "Injection and Withdrawal Rights",
+    "Point of Interconnection",
+    "Network Upgrade",
+    "Participant Funding",
+    "Transmission Cost Allocation",
+    "Commercial Readiness Deposit",
+    "Withdrawal Penalty",
+    "Speculative Load",
+    "Load Flexibility",
+    "Non-Firm Load Service",
+    "Serial Interconnection Study",
+    "Reliability Must-Run",
+    "Resource Adequacy",
+    "Ancillary Service",
+    "Section 205 Filing Right",
+    "Bulk Electric System",
+    "Load Growth",
+    "Long-Term Load Forecast"
+  ],
+  "new_concepts": [
+    {
+      "name": "Seven-Factor Test",
+      "definition": "FERC's test from Order No. 888 for identifying local distribution facilities by a facility's primary function, used to separate them from FERC-jurisdictional transmission.",
+      "aliases": [
+        "seven factor test"
+      ]
+    },
+    {
+      "name": "Injection and Withdrawal Rights",
+      "definition": "The maximum power a facility is entitled to inject into or withdraw from the transmission system, which can be far below the nameplate size of the co-located generation and load behind it.",
+      "aliases": [
+        "withdrawal rights",
+        "injection rights"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "US Supreme Court",
+      "kind": "organization"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "David Rosner",
+      "kind": "person"
+    },
+    {
+      "name": "Laura Swett",
+      "kind": "person"
+    },
+    {
+      "name": "Lindsay See",
+      "kind": "person"
+    },
+    {
+      "name": "Judy Chang",
+      "kind": "person"
+    },
+    {
+      "name": "Large Load Interconnection Rulemaking",
+      "kind": "law"
+    },
+    {
+      "name": "Department of Energy Organization Act",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act Section 205",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act Section 215",
+      "kind": "law"
+    },
+    {
+      "name": "New York v. FERC",
+      "kind": "law"
+    },
+    {
+      "name": "FERC v. Electric Power Supply Association",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 888",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2003",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 845",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "2024 Long-Term Reliability Assessment",
+      "author": "North American Electric Reliability Corporation",
+      "year": 2024
+    },
+    {
+      "title": "DOE Final EO Report (July 7, 2025)",
+      "author": "U.S. Department of Energy",
+      "year": 2025
+    },
+    {
+      "title": "New York v. FERC, 535 U.S. 1",
+      "author": "Supreme Court of the United States",
+      "year": 2002
+    },
+    {
+      "title": "FERC v. Electric Power Supply Association, 136 S.Ct. 760",
+      "author": "Supreme Court of the United States",
+      "year": 2016
+    },
+    {
+      "title": "Order No. 888, Promoting Wholesale Competition Through Open Access Non-Discriminatory Transmission Services by Public Utilities",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 1996
+    },
+    {
+      "title": "Order No. 2003, Standardization of Generator Interconnection Agreements and Procedures",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2003
+    },
+    {
+      "title": "Order No. 845, Reform of Generator Interconnection Procedures and Agreements",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2018
+    },
+    {
+      "title": "Order No. 2023, Improvements to Generator Interconnection Procedures and Agreements",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2023
+    },
+    {
+      "title": "Order No. 1920, Building for the Future Through Electric Regional Transmission Planning and Cost Allocation",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2024
+    },
+    {
+      "title": "Tennessee Power Co., 90 FERC 61,238",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2000
+    },
+    {
+      "title": "California Pacific Electric Co., 133 FERC 61,018",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2010
+    }
+  ],
+  "open_questions": [
+    "Is 20 MW the right threshold for load, and is any threshold necessary (paragraph 19)?",
+    "Should the 100% upgrade responsibility be offset by credits, and over how many years (paragraph 25)?",
+    "Can expedited studies for curtailable loads and curtailable, dispatchable hybrids be completed in 60 days, and should they run serially (paragraph 24)?",
+    "How should penalties for unauthorized injections or withdrawals be designed and allocated to other transmission customers (paragraph 23)?",
+    "How would a hybrid with no withdrawal rights contribute to transmission cost if service is charged on withdrawal rights (paragraphs 22 and 28)? The document does not address this directly.",
+    "Whether and how should resource adequacy be considered when an existing generator partly suspends to serve co-located load (paragraph 27)?",
+    "What transition would apply to large loads already being studied (paragraph 30)?"
+  ]
+}

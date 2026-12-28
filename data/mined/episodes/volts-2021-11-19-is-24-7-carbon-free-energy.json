@@ -1,8 +1,8 @@
 {
   "episode_id": "volts-2021-11-19-is-24-7-carbon-free-energy",
-  "one_liner": "David Roberts weighs hourly clean energy matching against buying where it cuts most carbon, and finds that matching saves less now but may do more to build clean firm power and local political pressure.",
-  "summary": "David Roberts reads the second of a series of essays on 24/7 carbon-free energy, the practice of matching consumption with clean generation in every hour. He starts from the market it would replace. Annual renewable energy certificates let a buyer claim 100% renewable power without regard to time; hourly certificates would carry a time stamp and in the end an estimate of avoided carbon. He then sets out the main objection. Carbon has the same effect wherever it is emitted, so a buyer who wants the largest cut should pay for clean energy on the dirtiest grid. This goal is called emissionality, and it differs from covering one's own hours. Two companies can trade spare solar and wind certificates and both improve their scores with nothing built. A battery run to match hours can even raise emissions if it charges when a fossil plant is on the margin. The rest is the defense. Following Jesse Jenkins of Princeton, Roberts compares the debate to a carbon tax against industrial policy: chasing the cheapest tons leaves untouched the gaps that wind and solar cannot fill, which Melissa Lott puts at eight to fourteen days. Buyers of hourly power pay for clean firm and long-duration technology early and make it cheaper for others. Google and Microsoft add a political reason, since a company tied to its local grid has cause to lobby utilities and regulators there. He ends with a middle path that Microsoft describes, which uses emissionality within each grid where it operates, and with other values, such as environmental justice, that buyers now weigh as well.",
-  "why_it_matters": "This is an early and clear statement of the argument that still divides Scope 2 accounting and corporate procurement: hourly matching against avoided emissions. The industrial policy analogy explains why large buyers accepted a costlier target. It is from 2021 and predates the federal hydrogen rules and later modeling, and the corporate views come from companies that had already chosen their strategy.",
+  "one_liner": "David Roberts weighs hourly clean energy matching against buying where it cuts most carbon: matching saves less carbon now, but its defenders say it builds clean firm power and local political pressure.",
+  "summary": "David Roberts reads the second of a series of essays on 24/7 carbon-free energy, the practice of matching consumption with clean generation in every hour. He starts from the market it would replace. Annual renewable energy certificates let a buyer claim 100% renewable power without regard to time; hourly certificates would carry a time stamp and in the end an estimate of avoided carbon. He then sets out the main objection. Carbon has the same effect wherever it is emitted, so a buyer who wants the largest cut should pay for clean energy on the dirtiest grid. This goal is called emissionality, and it differs from covering one's own hours. Two companies can trade spare solar and wind certificates and both improve their scores with nothing built. A battery run to match hours can even raise emissions if it charges when a fossil plant is on the margin. Nobody had yet modeled how far the two goals diverge. The rest is the defense. Following Jesse Jenkins of Princeton, Roberts compares the debate to a carbon tax against industrial policy: chasing the cheapest tons leaves untouched the gaps that wind and solar cannot fill, which Melissa Lott puts at eight to fourteen days. Buyers of hourly power pay for clean firm and long-duration technology early and make it cheaper for others. Google and Microsoft add a political reason, since a company tied to its local grid has cause to lobby utilities and regulators there. He ends with a middle path that Microsoft describes, which uses emissionality within each grid where it operates, and with other values, such as environmental justice, that buyers now weigh as well.",
+  "why_it_matters": "This is an early and clear statement of a debate in corporate clean energy buying: hourly matching against avoided emissions. The industrial policy analogy explains why some large buyers accept a target that costs more per ton. It is from 2021, Roberts leaves his conclusions to a later post, and most of the defense comes from people with a stake in it: Google and Microsoft had already chosen their strategies, and Jenkins helped model the approach.",
   "signal": 4,
   "pillars": [
     "environmental-markets",
@@ -100,7 +100,7 @@
       "confidence": "high"
     },
     {
-      "text": "Certificates bought together with power under long-term contracts are the most likely to get new clean projects built, but most organizations cannot sign such contracts and are left with unbundled certificates.",
+      "text": "Certificates bought together with power under long-term contracts are the most likely to get new clean projects built, but most organizations cannot sign such contracts and are left with unbundled certificates, says Toby Ferenczi, founder of the certificate group EnergyTag.",
       "kind": "mechanism",
       "speaker": "David Roberts",
       "at": "00:05:31",
@@ -126,7 +126,7 @@
       "confidence": "high"
     },
     {
-      "text": "Mark Dyson of RMI explained that a battery run for hourly matching charges when its owner has spare renewable power, but a fossil plant is usually the marginal unit on the grid at that time, so charging raises emissions.",
+      "text": "Mark Dyson of RMI explained that a battery run for hourly matching charges when its owner has spare renewable power, but in most grids a fossil plant is usually the marginal unit, so charging raises emissions in that hour.",
       "kind": "mechanism",
       "speaker": "David Roberts",
       "at": "00:07:45",
@@ -148,6 +148,18 @@
         "Marginal Emissions Rate"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "By definition, a buying strategy built around emissionality cuts more emissions than one built around any other goal, but as of November 2021 nobody had modeled how far it and hourly matching diverge or how often matching fails to cut emissions.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:08:46",
+      "quote": "Nobody has yet modeled exactly how much these two strategies would diverge",
+      "concepts": [
+        "Emissionality",
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Average hourly emission rates are easier to calculate and help a company's own score, while marginal rates at each grid node show which purchases cut the most carbon in the short term.",
@@ -199,6 +211,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Google describes three parts to its 24/7 goal: contracting for its own carbon-free supply, advancing demand-side and supply-side technology, and arguing for clean energy policy before state commissions and legislatures.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:15:26",
+      "quote": "it's not a win if the only way we get to 24-7 in each place is by transacting",
+      "concepts": [
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
       "text": "Hourly matching ties a company to its local grid, since a cleaner grid lowers what it must buy itself, so it has reason to press utilities, commissions and legislatures for clean energy.",
       "kind": "mechanism",
       "speaker": "David Roberts",
@@ -232,6 +255,17 @@
         "Hourly Matching"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Buyers also weigh values other than carbon: Salesforce built a procurement matrix that scores projects on equity, land use and wildlife as well, and Roberts notes that each added value moves a buyer further from pure hourly matching.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:22:00",
+      "quote": "Salesforce has developed a procurement matrix that will help weigh all these factors",
+      "concepts": [
+        "Emissionality"
+      ],
+      "confidence": "high"
     }
   ],
   "numbers": [
@@ -249,7 +283,7 @@
       "value": "1",
       "unit": "MWh",
       "as_of": "2021",
-      "region": "United States",
+      "region": null,
       "speaker": "David Roberts",
       "at": "00:00:09"
     }
@@ -257,19 +291,19 @@
   "mental_models": [
     {
       "name": "Carbon tax versus industrial policy, applied to procurement",
-      "explanation": "One strategy buys the cheapest reductions first; the other pays more today to mature the technology needed for the last part. Ask which problem a buyer is trying to solve before judging the price per ton.",
+      "explanation": "A carbon tax buys the cheapest reductions first and leaves some sectors untouched; industrial policy invests in what will be needed for the last part. Emissionality resembles the first and hourly matching the second. Roberts credits the comparison to Jesse Jenkins.",
       "speaker": "David Roberts",
       "at": "00:12:05"
     },
     {
       "name": "Score versus system effect",
-      "explanation": "A company's clean energy score and the emissions of the whole grid can move in different directions. Test any accounting rule by asking whether trades that change nothing physical can improve the score.",
+      "explanation": "A company's carbon-free energy score and the emissions of the whole grid can move in different directions: a swap of hourly certificates can raise two scores while nothing is built and no emissions fall.",
       "speaker": "David Roberts",
       "at": "00:07:45"
     },
     {
       "name": "Procurement as a political stake",
-      "explanation": "A rule that ties a buyer to its local grid turns that buyer into a lobbyist for a cleaner grid. Distant certificates carry no such interest, so the rule's political effect can matter more than its direct tons.",
+      "explanation": "A goal that ties a buyer to its local grid gives that buyer a reason to push for a cleaner grid, and several buyers on one grid gain from each other's contracts. Roberts thinks this social effect is what critics of hourly matching tend to miss, and that certificate markets never had it.",
       "speaker": "David Roberts",
       "at": "00:18:30"
     }
@@ -281,13 +315,6 @@
       "at": "00:17:28",
       "quote": "This is going to be an interesting tension that will play out around 2025 and 26",
       "deadline": "2026-12-31"
-    },
-    {
-      "text": "If hourly matching becomes the standard for climate-conscious buyers, dozens or hundreds of companies and cities will adopt it across US grids.",
-      "speaker": "David Roberts",
-      "at": "00:18:30",
-      "quote": "there will be dozens, maybe hundreds of them doing it, spread out across all of America's many balkanized grids",
-      "deadline": null
     }
   ],
   "disagreements": [

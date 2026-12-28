@@ -1,8 +1,8 @@
 {
   "episode_id": "catalyst-2025-10-09-how-base-power-plans-to-use",
   "one_liner": "Base Power's Zach Dell argues that a home battery fleet, owned by the retailer and built in-house, can land storage more cheaply than utility-scale projects and hedge a Texas retail book.",
-  "summary": "Shayle Kann interviews Zach Dell, chief executive of Base Power, the day after the company announced a $1 billion Series C at a $4 billion valuation. Dell describes Base as a gentailer: it sells retail electricity to Texas homeowners and owns the batteries at their homes instead of power plants. Customers pay $19 to $29 a month for a 25 or 50 kWh battery, get backup power, and Base trades the battery in ERCOT while guaranteeing a 20% reserve. The central claim is about cost. Kann notes that small systems have always cost more than large ones. Dell answers that home batteries need no land, no interconnection queue and no large contractor, and that the margin sits above the cell, in power electronics, packs and installation. Designing for its own crews lets Base use ground mounts and split a six to eight hour job into a delivery visit and 30 minutes of electrical work. Lower cost allows lower prices, which in turn cut customer acquisition cost. He admits that a fixed workforce is a risk if demand turns uneven, but says the company is limited by supply today. On ERCOT volatility, he sees the battery fleet and the retail book as offsetting positions, although batteries earn more when prices swing. In regulated states, Base sells capacity to utilities through tolls or similar contracts, and may pay homeowners where outages are rare. It was installing about 20 MW a month in October 2025 and expected 100 MW a month a year later.",
-  "why_it_matters": "It lays out a complete business model for distributed storage, with prices, reserve rules and the logic for beating utility-scale cost, that can be compared with other retailers and virtual power plants. The claim that home batteries can be cheaper per megawatt runs against past data and is made by the founder without published costs, so it needs evidence. The 100 MW a month target for October 2026 can be checked against ERCOT and state filings.",
+  "summary": "Shayle Kann interviews Zach Dell, chief executive of Base Power, the day after the company announced a $1 billion Series C at a $4 billion valuation. Dell describes Base as a gentailer: it sells retail electricity to Texas homeowners and owns the batteries at their homes instead of power plants. Customers pay $19 to $29 a month for a 25 or 50 kWh battery, besides an upfront fee and the energy price, get backup power, and Base trades the battery in ERCOT while guaranteeing a 20% reserve. The central claim is about cost. Kann notes that small systems have historically cost more than large ones. Dell answers that home batteries need no land, no interconnection queue and no large contractor, and that the margin sits above the cell, in power electronics, packs and installation. Designing for its own crews lets Base use ground mounts and split a six to eight hour job into a delivery visit and 30 minutes of electrical work. Lower cost allows lower prices, which in turn cut customer acquisition cost. He admits that a fixed workforce is a risk if demand turns uneven, but says the company is limited by supply today. On ERCOT volatility, he sees the battery fleet and the retail book as offsetting positions, although batteries earn more when prices swing. In regulated states, Base is starting to sell capacity to utilities through tolls or similar contracts, and may pay homeowners where outages are rare; how is still to be worked out. It was installing about 20 MW a month in October 2025 and expected 100 MW a month a year later.",
+  "why_it_matters": "It lays out a complete business model for distributed storage, with prices, reserve rules and the logic for beating utility-scale cost, that can be compared with other retailers and virtual power plants. The claim that home batteries can be cheaper per megawatt goes against past costs, as Kann says, and is made by the founder without cost figures the day after a $1 billion raise. Kann himself invests in early-stage energy companies. The 100 MW a month target for October 2026 can be scored.",
   "signal": 4,
   "pillars": [
     "storage-flexibility",
@@ -80,7 +80,7 @@
       "confidence": "high"
     },
     {
-      "text": "In October 2025 Base Power charged Texas customers $19 a month for a 25 kWh home battery and $29 a month for a 50 kWh one, used as backup when the grid fails.",
+      "text": "In October 2025 Base Power charged Texas customers $19 a month for a 25 kWh home battery and $29 a month for a 50 kWh one, used as backup when the grid fails. An upfront fee, whose size is not given, and the energy price come on top.",
       "kind": "number",
       "speaker": "Zach Dell",
       "at": "00:05:13",
@@ -110,7 +110,7 @@
       "concepts": [
         "Behind-the-Meter Storage"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Base Power always keeps 20% of each battery's capacity for the homeowner while it trades the rest in the ERCOT market.",
@@ -181,10 +181,10 @@
         "Battery Energy Storage System",
         "Behind-the-Meter Storage"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
-      "text": "Most home batteries are designed to be paired with solar and sold at an upfront margin, so they are not built to discharge reliably in heat, cold and humidity as a grid asset must.",
+      "text": "Dell says most home batteries are designed to be paired with solar and sold at an upfront margin, not to discharge reliably in heat, cold and humidity as a grid asset must. He sells a competing product.",
       "kind": "opinion",
       "speaker": "Zach Dell",
       "at": "00:18:10",
@@ -193,7 +193,7 @@
         "Behind-the-Meter Storage",
         "Energy Arbitrage"
       ],
-      "confidence": "medium"
+      "confidence": "low"
     },
     {
       "text": "Home battery makers that sell through outside installers have little reason to design for fast installation, since installers bill time and materials; a company that installs its own product captures that saving.",
@@ -250,7 +250,7 @@
         "Retail Electric Provider",
         "Energy Arbitrage"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Battery revenue in ERCOT should move in cycles: high volatility draws in batteries, which dampen volatility and slow new building, until load growth and solar additions bring it back.",
@@ -265,7 +265,7 @@
       "confidence": "medium"
     },
     {
-      "text": "In regulated states Base Power sells capacity to the utility through a toll or similar contract; where outages are rare it can use the full battery and pay the homeowner to host it.",
+      "text": "In regulated states Base Power is starting to offer utilities capacity through a toll or similar contract. Where outages are rare it may use the full battery and pay the homeowner to host it, though how to pay is still to be worked out.",
       "kind": "mechanism",
       "speaker": "Zach Dell",
       "at": "00:34:14",
@@ -298,6 +298,29 @@
       "quote": "on the order of 20 megawatts a month",
       "concepts": [
         "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dell wants fleets of home batteries bought as plain capacity, treated as a grid resource in the same way as a gas peaker, and not kept in a separate world of virtual power plant programs, because he sees that as the path to large scale.",
+      "kind": "opinion",
+      "speaker": "Zach Dell",
+      "at": "00:37:33",
+      "quote": "should be considered a grid resource in the same way that a gas peaker uh or coal plant is",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price volatility in ERCOT was down a fair bit in 2025, and people debate whether the batteries added in the last couple of years are the cause.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:28:46",
+      "quote": "It's been down a fair bit this year",
+      "concepts": [
+        "Battery Cannibalization"
       ],
       "confidence": "medium"
     }
@@ -397,19 +420,19 @@
   "mental_models": [
     {
       "name": "Compounding cost advantage",
-      "explanation": "Lower build cost allows a lower price, a lower price cuts the cost of winning each customer, and cheaper customers bring volume that cuts build cost again. The loop only starts if one company owns design, manufacture and installation.",
+      "explanation": "Vertical integration lowers the cost of an installed battery, part of the gain is passed on as lower prices, and lower prices cut the cost of winning each customer. Dell calls the result a compounding cost advantage.",
       "speaker": "Zach Dell",
       "at": "00:14:08"
     },
     {
       "name": "Two kinds of vertical integration",
-      "explanation": "One kind only removes stacked margins between suppliers. The more valuable kind lets a company design each step around the next, which separate firms could not do even at zero margin.",
+      "explanation": "One kind only removes stacked margins between steps in the value chain. The other lets a company do something differently, such as designing the battery around its own installation crews.",
       "speaker": "Shayle Kann",
       "at": "00:18:10"
     },
     {
       "name": "Which constraint binds",
-      "explanation": "A business is limited by supply, demand or capital. A fixed workforce is an asset when supply binds and a liability when demand does, so the same cost structure can help or hurt at different stages.",
+      "explanation": "A business is limited by supply, demand or capital. A fixed workforce is easy to keep busy while supply binds and much harder when demand binds and is spiky, so the same cost structure helps or hurts at different stages.",
       "speaker": "Zach Dell",
       "at": "00:23:39"
     },

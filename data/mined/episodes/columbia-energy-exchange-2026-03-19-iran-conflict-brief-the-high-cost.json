@@ -1,8 +1,8 @@
 {
   "episode_id": "columbia-energy-exchange-2026-03-19-iran-conflict-brief-the-high-cost",
-  "one_liner": "Attacks on Qatar's Ras Laffan turn a shipping blockade into lost LNG capacity for years; with no gas equivalent of oil reserves, Anne-Sophie Corbeau expects coal, demand cuts and renewables to fill the gap.",
-  "summary": "On day 20 of the 2026 Iran war, Daniel Sternoff interviews gas scholar Anne-Sophie Corbeau about a change in the conflict. Until March 18 the problem was the closed Strait of Hormuz, which held back almost a fifth of world oil and LNG. Then Israel struck Iran's South Pars field, source of about 70 percent of Iranian gas, and Iran hit Ras Laffan in Qatar. QatarEnergy's chief says two of the 14 liquefaction plants, with 12.8 million tons a year or 17 percent of capacity, could be out for three to five years. Corbeau explains why gas is worse placed than oil. There are no strategic LNG stocks to release and no sanctioned barrels to wave through. The world used about 590 bcm of LNG in 2025 and expected 40 more in 2026; that growth may now be zero, or supply could fall to 2021 levels if Qatar does not restart this year. New plants in the US and Canada cannot replace the loss, so demand must adjust through coal and cuts to industry and power. Some Europeans want Russian gas back, but EU bans are taking effect in steps through 2027, and each route, by Ukraine, Belarus or the surviving Nord Stream 2 line, is politically hard. Russian Arctic LNG is limited by a shortage of ice-class ships. US exporters will present themselves as the safe choice, yet buyers would take on Henry Hub price risk as exports and data centers grow together, and a new concentration of supply. Corbeau thinks Qatar's standing depends on how the war ends. She expects some Asian countries to follow Pakistan, keep coal, add renewables and skip LNG, which undercuts the demand that exporters planned on.",
-  "why_it_matters": "It separates two shocks that prices tend to blend: a transit closure that ends when ships move, and physical damage that lasts for years. The analysis implies a longer period of high gas prices and more US LNG investment, along with weaker long-term demand from price-sensitive Asian buyers. It was recorded hours after the strikes, so damage estimates rest on one statement from QatarEnergy's chief.",
+  "one_liner": "Attacks on Qatar's Ras Laffan may turn a shipping blockade into LNG capacity lost for years; with no gas equivalent of oil reserves, Anne-Sophie Corbeau expects coal, demand cuts and renewables to fill the gap.",
+  "summary": "On day 20 of the 2026 Iran war, Daniel Sternoff interviews gas scholar Anne-Sophie Corbeau about a change in the conflict. Until March 18 the problem was the closed Strait of Hormuz, which held back almost a fifth of world oil and LNG. Then Israel struck Iran's South Pars field, source of about 70 percent of Iranian gas, and Iran hit Ras Laffan in Qatar. QatarEnergy's chief says two of the 14 liquefaction plants, with 12.8 million tons a year or 17 percent of capacity, could be out for three to five years. Corbeau takes the damage as serious, but also says Qataris sometimes exaggerate because they want the war to end. Corbeau explains why gas is worse placed than oil. There are no strategic LNG stocks to release and no sanctioned barrels to wave through. The world used about 590 bcm of LNG in 2025 and expected 40 more in 2026; that growth may now be zero, or supply could fall to 2021 levels if Qatar does not restart this year. New plants in the US and Canada cannot replace the loss, so demand must adjust through coal and cuts to industry and power. Some Europeans want Russian gas back, but EU bans are taking effect in steps through 2027, and each route, by Ukraine, Belarus or the surviving Nord Stream 2 line, is politically hard. Russian Arctic LNG is limited by a shortage of ice-class ships. US exporters will present themselves as the safe choice, yet buyers would take on Henry Hub price risk as exports and data centers grow together, and a new concentration of supply. Corbeau thinks Qatar's standing depends on how the war ends. She thinks some Asian countries might follow Pakistan, keep coal, add renewables and skip LNG, which would undercut the demand that exporters planned on.",
+  "why_it_matters": "It separates two shocks: a transit closure, which lasts as long as the strait is blocked, and physical damage, which could last for years. US exporters see an opening, but Corbeau warns of price and concentration risk for their buyers and of weaker long-term LNG demand in price-sensitive Asia. It was recorded hours after the strikes, so the damage estimate rests on one statement from QatarEnergy's chief, and Corbeau herself notes that Qataris have a reason to exaggerate.",
   "signal": 4,
   "pillars": [
     "natural-gas",
@@ -92,6 +92,15 @@
       "concepts": [
         "Liquefaction Train"
       ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Qatari statements on the war may be somewhat exaggerated, because Qatar wants help and wants other countries to push for an end to the conflict.",
+      "kind": "opinion",
+      "speaker": "Anne-Sophie Corbeau",
+      "at": "00:26:48",
+      "quote": "kind of sometimes a little bit exaggerating because they want help and they want the conflict to end as soon as possible",
+      "concepts": [],
       "confidence": "medium"
     },
     {
@@ -217,7 +226,7 @@
       "confidence": "high"
     },
     {
-      "text": "Qatar cannot avoid the Strait of Hormuz as Saudi Arabia partly does with an oil pipeline, because piping its gas to Oman and liquefying it there makes no economic sense, so its reliability depends on how the war ends.",
+      "text": "Qatar cannot avoid the Strait of Hormuz as Saudi Arabia partly does with an oil pipeline, because piping its gas to Oman and liquefying it there makes no sense in Corbeau's view, so its reliability depends on how the war ends.",
       "kind": "mechanism",
       "speaker": "Anne-Sophie Corbeau",
       "at": "00:24:45",
@@ -235,6 +244,17 @@
       "at": "00:25:47",
       "quote": "the retaliation should the oil facilities be attacked, would be on energy infrastructure with a US shareholding",
       "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Europe pretty much everybody talks about faster electrification to cut dependence on gas, but the electrification rate has been relatively stable in practice, so Corbeau calls it at least partly wishful thinking.",
+      "kind": "opinion",
+      "speaker": "Anne-Sophie Corbeau",
+      "at": "00:30:20",
+      "quote": "even if in practice the electrification rate in Europe has been relatively stable",
+      "concepts": [
+        "Electrification"
+      ],
       "confidence": "medium"
     },
     {
@@ -291,6 +311,15 @@
       "at": "00:02:12"
     },
     {
+      "metric": "TTF gas price in the second half of 2025, before the war",
+      "value": "around 30",
+      "unit": "EUR/MWh",
+      "as_of": "2025",
+      "region": "Europe",
+      "speaker": "Daniel Sternoff",
+      "at": "00:08:51"
+    },
+    {
       "metric": "Qatari LNG capacity damaged",
       "value": "12.8",
       "unit": "million tons/year",
@@ -343,18 +372,27 @@
       "region": "United States",
       "speaker": "Anne-Sophie Corbeau",
       "at": "00:22:24"
+    },
+    {
+      "metric": "US LNG volumes now in prospect after recent investment decisions",
+      "value": "more than 300",
+      "unit": "bcm",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Anne-Sophie Corbeau",
+      "at": "00:21:21"
     }
   ],
   "mental_models": [
     {
       "name": "Transit shock or capacity shock",
-      "explanation": "A blocked route ends when ships move again; damaged plants end when repairs finish. Ask which one a disruption is before judging how long prices stay high, since the first is weeks and the second is years.",
+      "explanation": "A blocked route ends when ships move again; damaged plants end when repairs finish. Ask which one a disruption is before judging how long it will last.",
       "speaker": "Daniel Sternoff",
       "at": "00:05:43"
     },
     {
       "name": "Diversity before reliability of any one supplier",
-      "explanation": "Moving from one dominant supplier to another keeps the exposure and changes only its source. Judge energy security by how much depends on a single route, country or price index.",
+      "explanation": "Moving from one dominant supplier to another keeps the exposure and changes only its source. Judge energy security by how much depends on a single route or country.",
       "speaker": "Anne-Sophie Corbeau",
       "at": "00:22:24"
     }
@@ -368,7 +406,7 @@
       "deadline": "2026-12-31"
     },
     {
-      "text": "The two damaged LNG plants at Ras Laffan could stay out of service for three to five years.",
+      "text": "The two damaged LNG plants at Ras Laffan could stay out of service for three to five years, according to QatarEnergy's chief executive.",
       "speaker": "Anne-Sophie Corbeau",
       "at": "00:05:43",
       "quote": "potentially down between three and five years according to Qatar Energy's CEO",

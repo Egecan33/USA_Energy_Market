@@ -1,0 +1,309 @@
+{
+  "doc_id": "grid-strategies-2025-managing-seams",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "Grid Strategies argues that splitting the West between EDAM and Markets+ will cut trade and raise costs, and that Eastern seams tools help only in part and cannot simply be copied.",
+  "summary": "Written by Richard Doying of Grid Strategies for Western Resource Advocates, this August 2025 report looks at what happens at the borders between the West's coming day-ahead markets: CAISO's EDAM, SPP's Markets+ and the SPP RTO expansion.\n\nIts starting point is that real-time imbalance markets have saved $7.5 billion since 2014, by the operators' own estimates. Day-ahead markets should add to that, but dividing today's real-time footprint will put barriers between utilities that now trade within the same markets. The report expects day-ahead trade across seams to fall sharply and most flexible trading within the hour to stop. Markets+ has a further problem: its Northwest and South parts are not connected, so trade between them must cross EDAM and two seams.\n\nThe effects go beyond dispatch. Untagged market flows will load neighboring systems and can shift congestion costs to them. Reserve sharing and the Western Resource Adequacy Program will settle some deliveries at unknown prices. Resource and transmission plans that ignore seams will misjudge imports and benefits.\n\nThe report then reviews Eastern tools and their record: flow limits, market-to-market redispatch, interface prices, coordinated transaction scheduling and interchange optimization. Each helps, and each has fallen short or is untested. Flows between PJM and MISO matched the price difference only 55.2% of the time in 2024. The West is harder still, because its roles are split among many entities, and it has no region-wide, flow-based congestion process yet.\n\nIt closes with recommendations for each type of entity. It does not estimate what the new Western seams will cost.",
+  "why_it_matters": "For anyone trading, planning or contracting in the West, the choice between EDAM and Markets+ is also a choice of trading partners. The report shows which arrangements a seam touches (reserve sharing, resource adequacy, import assumptions, transmission rights) and how well the Eastern remedies have worked in practice.",
+  "signal": 4,
+  "pillars": [
+    "regional-markets",
+    "transmission-interconnection",
+    "wholesale-design",
+    "capacity-adequacy"
+  ],
+  "question": "How will seams between EDAM, Markets+ and the SPP RTO expansion affect trade, reliability and planning in the West, and which measures could reduce the damage?",
+  "method": "Read all 34 pages. A qualitative policy analysis by a consultancy: it describes the announced market footprints as of August 2025, draws on tariff filings, operating agreements, utility resource plans and earlier studies, and reviews the record of seams tools in Eastern RTO markets using market monitor reports. It contains no new modeling. Prepared for Western Resource Advocates, with David Angell as technical consultant; the report says it reflects the authors' views and not necessarily those of the firm's clients.",
+  "findings": [
+    {
+      "text": "Western real-time imbalance markets have produced $7.5 billion in savings since 2014. The total combines CAISO's estimate of $7.4 billion for its Western Energy Imbalance Market (report for the second quarter of 2025) with SPP's estimate of $61 million for its Western imbalance service (March 2023), so both parts come from the market operators.",
+      "kind": "number",
+      "page": 3,
+      "quote": "Real-time energy imbalance markets have produced\n$7.5 billion in savings",
+      "concepts": ["Real-Time Market", "Market Seam"]
+    },
+    {
+      "text": "The report expects most flexible trading within the hour between Western markets to end, because neither EDAM nor Markets+ supports real-time dispatchable transfers that are not tied to a specific source. Day-ahead trade across seams would remain possible but fall sharply.",
+      "kind": "forecast",
+      "page": 11,
+      "quote": "current intra-hour\ndispatchable transactions will largely cease as neither EDAM nor Markets+ supports non-sourcespecific real-time dispatchable transfers",
+      "concepts": ["Market Seam", "Real-Time Market", "Day-Ahead Market"]
+    },
+    {
+      "text": "Based on announced members, Markets+ will be two unconnected areas, Northwest and South. A transfer between them needs an export and import on each side of EDAM, with transmission, schedules and congestion paid along the way. The report says FERC has not previously accepted a market with a non-contiguous footprint and that earlier benefit studies did not evaluate one.",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "Such transactions will require crossing two market seams.",
+      "concepts": ["Market Seam", "Transmission Congestion"]
+    },
+    {
+      "text": "Each market's dispatch respects its own transmission limits but does not monitor or enforce limits on neighboring systems. Its internal flows carry no tag, so neighbors cannot see where the loop flow comes from. A neighbor that must redispatch or curtail to relieve it bears the cost.",
+      "kind": "mechanism",
+      "page": 23,
+      "quote": "flow impacts on external systems are not monitored and external\ntransmission system constraints are not enforced in the market clearing process",
+      "concepts": ["Loop Flow", "Transmission Congestion", "Security-Constrained Economic Dispatch", "Electronic Tag"]
+    },
+    {
+      "text": "The West has no region-wide congestion process. The one structured plan, the unscheduled flow mitigation plan, involves six utilities and four paths where phase angle regulators can steer flow. A flow-based standard is being developed at NAESB, and work on it was expected to finish in 2025.",
+      "kind": "fact",
+      "page": 16,
+      "quote": "involving just six utilities\nand including only four “Qualified Paths” for which phase angle regulators can be used to\nmanage flow",
+      "concepts": ["Transmission Congestion", "Loop Flow", "Phase-Angle Regulator", "Transmission Loading Relief"]
+    },
+    {
+      "text": "Transfers between Western markets depend on contract-path transmission service, while dispatch inside each market is limited mainly by the grid's physical capability. The report concludes that path-based rules make less transfer capability available between markets than within them.",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "The use of path-based processes to evaluate and grant transmission service results in\nlower potential transfer capability than is available with flow-based internal market dispatch",
+      "concepts": ["Available Transfer Capability", "Point-to-Point Transmission Service", "Market Seam"]
+    },
+    {
+      "text": "Eastern RTOs fixed each party's firm flow entitlements on transmission use in 2004. SPP, MISO and PJM have tried since then to agree on an update and have not succeeded. The West would also have to handle jointly owned lines and delivery rights, such as those for Palo Verde output, that cross market borders.",
+      "kind": "fact",
+      "page": 26,
+      "quote": "SPP, MISO and PJM have worked since 2004 without success to\ndevelop an agreed upon methodology to update the flow entitlements.",
+      "concepts": ["Firm Flow Entitlement", "Market-to-Market Coordination", "Loop Flow"]
+    },
+    {
+      "text": "Market-to-market redispatch lets both markets use the full shared grid. When a constraint binds, the market that can relieve it more cheaply redispatches, and flow entitlements allocate the cost afterwards. It is hard to run: independent market monitor analysis found that administrative errors led to $119 million of excess congestion costs at the MISO-SPP seam in 2022.",
+      "kind": "number",
+      "page": 27,
+      "quote": "administrative errors are not uncommon and in 2022 resulted\nin excess congestion costs of $119 million at the MISO-SPP seam",
+      "concepts": ["Market-to-Market Coordination", "Transmission Congestion", "Firm Flow Entitlement"]
+    },
+    {
+      "text": "Participant trading does not close price gaps reliably even in mature markets. PJM's market monitor reported that in 2024 real-time flows followed the price difference 55.2% of the time at the PJM/MISO interface and 62.7% at the NYISO-PJM seam.",
+      "kind": "number",
+      "page": 29,
+      "quote": "in 2024, real-time flows were consistent with the market price\ndifferential only 55.2% of the time at the PJM/MISO interface",
+      "concepts": ["Market Seam", "Interface Price", "Price Formation"]
+    },
+    {
+      "text": "Coordinated transaction scheduling, which clears trades on the operators' forecast of the price spread, is little used because the forecasts have not beaten those of participants. MISO's market monitor reported that it cleared only 30 MW on an hourly average in 2023.",
+      "kind": "number",
+      "page": 30,
+      "quote": "in 2023, CTS cleared only 30 MW on an hourly\naverage basis",
+      "concepts": ["Coordinated Transaction Scheduling", "Market Seam"]
+    },
+    {
+      "text": "MISO's market monitor simulated a redesigned version of coordinated transaction scheduling for the PJM-MISO seam, with better forecasts and more frequent clearing. Trade profit rose from an actual $237,000 in 2023 to a simulated $41 million, and market efficiency gains were nearly $100 million. A similar analysis put the gain at more than $34 million for the MISO-SPP seam, where the product is not yet used. The report calls the benefit modest but worth evaluating in the West.",
+      "kind": "number",
+      "page": 30,
+      "quote": "trade profitability would increase from a 2023 actual value of $237,000 to $41\nmillion. Total market efficiency gains in the simulation were nearly $100 million.",
+      "concepts": ["Coordinated Transaction Scheduling", "Market Seam"]
+    },
+    {
+      "text": "A Brattle Group study from 2023 estimated that 20% to 30% of the value of inter-regional transmission in SPP, MISO and PJM is lost because participants cannot trade efficiently between markets. The proposed remedy, in which operators optimize the flows themselves, had not been attempted in other markets when the report was written.",
+      "kind": "number",
+      "page": 31,
+      "quote": "20% to 30% of the value of inter-regional transmission in SPP, MISO and PJM is lost due\nto the inability of participants to efficiently trade between markets",
+      "concepts": ["Intermarket Optimization", "Interregional Transmission Planning", "Market Seam"]
+    },
+    {
+      "text": "Interface prices drive trade between markets, and Markets+ may need more than one, because an import from EDAM has a different value in Washington than in Arizona. Several interface prices, however, give traders a reason to misreport the source of a transfer, so the report suggests rules to verify sources and sinks may be needed.",
+      "kind": "mechanism",
+      "page": 28,
+      "quote": "the use of multiple interface prices raises gaming and\nmarket manipulation concerns by creating incentives for “sham” scheduling",
+      "concepts": ["Interface Price", "Price Formation", "Market Seam"]
+    },
+    {
+      "text": "Neither of the first two transmission providers to file EDAM tariff changes, PacifiCorp in January 2025 and Portland General Electric in April 2025, proposed to enable intertie bidding. Without it, only individual generators can make price-responsive offers across the seam.",
+      "kind": "fact",
+      "page": 30,
+      "quote": "In the\ntwo EDAM conforming OATT filings made thus far, neither transmission provider has proposed\nto enable intertie bidding.",
+      "concepts": ["Intertie Bidding", "Market Seam", "Day-Ahead Market"]
+    },
+    {
+      "text": "Most potential EDAM and Markets+ members belong to the Northwest Power Pool reserve sharing program. When reserves are called across a seam, the delivery settles as an import or export at prices not known at the time. Deliveries under the Western Resource Adequacy Program face similar exposure.",
+      "kind": "mechanism",
+      "page": 20,
+      "quote": "settlement prices will be unknown at the time of deployment and will be determined after the\nfact based on prevailing market clearing prices",
+      "concepts": ["Reserve Sharing Group", "Operating Reserve", "Resource Adequacy", "Market Seam"]
+    },
+    {
+      "text": "The Northwest will need imports more as seams make them harder to get. The 2025 PNUCC regional forecast has winter peak load growing by over 10 GW to 51.5 GW by 2035. Utility plans list 1.9 GW of committed resources against nearly 30 GW that are needed but not yet committed.",
+      "kind": "forecast",
+      "page": 13,
+      "quote": "winter\npeak load growth of over 10 GW, to a total of 51.5 GW",
+      "concepts": ["Load Growth", "Integrated Resource Plan", "Resource Adequacy"]
+    },
+    {
+      "text": "An E3 study from 2023 found that a seam between EDAM and Markets+ would lead to hydro curtailment, with low-cost hydro trapped in the Northwest although the lines could carry it. The report expects the loss to be larger, because the study assumed the two parts of Markets+ could trade without a seam.",
+      "kind": "forecast",
+      "page": 13,
+      "quote": "a market seam between EDAM and Markets+ will result in hydro curtailment with\nlow-cost hydro trapped in the Northwest",
+      "concepts": ["Market Seam", "Conventional Hydropower"]
+    },
+    {
+      "text": "The Southwest depends more on trade as its supply changes. A 2022 E3 assessment based on 2021 utility plans has load growing 2.4% a year to about 33 GW by 2033, coal falling below 1 GW and wind and solar reaching 23.4 GW. The report thinks the change is likely even greater now.",
+      "kind": "forecast",
+      "page": 15,
+      "quote": "forecasts annual load growth of 2.4% reaching approximately 33 GW by\n2033. At the same time, baseload coal will decline to less than 1 GW and wind and solar will\nincrease to 23.4 GW",
+      "concepts": ["Load Growth", "Resource Adequacy", "Integrated Resource Plan"]
+    },
+    {
+      "text": "BPA's resource plan counts on market purchases but did not model the seam that will separate many Northwest utilities from the rest of the region. The report concludes that it likely overstated the spot energy available. BPA's own sensitivity runs found that higher prices or lower liquidity would increase the need for physical resources.",
+      "kind": "opinion",
+      "page": 14,
+      "quote": "BPA’s analysis did not model the expected market\nseam that will separate many Northwest utilities from the rest of the region and therefore likely\noverstated the availability of spot market energy.",
+      "concepts": ["Integrated Resource Plan", "Market Seam"]
+    },
+    {
+      "text": "Leaving seams out of transmission studies can bias them in either direction. It overstates flows and savings for lines between markets, and it can understate the value of a new line that joins separate parts of one market and so avoids the cost of crossing a seam.",
+      "kind": "mechanism",
+      "page": 22,
+      "quote": "overestimating economic flows between markets and overstating production\ncosts benefits of potential future transmission expansion",
+      "concepts": ["Production Cost Model", "Interregional Transmission Planning", "Market Seam"]
+    },
+    {
+      "text": "Real-time trade has helped the West through extreme weather by moving power over long distances. With dynamic trading between markets nearly gone, the report expects more frequent use of emergency procedures during such events.",
+      "kind": "forecast",
+      "page": 20,
+      "quote": "the region should expect more frequent use of emergency operating\nprocedures during extreme weather events",
+      "concepts": ["Market Seam", "Reliability Coordinator", "Real-Time Market"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Joining a market means choosing trading partners",
+      "explanation": "Inside one market, dispatch schedules every trade that looks profitable, with little friction. Trade with anyone outside costs more, is less flexible and carries more price and delivery risk, and for products such as generation capacity it largely disappears. Membership therefore decides whom a utility can readily trade with."
+    },
+    {
+      "name": "Two kinds of limits on flow",
+      "explanation": "Power stops at a physical limit when the line is full. It stops at a commercial limit when crossing a seam costs more than the price difference is worth, even with room on the line. Studies that model only the physical limit misread both trade and the value of new transmission."
+    },
+    {
+      "name": "Ladder of seams tools",
+      "explanation": "The report's tools run from protective to optimizing: flow limits that protect the neighbor but leave the grid underused; market-to-market redispatch that shares the whole grid; interface prices, intertie bidding and faster scheduling that help participants trade; and optimization by the operators themselves, which clears what participants leave. The ordering as a ladder is this extraction's reading."
+    },
+    {
+      "name": "Count the parties at the seam",
+      "explanation": "In the East, one RTO is market operator, transmission provider, system operator and balancing authority, so two parties can settle a seam in one joint operating agreement. In the West those roles belong to different entities, so each seam needs more parties and probably several agreements."
+    }
+  ],
+  "limitations": [
+    "The report was prepared for Western Resource Advocates and argues throughout that fragmentation is harmful. It gives little space to reasons utilities may have for choosing Markets+.",
+    "It does not estimate the cost of the new Western seams. The dollar figures come from Eastern seams, from operators' own savings estimates or from other studies.",
+    "It acknowledges that day-ahead markets will add reliability and savings, and calls the change both a step forward and a step backward, but does not net the two.",
+    "Footprints rest on company announcements as of August 2025, and the report says the final configuration is not yet known.",
+    "The Southwest load and supply figures come from a 2022 E3 study built on utility plans from 2021, as the report itself notes.",
+    "Some details do not match. Recommendation TSP 1 names the Rated System Path method (MOD 029) on page 6 and path-based Area Interchange on page 33 as the method to replace. Footnote 37 cites a 2025 PJM market report with the same date and page as the 2024 report cited elsewhere."
+  ],
+  "implications": [
+    "Resource plans in the Northwest and Southwest should test lower availability and higher cost of imports and spot purchases, as recommendation TSC 2 asks.",
+    "Holders of contracts that deliver across a future seam should review scheduling terms and financial exposure (recommendation TSC 1).",
+    "Until the region-wide standard is ready, the report suggests extending existing tools as an interim step, such as the flow limits and data exchange in the CAISO and BPA agreement.",
+    "The report recommends that market operators evaluate intertie bidding, five-minute dispatchable transactions of the kind proposed for the SPP RTO expansion, and interchange optimization.",
+    "Members of reserve sharing and resource adequacy programs should examine settlement risk across seams. The report raises the option of keeping planning West-wide while pooling and sharing within market boundaries."
+  ],
+  "concepts": [
+    "Market Seam",
+    "Market-to-Market Coordination",
+    "Loop Flow",
+    "Transmission Congestion",
+    "Coordinated Transaction Scheduling",
+    "Day-Ahead Market",
+    "Real-Time Market",
+    "Security-Constrained Economic Dispatch",
+    "Regional Transmission Organization",
+    "Balancing Authority",
+    "Reliability Coordinator",
+    "Resource Adequacy",
+    "Operating Reserve",
+    "Integrated Resource Plan",
+    "Interregional Transmission Planning",
+    "Production Cost Model",
+    "Conventional Hydropower",
+    "Available Transfer Capability",
+    "Point-to-Point Transmission Service",
+    "Network Integration Transmission Service",
+    "Electronic Tag",
+    "Phase-Angle Regulator",
+    "Price Formation",
+    "Load Growth",
+    "Firm Flow Entitlement",
+    "Interface Price",
+    "Intertie Bidding",
+    "Intermarket Optimization",
+    "Transmission Loading Relief",
+    "Reserve Sharing Group"
+  ],
+  "new_concepts": [
+    {
+      "name": "Firm Flow Entitlement",
+      "definition": "A fixed share of a transmission constraint's capacity, based on historical use of the system, that a market may use for flows on a neighbor's grid. It sets flow limits and helps allocate redispatch costs.",
+      "aliases": ["FFE", "flow entitlement", "firm flow limit"]
+    },
+    {
+      "name": "Interface Price",
+      "definition": "A proxy price that a market posts for energy imported from or exported to a neighboring area, meant to reflect the marginal value of injecting or withdrawing energy there.",
+      "aliases": ["interface pricing", "interface pricing point"]
+    },
+    {
+      "name": "Intertie Bidding",
+      "definition": "Price-responsive offers and bids to import or export at a market's border that need not be tied to a specific generator or load.",
+      "aliases": ["intertie bid", "non-source-specific import"]
+    },
+    {
+      "name": "Intermarket Optimization",
+      "definition": "An arrangement in which neighboring market operators coordinate flows between their markets as part of market clearing, instead of relying only on trades started by participants.",
+      "aliases": ["intertie optimization", "inter-market optimization"]
+    },
+    {
+      "name": "Transmission Loading Relief",
+      "definition": "The Eastern Interconnection's flow-based procedure for relieving overloaded transmission elements by assigning curtailment or relief obligations across the whole interconnection.",
+      "aliases": ["TLR"]
+    },
+    {
+      "name": "Reserve Sharing Group",
+      "definition": "Balancing authorities that pool operating reserves and deliver energy to one another when a member suffers a contingency.",
+      "aliases": ["reserve sharing program", "reserve sharing pool"]
+    }
+  ],
+  "entities": [
+    { "name": "Extended Day-Ahead Market", "kind": "market" },
+    { "name": "Markets+", "kind": "market" },
+    { "name": "Energy Imbalance Market", "kind": "market" },
+    { "name": "SPP RTO West", "kind": "market" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "New York Independent System Operator", "kind": "market" },
+    { "name": "Bonneville Power Administration", "kind": "agency" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "PacifiCorp", "kind": "company" },
+    { "name": "Portland General Electric", "kind": "company" },
+    { "name": "Western Power Pool", "kind": "organization" },
+    { "name": "Western Resource Adequacy Program", "kind": "organization" },
+    { "name": "Western Electricity Coordinating Council", "kind": "organization" },
+    { "name": "North American Energy Standards Board", "kind": "organization" },
+    { "name": "Grid Strategies", "kind": "company" },
+    { "name": "Western Resource Advocates", "kind": "organization" },
+    { "name": "Richard Doying", "kind": "person" },
+    { "name": "Potomac Economics", "kind": "company" },
+    { "name": "Monitoring Analytics", "kind": "company" },
+    { "name": "The Brattle Group", "kind": "company" },
+    { "name": "Energy and Environmental Economics", "kind": "organization" }
+  ],
+  "references": [
+    { "title": "Market Configuration Matters: Effects of Market Choices on Consumers in the Northwest US", "author": "Grid Strategies LLC", "year": 2024 },
+    { "title": "The Need for Intertie Optimization: Reducing Customer Costs, Improving Grid Resilience, and Encouraging Interregional Transmission", "author": "Brattle Group and Willkie Farr & Gallagher LLP", "year": 2023 },
+    { "title": "Barriers and Opportunities to Realize the System Value of Interregional Transmission", "author": "National Renewable Energy Laboratory", "year": 2024 },
+    { "title": "Western Markets Exploratory Group Western Day Ahead Market Production Cost Impact Study", "author": "Energy and Environmental Economics (E3)", "year": 2023 },
+    { "title": "Resource Adequacy in the Desert Southwest", "author": "Energy and Environmental Economics", "year": 2022 },
+    { "title": "2024 State of the Market Report for PJM", "author": "Monitoring Analytics, LLC", "year": 2025 },
+    { "title": "2023 State of the Market Report for the MISO Electricity Markets", "author": "Potomac Economics", "year": 2024 },
+    { "title": "Northwest Regional Forecast of Power Loads and Resources: August 2025 through July 2035", "author": "Pacific Northwest Utilities Conference Committee", "year": 2025 },
+    { "title": "2024 Resource Program", "author": "Bonneville Power Administration", "year": 2025 },
+    { "title": "ECC Task Force Whitepaper: ECC Future State", "author": "Reliability Coordinator Enhanced Curtailment Calculator Task Force", "year": 2024 },
+    { "title": "Seams Strategy and Roadmap", "author": "Markets+ Market Seams Working Group", "year": 2025 }
+  ],
+  "open_questions": [
+    "What would the seams between EDAM and Markets+ cost in dollars, set against the gains from day-ahead markets? The report does not estimate it.",
+    "Can market-to-market redispatch start in the West before the region-wide congestion standard is in place?",
+    "How would the West set flow entitlements that all parties accept, when Eastern RTOs have not agreed on an update since 2004?",
+    "Will EDAM and Markets+ enable intertie bidding and real-time dispatchable transfers across their seam?",
+    "How will reserve sharing and the Western Resource Adequacy Program handle deliveries that settle across two markets? The Western Power Pool task force was expected to finish its review by the end of 2025."
+  ]
+}

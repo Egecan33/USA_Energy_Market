@@ -1,8 +1,8 @@
 {
   "episode_id": "hub-and-flow-2025-05-17-state-of-the-market-how-will",
-  "one_liner": "Ben Cahill thinks tariffs are a manageable cost for US LNG; the harder tests are domestic gas supply, an unprecedented wave of new capacity, EU methane proof by 2027, and whether South and Southeast Asia buy.",
-  "summary": "Jamison Cocklin of NGI asks Ben Cahill of the University of Texas at Austin how the 2025 trade war changes the outlook for US LNG. Cahill starts with scale. The European gas crisis showed policymakers how much US LNG mattered, and by 2030 the US could supply about a third of the world's LNG, so the years since 2021 are a poor guide to the next five. Tariffs raise steel, labor and construction costs, but the effect differs by project. Woodside says its Louisiana project is insulated by a lump sum contract, a foreign trade zone and US sourcing. The White House's wish to use LNG in trade deals will bring letters of intent more than firm contracts, since 20-year deals take months or years. The administration's taste for $50 oil is a bigger upstream worry, because the Permian supplies about two-thirds of associated gas. On top of that, projects under construction would add about 12 Bcf/d, roughly doubling 2024 exports, while power demand from data centers grows, so he doubts that domestic prices can stay unaffected. Europe is part of demand but not a growth story, and long-term demand depends on South and Southeast Asia. He then explains the EU methane regulation: importers must show by January 1, 2027 that their gas was produced under equivalent monitoring rules, and an undefined intensity ceiling follows in 2030. That is hard for US exporters that do not own upstream supply, so company-level proof looks more likely than a national exemption. He does not call US LNG overbuilt, but expects a price effect from the wave, with risk held by portfolio sellers who still need end users.",
-  "why_it_matters": "It is a clear early map of the risks around the US LNG build-out: feedgas competition with data centers, a buyer mix heavy with intermediaries, and an EU rule with a hard date in January 2027. The interview dates from May 2025, before later shocks to the LNG market, so its price and demand view should be read as a baseline from that time.",
+  "one_liner": "Ben Cahill says tariffs will raise US LNG project costs unevenly; the bigger questions are rival domestic gas demand, an unprecedented wave of new capacity, EU methane proof by 2027, and whether South and Southeast Asia buy.",
+  "summary": "Jamison Cocklin of NGI asks Ben Cahill of the University of Texas at Austin how the 2025 trade war changes the outlook for US LNG. Cahill starts with scale. The European gas crisis showed policymakers how much US LNG mattered, and by 2030 the US could supply about a third of the world's LNG, so the years since 2021 are a poor guide to the next five. Steel and aluminum tariffs add to construction and labor inflation on nearly all projects, but the effect differs by project. Woodside says its Louisiana project is insulated by a lump sum contract, a foreign trade zone and US sourcing. The White House's wish to use LNG in trade deals will probably bring letters of intent more than firm contracts, since 20-year deals take months or years. The administration's taste for $50 oil surprised producers and is a risk to gas supply, because the Permian supplies about two-thirds of associated gas. On top of that, projects under construction would add about 12 Bcf/d, roughly doubling 2024 exports, while power demand from data centers grows, so he doubts that domestic prices can stay unaffected. Europe is part of demand but not a growth story, even less so if Russian pipeline gas returns, and long-term demand depends on South and Southeast Asia. He then explains the EU methane regulation: importers must show by January 1, 2027 that their gas was produced under equivalent monitoring rules, and an undefined intensity ceiling follows in 2030. That is hard for US exporters that do not own upstream supply, so company-level proof looks more likely than a national exemption. He does not call US LNG overbuilt, but expects a price effect from the wave, with risk held by portfolio sellers who still need end users.",
+  "why_it_matters": "It is a compact map of the risks around the US LNG build-out: feedgas competition with data centers, offtake that often sits with traders rather than end users, and an EU rule with a hard date in January 2027. The interview dates from May 2025, so its trade, price and demand view should be read as a baseline from that time.",
   "signal": 3,
   "pillars": [
     "natural-gas",
@@ -71,7 +71,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Tariffs raise LNG project costs mainly through steel, construction and labor inflation, and the effect depends on each project's contracts rather than being uniform across the sector.",
+      "text": "Tariffs on steel and aluminum add to construction and labor cost inflation that affects nearly all US LNG projects, but the size depends on each project and operator.",
       "kind": "mechanism",
       "speaker": "Ben Cahill",
       "at": "00:06:28",
@@ -96,7 +96,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Political pressure on trade partners to buy US LNG will mostly yield heads of agreement and letters of intent, because a 20-year supply contract takes many months or years and must suit both parties.",
+      "text": "Cahill speculates that political pressure on trade partners to buy US LNG will mostly yield heads of agreement and letters of intent, because a 20-year supply contract takes many months or years and must suit both parties.",
       "kind": "opinion",
       "speaker": "Ben Cahill",
       "at": "00:08:37",
@@ -139,7 +139,7 @@
         "Peak Liquefaction Capacity",
         "Feedgas"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Expecting no US price effect from LNG growth means believing the supply base can meet export feedgas and new domestic demand, including data centers, at the same time, which Cahill doubts.",
@@ -177,7 +177,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Europe is not a growth market for US LNG: EU gas demand was about flat in 2024 after large falls in 2022 and 2023, with weak industry, slow growth and more renewable power ahead.",
+      "text": "Europe is not a growth market for US LNG, says Cahill, who does not follow it as closely as others: EU gas demand was about flat in 2024 after large falls in 2022 and 2023, with slow growth and more renewable power ahead.",
       "kind": "opinion",
       "speaker": "Ben Cahill",
       "at": "00:16:07",
@@ -185,6 +185,17 @@
       "concepts": [
         "Liquefied Natural Gas",
         "Demand Destruction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A large return of Russian pipeline gas to Europe would hurt US LNG exporters, and whether it happens is the big open question for European demand.",
+      "kind": "opinion",
+      "speaker": "Ben Cahill",
+      "at": "00:17:08",
+      "quote": "if Russian gas pipeline supplies come back to Europe in a big way, obviously that's not a great story for US LNG exporters",
+      "concepts": [
+        "Liquefied Natural Gas"
       ],
       "confidence": "medium"
     },
@@ -239,6 +250,17 @@
       "speaker": "Ben Cahill",
       "at": "00:22:17",
       "quote": "a more realistic outcome maybe is that we figure out how to meet this MRV requirement at a company level",
+      "concepts": [
+        "Methane Intensity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EU methane deadlines could slip, because governments put security of supply first, so the rule has to fit with cost and energy security to work; many US companies are already far along in collecting methane data.",
+      "kind": "opinion",
+      "speaker": "Ben Cahill",
+      "at": "00:23:20",
+      "quote": "the timelines that exist on paper don't always happen in practice",
       "concepts": [
         "Methane Intensity"
       ],
@@ -317,7 +339,7 @@
       "at": "00:12:45"
     },
     {
-      "metric": "EIA average for US LNG in 2025, as cited",
+      "metric": "EIA forecast of the 2025 average for US LNG feedgas, as cited",
       "value": "around 14",
       "unit": "Bcf/d",
       "as_of": "2025",
@@ -369,11 +391,11 @@
   ],
   "predictions": [
     {
-      "text": "The build-out of LNG supply in the US and Qatar will push global LNG prices down between 2025 and the early 2030s.",
+      "text": "The LNG supply being added in the US and Qatar will have a price impact on the global market; Cahill gives no size, and the context of a possible glut implies lower prices.",
       "speaker": "Ben Cahill",
       "at": "00:26:30",
       "quote": "it seems inevitable to me that it's going to have a price impact",
-      "deadline": "2031-12"
+      "deadline": null
     },
     {
       "text": "More large US LNG projects will reach a final investment decision by about May 2027.",

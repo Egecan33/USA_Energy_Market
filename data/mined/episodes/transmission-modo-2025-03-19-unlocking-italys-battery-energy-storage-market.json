@@ -1,8 +1,8 @@
 {
   "episode_id": "transmission-modo-2025-03-19-unlocking-italys-battery-energy-storage-market",
-  "one_liner": "Italy will buy up to 50 GWh of batteries through 15-year tolls run by its grid operator, a design that compresses yields for developers but may lock customers into capacity the market would have built anyway.",
-  "summary": "Quentin Scrimshire of Modo Energy interviews Mahael Fedele, chief executive of Sphera Energy, a Milan storage developer moving from selling projects to owning them. Fedele describes two waves. The first, from 2020 to 2022, came through a fast reserve auction and two capacity market rounds, put about 1 GW of utility-scale batteries online by early 2025 and was about 95% Enel, which already had land and grid connections at power plant sites. The second wave is larger: about 4.8 GW of standalone projects have consent, he guesses 30 GW are in permitting, and more than 100 GW sit at an early stage. Policy has shifted to a central mechanism called MACSE. Grid operator Terna will auction 15-year, mostly fixed payments in euros per MWh of capacity a year, dispatch the batteries itself and resell their time shifting to traders and consumers. Owners keep about 20% of ancillary service revenue. Bids can cover 4 to 12 hours, with coefficients that favor shorter systems around an eight-hour base, and Fedele expects 4 to 6 hours to win. Scrimshire objects that a mature technology on a steep cost curve does not need 15-year contracts, and that customers will pay if cheaper merchant batteries make the contracted ones idle. Fedele partly agrees, compares the scheme with feed-in tariffs, and says the regulator is trading some efficiency for speed because it sees batteries as grid assets. He expects a merchant market to survive in the north, financed on a capacity contract plus floor-like products covering 50% to 60% of revenue. Technical rules, such as a 1% yearly degradation limit, may force oversizing.",
-  "why_it_matters": "It is a clear worked example of centralized storage procurement for US readers weighing index storage credits, utility tolls and merchant ERCOT-style models. The key trade is explicit: a regulated toll lowers the cost of capital and speeds building, but moves technology and price risk to customers for 15 years. The rules were still in draft in March 2025 and the guest gains from the scheme, so check final parameters before using them.",
+  "one_liner": "Italy plans to buy 50 GWh of storage by 2030 through 15-year tolls run by its grid operator: attractive to developers, says the guest, but the host fears customers will pay for capacity the market would have built anyway.",
+  "summary": "Quentin Scrimshire of Modo Energy interviews Mahael Fedele, chief executive of Sphera Energy, a Milan storage developer moving from selling projects to owning them. Fedele describes two waves. The first, from 2020 to 2022, came through a fast reserve auction and two capacity market rounds, put about 1 GW of utility-scale batteries online by early 2025 and was about 95% Enel, which saw storage coming early, had the means, and already held land and grid connections at power plant sites. The second wave is larger: about 4.8 GW of standalone projects have consent, he guesses 30 GW are in permitting, and more than 100 GW sit at an early stage. Policy has shifted to a central mechanism called MACSE. Grid operator Terna will auction 15-year, mostly fixed payments in euros per MWh of capacity a year, dispatch the batteries itself and resell their time shifting to traders and consumers. Owners keep about 20% of ancillary service revenue. Bids can cover 4 to 12 hours, with coefficients that favor shorter systems around an eight-hour base, and Fedele expects 4 to 6 hours to win. Scrimshire, who says his index business has an interest in merchant markets, objects that a mature technology on a steep cost curve does not need 15-year contracts, and that customers will pay if cheaper merchant batteries make the contracted ones idle. Fedele partly agrees, compares the scheme with feed-in tariffs, and says the regulator is trading some efficiency for speed because it sees batteries as grid assets. He expects a merchant market to survive in the north, financed on a capacity contract plus floor-like products covering 50% to 60% of revenue. Technical rules, such as a 1% yearly degradation limit, may force oversizing.",
+  "why_it_matters": "It is a clear worked example of centralized storage procurement, which both speakers set against market-led storage in the UK, the US and Australia. The trade they argue over is explicit: a regulated toll suits infrastructure capital and speeds building, but could leave ratepayers holding 15-year contracts if cheaper merchant batteries do the work. The rules were still in draft in March 2025 and the guest gains from the scheme, so check final parameters before using them.",
   "signal": 4,
   "pillars": [
     "storage-flexibility",
@@ -31,7 +31,7 @@
     {
       "at": "00:10:16",
       "title": "Why Enel dominated",
-      "summary": "Existing plant sites gave Enel land and grid connections before rivals started."
+      "summary": "Scale and foresight first, then existing plant sites with land and grid connections, put Enel ahead of rivals."
     },
     {
       "at": "00:11:38",
@@ -94,7 +94,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Enel won close to 95% of the capacity in Italy's first wave of batteries, largely because it held land and grid connections at existing or retiring power plants.",
+      "text": "Enel won close to 95% of the capacity in Italy's first wave of batteries, first because it is a large company that saw storage coming before others, and second because it held land and grid connections at existing or retiring power plants.",
       "kind": "mechanism",
       "speaker": "Mahael Fedele",
       "at": "00:10:16",
@@ -193,7 +193,7 @@
       "confidence": "high"
     },
     {
-      "text": "Terna signaled that it will buy MACSE storage only in the center-south and the islands, so projects in northern Italy must rely on merchant spreads, ancillary services and the capacity market.",
+      "text": "Terna signaled that for now it will buy MACSE storage only in the center-south and the islands, with allocations set by zone across Italy's seven market zones, so projects in northern Italy must rely on merchant spreads, ancillary services and the capacity market.",
       "kind": "fact",
       "speaker": "Mahael Fedele",
       "at": "00:31:59",
@@ -250,6 +250,7 @@
   "numbers": [
     { "metric": "Utility-scale batteries in operation", "value": "about 1,000", "unit": "MW", "as_of": "2025-03", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:05:52" },
     { "metric": "Utility-scale batteries connected during 2024", "value": "about 800", "unit": "MW", "as_of": "2024", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:05:52" },
+    { "metric": "Utility-scale batteries under construction, due to connect by the end of 2025", "value": "about 1", "unit": "GW", "as_of": "2025-03", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:05:52" },
     { "metric": "Residential and commercial storage installed", "value": "about 4", "unit": "GW", "as_of": "2025-03", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:05:52" },
     { "metric": "Batteries awarded in the 2021 and 2022 capacity auctions", "value": "about 1.8", "unit": "GW", "as_of": "2022", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:09:10" },
     { "metric": "Enel share of first-wave battery capacity", "value": "close to 95", "unit": "percent", "as_of": "2025-03", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:09:10" },
@@ -261,49 +262,50 @@
     { "metric": "Allowed MACSE battery duration", "value": "4 to 12", "unit": "hours", "as_of": "2025-03", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:24:29" },
     { "metric": "Maximum yearly degradation in the draft MACSE rules", "value": "1", "unit": "percent per year", "as_of": "2025-03", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:34:12" },
     { "metric": "Wind and solar to be added by 2030", "value": "65", "unit": "GW", "as_of": "2030", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:15:52" },
-    { "metric": "Renewable share of electricity consumption", "value": "around 40", "unit": "percent", "as_of": "2025", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:14:45" }
+    { "metric": "Renewable share of electricity consumption", "value": "around 40", "unit": "percent", "as_of": "2025", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:14:45" },
+    { "metric": "Renewable share of electricity expected once the 2030 target is met", "value": "60 to 65", "unit": "percent", "as_of": "2030", "region": "Italy", "speaker": "Mahael Fedele", "at": "00:15:52" }
   ],
   "mental_models": [
     {
       "name": "Subsidize the start of the S curve, not the steep part",
-      "explanation": "Long fixed contracts buy speed when a technology is new and capital is scarce. Once cost is falling quickly and private money is ready, the same contracts lock in yesterday's price. Place the technology on the curve before choosing the instrument.",
+      "explanation": "Long fixed contracts buy speed when a technology is new and capital is scarce. Once a technology is on the steep part of the curve it will be built anyway, so overpaying to stimulate it is hard to justify. Scrimshire thinks batteries are approaching that part.",
       "speaker": "Quentin Scrimshire",
       "at": "00:41:52"
     },
     {
       "name": "Grid asset or merchant asset",
-      "explanation": "Whether a regulator sees a battery as network equipment or as a power plant decides who dispatches it, who carries price risk and how cheaply it is financed. Much of the difference between storage markets follows from that first choice.",
+      "explanation": "Whether a regulator sees a battery as network equipment or as a power plant shapes the whole scheme. Italy sees batteries as grid enablers, so the operator plans, contracts and dispatches them; market-led countries leave that to private owners.",
       "speaker": "Mahael Fedele",
       "at": "00:20:10"
     },
     {
       "name": "The connection outlives the battery",
-      "explanation": "Value a storage project as a finite battery plus a perpetual claim on a scarce grid node. The second part is usually left out of a 20-year model but may be the larger one if load grows and lines are slow.",
+      "explanation": "A storage project is a battery with a limited life plus a position on the grid that will still matter when the battery is done in 20 to 30 years. Scrimshire adds that the residual value of the connection might end up as the most valuable asset on the balance sheet.",
       "speaker": "Mahael Fedele",
       "at": "00:45:02"
     }
   ],
   "predictions": [
     {
-      "text": "Batteries of roughly 4 to 6 hours will win most of Italy's MACSE auctions, although Terna has described eight hours as ideal.",
+      "text": "Italy's MACSE projects will probably settle between four and six hours of duration, although Terna has described eight hours as ideal.",
       "speaker": "Mahael Fedele",
       "at": "00:25:32",
       "quote": "we're probably going to sit between four and six hours generally",
-      "deadline": "2026-12-31"
+      "deadline": null
     },
     {
       "text": "Italy will hold its 2028 capacity market auction towards the end of 2025.",
       "speaker": "Mahael Fedele",
       "at": "00:37:46",
       "quote": "There should be a twenty twenty eight capacity market auction coming out uh towards the end of this year",
-      "deadline": "2026-03-31"
+      "deadline": "2025-12-31"
     },
     {
-      "text": "Italy will have both contracted MACSE batteries and merchant batteries in the coming years.",
+      "text": "Italy will have both contracted MACSE batteries and merchant batteries going forward.",
       "speaker": "Mahael Fedele",
       "at": "00:33:04",
       "quote": "we still firmly believe there will be both models in Italy going forward",
-      "deadline": "2030-12-31"
+      "deadline": null
     }
   ],
   "disagreements": [
@@ -316,7 +318,7 @@
     },
     {
       "topic": "Whether MACSE is worth its lost efficiency",
-      "position": "Giving up some optimization is acceptable, as it was for contracts for differences and feed-in tariffs, because Italy needs many batteries soon to avoid larger grid works.",
+      "position": "As Fedele reads the regulator's reasoning, giving up some optimization is acceptable, as it was for contracts for differences and feed-in tariffs, because Italy needs many batteries soon to offset even bigger grid reinforcements. He partly agrees with the criticism.",
       "against": "Quentin Scrimshire's view that falling costs make the scheme unnecessary",
       "speaker": "Mahael Fedele",
       "at": "00:41:52"

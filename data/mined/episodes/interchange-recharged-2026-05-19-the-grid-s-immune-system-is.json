@@ -1,8 +1,8 @@
 {
   "episode_id": "interchange-recharged-2026-05-19-the-grid-s-immune-system-is",
   "one_liner": "Two ABB managers argue that retiring thermal plants take inertia and fault current with them, that inverters do not fully replace either, and that synchronous condensers are returning for renewables-heavy grids and isolated AI data centers.",
-  "summary": "Bridget van Dorsten interviews Kristina Carlquist and Christian Payerl, who run and sell synchronous condensers at ABB. Payerl first explains what a grid loses when coal and gas units close. System strength is a mix of inertia, which steadies frequency, fault current, which supports voltage when something fails, and reactive power, which regulates voltage. Solar, wind and batteries supply energy and some reactive power, but in his account they do not raise fault current. The gap changes with season and hour, because low demand with high wind and solar leaves few heavy rotors running. A synchronous condenser is an ordinary synchronous machine with no turbine and no load, and it reacts through physics, not through software. He sees three limits on synthetic inertia: battery cycling uses up lifetime, inverters tolerate overload only very briefly, and control models are guarded as intellectual property, so grid studies can be wrong. He still wants combinations, with batteries adding black start and damping. Carlquist describes demand. VoltaGrid approached ABB in late 2024 because simulations showed that gas engines feeding a data center microgrid would be unstable, and repeat orders followed. The Faroe Islands have four machines and run some days fully on renewables. Each case needs its own simulation, and she offers no simple ratio. The closing part covers rules. There is no international safety standard for flywheels, and payment differs: the UK pays for inertia and fault current by the half hour, while Sweden treats inertia from rotating machines as free. Both guests sell this equipment.",
-  "why_it_matters": "Stability services were a free by-product of thermal plants, so few markets price them, and the bill appears only after the plants close. The comparison of Sweden and the UK shows two answers to the same shortage. For data centers, the episode suggests that going off-grid does not remove the stability problem: it moves the cost of inertia onto the site owner. The technical case comes from a supplier, so its criticism of batteries needs a check against grid-forming inverter tests.",
+  "summary": "Bridget van Dorsten interviews Kristina Carlquist and Christian Payerl, who run and sell synchronous condensers at ABB. Payerl first explains what a grid loses when coal and gas units close. System strength is a mix of inertia, which steadies frequency, fault current, which supports voltage when something fails, and reactive power, which regulates voltage. Solar, wind and batteries supply energy and some reactive power, but in his account they do not raise fault current. The gap changes with season and hour, because low demand with high wind and solar leaves few heavy rotors running. A synchronous condenser is an ordinary synchronous machine with no turbine and no load, and it reacts through physics, not through software. He sees three limits on synthetic inertia: battery cycling uses up lifetime, inverters tolerate overload only very briefly, and control models are guarded as intellectual property, so grid studies can be wrong. He still wants combinations, with batteries adding black start and damping. Carlquist describes demand. VoltaGrid approached ABB in late 2024 because its simulations of gas engines feeding a data center microgrid showed stability challenges, and further orders followed. She says ABB has not yet studied data centers connected to the main grid. The Faroe Islands have four machines and run some days fully on renewables. Each case needs its own simulation, and she offers no simple ratio. The closing part covers rules. There is no international safety standard for flywheels, and payment differs: the UK pays for inertia and fault current by the half hour, while Sweden treats inertia from rotating machines as free. Both guests sell this equipment.",
+  "why_it_matters": "Stability services were essentially a free by-product of thermal plants, so they have to be replaced separately once the plants close, and the comparison of Sweden and the UK shows two ways of treating them. For data centers, the VoltaGrid case shows that an isolated site has a stability problem of its own. The technical case comes from a supplier, so its criticism of batteries needs a check against grid-forming inverter tests.",
   "signal": 4,
   "pillars": [
     "grid-fundamentals",
@@ -197,6 +197,17 @@
       "confidence": "high"
     },
     {
+      "text": "ABB's data center experience with synchronous condensers comes from isolated microgrids; as of May 2026 Carlquist knew of no ABB study of data centers connected to the main grid, which she calls more complex.",
+      "kind": "fact",
+      "speaker": "Kristina Carlquist",
+      "at": "00:21:41",
+      "quote": "what we have delivered and what we have worked closely with is really to see in the microgrid",
+      "concepts": [
+        "Off-Grid Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
       "text": "Data center operators cannot promise a load profile to the grid, because AI demand depends on the queries they receive and on how many GPUs run in parallel.",
       "kind": "mechanism",
       "speaker": "Christian Payerl",
@@ -272,7 +283,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Grid studies of inverter equipment can be unreliable because suppliers treat the detailed control models as intellectual property, whereas models of rotating machines are openly available.",
+      "text": "Payerl cites solar inverters in the US that did not react as they should and a UK blackout tied to a large wind farm as cases where inverter equipment misbehaved; in the UK case the converter control system was updated afterwards.",
+      "kind": "fact",
+      "speaker": "Christian Payerl",
+      "at": "00:35:12",
+      "quote": "we have seen that in US, where solar inverters uh not reacted as they should",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid studies of inverter equipment can be unreliable because suppliers treat the detailed control models as intellectual property, whereas models of rotating machines exist and can be supplied without that obstacle.",
       "kind": "mechanism",
       "speaker": "Christian Payerl",
       "at": "00:36:20",
@@ -284,7 +306,18 @@
       "confidence": "medium"
     },
     {
-      "text": "Utilities push for ever faster voltage control, but with many devices acting on the same voltage it would be safer to slow the response and tolerate slight overvoltage.",
+      "text": "Large power grids will always include rotating machines, because many industrial drives need them, while converter-only systems with synthetic inertia could be good enough for really small microgrids.",
+      "kind": "opinion",
+      "speaker": "Christian Payerl",
+      "at": "00:38:30",
+      "quote": "we will always have a rotating network with rotating machines",
+      "concepts": [
+        "Virtual Inertia"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand is for ever faster voltage control, but with many devices acting on the same voltage it would be better to slow the response and tolerate slight overvoltage.",
       "kind": "opinion",
       "speaker": "Christian Payerl",
       "at": "00:39:32",
@@ -294,6 +327,17 @@
         "Reactive Power"
       ],
       "confidence": "low"
+    },
+    {
+      "text": "Apart from data centers, the main driver of demand for synchronous condensers is the wish to integrate more renewables, on islands and in whole countries.",
+      "kind": "fact",
+      "speaker": "Kristina Carlquist",
+      "at": "00:43:00",
+      "quote": "except then for data set or if that we've put that as a separate one. But otherwise, it is really to be able to integrate more and more renewables",
+      "concepts": [
+        "Synchronous Condenser"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "The Faroe Islands, which aim for 100% renewable power by 2030, have four ABB synchronous condensers with a fifth on the way and already run fully on renewables for some days.",
@@ -318,6 +362,17 @@
         "Pumped Storage Hydropower"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Only a limited number of companies can build large synchronous machines, so capacity is not endless, although Carlquist saw no general supply problem at the growth pace of May 2026.",
+      "kind": "fact",
+      "speaker": "Kristina Carlquist",
+      "at": "00:52:41",
+      "quote": "it's still a limited amount of players that provide uh large machines",
+      "concepts": [
+        "Synchronous Condenser"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "The UK pays providers for the availability of inertia and fault current each half hour, while Sweden treats inertia from rotating machines as free and pays batteries to add more.",
@@ -382,21 +437,21 @@
   "mental_models": [
     {
       "name": "The carousel",
-      "explanation": "People jumping on and off a light carousel make it jerk; a heavy rotating mass keeps it turning smoothly. Grid stability depends on the mass that is spinning at that moment, not on how much energy is available.",
+      "explanation": "People jumping on and off a light carousel make it jerk; a heavy rotating mass keeps it turning smoothly. A synchronous condenser adds that mass to the grid.",
       "speaker": "Kristina Carlquist",
       "at": "00:13:10"
     },
     {
-      "name": "Free by-products become paid services",
-      "explanation": "When a plant that supplied something for free retires, the service must be bought or mandated separately. Look for what else a retiring asset did before pricing its replacement on energy alone.",
-      "speaker": "Christian Payerl",
-      "at": "00:46:11"
-    },
-    {
       "name": "A study is only as good as its model",
-      "explanation": "Adding clever equipment whose behavior is a trade secret raises the chance that a grid study is wrong. Weigh how well a device can be modeled along with what it can do.",
+      "explanation": "Simulations are only as good as the model and its inputs, so equipment whose models are hard to obtain makes a grid study a hazardous game. It follows that how well a device can be modeled matters along with what it can do.",
       "speaker": "Christian Payerl",
       "at": "00:35:12"
+    },
+    {
+      "name": "Free by-products become paid services",
+      "explanation": "When a large thermal plant is replaced by wind and solar, the inertia and short-circuit current it supplied are lost too, and something else has to provide them. The wider lesson, an inference: list what else a retiring asset did before pricing its replacement on energy alone.",
+      "speaker": "Christian Payerl",
+      "at": "00:46:11"
     }
   ],
   "predictions": [
@@ -406,13 +461,6 @@
       "at": "00:51:40",
       "quote": "the market for synchronous condensers is growing. And it will grow the next ten years",
       "deadline": "2036-05-31"
-    },
-    {
-      "text": "Large power grids will always include rotating machines, so they will not run on converter-based equipment alone.",
-      "speaker": "Christian Payerl",
-      "at": "00:38:30",
-      "quote": "we will always have a rotating network with rotating machines",
-      "deadline": null
     }
   ],
   "disagreements": [
@@ -518,6 +566,7 @@
     "What does inertia from a synchronous condenser cost per megawatt-second compared with a grid-forming battery?",
     "Can recent grid-forming batteries supply more fault current than the guests allow?",
     "Will US markets pay for inertia and fault current as the UK does, or require them at connection?",
-    "How often do isolated data center microgrids built on turbines, not engines, also need synchronous condensers?"
+    "How often do isolated data center microgrids built on turbines, not engines, also need synchronous condensers?",
+    "How many synchronous condensers has VoltaGrid ordered from ABB? The host spoke of 20 to 30 and then more, but the figure is garbled in the transcript, and Carlquist gave no total."
   ]
 }

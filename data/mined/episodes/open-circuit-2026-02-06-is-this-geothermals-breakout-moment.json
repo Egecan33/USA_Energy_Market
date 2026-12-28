@@ -1,8 +1,8 @@
 {
   "episode_id": "open-circuit-2026-02-06-is-this-geothermals-breakout-moment",
   "one_liner": "Fervo's coming IPO tests whether careful engineering is enough: Jigar Shah says geothermal needs 5 GW by 2030 and faster capital recycling, while Caroline Golin warns that Google's early money was no market signal.",
-  "summary": "The hosts use Fervo Energy's planned IPO to ask whether next generation geothermal has become ordinary, financeable infrastructure. Jigar Shah admires the company but says its habit of finishing one project and then learning from it may miss the moment. The DOE liftoff work he oversaw found the sector needs about 5 GW by 2030, at $30 billion or more, to move from triple digit to double digit prices per MWh, while Fervo's IPO mainly funds its first 400 MW. Infrastructure buyers such as Brookfield will take a project only after about a year of operation, he thinks, and every earlier milestone they accept frees equity for the next one. That is why he wants a louder story. Caroline Golin, who worked on Google's investment, explains why it should not be read as market proof: Google paid internal premiums to decarbonize its load grid by grid, and the deal became a capacity purchase only later, through the Clean Transition Tariff with NV Energy. The hosts then compare Sage, which stores pressure underground and has handed execution to Ormat, with Fervo's baseload approach. Shah claims DOE created the enthusiasm on purpose and could have done the same for hydropower. The last part covers a Science paper by Emily Grubert and Joshua Lappin on shrinking fossil fuel systems. Shah argues for destroying demand instead of blocking supply, Golin says US gas producers would export instead of disappearing, and both end by favoring weatherization and other plain demand side measures.",
-  "why_it_matters": "It describes the financing step that decides how fast geothermal grows: the milestone at which cheap infrastructure capital agrees to buy a project. It also gives an insider's reading of hyperscaler deals, which paid for decarbonization and learning, so their prices should not be taken as a market signal. The fossil decline segment is a useful warning that gas networks and refineries have minimum viable volumes.",
+  "summary": "The hosts use Fervo Energy's planned IPO to ask whether next generation geothermal has become ordinary, financeable infrastructure. Jigar Shah admires the company but says its habit of finishing one project and then learning from it may miss the moment. DOE's liftoff report, from his time at the department, found the sector needs about 5 GW by 2030, at $30 billion or more, to move from triple digit to double digit prices per MWh, while Fervo's IPO mainly funds its first 400 MW. Infrastructure buyers such as Brookfield will take a project only after about a year of operation, he thinks, and every earlier milestone they accept frees equity for the next one. That is why he wants a louder story. Caroline Golin, who worked on Google's investment, explains why it should not be read as market proof: Google paid internal premiums to decarbonize its load grid by grid, and the deal became a capacity purchase only later, through the Clean Transition Tariff with NV Energy. She expects Fervo to succeed but says that alone is not enough. The hosts then compare Sage, which stores pressure underground and has handed execution to Ormat, with Fervo's baseload approach. Shah claims DOE created the enthusiasm on purpose and could have done the same for hydropower. The last part covers a Science paper by Emily Grubert and Joshua Lappin on shrinking fossil fuel systems. Shah argues for destroying demand instead of blocking supply, Golin answers that $40 oil would hurt allies the US needs and that gas producers would export instead of disappearing, and both end by favoring weatherization and other plain demand side measures.",
+  "why_it_matters": "It describes the financing step that decides how fast geothermal grows: the milestone at which cheap infrastructure capital agrees to buy a project. It also gives an insider's reading of Google's early deals, which were bought to decarbonize its load, so they should not be taken as a market signal. Both speakers are judging their own work: Shah promoted geothermal at DOE and is now co-managing partner at Multiplier, and Golin worked on the Google deal. The fossil decline segment is a useful warning that gas networks and refineries have minimum viable volumes.",
   "signal": 4,
   "pillars": [
     "generation",
@@ -73,7 +73,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Power purchase agreement prices for next generation geothermal were above $100/MWh in early 2026, and Shah doubts that hyperscalers will still pay that much in 2030 or 2031.",
+      "text": "Power purchase agreement prices for next generation geothermal were above $100/MWh in early 2026, and Shah says nobody knows whether hyperscalers will still want to pay that much in 2030 or 2031.",
       "kind": "number",
       "speaker": "Jigar Shah",
       "at": "00:07:25",
@@ -133,6 +133,29 @@
         "Enhanced Geothermal System"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Golin is confident that Fervo will get there but says that is not enough: the sector also needs technologies with low upfront capital that can scale quickly, and geothermal may not be one of them.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:10:39",
+      "quote": "what types of technologies should we be investing in that have low capital investments on the on the front end and can scale quickly",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Two people at a CSIS conference told Shah that behind-the-meter natural gas cannot get beyond two or three nines of reliability, which he says is not the story data center companies tell.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:15:05",
+      "quote": "behind the meter natural gas won't work. We can't get beyond two or three nines reliability",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "low"
     },
     {
       "text": "Google chose Fervo from its 24/7 carbon accounting, which asked what each grid needed for full decarbonization: nuclear in the Southeast and geothermal in the West. The money came from an internal budget allowed to pay above market rates.",
@@ -209,7 +232,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Shah, who ran DOE's loan office, says the department deliberately created the geothermal enthusiasm through its liftoff report and could have done the same for hydropower, where he thinks upgraded turbines could double US output.",
+      "text": "Shah, who worked at DOE at the time, says the department deliberately created the geothermal enthusiasm through its liftoff report and could have done the same for hydropower, where he thinks upgraded turbines could double US output.",
       "kind": "opinion",
       "speaker": "Jigar Shah",
       "at": "00:42:15",
@@ -230,6 +253,17 @@
         "First-of-a-Kind Plant"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Fervo has not used DOE's energy dominance financing, and Shah thinks its chief does not want to give the government warrants for 10% of the company; he says the administration's unpredictable decisions chill investment even in technologies it praises.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:50:54",
+      "quote": "I don't think he wants to give up 10% of his company and warrants to the Trump administration",
+      "concepts": [
+        "Energy Dominance Financing Program"
+      ],
+      "confidence": "low"
     },
     {
       "text": "Zanskar has used machine learning to find about 10,000 MW of promising hydrothermal resources that an operator such as Ormat could drill, on research first funded by the National Science Foundation and DOE.",
@@ -278,7 +312,7 @@
         "Stranded Cost",
         "Demand Destruction"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "Managed decline of oil works through lower demand and lower prices. Blocking pipelines and drilling raises prices, which makes the remaining producers more profitable and turns consumers against the transition.",
@@ -393,7 +427,7 @@
       "value": "over 600",
       "unit": "MW",
       "as_of": "2026-02",
-      "region": "California",
+      "region": "United States",
       "speaker": "Jigar Shah",
       "at": "00:53:02"
     },
@@ -416,13 +450,13 @@
     },
     {
       "name": "Read a corporate deal by the budget that paid for it",
-      "explanation": "A purchase made from a decarbonization or learning budget says little about market price. Before treating a big buyer as proof of demand, ask what return it had to earn and whether an ordinary customer could sign the same deal.",
+      "explanation": "A purchase made from a decarbonization budget is not held to the scrutiny of an ordinary investment. Before treating a big buyer as proof of demand, ask what return it had to earn and whether an ordinary customer could sign the same deal.",
       "speaker": "Caroline Golin",
       "at": "00:25:11"
     },
     {
       "name": "Destroy demand, not supply",
-      "explanation": "Blocking supply raises prices and rewards the remaining producers. Cutting demand lowers prices, so owners themselves close the weakest assets, and consumers do not pay for the transition through shortages.",
+      "explanation": "Blocking supply raises prices and rewards the remaining producers. Cutting demand lowers prices, so owners themselves decide which refineries and pipelines to close, and consumers are not angered by higher bills.",
       "speaker": "Jigar Shah",
       "at": "00:58:18"
     }
@@ -450,7 +484,7 @@
       "deadline": null
     },
     {
-      "text": "The western United States will become a major growth market for data centers as PJM runs short of capacity.",
+      "text": "The western United States will become a major growth market for data centers because, in Golin's words, PJM is collapsing and much new power will be needed.",
       "speaker": "Caroline Golin",
       "at": "00:40:05",
       "quote": "the West is going to be a huge growth market uh for data centers moving forward",
@@ -471,6 +505,13 @@
       "against": "Jigar Shah, who counts it as a valid data point and a source of momentum",
       "speaker": "Caroline Golin",
       "at": "00:26:22"
+    },
+    {
+      "topic": "Whether cheap oil is a workable route to managed decline",
+      "position": "Letting oil fall to $40 is not only a market question: it would open US reserves and put allies the United States needs in a tough spot, which is why the price stays high.",
+      "against": "Jigar Shah, who says low oil prices from destroyed demand would make producers cut investment on their own",
+      "speaker": "Caroline Golin",
+      "at": "01:00:49"
     },
     {
       "topic": "Banning gas as climate policy",

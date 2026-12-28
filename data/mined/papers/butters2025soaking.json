@@ -1,0 +1,187 @@
+{
+  "doc_id": "butters2025soaking",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "Supplement to a structural study of California batteries: in simulations on 2016-2019 data, more storage lowers evening prices and revenue per battery, with smaller price effects at each step of scale.",
+  "summary": "The text on file is the 24-page online supplement to Butters, Dorsey and Gowrisankaran's Econometrica paper, not the paper itself. It holds the extra tables, robustness checks and estimation details, so the authors' headline conclusions and policy results are not covered here.\n\nThe authors model a battery fleet that trades at five-minute intervals in the CAISO real-time market. Net load and the supply relationship of dispatchable generators are estimated for each sample day, and the fleet's operation feeds back into prices. Applied to 2016 to 2019, the counterfactual with 50,000 MWh of storage lowers the 5 to 10 PM price from $54.25 to $36.84 per MWh, while the 10 AM to 3 PM price barely changes. More than half of that evening decline comes from the first 10,000 MWh. Expected lifetime revenue per kWh falls by about two thirds between a 1,000 MWh and a 50,000 MWh fleet, and revenue falls for dispatchable generators and, by much less, for solar and wind.\n\nThe supplement also shows what drives battery income. The most profitable 1 percent of time periods earns about twice as much as all others together, or more, at every fleet size shown. A higher renewable share raises battery returns, but less so when the fleet is already large.\n\nSeveral appendices defend the method. An alternative functional form gives similar but smaller price effects. A cost curve built from plant data explains at most 37 percent of day-ahead price variation and cannot reproduce price spikes, which the authors treat as signs of generator or transmission unavailability. A descriptive appendix shows ownership of California batteries becoming far less concentrated between 2020 and 2022.",
+  "why_it_matters": "It puts numbers on how storage erodes its own spread: price effects, revenue per kWh and competitor revenue by fleet size. It also shows how much battery income depends on a few intervals and on the chosen price model, which any battery revenue forecast has to face.",
+  "signal": 3,
+  "pillars": ["storage-flexibility", "regional-markets", "wholesale-design"],
+  "question": "How do battery operations and investment interact with wholesale prices and renewable growth in California, and how robust are the paper's estimates to its supply model, degradation and cost assumptions?",
+  "method": "Read all 24 pages of the supplement; the main article was not available. The model is a dynamic battery operations problem with 288 five-minute intervals a day, solved so that fleet output and prices are consistent. The supply relationship (after Pirrong 2012, with ramping costs) is estimated for each day from the previous week of CAISO day-ahead prices and net load forecasts, with an average R-squared of 0.86 for 2016 to 2019. Real-time deviations are treated as supply and demand shocks whose joint distribution comes from 2015 data. Prices are for the SP15 hub. Investment uses a stochastic battery cost process fitted to NREL projections. Results are simulations, not measured effects of real batteries.",
+  "findings": [
+    {
+      "text": "In the authors' counterfactuals for 2016 to 2019, more storage lowers the load-weighted 5 to 10 PM CAISO price: $54.25 per MWh with no storage, $52.75 with 1,000 MWh, $45.04 with 10,000 MWh and $36.84 with 50,000 MWh. The effect shrinks with scale: the first 10,000 MWh takes off about $9, while going from 25,000 to 50,000 MWh takes off about $3 (miner's subtraction).",
+      "kind": "number",
+      "page": 8,
+      "quote": "10000 32.70 29.52 24.90 45.04",
+      "concepts": ["Battery Cannibalization", "Energy Arbitrage", "Battery Energy Storage System"]
+    },
+    {
+      "text": "Storage barely changes midday prices in the same simulations. The 10 AM to 3 PM price is $25.15 per MWh without storage, dips to $24.88 at 5,000 MWh and is $25.42 at 50,000 MWh. The average over all hours falls from $35.92 to $30.20, so the narrower spread comes almost entirely from lower evening prices rather than higher charging prices.",
+      "kind": "number",
+      "page": 8,
+      "quote": "50000 30.20 28.61 25.42 36.84",
+      "concepts": ["Battery Cannibalization", "Duck Curve", "Energy Arbitrage"]
+    },
+    {
+      "text": "Expected lifetime revenue per unit of battery capacity falls as the fleet grows: a present value of $204.83 per kWh with a 1,000 MWh fleet, $149.21 with 10,000 MWh and $67.80 with 50,000 MWh in the base model. These figures assume that 2016 to 2019 grid conditions, including renewable output, last forever.",
+      "kind": "number",
+      "page": 13,
+      "quote": "50000 MWh 67.80 93.37",
+      "concepts": ["Battery Cannibalization", "Merchant Storage", "Energy Arbitrage"]
+    },
+    {
+      "text": "With 50,000 MWh of storage, the base model has annual dispatchable generator revenue falling by $1,393 million and solar and wind revenue by $87 million compared with no storage, over the 2016 to 2019 sample. The alternative supply model gives smaller losses of $961 million and $33 million. Annual battery profit is $5.34 million per GWh of capacity in the base model.",
+      "kind": "number",
+      "page": 13,
+      "quote": "Dispatchable Generator Revenue Relative to K=0 -1,392.97 -960.74",
+      "concepts": ["Battery Cannibalization", "Market Value of Renewable Generation"]
+    },
+    {
+      "text": "Simulated battery income is highly concentrated in time. For a 10 MWh fleet over 2016 to 2019, the most profitable 1 percent of time periods earns $40,679 per MWh of capacity and the other 99 percent earns $17,765. At 50,000 MWh both shrink, to $20,621 and $7,389, but the top 1 percent still earns the larger part.",
+      "kind": "number",
+      "page": 9,
+      "quote": "Battery Capacity in MWh: 10 17,764.74 40,679.28",
+      "concepts": ["Scarcity Pricing", "Energy Arbitrage", "Merchant Storage"]
+    },
+    {
+      "text": "In regressions on simulated weekly returns, a higher renewable share raises the annual battery return per kWh (coefficient 10.04, standard error 4.23), but the gain shrinks as fleet capacity grows (interaction with log capacity -0.688, standard error 0.132). The interaction holds in all four specifications. The direct renewable effect loses precision once a squared term is added (17.17, standard error 14.41).",
+      "kind": "number",
+      "page": 10,
+      "quote": "Renewable Share (%) -0.6883 -0.6883 -0.6883 -0.6883",
+      "concepts": ["Battery Cannibalization", "Energy Arbitrage"]
+    },
+    {
+      "text": "The main results survive a different supply curve, though the size changes. With a functional form based on Ryan (2012) and Fowlie et al. (2016), mean 5 to 9 PM prices with 50,000 MWh of storage are $40.30 per MWh instead of $35.96, so the price effect is smaller. The authors call the results broadly similar and conclude they are unlikely to be specific to the functional form.",
+      "kind": "fact",
+      "page": 12,
+      "quote": "base model with 50,000 MWh of battery capacity predicts mean peak prices of $35.96/MWh versus $40.30/MWh with the R/FRR functional form.",
+      "concepts": ["Merit Order"]
+    },
+    {
+      "text": "The adoption model shows cumulative battery capacity of zero in 2024, 0.91 in 2026, 28.99 in 2028 and 263.33 in 2030 in the base model, and 228.89 in 2030 under the alternative form. The table labels these values MWh. That unit looks doubtful, because the same supplement counts 4,737.8 MW of batteries already operating in California in 2022 and gives no policy or subsidy assumption beside the table.",
+      "kind": "forecast",
+      "page": 13,
+      "quote": "2030 263.33 228.89",
+      "concepts": ["Battery Energy Storage System"]
+    },
+    {
+      "text": "California battery ownership became much less concentrated as capacity grew. From EIA Form 860 the authors count 17 entities and 233.3 MW in 2018 and 70 entities and 4,737.8 MW in 2022. The four largest operators' share fell from 71 percent in 2020 to 29 percent in 2022, and the HHI from 2,522 to 432. Common parents behind different operating company names are not ruled out, so concentration could be understated.",
+      "kind": "fact",
+      "page": 11,
+      "quote": "market share of the four largest operating fell to just 29% and the market HHI dropped to 432 in 2022.",
+      "concepts": ["Herfindahl-Hirschman Index", "Battery Energy Storage System"]
+    },
+    {
+      "text": "The authors treat real-time price spikes as loss of available generation or transmission, not as fuel cost shocks. A $1 per MMBtu rise in the daily gas price goes with a $10.40 per MWh rise in the mean day-ahead price for 2016 to 2019, which they read as consistent with complete pass-through. High gas prices show no positive association with real-time prices exceeding day-ahead prices.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "our assumption that RTM price spikes are due to generator or transmission unavailability, which batteries can then mitigate, rather than common cost shocks.",
+      "concepts": ["Day-Ahead to Real-Time Spread", "Scarcity Pricing", "Heat Rate"]
+    },
+    {
+      "text": "An example of the spikes that pay batteries: on June 2, 2016 the CAISO real-time price was just under $50 per MWh at 5:10 PM and above $500 at 5:30 PM. The model explains the jump largely by a shock to available generating capacity rather than by net load moving along the curve; the authors suggest unplanned outages or congestion as possible causes.",
+      "kind": "fact",
+      "page": 14,
+      "quote": "was just under $50/MWh, then at 5:30 PM price rises to above $500/MWh.",
+      "concepts": ["Scarcity Pricing", "Real-Time Market"]
+    },
+    {
+      "text": "A cost curve built from plant heat rates and fuel prices is a poor price model for California. Regressing day-ahead prices on it explains at most 21 percent of the variation without day fixed effects and 37 percent with them, and it cannot predict real-time price spikes. The authors think market power, ramping costs, imports and transmission constraints may explain part of the gap.",
+      "kind": "fact",
+      "page": 22,
+      "quote": "the highest R2 we observe is 37 percent, implying that this approach does not predict the majority of the DAM price variation.",
+      "concepts": ["Merit Order", "Continuous Emissions Monitoring System", "Heat Rate", "Short-Run Marginal Cost"]
+    },
+    {
+      "text": "Battery wear is modeled as calendar aging plus cycle aging, after Xu et al. (2016), at a constant 25 degrees Celsius. Cycle damage rises more than proportionally with depth of discharge, so one full cycle hurts more than two half-depth cycles. The model lets both power and energy capacity degrade, although engineering studies show mainly energy capacity does, so the authors expect their figure to be a lower bound on the social value of storage.",
+      "kind": "mechanism",
+      "page": 18,
+      "quote": "Cycle degradation is convexly increasing in the depth of discharge.",
+      "concepts": ["Cycle Aging", "Round-Trip Efficiency", "State of Charge"]
+    },
+    {
+      "text": "Battery capital cost in the investment model starts at $380 per kWh in 2018 and follows a random process with an estimated drift of -0.044 a year in logs and a shock standard deviation of 0.064. The parameters are fitted to a set of NREL cost projections, not to realized costs, and cover lithium-ion only, without learning-by-doing.",
+      "kind": "number",
+      "page": 20,
+      "quote": "we do not observe actual realizations of the battery capital cost process, only the set of projected cost realizations from Cole and Frazier (2019).",
+      "concepts": ["Overnight Capital Cost", "Learning Rate", "Battery Energy Storage System"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Storage eats its own spread from the top",
+      "explanation": "In these simulations a growing battery fleet narrows the spread mainly by lowering evening prices, not by raising midday ones. Each further block of storage meets a flatter peak, so both the price effect and the revenue per kWh shrink."
+    },
+    {
+      "name": "Price spikes as missing capacity",
+      "explanation": "The model backs out how much generating capacity must have been available to justify each observed price. A spike then reads as a sudden loss of capacity, which stored energy can fill. The authors contrast this with a cost shock common to all generators, and their case for battery value rests on the first reading."
+    },
+    {
+      "name": "Perceived efficiency as a brake on wear",
+      "explanation": "The authors let the operator act on a perceived round-trip efficiency that can differ from the true one, a heuristic that limits cycling. They pick the value that maximizes approximate discounted profit in the 2015 training data after simulated degradation."
+    }
+  ],
+  "limitations": [
+    "The registered paper's main text is not on file. This extraction covers only its supplement, so the abstract, the main results, the policy analysis and the full model statement are missing.",
+    "All storage effects are counterfactual simulations on 2016 to 2019 CAISO data, before most of the battery capacity shown for 2022 existed. They are not measured effects.",
+    "Evening price levels differ between tables because definitions differ: Table A.4 uses load-weighted prices for 5 to 10 PM and Table C.1 mean prices for 5 to 9 PM.",
+    "Lifetime revenue figures hold grid conditions, including renewable output, constant forever.",
+    "Prices refer to one hub (SP15), and the supplement describes no explicit transmission network; the authors read congestion as one possible cause of shocks to available capacity.",
+    "Most figures in the supplement are charts without readable values in the extracted text."
+  ],
+  "implications": [
+    "Battery revenue forecasts should model fleet growth explicitly, since revenue per kWh depends strongly on how much storage is already built.",
+    "Backtests of battery income should report how much comes from the top 1 percent of intervals, because missing or misforecasting them changes the result.",
+    "A merit-order model from heat rates and fuel prices alone is a weak base for valuing storage in California.",
+    "Read the main article before citing this study's adoption or policy conclusions."
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Battery Cannibalization",
+    "Energy Arbitrage",
+    "Merchant Storage",
+    "Market Value of Renewable Generation",
+    "Duck Curve",
+    "Scarcity Pricing",
+    "Day-Ahead to Real-Time Spread",
+    "Real-Time Market",
+    "Merit Order",
+    "Short-Run Marginal Cost",
+    "Heat Rate",
+    "Herfindahl-Hirschman Index",
+    "Cycle Aging",
+    "Round-Trip Efficiency",
+    "State of Charge",
+    "Continuous Emissions Monitoring System",
+    "Overnight Capital Cost",
+    "Learning Rate"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "R. Andrew Butters", "kind": "person" },
+    { "name": "Jackson Dorsey", "kind": "person" },
+    { "name": "Gautam Gowrisankaran", "kind": "person" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "South Path 15 Trading Hub", "kind": "market" },
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "Pacific Gas and Electric", "kind": "company" },
+    { "name": "LS Power", "kind": "company" }
+  ],
+  "references": [
+    { "title": "Commodity Price Dynamics: A Structural Approach", "author": "Craig Pirrong", "year": 2012 },
+    { "title": "The Costs of Environmental Regulation in a Concentrated Industry", "author": "Stephen P. Ryan", "year": 2012 },
+    { "title": "Market-Based Emissions Regulation and Industry Dynamics", "author": "Meredith Fowlie, Mar Reguant and Stephen P. Ryan", "year": 2016 },
+    { "title": "Modeling of Lithium-Ion Battery Degradation for Cell Life Assessment", "author": "Bolun Xu, Alexandre Oudalov, Andreas Ulbig, Göran Andersson and Daniel S. Kirschen", "year": 2016 },
+    { "title": "Cost Projections for Utility-Scale Battery Storage", "author": "Wesley J. Cole and Allister Frazier", "year": 2019 },
+    { "title": "Policy Uncertainty in the Market for Coal Electricity: The Case of Air Toxics Standards", "author": "Gautam Gowrisankaran, Ashley Langer and Wendan Zhang", "year": 2022 },
+    { "title": "Spatial and Temporal Heterogeneity of Marginal Emissions: Implications for Electric Cars and Other Electricity-Shifting Policies", "author": "Joshua S. Graff Zivin, Matthew J. Kotchen and Erin T. Mansur", "year": 2014 }
+  ],
+  "open_questions": [
+    "What unit and policy assumptions apply to the 2024 to 2030 adoption path in Table C.1, Panel D? The MWh label should be checked against the main article.",
+    "Do the simulated price effects match what happened in CAISO after 2020, when battery capacity grew to several gigawatts?",
+    "How do the results change when batteries also sell ancillary services or resource adequacy? The supplement plots regulation quantities but its revenue tables describe energy operations.",
+    "How much would common ownership behind different operating company names raise the 2022 concentration figures?"
+  ]
+}

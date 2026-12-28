@@ -1,0 +1,337 @@
+{
+  "doc_id": "knittel2025flexible",
+  "kind": "paper",
+  "fulltext": true,
+  "one_liner": "In modeled 2030 grids, letting data centers shift load cuts system cost in all three regions (up to 5% in Texas), but emissions fall there by up to 40% and rise by up to 3% where renewables are scarcer.",
+  "summary": "Knittel, Senga and Wang ask what happens to a power system when data centers can move work across hours. They add shiftable data center load to GenX, a least-cost capacity expansion model, and run it for 2030 in the Mid-Atlantic, Texas and WECC. Scenarios vary how far load can move (1 to 24 hours) and how much of the shiftable load, capped at 20% of the total, is flexible (1% to 100%). The baseline is flat data center load.\n\nFlexible load moves out of peak hours and flattens net load. That has two effects. It raises the value of wind and solar, and it lets inflexible baseload plants run more steadily. Total system cost falls in every scenario, by up to 4% in the Mid-Atlantic, 5% in Texas and 2% in WECC. The share of load that can move matters more than how far it can move, and returns diminish.\n\nEmissions depend on which effect wins. In Texas, where renewables supply about 54% of generation, flexibility adds wind, retires coal and nuclear, and cuts CO2 by up to 40% against an inflexible system. In the Mid-Atlantic and WECC, coal that survives runs more evenly and emissions rise by up to 3%. When the authors raise renewable costs in Texas to 1.3 times the base, the benefit reverses there too, with emissions up by as much as 5%.\n\nThe authors conclude that flexibility should be paired with clean energy policy. The model is stylized: one representative year, a central planner with perfect foresight, no cost of shifting and no limits on new building. It is a working paper that has not been peer reviewed.",
+  "why_it_matters": "It separates two claims that are often made together. In these runs the cost case for flexible data centers holds in every region and scenario, while the emissions case holds only where cheap renewables can absorb the shifted load. The size of the saving depends mainly on how much of the load can move.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "generation",
+    "data-analytics"
+  ],
+  "question": "How does the temporal flexibility of data center load change power system operations, investment, retirements, cost and CO2 emissions in the Mid-Atlantic, Texas and WECC under projected 2030 load?",
+  "method": "Scenario modeling, not measurement. The authors modify GenX, a mixed integer linear capacity expansion model that minimizes annual system cost over a representative year with perfect foresight. Data center load follows EPRI's High Growth case for 2030 and is flat by hour. Shiftable load is treated like storage, limited by a shifting horizon (1 to 24 hours) and a flexible share (1% to 100% of a shiftable part equal to 20% of load). Results are compared with a no-flexibility run and, for emissions, with a run without data center growth. Inputs come through PowerGenome: NREL ATB 2022 costs, EIA Form 860 plants, NREL load profiles, AEO 2022 fuel costs for 2030 and EPA zones and transfer limits. Inflation Reduction Act credits are included, and coal, nuclear and hydro cannot be added. Mid-Atlantic net imports are fixed at 2022 hourly values. The working paper and its supplement were read in full (35 pages). Several tables and all charts have no readable values in the extracted text.",
+  "findings": [
+    {
+      "text": "In the modeled 2030 systems, data center flexibility lowers total annual system cost in every scenario: by up to 4% in the Mid-Atlantic, 5% in Texas and 2% in WECC, compared with the same data center load without flexibility. The figure covers investment, operation, fuel and startup costs net of tax credits, but no cost for shifting the computing work itself.",
+      "kind": "number",
+      "page": 14,
+      "quote": "with reductions of up\nto 4% in the Mid-Atlantic, 5% in Texas, and 2% in WECC compared to a no flexibility scenario.",
+      "concepts": [
+        "Flexible Data Center",
+        "Temporal Flexibility",
+        "Capacity Expansion Model"
+      ]
+    },
+    {
+      "text": "The share of data center load that can move limits the modeled savings more than the number of hours it can move. In Texas a 2% cost cut is out of reach if only 10% of the load is flexible, whatever the horizon. It needs a flexible share of between 21% and 49%, and each added share yields less.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "To achieve that 2% reduction, the share of\nflexible workload has to be increased to a value between 21 to 49%.",
+      "concepts": [
+        "Temporal Flexibility",
+        "Load Flexibility"
+      ]
+    },
+    {
+      "text": "In the Texas runs, flexible data centers cut annual CO2 emissions by up to 40% compared with an inflexible system. A flexible Texas system can even emit less than one with neither data center growth nor flexibility. In the Mid-Atlantic, more flexibility raises emissions.",
+      "kind": "number",
+      "page": 11,
+      "quote": "In Texas, emissions fall significantly\nby up to 40%. But in the Mid-Atlantic, we observe a counterintuitive result: greater data\ncenter flexibility leads to higher CO2 emissions.",
+      "concepts": [
+        "Flexible Data Center",
+        "Temporal Flexibility"
+      ]
+    },
+    {
+      "text": "In the Mid-Atlantic and WECC runs, system-wide emissions rise by as much as 3% with data center flexibility even though costs still fall. Renewable penetration is lower there, and the coal units that survive retirement can run more evenly.",
+      "kind": "number",
+      "page": 5,
+      "quote": "renewable penetration is lower, coal units that survive retirements can run more uniformly, and\nsystem-wide emissions rise by as much as 3%, even though costs still fall.",
+      "concepts": [
+        "Flexible Data Center",
+        "Planned Coal Retirement"
+      ]
+    },
+    {
+      "text": "The Mid-Atlantic result comes from two effects in sequence. Load first moves to hours with high wind and solar output, which cuts thermal generation. Once that renewable potential is used up, further load moves to hours when cheap thermal plants are available, above all baseload coal.",
+      "kind": "mechanism",
+      "page": 11,
+      "quote": "once VRE potential is exhausted, the second effect emerges with additional\nload shifted to hours when cheap thermal generation is available, particularly baseload coal",
+      "concepts": [
+        "Temporal Flexibility",
+        "Net Load"
+      ]
+    },
+    {
+      "text": "With full flexibility, average hourly coal utilization in the modeled Mid-Atlantic rises from 50% to 59%. Coal runs at 68% to 78% utilization for 4,526 hours of the year (52%), against 898 hours (10%) without flexibility.",
+      "kind": "number",
+      "page": 11,
+      "quote": "With full flexibility, average hourly coal utilization in the Mid-Atlantic rises\nfrom 50% to 59%.",
+      "concepts": [
+        "Flexible Data Center",
+        "Net Load"
+      ]
+    },
+    {
+      "text": "A counterfactual ties the emissions result to renewable costs. When investment and fixed O&M costs of renewables in Texas are set to 1.3 times the base, their share falls to 21%, coal is not retired, and data center flexibility raises emissions by up to 5% against an inflexible system.",
+      "kind": "number",
+      "page": 11,
+      "quote": "Data center flexibility increases emissions relative to\nan inflexible system by up to 5% at renewables that cost 1.3 times the base prices",
+      "concepts": [
+        "Flexible Data Center",
+        "Capacity Expansion Model"
+      ]
+    },
+    {
+      "text": "Before any flexibility, projected 2030 data center growth raises modeled annual CO2 emissions by 47 Mmt (20%) in the Mid-Atlantic, 55 Mmt (58%) in Texas and 46 Mmt (24%) in WECC. The comparison is a system in which data centers keep their earlier share of load (2022 in the Figure 7 caption, 2023 in the supplement).",
+      "kind": "number",
+      "page": 10,
+      "quote": "increases annual CO2 emissions by 47 Mmt (20%), 55 Mmt\n(58%), and 46 Mmt (24%) for the Mid-Atlantic, Texas, and WECC regions, respectively.",
+      "concepts": [
+        "Data Center",
+        "Capacity Expansion Model"
+      ]
+    },
+    {
+      "text": "The regional split follows the modeled generation mix. Renewables supply about 54% of generation in Texas (39% wind, 15% solar), 22% in the Mid-Atlantic and 33% in WECC. Support for renewables dominates in Texas and gas generation rises there as a fast-ramping complement to wind. Support for baseload is stronger in the other two regions, where the need for flexible gas falls.",
+      "kind": "mechanism",
+      "page": 9,
+      "quote": "renewable generation of around 54% (39% wind, 15% solar) of total mix,\ncompared to 22% (10% wind and 12% solar) in the Mid-Atlantic and 33% (14% wind and 19%\nsolar) in WECC.",
+      "concepts": [
+        "Net Load",
+        "Flexible Data Center"
+      ]
+    },
+    {
+      "text": "The best hours to shift into differ by region. On modeled summer days, load moves from night to midday in the Mid-Atlantic and WECC, but often away from midday in Texas, where high cooling demand and limited baseload put the net load peak at midday. In winter all regions shift from early morning and early night toward midday.",
+      "kind": "mechanism",
+      "page": 6,
+      "quote": "load is frequently shifted away from the midday in Texas",
+      "concepts": [
+        "Temporal Flexibility",
+        "Net Load"
+      ]
+    },
+    {
+      "text": "At high flexibility in Texas (at least 80% of the shiftable load and a 24-hour horizon), modeled retirements of existing nuclear and coal capacity approach or exceed 80% and 90%. Retirement decisions in the Mid-Atlantic and WECC are largely insensitive to flexibility, although coal retirements increase in the first and gas retirements in the second.",
+      "kind": "number",
+      "page": 25,
+      "quote": "nuclear and coal retirements approach or exceed 80% and 90%, respectively.",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Flexible Data Center"
+      ]
+    },
+    {
+      "text": "Flexibility changes what the model builds. In Texas, new wind rises from about 46 GW to over 58 GW and solar from 19 GW to 22.5 GW. In the Mid-Atlantic, new solar reaches over 52 GW while new gas drops from over 14 GW to below 6 GW. The model has no limit on how much can be built by the model year.",
+      "kind": "number",
+      "page": 27,
+      "quote": "natural gas investment drops from\nover 14 GW to below 6 GW, indicating that flexible demand can substitute for peaking gas\ncapacity",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Peaking Power Plant",
+        "Flexible Data Center"
+      ]
+    },
+    {
+      "text": "Flexible data center load competes with batteries in the model, because both move energy across hours. New Mid-Atlantic batteries never exceed 2 GW and decline once the flexible share passes 60%. New battery capacity is negligible in Texas and zero in WECC in all flexibility scenarios.",
+      "kind": "mechanism",
+      "page": 27,
+      "quote": "This decline can be attributed to functional competition between batteries and flexible data\ncenter loads, as both serve similar roles in providing temporal flexibility to the power system.",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Temporal Flexibility",
+        "Flexible Data Center"
+      ]
+    },
+    {
+      "text": "The model treats a flexible data center like storage. With $Y_t$ the net demand still owed at hour $t$, $D_t$ demand deferred, $S_t$ shifted demand served, $L_t$ scheduled load, $C$ site capacity, $s$ the flexible share and $h$ the horizon in hours: $Y_t=Y_{t-1}-S_t+D_t$. Demand owed at $t$ must be served within $h$ hours, and advanced demand (negative $Y_t$) must be offset by deferrals within $h$ hours. Deferral is capped by $D_t\\le sL_t$ and catch-up by spare capacity, $S_t\\le C-L_t+D_t$.",
+      "kind": "mechanism",
+      "page": 17,
+      "quote": "data centers that can shift load temporally\nare modeled similarly to storage assets that can ”store” demand from each hour and must be\ndeployed elsewhere within the shifting horizon.",
+      "concepts": [
+        "Temporal Flexibility",
+        "GenX",
+        "Data Center Utilization"
+      ]
+    },
+    {
+      "text": "Data center load in the model is scaled from EPRI state shares. For Texas Zone 1, 418.2 TWh of 2030 demand less a 4.59% data center share leaves 399 TWh of other load. Dividing by (100% - 25.28%), the high growth data center share, gives 534 TWh in total and 135 TWh of data center load, spread evenly over 8,760 hours.",
+      "kind": "mechanism",
+      "page": 23,
+      "quote": "There is a high growth forecast of 25.28% of Texas 2030 load will come from Data Centers",
+      "concepts": [
+        "Data Center",
+        "Capacity Expansion Model"
+      ]
+    },
+    {
+      "text": "The authors argue that policymakers should consider ways to incentivize or require flexible data center operation, such as dynamic pricing or demand response programs, and should pair them with clean energy policies such as carbon pricing, investment incentives or renewable portfolio standards. Without adequate clean generation, they write, flexibility can raise emissions by reinforcing coal.",
+      "kind": "opinion",
+      "page": 15,
+      "quote": "coupling it with strong clean energy policies such as carbon pricing, investment incentives, or renewable portfolio standards, to ensure\nemissions reductions accompany cost savings.",
+      "concepts": [
+        "Demand Response",
+        "Dynamic Pricing",
+        "Carbon Price",
+        "Renewable Portfolio Standard"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Flexibility amplifies the existing mix",
+      "explanation": "Shifted load goes to the cheapest hours. Where those hours are filled by wind and solar, flexibility displaces thermal generation. Where cheap coal fills them, flexibility gives coal a steadier run. The emissions effect belongs to the surrounding resource mix and investment environment, not to flexibility itself."
+    },
+    {
+      "name": "Flexible load as a battery",
+      "explanation": "A data center that defers work stores demand and must release it within the shifting horizon, limited by spare site capacity. The model therefore finds it competing with batteries and peaking gas."
+    },
+    {
+      "name": "Width before length",
+      "explanation": "In these runs the share of load that can move limits savings more than how many hours it can move. A long horizon cannot make up for a small flexible share. The label is the miner's, the result is the authors'."
+    }
+  ],
+  "limitations": [
+    "All results are model outputs for a stylized 2030 system. The authors describe a representative year in which a single central entity decides investment, dispatch and data shifting. Decentralized decisions are left to other work.",
+    "Data centers shift freely within the horizon, with no ramping need, no disruption and no modeled cost of shifting, so the savings are before any cost to the data center.",
+    "Wind, solar and load series are deterministic and dispatch has perfect foresight. The paper calls flexibility a low-cost reliability resource, but it reports no reliability metric.",
+    "New capacity has no build limits and is assumed ready by the model year, which matters for results such as over 58 GW of new Texas wind.",
+    "Inputs are dated for a 2025 paper: costs from NREL ATB 2022, fuel prices from AEO 2022 and tax credits from the Inflation Reduction Act. No run without those credits is reported.",
+    "Mid-Atlantic net imports are fixed at 2022 hourly values, and transmission is a pipeline flow model limited only by line capacity.",
+    "This is an NBER working paper that has not been peer reviewed. It was funded by the Future Energy Systems Center of the MIT Energy Initiative, and the authors declare no competing interests.",
+    "Heatmaps, charts and several supplementary tables (load by zone, existing plants, costs, heat rates, fuel prices) are not readable in the extracted text, so only figures stated in the prose are captured."
+  ],
+  "implications": [
+    "Read emissions claims for flexible load by region and generation mix. In these runs the same flexibility cuts CO2 by up to 40% in Texas and raises it in the Mid-Atlantic.",
+    "For cost savings, ask first what share of the load can move, since a longer shifting window did not replace a larger flexible share in the model.",
+    "Batteries, new peaking gas and flexible data centers fill overlapping roles in the model, so a plan that counts all three may overstate the need for some of them. This is the miner's inference from the displacement result.",
+    "The authors want flexibility incentives paired with policies that speed up renewable deployment or lower clean energy costs."
+  ],
+  "concepts": [
+    "Flexible Data Center",
+    "Temporal Flexibility",
+    "Load Flexibility",
+    "Capacity Expansion Model",
+    "GenX",
+    "Net Load",
+    "Data Center",
+    "Data Center Utilization",
+    "Planned Coal Retirement",
+    "Battery Energy Storage System",
+    "Peaking Power Plant",
+    "Perfect Foresight",
+    "Demand Response",
+    "Dynamic Pricing",
+    "Carbon Price",
+    "Renewable Portfolio Standard"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Christopher Knittel",
+      "kind": "person"
+    },
+    {
+      "name": "Juan Ramon L. Senga",
+      "kind": "person"
+    },
+    {
+      "name": "Shen Wang",
+      "kind": "person"
+    },
+    {
+      "name": "MIT Energy Initiative",
+      "kind": "organization"
+    },
+    {
+      "name": "National Bureau of Economic Research",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Western Electricity Coordinating Council",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "Can Carbon-Aware Electric Load Shifting Reduce Emissions? An Equilibrium-Based Analysis",
+      "author": "W. Jiang, O. Huber, M. C. Ferris and L. Roald",
+      "year": 2025
+    },
+    {
+      "title": "Rethinking Load Growth: Assessing the Potential for Integration of Large Flexible Loads in US Power Systems",
+      "author": "T. H. Norris, T. Profeta, D. Patino-Echeverri and A. Cowie-Haskell",
+      "year": 2025
+    },
+    {
+      "title": "Powering Intelligence: Analyzing Artificial Intelligence and Data Center Energy Consumption",
+      "author": "EPRI",
+      "year": 2024
+    },
+    {
+      "title": "Powering Data Centers: U.S. Energy System and Emissions Impacts of Growing Loads",
+      "author": "EPRI",
+      "year": 2024
+    },
+    {
+      "title": "United States Data Center Energy Usage Report",
+      "author": "A. Shehabi et al.",
+      "year": 2024
+    },
+    {
+      "title": "Carbon-Aware Computing for Datacenters",
+      "author": "A. Radovanović et al.",
+      "year": 2023
+    },
+    {
+      "title": "AI-focused HPC Data Centers Can Provide More Power Grid Flexibility and at Lower Cost",
+      "author": "Y. Zhou, A. Paredes, C. Essayeh and T. Morstyn",
+      "year": 2024
+    },
+    {
+      "title": "Emissions impacts of future battery storage deployment on regional power systems",
+      "author": "J. E. Bistline and D. T. Young",
+      "year": 2020
+    },
+    {
+      "title": "Spatio-temporal load shifting for truly clean computing",
+      "author": "I. Riepin, T. Brown and V. M. Zavala",
+      "year": 2025
+    },
+    {
+      "title": "Enhanced decision support for a changing electricity landscape: The GenX configurable electricity resource capacity expansion model",
+      "author": "J. D. Jenkins and N. A. Sepulveda",
+      "year": 2017
+    },
+    {
+      "title": "PJM Long Term Load Forecast Report",
+      "author": "PJM",
+      "year": 2025
+    }
+  ],
+  "open_questions": [
+    "How much of the modeled saving survives once data centers face a cost, delay or service risk for shifting work? The paper leaves this cost out.",
+    "How do the results change when each data center responds to prices or carbon signals on its own instead of being dispatched by a central planner? The authors point to separate work on this.",
+    "How is the flexible share defined? Page 4 calls it a fraction of a shiftable part equal to 20% of demand, while pages 14 and 17 describe it as a fraction of total data center load. The threshold of 21% to 49% for Texas means very different amounts under the two readings.",
+    "Does wind investment in WECC rise or fall with flexibility? Page 14 describes a reduction in wind investments, while page 27 reports growth from 13 GW to 14 GW.",
+    "Which cost multiplier do the Texas coal charts use? The text on page 11 refers to 1.3 times the base cost, while the Figure 8 caption on page 13 says a 40% increase for those panels.",
+    "The introduction (page 3) cites a projected U.S. increase of 7% to 12% by 2030 without saying what it is a percentage of. That figure should be checked against the cited LBNL report before use."
+  ]
+}

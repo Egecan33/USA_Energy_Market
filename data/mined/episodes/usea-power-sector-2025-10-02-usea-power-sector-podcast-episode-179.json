@@ -1,8 +1,8 @@
 {
   "episode_id": "usea-power-sector-2025-10-02-usea-power-sector-podcast-episode-179",
-  "one_liner": "Phil Jones argues that electric vehicles charged off peak bring utilities revenue faster than cost, which can lower rates for every customer, but only if programs make managed charging nearly automatic.",
-  "summary": "Herman Trabish interviews Phil Jones, executive director of the Alliance for Transportation Electrification and a former Washington State utility commissioner, about the group's issue brief on electric vehicles and affordability. Jones begins with how the system is built. Utilities plan for peak, because outages bring political trouble, so much of the grid sits idle at night. Charging moved into those hours sells more electricity without new equipment. He compares this to a landlord who raises the rent by $200 while expenses rise by $30: marginal revenue runs ahead of marginal cost, and a regulated utility can return the difference to customers or use it to offset pressure from wildfires, new generation and transmission. He cites PG&E chief executive Patti Poppe, who expects flexible load to cut retail rates by 1% to 2% by 2027. The tools are active control through the car or charger and passive control through time-of-use rates. Trabish asks whether people will notice such rates, and Jones largely concedes the point. Customers look at the total at the bottom of the bill, not the price per kilowatt-hour. That leads to his proposals: an energy wallet on the bill that sets fuel and electricity costs side by side, managed charging as the default with a fee to opt out, and enrollment through the car's own software at the dealership. He also names what stands in the way, including range anxiety, a purchase price still $7,000 to $8,000 higher, dealers with little reason to sell electric cars, and utility and carmaker IT systems that do not connect.",
-  "why_it_matters": "It is a short, clear statement of the case that new load can lower rates, the same argument now made for data centers, along with the condition that makes it true: the load must avoid the peak. It is advocacy from a trade group, and the brief's modeling is not described on air, so the size of the rate effect should come from utility filings.",
+  "one_liner": "Phil Jones, who leads the Alliance for Transportation Electrification, argues that charging moved off peak brings utilities revenue faster than cost, so rates can fall or rise less for every customer.",
+  "summary": "Herman Trabish interviews Phil Jones, executive director of the Alliance for Transportation Electrification and a former Washington State utility commissioner, about the group's issue brief on electric vehicles and affordability. Jones begins with how the system is built. Utilities plan for peak, because outages bring political trouble, so much of the grid sits idle at night. Charging moved into those hours sells more electricity without new equipment. He compares this to a landlord who raises the rent by $200 while expenses rise by $30: marginal revenue runs ahead of marginal cost, and a regulated utility can return the difference to customers or use it to offset pressure from wildfires, new generation and transmission. He reports that PG&E chief executive Patti Poppe expects retail rates to fall 1% to 2% by 2027. The tools are active control through the car or charger and passive control through time-of-use rates. Trabish asks whether people will notice such rates, and Jones largely concedes the point. Customers look at the total at the bottom of the bill, not the price per kilowatt-hour. That leads to two ideas of his: an energy wallet on the bill that sets fuel and electricity costs side by side, and enrollment through the car's own software at the dealership. He also finds more commissions willing to consider managed charging as the default, with a fee to opt out. He also names what stands in the way, including range anxiety, a purchase price still $7,000 to $8,000 higher, dealers with little reason to sell electric cars, and utility and carmaker IT systems that do not connect.",
+  "why_it_matters": "It is a short, clear statement of the case that new load can lower rates, the same argument now made for data centers, along with the condition that makes it true: the load must avoid the peak. It is advocacy: Jones leads the alliance that wrote the brief and has run his own consulting service since 2017, and the brief's modeling is not described on air, so the size of the rate effect stays unsupported here.",
   "signal": 3,
   "pillars": [
     "retail-affordability",
@@ -70,31 +70,6 @@
         "Electric Vehicle Charging Load",
         "Load Factor"
       ],
-      "confidence": "high"
-    },
-    {
-      "text": "New off-peak load lowers rates when marginal revenue exceeds marginal cost: like a landlord whose rent rises $200 a month while expenses rise $30, the utility can spread the surplus across all customers.",
-      "kind": "mechanism",
-      "speaker": "Phil Jones",
-      "at": "00:11:21",
-      "quote": "that means that marginal revenues are are ahead of marginal costs",
-      "concepts": [
-        "Electric Vehicle Charging Load",
-        "Revenue Requirement",
-        "Energy Affordability"
-      ],
-      "confidence": "medium"
-    },
-    {
-      "text": "Because utilities are fully regulated, commissions can return extra revenue from vehicle charging to customers, or at least use it to slow the rate increases caused by wildfires, new generation and new transmission.",
-      "kind": "mechanism",
-      "speaker": "Phil Jones",
-      "at": "00:06:45",
-      "quote": "mitigate the upward pressure on rates that's coming from wildfires, new generation, new transmission",
-      "concepts": [
-        "Revenue Requirement",
-        "Energy Affordability"
-      ],
       "confidence": "medium"
     },
     {
@@ -122,6 +97,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Because utilities are fully regulated, commissions can return extra revenue from vehicle charging to customers, or at least use it to slow the rate increases caused by wildfires, new generation and new transmission.",
+      "kind": "mechanism",
+      "speaker": "Phil Jones",
+      "at": "00:06:45",
+      "quote": "mitigate the upward pressure on rates that's coming from wildfires, new generation, new transmission",
+      "concepts": [
+        "Revenue Requirement",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "A US driver saves about $800 to $1,200 a year on fuel by switching to an electric vehicle, assuming gasoline near $3.50 a gallon and electricity near 14 cents per kilowatt-hour.",
       "kind": "number",
       "speaker": "Phil Jones",
@@ -145,6 +132,19 @@
       "confidence": "medium"
     },
     {
+      "text": "New off-peak load lowers rates when marginal revenue exceeds marginal cost: like a landlord whose rent rises $200 a month while expenses rise $30, the utility can spread the surplus across all customers.",
+      "kind": "mechanism",
+      "speaker": "Phil Jones",
+      "at": "00:11:21",
+      "quote": "that means that marginal revenues are are ahead of marginal costs",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Revenue Requirement",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "PG&E chief executive Patti Poppe estimates that flexible new load could lower retail rates by 1% to 2% by 2027, as Jones reports it. He is unclear on whether the figure is for data centers, light-duty vehicles or both.",
       "kind": "forecast",
       "speaker": "Phil Jones",
@@ -154,6 +154,17 @@
         "Load Flexibility",
         "Data Center",
         "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The rate benefit from managed charging would be larger if medium- and heavy-duty trucks joined it, Jones says, since the estimate he cites covers light-duty vehicles.",
+      "kind": "forecast",
+      "speaker": "Phil Jones",
+      "at": "00:13:02",
+      "quote": "we can get these big rigs, class 8 vehicles",
+      "concepts": [
+        "Managed Charging"
       ],
       "confidence": "low"
     },
@@ -196,6 +207,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Good utility education programs for electric vehicles combine a clear website that links to other resources with ride-and-drive events in the community.",
+      "kind": "opinion",
+      "speaker": "Phil Jones",
+      "at": "00:21:13",
+      "quote": "if the utility can go and offer EVs for ride and drive, that is often a very good uh technique",
+      "concepts": [
+        "Managed Charging"
+      ],
+      "confidence": "medium"
+    },
+    {
       "text": "Car dealerships are a weak link for electric vehicle adoption and charging programs, because staff turnover is high and salespeople have no particular incentive to sell electric models.",
       "kind": "opinion",
       "speaker": "Phil Jones",
@@ -219,6 +241,15 @@
     }
   ],
   "numbers": [
+    {
+      "metric": "Annual growth in electric vehicle sales, by make and model",
+      "value": "7 to 15",
+      "unit": "percent a year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Phil Jones",
+      "at": "00:05:23"
+    },
     {
       "metric": "Annual fuel saving from driving an electric vehicle",
       "value": "800 to 1,200",
@@ -256,20 +287,11 @@
       "at": "00:08:54"
     },
     {
-      "metric": "Annual growth in electric vehicle sales, by make and model",
-      "value": "7 to 15",
-      "unit": "percent a year",
-      "as_of": "2025",
-      "region": "United States",
-      "speaker": "Phil Jones",
-      "at": "00:05:23"
-    },
-    {
       "metric": "Retail rate reduction expected by PG&E's chief executive by 2027, as reported by Jones",
       "value": "1 to 2",
       "unit": "percent",
       "as_of": "2027",
-      "region": "California",
+      "region": null,
       "speaker": "Phil Jones",
       "at": "00:13:02"
     }
@@ -277,31 +299,24 @@
   "mental_models": [
     {
       "name": "The landlord test for new load",
-      "explanation": "Compare what a new customer adds to revenue with what it adds to cost. If revenue grows by more, existing customers can pay less. If the load arrives at peak and needs new equipment, the test fails.",
+      "explanation": "Compare what new load adds to a utility's revenue with what it adds to its cost. If revenue grows by more, as when rent rises by $200 a month and expenses by $30, the surplus can be spread so that existing customers pay less.",
       "speaker": "Phil Jones",
       "at": "00:11:21"
     },
     {
       "name": "The energy wallet",
-      "explanation": "Judge affordability on everything a household spends on energy, including gasoline. Electrification can then raise the power bill and still leave the household better off.",
+      "explanation": "Show households what they spend on energy overall, including gasoline, diesel or natural gas, next to what they pay for electricity, so that the saving from an electric vehicle becomes visible.",
       "speaker": "Phil Jones",
       "at": "00:16:41"
     }
   ],
   "predictions": [
     {
-      "text": "Flexible off-peak load will lower retail electricity rates in PG&E's territory by 1% to 2% by 2027, an estimate Jones credits to Patti Poppe.",
+      "text": "Retail electricity rates may go down 1% to 2% by 2027 as flexible load is timed off peak, an estimate Jones credits to PG&E chief executive Patti Poppe.",
       "speaker": "Phil Jones",
       "at": "00:13:02",
       "quote": "by 2027 retail rates may go down 1 to 2%",
       "deadline": "2027-12-31"
-    },
-    {
-      "text": "Automobile dealers will keep their role in selling cars for a long time despite direct sales by Lucid, Rivian and others.",
-      "speaker": "Phil Jones",
-      "at": "00:22:58",
-      "quote": "I think the automobile dealers are going to be around for a long time",
-      "deadline": null
     }
   ],
   "disagreements": [

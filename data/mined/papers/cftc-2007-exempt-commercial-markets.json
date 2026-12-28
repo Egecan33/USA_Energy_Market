@@ -1,0 +1,253 @@
+{
+  "doc_id": "cftc-2007-exempt-commercial-markets",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "In 2007 the CFTC recommended futures-style oversight for contracts on lightly regulated electronic markets once they matter for price discovery, pointing to ICE's natural gas swap tied to the NYMEX settlement price.",
+  "summary": "The Commodity Futures Trading Commission (CFTC) held a hearing on September 18, 2007 about exempt commercial markets (ECMs), a category created by a 2000 law. ECMs are electronic venues where commercial firms trade energy and other exempt commodities. Unlike regulated futures exchanges, they do not have to monitor their trading or set position limits, and the CFTC has no emergency powers over them.\n\nThe report explains why this became a problem in natural gas. ICE, an ECM, listed cash-settled contracts that settle to the NYMEX Henry Hub futures price. Traders largely treat the two as one market, and all of the top 25 NYMEX gas traders were also significant on ICE. The CFTC's economists found that price changes appeared first on ICE on 20% of contract-days in 2006 and first on NYMEX on 63%, and concluded that both are significant price discovery venues. Because the contracts are linked, a trader could have a reason to push the NYMEX settlement to profit on ICE, while CFTC staff received routine position reports only from the regulated side and had to request ICE data by special call.\n\nThe Commission judges that the tiered system has worked well and should stay. It recommends a narrow change: when an ECM contract performs a significant price discovery function, it should face large trader reporting, position limits or accountability levels, self-regulatory monitoring and emergency authority. Two tests would decide: material liquidity, and linkage or material price reference. Bilateral and voice-brokered trading is not part of the proposal. Most witnesses thought some targeted changes may be appropriate, and ICE's chief executive said so for certain contracts.",
+  "why_it_matters": "It documents the regulator's own reasoning for treating a contract by its function and not by the venue it trades on. It also explains how a cash-settled look-alike could give someone a reason to manipulate the settlement price of a futures contract, and why seeing only one of two linked markets makes surveillance harder. These are recommendations to Congress from 2007, so the report does not show what became law.",
+  "signal": 4,
+  "pillars": [
+    "trading-risk",
+    "regulation-institutions",
+    "natural-gas"
+  ],
+  "question": "Is the light regulation of exempt commercial markets still appropriate when some of their contracts, above all ICE's natural gas contracts linked to NYMEX, behave like regulated futures, and what should change?",
+  "method": "Regulator's report that combines testimony from the September 18, 2007 hearing (CFTC staff, trading venues, market users and consumer groups), staff interviews, supervisory data and a study by the CFTC's Office of the Chief Economist. That study compared the timing of transaction price changes on ICE and NYMEX natural gas contracts from January 3 to December 31, 2006, for 20 contract months, and trader composition on NYMEX from July 2004 to July 2007. All 24 pages were read; page 1 has no text.",
+  "findings": [
+    {
+      "text": "In 2007 exempt commercial markets had far fewer duties than regulated futures exchanges. The law did not require them to monitor trading or adopt position limits, and it gave the CFTC no emergency power to force positions down or change trading rules. They did have to keep records, report limited trade data, answer CFTC special calls and obey the anti-fraud and anti-manipulation rules.",
+      "kind": "fact",
+      "page": 10,
+      "quote": "These statutory requirements do not apply to ECMs. The CEA does not require ECMs to monitor trading on their markets",
+      "concepts": ["Exempt Commercial Market", "Speculative Position Limit"]
+    },
+    {
+      "text": "A cash-settled look-alike contract settles to the price of a futures contract on another exchange. This link could give a trader with a position in the look-alike a reason to manipulate the futures settlement price. The report says the 2000 law had not contemplated such linkage.",
+      "kind": "mechanism",
+      "page": 11,
+      "quote": "contracts that could provide an incentive to manipulate the settlement price of the underlying DCM futures contract",
+      "concepts": ["Look-Alike Contract", "Cross-Product Manipulation", "Final Settlement Price"]
+    },
+    {
+      "text": "Market participants generally treated ICE and NYMEX as one Henry Hub gas market and traded where the price was better. All of the top 25 natural gas traders on NYMEX were also significant traders on ICE.",
+      "kind": "fact",
+      "page": 11,
+      "quote": "All of the top 25 natural gas traders on NYMEX are also significant traders on ICE",
+      "concepts": ["Look-Alike Contract", "Price Discovery"]
+    },
+    {
+      "text": "CFTC economists measured price leadership, meaning which venue's price moves first. In 2006 ICE led on 20% of contract-days and NYMEX on 63%. They concluded that both were, in an economic sense, significant price discovery venues for natural gas futures.",
+      "kind": "number",
+      "page": 12,
+      "quote": "OCE found that ICE exhibited price leadership with respect to NYMEX on 20 percent of the contract-days, with NYMEX exhibiting price leadership on 63 percent of the contract-days",
+      "concepts": ["Price Discovery", "Look-Alike Contract"]
+    },
+    {
+      "text": "Trading by swap dealers and managed money in NYMEX natural gas futures grew from 42% to 52% between July 2004 and July 2007. Corn, crude oil and heating oil futures, which faced minimal competition from exempt markets, showed broadly similar increases, so the economists concluded that ICE's growth does not appear to be a factor in the changing mix of traders.",
+      "kind": "number",
+      "page": 12,
+      "quote": "on NYMEX grew from 42 percent to 52 percent",
+      "concepts": ["Managed Money Position", "Futures Contract"]
+    },
+    {
+      "text": "Twenty companies had told the CFTC since 2001 that they intended to operate as exempt commercial markets, and eight were active at the time of the report. Five of the eight offered clearing. The report says firms chose the category largely because of its lighter regulatory burden and tended to stay in it.",
+      "kind": "number",
+      "page": 11,
+      "quote": "five of the eight active ECMs now offer a clearing component",
+      "concepts": ["Exempt Commercial Market", "Central Counterparty"]
+    },
+    {
+      "text": "CFTC surveillance staff found it increasingly difficult to police NYMEX properly, because linked trades on exempt markets were outside its regular reporting and emergency powers. Staff wanted more transparency into ICE contracts linked to NYMEX.",
+      "kind": "fact",
+      "page": 13,
+      "quote": "the CFTC surveillance staff finds it increasingly difficult to properly police the regulated markets at NYMEX",
+      "concepts": ["Large Trader Reporting", "Exempt Commercial Market"]
+    },
+    {
+      "text": "On regulated exchanges, clearing members, futures brokers and foreign brokers file daily reports of positions at or above a set size. For NYMEX natural gas the level was 200 contracts, and the reports covered about 97% of open interest in the Henry Hub contract over the previous year.",
+      "kind": "number",
+      "page": 13,
+      "quote": "has covered about 97 percent of total open interest in the NYMEX Henry Hub natural gas contract during the past year",
+      "concepts": ["Large Trader Reporting", "Open Interest"]
+    },
+    {
+      "text": "To see ICE positions the CFTC had issued three special calls, in September 2006, December 2006 and September 2007. Because ICE had no brokers reporting positions, it inferred each trader's position from all of that trader's trades. The CFTC called this innovative and useful but less accurate than normal large trader reporting.",
+      "kind": "fact",
+      "page": 14,
+      "quote": "it is not as accurate as traditional large trader reporting",
+      "concepts": ["Large Trader Reporting", "Open Interest"]
+    },
+    {
+      "text": "The CFTC already had the power to find that an exempt market contract performs a significant price discovery function, but in 2007 such a finding only required the venue to publish information such as contract terms, volume, open interest and prices. It brought no self-regulatory duties and no additional CFTC oversight powers.",
+      "kind": "fact",
+      "page": 10,
+      "quote": "does not trigger any self-regulatory responsibilities for the ECM",
+      "concepts": ["Significant Price Discovery Function", "Exempt Commercial Market"]
+    },
+    {
+      "text": "The Commission found that the tiered approach had operated well and that light regulation is right while an exempt contract trades little and other markets do not rely on its price. It argued that oversight should rise when a contract matures and begins to serve a significant price discovery function.",
+      "kind": "opinion",
+      "page": 3,
+      "quote": "the futures contract warrants some increased oversight to deter and prevent price manipulation or other disruptions to market integrity",
+      "concepts": ["Significant Price Discovery Function", "Exempt Commercial Market"]
+    },
+    {
+      "text": "The CFTC could already bring manipulation cases over exempt market trades, but only after the fact. The report says it had few tools to detect or prevent such abuse as it happened, and that limiting access to sophisticated traders does not remove the possibility of manipulation.",
+      "kind": "mechanism",
+      "page": 20,
+      "quote": "that authority necessarily can only be used after the fact",
+      "concepts": ["Significant Price Discovery Function", "Cross-Product Manipulation"]
+    },
+    {
+      "text": "The rule gap also created a competition problem. Exempt markets could let traders trade without limit, while regulated exchanges had to impose position limits or accountability levels and carry the cost of self-regulation. The Commission said this may unfairly advantage exempt markets.",
+      "kind": "opinion",
+      "page": 20,
+      "quote": "in the ability of ECMs to allow traders to trade without limit, while DCMs must impose position limits or accountability levels on their traders",
+      "concepts": ["Speculative Position Limit", "Exempt Commercial Market"]
+    },
+    {
+      "text": "The Commission recommended that Congress apply four things to exempt contracts that serve a significant price discovery function: large trader position reporting, position limits or accountability levels, self-regulatory monitoring by the venue, and emergency authority for both the venue and the CFTC.",
+      "kind": "fact",
+      "page": 22,
+      "quote": "should be subject to large trader position reporting requirements comparable to those that currently apply to all DCM contracts",
+      "concepts": ["Large Trader Reporting", "Speculative Position Limit", "Significant Price Discovery Function"]
+    },
+    {
+      "text": "Two factors would decide whether a contract qualifies. Material liquidity means enough volume to affect regulated contracts or to become a benchmark. Linkage or material price reference means that the contract settles to a regulated contract, or that other transactions regularly use its price. The report adds that new contracts will generally not qualify, and that clearing may be a sign of maturity but is not a direct factor.",
+      "kind": "mechanism",
+      "page": 23,
+      "quote": "The volume of trading of the relevant contract must be high enough to be able to impact other regulated contracts",
+      "concepts": ["Significant Price Discovery Function", "Price Discovery"]
+    },
+    {
+      "text": "The proposal works contract by contract and covers all exempt commodities, not only energy. It leaves out bilateral and voice-brokered energy trading, which the CFTC did not see as having significant price discovery attributes and considered extremely costly and difficult to monitor routinely.",
+      "kind": "fact",
+      "page": 21,
+      "quote": "do not suggest that the OTC bilateral or voice broker energy markets exhibit significant price discovery attributes",
+      "concepts": ["Significant Price Discovery Function", "Over-the-Counter Derivative"]
+    },
+    {
+      "text": "Witnesses gave little support to abolishing the exemption; only CME Group's chief executive said it must be seriously considered. ICE's chief executive accepted that for certain ICE contracts equivalent to actively traded futures, more exchange-like regulation may be appropriate, but said ICE's 1,000 products include lightly traded and niche ones that would not benefit from it. NYMEX, ICE's direct competitor, also said the case for a broad extension had not been made.",
+      "kind": "opinion",
+      "page": 17,
+      "quote": "There was little support for the option of simply deleting",
+      "concepts": ["Exempt Commercial Market", "Look-Alike Contract"]
+    },
+    {
+      "text": "Witnesses disagreed about the cause of gas price volatility. Public gas utilities said they had lost confidence that prices reflect supply and demand, and a consumer group blamed the lack of regulation. The Natural Gas Supply Association, which speaks for producers and marketers, blamed limits on access to gas-prone land. The Commission reports these views without settling the question.",
+      "kind": "opinion",
+      "page": 17,
+      "quote": "not to problems with the current regulatory system",
+      "concepts": ["Exempt Commercial Market"]
+    },
+    {
+      "text": "Apart from the law, the CFTC planned two steps: an Energy Markets Advisory Committee that would hold public meetings, and work with FERC on best practices for utilities and others that use NYMEX settlement prices as benchmarks, including different benchmarking approaches if appropriate.",
+      "kind": "fact",
+      "page": 24,
+      "quote": "to educate and develop best practices for utilities and others who use NYMEX settlement prices as benchmarks in pricing their energy products",
+      "concepts": ["Final Settlement Price"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Regulate the contract's function, not the venue",
+      "explanation": "Keep rules light while a contract is small and nobody else relies on its price. Raise them for that contract alone when it becomes a price others use. The rest of the venue's products stay under the lighter rules, which leaves room for new ideas."
+    },
+    {
+      "name": "Linked settlement creates an incentive across venues",
+      "explanation": "When contract B settles to contract A's price, a large position in B can make it worthwhile to move A during its settlement period. Look at positions in both markets together, above all in the last trading sessions before expiry."
+    },
+    {
+      "name": "Price leadership as evidence of price discovery",
+      "explanation": "If price changes on one venue tend to come before those on another, informed traders probably prefer the first, and prices are being discovered there. Leadership can change from day to day, so two venues can both be price discovery venues."
+    },
+    {
+      "name": "Policing one half of a joined market",
+      "explanation": "Surveillance of a regulated market weakens when the same traders hold linked positions somewhere the regulator cannot routinely see. The report treats data on the unregulated side as necessary to oversee the regulated one."
+    }
+  ],
+  "limitations": [
+    "This is a regulator's argument for wider powers over the markets it describes. It presents a risk of manipulation and does not document a case or estimate how often it happened.",
+    "The price leadership study covers one year and two venues, and the report gives only summary percentages. It does not explain the contract-days on which neither venue led.",
+    "ICE position data were inferred by an algorithm, and the report says the data the CFTC received typically covered roughly 80% to 90% of the affected market.",
+    "Hearing testimony comes from parties with stakes. NYMEX and CME run regulated exchanges, which face competition from exempt markets, ICE and NGX operate exempt markets, and user and dealer groups speak for their members.",
+    "The recommendations are set out in broad terms without proposed statutory text, and the costs for exempt markets are not estimated.",
+    "The report describes the law and market structure of 2007 and cannot be used as a guide to current rules. The hearing transcript and exhibits are not included in the text."
+  ],
+  "implications": [
+    "When a new contract settles to another contract's price, ask who sees positions in both and what happens in the settlement period.",
+    "Use the two tests (liquidity, and linkage or price reference) as a first screen for any venue or product whose price others have started to rely on.",
+    "Do not cite this report for present-day obligations. Check the later statute and CFTC rules for what was adopted.",
+    "Utilities and others that price or hedge at the NYMEX settlement should understand how that settlement is formed. The CFTC planned joint work with FERC on this because it saw a need for education."
+  ],
+  "concepts": [
+    "Exempt Commercial Market",
+    "Significant Price Discovery Function",
+    "Price Discovery",
+    "Look-Alike Contract",
+    "Large Trader Reporting",
+    "Speculative Position Limit",
+    "Final Settlement Price",
+    "Cross-Product Manipulation",
+    "Open Interest",
+    "Central Counterparty",
+    "Futures Contract",
+    "Managed Money Position",
+    "Over-the-Counter Derivative"
+  ],
+  "new_concepts": [
+    {
+      "name": "Exempt Commercial Market",
+      "definition": "A category of electronic trading venue created by US law in 2000, open only to eligible commercial entities trading exempt commodities such as energy and metals, with much lighter rules than a regulated futures exchange.",
+      "aliases": ["ECM", "exempt commercial markets", "section 2(h)(3) market"]
+    },
+    {
+      "name": "Significant Price Discovery Function",
+      "definition": "The role a contract plays when its price affects other markets or is regularly used as a reference. The CFTC proposed it as the test for stricter oversight of contracts on exempt commercial markets, judged by liquidity and by linkage or price reference.",
+      "aliases": ["significant price discovery contract", "SPDC"]
+    },
+    {
+      "name": "Price Discovery",
+      "definition": "The process by which new information is taken into prices through trading. It can be studied by asking which venue's price moves first.",
+      "aliases": ["price leadership"]
+    },
+    {
+      "name": "Over-the-Counter Derivative",
+      "definition": "A derivative agreed directly between two parties or through a broker instead of on an exchange.",
+      "aliases": ["OTC derivative", "OTC swap", "bilateral derivative"]
+    }
+  ],
+  "entities": [
+    { "name": "Commodity Futures Trading Commission", "kind": "agency" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "Intercontinental Exchange", "kind": "market" },
+    { "name": "New York Mercantile Exchange", "kind": "market" },
+    { "name": "NYMEX Henry Hub Natural Gas Futures", "kind": "market" },
+    { "name": "CME Group", "kind": "market" },
+    { "name": "Natural Gas Exchange", "kind": "market" },
+    { "name": "Chicago Climate Exchange", "kind": "market" },
+    { "name": "Commodity Exchange Act", "kind": "law" },
+    { "name": "Commodity Futures Modernization Act of 2000", "kind": "law" },
+    { "name": "American Public Gas Association", "kind": "organization" },
+    { "name": "Natural Gas Supply Association", "kind": "organization" },
+    { "name": "Futures Industry Association", "kind": "organization" },
+    { "name": "International Swaps and Derivatives Association", "kind": "organization" },
+    { "name": "Memphis Light, Gas and Water", "kind": "company" },
+    { "name": "Walter Lukken", "kind": "person" },
+    { "name": "Jeffrey Sprecher", "kind": "person" },
+    { "name": "James Newsome", "kind": "person" }
+  ],
+  "references": [
+    { "title": "Over-the-Counter Derivatives Markets and the Commodity Exchange Act", "author": "President's Working Group on Financial Markets", "year": 1999 },
+    { "title": "The Role of Market Speculation in Rising Oil and Gas Prices: A Need to Put the Cop Back on the Beat", "author": "Senate Permanent Subcommittee on Investigations staff", "year": null },
+    { "title": "A New Regulatory Framework for Multilateral Transaction Execution Facilities, Intermediaries and Clearing Organizations", "author": "Commodity Futures Trading Commission", "year": 2000 },
+    { "title": "Exemption for Certain Contracts Involving Energy Products, 58 Fed. Reg. 21286", "author": "Commodity Futures Trading Commission", "year": 1993 }
+  ],
+  "open_questions": [
+    "Which of the four recommendations did Congress adopt, and in what form?",
+    "Did any trader actually move the NYMEX settlement price to profit on ICE? The report raises the incentive but gives no case.",
+    "How should position limits be set for a cash-settled contract that depends on activity in another market during the settlement period?",
+    "The report dates the Senate staff report on speculation as June 27, 2007 but also as the 109th Congress, second session. The date should be checked before citing it.",
+    "How far can price leadership percentages support a legal finding of significant price discovery?"
+  ]
+}

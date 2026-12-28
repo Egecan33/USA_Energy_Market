@@ -1,0 +1,408 @@
+{
+  "doc_id": "nerc-2025-emerging-large-loads",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "NERC's task force argues that peak MW alone cannot define a risky large load: ramp speed, ride-through, predictability and power electronics also decide how data centers and similar loads affect the bulk power system.",
+  "summary": "This July 2025 white paper by NERC's Large Loads Task Force describes data centers, crypto mines, industrial sites and hydrogen plants, and sorts the reliability risks they may pose. It is the first of three planned products; a gap analysis and a guideline on mitigation come later.\n\nThe paper's case starts from events. On July 10, 2024, repeated faults on a 230 kV line in the Eastern Interconnection led customer-side controls to drop about 1,500 MW of mostly data center load, and frequency rose to 60.053 Hz. ERCOT saw a load reduction of similar size involving many kinds of load. System operators had not anticipated the eastern loss.\n\nThe authors then argue that peak demand, the basis of most existing thresholds (75 MW in ERCOT, 100 MW at Dominion), is too narrow. Loads built on power electronics can move hundreds of MW in seconds, may produce oscillations, and may trip together. In planning, load can be built faster than generation, and it is uncertain which requests will materialize. In operations, unforecast swings can use up balancing reserves. In stability, a sudden load loss can push generators out of synchronism. Load-shedding and restoration plans also need review.\n\nAt publication, large-load owners and operators were not required to register with NERC, so its standards did not bind them, and operators have struggled to get data after events. The paper ranks resource adequacy, balancing and reserves, ride-through, voltage stability, angular stability and oscillations as high priority, with frequency stability and cyber security medium, and power quality low. It sets no MW threshold and proposes no requirement, only further work by NERC groups.",
+  "why_it_matters": "It is NERC's own statement of how large loads can harm the grid, with the measured events behind it and a ranking of which risks come first. It also states a gap at the time of publication: large-load operators were not required to register with NERC or follow its Reliability Standards.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "reliability-resilience",
+    "grid-fundamentals",
+    "transmission-interconnection"
+  ],
+  "question": "What characteristics set emerging large loads apart from traditional load, and which reliability risks do those characteristics pose to the North American bulk power system?",
+  "method": "Task force white paper drafted by contributors from utilities, ISOs, NERC, labs, consultants and vendors. It combines a classification of load types, a voluntary sample of existing large-load rules, an informal survey on size thresholds, published event reviews, example field recordings, and one illustrative stability simulation. Risks are ranked in three tiers by reference to NERC's risk framework, without published scores. Read in full: all 49 pages; figures are images and were not readable.",
+  "findings": [
+    {
+      "text": "The task force defines a large load by its potential to pose reliability risks to the bulk power system through demand, operating characteristics or other factors, at a single site behind one or more interconnection points. As of July 2025 it had set no MW threshold.",
+      "kind": "fact",
+      "page": 9,
+      "quote": "The LLTF has not yet provided a MW threshold",
+      "concepts": [
+        "Large Load",
+        "Bulk Power System"
+      ]
+    },
+    {
+      "text": "Existing large-load thresholds differ and rest mainly on peak demand: 75 MW in ERCOT (20 MW if co-located with generation, under its interim process), 100 MW for a ring bus at Dominion, and in NYISO 10 MW at 115 kV or above or 80 MW below that voltage. ISO-NE had no large-load definition. Dominion also limits load connected to a single substation to 300 MW.",
+      "kind": "fact",
+      "page": 17,
+      "quote": "those with a load of 10 MW or greater connecting at a voltage level of 115 kV or above",
+      "concepts": [
+        "Large Load",
+        "Large Load Interconnection"
+      ]
+    },
+    {
+      "text": "In an informal November 2024 survey of task force participants, most called a load large above 50 MW and the most common single figure was 75 MW. The authors warn that one number could lead developers to size just below it, and that the effect of a given size depends on voltage level and local system.",
+      "kind": "fact",
+      "page": 18,
+      "quote": "the single size number most commonly suggested was 75 MW",
+      "concepts": [
+        "Large Load"
+      ]
+    },
+    {
+      "text": "On July 10, 2024, a failed lightning arrestor on a 230 kV line in the Eastern Interconnection caused multiple faults within 82 seconds. About 1,500 MW of load, primarily data centers, dropped through customer-side protection and controls, not utility disconnection. Frequency rose to 60.053 Hz and returned to 60.0 Hz within four minutes.",
+      "kind": "fact",
+      "page": 31,
+      "quote": "This sudden load loss caused frequency to rise to 60.053 Hz",
+      "concepts": [
+        "Large Load Loss Event",
+        "Grid Frequency",
+        "Load Ride-Through"
+      ]
+    },
+    {
+      "text": "The size of the interconnection changes the harm from the same MW loss. The Eastern Interconnection has the most inertia and frequency-responsive generation; the paper gives a rise of about 235 mHz in ERCOT as an example for load losses of a similar size.",
+      "kind": "number",
+      "page": 31,
+      "quote": "a ~235 mHz rise in the ERCOT Interconnection",
+      "concepts": [
+        "Large Load Loss Event",
+        "Inertia",
+        "Grid Frequency"
+      ]
+    },
+    {
+      "text": "The trip mechanism can sit inside the customer's plant. Some data centers may switch to backup power after three transient voltage disturbances within one minute, as seen in the eastern event. The purpose is to protect the customer's process or equipment, but at scale the lost load disturbs the grid.",
+      "kind": "mechanism",
+      "page": 29,
+      "quote": "data centers may switch to backup power systems after three transient voltage disturbances within one minute",
+      "concepts": [
+        "Uninterruptible Power Supply Transfer",
+        "Load Ride-Through",
+        "Large Load Loss Event"
+      ]
+    },
+    {
+      "text": "Field examples of fast ramps in North America: a data center fell from about 450 MW to about 40 MW in 36 seconds, and a crypto mine ramped down 298 MW in 25 seconds on an operator instruction, after a control issue had caused real power oscillations of about 25 MW peak to peak (p. 27).",
+      "kind": "number",
+      "page": 26,
+      "quote": "ramping down from about 450 MW to about 40 MW within 36 seconds",
+      "concepts": [
+        "Ramp Rate",
+        "Cryptocurrency Mining Load",
+        "Computational Load"
+      ]
+    },
+    {
+      "text": "AI training has its own load shape, with rapid swings between compute and checkpoint-saving phases. In a recording of a 50 MW block of a 200 MW site, supplied by EdgeTunePower, demand moved at 1.9 per unit per second for about 250 milliseconds. Current AI inference does not show these ramps, and traditional data centers are relatively static. The paper says xAI's Colossus site in Memphis can change load by 35 to 70 MW or more within a minute (p. 27).",
+      "kind": "number",
+      "page": 13,
+      "quote": "the demand changes at a rate of 1.9 p.u. per second for about 250 milliseconds",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload",
+        "Ramp Rate"
+      ]
+    },
+    {
+      "text": "As of July 2025, large-load developers, owners and operators were not required to register with NERC, so they were not required to follow its Reliability Standards. Operators have cited multiple events in the Eastern Interconnection and ERCOT where getting information from the load customer was difficult.",
+      "kind": "fact",
+      "page": 22,
+      "quote": "large loads are not required to adhere to Reliability Standards",
+      "concepts": [
+        "Large Load",
+        "Bulk Power System"
+      ]
+    },
+    {
+      "text": "ERCOT had 136 GW of large load in its interconnection queue as of April 28, 2025, with energization dates from 2025 through 2030, against a historic peak of about 85 GW. The paper says some proposed loads are shopped across regions or canceled, but names under-forecasting as the primary reliability risk in planning.",
+      "kind": "number",
+      "page": 23,
+      "quote": "had 136 GW of large load in its interconnection queue",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Speculative Load",
+        "Long-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "Load can arrive faster than supply. The paper cites 12 to 18 months to construct an individual data center building (a Virginia legislative study) against a median of nearly 5 years from interconnection request to operation for generators (Lawrence Berkeley National Laboratory, 2024), and up to 10 years for a new transmission line.",
+      "kind": "number",
+      "page": 23,
+      "quote": "the median duration from interconnection request (IR) to commercial operations date (COD) is nearly 5 years",
+      "concepts": [
+        "Resource Adequacy",
+        "Interconnection Queue",
+        "Large Load Interconnection"
+      ]
+    },
+    {
+      "text": "Flexibility during peak hours could reduce part of the adequacy risk, but the authors expect most computational and other large loads to request firm service. If demand exceeds generation and all reserves are used, manual load shedding may be needed.",
+      "kind": "forecast",
+      "page": 23,
+      "quote": "large loads are expected to request firm service",
+      "concepts": [
+        "Load Flexibility",
+        "Resource Adequacy",
+        "Firm Load Shed"
+      ]
+    },
+    {
+      "text": "Price response is uneven. In an ERCOT analysis a handful of large loads were highly responsive to high prices, while another handful curtailed less than half of their demand. A large portion of ERCOT's large loads at that time were crypto mines, which are more price sensitive than cloud data centers.",
+      "kind": "fact",
+      "page": 25,
+      "quote": "another handful of large loads curtailed less than half of their demand when prices were high",
+      "concepts": [
+        "Load Flexibility",
+        "Cryptocurrency Mining Load",
+        "Short-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "Losing load during a fault can break generator synchronism. After a fault, load provides much of the braking force that slows accelerating generators. If large loads trip and stay off, generators may be unable to stop accelerating. The paper adds that new plants sited near large loads because of transmission limits are especially exposed. Filters in some large loads also feed reactive power to the grid, which can reduce the stability margin of nearby generators (p. 33).",
+      "kind": "mechanism",
+      "page": 32,
+      "quote": "reverses this acceleration and prevents a loss of synchronism",
+      "concepts": [
+        "Angular Instability",
+        "Load Ride-Through",
+        "Co-Location"
+      ]
+    },
+    {
+      "text": "Large loads can also create oscillations. In 2023, power electronics at a large Midwest data center disturbed the grid once per second, and each disturbance set off a relatively well-damped 11 Hz ringdown. Risk is higher when the forcing matches a natural mode of the grid or of a turbine shaft.",
+      "kind": "fact",
+      "page": 37,
+      "quote": "A 1 Hz forced oscillation occurred when a natural frequency was stimulated",
+      "concepts": [
+        "Forced Oscillation",
+        "Sub-Synchronous Oscillation",
+        "Power Electronic Load"
+      ]
+    },
+    {
+      "text": "Large loads can strain emergency plans. They may raise a transmission owner's under-frequency load-shedding obligation until shedding all its residential load is not enough, while tripping the large load itself could shed more than intended. The authors say reviewing these programs every five years may not be often enough.",
+      "kind": "mechanism",
+      "page": 43,
+      "quote": "must shed all its residential load but still cannot meet load-shed obligations",
+      "concepts": [
+        "Underfrequency Load Shedding",
+        "Firm Load Shed"
+      ]
+    },
+    {
+      "text": "In a blackstart, operators first restore small amounts of load, 10 to 15 MW in the paper's example. A large load without agreed internal segments, or one that raises demand without instruction, can pull down frequency or voltage and collapse the island.",
+      "kind": "mechanism",
+      "page": 44,
+      "quote": "small amounts of load (10–15 MW) are restored in a particular island",
+      "concepts": [
+        "Black Start Service",
+        "Underfrequency Load Shedding"
+      ]
+    },
+    {
+      "text": "Loads served only by their own on-site generation still matter to the grid. If the generator trips and the load shifts to grid supply, the utility sees a rapid demand spike; without a formal interconnection agreement the load may simply be interrupted. Operators also have less visibility of such loads.",
+      "kind": "mechanism",
+      "page": 20,
+      "quote": "the utility supply sees a rapid demand spike, which may stress the transmission system",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Co-Location"
+      ]
+    },
+    {
+      "text": "The paper recommends a priority order. High: resource adequacy, balancing and reserves, ride-through, voltage stability, angular stability, oscillations. Medium: demand forecasting, real-time coordination, transmission adequacy, frequency stability, cyber security, manual load-shed obligations and automatic under-frequency load shedding. Low: harmonics, voltage fluctuations, system restoration.",
+      "kind": "opinion",
+      "page": 45,
+      "quote": "it is recommended that the risks be prioritized in the order shown",
+      "concepts": [
+        "Large Load",
+        "Resource Adequacy",
+        "Voltage Stability"
+      ]
+    },
+    {
+      "text": "The recommendations assign further NERC work, not duties for loads: assess gaps in standards and practices, write a guideline on mitigation, build a classification framework, approve load models for each load type, assess protection-system impacts, and study methods for judging resource adequacy risk.",
+      "kind": "fact",
+      "page": 7,
+      "quote": "should create and approve load models that can show the characteristics and risks",
+      "concepts": [
+        "Large Load",
+        "Resource Adequacy"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Characteristics, not size",
+      "explanation": "Judge a large load by a set of traits: connection speed, peak demand, demand profile, predictability, ramp rate, power electronics, voltage sensitivity and internal segmentation. Then ask how each trait interacts with the local system, because the same MW can matter in one place and not in another."
+    },
+    {
+      "name": "Protection that is right for the customer can be wrong for the grid",
+      "explanation": "A data center that moves to backup after repeated voltage dips protects its own service. If many nearby sites react to the same fault, they drop together, and the grid sees a loss that studies did not anticipate."
+    },
+    {
+      "name": "Load as a brake",
+      "explanation": "After a fault, generators have sped up and need load to slow them. Load that disappears during the fault removes the brake, so load loss is a stability problem for generators and not only a frequency problem."
+    }
+  ],
+  "limitations": [
+    "The paper identifies and ranks risks; it does not estimate their probability or cost, and it defers gaps in standards and mitigation to two later products.",
+    "The three-tier ranking refers to exposure, scope, duration, impact and likelihood, but no scores or method details are shown.",
+    "Existing large-load programs are covered only where organizations volunteered information, and the size survey was informal and limited to task force participants.",
+    "Many contributors work for utilities, ISOs, consultants or vendors with an interest in large-load rules. EdgeTunePower supplied the AI training recording and is also listed as a contributor.",
+    "The cyber security section is described as theoretical, and the likelihood of attacks is not explored.",
+    "Several statements are single examples: one Midwest oscillation, one crypto mine ramp, one simulation of generator instability. They show what can happen, not how often. The 2019 Eastern Interconnection oscillation in the paper came from a steam turbine, not a load.",
+    "Forecast figures are secondary: the projection that data centers may use as much as 12% of US electricity by 2028, up from 4.4% in 2023, is the top end quoted from a Lawrence Berkeley National Laboratory report.",
+    "Figures could not be read from the text, and the characteristics-to-risk table (Table B.1) lost its columns in extraction, so its mapping is not used."
+  ],
+  "implications": [
+    "Interconnection reviews that ask only for peak MW miss the traits this paper treats as decisive: ride-through settings, ramp rates, load models and internal segmentation.",
+    "Grid operators need to know in advance what makes a load move, whether price, emissions or a training schedule, or they may use more balancing reserves than expected.",
+    "Co-siting new generation with a large load to avoid transmission upgrades does not remove stability risk, on the paper's reasoning, because the same transmission limits can affect the new plant's ability to stay in synchronism.",
+    "Load-shedding and restoration plans need updating as single customers grow to hundreds of MW or more."
+  ],
+  "concepts": [
+    "Large Load",
+    "Computational Load",
+    "Large Load Loss Event",
+    "Load Ride-Through",
+    "Uninterruptible Power Supply Transfer",
+    "Bulk Power System",
+    "Resource Adequacy",
+    "Voltage Stability",
+    "Angular Instability",
+    "Forced Oscillation",
+    "Power Electronic Load",
+    "Ramp Rate",
+    "Area Control Error",
+    "Underfrequency Load Shedding",
+    "Black Start Service",
+    "Cryptocurrency Mining Load",
+    "AI Training Workload"
+  ],
+  "new_concepts": [
+    {
+      "name": "Forced Oscillation",
+      "definition": "A power oscillation driven by an external, roughly fixed periodic source such as a cycling load or faulty control, as opposed to the grid's natural response to a disturbance.",
+      "aliases": [
+        "forced oscillations"
+      ]
+    },
+    {
+      "name": "Power Electronic Load",
+      "definition": "A load whose consumption is managed by power electronics and software controls instead of mechanical controls, so it can change demand very quickly.",
+      "aliases": [
+        "PEL",
+        "power electronic loads"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "July 2024 Data Center Load Loss",
+      "kind": "event"
+    },
+    {
+      "name": "Eastern Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "EdgeTunePower",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "NERC Standard PRC-006-5",
+      "kind": "law"
+    },
+    {
+      "name": "NERC Standard BAL-001-2",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "Incident Review - Considering Simultaneous Voltage-Sensitive Load Reductions",
+      "author": "NERC",
+      "year": 2025
+    },
+    {
+      "title": "2024 United States Data Center Energy Usage Report",
+      "author": "A. Shehabi et al.",
+      "year": 2024
+    },
+    {
+      "title": "Rethinking Load Growth: Assessing the Potential for Integration of Large Flexible Loads in US Power Systems",
+      "author": "T. Norris, T. Profeta, D. Patino-Echeverri, and A. Cowie-Haskell",
+      "year": 2025
+    },
+    {
+      "title": "Data Centers in Virginia",
+      "author": "Virginia Joint Legislative Audit and Review Commission",
+      "year": 2024
+    },
+    {
+      "title": "Queued Up: 2024 Edition",
+      "author": "Lawrence Berkeley National Laboratory",
+      "year": 2024
+    },
+    {
+      "title": "Load Loss Threshold Analysis",
+      "author": "ERCOT",
+      "year": 2025
+    },
+    {
+      "title": "Diagnosis and Mitigation of Observed Oscillations in IBR-Dominant Power Systems",
+      "author": "Energy Systems Integration Group's Stability Task Force",
+      "year": 2024
+    },
+    {
+      "title": "Balance of power: A full-stack approach to power and thermal fluctuations in ML infrastructure",
+      "author": "H. Gan and P. Ranganathan",
+      "year": 2025
+    },
+    {
+      "title": "Understanding the Inception of 14.7 Hz Oscillations Emerging from a Data Center",
+      "author": "Mishra, Chetan et al.",
+      "year": 2025
+    }
+  ],
+  "open_questions": [
+    "Which existing standards and processes fail to cover these risks? The paper leaves this to its follow-up gap assessment.",
+    "What MW level or set of traits will NERC use if it writes a formal large-load definition?",
+    "How much large load can trip at once in each interconnection before frequency or voltage limits are breached?",
+    "How should planners treat uncertain load requests when the paper sees under-forecasting as the main risk but also reports loads that never materialize?",
+    "What data, high-speed recording and load models should large-load customers have to provide, given that they are not NERC-registered?"
+  ]
+}

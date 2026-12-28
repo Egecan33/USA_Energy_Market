@@ -1,0 +1,251 @@
+{
+  "doc_id": "potomac-2026-isone-daas-comments",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "ISO-NE's External Market Monitor backs three fixes to the day-ahead ancillary services market: a forecast-based energy requirement, a higher strike price and a $3/MWh floor on the mitigation impact test.",
+  "summary": "Potomac Economics, the External Market Monitor (EMM) for ISO New England, asks FERC to accept tariff revisions that ISO-NE and the NEPOOL Participants Committee filed on July 16, 2026 in Docket ER26-3176. The subject is the Day-Ahead Ancillary Services (DA A/S) Market, which started in March 2025. The EMM calls its introduction highly beneficial: it procures reserves in the day-ahead market instead of through out-of-market actions, and it strengthened the incentive to be available in real time. It also cost more than expected in its first year. The EMM thinks the study by the IMM (the other monitor, an abbreviation the filing does not spell out) overstated the effect on consumers, but supports the reforms the IMM proposed.\n\nThe first reform sets the Forecast Energy Requirement from forecast intermittent generation rather than from the amount such generation scheduled day-ahead. The ISO already uses forecasts in its Reserve Adequacy Assessment, and wind owners can have contract or payment reasons to schedule more or less than they expect to produce.\n\nThe second raises the strike price to a level consistent with the production costs of a relatively efficient oil-fired peaking unit. The EMM expects this to lower the cost of taking part for the units most often scheduled for reserves, without weakening their incentive to be available when reserves are short.\n\nThe third puts a $3 per MWh floor under the threshold of the price impact test. The EMM found that mitigation occurred far more often in this market than in the energy market, more under low to moderate load than in tight conditions, and fell disproportionately on smaller suppliers unlikely to have market power. It traces part of this to thresholds built on expected close-out costs that are frequently below $1 per MWh, while actual close-out costs were volatile and frequently above $20.",
+  "why_it_matters": "It shows what a monitor thinks needs correcting about 17 months after a new day-ahead reserve market began: the quantity procured, the option's strike price and the mitigation screen. It also gives the mitigation formulas, which let a reserve seller see why an offer of only a few dollars per MWh could be mitigated.",
+  "signal": 3,
+  "pillars": [
+    "wholesale-design",
+    "regional-markets"
+  ],
+  "question": "Should FERC accept ISO-NE's July 2026 changes to the Day-Ahead Ancillary Services Market, covering the Forecast Energy Requirement, the strike price and the market power mitigation impact test?",
+  "method": "All 7 pages were read. This is a motion to intervene with policy comments, not a study. It argues from the market design and from the EMM's own monitoring of the first period of operation. It gives no data tables, and for the cost assessment it points to the EMM's 2025 Assessment of the ISO New England Electricity Markets.",
+  "findings": [
+    {
+      "text": "ISO-NE implemented the Day-Ahead Ancillary Services Market in March 2025. The EMM finds that it improved overall market performance and raised real-time generator availability, by giving suppliers stronger incentives to be available in real time, particularly in tight conditions. It adds that procuring ancillary services day-ahead, rather than through out-of-market actions, helps the ISO meet its reliability needs. No figure is given for the improvement.",
+      "kind": "opinion",
+      "page": 2,
+      "quote": "We find that the DA A/S Market has improved the performance of the ISO markets\noverall and increased real-time generator availability.",
+      "concepts": [
+        "Day-Ahead Ancillary Service",
+        "Day-Ahead Market",
+        "Independent Market Monitor"
+      ]
+    },
+    {
+      "text": "The Day-Ahead Ancillary Services Market cost more than expected in its first year of operation. The EMM believes the IMM's study overstated the effect on consumers, yet it supports the reforms the IMM proposed. The filing states neither the cost nor the size of the disagreement.",
+      "kind": "fact",
+      "page": 2,
+      "quote": "The DA A/S Market has generated higher costs than expected in their first year of\noperation.",
+      "concepts": [
+        "Day-Ahead Ancillary Service",
+        "Independent Market Monitor"
+      ]
+    },
+    {
+      "text": "The EMM supports setting the Forecast Energy Requirement (FER) from forecast intermittent generation instead of day-ahead scheduled output. Its first reason is consistency: the ISO's Reserve Adequacy Assessment, which it uses to commit generation out of market, already relies on forecasts, and the ISO already uses a load forecast net of behind-the-meter solar rather than the day-ahead load schedule.",
+      "kind": "mechanism",
+      "page": 2,
+      "quote": "We support the proposal to set the FER based on the forecasted intermittent generation\nlevel",
+      "concepts": [
+        "Day-Ahead Ancillary Service",
+        "Behind-the-Meter Solar",
+        "Forecast Energy Requirement"
+      ]
+    },
+    {
+      "text": "Day-ahead schedules of wind generators can be a poor predictor of real-time output, in either direction. A generator whose contract hedges real-time prices much better than day-ahead prices would tend to under-schedule day-ahead. Another may schedule more than it expects to produce so that it can receive FER payments, the premium paid to physical resources in the day-ahead market. The EMM offers these as examples and does not measure how often they occur.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "a different wind generator may prefer\nto schedule more than it expects to produce in real-time since this could allow it to receive FER\npayments",
+      "concepts": [
+        "Day-Ahead Market",
+        "Forecast Energy Requirement",
+        "Day-Ahead to Real-Time Spread"
+      ]
+    },
+    {
+      "text": "ISO-NE proposes to raise the strike price of its day-ahead reserve products to a level consistent with the production costs of a relatively efficient oil-fired peaking unit. The EMM says this will reduce the financial risk of being a day-ahead reserve supplier while keeping the incentive to be available when operating reserves are more likely to be constrained or short. The comments give neither the old nor the new level.",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "The ISO proposes to raise the strike price to a level consistent with the production costs\nof a relatively efficient oil-fired peaking unit.",
+      "concepts": [
+        "Day-Ahead Ancillary Service",
+        "Peaking Power Plant",
+        "Operating Reserve"
+      ]
+    },
+    {
+      "text": "Higher-cost peaking units are the ones most frequently scheduled for real-time reserves in ISO-NE: fast start and a dedicated fuel source make them available on short notice, while their high costs mean they are seldom scheduled for energy. The EMM therefore expects a higher strike price to cut the cost of participation for the generators that most often provide reserves.",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "their high costs make\nthem infrequently scheduled for energy",
+      "concepts": [
+        "Peaking Power Plant",
+        "Operating Reserve"
+      ]
+    },
+    {
+      "text": "Conduct test for ISO-NE day-ahead reserve offers: an offer fails if it exceeds the sum of (a) the greater of twice the expected close-out cost or $2 per MWh and (b) 1.5 times the avoidable input cost of covering the day-ahead reserve schedule.",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "the greater of either twice the expected close-out cost or\n$2 per MWh",
+      "concepts": [
+        "Conduct and Impact Test",
+        "Market Power Mitigation",
+        "Day-Ahead Ancillary Service",
+        "Reserve Close-Out Cost"
+      ]
+    },
+    {
+      "text": "Impact test for ISO-NE day-ahead reserve offers: once at least one offer fails the conduct test, the test asks whether the failing offers materially moved day-ahead prices. The threshold is 150 percent of the median hourly difference between conduct test thresholds and Benchmark Levels across all available resources with reserve offers. If the effect on one or more prices is large enough, every conduct-failing offer is mitigated to its calculated Benchmark Level.",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "The price impact threshold is 150 percent of median of the hourly difference\nbetween conduct test thresholds and Benchmark Levels",
+      "concepts": [
+        "Conduct and Impact Test",
+        "Market Power Mitigation"
+      ]
+    },
+    {
+      "text": "Benchmark Levels for ISO-NE day-ahead reserve offers combine the estimated close-out cost, from a Gaussian Mixture Model run at 5:30 AM and again at 10:30 AM with updated inputs such as load forecasts, and estimated avoidable input costs. Participants may consult the IMM beforehand and submit analytically supported override requests.",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "Gaussian Mixture Model which runs initially at 5:30 AM and again at 10:30 AM",
+      "concepts": [
+        "Conduct and Impact Test",
+        "Reserve Close-Out Cost",
+        "Independent Market Monitor"
+      ]
+    },
+    {
+      "text": "During the initial implementation, the EMM found that mitigation occurred far more frequently in the day-ahead ancillary services market than in the energy market. It typically involved a substantial volume of reserve offers and disproportionately affected smaller suppliers that are unlikely to have market power.",
+      "kind": "fact",
+      "page": 5,
+      "quote": "we found that mitigation occurred\nfar more frequently in the DA A/S market than in the energy market",
+      "concepts": [
+        "Market Power Mitigation",
+        "Day-Ahead Ancillary Service"
+      ]
+    },
+    {
+      "text": "Mitigation of ISO-NE day-ahead reserve offers was more frequent during low to moderate load than during tight system conditions, when the EMM says market power was more likely to be present.",
+      "kind": "fact",
+      "page": 5,
+      "quote": "more frequently during low- to moderate-load conditions rather than during tight system\nconditions",
+      "concepts": [
+        "Market Power Mitigation",
+        "Conduct and Impact Test"
+      ]
+    },
+    {
+      "text": "The EMM blames small thresholds for part of the frequent mitigation. Expected close-out costs are frequently below $1 per MWh and avoided input costs are generally low or zero, so an offer above $2 per MWh can begin to violate the conduct threshold. Actual close-out costs have been volatile and frequently above $20 per MWh, so the threshold can catch competitive offers that reflect reasonable risk.",
+      "kind": "number",
+      "page": 5,
+      "quote": "actual\nclose-out costs have been volatile and frequently above $20 per MWh",
+      "concepts": [
+        "Conduct and Impact Test",
+        "Reserve Close-Out Cost",
+        "Market Power Mitigation"
+      ]
+    },
+    {
+      "text": "The impact test threshold can be as low as $1.50 per MWh, which the EMM considers likely too low to warrant mitigation. It supports ISO-NE's proposed floor of $3 per MWh because that is likely to reduce the frequency of mitigation at low to moderate load.",
+      "kind": "number",
+      "page": 5,
+      "quote": "we support the ISO’s proposal to apply a $3 per MWh\nfloor to the Impact Test Threshold",
+      "concepts": [
+        "Conduct and Impact Test",
+        "Market Power Mitigation"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask why a schedule differs from a forecast",
+      "explanation": "A day-ahead schedule is a commercial choice, not a prediction. The EMM shows that a wind owner's hedge contract can push the schedule below expected output and a premium payment can push it above. If a reliability requirement needs expected output, it should be set from the forecast."
+    },
+    {
+      "name": "A screen built on expected cost punishes the price of risk",
+      "explanation": "The seller of an option-based reserve product faces a usually small but volatile close-out cost. A mitigation threshold scaled to the small expected value treats a premium for the volatile outcome as an attempt to raise prices. The EMM's evidence is expected costs frequently below $1 per MWh against actual costs frequently above $20."
+    },
+    {
+      "name": "Check where a mitigation screen fires",
+      "explanation": "The EMM judges the screen by its pattern: how often it triggers compared with the energy market, which suppliers it hits, and under which load conditions. Triggers concentrated on small suppliers in mild conditions suggest it is catching competitive conduct rather than market power."
+    },
+    {
+      "name": "Why the impact threshold bottoms out at $1.50 (our arithmetic)",
+      "explanation": "The filing gives the formulas and the $1.50 result but not the link. With zero input cost and an expected close-out cost C, the conduct threshold is the greater of 2C or $2 and the Benchmark Level is C. Their difference is smallest, $1, when C is $1, and 150 percent of $1 is $1.50. A median across resources would only reach this if most of them sit near that point."
+    }
+  ],
+  "limitations": [
+    "This is an advocacy filing by the market's own monitor in support of the ISO's proposal. Opposing views, if any were filed, are not described.",
+    "The reforms are described as proposed. The comments are dated August 6, 2026 and do not show whether FERC accepted them.",
+    "The statements on availability, mitigation frequency, supplier size and close-out costs carry no counts, dates or tables. 'Frequently' and 'far more frequently' are the EMM's words.",
+    "The disagreement with the IMM over consumer cost is mentioned in one sentence with a reference to page x of the EMM's 2025 assessment. The filing gives no cost figure from either monitor.",
+    "The comments do not state the current or proposed strike price, or explain how the reserve options settle. The option mechanics have to come from ISO-NE's own filing."
+  ],
+  "implications": [
+    "If the revisions are accepted, reserve sellers in ISO-NE should see fewer mitigated offers at low to moderate load, which is the EMM's stated expectation for the $3 per MWh impact floor.",
+    "High-cost peaking units should see a lower cost of taking part under the higher strike price. The EMM names them as the units most often scheduled for real-time reserves.",
+    "Wind owners' day-ahead scheduling choices would no longer set the size of the Forecast Energy Requirement, although the filing does not say what happens to the FER payment an over-scheduling unit could receive."
+  ],
+  "concepts": [
+    "Day-Ahead Ancillary Service",
+    "Forecast Energy Requirement",
+    "Day-Ahead Market",
+    "Operating Reserve",
+    "Conduct and Impact Test",
+    "Market Power Mitigation",
+    "Reserve Close-Out Cost",
+    "Independent Market Monitor",
+    "Peaking Power Plant",
+    "Behind-the-Meter Solar",
+    "Day-Ahead to Real-Time Spread"
+  ],
+  "new_concepts": [
+    {
+      "name": "Forecast Energy Requirement",
+      "definition": "A day-ahead requirement in ISO New England's Day-Ahead Ancillary Services Market, tied to the load forecast net of behind-the-meter solar, under which physical resources in the day-ahead market are paid a premium.",
+      "aliases": [
+        "FER",
+        "FER payment"
+      ]
+    },
+    {
+      "name": "Reserve Close-Out Cost",
+      "definition": "The cost to a seller of closing out an option-based day-ahead reserve position. ISO New England estimates its expected value to set offer benchmarks and mitigation thresholds.",
+      "aliases": [
+        "close-out cost",
+        "expected close-out cost"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Potomac Economics",
+      "kind": "company"
+    },
+    {
+      "name": "New England Power Pool",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "David Patton",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "title": "2025 Assessment of the ISO New England Electricity Markets",
+      "author": "Potomac Economics",
+      "year": null
+    }
+  ],
+  "open_questions": [
+    "Did FERC accept the July 2026 revisions in Docket ER26-3176, and from what date do they apply?",
+    "How large was the first-year cost of the Day-Ahead Ancillary Services Market in the IMM's study, and how much of it does the EMM dispute?",
+    "What are the current and proposed strike prices in dollars per MWh, and how will they follow oil prices?",
+    "The EMM recommended reviewing both the conduct and the impact thresholds (Recommendation #2024-2), but the comments describe a change only to the impact test. Will the $2 per MWh conduct threshold stay?"
+  ]
+}

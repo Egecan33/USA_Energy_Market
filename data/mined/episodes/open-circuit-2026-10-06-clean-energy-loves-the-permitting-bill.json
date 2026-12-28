@@ -1,8 +1,8 @@
 {
   "episode_id": "open-circuit-2026-10-06-clean-energy-loves-the-permitting-bill",
-  "one_liner": "Jane Flegal and Jigar Shah argue the 2026 bipartisan Senate permitting bill is structurally good for clean energy and puts real teeth where the voluntary data center ratepayer pledge has none, yet is still unlikely to pass.",
-  "summary": "Stephen Lacey opens with a rundown of the bipartisan Senate permitting bill: hard deadlines for environmental review, limits on lawsuits and on presidents using permits as weapons, more FERC power over interstate lines, market access for virtual power plants, and rules stopping data centers of 20 MW or more from shifting grid costs. Jane Flegal, who worked on the effort, says the text beat her expectations. Her favorite part is the data center section: today a large load pays the higher of embedded or incremental transmission cost, and the bill makes it pay both. She also likes recognized non-firm service and a path for states to refer imprudent local transmission spending to FERC. Jigar Shah stresses the backstop that lets a line proceed over state refusal, and warns that utilities will attack through a manager's amendment. On the left's opposition, Flegal sees a split over whether to block fossil projects or enable clean ones, and says waiting for a better deal after the midterms is a fantasy. Shah concedes that irrevocable permits could be banked and traded, and tells green groups to rebuild public support rather than win in court. The second half turns to the White House ratepayer protection pledge. Shah says tech companies are trying to pay, while utilities resist because customer money shrinks rate base; he cites Dominion refusing Microsoft's money and Entergy Arkansas treating Google's as a prepayment. Both hosts and guest then set the odds: Shah says plainly the bill is not likely to pass, but is the best chance yet, so hedged support counts as opposition.",
-  "why_it_matters": "It shows how clean energy advocates read the bill's trade, and it moves the cost-shift argument from data centers to utility incentives: a voluntary pledge fails if the utility earns more by refusing the customer's money. Both speakers are open advocates for the bill, so its text and FERC filings should be checked before relying on their reading.",
+  "one_liner": "Jane Flegal and Jigar Shah argue the 2026 bipartisan Senate permitting bill is structurally good for clean energy and makes data centers pay more of their grid costs; Shah still calls it unlikely to pass.",
+  "summary": "Stephen Lacey opens with a rundown of the bipartisan Senate permitting bill: hard deadlines for environmental review, limits on lawsuits and on presidents using permits as weapons, more FERC power over interstate lines, market access for virtual power plants, and rules stopping data centers of 20 MW or more from shifting grid costs. Jane Flegal, who worked on the effort, says the text beat her expectations. Her favorite part is the data center section: today a large load pays the higher of embedded or incremental transmission cost, and the bill makes it pay both. She also likes recognized non-firm service and a path for states to refer imprudent local transmission spending to FERC. Jigar Shah stresses the backstop that lets a line proceed over state refusal, and warns that utilities will attack through a manager's amendment. On the left's opposition, Flegal sees a split over whether to block fossil projects or enable clean ones, and says waiting for a better deal after the midterms is a fantasy. Shah acknowledges why green groups worry: the 2015 deal on oil exports did raise fossil investment, and one could imagine irrevocable permits being traded later. He still tells those groups to rebuild public support rather than win in court. The second half turns to the White House ratepayer protection pledge. Shah says tech companies are trying to pay, while utilities resist because customer money shrinks rate base; he cites Dominion refusing Microsoft's money and Entergy Arkansas treating Google's as a prepayment. On the odds, Shah says plainly the bill is not likely to pass, but is the best chance yet, so hedged support counts as opposition. Flegal wants public commitments before the short lame-duck session, because the law needs a couple of years to work through the system and should be in place before 2028.",
+  "why_it_matters": "It shows how clean energy advocates read the bill's trade, and it moves the cost-shift argument from data centers to utility incentives: a voluntary pledge fails if the utility earns more by refusing the customer's money. Both speakers are open advocates for the bill (Flegal worked on it, and Shah is co-managing partner of Multiplier and a clean energy advocate), so its text and FERC filings should be checked before relying on their reading.",
   "signal": 3,
   "pillars": [
     "federal-policy-tax",
@@ -47,7 +47,7 @@
     {
       "at": "00:26:47",
       "title": "White House motives and timing",
-      "summary": "AI power demand pushes the administration, but a lame-duck vote is risky."
+      "summary": "Flegal thinks AI companies' need for power pushes the administration; Shah worries that a lame-duck vote is risky."
     },
     {
       "at": "00:32:16",
@@ -183,7 +183,7 @@
       "confidence": "high"
     },
     {
-      "text": "Permits that cannot be revoked could become tradable assets: Shah says one could imagine permits issued in bulk to gas and coal plants under Trump being resold for years to parties that want to pollute.",
+      "text": "Explaining environmental groups' worry about permits that cannot be revoked, Shah says one could imagine permits issued in bulk to gas and coal plants under Trump being traded later between parties that want to pollute more.",
       "kind": "opinion",
       "speaker": "Jigar Shah",
       "at": "00:24:21",
@@ -291,7 +291,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Clean energy trade groups are now led by risk managers such as European utilities and NextEra rather than entrepreneurs, so the oil and gas side looks more willing to take risk on the bill's openings.",
+      "text": "Clean energy trade groups are now led by risk managers such as European utilities and NextEra rather than entrepreneurs, so the oil and gas side looks more willing to take risk, Shah argues.",
       "kind": "opinion",
       "speaker": "Jigar Shah",
       "at": "00:30:11",
@@ -321,6 +321,52 @@
       "quote": "adds years to timelines and can drive up costs 30%",
       "concepts": [
         "Permitting Reform"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The 2015 compromise that allowed oil exports raised investment in the fossil fuel industry, which Shah gives as a reason why environmental groups expect the permitting bill to increase fossil production.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:24:21",
+      "quote": "when we did the 2015 compromise um on oil exports, I mean, it really did increase the amount of investment in the fossil fuel industry",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By Lacey's rundown, the Senate permitting bill makes hyperscalers report data center energy use to the federal government and stops data centers of 20 MW or more from shifting grid upgrade costs to ratepayers.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:08:20",
+      "quote": "it prevents data centers of 20 megawatts or more from cost shifting grid upgrades to ratepayers",
+      "concepts": [
+        "Data Center",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Flegal says the permitting bill needs a couple of years to work through the system, above all its judicial review provisions, so it has to pass before 2028 to help a possible Democratic president in 2029.",
+      "kind": "opinion",
+      "speaker": "Jane Flegal",
+      "at": "00:32:16",
+      "quote": "it's gonna take a couple of years for this to work itself through with the system, particularly the judicial review provisions",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says the bill would push the other system operators to be more like Texas on fast large load connection, flexible load, residential batteries and grid enhancing technologies, areas where he says they have done a horrible job.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:46:20",
+      "quote": "that will be a very clear signal to everybody in the country that you need to be a lot more like Texas",
+      "concepts": [
+        "Load Flexibility",
+        "Grid-Enhancing Technology"
       ],
       "confidence": "low"
     }
@@ -402,7 +448,7 @@
       "metric": "Share of the US population that took part in the first Earth Day",
       "value": "10",
       "unit": "percent",
-      "as_of": "1970-04-22",
+      "as_of": null,
       "region": "United States",
       "speaker": "Jigar Shah",
       "at": "00:25:45"
@@ -429,7 +475,7 @@
     },
     {
       "name": "Refused money reveals the incentive",
-      "explanation": "When a utility turns down a customer's offer to pay for its own upgrade, the problem is the return on rate base, not the customer. A pledge that binds only the customer cannot fix it.",
+      "explanation": "When a utility turns down a customer's offer to pay for its own upgrade, the problem is the return on rate base, not the customer.",
       "speaker": "Jigar Shah",
       "at": "00:35:24"
     }
@@ -440,14 +486,14 @@
       "speaker": "Jigar Shah",
       "at": "00:44:09",
       "quote": "It is not likely to pass, to be crystal clear, right?",
-      "deadline": "2027-01-03"
+      "deadline": null
     },
     {
       "text": "Utilities will try to change the permitting bill through a manager's amendment rather than on the House or Senate floor.",
       "speaker": "Jigar Shah",
       "at": "00:41:59",
       "quote": "It is not going to be through like an amendment on the floor of the House or the Senate",
-      "deadline": "2027-01-03"
+      "deadline": null
     },
     {
       "text": "If the bill leads to a few more gas pipelines into the Northeast, their effect will be small beside the added clean energy deployment.",

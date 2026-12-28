@@ -1,7 +1,7 @@
 {
   "episode_id": "catalyst-2023-04-20-how-to-build-more-hydropower",
-  "one_liner": "Natel Energy's Gia Schneider argues that hydropower grows again only through smaller distributed projects and fish-safe turbine upgrades, because megaprojects defeat both cost control and river health.",
-  "summary": "Guest host Lara Pierpoint interviews Gia Schneider, chief executive of turbine maker Natel Energy. Schneider starts with the asset: about 1.3 TW of hydropower worldwide, the third largest source of electricity, able to supply every grid service from black start to spinning reserve. The energy comes mainly from the height water falls, not its speed, which is why engineers built ever taller dams. That logic ended in projects of 15 to 20 GW that take 10 to 15 years, and time itself destroys the cost estimate. A river's drop can instead be split into several smaller plants of tens to hundreds of megawatts, easier to budget and less harmful. Run of river, properly used, means no months-long storage; turbines with no dam at all struggle because equipment must be guarded from logs and debris. The harm from dams is not a question of size but of whether water, sediment and fish can still pass, and she points to beaver dams as a model. Getting fish downstream is the hard part. Fine screens are costly, clog and leak fish, so Natel shapes thick, forward-swept blades that let more than 99% through without losing output. Climate change will strand some dams and favor others; better forecasts can replace some concrete, and in California groundwater recharge matters more than new reservoirs. About 130 GW of old plants need new equipment within a decade. If they are not upgraded, environmental rules will cut their output. For new projects she fears interconnection more than permitting.",
+  "one_liner": "Natel Energy's Gia Schneider argues that hydropower should grow through smaller distributed projects and fish-safe upgrades of old plants, because megaprojects are hard to budget and hard on rivers.",
+  "summary": "Guest host Lara Pierpoint interviews Gia Schneider, chief executive of turbine maker Natel Energy. Schneider starts with the asset: about 1.3 TW of hydropower worldwide, the third largest source of electricity, able to supply every grid service from black start to spinning reserve. The energy comes mainly from the height water falls, not its speed, which is why engineers built ever taller dams. That logic ended in projects of 15 to 20 GW that take 10 to 15 years, and that time compounds the difficulty of estimating cost. A river's drop can instead be split into several smaller plants of tens to hundreds of megawatts, easier to budget and less harmful. Run of river, properly used, means no months-long storage; turbines with no dam at all struggle because equipment must be guarded from logs and debris. The harm from dams is not a question of size but of whether water, sediment and fish can still pass, and she points to beaver dams as a model. Getting fish downstream is the hard part. Fine screens are costly, clog and leak fish, so Natel shapes thick, forward-swept blades that, by its own account, let more than 99% through safely at the same output and cost. Climate change will make some dams pointless and others more attractive; better forecasts could stand in for some concrete, and in California she would focus on groundwater recharge, not just new reservoirs. About 130 GW of old plants need new equipment within a decade. If upgrades come too slowly, she sees a risk that poor environmental performance leads to curtailed output. For new projects she fears interconnection more than permitting.",
   "why_it_matters": "It gives a usable frame for judging hydro proposals: head, storage, connectivity and build time, in place of size alone. The aging fleet is the near-term market, and Natel sells the replacement turbine, so the 99% fish passage and equal cost claims need independent tests.",
   "signal": 4,
   "pillars": [
@@ -36,7 +36,7 @@
     {
       "at": "00:15:22",
       "title": "Why growth stalled",
-      "summary": "Projects grew from a few megawatts to 20 GW and became impossible to estimate or finish on time."
+      "summary": "Projects grew from a few megawatts to 20 GW and became very hard to estimate and slow to build."
     },
     {
       "at": "00:21:56",
@@ -204,7 +204,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Natel's turbine blades have a thick leading edge that pushes fish aside like an airbag and a forward sweep that turns hits into glancing ones; the company says over 99% of fish pass safely with no loss of power.",
+      "text": "Natel's turbine blades have a thick leading edge that pushes fish aside like an airbag and a forward sweep that turns hits into glancing ones; the company says over 99% of fish pass safely with no loss of power and at cost parity with conventional turbines, for heads up to about 125 feet.",
       "kind": "mechanism",
       "speaker": "Gia Schneider",
       "at": "00:42:59",
@@ -215,7 +215,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Climate change raises both the largest expected flood and the chance of drought at many dams; better forecasts that allow early release can replace part of the concrete that owners would otherwise add.",
+      "text": "If climate change raises both the largest expected flood and the chance of drought at a dam, better forecasts that allow early release may be an alternative to adding more concrete, Schneider argues.",
       "kind": "mechanism",
       "speaker": "Gia Schneider",
       "at": "00:29:26",
@@ -272,6 +272,24 @@
         "Investment Tax Credit",
         "Production Tax Credit"
       ],
+      "confidence": "low"
+    },
+    {
+      "text": "California has drawn down its groundwater by something like a million acre-feet a year for decades, so Schneider wants precipitation led into the ground, for example through agreements with farmers to flood fields in winter, and not just new reservoirs.",
+      "kind": "opinion",
+      "speaker": "Gia Schneider",
+      "at": "00:35:29",
+      "quote": "we have had a net draft on groundwater pretty much every year of something like a million acre feed a year",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Sierra Nevada without snow is probably not hundreds of years away but maybe a decade or more, which has raised the urgency of new water storage in California, Schneider says.",
+      "kind": "forecast",
+      "speaker": "Gia Schneider",
+      "at": "00:34:27",
+      "quote": "the prospect of a snow-free Sierra is something that unfortunately is probably not hundreds of years away",
+      "concepts": [],
       "confidence": "low"
     }
   ],
@@ -361,13 +379,13 @@
   "mental_models": [
     {
       "name": "Split the drop",
-      "explanation": "A river's fall is a fixed budget of energy that can be taken in one place or several. Taking it in steps gives up some scale but shortens each project, limits cost surprises and leaves more of the river connected.",
+      "explanation": "A river's fall is a fixed budget of energy that can be taken in one place or several. Taking it in several smaller steps makes cost, schedule and environmental impact easier to manage in many cases.",
       "speaker": "Gia Schneider",
       "at": "00:20:54"
     },
     {
       "name": "Connectivity, not size",
-      "explanation": "Judge a dam by what can still pass through it: water, sediment, wood and fish. A small barrier that blocks them all is worse than a large one that does not.",
+      "explanation": "Judge a dam by what can still pass through it: water, sediment, wood and fish. Small dams can have major negative impacts too.",
       "speaker": "Gia Schneider",
       "at": "00:25:08"
     },
@@ -523,6 +541,7 @@
     "Do several smaller plants on one river cost less per MWh than a single dam once roads, lines and permits are counted?",
     "Have independent tests confirmed 99% fish survival for species other than salmon and at full output?",
     "How much federal hydropower money was actually awarded under the infrastructure law?",
-    "How much dam reinforcement can forecast-based release avoid?"
+    "How much dam reinforcement can forecast-based release avoid?",
+    "Did silt really cut the output of the Aswan High Dam as fast as Schneider says?"
   ]
 }

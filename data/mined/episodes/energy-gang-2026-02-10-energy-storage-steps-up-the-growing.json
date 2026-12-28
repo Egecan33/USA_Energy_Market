@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-gang-2026-02-10-energy-storage-steps-up-the-growing",
   "one_liner": "Fluence's CEO argues that batteries are optimizers rather than fuel tanks: they should take over peaking and fast response so gas can run flat, and data centers now buy them mainly to accept interruptible grid service.",
-  "summary": "Ed Crooks and Amy Myers Jaffe talk to Julian Nebreda, chief executive of Fluence, just after Winter Storm Fern. Crooks notes that batteries supplied about 6 GW at their peak, about 1% of US power. Nebreda says the share understates the value, since a battery reacts at once when a gas plant or pipeline fails and stops one outage from causing the next. He rejects two common doubts: systems in Texas were 96% to 97% available in the storm, and a battery can serve two winter peaks a day because the six to eight hours between them is enough to recharge. His main argument is about roles. A battery is not a fuel tank and cannot replace primary energy over two weeks of cold. What it can do is separate the energy a system needs from the capacity it needs at peak, so gas plants could run steadily near 80% of nameplate while batteries follow demand. On that logic he sees no need for new gas peakers. The US market slowed in early 2025 on tax and tariff uncertainty and has picked up on load growth, because a battery project takes 18 to 24 months. Data centers mostly want speed to power: the grid offers a faster connection if the load can be interrupted, and batteries meet that condition. On-site generation, backup and power quality come after. On supply chains he expects US rules to push Chinese equipment out gradually, wants domestic production, but not a closed market. The hosts close with distributed power in Florida, Vermont, California and Puerto Rico, where Nebreda favors communities that can island within a national grid.",
-  "why_it_matters": "The clearest point is that data center demand for storage comes from interconnection terms, not from off-grid ambition: grids sell earlier, non-firm service and batteries turn it into usable supply. That makes tariff and interruption rules a main driver of storage sales. Nebreda sells batteries, so his claims on cost, availability and the end of gas peakers need outside evidence.",
+  "summary": "Ed Crooks and Amy Myers Jaffe talk to Julian Nebreda, chief executive of Fluence, which sells battery systems, just after Winter Storm Fern. Crooks notes that batteries supplied about 6 GW at their peak, about 1% of US power. Nebreda says the share understates the value, since a battery reacts at once when a gas plant or pipeline fails and stops one outage from causing the next. He rejects two common doubts: systems in Texas were 96% to 97% available in the storm, and a battery can serve two winter peaks a day because the six to eight hours between them is enough to recharge. His main argument is about roles. A battery is not a fuel tank and cannot replace primary energy over two weeks of cold. What it can do is separate the energy a system needs from the capacity it needs at peak, so gas plants could run steadily near 80% of nameplate while batteries follow demand. On that logic he sees no need for gas peakers. The US market slowed for part of 2025 on tax and tariff uncertainty and has picked up on load growth, because a battery project takes 18 to 24 months. Data centers mostly want speed to power: the grid offers a faster connection if the load can be interrupted, and batteries meet that condition. On-site generation, backup and power quality come after. On supply chains he expects US rules to push Chinese equipment out gradually, wants domestic production, but not a closed market. The hosts close with distributed power in Florida, Vermont, California and Puerto Rico, where Nebreda favors communities that can island within a national grid.",
+  "why_it_matters": "By Nebreda's account data center demand for storage comes mostly from grid connection terms, not from a wish to leave the grid: sites accept interruptible or non-firm service and use batteries to meet the condition. If that holds, the terms grids set for new load will shape storage sales. Nebreda sells batteries, so his claims on cost, availability and the end of gas peakers need outside evidence.",
   "signal": 3,
   "pillars": [
     "storage-flexibility",
@@ -94,7 +94,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Battery systems can serve two winter peaks in a day, since the peaks are six to eight hours apart and that is enough to recharge; Fluence builds for two cycles a day in Europe.",
+      "text": "Battery systems can serve two winter peaks in a day, since the peaks are usually six to eight hours apart and that is enough to recharge; Fluence builds for two cycles a day in Europe, though Nebreda does not recall doing so in New York.",
       "kind": "mechanism",
       "speaker": "Julian Nebreda",
       "at": "00:13:47",
@@ -119,6 +119,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Fluence's chief executive says its battery systems reach 99% availability and that no gas, coal, solar or wind plant comes near that, because batteries have few moving parts.",
+      "kind": "opinion",
+      "speaker": "Julian Nebreda",
+      "at": "00:23:08",
+      "quote": "our systems have 99% availability. No gas plants gets anywhere near",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Forced Outage Rate"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "A stationary battery can charge at about the same rate it discharges, so a four-hour system needs about four hours to refill.",
       "kind": "mechanism",
       "speaker": "Julian Nebreda",
@@ -131,7 +143,7 @@
       "confidence": "high"
     },
     {
-      "text": "Battery projects go from idea to operation in 18 to 24 months, much faster than thermal plants, which Nebreda says makes storage the fastest way to add capacity even where gas is abundant.",
+      "text": "Battery projects go from idea to operation in 18 to 24 months, faster than any thermal or renewable project, says the Fluence chief executive, who calls storage the fastest and cheapest way to add capacity even where gas is abundant.",
       "kind": "fact",
       "speaker": "Julian Nebreda",
       "at": "00:07:31",
@@ -205,6 +217,17 @@
       "confidence": "medium"
     },
     {
+      "text": "Nebreda expects storage demand to keep multiplying as prices fall and the technology proves itself, and calls the slow spell after the 2025 policy changes a dip, not a reset of the market.",
+      "kind": "forecast",
+      "speaker": "Julian Nebreda",
+      "at": "00:26:13",
+      "quote": "as prices come down this thing multiplies year by year",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "Foreign entity rules restrict Chinese battery content in stages rather than at one date, which Nebreda says gives US suppliers time to change their sourcing and invest.",
       "kind": "opinion",
       "speaker": "Julian Nebreda",
@@ -254,7 +277,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Batteries can smooth the fast swings of AI training loads, which needs a response in under 10 milliseconds; operators otherwise run dummy calculations to keep power draw level.",
+      "text": "Batteries can smooth the fast swings of AI training loads, which needs a response in under 10 milliseconds; operators can also run dummy calculations to level the draw, and Nebreda expects better chips to ease the problem over time.",
       "kind": "mechanism",
       "speaker": "Julian Nebreda",
       "at": "00:48:05",
@@ -307,7 +330,7 @@
       "metric": "Peak battery discharge across the US during the winter storm",
       "value": "about 6",
       "unit": "GW",
-      "as_of": "2026-01",
+      "as_of": "2026",
       "region": "United States",
       "speaker": "Ed Crooks",
       "at": "00:08:34"
@@ -316,7 +339,7 @@
       "metric": "Battery share of total US power supply at that peak",
       "value": "about 1",
       "unit": "percent",
-      "as_of": "2026-01",
+      "as_of": "2026",
       "region": "United States",
       "speaker": "Ed Crooks",
       "at": "00:08:34"
@@ -325,7 +348,7 @@
       "metric": "Availability of Fluence systems in Texas during the winter storm",
       "value": "96 to 97",
       "unit": "percent",
-      "as_of": "2026-01",
+      "as_of": "2026",
       "region": "ERCOT",
       "speaker": "Julian Nebreda",
       "at": "00:14:49"
@@ -370,7 +393,7 @@
       "metric": "Solar and storage installed around Los Angeles after Aliso Canyon, as recalled",
       "value": "104",
       "unit": "MW",
-      "as_of": "2016",
+      "as_of": null,
       "region": "California",
       "speaker": "Amy Myers Jaffe",
       "at": "00:43:33"
@@ -508,6 +531,7 @@
     "How many hours a year do grids actually interrupt data centers that connect on non-firm terms, and what battery size does that justify?",
     "What was the measured forced outage rate of all Texas batteries in the early 2026 storm, not only Fluence's?",
     "How would a system with steady gas and batteries at the peak cope with a two-week cold spell when load stays high at all hours?",
-    "Can US-made battery systems compete on price with Chinese ones without permanent trade protection?"
+    "Can US-made battery systems compete on price with Chinese ones without permanent trade protection?",
+    "Did Aliso Canyon stay closed because of the roughly 104 MW of solar and batteries, as Jaffe recalls, and over what time was that capacity really built?"
   ]
 }

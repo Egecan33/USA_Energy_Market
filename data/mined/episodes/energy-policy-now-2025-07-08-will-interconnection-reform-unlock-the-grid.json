@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-policy-now-2025-07-08-will-interconnection-reform-unlock-the-grid",
-  "one_liner": "RMI's Sarah Toth Kotwis says faster queue studies alone will not connect enough power: cheap grid technologies go unused, data is missing, and permits and transformers now add over a year each in PJM.",
-  "summary": "Andy Stone interviews Sarah Toth Kotwis of RMI at the end of June 2025, just after a heat wave that strained eastern grids. She explains that a queue exists because operators must model each new generator's effect on the grid, and that it filled as solar, wind and storage became the cheapest options. Few projects finish: nationally about 20% of requests from 2000 to 2018 were operating by the end of 2023, and in PJM 67% of those from 2014 to 2023 withdrew. She gives three causes, namely normal competition, shrinking spare room on the transmission system, and long waits. Speculative requests are a rational answer, since entering the queue is the only way to learn the upgrade cost at a site. PJM's 2022 reform and FERC Order 2023 both replace one-by-one studies with clusters of ready projects, but PJM has asked to keep longer studies, avoid delay penalties and use its own storage assumptions. She doubts that grid-enhancing technologies are seriously studied, citing RMI's finding of $1 billion a year in savings across five PJM states. Texas connects plants faster because its connect and manage model lets them in first and curtails them later, while other regions make developers pay for upgrades in return for capacity market access. That trade is weaker than it looks, because dispatch ignores who paid. Beyond the queue, PJM reports average delays of over 14 months from permitting and almost 20 months from transmission owners' equipment.",
-  "why_it_matters": "It gives a compact comparison of the two ways to connect generation in the US, and shows that paying for network upgrades does not protect a plant from curtailment. The delay figures move attention from queue reform to local permits and transformers. RMI advocates for clean energy and grid-enhancing technologies, so its savings estimates should be read next to PJM's own account of what it studied.",
+  "one_liner": "RMI's Sarah Toth Kotwis says faster queue studies alone will not connect enough power: cheap grid technologies do not show up in results, data is missing, and permits and equipment each add over a year of delay in PJM.",
+  "summary": "Andy Stone interviews Sarah Toth Kotwis of RMI at the end of June 2025, just after a heat wave that strained eastern grids. She explains that a queue exists because operators must model each new generator's effect on the grid, and that it filled as solar, wind and storage became the cheapest options. Few projects finish: nationally about 20% of requests from 2000 to 2018 were operating by the end of 2023, and in PJM 67% of those from 2014 to 2023 withdrew. She gives three causes, namely normal competition, shrinking spare room on the transmission system, and long waits. Speculative requests are a rational answer, since entering the queue is the only way to learn the upgrade cost at a site. PJM's 2022 reform and FERC Order 2023 both replace one-by-one studies with clusters of ready projects, but PJM has asked to keep longer studies, avoid delay penalties and use its own storage assumptions. She says nobody outside PJM can tell how seriously it studies grid-enhancing technologies, which RMI's own model credits with $1 billion a year in savings across five PJM states. Texas connects plants faster because its connect and manage model lets them in first and curtails them later, at the price of more volatile energy prices, while other regions make developers pay for upgrades in return for capacity market access. That trade is weaker than it looks, because dispatch ignores who paid. Beyond the queue, PJM reports average delays of over 14 months from permitting and almost 20 months from transmission owners' equipment.",
+  "why_it_matters": "It gives a compact comparison of the two ways to connect generation in the US, and explains why paying for network upgrades does not necessarily protect a plant from curtailment. The delay figures move attention from queue reform to local permits and high-voltage equipment. The savings estimate for grid-enhancing technologies is RMI's own, and RMI is pressing PJM for reform, so it should be read next to PJM's account of what it studied.",
   "signal": 4,
   "pillars": [
     "transmission-interconnection",
@@ -142,7 +142,7 @@
       "confidence": "high"
     },
     {
-      "text": "Projects that joined PJM's queue between 2018 and 2020 and were placed in its expedited process received interconnection agreements only in April 2025, five to seven years later.",
+      "text": "Some projects that joined PJM's queue between 2018 and 2020 and were placed in its expedited process received interconnection agreements only in April 2025, five to seven years later.",
       "kind": "fact",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:13:39",
@@ -215,7 +215,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Using grid-enhancing technologies in five PJM states could have saved consumers about $1 billion a year in energy costs from as early as 2027, in RMI's model, but the technologies have not been chosen in PJM's studies.",
+      "text": "Using grid-enhancing technologies in five PJM states could save consumers about $1 billion a year in energy costs from as early as 2027, in RMI's own model, but the technologies do not appear to have been chosen in PJM's studies, and RMI does not know why.",
       "kind": "number",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:24:27",
@@ -252,7 +252,7 @@
       "confidence": "medium"
     },
     {
-      "text": "ERCOT connects generators quickly under connect and manage: plants join the existing grid without paying for upgrades first, accept curtailment when lines are congested, and the operator reviews the system each quarter for the best upgrades.",
+      "text": "ERCOT connects generators quickly under connect and manage: plants join the existing grid without paying for upgrades first, accept curtailment when lines are congested, and the operator reviews the system each quarter for the best upgrades. The cost is more volatile energy prices.",
       "kind": "mechanism",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:31:03",
@@ -278,7 +278,7 @@
       "confidence": "high"
     },
     {
-      "text": "FERC Order 2003 lets developers in every region ask for energy-only connection, but regional variations have made it about as slow and costly as network service, so most choose network service and keep capacity revenue.",
+      "text": "FERC Order 2003 lets developers in every region ask for energy-only connection, but regional variations have in many cases made it as costly and cumbersome as network service, so many developers choose network service and keep capacity revenue.",
       "kind": "mechanism",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:34:24",
@@ -290,7 +290,7 @@
       "confidence": "high"
     },
     {
-      "text": "Paying for network upgrades does not shield a generator from curtailment, because dispatch models pick the lowest-cost available plants and do not consider who paid to reinforce the grid.",
+      "text": "Paying for network upgrades does not necessarily shield a generator from curtailment, because dispatch models pick the lowest-cost available plants and do not consider who paid to reinforce the grid.",
       "kind": "mechanism",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:36:34",
@@ -303,7 +303,7 @@
       "confidence": "high"
     },
     {
-      "text": "Queue data hides how long projects wait: regions use different terms, often overwrite old records and leave out agreement dates, and none record which technologies were tested when choosing an upgrade.",
+      "text": "Queue data hides how long projects wait: regions use different terms, sometimes overwrite old records and often leave out agreement dates, and there is no field for which technologies were tested when choosing an upgrade.",
       "kind": "fact",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:38:38",
@@ -337,6 +337,40 @@
         "Project Certainty"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "FERC approved a PJM proposal in 2025 to study storage more appropriately in surplus interconnection requests, and Toth Kotwis hopes this will bring much more storage online at existing plants.",
+      "kind": "fact",
+      "speaker": "Sarah Toth Kotwis",
+      "at": "00:42:42",
+      "quote": "FERC recently approved their proposal to treat storage resources more appropriately",
+      "concepts": [
+        "Surplus Interconnection Service",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM is considering software automation of its interconnection studies with an outside partner, which could speed them up further, though when and how is not yet known.",
+      "kind": "fact",
+      "speaker": "Sarah Toth Kotwis",
+      "at": "00:30:01",
+      "quote": "PJM has announced that they're considering doing something like that",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Asked whether enough supply will arrive in time, Toth Kotwis calls it a very tall task for which the US has not set itself up well, but says low-cost tools on both the supply and the demand side are ready to use.",
+      "kind": "opinion",
+      "speaker": "Sarah Toth Kotwis",
+      "at": "00:47:14",
+      "quote": "We haven't necessarily set ourselves up for success",
+      "concepts": [
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -447,37 +481,38 @@
       "region": "PJM",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:46:01"
+    },
+    {
+      "metric": "Capacity in US interconnection queues compared with all operating power plants",
+      "value": "more than twice",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Andy Stone",
+      "at": "00:00:07"
     }
   ],
   "mental_models": [
     {
       "name": "The queue as a price list",
-      "explanation": "If the cost of a location is only revealed by applying, people apply in order to see the price. Publishing location costs in advance would remove the reason for many speculative requests.",
+      "explanation": "If the cost of a location is only revealed by applying, people apply in order to see the price. Speculative requests are then rational behavior that follows from a lack of data on good locations.",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:11:26"
     },
     {
       "name": "Connect and manage versus invest and connect",
-      "explanation": "One system lets plants in quickly and puts the grid's limits on them later through curtailment. The other charges for limits up front in time and money. The choice is about who carries congestion risk and when.",
+      "explanation": "One system lets plants in quickly and puts the grid's limits on them later through curtailment. The other charges for limits up front in time and money. The trade is long-term revenue risk against years of waiting, and it need not be a binary choice.",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:32:11"
     },
     {
       "name": "Checkout line with wallets out",
-      "explanation": "Serving in order of arrival works for a short line. In a long one, serving those ready to pay moves everyone faster, provided the readiness test is hard to fake.",
+      "explanation": "Serving in order of arrival, one at a time, works for a short line. With a huge backlog it may be more efficient to study in groups those who are ready to pay and move.",
       "speaker": "Sarah Toth Kotwis",
       "at": "00:21:12"
     }
   ],
-  "predictions": [
-    {
-      "text": "More battery storage will come online in PJM by adding to existing plants through surplus interconnection service, after FERC approved better study rules for storage.",
-      "speaker": "Sarah Toth Kotwis",
-      "at": "00:43:48",
-      "quote": "hopefully we'll see a lot more storage come online via that pathway in PJM",
-      "deadline": null
-    }
-  ],
+  "predictions": [],
   "disagreements": [
     {
       "topic": "Whether PJM meets FERC Order 2023",
@@ -609,6 +644,12 @@
       "title": "Interconnection.fyi blog post on shrinking queue backlogs",
       "author": "Interconnection.fyi",
       "at": "00:28:58"
+    },
+    {
+      "kind": "report",
+      "title": "NREL report on US electric reliability (2024)",
+      "author": "National Renewable Energy Laboratory",
+      "at": "00:03:22"
     }
   ],
   "open_questions": [

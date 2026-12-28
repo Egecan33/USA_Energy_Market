@@ -1,0 +1,224 @@
+{
+  "doc_id": "pjm-2026-manual-06",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "PJM's FTR rulebook: firm transmission customers get ARRs in stages, PJM auctions the FTRs its feasibility test allows, and any year-end shortfall in either right is charged to FTR holders as uplift.",
+  "summary": "Manual 06, revision 35, effective September 24, 2026, is PJM's working rulebook for Auction Revenue Rights (ARRs) and Financial Transmission Rights (FTRs). The only change listed for this revision is a reference to the form used for elective-upgrade requests.\n\nAn FTR pays or charges its holder the hourly day-ahead congestion price difference between two points, times its MW. It is financial only. An ARR is a claim on the money raised when FTRs are auctioned, valued at the clearing prices of the Annual FTR Auction.\n\nFirm transmission customers get ARRs once a year. Stage 1A covers up to 60% of a network customer's peak load from historical or replacement resources, Stage 1B goes up to the full peak load and adds hubs, zones and interfaces, and Stage 2 allocates the rest in two rounds. PJM must plan upgrades that keep Stage 1A rights feasible for ten years. Holders can keep the ARR, self-schedule it into an FTR, or bid for another path.\n\nFTRs are then sold in long-term, annual and monthly auctions that maximize bid value subject to a Simultaneous Feasibility Test. The manual says this DC power flow test provides revenue adequacy by checking that the grid can support the awarded set under normal conditions.\n\nThe settlement rules cover the case where congestion charges still fall short. Net positive portfolios are prorated each hour, excess charges fill gaps at month end, and what remains unfunded at the end of the planning period is met by an uplift charged to FTR holders with net positive positions. Other sections cover forfeiture for holders whose virtual trades affect a binding constraint, defaulting members' positions, incremental and residual ARRs, and secondary trading.",
+  "why_it_matters": "FTR value in PJM depends on more than forecasting congestion. The manual fixes who gets the auction money, what capability is for sale in each round, how shortfalls are shared, and when a holder's own virtual trades cost it the credit.",
+  "signal": 4,
+  "pillars": ["trading-risk"],
+  "question": "How are Auction Revenue Rights and Financial Transmission Rights acquired, auctioned, valued, settled and unwound in PJM?",
+  "method": "An operating manual, not a study. PJM's Market Simulation and Market Settlements Development departments set out procedures, formulas and business rules that summarize or cite the Tariff and Operating Agreement. It holds a few worked examples and no market results. All 74 pages were read, including the revision history.",
+  "findings": [
+    {
+      "text": "An FTR's hourly target allocation in PJM is its MW times the day-ahead congestion price at the delivery point minus the day-ahead congestion price at the receipt point. If either point is an aggregate zone, the difference is weighted by each load bus's share of load at the annual peak. A participant's hourly total is the sum over all its FTRs.",
+      "kind": "mechanism",
+      "page": 11,
+      "quote": "The hourly economic value of an FTR is based on the FTR MW reservation and the difference between Day-ahead Congestion Prices at the sink point (point of delivery) and the source point (point of receipt) designated in the FTR.",
+      "concepts": ["Financial Transmission Right", "Target Allocation", "Marginal Congestion Component", "Day-Ahead Market"]
+    },
+    {
+      "text": "A PJM FTR obligation becomes a charge when its path runs against the congested flow, while an FTR option is worth zero in that case. Options are sold only in the annual and monthly auctions, only on a subset of paths, and are not awarded when they clear below one dollar.",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "The hourly economic value of an FTR Option is zero (neither a benefit nor a liability) when the designated path is in the direction opposite to the congested flow.",
+      "concepts": ["FTR Obligation", "FTR Option", "FTR Auction"]
+    },
+    {
+      "text": "An ARR's target allocation for each round of the Annual FTR Auction is (ARR MW / number of rounds) x (sink price - source price), using that round's clearing prices for FTR obligations. It can be negative, so an ARR can be a liability. Its value is therefore set by auction prices, not by the congestion that later occurs.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "The settlements for Auction Revenue Rights will be based on the clearing prices from each round of the Annual FTR Auction.",
+      "concepts": ["Auction Revenue Right", "Target Allocation", "FTR Auction"]
+    },
+    {
+      "text": "In Stage 1A of PJM's annual ARR allocation, a network service customer can request ARRs from active historical generation or Qualified Replacement Resources up to 60% of its network service peak load. Stage 1B covers the rest of peak load and adds hubs, zones and interfaces as sources. Qualifying point-to-point customers are limited to 50% of their firm service in Stage 1A.",
+      "kind": "number",
+      "page": 21,
+      "quote": "cannot exceed 60% of the participant’s total network service peak load in that zone or load aggregation zone",
+      "concepts": ["Auction Revenue Right", "Network Service Peak Load", "Load-Serving Entity", "Point-to-Point Transmission Service"]
+    },
+    {
+      "text": "Stage 2 of the ARR allocation has two rounds, each limited to half of the peak load left unallocated after Stage 1. The manual's example: a customer with 100 MW of peak load and 70 MW of Stage 1 ARRs may request (100-70)/2 = 15 MW in each round.",
+      "kind": "mechanism",
+      "page": 30,
+      "quote": "the ARR requests in each round of Stage 2 are limited to (100-70)/2 = 15 MW",
+      "concepts": ["Auction Revenue Right", "Network Service Peak Load"]
+    },
+    {
+      "text": "Every year PJM tests whether the grid can support Stage 1A ARRs covering 60% of network service peak load for the next ten years, with a zonal growth rate applied. If a year fails, PJM identifies a new or accelerated upgrade and recommends it for the RTEP, so Stage 1A rights are a driver of transmission planning.",
+      "kind": "mechanism",
+      "page": 24,
+      "quote": "PJM shall develop transmission system upgrades to maintain the feasibility of Stage 1A ARRs.",
+      "concepts": ["Auction Revenue Right", "Simultaneous Feasibility Test", "Regional Transmission Expansion Plan"]
+    },
+    {
+      "text": "PJM's Long-term FTR Auction covers the three planning periods after the current one and sells obligations only. It offers what is left after assuming that all ARRs from the last annual allocation, plus extra ARRs from an offline allocation run without transmission outages, are self-scheduled into FTRs. Five rounds each award 20% of the feasible capability.",
+      "kind": "mechanism",
+      "page": 43,
+      "quote": "are self-scheduled into FTRs, which shall be modeled as fixed injections and withdrawals in the Long-term FTR Auction. The Long-term FTR Auction is a multi-round auction consisting of five rounds. In each round, 20 percent of the feasible FTR available capability is awarded.",
+      "concepts": ["FTR Auction", "Auction Revenue Right", "Self-Scheduled FTR"]
+    },
+    {
+      "text": "PJM's Annual FTR Auction awards 25% of the whole system's feasible FTR capability in each of four rounds. Single-round monthly auctions then sell the residual capability for any single month left in the planning period, and let holders resell what they own.",
+      "kind": "number",
+      "page": 44,
+      "quote": "In each of the four rounds, 25% of the feasible FTR capability of the entire PJM system is awarded.",
+      "concepts": ["FTR Auction", "Financial Transmission Right"]
+    },
+    {
+      "text": "An ARR holder can convert its ARR into an FTR obligation by self-scheduling it as a price-taking buy bid in Round 1 of the Annual FTR Auction, up to the ARR's MW and on exactly the same source and sink. A quarter of the self-scheduled MW clears in each of the four rounds.",
+      "kind": "mechanism",
+      "page": 46,
+      "quote": "25% of the MW amount self-scheduled in Round 1 will clear in each round.",
+      "concepts": ["Self-Scheduled FTR", "Auction Revenue Right", "FTR Obligation"]
+    },
+    {
+      "text": "PJM FTR auctions pick the simultaneously feasible set of FTRs with the highest quote-based value. An A-to-B obligation clears at the negative of B-to-A. An option never clears below zero or below the obligation on the same path, and its price cannot be computed directly from nodal prices.",
+      "kind": "mechanism",
+      "page": 46,
+      "quote": "The clearing price of an A-to-B FTR Obligation is equal to the negative of the clearing price of a B-to-A FTR Obligation.",
+      "concepts": ["FTR Auction", "FTR Obligation", "FTR Option", "Shadow Price"]
+    },
+    {
+      "text": "The Simultaneous Feasibility Test uses a DC power flow model to check that the grid can support the awarded ARRs and FTRs under normal system conditions. The system must also sustain any single contingency with all facilities within short-term emergency ratings (p.62). PJM says the test provides revenue adequacy, and also says it is not a reliability test or a model of actual operations. Annual auctions model outages expected to last two months or more. Monthly auctions model those of five days or more, plus shorter ones PJM thinks likely to cause revenue inadequacy.",
+      "kind": "mechanism",
+      "page": 61,
+      "quote": "It is not a system reliability test and is not intended to model actual system operating conditions.",
+      "concepts": ["Simultaneous Feasibility Test", "Revenue Adequacy", "Transmission Congestion"]
+    },
+    {
+      "text": "PJM may cut the capability it had raised to make infeasible Stage 1A ARRs fit, or reduce infeasibilities caused by selected modeled outages, but only under conditions that include ARR funding not being affected and net FTR auction revenue being positive. It also posts a list of future outages expected to cause infeasibilities, which may include outages that historically caused FTR underfunding.",
+      "kind": "mechanism",
+      "page": 62,
+      "quote": "only if ARR funding is not impacted and net FTR Auction revenues are positive",
+      "concepts": ["Simultaneous Feasibility Test", "Revenue Adequacy", "Auction Revenue Right"]
+    },
+    {
+      "text": "When target allocations exceed day-ahead congestion charges in an hour, accounts whose FTR portfolio is net negative still settle at full target allocation. Accounts that are net positive share the available charges, including what the negative accounts pay, in proportion to their target allocations. Month-end excess can later offset the shortfall.",
+      "kind": "mechanism",
+      "page": 57,
+      "quote": "share of the total Day-Ahead Transmission Congestion Charges (including revenues resulting from the collection of the net negative target allocation positions) in proportion to its target allocation",
+      "concepts": ["FTR Payout Ratio", "Target Allocation", "Congestion Revenue", "Revenue Adequacy"]
+    },
+    {
+      "text": "ARR or FTR deficiencies left at the end of PJM's planning period are paid through a transmission rights uplift credit. The cost is charged to FTR holders in proportion to their net FTR target allocation. Holders with a net negative position are exempt.",
+      "kind": "mechanism",
+      "page": 58,
+      "quote": "are satisfied through a transmission rights uplift credit, the costs of which are allocated as charges to FTR holders on a pro-rata basis according to their net FTR target allocation position",
+      "concepts": ["Uplift", "Revenue Adequacy", "Target Allocation"]
+    },
+    {
+      "text": "Long-term, annual and monthly auction revenues go first to ARR holders, up to the value of their ARRs at annual auction prices. Anything above that funds FTR target allocation shortfalls over the planning period. Congestion money still left at the end of the period covers ARR deficiencies and then goes to ARR holders pro rata, excluding those with a net negative ARR position.",
+      "kind": "mechanism",
+      "page": 54,
+      "quote": "Excess revenues after distribution to ARR holders will be used to fund any shortfall in FTR Target Allocations over the Planning Period.",
+      "concepts": ["Auction Revenue Right", "FTR Auction", "Congestion Revenue", "Revenue Adequacy"]
+    },
+    {
+      "text": "Under PJM's forfeiture rule, a holder of an auction-bought FTR loses hourly congestion credit tied to a day-ahead binding constraint when its increment offers, decrement bids or up-to congestion trades widened the day-ahead price spread on the FTR path beyond the real-time spread. The virtual portfolio counts if its net flow meets a threshold stated as the greater of 0.1 MW or ten percent of the constraint limit. The loss is capped at the FTR's profit over its hourly cost.",
+      "kind": "mechanism",
+      "page": 59,
+      "quote": "exceeds the physical limit of such binding constraint by the greater of 0.1 MW or ten percent",
+      "concepts": ["FTR Forfeiture Rule", "Virtual Bidding", "Up-to Congestion Transaction", "Increment Offer", "Decrement Bid"]
+    },
+    {
+      "text": "When a member defaults, PJM ends its rights to forward FTR positions and uses reasonable efforts to start resolving each one within two applicable auctions. It may offer a position in a regular or special auction, let it go to settlement, or choose another course meant to minimize members' losses. The resulting net charges or credits enter the Default Allocation Assessment.",
+      "kind": "mechanism",
+      "page": 49,
+      "quote": "use reasonable efforts to initiate within two applicable auctions the following procedures to settle, liquidate or otherwise resolve each Financial Transmission Rights position",
+      "concepts": ["Default Socialization", "Counterparty Credit Risk", "FTR Auction"]
+    },
+    {
+      "text": "Customers whose transmission projects or upgrades create new capability can receive Incremental ARRs for thirty years or the life of the facility, whichever is less. For interconnection and upgrade customers, the final assignment in each of three rounds must be between one third of 80% and one third of 100% of PJM's earlier non-binding estimate.",
+      "kind": "mechanism",
+      "page": 35,
+      "quote": "Incremental ARRs will be effective for thirty years or the life of the facility or upgrade, whichever is less.",
+      "concepts": ["Incremental Auction Revenue Right", "Network Upgrade", "Auction Revenue Right"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Two rights, two prices",
+      "explanation": "An ARR is paid from auction proceeds at Annual FTR Auction prices. An FTR is paid from day-ahead congestion charges at hourly congestion prices. An ARR holder can keep the first, self-schedule into the second on the same path, or bid for a different path. Miner's inference: the choice is between a price set at auction and an uncertain congestion outcome."
+    },
+    {
+      "name": "Feasibility as a funding test",
+      "explanation": "If the grid can support all awarded rights under normal conditions, PJM expects congestion charges to cover them. Miner's inference: the promise holds only as far as the modeled grid matches the grid that operates, which is why the rules on which outages to model matter."
+    },
+    {
+      "name": "The deficiency waterfall",
+      "explanation": "FTR shortfalls are handled in order: proration in the hour, excess charges from other hours in the month, then remaining excess for earlier months in the planning period, with any balance carried forward. At period end leftover excess covers ARR deficiencies, and any right still deficient is made whole by uplift on FTR holders with net positive positions."
+    },
+    {
+      "name": "Options cost the auction more room than obligations",
+      "explanation": "The feasibility check counts counterflow from obligations but ignores counterflow from options, and tests each constraint against the worst combination of awarded options and obligations. Miner's inference: an option therefore frees no room for other bidders, unlike an obligation in the counterflow direction."
+    }
+  ],
+  "limitations": [
+    "This is a rulebook. It gives no clearing prices, payout ratios, uplift amounts, forfeitures or default losses, so it cannot show how well the design works.",
+    "The manual restates or cites the Tariff and Operating Agreement on many points. Credit rules are only referenced (Tariff Attachment Q), and billing detail sits in Manuals 28 and 29. The allocation of balancing congestion is not explained beyond the market suspension case.",
+    "The text on ARR reassignment is not consistent: pages 24, 28 and 32 say the LSE gaining load must request it, while page 32 also calls it an automatic process conducted daily.",
+    "The formula on page 55 and the calculation under the proration example on page 31 are missing from the extracted text. The ARR formula was taken from page 15, and no prorated MW result is given here.",
+    "The forfeiture language on page 59 is hard to read as printed (a flow that \"exceeds the physical limit\" by 0.1 MW or ten percent, and \"an increasing the value\"). The finding paraphrases it, so check the Operating Agreement before relying on the threshold.",
+    "Page 44 still says existing off-peak FTRs will expire by June 2026, although this revision takes effect in September 2026.",
+    "Rules on FTR class types, bid limits, external load-serving entities, new zones, alternate Stage 1 resources, nodal remapping, storage charging and market suspensions were read but are not turned into findings."
+  ],
+  "implications": [
+    "Miner's inference: a model of FTR returns in PJM should include the uplift charge, because holders with net positive positions help pay for deficiencies in the same rights they hold.",
+    "Miner's inference: traders who hold FTRs and also place virtual trades need to track constraint flows across both books, since the forfeiture test looks at the holder's whole virtual portfolio.",
+    "Miner's inference: the capability on sale in the long-term auction depends on the previous ARR allocation, so changes to ARR rules also change long-term FTR supply.",
+    "Miner's inference: outage assumptions deserve as much attention as load and fuel when valuing FTRs, because the length of an outage decides whether the annual or monthly auction models it."
+  ],
+  "concepts": [
+    "Financial Transmission Right",
+    "Auction Revenue Right",
+    "FTR Auction",
+    "FTR Obligation",
+    "FTR Option",
+    "Self-Scheduled FTR",
+    "Simultaneous Feasibility Test",
+    "Target Allocation",
+    "Revenue Adequacy",
+    "FTR Payout Ratio",
+    "FTR Forfeiture Rule",
+    "Uplift",
+    "Virtual Bidding",
+    "Default Socialization",
+    "Network Service Peak Load",
+    "Incremental Auction Revenue Right",
+    "Residual ARR"
+  ],
+  "new_concepts": [
+    {
+      "name": "Incremental Auction Revenue Right",
+      "definition": "In PJM, an Auction Revenue Right created by a transmission expansion or upgrade and given to those who fund it or bear its cost, for thirty years or the life of the facility, whichever is less.",
+      "aliases": ["IARR", "IARRs", "Incremental ARR"]
+    },
+    {
+      "name": "Residual ARR",
+      "definition": "In PJM, an Auction Revenue Right made available during the planning period when transmission capability not modeled in the annual allocation comes into service, offered to customers whose Stage 1 requests were prorated and valued at monthly FTR auction prices.",
+      "aliases": ["Residual ARRs", "residual auction revenue right"]
+    }
+  ],
+  "entities": [
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "PJM Attachment Q", "kind": "law" }
+  ],
+  "references": [
+    { "title": "PJM Manual for Operating Agreement Accounting (M-28)", "author": "PJM Interconnection", "year": null },
+    { "title": "PJM Manual for Billing (M-29)", "author": "PJM Interconnection", "year": null },
+    { "title": "PJM Manual for Transmission Service Request (M-02)", "author": "PJM Interconnection", "year": null },
+    { "title": "PJM Tariff, Attachment K-Appendix", "author": "PJM Interconnection", "year": null },
+    { "title": "PJM Tariff, Attachment Q and Credit Overview and Supplement to the PJM Credit Policy", "author": "PJM Interconnection", "year": null },
+    { "title": "FTR Auction User's Guide", "author": "PJM Interconnection", "year": null },
+    { "title": "Network Model User Guide", "author": "PJM Interconnection", "year": null }
+  ],
+  "open_questions": [
+    "How large have PJM's FTR shortfalls and transmission rights uplift charges been in recent planning periods, and who paid them?",
+    "How often does PJM use its discretion to reduce infeasibilities, and how much auction capability does that remove?",
+    "Is ARR reassignment for load shifts automatic or does it need a request from the LSE gaining load? The manual says both.",
+    "How is the 0.1 MW or ten percent forfeiture threshold applied in practice, given the wording quoted in the manual?"
+  ]
+}

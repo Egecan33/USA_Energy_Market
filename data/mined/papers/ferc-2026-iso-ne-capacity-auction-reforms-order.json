@@ -1,0 +1,419 @@
+{
+  "doc_id": "ferc-2026-iso-ne-capacity-auction-reforms-order",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "FERC accepts ISO-NE's switch from a capacity auction held more than three years ahead to one held about a month ahead, limited to operating resources, with 12-month irrevocable deactivation notices; first auction planned for May 2028.",
+  "summary": "On March 30, 2026 FERC accepted, effective the next day, tariff changes that ISO New England filed jointly with the NEPOOL Participants Committee. They replace the Forward Capacity Market, whose auctions ran about three years and four months ahead, with an Annual Capacity Auction held roughly a month before each June-to-May commitment period.\n\nThe filing parties argued that a prompt auction uses better information. Only resources in full commercial operation may take part, which is meant to remove \"phantom entry\" by projects that sell capacity and are not ready in time. Load forecasts and performance data would also be more recent. A sealed-bid format replaces the descending clock, and the must-offer duty extends to every commercial resource with capacity interconnection rights. The sloped demand curves, performance payments and most mitigation rules stay.\n\nRetirement moves out of the auction. A resource must give irrevocable notice twelve months ahead, and ISO-NE reviews all notices for a period together. Resources with multi-year price locks keep them but must offer at $0.\n\nCommenters supported the filing, some with reservations. Generators warned that the offer review threshold could over-mitigate and that cost-of-service retention contracts could last longer. The New England states' committee raised short-term price volatility. Public power systems said the full benefit needs the second phase, with seasonal auctions and marginal accreditation. FERC found the design just and reasonable, cited MISO's prompt auction and the notice periods in PJM, NYISO and MISO, noted the concerns without ordering changes, and treated the second-phase comments as outside the case.",
+  "why_it_matters": "It sets the rules for New England's next capacity auction. Developers can no longer sell capacity before their project operates, owners get a much shorter retirement notice, and the capacity price for a year will be known only weeks before it starts. It also shows what is still open: the seasonal and accreditation filing planned by the end of 2026 and the offer review threshold, which ISO-NE will calculate in late 2027 and has promised to evaluate.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "regional-markets",
+    "wholesale-design",
+    "regulation-institutions"
+  ],
+  "question": "Are ISO-NE's proposed prompt Annual Capacity Auction, Deactivation Notification framework and transition rules just and reasonable under section 205 of the Federal Power Act?",
+  "method": "All 20 pages were read, including footnotes and the tariff appendix. This is a FERC order on a section 205 filing in Docket No. ER26-925-000, decided on the written record: ISO-NE's transmittal and testimony, and comments from the Internal Market Monitor, generators, state and public power bodies, a solar trade group and NEPOOL. The order describes the filing, summarizes comments and states findings. It contains no modeling of its own.",
+  "findings": [
+    {
+      "text": "FERC found the prompt auction design just and reasonable for four reasons: less supply uncertainty, because resources must be commercial and have shown they can deliver; less demand uncertainty, because the capacity requirement will use more recent data; simpler auction and qualification rules; and more accurate Qualified Capacity values. It accepted the filing of December 30, 2025 effective March 31, 2026.",
+      "kind": "fact",
+      "page": 16,
+      "quote": "therefore accept the filing effective March 31, 2026, as requested.",
+      "concepts": [
+        "Prompt Capacity Auction",
+        "Just and Reasonable Standard",
+        "Qualified Capacity"
+      ]
+    },
+    {
+      "text": "The Annual Capacity Auction (ACA) will be held in early May, about a month before the commitment period that runs from June 1 to May 31, after a qualification process from February to April. The Forward Capacity Auction ran about three years and four months ahead (p.1). The shift also ends the annual reconfiguration auctions that adjusted positions between the forward auction and the delivery year (p.4).",
+      "kind": "fact",
+      "page": 6,
+      "quote": "the ACA will take place in early May directly preceding the June 1 start of each Capacity Commitment Period",
+      "concepts": [
+        "Prompt Capacity Auction",
+        "Forward Capacity Auction",
+        "Reconfiguration Auction"
+      ]
+    },
+    {
+      "text": "Only resources in full commercial operation with demonstrated deliverability may take part. The filing parties say many non-commercial resources that sold capacity in the forward market were not operating in time. They argue this \"phantom entry\" hurts resource adequacy and can raise prices, because sellers may add the risk of missing the date to their offers. The rule also lets ISO-NE drop most project monitoring and financial assurance for unbuilt resources.",
+      "kind": "mechanism",
+      "page": 7,
+      "quote": "known as “phantom entry,” negatively impacts the region’s ability to meet its resource adequacy requirements",
+      "concepts": [
+        "Phantom Entry",
+        "Capacity Supply Obligation",
+        "Prompt Capacity Auction"
+      ]
+    },
+    {
+      "text": "The capacity must-offer requirement now covers every commercial resource with Capacity Network Resource Interconnection Service, new or existing. FERC reasoned that a holder that declines to offer blocks another resource from using that capability and so raises the cost of securing capacity. The generators' association did not oppose the extension but disputed ISO-NE's other reason, that load pays for the interconnection rights, since interconnection customers fund related upgrades (p.15).",
+      "kind": "mechanism",
+      "page": 18,
+      "quote": "allowing a resource that holds CNRIS to decline to offer its capacity would prevent another resource from doing so",
+      "concepts": [
+        "Capacity Must-Offer Requirement",
+        "Network Resource Interconnection Service"
+      ]
+    },
+    {
+      "text": "A sealed-bid auction replaces the descending clock auction. The Internal Market Monitor supports this as simpler to run and as a limit on market power, since the clock format reveals information between rounds that a seller could in theory use to time a withdrawal and raise the price.",
+      "kind": "mechanism",
+      "page": 14,
+      "quote": "to use information revealed during the auction to theoretically strategize a withdrawal that could inflate prices above competitive levels.",
+      "concepts": [
+        "Descending Clock Auction",
+        "Market Power Mitigation",
+        "Independent Market Monitor"
+      ]
+    },
+    {
+      "text": "Retirement moves from de-list bids in an auction, more than four years ahead, to a separate Deactivation Notification with a twelve-month horizon. Notices are irrevocable, and ISO-NE reviews all notices for a commitment period together within 90 days, alongside its market power review (p.10-11). FERC agreed that later decisions rest on better information about markets, costs and remaining plant life, and noted the same notice period in PJM, NYISO and MISO.",
+      "kind": "fact",
+      "page": 17,
+      "quote": "require deactivating resources to provide 12 months’ notice prior to deactivating, as Filing Parties propose here.",
+      "concepts": [
+        "Deactivation Notification",
+        "De-List Bid",
+        "Reliability Must-Run"
+      ]
+    },
+    {
+      "text": "Evidence for the shorter horizon comes from the Internal Market Monitor's 2023 report: between FCA 9 and FCA 17, about 52 percent of retiring generation left a year or more before the commitment period of its planned retirement. The filing parties say that better-timed notices would reduce capacity obligations taken by units that cannot perform and give the market a truer signal of when exits happen.",
+      "kind": "number",
+      "page": 10,
+      "quote": "approximately 52% of retiring generation retired a year or more before the Capacity Commitment Period of their planned retirement",
+      "concepts": [
+        "Deactivation Notification",
+        "Forward Capacity Auction",
+        "Capacity Supply Obligation"
+      ]
+    },
+    {
+      "text": "The demand side keeps its three parts: the Installed Capacity Requirement, sloped demand curves based on Marginal Reliability Impact, and Cost of New Entry with its net value. The change is timing. Load forecasts will be made much closer to delivery, which the filing parties say lowers the chance of buying more or less capacity than needed.",
+      "kind": "fact",
+      "page": 8,
+      "quote": "the Installed Capacity Requirement will be calculated using load forecasts developed much closer in time to the relevant Capacity Commitment Period.",
+      "concepts": [
+        "Installed Capacity Requirement",
+        "Marginal Reliability Impact",
+        "Net Cost of New Entry",
+        "Long-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "ISO-NE and NEPOOL argue that the prompt format will not by itself move clearing prices. More capital spending will be sunk by auction time and cannot be offered, but the forward auction allowed only one year of amortized capital cost anyway. Owners can also delay investment until after the auction, and urgent repairs may count as avoidable. This is the applicants' argument, supported by their witnesses; the order reports it without testing it.",
+      "kind": "opinion",
+      "page": 9,
+      "quote": "the move to a prompt capacity market will not in itself drive capacity market clearing prices up or down relative to prices under the FCM.",
+      "concepts": [
+        "Avoidable Cost Rate",
+        "Prompt Capacity Auction",
+        "Forward Capacity Market"
+      ]
+    },
+    {
+      "text": "Offers above the Capacity Offer Price Threshold face seller-side review, using the same method as the old Dynamic De-List Bid Threshold. The first auction will use the FCA 18 Rest-of-Pool clearing price as its reference, despite a four-year gap, so ISO-NE committed to evaluate the threshold, which it will calculate in late 2027, for the risk of improper mitigation. The generators' association warned of over-mitigation. FERC kept its earlier finding that the method reasonably balances market power protection and competitive bidding (p.18). Sellers may ask for buyer-side review up to three and a half years before the auction, and a new cost recovery route lets them seek relief from FERC if they believe an offer was wrongly mitigated (p.8).",
+      "kind": "fact",
+      "page": 7,
+      "quote": "ISO-NE will use the FCA 18 Rest-of-Pool Capacity Zone clearing price for the calculation, treating FCA 18 as the immediately preceding ACA.",
+      "concepts": [
+        "Capacity Offer Price Threshold",
+        "Market Power Mitigation",
+        "De-List Bid"
+      ]
+    },
+    {
+      "text": "The generators' association warned that Reliability Must-Run or other cost-of-service contracts could last longer, because twelve months leaves less time to prepare for a plant's exit. It asked FERC to take notice of the risk and to act if it materializes (p.15). FERC acknowledged the concern but ordered nothing, observing that, for this filing, the association only asked it to take notice. The filing itself says that proactive transmission planning and past transmission investment give enough notice to protect reliability (p.10).",
+      "kind": "opinion",
+      "page": 17,
+      "quote": "NEPGA only asks that the Commission take notice of this aspect of the design.",
+      "concepts": [
+        "Reliability Must-Run",
+        "Deactivation Notification"
+      ]
+    },
+    {
+      "text": "Resources that chose a multi-year price lock in the forward market, for up to six commitment periods, keep it in the prompt market but must offer at $0 so that they clear. Resources that sold forward capacity and are still not commercial stay under schedule monitoring and financial assurance, and cannot enter the ACA until they operate (p.11). FERC accepted both rules as giving investors confidence and certainty (p.17).",
+      "kind": "fact",
+      "page": 12,
+      "quote": "such resources will be required to offer into the ACA at $0 in order to ensure they are inframarginal and receive a Capacity Supply Obligation.",
+      "concepts": [
+        "Capacity Price Lock",
+        "Capacity Supply Obligation"
+      ]
+    },
+    {
+      "text": "This order covers Phase 1 of two. Phase 2, due to be filed by the end of 2026, would split the annual auction into summer and winter auctions and accredit resources by their marginal reliability contribution in the riskiest periods. ISO-NE intends to have both in place before the first ACA in May 2028.",
+      "kind": "forecast",
+      "page": 12,
+      "quote": "they intend to implement both Phase 1 and Phase 2 reforms prior to running the first ACA in May 2028.",
+      "concepts": [
+        "Seasonal Capacity Product",
+        "Marginal Capacity Accreditation",
+        "Prompt Capacity Auction"
+      ]
+    },
+    {
+      "text": "FERC treated Phase 1 as complete in itself. Public power systems argued that the full benefits of a prompt market need Phase 2 and asked FERC to stress its completion by the end of 2026; FERC held that this was outside the scope of the case. The 2028 auction can therefore run on Phase 1 rules alone if Phase 2 slips (p.12).",
+      "kind": "fact",
+      "page": 18,
+      "quote": "the CAR-PD proposal represents a complete market design implementable on a standalone basis.",
+      "concepts": [
+        "Prompt Capacity Auction",
+        "Seasonal Capacity Product"
+      ]
+    },
+    {
+      "text": "Performance and settlement rules do not change in this filing. Resources with capacity obligations must still offer daily into the day-ahead energy market and still receive monthly base payments and Pay-for-Performance settlements.",
+      "kind": "fact",
+      "page": 9,
+      "quote": "will continue to receive monthly Capacity Base Payments, as well as Capacity Performance Payments under the Pay for Performance Rules.",
+      "concepts": [
+        "Pay-for-Performance",
+        "Capacity Supply Obligation"
+      ]
+    },
+    {
+      "text": "The applicants say the timing suits a switch because capacity is sufficient for the near future. Their filing predicts reserve margins falling from 15 percent now to 8 percent in 2034, largely from heating and transport electrification, and says the region had received no formal large load interconnection requests. They expect the prompt rules to be in place before any such influx disrupts load forecasting.",
+      "kind": "forecast",
+      "page": 5,
+      "quote": "reserve margins are currently predicted to decline from 15% today to 8% in 2034",
+      "concepts": [
+        "Planning Reserve Margin",
+        "Large Load",
+        "Long-Term Load Forecast"
+      ]
+    },
+    {
+      "text": "The reform took five years to reach this point. Accreditation talks began in 2021 and widened in November 2023 because of the region's constrained gas delivery. FCA 19, for 2028-2029, was delayed by one year in January 2024 and by two more in May 2024 (p.3-4). FCA 18, held in 2024 for 2027-2028, was therefore the last forward auction.",
+      "kind": "fact",
+      "page": 4,
+      "quote": "ISO-NE then submitted a filing to the Commission to further delay FCA 19 by two years",
+      "concepts": [
+        "Forward Capacity Auction",
+        "Capacity Accreditation"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Lead time trades response for information",
+      "explanation": "A forward auction gives time to build or replace, but relies on old load forecasts and unbuilt projects. A prompt auction knows both supply and demand better, but leaves less time to react. The objections in this record, longer retention contracts and short-term price volatility, are costs of the shorter lead. The framing is this extraction's; the order lists the arguments separately."
+    },
+    {
+      "name": "Auction timing decides what is avoidable",
+      "explanation": "A capacity offer can include only costs the owner can still avoid. Moving the auction next to delivery makes spending already done sunk, while urgent repairs that were unknown years earlier become avoidable. The same plant can therefore have a different competitive offer under each design (p.9)."
+    },
+    {
+      "name": "An unused right that blocks others needs a duty",
+      "explanation": "Interconnection rights for capacity are limited. If a holder may stay out of the auction, it withholds its own supply and also prevents another resource from using the capability. That is FERC's reason for tying the right to a must-offer duty (p.18)."
+    },
+    {
+      "name": "Make each reform phase able to stand alone",
+      "explanation": "ISO-NE split its reform so that the first filing works even if the second fails. This let FERC approve it without judging the later seasonal and accreditation design (p.12, 18)."
+    }
+  ],
+  "limitations": [
+    "The order tests whether the proposal is just and reasonable, not whether it is the best design, and offers no quantitative estimate of price, cost or reliability effects.",
+    "Most of the reasoning comes from the applicants' transmittal and testimony, which the order cites but does not reproduce. They are not part of this text.",
+    "The comments summarized were all supportive, some with reservations, so the record holds little argument for keeping the forward market.",
+    "Two descriptions of the deactivation deadline differ: one year before the auction (p.5) and twelve months before the commitment period (p.10). The tariff text would settle it.",
+    "The reserve margin decline and the statement on large load requests are the applicants' own, reported from the December 2025 filing.",
+    "The order states the position on March 30, 2026. Any rehearing request or later filing is not covered here."
+  ],
+  "implications": [
+    "Developers of new resources in New England can no longer use an ISO-NE capacity award to support financing before operation. The order says projects must be commercial first; the effect on financing is this extraction's inference.",
+    "Owners considering retirement gain about three years of extra decision time compared with the old process, but the notice cannot be withdrawn.",
+    "The capacity price for 2028-2029 should be known only in May 2028. The states' committee asked ISO-NE for as much supplemental information as possible in the transition, to limit possible short-term price volatility.",
+    "Sellers should follow ISO-NE's evaluation of the offer threshold it will calculate in late 2027, because the value starts from the FCA 18 price and decides which offers are reviewed.",
+    "Seasonal and accreditation rules, which can change the value of each resource type, are not decided by this order and depend on the Phase 2 filing."
+  ],
+  "concepts": [
+    "Prompt Capacity Auction",
+    "Forward Capacity Market",
+    "Forward Capacity Auction",
+    "Phantom Entry",
+    "Deactivation Notification",
+    "De-List Bid",
+    "Capacity Must-Offer Requirement",
+    "Capacity Offer Price Threshold",
+    "Capacity Price Lock",
+    "Capacity Supply Obligation",
+    "Qualified Capacity",
+    "Installed Capacity Requirement",
+    "Marginal Reliability Impact",
+    "Reconfiguration Auction",
+    "Descending Clock Auction",
+    "Reliability Must-Run",
+    "Market Power Mitigation",
+    "Seasonal Capacity Product",
+    "Marginal Capacity Accreditation",
+    "Pay-for-Performance",
+    "Just and Reasonable Standard"
+  ],
+  "new_concepts": [
+    {
+      "name": "Phantom Entry",
+      "definition": "Capacity sold in a forward auction by a project that is not operating when the commitment period starts, which overstates supply and can weaken resource adequacy.",
+      "aliases": [
+        "phantom capacity entry"
+      ]
+    },
+    {
+      "name": "Deactivation Notification",
+      "definition": "An irrevocable notice, given about twelve months ahead and outside the capacity auction, that a resource in ISO-NE will leave the market. It replaces retirement de-list bids.",
+      "aliases": [
+        "deactivation notice",
+        "Deactivation Notification framework"
+      ]
+    },
+    {
+      "name": "De-List Bid",
+      "definition": "An offer in ISO-NE's Forward Capacity Auction that states the lowest price at which an existing resource will keep its capacity obligation; if it clears, the resource leaves the capacity market temporarily or permanently.",
+      "aliases": [
+        "delist bid",
+        "Retirement De-List Bid",
+        "Permanent De-List Bid"
+      ]
+    },
+    {
+      "name": "Capacity Offer Price Threshold",
+      "definition": "The ISO-NE price level above which a capacity offer is reviewed for seller-side market power; it succeeds the Dynamic De-List Bid Threshold and uses the same method.",
+      "aliases": [
+        "Dynamic De-List Bid Threshold"
+      ]
+    },
+    {
+      "name": "Capacity Price Lock",
+      "definition": "An election under ISO-NE's Forward Capacity Market that fixes the capacity price a resource receives for several commitment periods.",
+      "aliases": [
+        "multi-year price lock"
+      ]
+    },
+    {
+      "name": "Reconfiguration Auction",
+      "definition": "An ISO-NE auction held after the Forward Capacity Auction in which resources take on or shed capacity obligations, on an annual or monthly basis.",
+      "aliases": [
+        "annual reconfiguration auction",
+        "monthly reconfiguration auction"
+      ]
+    },
+    {
+      "name": "Installed Capacity Requirement",
+      "definition": "The amount of capacity a region must procure to meet its one-day-in-ten resource adequacy standard for a commitment period.",
+      "aliases": [
+        "ICR"
+      ]
+    },
+    {
+      "name": "Marginal Reliability Impact",
+      "definition": "The change in expected reliability from one more increment of capacity, used by ISO-NE to shape sloped capacity demand curves and proposed as the basis of accreditation.",
+      "aliases": [
+        "MRI",
+        "MRI-based demand curve"
+      ]
+    },
+    {
+      "name": "Qualified Capacity",
+      "definition": "The amount of capacity an ISO-NE resource may sell in the capacity market, reflecting how much it is expected to deliver over the commitment period.",
+      "aliases": [
+        "QC",
+        "qualified capacity value"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "ISO-NE Capacity Auction Reforms",
+      "kind": "law"
+    },
+    {
+      "name": "New England Power Pool",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Power Act Section 205",
+      "kind": "law"
+    },
+    {
+      "name": "New England Power Generators Association",
+      "kind": "organization"
+    },
+    {
+      "name": "New England States Committee on Electricity",
+      "kind": "organization"
+    },
+    {
+      "name": "Solar Energy Industries Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "title": "Midcontinent Independent System Operator, Inc., 162 FERC ¶ 61,176",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2018
+    },
+    {
+      "title": "ISO New England Inc., 186 FERC ¶ 61,001 (Initial Delay Filing)",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2024
+    },
+    {
+      "title": "ISO New England Inc., 187 FERC ¶ 61,083 (Further Delay Filing)",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2024
+    },
+    {
+      "title": "ISO New England Inc., 174 FERC ¶ 61,162 (Dynamic De-List Bid Threshold method)",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2021
+    },
+    {
+      "title": "ISO New England Inc., 155 FERC ¶ 61,319 (transition mechanisms)",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2016
+    },
+    {
+      "title": "New York Independent System Operator, Inc., 179 FERC ¶ 61,102",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2022
+    },
+    {
+      "title": "2023 Annual Markets Report",
+      "author": "ISO New England Internal Market Monitor",
+      "year": 2024
+    }
+  ],
+  "open_questions": [
+    "Will the seasonal and accreditation filing be made by the end of 2026 and accepted in time for the May 2028 auction?",
+    "What will ISO-NE do if its evaluation shows that the offer threshold calculated in late 2027, built on the FCA 18 price, would over- or under-mitigate?",
+    "Will Reliability Must-Run contracts in New England become longer under the twelve-month notice? FERC only took note of the risk.",
+    "Is the deactivation deadline counted from the auction or from the start of the commitment period? The order describes it both ways.",
+    "How will new resources be financed without a forward capacity award? The order does not discuss this.",
+    "How much short-term price volatility will the switch bring? The states' committee raised it, and the order gives no estimate."
+  ]
+}

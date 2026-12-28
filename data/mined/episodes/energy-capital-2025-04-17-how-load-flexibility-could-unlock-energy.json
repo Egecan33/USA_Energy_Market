@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-capital-2025-04-17-how-load-flexibility-could-unlock-energy",
   "one_liner": "Duke's Tyler Norris explains how curtailing new data centers for 0.25% to 1% of their possible use could fit 6.5 to 15 GW into ERCOT without new capacity, with faster interconnection as the reward.",
-  "summary": "Doug Lewin interviews Tyler Norris about Rethinking Load Growth, the Duke study that asked how much new load existing systems could carry if that load gave way at peak. The study took nine years of hourly load for 22 balancing authorities, about 95% of US demand, and found room for about 76 GW if new load is curtailed for 0.25% of its maximum annual use, and 98 GW at 0.5%. For ERCOT the figures are 6.5 GW, 10 GW at 0.5% and 15 GW at 1%. Curtailment is mostly partial: about 85 hours a year at the lowest level, three to five hours at a time, with at least half the load kept in about 90% of those hours. Norris stresses that this is a first-order technical estimate that leaves out transmission limits, and says even half would matter. The room exists because grids are built for peaks. ERCOT's load factor is 53%, and more than 10% of a typical system serves about 35 hours. He argues that AI training can be shifted more easily than older computing, though data are poor. Risk is moving to short, sharp winter mornings, where batteries, day-ahead notice and replacing resistance heat help most. Price alone will not persuade data centers; faster connection will, as in ERCOT's Controllable Load Resource route. To protect other customers he wants security deposits and direct cost assignment. He closes by crediting ERCOT's interconnection record to its energy-only design, which keeps connection separate from capacity eligibility.",
-  "why_it_matters": "The Duke numbers became the standard argument for flexible interconnection of large loads, so it helps to have the author state their limits: no transmission constraints, no reserve margin, and an average that extreme weather can break. The trade he describes, speed in return for measurable curtailment, is the logic behind later Texas and PJM large load rules.",
+  "summary": "Doug Lewin interviews Tyler Norris, a Duke researcher who earlier spent over five years at the solar and storage developer Cypress Creek Renewables, about Rethinking Load Growth, the Duke study that asked how much new load existing systems could carry if that load gave way at peak. The study took nine years of hourly load for 22 balancing authorities, about 95% of US demand, and found room for about 76 GW if new load is curtailed for 0.25% of its maximum annual use, and 98 GW at 0.5%. For ERCOT the figures are 6.5 GW, 10 GW at 0.5% and 15 GW at 1%. Curtailment is mostly partial: about 85 hours a year at the lowest level, three to five hours at a time, with at least half the load kept in about 90% of those hours. Norris stresses that this is a first-order technical estimate that leaves out transmission limits, and says even half would matter. The room exists because grids are built for peaks. ERCOT's load factor is 53%, and more than 10% of a typical system serves about 35 hours. He argues that AI training can be shifted more easily than older computing, though data are poor. Risk is moving to short, sharp winter mornings, where two to four hour batteries, day-ahead notice and replacing resistance heat could help. He doubts that price alone will persuade data centers and expects faster connection to be the main driver, as in ERCOT's Controllable Load Resource route. To protect other customers he points to security deposits and to an Indiana proposal to assign all upgrade costs to the new load. He credits ERCOT's interconnection record to its energy-only design, which keeps connection separate from capacity eligibility.",
+  "why_it_matters": "The Duke headroom numbers are easy to quote without their limits, and here the author states them: no transmission constraints, no reserve margin, and averages that extreme weather can push higher. The trade he describes, faster connection in return for measurable flexibility, was being debated in Texas under Senate Bill 6 when this was recorded in April 2025.",
   "signal": 4,
   "pillars": [
     "demand-load-growth",
@@ -136,7 +136,7 @@
       "kind": "mechanism",
       "speaker": "Tyler Norris",
       "at": "00:03:46",
-      "quote": "the average demand over the maximum peak demand, based on nine years of hourly load data",
+      "quote": "ERCOT’s load factor landed at 53%, and just to define it: it’s the average demand over the maximum peak demand, based on nine years of hourly load data",
       "concepts": [
         "Load Factor",
         "System Headroom"
@@ -156,11 +156,11 @@
       "confidence": "medium"
     },
     {
-      "text": "Older computing such as cloud services is close to a flat load, but AI data centers are not: training power can fall from maximum to zero within a minute, and training jobs can be delayed or brought forward by a few hours.",
+      "text": "Older computing such as cloud services is close to a flat load, but AI data centers are not: training power can swing between maximum and zero, even within a minute, and training jobs can be delayed or brought forward by a few hours.",
       "kind": "mechanism",
       "speaker": "Tyler Norris",
       "at": "00:03:42",
-      "quote": "there are a lot of limitations because we just don’t have good hour-by-hour, season-by-season usage data for data centers",
+      "quote": "power usage can vary dramatically, even sub-minute. It can jump from max draw down to zero",
       "concepts": [
         "AI Training Workload",
         "AI Inference Workload",
@@ -193,7 +193,7 @@
       "confidence": "high"
     },
     {
-      "text": "Solar and storage have moved loss of load risk from summer afternoons to winter mornings in a growing number of regions, including Texas and the Southeast, because they cut the summer peak and leave rare cold spikes.",
+      "text": "Loss of load risk is moving from summer afternoons to winter mornings in a growing number of regions, including Texas and the Southeast, partly because solar and storage cut the summer risk and leave rare cold spikes.",
       "kind": "mechanism",
       "speaker": "Tyler Norris",
       "at": "00:03:52",
@@ -231,11 +231,11 @@
       "confidence": "medium"
     },
     {
-      "text": "Price alone is unlikely to make AI data centers join demand response. The incentive that works is faster interconnection, together with emergency programs that prevent blackouts.",
+      "text": "Price alone is unlikely to make AI data centers join demand response. Norris thinks the main driver will be faster interconnection, together with emergency programs that limit blackouts.",
       "kind": "opinion",
       "speaker": "Tyler Norris",
       "at": "00:03:56",
-      "quote": "expect AI-specialized data centers to participate in demand response just based on economic incentives alone",
+      "quote": "we probably shouldn’t expect AI-specialized data centers to participate in demand response just based on economic incentives alone",
       "concepts": [
         "Speed to Power",
         "Demand Response",
@@ -282,7 +282,7 @@
       "confidence": "medium"
     },
     {
-      "text": "ERCOT connects generators faster because it is an energy-only market. Other organized markets tie connection to capacity eligibility, so deliverability studies charge each new generator for every upgrade and block the queue.",
+      "text": "ERCOT connects generators faster mainly because it is an energy-only market. Other organized markets tie connection to capacity eligibility, so strict studies assign the full cost of identified upgrades to the new generator and create a bottleneck.",
       "kind": "mechanism",
       "speaker": "Tyler Norris",
       "at": "00:04:08",
@@ -296,7 +296,7 @@
       "confidence": "high"
     },
     {
-      "text": "From 2021 to 2023 ERCOT connected at least 70% more generation capacity than any other organized US market, although its load is about half of PJM's.",
+      "text": "From 2021 to 2023 ERCOT connected at least 70% more generation capacity than any other organized US market, although its load is about half of PJM's, according to Norris's testimony to Congress.",
       "kind": "number",
       "speaker": "Doug Lewin",
       "at": "00:04:05",
@@ -306,6 +306,30 @@
         "Interconnection Queue"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Tying interconnection to capacity eligibility is a policy choice that raises the barrier to entry for new generation, and in a constrained market that leads to price spikes such as those in PJM's capacity market.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:04:08",
+      "quote": "this is a policy decision, and what it’s done is create a high barrier to entry for new generation",
+      "concepts": [
+        "Capacity Market",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "DeepSeek's efficient model lowered data center load projections only for a few weeks, but it added uncertainty about inference load, because some of that work can now be done on local devices.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:04:10",
+      "quote": "But what DeepSeek did do was inject more uncertainty, especially around inference loads",
+      "concepts": [
+        "AI Inference Workload",
+        "Data Center"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -436,13 +460,13 @@
     },
     {
       "name": "Pay for flexibility with speed",
-      "explanation": "When a customer values time more than money, a bill credit will not change its behavior but an earlier connection date will. Write the curtailment duty into the interconnection offer, where the customer already wants something.",
+      "explanation": "When a customer values time more than money, a price incentive is unlikely to change its behavior, but an earlier connection date may. Offer faster interconnection in exchange for flexibility that can be measured.",
       "speaker": "Tyler Norris",
       "at": "00:03:56"
     },
     {
       "name": "Separate connection from capacity rights",
-      "explanation": "If every generator must prove full deliverability before it connects, each study carries the whole system's upgrade cost. Letting it connect for energy and managing congestion later removes that barrier, at the price of more curtailment risk for the owner.",
+      "explanation": "If connecting also means qualifying as a capacity resource, every new generator faces strict studies and the full cost of the upgrades they identify. A market that does not link the two, as ERCOT does not, avoids that bottleneck.",
       "speaker": "Tyler Norris",
       "at": "00:04:08"
     }

@@ -1,0 +1,386 @@
+{
+  "doc_id": "lbnl-2026-interconnection-costs-non-iso",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "In five non-ISO balancing authorities, quoted interconnection costs averaged $485/kW in 2018-2024 studies, driven by network upgrades; projects that finished their studies averaged $194/kW, about double the ISO level.",
+  "summary": "Berkeley Lab and Exeter Associates collected more than 2,100 project-level interconnection cost estimates from study documents in five balancing authorities outside the ISOs: PacifiCorp, Bonneville and three Duke Energy areas. The costs are quotes from studies, in 2024 dollars per kW, not settled bills.\n\nAverage quoted cost rose from $162/kW in the early 2000s to $485/kW in 2018-2024 studies, though that is below the $620/kW peak of 2011-2017. The average hides a split by outcome. Recent projects that completed their studies averaged $194/kW, active ones $294/kW and withdrawn ones $671/kW. Network upgrades, not the local connection, explain the increase: their share of total cost went from 35% to 85%.\n\nRecent costs are higher than in five ISOs for every request status, and more than twice as high for completed projects. The authors suggest that developers may accept more because non-ISO utilities often refund network upgrade costs over time, while most ISOs do not. That is offered as a possible reason, not tested.\n\nCosts also vary by project. Large projects pay less per kW. Natural gas was quoted less than solar, wind and storage, but the gap narrows among completed projects. Firmer network service costs more in network upgrades than as-available service, though mainly in PacifiCorp when all requests are counted. High costs cluster along the same lines in southern Utah and Wyoming, while distance to high-voltage lines does not seem to be the main driver.\n\nPacifiCorp supplies over half of the sample and shapes the averages. Most studies predate recent queue reforms, so the authors offer the data as a baseline. They argue that hard-to-find cost data makes developers use the queue itself to discover costs, which adds to withdrawals.",
+  "why_it_matters": "The lab's earlier cost studies covered the ISOs. This report adds comparable project-level figures for five utility areas outside them, and shows that withdrawn projects carry much higher quoted costs than completed ones, above all for network upgrades. Because most of the studies predate recent queue reforms, it also gives a baseline against which later results under Order 2023 can be measured.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "project-finance-development",
+    "regional-markets"
+  ],
+  "question": "What does it cost to connect generators to the transmission system in non-ISO balancing authorities, how have those costs changed since 2000, and how do they differ by request status, region, fuel, size, service type and location, and from the ISOs?",
+  "method": "All 48 slides were read. The authors extracted 2,100+ cost estimates by hand from interconnection study PDFs, mostly in spring and summer 2024: PacifiCorp 1,117, Duke Energy Progress 300, Bonneville 296, Duke Energy Florida 204 and Duke Energy Carolinas 187. Costs are indexed by study year, converted to 2024 dollars per kW-AC with the GDP deflator, and split into point of interconnection and network upgrade costs. The latest estimate for each project is used. The sample covers 41% of requests since 2000 and 55% of those from 2021-2024. Results are simple averages by group, with no regression or controls. The ISO comparison uses the lab's earlier data from MISO, SPP, PJM, NYISO and ISO-NE for 2018-2023 studies. The work was funded by the US Department of Energy.",
+  "findings": [
+    {
+      "text": "Average quoted interconnection cost across the five areas rose from $162/kW in the early 2000s to $485/kW in 2018-2024 studies (2024 dollars, all request statuses). The rise was not steady: costs peaked at $620/kW in 2011-2017.",
+      "kind": "number",
+      "page": 18,
+      "quote": "they remain below the peak of $620/kW",
+      "concepts": [
+        "Interconnection Cost",
+        "Generator Interconnection"
+      ]
+    },
+    {
+      "text": "Outcome and cost go together. In 2018-2024 studies, projects that completed all studies averaged $194/kW, active projects $294/kW and withdrawn projects $671/kW. The authors say high costs often lead to withdrawal.",
+      "kind": "number",
+      "page": 18,
+      "quote": "studies have the lowest interconnection costs ($194/kW), compared to active ($294/kW) and withdrawn ($671/kW) projects.",
+      "concepts": [
+        "Interconnection Cost",
+        "Project Realization",
+        "Interconnection Queue"
+      ]
+    },
+    {
+      "text": "Network upgrades drive the recent increase. Their share of total interconnection cost rose from 35% in the 2000s to 85% in 2018-2024, across all projects whatever their status. They weigh more among withdrawn projects than among completed ones.",
+      "kind": "number",
+      "page": 20,
+      "quote": "time, rising from 35% in",
+      "concepts": [
+        "Network Upgrade",
+        "Interconnection Cost",
+        "Point of Interconnection"
+      ]
+    },
+    {
+      "text": "Recent costs in the non-ISO areas are higher than in five ISOs overall and for every request status, with completed projects costing more than twice as much. Network upgrades explain most of the gap, though local connection costs are also higher. PacifiCorp and the Duke Carolinas and Florida areas are the most expensive, while Bonneville is often cheaper than ISOs.",
+      "kind": "number",
+      "page": 22,
+      "quote": "costing more than twice as much",
+      "concepts": [
+        "Interconnection Cost",
+        "Network Upgrade",
+        "Generator Interconnection"
+      ]
+    },
+    {
+      "text": "The authors suggest that developers outside the ISOs are willing to pay more to connect, possibly because network upgrade costs are paid and refunded differently there. The report does not test this explanation.",
+      "kind": "opinion",
+      "page": 22,
+      "quote": "have a higher willingness to pay to connect their projects to",
+      "concepts": [
+        "Transmission Crediting Policy",
+        "Participant Funding",
+        "Interconnection Cost"
+      ]
+    },
+    {
+      "text": "In CAISO and non-ISO areas the developer pays for upgrades up front, but costs with system-wide benefits, such as network upgrades, are often refunded with interest over up to 20 years. The project must reach commercial operation to get credits, and local connection costs are never refunded. In most ISOs the developer usually pays for upgrades needed \"but for\" its project and receives transmission rights for any new capacity.",
+      "kind": "mechanism",
+      "page": 9,
+      "quote": "are often refunded by the transmission provider to the IC over time and with interest, up to 20 years.",
+      "concepts": [
+        "Transmission Crediting Policy",
+        "Participant Funding",
+        "Financial Transmission Right",
+        "Interconnection Facility"
+      ]
+    },
+    {
+      "text": "A refund does not remove the burden, because the developer must finance the cost first. The report's example: $500/kW means $50 million for a 100 MW generator, and interest on the refund may not fully cover the developer's capital carrying costs.",
+      "kind": "mechanism",
+      "page": 10,
+      "quote": "interconnection costs of $500/kW represent charges of $50 million for a 100MW generator.",
+      "concepts": [
+        "Transmission Crediting Policy",
+        "Interconnection Cost",
+        "Network Upgrade"
+      ]
+    },
+    {
+      "text": "At the end of 2024 the five areas had 229 GW of generation and storage actively seeking connection, including 95 GW of solar, 43 GW of standalone storage, 29 GW of wind and 16 GW of natural gas. Another 450 GW had been withdrawn and 25 GW was in service. The authors put the requested capacity at roughly four times the areas' combined peak load of about 65 GW. Active queue capacity across the five areas tripled from 2020 to 2024 (pp.4, 33). Since the end of 2017 the active queue had grown 875% in Bonneville and 174% in PacifiCorp, while the Duke queues kept a consistent size.",
+      "kind": "number",
+      "page": 8,
+      "quote": "At year-end 2024, the five BAs had 229 gigawatts",
+      "concepts": [
+        "Interconnection Queue",
+        "Project Realization"
+      ]
+    },
+    {
+      "text": "Few requests become plants: 15% of the projects that requested interconnection from 2000 to 2019 in the five areas were operating by the end of 2024.",
+      "kind": "number",
+      "page": 10,
+      "quote": "only 15% of projects requesting interconnection from 2000 to 2019 achieved commercial",
+      "concepts": [
+        "Queue Completion Rate",
+        "Project Realization",
+        "Interconnection Queue"
+      ]
+    },
+    {
+      "text": "Completed projects in 2018-2024 studies averaged $56/kW in Bonneville and $497/kW in Duke Energy Carolinas, the lowest and highest of the areas. PacifiCorp's completed projects were stable over time, while the Duke areas rose. Few recent Bonneville projects have completed the process (p.25).",
+      "kind": "number",
+      "page": 19,
+      "quote": "BPA ($56/kW) and highest in DEC",
+      "concepts": [
+        "Interconnection Cost"
+      ]
+    },
+    {
+      "text": "Across all recent requests, solar ($509/kW), wind ($504/kW) and storage ($437/kW) were quoted far more than natural gas ($150/kW), which the authors link to higher network costs, likely from more remote connection points. Among completed projects the figures fall to $216, $103 and $151/kW. No recent gas project in the sample had completed its studies, so the completed groups cannot be compared directly.",
+      "kind": "number",
+      "page": 24,
+      "quote": "bar) for solar ($216/kW), wind ($103/kW),",
+      "concepts": [
+        "Interconnection Cost",
+        "Network Upgrade",
+        "Project Realization"
+      ]
+    },
+    {
+      "text": "Recent larger projects were quoted less per kW: $763/kW for 1-50 MW, $423/kW for 50-250 MW, $426/kW for 250-750 MW and $244/kW above 750 MW. The main driver is lower network upgrade cost per kW, and the pattern is clearest for solar and gas and weaker for wind and storage (p.28).",
+      "kind": "number",
+      "page": 27,
+      "quote": "costs fall from $763/kW for small projects (1-50 MW)",
+      "concepts": [
+        "Interconnection Cost",
+        "Network Upgrade"
+      ]
+    },
+    {
+      "text": "Network upgrades cost more for network resource service, which counts toward resource adequacy, than for as-available energy resource service: $467/kW against $353/kW for all recent requests, and $133/kW against $50/kW for completed ones. Of recent projects with cost data, 37% chose network service and another 32% asked for joint studies before deciding; requests that asked for both count in both averages.",
+      "kind": "number",
+      "page": 29,
+      "quote": "premium persists ($133/kW for NRIS vs.",
+      "concepts": [
+        "Network Resource Interconnection Service",
+        "Energy Resource Interconnection Service",
+        "Network Upgrade"
+      ]
+    },
+    {
+      "text": "The saving from as-available service is not general. PacifiCorp shows a large gap and dominates the combined figures. Across all requests in Bonneville and the Duke areas, choosing it brought no clear saving in network upgrades. Savings do appear there when only recent completed projects are counted.",
+      "kind": "fact",
+      "page": 30,
+      "quote": "transmission) has not led to clear",
+      "concepts": [
+        "Energy Resource Interconnection Service",
+        "Network Resource Interconnection Service"
+      ]
+    },
+    {
+      "text": "Projects with high network upgrade costs tend to sit along the same transmission lines, especially in southern Utah and Wyoming. Distance to lines of 345 kV or more does not seem to be the main driver: the weak link found earlier in SPP and PJM did not repeat consistently, and only Duke Energy Florida showed a modest trend (p.32).",
+      "kind": "fact",
+      "page": 31,
+      "quote": "Projects with high interconnection costs tend to be located along the same transmission lines, especially in southern Utah and Wyoming.",
+      "concepts": [
+        "Network Upgrade",
+        "Point of Interconnection",
+        "Transmission Congestion"
+      ]
+    },
+    {
+      "text": "Developers often enter the queue to find out what connecting would cost, because reliable estimates come only from studies. The authors needed about 20 minutes per project and about 700 hours in all to pull costs from PDFs (p.13). They argue that this lack of accessible data makes the process less efficient. Most of these areas had not put in place the capacity maps required by Order 2023 as of early 2025.",
+      "kind": "mechanism",
+      "page": 10,
+      "quote": "interconnection request to the queue and use interconnection studies as means of cost discovery",
+      "concepts": [
+        "Interconnection Queue",
+        "Interconnection Cost Discovery"
+      ]
+    },
+    {
+      "text": "Recent gas withdrawals do not seem to be mainly about cost. Withdrawn gas projects averaged $219/kW, close to the $213/kW of gas projects that completed their studies in 2011-2017.",
+      "kind": "number",
+      "page": 24,
+      "quote": "queue do not seem to do so primarily for cost",
+      "concepts": [
+        "Interconnection Queue",
+        "Project Realization"
+      ]
+    },
+    {
+      "text": "Single cases for newer technologies fall in a similar range. A 2024 cluster study in PacifiCorp put a 500 MW request for TerraPower's proposed Natrium reactor site in Wyoming at $516/kW. Two geothermal requests of 40 MW in Utah were quoted $417/kW for energy service or $500/kW for network service (2021 study, since withdrawn) and $450/kW (2022 study, still active).",
+      "kind": "number",
+      "page": 26,
+      "quote": "costs of $516/kW for request C2-32 with 500",
+      "concepts": [
+        "Interconnection Cost",
+        "Network Upgrade"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Read the average with the outcome",
+      "explanation": "An average over all requests mixes projects that were built, projects still waiting and projects that left after a high quote. In this sample the all-request average is $485/kW while completed projects average $194/kW. Which number is right depends on the question: the first describes what developers are quoted, the second what those who went ahead were quoted."
+    },
+    {
+      "name": "The queue as a price discovery tool",
+      "explanation": "When costs are not known before a request, filing a request is how a developer learns them. High quotes then lead to withdrawal, which adds uncertainty for the queue. On this view, better cost and capacity information before the request would also improve queue management (p.10, 33)."
+    },
+    {
+      "name": "Paid up front, refunded later",
+      "explanation": "A quoted cost is not the developer's final cost where network upgrades are credited back. The developer carries the financing cost and the risk of not reaching operation, while the transmission provider returns the upgrade cost over time. The report's figures are total system expenses, not net present cost to the developer (p.9, 13)."
+    }
+  ],
+  "limitations": [
+    "The figures are study estimates, not settled costs. Realized costs of completed projects may be higher, and interconnection agreements, which are more authoritative, were not used.",
+    "Costs are gross of refunds, so they do not show what a developer finally pays. This matters most in the comparison with ISOs, where refunds are less common.",
+    "PacifiCorp makes up 1,117 of about 2,100 estimates and drives the combined averages. Coverage of requests since 2000 ranges from 18% in Bonneville to 76% in Duke Energy Carolinas.",
+    "Group averages are compared without controls, so differences by status, fuel, size, service type or region may reflect each other. The authors note that the data is skewed and that a few very costly projects raise the averages, but say most trends also hold for medians.",
+    "Cost categories are not defined the same way in each area and needed judgement, and many Duke projects have unknown status because study and queue records could not be matched.",
+    "The ISO comparison covers studies from 2018 to 2023 and the non-ISO data 2018 to 2024.",
+    "Most studies predate recent queue reforms, so the results do not show the effect of FERC Order 2023.",
+    "Charts did not extract as data, including the whole appendix (p.36-48). Breakdowns by area that appear only in charts are not reported here."
+  ],
+  "implications": [
+    "A cost assumption for a new project in these areas should state its request status, study years and area, because averages run from $56/kW for completed Bonneville projects to $671/kW for withdrawn projects overall.",
+    "Developers in PacifiCorp have the clearest cost reason in this data to consider as-available service, at the price of curtailment risk and no resource adequacy value.",
+    "Publishing cost and capacity data before requests are filed could reduce requests made only to learn costs, which is the authors' main policy point.",
+    "The authors list options others have discussed for sharing costs differently: closer links to regional planning, highway and byway funding, charges based on distribution factors, more use of as-available service, and standard fees such as SPP's proposal."
+  ],
+  "concepts": [
+    "Interconnection Cost",
+    "Generator Interconnection",
+    "Interconnection Queue",
+    "Network Upgrade",
+    "Point of Interconnection",
+    "Interconnection Facility",
+    "Network Resource Interconnection Service",
+    "Energy Resource Interconnection Service",
+    "Transmission Crediting Policy",
+    "Participant Funding",
+    "Cluster Study",
+    "First-Ready First-Served Process",
+    "Project Realization",
+    "Highway-Byway Allocation",
+    "Consolidated Planning Process",
+    "Queue Completion Rate",
+    "Interconnection Cost Discovery"
+  ],
+  "new_concepts": [
+    {
+      "name": "Interconnection Cost",
+      "definition": "The cost of connecting a generator to the transmission system, usually split into local facilities at the point of interconnection and broader network upgrades, and quoted in dollars per kW.",
+      "aliases": [
+        "interconnection costs",
+        "generator interconnection cost"
+      ]
+    },
+    {
+      "name": "Transmission Crediting Policy",
+      "definition": "A cost rule under which a generator pays for network upgrades up front and the transmission provider refunds the cost over time, with interest, once the generator operates.",
+      "aliases": [
+        "crediting policy",
+        "network upgrade refund",
+        "transmission credits"
+      ]
+    },
+    {
+      "name": "Queue Completion Rate",
+      "definition": "The share of interconnection requests, or of requested capacity, submitted in a given period that has reached commercial operation by a stated date.",
+      "aliases": [
+        "interconnection completion rate",
+        "queue attrition"
+      ]
+    },
+    {
+      "name": "Interconnection Cost Discovery",
+      "definition": "The use of queue entry and study results to learn connection and network upgrade costs that are not known before a request is filed.",
+      "aliases": [
+        "queue cost discovery"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Exeter Associates",
+      "kind": "company"
+    },
+    {
+      "name": "PacifiCorp",
+      "kind": "company"
+    },
+    {
+      "name": "Bonneville Power Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy Carolinas",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 2003",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "TerraPower",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "title": "Queued Up",
+      "author": "Joseph Rand et al., Lawrence Berkeley National Laboratory",
+      "year": 2025
+    },
+    {
+      "title": "Transmission Interconnection Roadmap",
+      "author": "US Department of Energy, i2X",
+      "year": null
+    },
+    {
+      "title": "Generator interconnection cost data and ISO technical briefs",
+      "author": "Lawrence Berkeley National Laboratory",
+      "year": null
+    }
+  ],
+  "open_questions": [
+    "Will cluster studies and the other Order 2023 changes lower quoted costs in these areas? The report's data comes mostly from before them.",
+    "Do refunds of network upgrade costs explain why developers outside the ISOs finish projects at higher quoted costs? The authors raise the idea without testing it.",
+    "How far do realized costs differ from the study estimates once agreements are signed?",
+    "What do these projects cost developers after refunds and financing, compared with ISO projects without refunds?",
+    "The nuclear case study (p.26) prints network costs of $199,116MM and $59,062MM next to a total of $516/kW for a 500 MW request. The unit label looks wrong and should be checked before the dollar amounts are used.",
+    "Which figures are right where the report disagrees with itself? The headline page gives $243/kW for very large projects and page 27 gives $244/kW; the 55% coverage is dated 2020-2024 on page 2 and 2021-2024 on page 15; and the study counts for two Duke areas do not match the stated number of estimates (p.13)."
+  ]
+}

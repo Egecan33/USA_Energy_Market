@@ -1,8 +1,8 @@
 {
   "episode_id": "volts-2025-10-22-can-second-life-ev-batteries-work",
   "one_liner": "Redwood Materials' CTO says used EV packs, left intact and managed one by one by in-house power electronics, already beat new batteries on installed cost over life and suit storage of eight hours or more best.",
-  "summary": "David Roberts interviews Colin Campbell, chief technology officer of Redwood Materials, about Redwood Energy, which wires used electric vehicle packs into grid-scale storage before recycling them. The old objection was variety: every pack differs in chemistry, wear and software. Campbell says two choices solved it. Redwood does not open the packs, since labor would kill the economics, and it connects each one to a box it calls a universal translator, which controls voltage and power pack by pack and speaks each maker's protocol. Grid duty is gentle compared with driving, so no liquid cooling is needed, and sites are spread out, which lowers installed cost, eases swaps and lets a burning pack stop on its own. Testing takes under a minute and more than nine in ten packs pass. The remaining capacity is worth at least as much as the metals. Since a year or about 500 cycles is enough to pay, exact knowledge of battery health is unnecessary. Redwood claims to beat new lithium-ion systems on installed cost over life, without giving a number. Because its energy is cheap while power electronics cost the same, its edge grows with duration, and the first model was a 24-hour system. The pilot in Nevada, 12 MW and 63 MWh with solar and no grid connection, feeds two small Crusoe data centers and took about four months to build. Campbell expects projects five to ten times larger. Redwood receives about 5 GWh of batteries a year, which he sets against roughly 50 GWh of US storage additions, and supply should grow as cars made today retire in about a decade.",
-  "why_it_matters": "If used packs are close to free and duration is where they win, second-life storage competes for the long-duration and off-grid data center market instead of the crowded four-hour market. It also changes recycling economics, since residual capacity may be worth more than metals. The evidence is one pilot that had run for two or three months, described by the company's own CTO, and no price was given.",
+  "summary": "David Roberts interviews Colin Campbell, chief technology officer of Redwood Materials, about Redwood Energy, which wires used electric vehicle packs into grid-scale storage before recycling them. The old objection was variety: every pack differs in chemistry, wear and software. Campbell says two choices solved it. Redwood does not open the packs, since labor would kill the economics, and it connects each one to a box it calls a universal translator, which controls voltage and power pack by pack and speaks each maker's protocol. Grid duty is gentle compared with driving, so no liquid cooling is needed, and sites are spread out, which lowers installed cost, eases swaps and is meant to let a burning pack burn out on its own. Testing takes under a minute and a share in the high 90s percent passes the first time. The remaining capacity is worth at least as much as the metals. Since a year or about 500 cycles is enough to pay, exact knowledge of battery health is unnecessary. Redwood claims to beat new lithium-ion systems on installed cost over life, without giving a number. Because its energy is cheap while power electronics cost the same, its edge grows with duration, and the first model was a 24-hour system. The pilot in Nevada, 12 MW and 63 MWh with solar and no grid connection, feeds two small Crusoe data centers and took about four months to build. Several projects five to ten times larger or more are lined up across the country, some of them grid-connected. Redwood receives about 5 GWh of batteries a year, which he sets against roughly 50 GWh of US storage additions, and supply should grow as cars made today retire in about a decade.",
+  "why_it_matters": "If used packs are close to free and duration is where they win, second-life storage becomes a contender for long-duration and off-grid data center projects, while Campbell says it also competes at two and four hours. It also changes recycling economics, since residual capacity may be worth more than metals. The evidence is one pilot that had run for two or three months, described by the company's own CTO, and no price was given.",
   "signal": 4,
   "pillars": [
     "storage-flexibility",
@@ -122,7 +122,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Redwood needs no precise measure of a used pack's health, because the economics work with little remaining cycle life. A test of under a minute sorts packs, and more than nine in ten pass.",
+      "text": "Redwood needs no precise measure of a used pack's health, because the economics work with little remaining cycle life. A test of under a minute sorts packs, and a share in the high 90s percent is accepted on the first pass.",
       "kind": "mechanism",
       "speaker": "Colin Campbell",
       "at": "p0046",
@@ -242,6 +242,18 @@
       "confidence": "medium"
     },
     {
+      "text": "Large batteries paired with a data center could make both its uninterruptible power supplies and its diesel generators obsolete, whatever the site's main power source is.",
+      "kind": "opinion",
+      "speaker": "Colin Campbell",
+      "at": "p0112",
+      "quote": "We can make both of those things obsolete",
+      "concepts": [
+        "Data Center",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
       "text": "Second-life packs need no liquid cooling on the grid, even in a desert summer, because the fastest discharge takes about two hours instead of the 20 minutes of a fast charge.",
       "kind": "mechanism",
       "speaker": "Colin Campbell",
@@ -281,6 +293,18 @@
       "concepts": [
         "Battery Energy Storage System",
         "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Land for the batteries is not the constraint on off-grid solar and storage: at Redwood's Nevada pilot the battery field takes about one tenth of the area of the solar array, and Campbell says it could be one twentieth or one thirtieth.",
+      "kind": "number",
+      "speaker": "Colin Campbell",
+      "at": "p0186",
+      "quote": "If you look at the size of the battery compared to the size of the solar array, it’s 1/10 the size",
+      "concepts": [
+        "Second-Life Battery",
+        "Microgrid"
       ],
       "confidence": "medium"
     },
@@ -395,6 +419,24 @@
       "region": null,
       "speaker": "Colin Campbell",
       "at": "p0142"
+    },
+    {
+      "metric": "Used EV packs accepted on first test",
+      "value": "high 90s",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Colin Campbell",
+      "at": "p0050"
+    },
+    {
+      "metric": "Battery field area relative to the solar array at the Nevada pilot",
+      "value": "1/10",
+      "unit": "ratio",
+      "as_of": "2025-10",
+      "region": "Nevada",
+      "speaker": "Colin Campbell",
+      "at": "p0186"
     }
   ],
   "mental_models": [
@@ -406,7 +448,7 @@
     },
     {
       "name": "Good enough testing",
-      "explanation": "When an asset only has to survive a short time to pay back, precise measurement of its condition is wasted money. A fast pass or fail test captures most of the value.",
+      "explanation": "When an asset only has to survive a short time to pay back, precise measurement of its condition is unnecessary. A fast pass or fail test is good enough.",
       "speaker": "Colin Campbell",
       "at": "p0046"
     },

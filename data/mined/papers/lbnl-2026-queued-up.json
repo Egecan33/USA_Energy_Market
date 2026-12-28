@@ -1,0 +1,235 @@
+{
+  "doc_id": "lbnl-2026-queued-up",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "US generator queues shrank 10% to about 2,061 GW in 2025 as withdrawals beat new requests for a second year; active gas rose 86%, and only 13% of capacity requested in 2000-2020 was operating by end-2025.",
+  "summary": "Berkeley Lab's annual count of generation and storage projects asking to connect to the US transmission grid runs through the end of 2025. It covers seven ISOs and 50 non-ISO balancing areas, about 98% of installed capacity, and leaves out large-load queues.\n\nActive requests fell 10% to about 2,061 GW, of which 1,312 GW is generation and 749 GW is storage. Over 750 GW was withdrawn in 2025 against about 600 GW of new requests. Solar, storage and wind each shrank by 16% to 19%, while gas grew 86% to 253 GW. The authors say reforms, market conditions, transmission limits, permitting and other factors may be contributing.\n\nMost requested capacity never gets built. Of the capacity requested from 2000 to 2020, 13% was operating by the end of 2025, 75% had been withdrawn and 10% was still active. A signed interconnection agreement (IA) is no guarantee: 41% of the capacity that signed in 2000-2022 had later withdrawn.\n\nTimelines are long. The median project finished in 2025 took 61 months from request to operation, against 36 months in 2015 and 22 months in 2008, although the 2025 figure is slightly below 2024. The wait from agreement to operation also grew, which the authors tie largely to causes outside the interconnection process, such as procurement, offtake and permitting.\n\nThere are signs of faster processing. CAISO, ERCOT, SPP and MISO processed more agreements than in any prior year, and new resource adequacy fast tracks in MISO, SPP and PJM are dominated by gas. Most of the data predate FERC Order 2023, and the authors say it is too early to assess the full impact of reform.",
+  "why_it_matters": "It gives base rates for judging any project pipeline: how much requested capacity gets built, how much drops out even after an agreement is signed, and how long the rest takes. It also shows the 2025 turn toward gas and the fall in total queue size.",
+  "signal": 4,
+  "pillars": ["project-finance-development", "regional-markets", "transmission-interconnection"],
+  "question": "How much generation and storage was seeking US transmission interconnection at the end of 2025, how much of what enters the queues gets built, and how long does it take?",
+  "method": "Descriptive statistics, with no causal model. Berkeley Lab and Interconnection.fyi compiled and standardized more than 80 queue files from 57 transmission providers for requests made from 2000 to the end of 2025, plus some non-public data. The full sample holds 8,244 active, 4,789 operational, 668 suspended and 24,221 withdrawn requests. Missing hybrid storage capacity is imputed. Completion rates use requests from 2000-2020. Durations are medians, or means where stated, for requests with usable dates. All 71 slides were read; most charts carry no readable values in the text, so only printed figures are used.",
+  "findings": [
+    {
+      "text": "Active US interconnection queues held about 2,061 GW at the end of 2025, down 10% in the year: 1,312 GW of generation and 749 GW of storage in 8,244 requests. The total includes estimates where hybrid storage capacity was missing.",
+      "kind": "number",
+      "page": 14,
+      "quote": "Total (cumulative) active capacity in queues decreased 10% in 2025 to 2,061 GW",
+      "concepts": ["Interconnection Queue", "Generator Interconnection"]
+    },
+    {
+      "text": "Active gas capacity in US queues rose 86% in 2025 to 253 GW. Solar fell 19% to 773 GW, storage fell 16% to 749 GW and wind fell 19% to 220 GW.",
+      "kind": "number",
+      "page": 16,
+      "quote": "Active gas (253 GW) capacity in queues increased by 86% year-over-year, whereas solar (773 GW, -19%), storage (749 GW, -16%), and wind (220 GW, -19%) all decreased in 2025",
+      "concepts": ["Interconnection Queue", "Battery Energy Storage System"]
+    },
+    {
+      "text": "In 2025 more than 750 GW left US queues while about 600 GW of new requests came in, the second year running that withdrawals were larger. The withdrawal figure is an estimate worked out from changes in the other categories, and the additions include about 50 GW of imputed hybrid storage.",
+      "kind": "number",
+      "page": 12,
+      "quote": "Over 600 GW of new interconnection requests were submitted in 2025 while over 750 GW were withdrawn, resulting in a net reduction in active queue capacity",
+      "concepts": ["Interconnection Queue"]
+    },
+    {
+      "text": "Of the 2,290 GW active in US queues in 2024, 53 GW reached operation in 2025, which the report calls an annual throughput rate of 2%. The 53 GW is installed capacity reported to EIA for the regions covered.",
+      "kind": "number",
+      "page": 12,
+      "quote": "only 53 GW reached operational status in 2025, yielding an annual throughput rate of just 2%",
+      "concepts": ["Interconnection Queue", "Queue Completion Rate"]
+    },
+    {
+      "text": "Of the capacity that entered US queues from 2000 to 2020, 13% was operating by the end of 2025, 75% had been withdrawn and 10% was still active. Counted by number of requests, 19% were operating, 71% withdrawn and 9% active.",
+      "kind": "number",
+      "page": 35,
+      "quote": "Just 13% of capacity submitted into queues from 2000-2020 had come online as of the end of 2025",
+      "concepts": ["Queue Completion Rate", "Interconnection Queue"]
+    },
+    {
+      "text": "Completion of 2000-2020 requests varies by region. Weighted by capacity, ERCOT reached 24% and ISO-NE 18%, against 8% in CAISO and 10% in the non-ISO West. By number of requests, only ERCOT and ISO-NE pass 25%.",
+      "kind": "number",
+      "page": 37,
+      "quote": "ERCOT (24%) and ISO-NE (18%) had the highest project completion percentages, with CAISO (8%) and the West (10%) lower on average",
+      "concepts": ["Queue Completion Rate", "Connect and Manage"]
+    },
+    {
+      "text": "Signing an interconnection agreement does not settle a project's fate. Of the capacity that signed agreements in 2000-2022, 43% was operating at the end of 2025, 41% had withdrawn, 15% was active and 1% suspended. MISO (31%) and ERCOT (22%) requests dominate this sample.",
+      "kind": "number",
+      "page": 38,
+      "quote": "41% of capacity that signed IAs 2000-2022 had withdrawn by the end of 2025",
+      "concepts": ["Large Generator Interconnection Agreement", "Queue Completion Rate"]
+    },
+    {
+      "text": "At the end of 2025, 536 GW, or 26% of active US queue capacity, had a draft or executed interconnection agreement, and 1,417 GW, or 69%, had a proposed online date before 2029. The dates come from developers' own requests and may differ from actual ones, and the report says not all of this capacity will be built.",
+      "kind": "number",
+      "page": 25,
+      "quote": "69% (1,417 GW) of active capacity in queues has proposed online date before 2029; 26% (536 GW) has a draft or executed interconnection agreement (IA)",
+      "concepts": ["Large Generator Interconnection Agreement", "Interconnection Queue"]
+    },
+    {
+      "text": "CAISO and ERCOT each executed interconnection agreements in 2025 for more capacity than half of their peak load. CAISO, ERCOT, SPP and MISO processed more agreements than in any prior year. The authors say ERCOT's higher rate is likely due in part to its connect-and-manage approach, under which generators do not pay for network upgrades.",
+      "kind": "fact",
+      "page": 26,
+      "quote": "CAISO and ERCOT executed IAs amounting to >50% of their peak load in 2025",
+      "concepts": ["Connect and Manage", "Large Generator Interconnection Agreement", "Network Upgrade"]
+    },
+    {
+      "text": "The median US project that came online in 2025 took 61 months from interconnection request to commercial operation, against 36 months in 2015 and 22 months in 2008. The 2025 figure is slightly below 2024. By the miner's sum of the sample table, SPP supplied 139 of 296 projects in 2025, and MISO and NYISO none.",
+      "kind": "number",
+      "page": 51,
+      "quote": "has trended up, but declined slightly in 2025: 61 mo. for projects completed in 2025",
+      "concepts": ["Interconnection Queue", "Generator Interconnection"]
+    },
+    {
+      "text": "The median time from interconnection request to signed agreement was 45 months in 2025, a level the report describes as sustained over several years. ERCOT, which is usually quicker, supplied a large part of the 2024 and 2025 sample, and PJM has no dated agreements in it for 2023-2025.",
+      "kind": "number",
+      "page": 43,
+      "quote": "with median time of nearly four years (45 months)",
+      "concepts": ["Large Generator Interconnection Agreement", "Interconnection Queue"]
+    },
+    {
+      "text": "The median time from signed agreement to commercial operation rose from 21 months in 2008 to 31 months in 2025. The authors attribute long waits at this stage largely to factors outside the interconnection process.",
+      "kind": "mechanism",
+      "page": 48,
+      "quote": "Long timelines from IA to COD are largely due to factors outside of the interconnection process, such as procurement / offtake, permitting, and transmission completion",
+      "concepts": ["Large Generator Interconnection Agreement"]
+    },
+    {
+      "text": "Energy-only service saves little time outside ERCOT. For requests since 2010, the average time from request to agreement was 37 months for Energy Resource Interconnection Service and 41 months for Network Resource Interconnection Service, against 24 months in ERCOT. Outside ERCOT, 81% of active capacity asked to be studied for network resource service.",
+      "kind": "number",
+      "page": 47,
+      "quote": "the average IR-IA duration for ERIS requests submitted since 2010 (37 months) is slightly (but significantly; p < 0.001)1 shorter than that for NRIS2 requests (41 months)",
+      "concepts": ["Energy Resource Interconnection Service", "Network Resource Interconnection Service", "Connect and Manage"]
+    },
+    {
+      "text": "Interconnection study time steps up at 20 MW, the line between FERC's small and large generator procedures. The median time from request to agreement is 12 months below 5 MW and 15 months from 5 to 20 MW, and about 30 months for larger projects. This sample covers agreements executed since 2010.",
+      "kind": "number",
+      "page": 46,
+      "quote": "The median duration for projects 20 MW or larger hovers around 30 months across the four larger project groups analyzed",
+      "concepts": ["Large Generator Interconnection Procedures", "Interconnection Queue"]
+    },
+    {
+      "text": "New resource adequacy fast tracks had 29 GW of active requests in MISO, 15 GW in SPP and 8 GW in PJM at the end of 2025, mostly gas. They promise as little as three months from request to agreement. PJM's program had significant withdrawals.",
+      "kind": "number",
+      "page": 32,
+      "quote": "MISO has 29 GW of active ERAS capacity compared to 15 GW in SPP and 8 GW of RRI in PJM",
+      "concepts": ["Expedited Resource Addition Study", "Reliability Resource Initiative", "Resource Adequacy"]
+    },
+    {
+      "text": "Active queue capacity fell in 2025 in every US region except ERCOT and SPP. The non-ISO West had the most (567 GW), then ERCOT (408 GW). Several regions were not taking new requests: CAISO in 2024 or 2025, NYISO and ISO-NE in 2025. PJM paused review of new requests from 2022 until 2026, and MISO had a queue cap.",
+      "kind": "number",
+      "page": 17,
+      "quote": "Active queue capacity is highest in the West (567 GW), followed by ERCOT (408 GW). Capacity reduced in 2025 in all regions except ERCOT and SPP",
+      "concepts": ["Interconnection Queue"]
+    },
+    {
+      "text": "The authors list several possible causes of the smaller queue, without measuring any of them: request pauses and queue caps, stricter deposits and readiness rules under FERC Order 2023, high network upgrade costs, and policy and market drivers such as the approaching end of federal tax credits for certain resources.",
+      "kind": "opinion",
+      "page": 15,
+      "quote": "Several factors may have contributed to the reduction in cumulative active queue capacity in 2025",
+      "concepts": ["Interconnection Queue", "First-Ready First-Served Process", "Withdrawal Penalty", "Network Upgrade"]
+    },
+    {
+      "text": "Active queue capacity (2,061 GW) is larger than the whole US installed fleet (1,374 GW at December 2025). The report warns that this is not an assessment of resource adequacy, that solar and wind are not directly comparable to dispatchable plants, and that it is highly unlikely all of the capacity will be built.",
+      "kind": "fact",
+      "page": 18,
+      "quote": "is significantly larger than total installed capacity of U.S. power plant fleet (1,374 GW)",
+      "concepts": ["Interconnection Queue", "Resource Adequacy"]
+    },
+    {
+      "text": "Hybrid plants make up 49% of active solar capacity in US queues (376 GW) and 48% of active storage (358 GW), but under 10% of wind and gas. Solar hybridization is above 90% in CAISO.",
+      "kind": "number",
+      "page": 30,
+      "quote": "Hybrids comprise 49% of active solar (376 GW), 48% of storage (358 GW)",
+      "concepts": ["Hybrid Power Plant", "Battery Energy Storage System"]
+    },
+    {
+      "text": "Nuclear and geothermal are small but growing in US queues. Active nuclear capacity rose from 5.3 GW to 10.4 GW in 2025, mainly on new requests in MISO (2.2 GW) and PJM (1.6 GW). Geothermal rose from 1.8 GW to 4.8 GW, all of the increase in the non-ISO West.",
+      "kind": "number",
+      "page": 22,
+      "quote": "Active nuclear (+96%) and geothermal (+170%) capacity grew in 2025",
+      "concepts": ["Interconnection Queue"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three filters between a request and a plant",
+      "explanation": "The report measures attrition at separate points. In four regions with full data, 34% of requests made in 2000-2024 had signed an agreement by the end of 2025. Of capacity that signed in 2000-2022, 41% had withdrawn. Of capacity requested in 2000-2020, 13% was operating. The samples differ, so the rates cannot be multiplied together."
+    },
+    {
+      "name": "Queue stock and queue flow",
+      "explanation": "Active capacity changes with new requests, withdrawals, suspensions and plants coming online. In 2025 it fell because withdrawals exceeded additions, while only 53 GW came online. Miner's inference: a smaller queue is not evidence that more was built."
+    },
+    {
+      "name": "Interconnection time is two clocks",
+      "explanation": "Request to agreement reflects the study process. Agreement to operation reflects mainly procurement, offtake, permitting and transmission completion. Miner's inference: reforms to the study process act on the first clock, so total development time need not fall by the same amount."
+    }
+  ],
+  "limitations": [
+    "Dates are incomplete. In-service dates were usable for 73% of operational projects and withdrawal dates for 63% of withdrawn requests. Agreement dates were available for 55% of requests with a draft or executed agreement, and for only 9% in PJM.",
+    "Duration medians depend on which regions report in a given year. The 2025 request-to-operation sample has no MISO or NYISO projects and is nearly half SPP by the miner's sum, so year-to-year changes may partly reflect the mix.",
+    "The 2025 agreement-to-operation sample has only nine gas plants, at least five of which appear to be simple uprates, so the report's finding that gas is now fastest at this stage rests on little data.",
+    "Capacity withdrawn in 2025 is a residual estimate, and missing hybrid storage capacity is imputed from ratios in other projects. The authors ask that all annual request volumes be treated as approximate, especially in earlier years.",
+    "Printed figures do not always tie. Capacity with a draft or executed agreement is 536 GW on slide 25 and 549 GW in the conclusions, and requests from 2000-2020 number 21,927 in most places but 22,061 in a note on slide 35.",
+    "The final outcome of recent requests is unknown, and most of the data predate FERC Order 2023, so the report cannot show whether reform works.",
+    "Load interconnection, distribution-connected projects and behind-the-meter resources are outside the scope. Interconnection costs are covered in separate Berkeley Lab work.",
+    "The work was funded by the US Department of Energy, and the data were collected with Interconnection.fyi. The authors state that the deck neither comments on nor recommends specific policies."
+  ],
+  "implications": [
+    "Miner's inference: queue totals should be discounted by completion rates for the region and stage before they are used as a supply forecast.",
+    "Miner's inference: a signed interconnection agreement deserves weight in a pipeline model, but not certainty, given that 41% of signed capacity from 2000-2022 later withdrew.",
+    "Miner's inference: the jump in gas requests is a signal of developer intent. Gas requests from 2000-2020 had a 17% completion rate by capacity, so the 253 GW should not be read as plants on the way.",
+    "Miner's inference: comparisons of median timelines between years or regions should start from the sample table, because the reporting regions change."
+  ],
+  "concepts": [
+    "Interconnection Queue",
+    "Queue Completion Rate",
+    "Generator Interconnection",
+    "Large Generator Interconnection Agreement",
+    "Large Generator Interconnection Procedures",
+    "Energy Resource Interconnection Service",
+    "Network Resource Interconnection Service",
+    "Connect and Manage",
+    "Cluster Study",
+    "First-Ready First-Served Process",
+    "Withdrawal Penalty",
+    "Network Upgrade",
+    "Expedited Resource Addition Study",
+    "Reliability Resource Initiative",
+    "Hybrid Power Plant",
+    "Battery Energy Storage System"
+  ],
+  "new_concepts": [
+    {
+      "name": "Queue Completion Rate",
+      "definition": "The share of interconnection requests, or of requested capacity, submitted in a given period that has reached commercial operation by a stated date.",
+      "aliases": ["interconnection completion rate", "queue attrition"]
+    }
+  ],
+  "entities": [
+    { "name": "Lawrence Berkeley National Laboratory", "kind": "organization" },
+    { "name": "Interconnection.fyi", "kind": "company" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "FERC Order 2023", "kind": "law" },
+    { "name": "FERC Order 2003", "kind": "law" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "New York Independent System Operator", "kind": "market" },
+    { "name": "ISO New England", "kind": "market" }
+  ],
+  "references": [
+    { "title": "FERC Order 2023 (RM22-14-000)", "author": "Federal Energy Regulatory Commission", "year": 2023 },
+    { "title": "Generator interconnection costs to the transmission system", "author": "Lawrence Berkeley National Laboratory", "year": null },
+    { "title": "Form EIA-860 data, December 2025", "author": "Energy Information Administration", "year": 2025 }
+  ],
+  "open_questions": [
+    "Will cluster studies and the readiness rules of FERC Order 2023 raise completion rates or shorten timelines once their requests work through the system?",
+    "How much of the 2025 withdrawal volume came from reforms, from expiring tax credits, and from upgrade costs? The report lists the causes but does not split them.",
+    "Will the 253 GW of active gas requests complete at historical rates, and will the fast tracks deliver agreements in the promised time?",
+    "What explains the gap between 536 GW and 549 GW of capacity with a draft or executed agreement?"
+  ]
+}

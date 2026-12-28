@@ -1,0 +1,221 @@
+{
+  "doc_id": "nrel-2025-battery-cost-projections",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "NREL's 2025 update starts 4-hour battery systems at $334/kWh in 2024 and projects $147, $243 and $339/kWh in 2035 (low, mid, high; 2024$), before counting tariff changes made after February 2025.",
+  "summary": "This NREL report by Wesley Cole, Vignesh Ramasamy and Merve Turan updates the lab's cost projections for utility-scale lithium-ion batteries, with a focus on 4-hour systems. The numbers feed NREL's ReEDS planning model and are meant to inform its Annual Technology Baseline.\n\nThe method has two parts. A bottom-up model prices a 4-hour system built in 2024 at $334/kWh. Projections published since 2023, many of them from utility resource plans, are then converted to a common index that starts at 1 in 2024. The lowest, median and highest values in 2026, 2035 and 2050 become the low, mid and high cases.\n\nBy 2035 costs fall 56% in the low case and 28% in the mid case, and are 2% above 2024 in the high case. By 2050 they are down 68%, 47% and 8%. In the high case, costs first rise 10% by 2026 and return to the 2024 level only in the late 2030s. Most publications expect faster declines early and slower ones later.\n\nThe report also sets operating assumptions: no variable cost, fixed operating costs at 4% of capital cost per kW to cover degradation at about one cycle a day, a 15-year life and 85% round-trip efficiency. It gives a formula for other durations and insists that a cost figure always needs its duration.\n\nThe authors are open about the weak points. Published definitions differ, sources may lean on one another, and their 2024 starting point is above many current estimates. A higher or lower starting point moves every later figure. The work was finished in February 2025 and leaves out tariff changes made since then.",
+  "why_it_matters": "These cases are built for capacity expansion models and are meant to inform the Annual Technology Baseline, so their choices carry into other studies. A reader who knows the starting cost, the price basis and the missing tariff changes can judge how far a planning result depends on them.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "data-analytics"
+  ],
+  "question": "What capital cost, operating cost, lifetime and efficiency should long-term planning models assume for utility-scale lithium-ion batteries, above all 4-hour systems, through 2050?",
+  "method": "Read all 26 pages. A literature survey combined with an engineering cost model. Projections for 4-hour lithium-ion systems in the mainland United States, published from 2023 to early 2025, are weighted equally, converted to 2024 dollars and indexed to 2024. The minimum, median and maximum in 2026, 2035 and 2050 define the low, mid and high cases, with straight lines between those years. Costs come from multiplying the index by a bottom-up 2024 cost adapted from the Department of Energy's 2024 system cost model. From 2050 to 2060 costs decline at half the 2035 to 2050 rate. NREL carried out the work with Department of Energy funding.",
+  "findings": [
+    {
+      "text": "Projected overnight capital cost of a complete 4-hour lithium-ion system in the low, mid and high cases: $147, $243 and $339/kWh in 2035, and $108, $178 and $307/kWh in 2050, all in 2024 dollars.",
+      "kind": "forecast",
+      "page": 5,
+      "quote": "storage costs of $147/kWh, $243/kWh, and\n$339/kWh in 2035 and $108/kWh, $178/kWh, and $307/kWh in 2050 (values in 2024$)",
+      "concepts": ["Battery Energy Storage System", "Overnight Capital Cost", "Storage Duration"]
+    },
+    {
+      "text": "Relative to 2024, 4-hour system costs fall 56% in the low case and 28% in the mid case by 2035, and rise 2% in the high case. By 2050 they are 68%, 47% and 8% lower.",
+      "kind": "forecast",
+      "page": 14,
+      "quote": "By 2035, costs are reduced by 56%, 28%, and -2% in the low, mid, and high cases,\nrespectively, and by 2050 are reduced by 68%, 47%, and 8%, respectively.",
+      "concepts": ["Battery Energy Storage System", "Overnight Capital Cost"]
+    },
+    {
+      "text": "The surveyed projections disagree even on the near term: by 2026 some show costs up to 10% higher than in 2024 and others up to 23% lower. In the high case, which reflects supply chain limits, tariff impacts and other factors, costs do not return to the 2024 level until the late 2030s.",
+      "kind": "forecast",
+      "page": 20,
+      "quote": "In the near term (by 2026), some projections show\ncosts increasing up to 10% while others show substantial declines of up to 23%.",
+      "concepts": ["Battery Energy Storage System", "Overnight Capital Cost"]
+    },
+    {
+      "text": "All three cases start from a modeled $334/kWh for a 4-hour system in 2024 (2024 dollars), taken from NREL's bottom-up cost model. NREL uses one starting value so that the 2024 result of its planning models does not change between cases.",
+      "kind": "number",
+      "page": 15,
+      "quote": "The 2024\nstarting point of $334/kWh is derived from the bottom-up cost model",
+      "concepts": ["Battery Energy Storage System", "Overnight Capital Cost", "Capacity Expansion Model"]
+    },
+    {
+      "text": "The 2024 starting cost is within the range of recent estimates but higher than many of them. Because the cases are percentages of that value, a different starting point would shift all of them up or down.",
+      "kind": "fact",
+      "page": 16,
+      "quote": "our starting point is within the range of estimated current\npricing, though it is higher than many current estimates",
+      "concepts": ["Overnight Capital Cost"]
+    },
+    {
+      "text": "The cost of other durations follows cost in $/kW = energy cost × hours + power cost. For 2024 NREL uses $241/kWh and $372/kW. For 4 hours that gives about $1,336/kW, or $334/kWh (this arithmetic is the extraction's check, not the report's).",
+      "kind": "mechanism",
+      "page": 13,
+      "quote": "the energy cost is\n$241/kWh, and the power cost is $379/kW adjusted down by $7/kW for a final power cost of\n$372/kW",
+      "concepts": ["Storage Duration", "Overnight Capital Cost"]
+    },
+    {
+      "text": "Per kWh, longer batteries cost less; per kW, shorter ones do. NREL calls it critical to state the duration with any battery capital cost.",
+      "kind": "mechanism",
+      "page": 17,
+      "quote": "on a $/kWh basis, longer duration batteries have a lower capital cost, and on\na $/kW basis, shorter duration batteries have a lower capital cost",
+      "concepts": ["Storage Duration", "Overnight Capital Cost"]
+    },
+    {
+      "text": "Battery cabinets are the largest part of the bottom-up cost. By this extraction's arithmetic they make up about two thirds of its decline from 2024 to 2050, and all of its decline from 2024 to 2035: $210/kWh of a $334/kWh system in 2024, $128 of $254 in 2035 and $110 of $189 in 2050 (2024 dollars). The bottom-up totals for 2035 and 2050 are separate from the mid case ($243 and $178). The labels come from Figure 1; the $50 in the quote is an axis mark.",
+      "kind": "number",
+      "page": 13,
+      "quote": "$210 Bi-directional Inverter $128 $50 $110 Li-Ion Battery Cabinets",
+      "concepts": ["Battery Energy Storage System", "Overnight Capital Cost", "Lithium Iron Phosphate Battery"]
+    },
+    {
+      "text": "The bottom-up figures mix two price bases. The 2024 cost is a modeled market price, which includes temporary distortions such as tariffs. The 2035 and 2050 costs are minimum sustainable prices, the least a company must charge to stay solvent in a competitive market. Part of the decline between them can therefore come from the change of basis (the last point is this extraction's inference).",
+      "kind": "mechanism",
+      "page": 12,
+      "quote": "For this work, we use MMP for the 2024 costs and MSP for the 2035 and 2050 costs",
+      "concepts": ["Modeled Market Price", "Minimum Sustainable Price", "Overnight Capital Cost"]
+    },
+    {
+      "text": "The work was done in January and February 2025 and leaves out the tariff changes made after that. The 2024 cost does already include some trade costs: the cost table lists cells from China with a Section 301 tariff and a 3.4% general duty.",
+      "kind": "fact",
+      "page": 5,
+      "quote": "This work was completed in January and February 2025. It does not include impacts from\nchanges in tariffs that have occurred since that time.",
+      "concepts": ["Section 301 Tariff", "Battery Energy Storage System"]
+    },
+    {
+      "text": "The cases come from the literature in three anchor years: the minimum, median and maximum normalized cost in 2026, 2035 and 2050, with straight lines between them. NREL normalizes because published systems are defined differently and start from very different costs.",
+      "kind": "mechanism",
+      "page": 10,
+      "quote": "We defined our low, mid, and high projections as the minimum, median, and maximum point,\nrespectively in 2026, 2035, and 2050.",
+      "concepts": ["Overnight Capital Cost", "Capacity Expansion Model"]
+    },
+    {
+      "text": "Published battery projections are partly circular. Many of those reviewed cited NREL's own earlier updates or its Annual Technology Baseline, which uses this report as an input. NREL left these out, but kept projections that took its work as a starting point and then adjusted it.",
+      "kind": "fact",
+      "page": 9,
+      "quote": "many of them cited either the previous updates of this report, or they cited the Annual\nTechnology Baseline, which also relies on this cost projection report for its inputs",
+      "concepts": ["Overnight Capital Cost", "Integrated Resource Plan"]
+    },
+    {
+      "text": "NREL sets fixed operating cost at 4% of the $/kW capital cost for a 4-hour battery and variable cost at zero. The value is at the high end because it assumes spending on augmentation keeps the system at rated capacity for its lifetime, at about one cycle a day. Much heavier cycling might need more.",
+      "kind": "number",
+      "page": 18,
+      "quote": "The FOM value selected is 4% of the $/kW capacity cost for a 4-hour\nbattery.",
+      "concepts": ["Battery Augmentation", "Cycle Aging", "Battery Energy Storage System"]
+    },
+    {
+      "text": "NREL assumes a 15-year life and 85% round-trip efficiency. It calls 15 years conservative and at the lower end of published values, because no existing 4-hour battery had yet run that long.",
+      "kind": "number",
+      "page": 19,
+      "quote": "The lifetime we selected is 15 years, which is on the lower end of published values.",
+      "concepts": ["Round-Trip Efficiency", "Cycle Aging", "Battery Energy Storage System"]
+    },
+    {
+      "text": "The 2025 projections are closest to the low case of NREL's 2023 report, mainly because current system costs are estimated lower than before.",
+      "kind": "fact",
+      "page": 5,
+      "quote": "most closely aligned with the low projection from the 2023\nreport primarily due to lower estimates for current battery system costs",
+      "concepts": ["Battery Energy Storage System", "Overnight Capital Cost"]
+    },
+    {
+      "text": "The system cost leaves out interconnection upgrades. It does include a 2.4-mile line, substation equipment, permitting and interconnection studies, a 5.8% average sales tax and a 5% developer markup on hardware.",
+      "kind": "fact",
+      "page": 11,
+      "quote": "Cost of interconnection upgrades are not included in these\ncosts.",
+      "concepts": ["Overnight Capital Cost", "Battery Energy Storage System"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Power cost plus energy cost",
+      "explanation": "A battery's cost has a part that scales with power (such as the inverter) and a part that scales with energy (such as the cabinets). $/kWh = power cost ÷ hours + energy cost. The same technology therefore looks cheaper per kWh as duration grows and cheaper per kW as it shrinks."
+    },
+    {
+      "name": "Shape from the literature, level from the model",
+      "explanation": "The projections take the percentage path from published studies and the dollar level from one bottom-up estimate. The two carry separate errors, and the report notes that a higher or lower starting point shifts the whole set of projections."
+    },
+    {
+      "name": "Market price against sustainable price",
+      "explanation": "A modeled market price describes what a system costs now, including temporary distortions, and suits short-term questions such as tariff effects. A minimum sustainable price removes them and suits long-term planning. Comparing one with the other mixes a cost trend with a change of definition (the last sentence is this extraction's reading)."
+    }
+  ],
+  "limitations": [
+    "The low and high cases are the lowest and highest published values, not a probability range. The report gives no likelihood for any case.",
+    "All sources carry equal weight. The authors say it is unclear how to weight them, and how far they rely on one another.",
+    "Definitions of dollar year, online year, duration, depth of discharge, lifetime and operating cost differ or are missing in the sources, so some values needed interpretation.",
+    "The projections cover lithium-ion systems in the mainland United States and use only 4-hour projections from the literature. Costs for other durations come from the formula, not from separate surveys.",
+    "The report has an internal mismatch for 2035: the text on page 15 gives $234/kWh for the mid case, while the executive summary and Table 2 give $243/kWh. The index of 0.73 times $334 supports $243.",
+    "The list of cost categories puts network upgrade related equipment under electrical balance of system, but says interconnection upgrade costs are not included, so the boundary is not fully clear.",
+    "Several charts (current costs by source, operating cost, lifetime and efficiency by source) survive in the text without their data points, so the spread between sources cannot be quoted."
+  ],
+  "implications": [
+    "Quote a battery cost with its duration, dollar year, case and starting value; $243/kWh is the mid case for a 4-hour system in 2035, in 2024 dollars.",
+    "Studies that use these cases carry a view of tariffs from before March 2025, apart from the tariff effects some source projections already contain.",
+    "A model that cycles batteries well above once a day should not reuse the 4% fixed operating cost without checking it, since the report ties the figure to about one cycle a day.",
+    "Values after 2050 are an extrapolation at half the earlier rate of decline, not a result of the survey."
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Overnight Capital Cost",
+    "Storage Duration",
+    "Battery Augmentation",
+    "Cycle Aging",
+    "Round-Trip Efficiency",
+    "Lithium Iron Phosphate Battery",
+    "Standalone Storage",
+    "Capacity Expansion Model",
+    "Regional Energy Deployment System",
+    "Integrated Resource Plan",
+    "Section 301 Tariff",
+    "Minimum Sustainable Price",
+    "Modeled Market Price",
+    "Annual Technology Baseline"
+  ],
+  "new_concepts": [
+    {
+      "name": "Minimum Sustainable Price",
+      "definition": "The lowest inflation-adjusted price a company must charge to remain solvent in a competitive market, assuming its inputs are also priced that way. Used for long-term planning.",
+      "aliases": ["MSP"]
+    },
+    {
+      "name": "Modeled Market Price",
+      "definition": "A cost benchmark for the price in the current market, including temporary distortions such as tariffs. Used for short-term questions.",
+      "aliases": ["MMP"]
+    },
+    {
+      "name": "Annual Technology Baseline",
+      "definition": "NREL's yearly set of cost and performance assumptions for generation and storage technologies, used as an input to energy models.",
+      "aliases": ["ATB", "NREL ATB"]
+    }
+  ],
+  "entities": [
+    { "name": "National Laboratory of the Rockies", "kind": "organization" },
+    { "name": "US Department of Energy", "kind": "agency" },
+    { "name": "Wesley Cole", "kind": "person" },
+    { "name": "Vignesh Ramasamy", "kind": "person" },
+    { "name": "Merve Turan", "kind": "person" },
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "BloombergNEF", "kind": "company" },
+    { "name": "Lazard", "kind": "company" },
+    { "name": "Wood Mackenzie", "kind": "company" },
+    { "name": "Pacific Northwest National Laboratory", "kind": "organization" }
+  ],
+  "references": [
+    { "title": "Cost Projections for Utility-Scale Battery Storage: 2023 Update", "author": "Wesley Cole and Akash Karmakar", "year": 2023 },
+    { "title": "2024 Annual Technology Baseline", "author": "National Renewable Energy Laboratory", "year": 2024 },
+    { "title": "Regional Energy Deployment System (ReEDS) Model Documentation: Version 2020", "author": "Jonathan Ho et al.", "year": 2021 },
+    { "title": "Solar Photovoltaic System Cost Benchmarks", "author": "Solar Energy Technologies Office", "year": 2024 },
+    { "title": "U.S. Solar Photovoltaic System and Energy Storage Cost Benchmarks, With Minimum Sustainable Price Analysis: Q1 2022", "author": "Vignesh Ramasamy et al.", "year": 2022 },
+    { "title": "PJM CONE 2026/2027 Report", "author": "Samuel A. Newell et al., The Brattle Group and Sargent & Lundy", "year": 2022 },
+    { "title": "Energy Storage System Costs Survey 2024", "author": "BNEF", "year": 2024 },
+    { "title": "Energy Storage Cost and Performance Database", "author": "Pacific Northwest National Laboratory", "year": 2024 },
+    { "title": "Capital Cost and Performance Characteristics for Utility-Scale Electric Power Generating Technologies", "author": "Energy Information Administration", "year": 2024 }
+  ],
+  "open_questions": [
+    "How far would the tariff changes made after February 2025 move the starting cost and the near-term path?",
+    "Should recent projections, or those from organizations with a better record, count for more than others? The report raises the question and weights all equally.",
+    "How long will 4-hour systems last in practice, and is 4% a year enough to hold rated capacity when a battery cycles more than once a day?",
+    "Is $243/kWh the intended mid case for 2035? Page 15 prints $234/kWh against $243/kWh elsewhere."
+  ]
+}

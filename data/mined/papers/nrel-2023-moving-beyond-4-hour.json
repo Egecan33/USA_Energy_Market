@@ -1,0 +1,380 @@
+{
+  "doc_id": "nrel-2023-moving-beyond-4-hour",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "US batteries cluster at 4 hours because capacity rules in several markets pay nothing extra beyond that and arbitrage adds little; longer net winter peaks are the most likely near-term reason for that to change.",
+  "summary": "This 2023 NREL report explains why most new US storage lasts four hours or less and what could change that. About 9 GW was added from 2010 to 2022, more than 90% of it at 4 hours or less, and lithium-ion supplied about 99% of recent additions.\n\nThe first cause is the rule in several markets that a 4-hour battery earns full capacity credit, so a longer one earns no more. The second is energy arbitrage: in NREL's price simulations a 4-hour device already captures more than 60% of what a 40-hour device could. Combined, a 4-hour battery gets an estimated 84% to 88% of the value available to a much longer one, and a fifth hour is worth less than most estimates of what it costs.\n\nThe report then asks what would shift this. Adding 4-hour storage widens the remaining net peak and lowers the credit of the next battery, but solar narrows summer peaks again. Winter is different. Winter peaks are longer, often overnight, and solar does not help. Solar growth, weather and electric heating may move more regions to net winter peaks. Transmission relief and backup power could add value for longer durations, though both are hard to monetize.\n\nOn technology, other storage types can win at long durations through cheaper energy storage materials and longer life, even with higher power-related costs and lower efficiency. They must still beat lithium-ion, whose own costs are projected to fall: under NREL's moderate case a 7-hour battery in 2030 costs about what a 4-hour battery cost in 2023. The authors see a role for policy in reaching scale.",
+  "why_it_matters": "The report separates three things that are often mixed up: what capacity rules pay for, how long the net peak really lasts, and what an extra hour of storage costs. It shows that the case for longer durations rests mainly on winter reliability needs and accreditation rules, and that longer-duration lithium-ion could fill that need itself.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "capacity-adequacy",
+    "generation"
+  ],
+  "question": "Why has US grid storage settled at about four hours of duration, and what changes in value or cost would make longer durations economic in the relatively near term?",
+  "method": "Policy and engineering-economic analysis by NREL staff, building on the Storage Futures Study. It combines EIA-860M deployment data (units of 1 MW and above, as of June 2023), price-taker arbitrage simulations on historical market prices (85% round-trip efficiency, perfect foresight), assumed capacity values of $80 and $150/kW-year, illustrative net load simulations for California and ERCOT, published ELCC results from PJM, Idaho Power and Astrape, and breakeven cost curves based on the 2023 Annual Technology Baseline. It is a synthesis with worked illustrations, not a capacity expansion study.",
+  "findings": [
+    {
+      "text": "About 9 GW of utility-scale storage was added in the United States from 2010 to 2022, and more than 90% of it has a duration of 4 hours or less. In 2021 and 2022 about 40% of installed capacity was exactly 4 hours and less than 6% was longer. The data leave out units below 1 MW, behind-the-meter storage and the roughly 23 GW of older pumped storage, most of which has 8 hours or more (p.12).",
+      "kind": "number",
+      "page": 7,
+      "quote": "in 2021 and 2022, about\n   40% of storage capacity installed was exactly 4 hours of duration, and less than 6% had\n   durations of greater than 4 hours",
+      "concepts": [
+        "Storage Duration",
+        "Battery Energy Storage System",
+        "Pumped Storage Hydropower"
+      ]
+    },
+    {
+      "text": "Under a 4-hour capacity rule, credit rises in a straight line up to 4 hours and then stops: a 2-hour battery gets half the credit of a 4-hour battery, and a 6-hour battery gets no more. As of the 2023 report, CAISO (through the California Public Utilities Commission), MISO, NYISO and SPP used 4 hours as the minimum for full credit, and ISO New England used 2.",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "a 2-hour battery would\n   receive half the credit of a 4-hour battery, but a 6-hour battery receives no more value or revenue\n   (for providing capacity) than a 4-hour battery in this example",
+      "concepts": [
+        "Four-Hour Capacity Rule",
+        "Capacity Accreditation",
+        "Storage Duration"
+      ]
+    },
+    {
+      "text": "Most arbitrage value comes from the first hours, because the first hour uses the widest price spread and each further hour a much smaller one. In simulations on historical prices, a 4-hour device captured more than 60% of the value of a 40-hour device even in the market least favorable to short durations. Adding capacity value, NREL estimates that a 4-hour battery under a 4-hour rule gets 84% to 88% of the value of a much longer device, assuming capacity worth $80 to $150/kW-year and time-shifting worth $60 to $120/kW-year.",
+      "kind": "number",
+      "page": 17,
+      "quote": "a 4-hour device captured more than 60% of the\n   value that could be obtained by a 40-hour device",
+      "concepts": [
+        "Energy Arbitrage",
+        "Storage Duration",
+        "Revenue Stacking",
+        "Perfect Foresight"
+      ]
+    },
+    {
+      "text": "Before capacity became the main use, new storage mostly served ancillary services. Much of the 2010 to 2019 build targeted regulating reserves, often with 1 hour or less. The battery storage deployed by 2022 already exceeds the entire US regulating reserve requirement of about 9 GW, so NREL says reserve markets can saturate and that new projects have shifted to capacity.",
+      "kind": "number",
+      "page": 14,
+      "quote": "the amount of battery storage listed in Table 1 now exceeds the entire\n   regulating reserve requirements in the United States of about 9 GW",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Frequency Regulation",
+        "Storage Duration"
+      ]
+    },
+    {
+      "text": "Under the 4-hour rule a fifth hour earns only leftover arbitrage value, which is less than most estimates of the annualized cost of adding lithium-ion capacity at 2023 costs. As an example, NREL says that at a 9% fixed charge rate, an extra $10/kW-year pays for a capital cost of only about $110/kWh, below most estimates for battery modules.",
+      "kind": "mechanism",
+      "page": 19,
+      "quote": "value for a fifth hour of storage (using historical market data) is less than most estimates for the\n   annualized cost of adding Li-ion battery capacity, at least at current costs",
+      "concepts": [
+        "Storage Duration",
+        "Energy Arbitrage",
+        "Capital Recovery Factor"
+      ]
+    },
+    {
+      "text": "Replacing a fixed rule with ELCC-based accreditation does not raise what longer storage is worth. It can only lower the credit of 4-hour storage, which makes longer durations relatively more competitive. NREL calls the effect somewhat limited, because the capacity value of 4-hour storage in summer-peaking systems can be very close to 100% even with ELCC.",
+      "kind": "mechanism",
+      "page": 21,
+      "quote": "ELCC methods does not increase the absolute value of longer durations—its impact on value is\n   to (potentially) decrease the value of 4-hour storage",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Capacity Accreditation",
+        "Storage Duration"
+      ]
+    },
+    {
+      "text": "Storage erodes its own capacity credit by flattening the peak it serves. In a simulation with 2013 California load and weather, about 4,500 MW of 4-hour storage (about 8% of annual peak) leaves a net peak about 6 hours long, so a further 4-hour unit would be derated by one-third. Solar works the other way by narrowing the net peak.",
+      "kind": "mechanism",
+      "page": 22,
+      "quote": "storage has clipped the peak, and the remaining peak period (net peak) is about 6\n   hours long",
+      "concepts": [
+        "Net Load",
+        "Battery Cannibalization",
+        "Capacity Accreditation"
+      ]
+    },
+    {
+      "text": "The report also gives the case for 4-hour storage in summer. It cites PJM's December 2022 ELCC study, in which growing solar lowers the rating of solar but raises that of 4-hour storage to close to 100% by 2030 (PJM's projection under an assumed resource mix, not an outcome). It also says 4-hour storage with enough power could have avoided California's August 2020 rotating outages, which lasted 2.5 and 1.5 hours (p.23).",
+      "kind": "forecast",
+      "page": 24,
+      "quote": "an increase in 4-hour storage ELCC over time (blue) due to this narrowing\n   peak, actually reaching close to 100% by 2030",
+      "concepts": [
+        "Effective Load Carrying Capability",
+        "Net Load",
+        "Firm Load Shed"
+      ]
+    },
+    {
+      "text": "Winter net peaks are longer than summer ones. With 2,500 MW of simulated storage on 2022 ERCOT data, the summer net peak (July 20-21) stays about 4 to 5 hours long, while the winter one (December 22-23) widens to about 8 hours, and high overnight demand leaves little chance to recharge.",
+      "kind": "number",
+      "page": 26,
+      "quote": "the net peak in the winter has widened to about 8 hours long, as\n   there is little opportunity to recharge in the overnight period where demand is still very high",
+      "concepts": [
+        "Net Load",
+        "Winter Peaking",
+        "Storage Duration"
+      ]
+    },
+    {
+      "text": "In the ERCOT ELCC study by Astrape that the report cites, the winter credit of an additional 4-hour battery drops to about 75% once storage serves about 3% to 4% of net peak demand. The summer credit first falls and then recovers as solar narrows the peak.",
+      "kind": "number",
+      "page": 28,
+      "quote": "by the time storage is serving about 3%–4% of net peak demand, the value of\n   an incremental 4-hour device is about 75%",
+      "concepts": [
+        "Marginal Capacity Accreditation",
+        "Effective Load Carrying Capability",
+        "Winter Peaking"
+      ]
+    },
+    {
+      "text": "Solar both protects and undermines 4-hour storage. It keeps summer net peaks short, but by cutting the summer peak it also speeds the shift to net winter peaks in much of the country, which NREL says will likely lower the capacity value of 4-hour storage and encourage longer durations. The timing of the shift is uncertain (p.10).",
+      "kind": "forecast",
+      "page": 30,
+      "quote": "this solar deployment will also accelerate the\n   shift to net winter peaks in much of the country. This then will likely drive the decline in\n   capacity value of 4-hour storage and incentivize longer durations.",
+      "concepts": [
+        "Net Load",
+        "Winter Peaking",
+        "Capacity Accreditation"
+      ]
+    },
+    {
+      "text": "Some regions are already winter peaking or close to it before solar is counted, usually mild climates with electric heating, including the Northwest and several regions in the Southeast. In ERCOT in 2022 the summer peak was about 8% above the winter peak, yet solar produced a net winter peak overall (p.25). NREL simulations for New York show electrification could lead to a winter peak in the coming decade (p.30).",
+      "kind": "fact",
+      "page": 28,
+      "quote": "several regions in the Southeast are now\n   considered winter peaking, particularly regions with historically mild winters that rely on a\n   greater fraction of electric heating",
+      "concepts": [
+        "Winter Peaking",
+        "Electrification",
+        "Peak Demand"
+      ]
+    },
+    {
+      "text": "Relieving transmission congestion and providing backup power could favor longer durations, but revenue is hard to secure. Market prices may miss part of the transmission value, and storage that relieves congestion can shrink the price difference it would earn from. Recovering costs as a regulated transmission asset rules out other market revenue. Resilience is not an established market product.",
+      "kind": "mechanism",
+      "page": 32,
+      "quote": "the addition of storage to relieve congestion\n   may inherently reduce congestion prices, reducing the economic incentive for storage to be\n   deployed for this purpose",
+      "concepts": [
+        "Revenue Stacking",
+        "Grid Resilience",
+        "Long-Duration Energy Storage"
+      ]
+    },
+    {
+      "text": "Lithium-ion is itself the main rival to new long-duration technologies. Under the moderate case of NREL's 2023 Annual Technology Baseline, a 4-hour battery at the time of writing costs about the same as a 7-hour battery is projected to cost in 2030, so 4-hour lithium-ion could simply be replaced by longer lithium-ion.",
+      "kind": "forecast",
+      "page": 35,
+      "quote": "the cost of a 4-hour battery today is about the same as the estimated cost\n   of a 7-hour battery in 2030",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Long-Duration Energy Storage",
+        "Storage Duration"
+      ]
+    },
+    {
+      "text": "Whether another technology matches lithium-ion depends on power-related cost, energy-related cost, lifetime and efficiency. In NREL's 8-hour, 2030 example, a 30-year life cuts annualized cost by about 32% against a 15-year life, while each 1% loss of efficiency cuts time-shifting value by roughly 2%. Longer-lived technology can therefore cost more up front and still reach parity, assuming equal financing risk and similar operating costs.",
+      "kind": "mechanism",
+      "page": 39,
+      "quote": "The 30-year\n   life reduces the annualized cost by about 32% compared to a 15-year life.",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Round-Trip Efficiency",
+        "Levelized Cost of Storage"
+      ]
+    },
+    {
+      "text": "NREL concludes that longer-duration storage needs changed incentives, above all in wholesale markets: update marginal capacity credits as storage grows, and settle how services usually paid through regulated returns can be combined with market revenue. It also says continued support could help new technologies reach the scale that cost parity depends on.",
+      "kind": "opinion",
+      "page": 40,
+      "quote": "Achieving economic deployments of longer-duration storage will require changes to current\n   incentive structures, particularly in wholesale market regions.",
+      "concepts": [
+        "Marginal Capacity Accreditation",
+        "Long-Duration Energy Storage",
+        "Revenue Stacking"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Value the next hour, not the whole battery",
+      "explanation": "Compare what one more hour of duration earns with what it costs per year. Under a 4-hour capacity rule the first four hours earn capacity and arbitrage, while the fifth earns only leftover arbitrage. Total value can look high while the extra hour does not pay."
+    },
+    {
+      "name": "Storage widens the peak, solar narrows it, winter lengthens it",
+      "explanation": "The credit of a 4-hour battery depends on how long the net peak lasts. Each battery flattens and widens the peak. Solar trims the summer peak and gives credit back. Winter peaks run overnight, where solar cannot help and recharge time is short, so credit falls faster there."
+    },
+    {
+      "name": "Four tests for an extra storage revenue stream",
+      "explanation": "NREL says an added service helps longer storage only if it does not double-count a service already sold, can be turned into money under current rules, favors longer duration, and can be provided where the storage can be sited. Fast operating reserve products fail the third test, and distribution services may fail the fourth."
+    },
+    {
+      "name": "Power cost, energy cost, life and efficiency",
+      "explanation": "Total cost per kW = power-related cost + energy-related cost per kWh x hours. A technology with dear power equipment but cheap storage material gets relatively better as duration grows. Longer life raises the capital cost it can bear, lower efficiency reduces it, and very low efficiency can also hurt capacity credit: an 8-hour device at 40% round-trip efficiency needs 20 hours to recharge."
+    }
+  ],
+  "limitations": [
+    "All 40 pages were read. Curves in the figures did not extract, so only values stated in the text are used.",
+    "The capacity and arbitrage values ($80 to $150 and $60 to $120/kW-year) are assumptions for illustration. A footnote warns that a comparable figure, about $90/kW-year for a new gas peaker in MISO and PJM in 2020, is above many past capacity prices. The arbitrage model assumes the battery does not affect prices.",
+    "The net load examples use single peak days (California with 2013 load and weather, ERCOT in 2022) and are not full reliability studies.",
+    "The focus is on the relatively near term. The report sets aside deep decarbonization and very large renewable shares, where the case for longer storage could differ.",
+    "Market rules, ELCC figures and costs date from 2023 or earlier; the report itself says rules are likely to evolve.",
+    "NREL is a US Department of Energy laboratory, and DOE offices, including the Water Power Technologies Office, funded the work. The closing call for continued support of new storage technologies should be read with that in mind.",
+    "Footnote 65 gives a 9.6% fixed charge rate for a 30-year life, the same figure as for 15 years in footnote 63, while Figure 17 labels the 30-year cases 7%. The footnote looks like a copying error."
+  ],
+  "implications": [
+    "For any market, check the duration needed for full capacity credit and whether that credit is fixed or changes with the resource mix before assuming that extra hours pay.",
+    "Follow winter net peak length and overnight recharge time, since these matter more for 4-hour credit than annual peak size.",
+    "Long-duration projects need a comparison with longer lithium-ion systems at future prices, not only with today's 4-hour batteries.",
+    "Treat resilience and transmission revenue as project-specific until a market product or a regulated mechanism pays for it."
+  ],
+  "concepts": [
+    "Storage Duration",
+    "Battery Energy Storage System",
+    "Long-Duration Energy Storage",
+    "Four-Hour Capacity Rule",
+    "Capacity Accreditation",
+    "Effective Load Carrying Capability",
+    "Marginal Capacity Accreditation",
+    "Energy Arbitrage",
+    "Revenue Stacking",
+    "Net Load",
+    "Winter Peaking",
+    "Electrification",
+    "Pumped Storage Hydropower",
+    "Round-Trip Efficiency",
+    "Levelized Cost of Storage",
+    "Frequency Regulation",
+    "Resource Adequacy",
+    "Compressed Air Energy Storage"
+  ],
+  "new_concepts": [
+    {
+      "name": "Four-Hour Capacity Rule",
+      "definition": "A market or regulatory rule that gives storage full capacity credit at four hours of duration, with a straight-line reduction below four hours and no extra credit above it.",
+      "aliases": [
+        "4-hour rule",
+        "4-hour capacity rule",
+        "four-hour rule"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Paul Denholm",
+      "kind": "person"
+    },
+    {
+      "name": "Wesley Cole",
+      "kind": "person"
+    },
+    {
+      "name": "Nate Blair",
+      "kind": "person"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Midcontinent Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Idaho Power",
+      "kind": "company"
+    },
+    {
+      "name": "Astrape Consulting",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "title": "The Four Phases of Storage Deployment: A Framework for the Expanding Role of Storage in the U.S. Power System",
+      "author": "Paul Denholm, Wesley Cole, A. W. Frazier, K. Podkaminer and Nate Blair",
+      "year": 2021
+    },
+    {
+      "title": "The Challenges of Defining Long Duration Energy Storage",
+      "author": "Paul Denholm, Wesley Cole, A. W. Frazier, K. Podkaminer and Nate Blair",
+      "year": 2021
+    },
+    {
+      "title": "Energy Storage Futures: Key Learnings for the Coming Decades",
+      "author": "Nate Blair et al.",
+      "year": 2022
+    },
+    {
+      "title": "Effective Load Carrying Capability Study",
+      "author": "Kevin Carden, Alex Dombrowsky and Rajaz Amitava",
+      "year": 2022
+    },
+    {
+      "title": "December 2022 Effective Load Carrying Capability (ELCC) Report",
+      "author": "PJM",
+      "year": 2022
+    },
+    {
+      "title": "The Peaking Potential of Long-Duration Energy Storage in the United States Power System",
+      "author": "Wesley Cole, Paul Denholm, Vincent Carag and Will Frazier",
+      "year": 2023
+    },
+    {
+      "title": "The potential for battery energy storage to provide peaking capacity in the United States",
+      "author": "P. Denholm, J. Nunemaker, P. Gagnon and W. Cole",
+      "year": 2019
+    },
+    {
+      "title": "Cost Projections for Utility-Scale Battery Storage: 2023 Update",
+      "author": "Wesley Cole and Akash Karmakar",
+      "year": 2023
+    },
+    {
+      "title": "A market feedback framework for improved estimates of the arbitrage value of energy storage using price-taker models",
+      "author": "M. I. Emmanuel and P. Denholm",
+      "year": 2022
+    },
+    {
+      "title": "Long-Duration Electricity Storage Applications, Economics, and Technologies",
+      "author": "Paul Albertus, Joseph S. Manser and Scott Litzelman",
+      "year": 2020
+    }
+  ],
+  "open_questions": [
+    "How fast will each US region move to a net winter peak, and how long will that peak last? The report calls the timing uncertain.",
+    "How has the 4-hour storage rating in PJM developed since the December 2022 study projected close to 100% by 2030?",
+    "At what cost and duration, if any, do flow batteries, thermal storage, compressed air or new pumped storage beat longer lithium-ion systems in real projects?",
+    "Can storage be paid both as a regulated transmission asset and in energy and capacity markets without double recovery?",
+    "Does lower accreditation for 4-hour storage lead developers to build longer systems, or simply less storage?"
+  ]
+}

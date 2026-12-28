@@ -1,0 +1,481 @@
+{
+  "doc_id": "ferc-2025-18-cfr-part-284",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "Part 284 is the open-access rulebook for US gas pipelines: firm and interruptible service, rate design, capacity release, NAESB standards, public postings, and lighter rules for intrastate, emergency and storage services.",
+  "summary": "This is the text of 18 CFR Part 284 in the April 1, 2025 edition, FERC's rules for transporting gas under the Natural Gas Policy Act and blanket certificates under the Natural Gas Act.\n\nSubpart A holds the core. An interstate pipeline serving under subpart B or G must offer firm and interruptible transportation separately from any gas sale and without undue discrimination. If it charges a reservation fee, the fee must recover all fixed costs attributable to firm service unless FERC allows some of them in the volumetric rate; interruptible service carries no reservation fee. Firm shippers may segment their capacity where operationally feasible and release it to others. Released capacity goes to the highest qualifying offer, with listed exemptions, and releases of one year or less that start within a year of notice have no rate cap.\n\nThe operating rules incorporate eight sets of NAESB Wholesale Gas Quadrant standards, Version 4.0, by reference, and add rules on intra-day nominations, recall, imbalances, operational flow orders and penalties. Pipelines must also post contract terms, a quarterly index of firm customers, and capacity, scheduled volumes and outages.\n\nThe later subparts set lighter regimes. Intrastate pipelines may carry gas for interstate pipelines or the local distributors they serve at fair and equitable rates, and Hinshaw pipelines may do so with a blanket certificate. Emergency transactions are exempt from section 7 for 60 days, extendable by another 60. Interstate pipelines' own sales must be unbundled, and anyone who is not an interstate pipeline holds a blanket certificate for negotiated-rate sales for resale. Storage providers can seek market-based rates by showing they lack market power, or, for facilities put into service after August 8, 2005, by showing public interest, need and customer protection.",
+  "why_it_matters": "The rule defines who has priority on a pipeline, how unused firm capacity is resold, and which contract, capacity and flow data every interstate pipeline must publish. Anyone who trades gas, buys pipeline capacity or builds gas data products works inside these definitions and posting deadlines.",
+  "signal": 4,
+  "pillars": [
+    "natural-gas",
+    "regulation-institutions"
+  ],
+  "question": "What terms must interstate and intrastate pipelines, shippers, marketers and storage providers meet to transport, release, sell or store natural gas under the Natural Gas Policy Act and FERC blanket certificates?",
+  "method": "Federal regulation, not a study. All 32 pages of the govinfo PDF of 18 CFR Part 284 (4-1-25 Edition) were read, including the closing table of contents of Part 286 on the last page. Findings paraphrase the rule text and cite the page of the extracted PDF.",
+  "findings": [
+    {
+      "text": "Open access: an interstate pipeline that transports gas under subpart B or G must offer that service on a firm basis and separately from any sales service, without undue discrimination, and equal in quality whether the gas was bought from the pipeline or another seller. Firm means the service is not subject to a prior claim by another customer or class and gets the same priority as any other firm class (§ 284.7(a)-(b)). Pipelines on the Outer Continental Shelf must provide open-access service too (§ 284.303, p. 29).",
+      "kind": "mechanism",
+      "page": 3,
+      "quote": "the service is not subject to a prior",
+      "concepts": [
+        "Open-Access Transportation",
+        "Firm Transportation",
+        "Interstate Natural Gas Pipeline"
+      ]
+    },
+    {
+      "text": "Reservation fee rule: except for pipelines subject to subpart C, a reservation fee, if charged, must recover all fixed costs attributable to the firm service, unless FERC permits some fixed costs to be recovered in the volumetric portion of a two-part rate. It may not recover variable costs, and minimum bill or minimum take provisions are barred except as the paragraph provides (§ 284.7(e)).",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "recover all fixed costs attributable to",
+      "concepts": [
+        "Reservation Charge",
+        "Straight Fixed Variable Rate Design",
+        "Firm Transportation"
+      ]
+    },
+    {
+      "text": "Interruptible service is subject to a prior claim by another customer or class and has lower priority. A pipeline that provides firm service under subpart B or G must also offer interruptible service, and may not charge a reservation fee, minimum bill or minimum take for it (§ 284.9).",
+      "kind": "mechanism",
+      "page": 6,
+      "quote": "(c) Reservation fee. No reservation fee",
+      "concepts": [
+        "Interruptible Transportation",
+        "Reservation Charge"
+      ]
+    },
+    {
+      "text": "Rate design objectives: maximum rates should make peak-period rates ration capacity and make off-peak and interruptible rates maximize throughput. Each rate schedule states a maximum and a minimum rate, the minimum is based on average variable costs, and the pipeline may generally charge an individual customer anything between them (§ 284.10(b)-(c)).",
+      "kind": "mechanism",
+      "page": 6,
+      "quote": "should ration capacity;",
+      "concepts": [
+        "Rate Design",
+        "Open-Access Transportation"
+      ]
+    },
+    {
+      "text": "No look-back recovery: a pipeline may not file a revised or new rate designed to recover costs that were not recovered under rates previously in effect (§ 284.10(c)(5)(iii)).",
+      "kind": "fact",
+      "page": 7,
+      "quote": "costs not recovered under rates",
+      "concepts": [
+        "Rate Design"
+      ]
+    },
+    {
+      "text": "Capacity release price rule: the rate a replacement shipper pays may not exceed the applicable maximum rate, except that no rate limit applies to a release of one year or less that takes effect within one year of the pipeline being notified. Payments between the releasing shipper and an asset manager are also outside the maximum rate (§ 284.8(b)(2)).",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "of one year or less if the release is",
+      "concepts": [
+        "Capacity Release",
+        "Asset Management Arrangement"
+      ]
+    },
+    {
+      "text": "Released capacity must go to the person offering the highest rate and meeting the other release terms. If a pre-designated replacement shipper offers the highest rate, it gets the capacity. Unless the pipeline agrees otherwise, the releasing shipper's contract stays in force and the net resale proceeds are credited to its reservation charge (§ 284.8(e)-(f)).",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "the highest rate and offering to meet",
+      "concepts": [
+        "Capacity Release",
+        "Pipeline Shipper"
+      ]
+    },
+    {
+      "text": "Four kinds of release skip bidding: to an asset manager, to a marketer in a state-regulated retail access program, for more than one year at the maximum tariff rate, and for any period of 31 days or less. A release made under the 31-day exemption cannot be rolled over to the same replacement shipper under that exemption until 28 days after the first release period ends (§ 284.8(h)(1)-(2)).",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "or less bidding exemption until 28 days",
+      "concepts": [
+        "Capacity Release",
+        "Asset Management Arrangement",
+        "Retail Choice"
+      ]
+    },
+    {
+      "text": "To count as an asset management release, a pre-arranged release must let the releasing shipper call on the replacement shipper to deliver or buy up to 100 percent of the released daily contract demand. For a release of one year or less, that obligation must apply on any day during a minimum period of the lesser of five months (155 days) or the release term; for longer releases, five months of each twelve-month period plus five-twelfths of the days of any additional period (§ 284.8(h)(3)).",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "months (or 155 days) or the term of the",
+      "concepts": [
+        "Asset Management Arrangement",
+        "Capacity Release"
+      ]
+    },
+    {
+      "text": "Segmentation: an interstate pipeline must let a shipper split its contracted firm capacity into separate parts, for its own use or for release to replacement shippers, to the extent this is operationally feasible. Its tariff may not contain a provision that inhibits the development of market centers (§ 284.7(b)(3), (d)).",
+      "kind": "mechanism",
+      "page": 4,
+      "quote": "into separate parts for its own use or",
+      "concepts": [
+        "Pipeline Capacity Segmentation",
+        "Natural Gas Market Center",
+        "Capacity Release"
+      ]
+    },
+    {
+      "text": "Interstate pipelines must comply with eight listed sets of NAESB Wholesale Gas Quadrant standards, incorporated by reference: Additional, Nominations, Flowing Gas, Invoicing, a 2024 correction to Invoicing, Quadrant Electronic Delivery Mechanism, Capacity Release and Cybersecurity. All but the correction are Version 4.0 of September 29, 2023 (§ 284.12(a)).",
+      "kind": "fact",
+      "page": 7,
+      "quote": "(Version 4.0, September 29, 2023)",
+      "concepts": [
+        "Gas Nomination",
+        "Nomination Cycle",
+        "Capacity Release"
+      ]
+    },
+    {
+      "text": "A firm shipper's intra-day nomination has scheduling priority over volumes already nominated and scheduled for interruptible shippers. The interruptible shipper must get advance notice of the cut and be told whether penalties apply that day (§ 284.12(b)(1)(i)).",
+      "kind": "mechanism",
+      "page": 8,
+      "quote": "priority to an intra-day nomination",
+      "concepts": [
+        "Interruptible Bumping",
+        "Gas Nomination",
+        "Interruptible Transportation"
+      ]
+    },
+    {
+      "text": "Released capacity must be usable fast: the new holder can nominate at the earliest available opportunity, and any contract the pipeline requires must be issued within one hour of the pipeline being notified of the release. Releasing shippers may make a release recallable and renominate recalled capacity at each nomination opportunity (§ 284.12(b)(1)(ii)).",
+      "kind": "mechanism",
+      "page": 8,
+      "quote": "issued within one hour after the",
+      "concepts": [
+        "Capacity Release",
+        "Gas Nomination"
+      ]
+    },
+    {
+      "text": "Penalties are a reliability tool, not a revenue source: a pipeline may include transportation penalties only to the extent necessary to prevent the impairment of reliable service, and must credit net penalty revenues to shippers. It must also take all reasonable actions to minimize operational flow orders. If its tariff has imbalance penalties, it must offer parking and lending or similar services to the extent operationally practicable (§ 284.12(b)(2)).",
+      "kind": "mechanism",
+      "page": 9,
+      "quote": "revenues, but must credit them to",
+      "concepts": [
+        "Operational Flow Order",
+        "Imbalance Cash-Out",
+        "Parking and Lending"
+      ]
+    },
+    {
+      "text": "Gas-electric information sharing: a pipeline is authorized to share non-public operational information with a public utility or another covered pipeline to promote reliable service or operational planning. Otherwise it may not pass non-public operational information received from a public utility to a third party or to its own marketing function employees (§ 284.12(b)(4)).",
+      "kind": "mechanism",
+      "page": 9,
+      "quote": "share non-public, operational",
+      "concepts": [
+        "Gas-Electric Coordination"
+      ]
+    },
+    {
+      "text": "Contract postings: for each firm contract and capacity release, the pipeline must post shipper names, rate charged, maximum rate, duration, receipt and delivery points, quantity, special terms, affiliate links and asset-manager status no later than the first nomination, and keep the posting accessible for at least 90 days. Interruptible transactions are posted daily (§ 284.13(b)). Separately, pipelines must keep all information displayed and transactions conducted electronically under § 284.12 for three years and supply that archive in electronic form for a reasonable fee (§ 284.12(b)(3)(v), p.9).",
+      "kind": "fact",
+      "page": 10,
+      "quote": "later than the first nomination under a",
+      "concepts": [
+        "Capacity Release",
+        "Firm Transportation",
+        "Pipeline Shipper"
+      ]
+    },
+    {
+      "text": "Index of customers: on the first business day of each calendar quarter an interstate pipeline files and posts all firm transportation and storage customers under contract, with rate schedule, contract number, effective and expiration dates, maximum daily or storage quantity, points, a negotiated-rate flag, agent or asset manager, and affiliate links. The listed fields do not include the rate charged (§ 284.13(c)).",
+      "kind": "fact",
+      "page": 11,
+      "quote": "business day of each calendar quarter",
+      "concepts": [
+        "Quarterly Index of Customers",
+        "Firm Transportation"
+      ]
+    },
+    {
+      "text": "Capacity and flow data: whenever capacity is scheduled, an interstate pipeline must give equal and timely web access to available capacity, design capacity, scheduled amounts and planned and actual outages by point or segment. No-notice volumes are posted by 11:30 a.m. central clock time three days after gas flow, as a best estimate, and updated within ten business days after the month of flow (§ 284.13(d)(1)).",
+      "kind": "fact",
+      "page": 11,
+      "quote": "a.m. central clock time three days",
+      "concepts": [
+        "No-Notice Service",
+        "Interstate Natural Gas Pipeline"
+      ]
+    },
+    {
+      "text": "As printed, major non-interstate pipelines (generally over 50 million MMBtu of average annual deliveries) must also post daily scheduled volumes for points with a metered design capacity (or, if that is unknown, a maximum scheduled volume) of at least 15,000 MMBtu/day, by 10:00 p.m. central clock time the day before flow. Storage providers, lines upstream of processing plants and some end-user lines are exempt (§§ 284.1(d), 284.14).",
+      "kind": "fact",
+      "page": 12,
+      "quote": "capacity equal to or greater than 15,000",
+      "concepts": [
+        "Intrastate Natural Gas Pipeline"
+      ]
+    },
+    {
+      "text": "Multiple affiliates of the same entity may not bid in an interstate pipeline open season where capacity may be allocated pro rata, unless each affiliate has an independent business reason for its bid (§ 284.15).",
+      "kind": "fact",
+      "page": 13,
+      "quote": "tity may not participate in an open",
+      "concepts": [
+        "Firm Transportation"
+      ]
+    },
+    {
+      "text": "Intrastate pipelines may carry gas for an interstate pipeline, or for a local distributor served by one, without prior FERC approval at fair and equitable rates. They can use state-based rate methods or file proposed rates, which are deemed fair and equitable 150 days after FERC receives the application unless FERC extends the time or opens a proceeding (§§ 284.122-284.123).",
+      "kind": "mechanism",
+      "page": 15,
+      "quote": "(ii) 150 days after the date on which",
+      "concepts": [
+        "Intrastate Natural Gas Pipeline",
+        "Local Distribution Company"
+      ]
+    },
+    {
+      "text": "Intrastate pipelines file Form No. 549D with FERC and the state agency every quarter; the form's title also covers Hinshaw pipelines. For each contract it gives the shipper and any affiliate link, service type, rate charged by component, receipt and delivery points, contract quantity, duration and volumes moved or stored. Annual revenue per shipper, excluding storage revenue, is needed only every fourth quarter. Reports are due about two months after the quarter ends and are posted for download on FERC's website (§ 284.126(b)).",
+      "kind": "fact",
+      "page": 18,
+      "quote": "Form No. 549D to file a quarterly",
+      "concepts": [
+        "Intrastate Natural Gas Pipeline",
+        "Hinshaw Pipeline"
+      ]
+    },
+    {
+      "text": "Expiring service is pre-authorized for abandonment, but a firm shipper can keep its capacity by matching the longest term and highest rate offered, up to the maximum rate. To hold this right of first refusal, the contract must be for twelve consecutive months or more at the applicable maximum rate; a multi-year contract for a service not available for 12 consecutive months also qualifies (§ 284.221(d)).",
+      "kind": "mechanism",
+      "page": 20,
+      "quote": "service for twelve consecutive months",
+      "concepts": [
+        "Right of First Refusal",
+        "Firm Transportation",
+        "Blanket Certificate"
+      ]
+    },
+    {
+      "text": "Emergency gas transactions are exempt from section 7 of the Natural Gas Act, limited to 60 consecutive days, and can run another 60 if the recipient petitions fifteen days before the end and FERC does not prohibit it. The recipient reports within 48 hours of the start and files a sworn statement within thirty days of the end. Raising an existing customer's contracted service or serving a new customer is not an emergency (§§ 284.262-284.270).",
+      "kind": "mechanism",
+      "page": 25,
+      "quote": "gas transaction is limited to 60",
+      "concepts": [
+        "Emergency Natural Gas Transaction",
+        "Certificate of Public Convenience and Necessity"
+      ]
+    },
+    {
+      "text": "When an interstate pipeline sells gas itself, the sale must be unbundled: the gas is sold before it enters a mainline, at an entry point from a production area, or at an intersection with another pipeline, and transport is bought separately. Sales and transportation staff must work independently to the maximum extent practicable, and gas sold by the pipeline may get no transportation preference (§§ 284.283-284.286).",
+      "kind": "mechanism",
+      "page": 27,
+      "quote": "is sold at a point before it enters a",
+      "concepts": [
+        "Pipeline Unbundling",
+        "Functional Unbundling"
+      ]
+    },
+    {
+      "text": "Any person that is not an interstate pipeline is granted a blanket certificate to sell gas for resale at negotiated rates in interstate commerce. Holders must tell FERC on Form No. 552 whether they report trades to index publishers, must report accurately if they do, and must keep the data behind billed or reported prices for five years (§§ 284.402-284.403).",
+      "kind": "mechanism",
+      "page": 29,
+      "quote": "resale at negotiated rates in interstate",
+      "concepts": [
+        "Blanket Certificate",
+        "Price Index Developer"
+      ]
+    },
+    {
+      "text": "A storage provider can seek market-based rates by showing it lacks market power, with geographic and product markets, competing alternatives, a Herfindahl-Hirschman Index calculation and a market share that includes affiliates. Without that showing, a facility put into service after August 8, 2005 may still qualify if market-based rates are in the public interest and necessary to encourage construction where storage is needed, and customers are protected; FERC then presumes the provider has market power (§§ 284.503, 284.505).",
+      "kind": "mechanism",
+      "page": 32,
+      "quote": "service after August 8, 2005, may apply",
+      "concepts": [
+        "Market-Based Rate Authority",
+        "Herfindahl-Hirschman Index"
+      ]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Priority is what a reservation fee buys",
+      "explanation": "The rule defines firm and interruptible service only by priority: firm is not subject to a prior claim, interruptible is. The rate follows from that. A firm shipper can be charged a reservation fee that carries the fixed costs, while an interruptible shipper pays a one-part rate only for units it buys and can be displaced by a firm intra-day nomination (§§ 284.7, 284.9, 284.10, 284.12)."
+    },
+    {
+      "name": "Two separate tests for a capacity release",
+      "explanation": "Ask first whether the price is capped, then whether bidding is required. Price: capped at the maximum rate unless the release is one year or less and starts within a year of notice. Bidding: required unless the release goes to an asset manager or retail access marketer, is 31 days or less, or is over a year at the maximum rate. Read together (an inference from the two paragraphs), a release of more than 31 days and up to one year that meets the timing test has no rate cap but must be open to bidding, unless it goes to an asset manager or retail access marketer."
+    },
+    {
+      "name": "Limited jurisdiction by transaction",
+      "explanation": "Several subparts let a company do one kind of interstate business without becoming a fully regulated natural gas company. Section 311 transactions, Hinshaw blanket certificates, emergency transactions and marketer blanket certificates each bring FERC conditions for that activity, while the rule says the holder or participant is not otherwise subject to Natural Gas Act jurisdiction beyond what the provision states."
+    }
+  ],
+  "limitations": [
+    "This is the April 1, 2025 edition. Later amendments, waivers and individual pipeline tariffs are not covered.",
+    "The NAESB standards are incorporated by reference and not printed here. The nomination cycle deadlines are therefore not in this text; the only nomination clock time it gives is that an intra-day nomination submitted the day before flow takes effect at the start of the gas day at 9 a.m. CCT (p. 8).",
+    "The compliance sentence cites paragraphs (a)(1)(i) through (vii), but the printed list runs to (viii), the cybersecurity standards (pp. 7-8). The finding counts all eight as listed.",
+    "The text states rules, not outcomes: it has no data on release volumes, prices, penalties, waivers or compliance.",
+    "It carries amendment citations but no court history, so it does not show whether any section has been challenged or set aside.",
+    "The PDF is set in two columns and the extraction interleaves them, so quotes are short single-line fragments and some words are split at line ends."
+  ],
+  "implications": [
+    "Pipeline web postings are a legally required public data source: contract rates, releases, capacity, scheduled volumes, outages and the quarterly customer index can be collected systematically, and transactional postings are easiest to capture within the 90-day access window. After that, the three-year electronic archive that pipelines must provide for a reasonable fee is the fallback (pp.9-10).",
+    "Combine the index of customers with the transactional postings to see price, because the index lists terms and a negotiated-rate flag but not the rate charged.",
+    "A buyer comparing firm offers should check whether the contract keeps the right of first refusal: the rule ties it to service at the applicable maximum rate.",
+    "An asset management deal needs a real delivery or purchase obligation on the stated number of days, or it loses the asset manager exemption from bidding.",
+    "For nomination timelines, go to the NAESB standards or the pipeline tariff, not to this part."
+  ],
+  "concepts": [
+    "Open-Access Transportation",
+    "Firm Transportation",
+    "Interruptible Transportation",
+    "Capacity Release",
+    "Asset Management Arrangement",
+    "Reservation Charge",
+    "Gas Nomination",
+    "Interruptible Bumping",
+    "Operational Flow Order",
+    "Quarterly Index of Customers",
+    "Right of First Refusal",
+    "Blanket Certificate",
+    "Pipeline Unbundling",
+    "Functional Unbundling",
+    "Intrastate Natural Gas Pipeline",
+    "Hinshaw Pipeline",
+    "Pipeline Capacity Segmentation",
+    "Emergency Natural Gas Transaction",
+    "Gas-Electric Coordination",
+    "Market-Based Rate Authority",
+    "Gas Day"
+  ],
+  "new_concepts": [
+    {
+      "name": "Hinshaw Pipeline",
+      "definition": "A person transporting natural gas that is outside FERC's Natural Gas Act jurisdiction solely because of section 1(c) of the Act. With a blanket certificate under 18 CFR 284.224 it can sell or transport gas in interstate commerce on the terms that apply to intrastate pipelines.",
+      "aliases": [
+        "Hinshaw",
+        "Hinshaw exemption",
+        "section 1(c) pipeline"
+      ]
+    },
+    {
+      "name": "Pipeline Capacity Segmentation",
+      "definition": "A firm shipper's right to divide its contracted pipeline capacity into separate parts, for its own use or for release to replacement shippers, to the extent operationally feasible.",
+      "aliases": [
+        "capacity segmentation",
+        "segmented capacity"
+      ]
+    },
+    {
+      "name": "Emergency Natural Gas Transaction",
+      "definition": "A sale, transport or exchange of gas needed to alleviate a defined emergency and not expected to exceed 60 days, which 18 CFR Part 284 Subpart I exempts from Natural Gas Act section 7 certificate requirements.",
+      "aliases": [
+        "emergency gas transaction",
+        "emergency natural gas"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Energy Standards Board",
+      "kind": "organization"
+    },
+    {
+      "name": "Natural Gas Act",
+      "kind": "law"
+    },
+    {
+      "name": "Natural Gas Act Section 7",
+      "kind": "law"
+    },
+    {
+      "name": "Natural Gas Policy Act",
+      "kind": "law"
+    },
+    {
+      "name": "Outer Continental Shelf Lands Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 436",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 636",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 637",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 712",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "title": "Order 436, 50 FR 42493",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 1985
+    },
+    {
+      "title": "Order 636, 57 FR 13318",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 1992
+    },
+    {
+      "title": "Order 547, 57 FR 57959",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 1992
+    },
+    {
+      "title": "Order 587, 61 FR 39068",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 1996
+    },
+    {
+      "title": "Order 637, 65 FR 10220",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2000
+    },
+    {
+      "title": "Order 644, 68 FR 66336",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2003
+    },
+    {
+      "title": "Order 678, 71 FR 36636",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2006
+    },
+    {
+      "title": "Order 712, 73 FR 37092",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2008
+    },
+    {
+      "title": "Order 720, 73 FR 73517",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2008
+    },
+    {
+      "title": "Order 894, 76 FR 72306",
+      "author": "Federal Energy Regulatory Commission",
+      "year": 2011
+    },
+    {
+      "title": "Wholesale Gas Quadrant Standards, Version 4.0",
+      "author": "North American Energy Standards Board",
+      "year": 2023
+    },
+    {
+      "title": "Policy Statement on Natural Gas and Electric Price Indices, Docket No. PL03-3-000",
+      "author": "Federal Energy Regulatory Commission",
+      "year": null
+    }
+  ],
+  "open_questions": [
+    "Is the § 284.14 daily posting rule for major non-interstate pipelines enforced in practice? The CFR text shows only its amendment history, so its legal status needs a check before anyone relies on that data.",
+    "Does the reference to paragraphs (a)(1)(i) through (vii) leave the cybersecurity standards in (viii) outside the compliance sentence, or is it a drafting slip?",
+    "Has § 284.12 been amended since April 1, 2025, for example to adopt a later NAESB version?",
+    "Which nomination, confirmation and scheduling deadlines do the incorporated NAESB Version 4.0 standards set?"
+  ]
+}

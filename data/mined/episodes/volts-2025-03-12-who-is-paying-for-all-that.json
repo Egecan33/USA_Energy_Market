@@ -1,8 +1,8 @@
 {
   "episode_id": "volts-2025-03-12-who-is-paying-for-all-that",
-  "one_liner": "Ratemaking built for shared growth shifts data center costs to households through secret contracts, broad transmission allocation and stranded assets; the surest fix is to make data centers contract for their own supply.",
+  "one_liner": "Ratemaking built for shared growth can shift data center costs to households through secret contracts, broad transmission allocation and stranded assets; the guests offer partial fixes and say nothing replaces good regulators.",
   "summary": "David Roberts interviews Eliza Martin and Ari Peskoe of Harvard Law School on their paper about how utility customers pay for big technology companies' power. They begin with the weak foundation: cost causation has no objective answer, so each customer class argues for the formula that suits it, using figures that mostly come from the utility. New load has always spread some cost, but a single gigawatt customer breaks the assumption that new infrastructure benefits everyone. They describe several routes for the cost shift. Special contracts set private rates with redacted terms, and Martin found none where a regulator refused the confidentiality claim. Regional transmission costs pass through state formulas, so in some states households carry two-thirds of lines planned for data centers. Large loads can cut demand charges for a year by lowering use in the peak hours, often by running diesel generators. Co-location with a nuclear plant can avoid delivery charges and remove supply from the market, which raises prices for everyone. Peskoe thinks the largest risk is stranded assets, if utilities build and the data centers do not arrive. The remedies are partial: Kentucky-style limits on special contracts, separate tariffs for data centers, service conditioned on flexibility, and energy parks where the data center brings its own generation, which often needs changes in state law. The closing worry is political. Large industrial customers used to police utility spending, but if the largest customers hold special deals, they may side with utilities and protect the present model. Good regulators remain the main defense.",
-  "why_it_matters": "It lays out the mechanics behind the 2025 and 2026 fights over large load tariffs, co-location and transmission cost allocation before most of the decisions were made. The list of cost shift routes works as a checklist for reading any large load filing. The guests are advocates for consumer protection and competition, and the episode offers little measurement of how large the shift is.",
+  "why_it_matters": "It lays out the mechanics behind disputes over large load tariffs, co-location and transmission cost allocation while key cases, such as AEP's in Ohio, were still open in March 2025. The list of cost shift routes works as a checklist for reading any large load filing. The guests argue from their own paper and from a consumer protection view, and the episode offers little measurement of how large the shift is.",
   "signal": 4,
   "pillars": [
     "retail-affordability",
@@ -145,7 +145,7 @@
       "confidence": "medium"
     },
     {
-      "text": "PJM's regional transmission plan cost $5 billion in 2024 with data center growth as a main driver, and in some states residential customers bear two-thirds of the cost of that new transmission.",
+      "text": "PJM's regional transmission plan was $5 billion in 2024 with data center growth as one of the main drivers, and in some states residential customers bear two-thirds of the cost of that new transmission, though they get some side benefits.",
       "kind": "number",
       "speaker": "Ari Peskoe",
       "at": "p0037",
@@ -158,7 +158,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Regional transmission cost reaches households in two steps: FERC approves how PJM bills each utility, then each state's formula divides that bill among customer classes, and neither step asks which customer caused the line.",
+      "text": "Regional transmission cost reaches households in two steps: FERC approves how a grid operator such as PJM bills each utility, then each state's formula divides that bill among customer classes, so homes can pay for lines they did not cause.",
       "kind": "mechanism",
       "speaker": "Eliza Martin",
       "at": "p0036",
@@ -183,7 +183,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Where demand charges are based on a few peak hours, a data center can forecast those hours, switch to on-site diesel generators and avoid a large part of its charges, moving fixed cost to others.",
+      "text": "Where demand charges are based on a few peak hours, a data center can forecast those hours, switch to on-site diesel generators and avoid much of its charges, moving cost to others; Peskoe says better charge design can limit this.",
       "kind": "mechanism",
       "speaker": "Ari Peskoe",
       "at": "p0045",
@@ -222,7 +222,7 @@
       "confidence": "high"
     },
     {
-      "text": "Kentucky allows discounted special contracts only when the utility has spare capacity, a test that would block many data center deals elsewhere because spare capacity is rare.",
+      "text": "Kentucky allows special contracts only when the utility has spare capacity, a test that could rule out a number of data center deals elsewhere because spare capacity is rare.",
       "kind": "fact",
       "speaker": "Ari Peskoe",
       "at": "p0058",
@@ -259,6 +259,18 @@
       "confidence": "high"
     },
     {
+      "text": "As of March 2025 the case for a separate data center class was unsettled: FERC had turned one proposal down for lack of evidence without ruling the idea out, and Ohio's commission had not yet decided AEP's request.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "p0075",
+      "quote": "There's not enough evidence in this particular docket for us to make a decision in your favor",
+      "concepts": [
+        "Large Load Tariff",
+        "Undue Discrimination"
+      ],
+      "confidence": "high"
+    },
+    {
       "text": "An energy park, where a data center brings its own generation and stays isolated from the grid, settles the cost shift question, but most states would need to change laws that protect utility monopolies.",
       "kind": "mechanism",
       "speaker": "Ari Peskoe",
@@ -272,7 +284,7 @@
       "confidence": "medium"
     },
     {
-      "text": "A lighter version of the energy park keeps the data center as a utility customer but lets or requires it to contract for new generation itself, which reduces cost shifts because power plants are the costly part.",
+      "text": "A lighter version of the energy park keeps the data center as a utility customer but lets or requires it to contract for new generation itself, which would reduce cost shifts but is not foolproof, since delivery charges still leave room for them.",
       "kind": "opinion",
       "speaker": "Ari Peskoe",
       "at": "p0085",
@@ -295,6 +307,18 @@
         "Demand Response"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Regulators could make service to data centers conditional on flexibility, which would use capacity built for peak hours and cut near-term investment, but Martin doubts it will work in practice because utilities have resisted efficiency before.",
+      "kind": "opinion",
+      "speaker": "Eliza Martin",
+      "at": "p0089",
+      "quote": "regulators could require utilities to condition service to data centers on being flexible",
+      "concepts": [
+        "Load Flexibility",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Large industrial customers have long acted as watchdogs in rate cases, but customers served under special contracts have no such interest, so data centers may become allies of the utilities.",
@@ -363,9 +387,9 @@
     },
     {
       "name": "Routes of a cost shift",
-      "explanation": "Read any large load arrangement for the same set of leaks: discounted contract price, shared network cost, avoided peak charges, avoided delivery charges, supply taken from the market, and assets left without a customer.",
-      "speaker": "David Roberts",
-      "at": "p0046"
+      "explanation": "Read any large load arrangement for the same set of leaks: discounted contract price, shared network cost, avoided peak charges, avoided delivery charges, supply taken from the market, and assets left without a customer. The list is put together here from both guests' answers across the interview.",
+      "speaker": "Ari Peskoe",
+      "at": "p0053"
     }
   ],
   "predictions": [
@@ -387,7 +411,7 @@
     },
     {
       "topic": "Whether data center growth will modernize utilities",
-      "position": "It is more likely to entrench old practice, since utilities meet the demand with large transmission projects and gas plants and gain a rich ally.",
+      "position": "Peskoe's concern, which he calls a somewhat pessimistic view, is that it entrenches old practice, since utilities meet the demand with large transmission projects and gas plants and gain a rich ally.",
       "against": "Optimists who think technology companies will push utilities to modernize",
       "speaker": "Ari Peskoe",
       "at": "p0106"

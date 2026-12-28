@@ -1,0 +1,188 @@
+{
+  "doc_id": "eia-2026-form-930-instructions",
+  "kind": "report",
+  "fulltext": true,
+  "one_liner": "EIA-930 is a physical picture of the grid: demand plus net outflow should equal net generation each hour, storage charging counts as negative generation, and first values may be estimates.",
+  "summary": "These are the filing instructions for Form EIA-930, the source of hourly US grid data. Every balancing authority in the contiguous United States on NERC's Compliance Registry must file, and all of it is public. There are two files. The same-day file carries only total demand and is due within 60 minutes of the end of each hour. The daily file is due by 7:00 a.m. Eastern and carries the day-ahead demand forecast for today, yesterday's demand, net generation in total and by energy source, and total net flow over tie lines. Flows with each neighbor arrive a day later than that, and demand by sub-region can take up to a month.\n\nMost of the document defines what the numbers mean. Demand plus net outflow is expected to equal net generation in every hour. Electricity used to charge batteries or pumped storage is taken out of demand and counted as negative generation, with a fallback code, DS, for filers that cannot separate it. Solar and wind with built-in batteries have their own codes.\n\nThe data are meant to follow physics and not contracts. A generator counts where it physically sits, whoever owns or dispatches it, and pseudo-ties and dynamic schedules are ignored unless the balancing authorities involved agree on another consistent method and tell EIA.\n\nEIA expects revisions. Filers send best estimates on time and correct them within three days or once actual data exist, and they fix errors above 10 MWh within 30 days. Bad values should be left blank, not reported as zero.",
+  "why_it_matters": "Anyone using EIA-930 series needs these definitions to read them correctly. Storage charging lowers net generation and does not raise demand, imports are negative, plants are counted by location and not by owner, blanks are not zeros, and early values can change.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "grid-fundamentals"
+  ],
+  "question": "What must each US balancing authority report on Form EIA-930, by when, and how are demand, net generation, storage and tie line flow defined?",
+  "method": "Official survey instructions from the US Energy Information Administration, 10 pages: legal basis, deadlines, file layout, data codes, two worked storage examples and data quality rules. The form shows an expiration date of July 31, 2029 and no issue date. It is a rule document with no analysis or data.",
+  "findings": [
+    {
+      "text": "Filing is mandatory for every entity in the contiguous United States listed as a balancing authority in NERC's Compliance Registry. Failure to respond can bring a civil penalty of up to $13,273 per day for each violation (p.2). MISO's data come as one joint submission, and all reported information is public.",
+      "kind": "fact",
+      "page": 1,
+      "quote": "Compliance Registry as a balancing authority must submit information as required by this data collection.",
+      "concepts": ["Hourly and Daily Balancing Authority Operations Report", "Balancing Authority"]
+    },
+    {
+      "text": "The same-day file is due each hour, within 60 minutes of the end of the operating hour, with a voluntary 30-minute option. It holds only total actual demand and time stamps (p.3). Balancing authorities that only have generation do not file it.",
+      "kind": "fact",
+      "page": 1,
+      "quote": "Same-day files are to be submitted hourly, no later than\nwithin 60 minutes of the end of the operating hour.",
+      "concepts": ["Hourly and Daily Balancing Authority Operations Report", "Balancing Authority"]
+    },
+    {
+      "text": "The daily file, due by 7:00 a.m. Eastern, mixes dates. It carries the day-ahead forecast for today, made yesterday, and yesterday's demand, net generation (total and by source) and total tie line flow. Flow with each neighbor is from two days earlier, and sub-region demand comes when available, within one month of the operating day.",
+      "kind": "fact",
+      "page": 4,
+      "quote": "Two-days-prior-to-today’s hourly net metered tie line flow with each directly, physically connected balancing authority",
+      "concepts": ["Hourly and Daily Balancing Authority Operations Report", "Directly Interconnected Balancing Authority", "Data Vintage"]
+    },
+    {
+      "text": "The three totals are tied by one identity: demand plus net metered tie line flow is expected to equal net generation in every hour. Positive flow means electricity leaving the balancing authority and negative flow means electricity entering it (p.5).",
+      "kind": "mechanism",
+      "page": 9,
+      "quote": "the sum of demand and net metered tie line flow is expected to equal net generation",
+      "concepts": ["Net Generation", "Total Interchange", "Balancing Authority"]
+    },
+    {
+      "text": "Electricity known to charge storage is not demand. It should be excluded from actual demand and entered as a negative contribution to net generation. Filers that cannot do this report the charging energy separately under the data type DS.",
+      "kind": "mechanism",
+      "page": 5,
+      "quote": "electricity from the system that is known to be used to store energy should be excluded from demand (D) and included as\na negative contribution to net generation (NG).",
+      "concepts": ["Net Generation", "Battery Energy Storage System", "Pumped Storage Hydropower"]
+    },
+    {
+      "text": "EIA's worked example has 20 MWh of solar output, 3 MWh of it charging a separate battery, 12 MWh of load and 5 MWh exported. The standard report is net generation 17, demand 12, flow 5, solar 20 and battery -3. A filer that cannot separate storage may report demand 15, net generation 20 and DS 3. Both balance, but demand differs by 25% (the percentage is this reader's calculation).",
+      "kind": "mechanism",
+      "page": 8,
+      "quote": "Net generation (NG) should be reported as 17 MWh (20 MWh generated minus 3 MWh used for energy storage)",
+      "concepts": ["Net Generation", "Battery Energy Storage System"]
+    },
+    {
+      "text": "There are 15 energy source codes. Solar and wind with integrated batteries (SNB, WNB) are separate from plants without them (SUN, WND), and batteries, pumped storage and other storage have their own codes. For a solar plant with an integrated battery, the SNB value is net of charging: 17 MWh in EIA's second example, not 20 (p.8).",
+      "kind": "fact",
+      "page": 6,
+      "quote": "SNB - solar with integrated battery storage",
+      "concepts": ["Hybrid Power Plant", "Net Generation", "Battery Energy Storage System"]
+    },
+    {
+      "text": "Some fuel detail is blurred by rule. If an energy source has three or fewer generators and tariffs or agreements require masking, output goes to the other category. Pumped storage may be combined with conventional hydro when the two cannot be told apart. Dual-fuel plants use the actual fuel if known and otherwise the primary fuel.",
+      "kind": "fact",
+      "page": 6,
+      "quote": "In cases where there are three or fewer generators in an energy source category, and tariffs or\nother agreements require this information to be masked, use the “other” category",
+      "concepts": ["Net Generation", "Pumped Storage Hydropower"]
+    },
+    {
+      "text": "EIA-930 aims to show physical operations and not commercial ones. A generator or load is counted in the balancing authority whose tie lines surround it, whoever owns, dispatches or supplies it. Pseudo-ties and dynamic schedules are to be ignored.",
+      "kind": "mechanism",
+      "page": 9,
+      "quote": "Ownership and dispatch are irrelevant to the determination of what is associated with a\nbalancing authority.",
+      "concepts": ["Balancing Authority", "Dynamic Transfer", "Total Interchange"]
+    },
+    {
+      "text": "The physical rule has an exception. Where it is not possible or practical to exclude all dynamic transfers, the balancing authorities affected must agree on a consistent way to report generation, demand and interchange, and any such agreement should be communicated to EIA. A user cannot see from the data alone where this applies (reader's inference).",
+      "kind": "fact",
+      "page": 10,
+      "quote": "to reach an agreement with their counterparts on a consistent reporting of generation, demand, and\ninterchange.",
+      "concepts": ["Dynamic Transfer", "Balancing Authority", "Total Interchange"]
+    },
+    {
+      "text": "First values may be estimates. Filers that lack final data by the deadline send best estimates and correct them within three days or as soon as actual data exist. Unexpected errors above 10 MWh in any hour should be corrected within 30 days, or on a timeline agreed with EIA (p.9).",
+      "kind": "fact",
+      "page": 8,
+      "quote": "best estimates on schedule and correct the data with a resubmission within 3 days or as soon as the actual data is available.",
+      "concepts": ["Data Vintage", "Hourly and Daily Balancing Authority Operations Report"]
+    },
+    {
+      "text": "A blank and a zero mean different things. Filers are told to leave anomalous values blank, such as false zeros and very large numbers, replace them as soon as possible, and never report a zero unless it is valid.",
+      "kind": "fact",
+      "page": 9,
+      "quote": "Do not report zeros for any energy values unless they are valid zeros.",
+      "concepts": ["Hourly and Daily Balancing Authority Operations Report", "Data Vintage"]
+    },
+    {
+      "text": "The demand forecast is whatever day-ahead forecast the balancing authority already makes in the normal course of business. One that has no forecast comparable to demand as EIA defines it does not have to create one, so forecast methods can differ between filers (reader's inference).",
+      "kind": "fact",
+      "page": 9,
+      "quote": "Please report the day-ahead\ndemand forecast generated in the normal course of business.",
+      "concepts": ["Short-Term Load Forecast", "Hourly and Daily Balancing Authority Operations Report"]
+    },
+    {
+      "text": "Demand response does not count as generation. Load resources that act as generation by agreeing to cut load for payment should be left out of reported net generation.",
+      "kind": "fact",
+      "page": 5,
+      "quote": "Load resources acting as “generation” by agreeing to reduce load in exchange for financial compensation should not be included\nin the reported net generation.",
+      "concepts": ["Demand Response", "Net Generation"]
+    },
+    {
+      "text": "Values are hourly integrated megawatts, rounded to whole numbers and labeled by the hour's end, with UTC time stamps next to local-time columns. The file has 25 hour fields: the 25th is used only on the November clock change, and hour 24 is blank on the March change (p.7).",
+      "kind": "fact",
+      "page": 3,
+      "quote": "Report all data as hourly integrated values in megawatts by hour ending time.",
+      "concepts": ["Hourly and Daily Balancing Authority Operations Report"]
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Demand plus net outflow equals net generation",
+      "explanation": "This identity is the first check on any balancing authority hour in EIA-930. When it fails, the likely places to look, given these rules, are a pending revision, a blank value, storage reported in another way or an agreement on dynamic transfers (the list is this reader's reading of the rules)."
+    },
+    {
+      "name": "Draw the line at the meters",
+      "explanation": "Everything inside a balancing authority's metered tie lines belongs to it, and everything outside does not, whatever the contracts say. A plant owned by one balancing authority and sitting inside another's boundary shows up in the second one's generation. There is one addition: load served through a filer's system that sits in no other balancing authority counts as that filer's demand."
+    },
+    {
+      "name": "Charging is negative supply, not new demand",
+      "explanation": "EIA-930 puts storage on the supply side in both directions, positive when it discharges more than it charges and negative when it charges more. As storage grows, net generation dips in charging hours while reported demand does not rise."
+    }
+  ],
+  "limitations": [
+    "The document says what filers should report. It gives no evidence on how well they comply, how often data are revised or how many use the DS fallback.",
+    "Several rules apply only to the extent possible. Sums by source, sub-region and neighbor may differ from totals if the filer explains the method.",
+    "Sub-region demand is required only from filers that already calculate it within a month in the normal course of business, so coverage is uneven.",
+    "The document covers what is sent to EIA. It does not say how EIA checks, fills in or publishes the values.",
+    "No issue date is printed. The form's expiration date is July 31, 2029, and its examples use dates in 2015 and 2017.",
+    "The code DR appears once in the date example on p.7 but is not defined anywhere. The defined storage code is DS, so DR looks like a leftover or an error.",
+    "All 10 pages were read."
+  ],
+  "implications": [
+    "Do not add battery charging back to demand unless the filer uses the DS method, and check which method applies before comparing demand between balancing authorities.",
+    "Store the retrieval time with each EIA-930 value, because the first figure for an hour can be an estimate that is replaced within days or weeks.",
+    "Treat blanks as missing and zeros as real when cleaning the data, since this is what filers are told to report.",
+    "Expect gaps against RTO market data that follow contracts, pseudo-ties or dynamic schedules, and do not read them as errors in EIA-930.",
+    "For intraday work, rely only on total demand from this form; under these instructions generation by source comes the next morning."
+  ],
+  "concepts": [
+    "Hourly and Daily Balancing Authority Operations Report",
+    "Balancing Authority",
+    "Net Generation",
+    "Total Interchange",
+    "Directly Interconnected Balancing Authority",
+    "Short-Term Load Forecast",
+    "Battery Energy Storage System",
+    "Pumped Storage Hydropower",
+    "Hybrid Power Plant",
+    "Demand Response",
+    "Data Vintage",
+    "Dynamic Transfer"
+  ],
+  "new_concepts": [
+    {
+      "name": "Dynamic Transfer",
+      "definition": "An arrangement, set up as a pseudo-tie or a dynamic schedule, under which a generator or load that sits inside one balancing authority's boundary is treated as part of another's. EIA-930 asks filers to ignore it.",
+      "aliases": ["pseudo-tie", "dynamic schedule"]
+    }
+  ],
+  "entities": [
+    { "name": "Energy Information Administration", "kind": "agency" },
+    { "name": "North American Electric Reliability Corporation", "kind": "organization" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" }
+  ],
+  "references": [
+    { "title": "NERC Compliance Registry", "author": "North American Electric Reliability Corporation", "year": null },
+    { "title": "Coordinated functional registration agreement JRO00001", "author": null, "year": null }
+  ],
+  "open_questions": [
+    "Which balancing authorities use the DS fallback, so that their reported demand still includes storage charging?",
+    "Which balancing authorities have told EIA about agreements on dynamic transfers, and how large are the volumes involved?",
+    "How large are typical revisions between the first submission and the final value?",
+    "What does the undefined code DR in the date example refer to?"
+  ]
+}
