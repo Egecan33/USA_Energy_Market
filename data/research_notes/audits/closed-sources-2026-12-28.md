@@ -4,8 +4,9 @@ Audited 2026-12-28. Lessons: `ercot-kitlik`, `uzlasma-araligi`, `muzayedesiz-yet
 `teklif-siniri-negatif`, `piyasa-haritasi`, `ppa`, `nyiso-isone-veri`, `lmp-dogrulama`,
 `gridstatus`, `veri-haritasi`, `surum-saat-tuzaklari`. No lesson was edited.
 
-The last two sections answer questions from the session that edits the lessons. They touch
-`gazdan-lmp-ye`, `gaz-gunu`, `iletim-bedeli` and `nyiso-isone-kapasite`, which are outside the list above.
+The last three sections answer questions from the session that edits the lessons. They touch
+`gazdan-lmp-ye`, `gaz-gunu`, `iletim-bedeli`, `nyiso-isone-kapasite`, `uzlasma-takvimi`, `piyasa-takvimi` and
+`scuc-sced`, which are outside the list above.
 
 ## Method
 
@@ -63,6 +64,7 @@ then approved an environment that allows these hosts.
 | [ERCOT Nodal Protocols, Section 2][np2] | December 1, 2026 |
 | [ERCOT Nodal Protocols, Section 4][np4] | December 1, 2026 |
 | [ERCOT Nodal Protocols, Section 6][np6] | December 1, 2026 |
+| [ERCOT Nodal Protocols, Section 9][np9] | December 1, 2026 |
 | [NPRR1269][n1269], [NPRR1309][n1309], [NPRR1315][n1315] PUCT Reports | 2025-05-15, 2026-07-09, 2026-07-09 |
 | Status pages of NPRR [1290][i1290], [1309][i1309], [1310][i1310], [1315][i1315], [1323][i1323] | Read 2026-12-28 |
 | [AORDC regression parameters][aordc] and [ASDC tool][asdc], linked from the [RTC+B task force page][rtcbtf] | 2025-09-22 and 2025-10-08 |
@@ -75,6 +77,10 @@ then approved an environment that allows these hosts.
 | [NYISO demand curve model][nydc] | Created 2026-06-22, 1 page |
 | [CAISO comments, R.23-10-011][caisora] | 2025-06-11, 17 pages |
 | CAISO tariff, [Section 39][s39], [Section 30][s30], [Appendix A][appa] | 2026-05-01, 2026-05-01, 2026-05-29 |
+| CAISO tariff, [Section 11][s11], [Section 34][s34], [Section 35][s35] | 2026-07-22, 2026-05-01, 2026-05-01 |
+| CAISO tariff, [Section 29][s29], [Section 33][s33] | 2026-09-11 |
+| [FERC order in ER26-1294][o1294], [waiver ER26-3104][o3104], [waiver ER27-230][o230] | 2026-04-08, 2026-08-25, 2026-11-20 |
+| [CAISO EDAM report for October 2026][edamoct] | 250 PDF pages |
 | [CAISO BPM for Market Instruments][bpmmi] | v96, 2026-12-07 |
 | [ERCOT Verifiable Cost Manual][vcm] | December 1, 2026 |
 | [NPRR1172 status page][i1172] | Read 2026-12-28 |
@@ -466,7 +472,11 @@ What ERCOT does host is the [proposal for publication][pfp] in Project No. 58000
   each large load's minimum billing demand and its measured 12CP (§25.192(f)(1)(B), p. 19).
 - **Start:** no calendar date. The first 12CP billing demands take effect with the order in the next docket
   that sets the annual transmission charges, and transmission providers update their tariffs within 30 days
-  of adoption (§25.192(j), p. 26).
+  of adoption (§25.192, "Transition requirements", paragraphs (1) and (2), p. 26).
+- **Lettering:** cite that subsection as (l). The PDF prints its heading at the foot of p. 25 as (j), all in new
+  text with no old letter beside it. That is a slip, because (j) is already the interim rate update,
+  relettered from (h) on p. 21, and (k) comes in between. The session that edits the lessons reports (l)(1) in
+  the Texas Register copy, which was not opened here.
 
 The final order can differ from this text and has to be read at the PUCT.
 
@@ -512,9 +522,153 @@ The winter values match the lesson: right. Two cautions on the summer values:
   2026 and that a separate parameters PDF lists them. That PDF was not found, so the values used in the
   first summer auctions are not confirmed.
 
+## Other lessons: settlement calendars, price finality and HASP
+
+Read on 2026-12-28. These answers fill gaps in `uzlasma-takvimi`, `surum-saat-tuzaklari`, `piyasa-takvimi` and
+`scuc-sced`. CAISO pages are PDF pages.
+
+### ERCOT statements and invoices
+
+[Section 9][np9], December 1, 2026. "Day" is a calendar day unless the text says Business Day.
+
+| Document | Issued | Paragraph and page |
+|---|---|---|
+| DAM Statement | Second Business Day after the operating day | 9.2.4(1), p. 9-5 |
+| RTM Initial Statement | Fifth day after the operating day, or the next Business Day. Never before real-time prices are final | 9.5.4(1), p. 9-15 |
+| RTM Final Statement | 55th day, or the next Business Day | 9.5.5(1), p. 9-15 |
+| RTM True-Up Statement | 180 days, or the next Business Day, if enough interval meter data has arrived. Otherwise when it arrives, and at 365 days at the latest | 9.5.8(2), pp. 9-17 to 9-18 |
+| Settlement Invoice | Same Business Day as the statements it nets. Day-ahead and real-time share one invoice | 9.6(1), p. 9-19 |
+| Payment to ERCOT | 17:00 on the second Bank Business Day after the invoice date | 9.7.1(1), p. 9-20 |
+| Payment by ERCOT | 17:00 on the next Bank Business Day after that | 9.7.2(1), p. 9-20 |
+
+- The day-ahead market has no initial, final or true-up series. It has one statement, plus a DAM Resettlement
+  Statement when 9.2.5 calls for one (pp. 9-5 to 9-6).
+- The meter data test for the true-up is 99% of the ESI IDs with a BUSIDRRQ profile, and 90% for each meter
+  reading entity with at least 20 of them.
+- Final and true-up statements show differences from the previous statement, not a new full amount
+  (9.5.5(2), 9.5.8(3)).
+
+**Example,** checked in Python. Operating day Monday 2026-08-03:
+
+| Step | Rule date | Issue date |
+|---|---|---|
+| DAM Statement and its invoice | | Wed 2026-08-05 |
+| Payment to ERCOT, then by ERCOT | | Fri 2026-08-07, Mon 2026-08-10 |
+| RTM Initial | Sat 2026-08-08 | Mon 2026-08-10 |
+| RTM Final | Sun 2026-09-27 | Mon 2026-09-28 |
+| RTM True-Up | Sat 2027-01-30 | Mon 2027-02-01 |
+
+### ERCOT price corrections
+
+| | Day-ahead | Real-time |
+|---|---|---|
+| Prices are final at | 10:00 on the second Business Day after the operating day | 16:00 on the second Business Day after the operating day |
+| Source | [Section 4][np4], 4.5.2(6), p. 4-93 | [Section 6][np6], 6.3(7), section from p. 6-3 |
+| Correction before that, if a node price or MCPC moves by more than | $0.05/MWh | $0.05/MWh |
+| or a load zone or hub price by more than | $0.02/MWh | $0.02/MWh |
+| or the number of changed prices is more than | 10 | 50 |
+| or the effect on prices for metered energy is more than | | $500 |
+| Source | 4.5.2(5), p. 4-92 | 6.3(5) |
+
+**After the deadline** ERCOT cannot change a price on its own. 4.5.2(6)(a) to (d) and 6.3(7)(a) to (d) set the
+same path for both markets:
+
+1. ERCOT must notify the market within 30 days after the operating day. Without that notice the ERCOT Board
+   may not review the price.
+2. ERCOT must seek Board review when the correction would change one counterparty's statements for the day by
+   more than 2% and $20,000, or by more than 20% and $2,000.
+3. The Board may then change the price.
+
+The PUCT's own power to order corrections, and relief through dispute resolution, stay open beyond the 30
+days. A Board price change in the day-ahead market leads to a DAM Resettlement Statement (Section 9,
+9.2.5(1), p. 9-5). For real time, 9.5.6(1) and (8), pp. 9-16 to 9-17, let the Board direct a resettlement.
+
+### CAISO price corrections
+
+[Section 35][s35], May 1, 2026, 35.2, p. 2:
+
+- **Day-ahead prices:** until the end of the third Business Day after the trading day.
+- **Real-time prices:** until the end of the fifth Business Day after the trading day.
+- **Exceptions for new entrants.** Day-ahead: 10 Business Days, for at most 180 days after an EDAM entity's
+  first trading day ([Section 33][s33], 33.35, p. 96). Real-time: 10 Business Days, for at most 90 days after
+  an EIM entity's first day ([Section 29][s29], 29.35, p. 96).
+
+After that, posted prices are final and used for settlement. 35.3, pp. 2-4, leaves two exceptions:
+
+1. FERC directs a change (35.3.1).
+2. CAISO repairs a processing or publication problem (35.3.2). It must have logged the need for the correction
+   inside the normal window. The limit is 20 Business Days after the trading day, or 30 when a balancing area
+   of an EDAM or EIM entity was separated from the market. FERC accepted the 30 days on 2026-04-08
+   ([ER26-1294][o1294], P 23, p. 9).
+
+**The temporary window is still open.** PacifiCorp started on 2026-05-01, so its 180 days ended on 2026-10-28 at
+the latest. Portland General Electric started on 2026-10-01 ([October report][edamoct], p. 4), so its limit is
+2027-03-30. The tariff gives a maximum, and does not say whether the longer window covers every day-ahead
+price or only those of the new area. No notice that settles either point was found.
+
+### CAISO statements and invoices
+
+[Section 11][s11], July 22, 2026. In 11.29.7 "business day" means a day CAISO is open, which includes some
+federal holidays (pp. 168-169).
+
+| Statement | Business days after the trading day | Issued |
+|---|---:|---|
+| Initial, T+9B | 9 | Always |
+| Recalculation, T+70B | 70 | Always |
+| Recalculation, T+11M | 234 | If necessary |
+| Recalculation, T+21M | 446 | If necessary |
+| Recalculation, T+24M | 512 | If necessary |
+
+- Source: 11.29.7.1, p. 169. After T+24M only the Governing Board or FERC can order another one (11.29.7.3.2,
+  pp. 171-172).
+- **Invoices** go out every Wednesday, or the next business day after a federal holiday (11.29.10, p. 189).
+  Payment is due four business days later (p. 190).
+- **Missing meter data:** the T+9B statement uses total expected energy for generation, and scheduled demand for
+  load. The load figure is raised by 15% when actual system demand is more than 15% above schedule
+  (11.29.7.1.1, pp. 169-170).
+- **The old calendar** of T+3B, T+12B, T+55B, T+9M, T+18M, T+33M and T+36M applies only to trading days from
+  2018-01-01 to 2020-12-31 (11.29.7.4, pp. 172-173).
+- **Temporary waiver:** T+70B statements for trading days in May, June and July 2026 could be disputed until
+  2026-12-24 instead of for 22 business days ([ER26-3104][o3104], [ER27-230][o230]).
+
+### Does HASP settle energy?
+
+**No. HASP sets no settlement price.** What it accepts is settled as an FMM schedule at the FMM LMP.
+
+- [Section 34][s34], 34.2.1, p. 8: the HASP optimization "does not produce Settlement prices".
+- Section 34, 34.4, p. 12: hourly intertie schedules and hourly blocks from demand response accepted in HASP
+  are settled as FMM schedules.
+- [Section 11][s11], 11.5, p. 32: FMM instructed imbalance energy includes the energy of HASP intertie blocks.
+
+**"Overwritten by the FMM" is only partly right,** because price and quantity behave differently:
+
+| HASP output | Quantity | Price |
+|---|---|---|
+| Hourly block at an intertie | Set in HASP and financially binding, unless CAISO curtails it for reliability ([Appendix A][appa], p. 103) | FMM LMP |
+| Advisory schedule of a 15-minute bid | Replaced by the FMM result (34.2.2, p. 9) | FMM LMP |
+
+HASP still affects money in two places. The under/over delivery charge at the interties compares the E-Tag with
+the HASP schedule (11.31.1, pp. 213-214). When CAISO has declared a reserve shortage, an hourly block can
+get a make-whole payment if its bid price is above the hour's average FMM LMP (11.21.3, pp. 147-148).
+
+One passage does not fit: 34.17.1(g), p. 35, sends HASP blocks to Section 11.5.4 for settlement. Today that
+section only allocates offsets (p. 36). It looks like an old cross-reference. The passages above agree with
+each other and are the ones to use.
+
+### What this changes in the lessons
+
+| Lesson | Text now | Documents say |
+|---|---|---|
+| `uzlasma-takvimi`, statement table | CAISO starts at T+7B and runs to 36 months, from secondary sources | T+9B, T+70B, T+11M, T+21M, T+24M. The 36-month calendar ended with trading days in 2020 |
+| `uzlasma-takvimi`, statement table | ERCOT row blank | Table above |
+| `uzlasma-takvimi`, `surum-saat-tuzaklari`, press report | Both CAISO windows were widened to 10 business days for 180 days | Only the day-ahead window has the 180 days. The real-time exception is 90 days and belongs to EIM entry |
+| `surum-saat-tuzaklari`, step 7, day 2026-11-01 | The real-time window may extend to 11-13 | Real time ends on 2026-11-06 unless an EIM entity joined in the previous 90 days, which was not checked. The 10-day window is for day-ahead prices and ends on 2026-11-16, because Veterans Day is not a Business Day |
+| `surum-saat-tuzaklari`, run table | Whether HASP settles anything was not verified | It does not set a price. See above |
+
 [np2]: https://www.ercot.com/files/docs/2024/06/28/02-120126_Nodal.docx
 [np4]: https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx
 [np6]: https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx
+[np9]: https://www.ercot.com/files/docs/2023/06/01/09-120126_Nodal.docx
 [npjan]: https://www.ercot.com/files/docs/2025/12/22/January-1-2026-Nodal-Protocols.zip
 [n1269]: https://www.ercot.com/files/docs/2025/05/19/1269NPRR-18-PUCT-Report-051525.docx
 [n1309]: https://www.ercot.com/files/docs/2026/07/11/1309NPRR-35-PUCT-Report-070926.docx
@@ -569,4 +723,13 @@ The winter values match the lesson: right. Two cautions on the summer values:
 [s39]: https://www.caiso.com/documents/section-39-market-power-mitigation-procedures-as-of-may-1-2026.pdf
 [s30]: https://www.caiso.com/documents/section-30-bid-and-self-schedule-submission-in-california-iso-markets-as-of-may-1-2026.pdf
 [appa]: https://www.caiso.com/documents/appendix-a-master-definition-supplement-as-of-may-29-2026.pdf
+[s11]: https://www.caiso.com/documents/section-11-california-iso-settlements-and-billing-as-of-jul-22-2026.pdf
+[s29]: https://www.caiso.com/documents/section-29-energy-imbalance-market-as-of-sep-11-2026.pdf
+[s33]: https://www.caiso.com/documents/section-33-extended-day-ahead-market-as-of-sep-11-2026.pdf
+[s34]: https://www.caiso.com/documents/section-34-real-time-market-as-of-may-1-2026.pdf
+[s35]: https://www.caiso.com/documents/section-35-market-validation-and-price-correction-as-of-may-1-2026.pdf
+[o1294]: https://www.caiso.com/documents/apr-8-2026-order-accepting-tariff-amendment-supporting-the-implementation-of-dame-edam-initiative-er26-1294.pdf
+[o3104]: https://www.caiso.com/documents/aug-25-2026-order-granting-waiver-request-edam-settlement-dispute-deadlines-er26-3104.pdf
+[o230]: https://www.caiso.com/documents/nov-20-2026-order-granting-waiver-request-edam-settlement-dispute-deadlines-er27-230.pdf
+[edamoct]: https://www.caiso.com/documents/extended-day-ahead-market-performance-october-report.pdf
 [bpmmi]: https://bpmcm.caiso.com/BPM%20Document%20Library/Market%20Instruments/BPM_for_Market%20Instruments_V96_Clean.doc
