@@ -127,7 +127,7 @@ scarcity of reserves shows up inside the energy price through *reserve demand cu
 **Price caps.** There is no single cap. Several numbers cap different things:
 - $1,000 to $2,000/MWh: offer caps
 - $3,700/MWh: PJM's shortage energy price (the $2,000 offer cap plus $1,700 of reserve penalties)
-- $5,000/MWh: ERCOT's system-wide cap
+- $5,000/MWh: ERCOT's cap on day-ahead offers, and its limit on the system energy price. Real-time offers stop at $2,000 (Nodal Protocols §4.4.11, 2026-12-01)
 - up to $30,000/MWh: PJM's day-ahead dispatch-run penalty factor for a transmission constraint
 
 Penalty factors matter more than they sound. In H1 2026 they added $14.75/MWh to PJM's

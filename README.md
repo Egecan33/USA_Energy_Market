@@ -141,7 +141,7 @@ One self-contained HTML file. There is no server and no account, and it works of
 
 The course map on the first screen is a one-line diagram, the schematic grid engineers read all day. Each track is a feeder and each lesson is a breaker. Finish a lesson and its breaker closes, red for closed and green for open, as in a North American control room.[^breakers] Search everything with <kbd>⌘</kbd> <kbd>K</kbd>.
 
-The nine tracks run from who regulates what, through how the price forms, settlement and uplift, reserves and scarcity, capacity, FTRs and hedging, tariffs and policy, and gas and fuel, to pulling the data yourself. The interface defaults to English, with a Turkish option. All 71 lessons are available in Turkish, and all 71 also have English versions, checked against the Turkish for identical formulas, numbers, sources and quiz answers. Both language versions retain their draft status and dated source limits.
+The nine tracks run from who regulates what, through how the price forms, settlement and uplift, reserves and scarcity, capacity, FTRs and hedging, tariffs and policy, and gas and fuel, to pulling the data yourself. The interface defaults to English, with a Turkish option. All 71 lessons are available in Turkish, and all 71 also have English versions, checked against the Turkish for identical formulas, numbers, sources and quiz answers. On 2026-12-28 every lesson was audited against primary documents: 70 are verified and one is still a draft. What a lesson could not check is stated in the lesson.
 
 Each lesson goes all the way down: the formula, every term with its units, the tariff or manual section that defines it, a worked example run in code, and the report and field where the result gets published. The locational marginal price at bus $i$, for example, is the cost of serving one more megawatt there:
 
@@ -205,8 +205,8 @@ flowchart LR
 ```mermaid
 timeline
   title Plan from November 2026
-  Done (Dec 2026) : PUDL backend for PJM and EQR : Daily data snapshots, manual runs : First PJM settlement rules
-  Now : Primary-source lesson audits : Weekly podcast sync : Snapshot schedule
+  Done (Dec 2026) : PUDL backend for PJM and EQR : Daily data snapshots, manual runs : First PJM settlement rules : Primary-source lesson audits
+  Now : Weekly podcast sync : Snapshot schedule
   Q1 2027 : More settlement rules : usgrid on PyPI : Battery arbitrage backtester : Dashboard on GitHub Pages
   Q2 2027 : FTR and congestion analytics : Capacity auction model : Live market panels : Speaker labels
   H2 2027 : Queue and data-center tracker : Forecast baselines : Prediction scoreboard : Ask-it agent and MCP server

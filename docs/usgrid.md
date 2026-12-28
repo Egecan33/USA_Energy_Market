@@ -220,7 +220,7 @@ scratch storage. PJM's API answered 401 (needs `PJM_API_KEY`) and EIA's API 403 
 | `miso-da-lmp` | 2026-11-01 | 63,072 | 2,628 | All pass; 24 hours (EST all year) |
 | `miso-rt-lmp-hourly-final` | 2026-10-28 | — | — | 404: final not yet published; latest final was 2026-10-27 |
 | `caiso-da-lmp` | 2026-11-01 | 241,400 | 9,656 | All pass, including the GHG component |
-| `nyiso-da-lbmp` | 2026-11-01 | 19,150 | 766 | All pass; served from `oasis-postings.prod.nysdi.com` |
+| `nyiso-da-lbmp` | 2026-11-01 | 19,150 | 766 | All pass; served from `oasis-postings.prod.nysdi.com`. The component sum proves nothing here: gridstatus reverses NYISO's congestion sign and computes energy as the remainder |
 | `spp-da-lmp` | 2026-11-01 | 40,500 | 1,620 | All pass |
 | `ercot-spp` (DAM) | 2026-11-01 | 28,250 | 1,130 | No components published; duplicates and intervals pass |
 
@@ -296,6 +296,26 @@ hour. The EIA-930 match shows that PUDL and usgrid carry EIA's numbers without c
 not test the numbers, since both sides start from the same EIA file. The 5-minute prices were
 not compared with a published PJM price.
 
+### One plant, three sources: Newark Energy Center
+
+Computed 2026-12-28. The report's reconciliation reproduces for EIA plant 58079 (PJM, New
+Jersey), June 2026:
+
+| Source | What was summed | MWh |
+|---|---|---:|
+| FERC EQR, 2026 Q2 | `ENERGY` sales at the plant's three delivery points: day-ahead 189,502.0, real-time +3,258.3 | 192,760.3 |
+| EIA-923, `v2026.12.0` | Net generation, prime movers CA and CT, status `incremental_ytd` | 191,588 |
+| EPA CEMS, `v2026.12.0` | Gross load times operating time, units U001 and U002 | 198,598 |
+
+EQR/EIA-923 is 1.0061, EIA-923/CEMS 0.9647 and EQR/CEMS 0.9706. CEMS is about 3.7% above
+EIA-923 because it is gross output, before the plant's own use.
+
+How: `PUDL._read` in `src/usgrid/pudl.py`, filtered by delivery point, by state and by month,
+then summed in pandas. The month is a calendar month in Eastern prevailing time. CEMS stamps
+are UTC, so June runs from 04:00 UTC on 1 June to 04:00 UTC on 1 July. Taking June in Eastern
+standard time instead gives 199,077 MWh for CEMS. CEMS has no catalog key yet, so there is no
+one-line command for this. Only totals are kept here.
+
 ### PJM without a key
 
 PJM's API keys are not available to non-members (owner, 2026-11-02), so the gridstatus `pjm-*`
@@ -320,7 +340,7 @@ answered without a key.
 | 1 | First live day from a US network: one call per ISO, results recorded in the report | Each ISO's access row moves from secondary to live-tested |
 | 2 | Daily snapshot job for vintage-losing datasets | A week of MISO prelim/final pairs in the ledger |
 | 3 | Dated rule tables: PJM and MISO two-settlement, uplift, FTR funding | Each rule cites a tariff section and reproduces a published example |
-| 4 (EIA-930, 860M, 923 and EQR done 2026-12-28) | PUDL backend for EIA-860/923, CEMS, FERC 714 and EQR | PJM load and EQR prices match a published day (done); CEMS and FERC 714 added and the Newark Energy Center reconciliation from the report reproduces (open) |
+| 4 (EIA-930, 860M, 923 and EQR done 2026-12-28) | PUDL backend for EIA-860/923, CEMS, FERC 714 and EQR | PJM load and EQR prices match a published day (done); the Newark Energy Center reconciliation from the report reproduces (done 2026-12-28, see "One plant, three sources"); CEMS and FERC 714 have catalog keys (open) |
 | 5 | MCP server and agent skills, mirroring eptr2's | An agent can list, describe, call and settle through MCP |
 
 ## Open questions

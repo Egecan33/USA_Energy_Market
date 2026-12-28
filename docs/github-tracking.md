@@ -56,7 +56,7 @@ text-layer check closed #11. The #4 review fixed a fetch/ASR overwrite race and 
 appends (receipt: docs/handoff/asr-subsystem-review.md); two low-severity limits moved to #34.
 
 2026-12-28 batch: PUDL backend, dated PJM settlement rules, daily snapshots and `.env` keys (#33);
-three lessons audited, two of them verified, and PJM's 2029/30 auction added (#3); five episodes
+all 71 lessons audited, 70 of them verified, and PJM's 2029/30 auction added (#3); five episodes
 mined (#7); Day-Ahead Market and Spark Spread written in full (#8). All four stay open for the
 rest of their scope. #32 was fixed in `49c0f1f` and can be closed.
 
