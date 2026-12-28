@@ -1,0 +1,391 @@
+{
+  "episode_id": "green-giants-2026-04-03-jason-few-of-fuelcell-energy-on",
+  "one_liner": "FuelCell Energy chief executive Jason Few pitches on-site fuel cells as the fastest path to power for AI data centers, selling speed, easy permitting and low noise more than hydrogen or low carbon.",
+  "summary": "Jason Few, president and chief executive of FuelCell Energy, makes the commercial case for his own product. He joined in 2019 and says the company had strong science but was not organized around customer problems. His rule for changing course is to wait for a pattern, not a consensus: one customer is an anecdote, five asking for the same thing is a signal.\n\nHis market argument is that power, not computing hardware, now limits AI. Grid connection can take three to seven years, load growth is lumpy and concentrated, and communities do not want to pay for other people's progress. Developers therefore plan on-site generation, storage and backup from the first day. He does not call the grid obsolete, only insufficient for every use and timeline, and he presents fuel cells as one tool beside turbines, renewables and storage.\n\nHe describes a device that makes power from natural gas without burning it, sold in 1.25 MW blocks, about as loud as a home air conditioner by his account, at 33 MW an acre. Units have been in commercial use for 23 years, and he cites a 60 MW project that has run for 13. On cost he says the full picture includes avoided delay, and that the levelized cost alone is \"very competitive\", but gives no figure. He is open about limits: high-temperature fuel cells are a poor answer for pure backup or for a bridge of a month or two.\n\nHydrogen, once the headline, has \"moved to the right\". Success in three to five years would mean 350 MW of annualized capacity, a steady 100 MW run rate for positive adjusted earnings, and progress toward multi-gigawatt manufacturing.",
+  "why_it_matters": "It shows how a listed fuel cell maker has moved its pitch from hydrogen to speed and permitting, and it gives capacity targets that can be checked later. Every performance and cost statement comes from the vendor, with no price, efficiency or stack-life figure, so it is evidence of positioning and not of economics.",
+  "signal": 2,
+  "pillars": [
+    "generation",
+    "demand-load-growth",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Jason Few",
+      "role": "President and CEO",
+      "org": "FuelCell Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:06",
+      "title": "Repositioning a technology company",
+      "summary": "Few's career and his view that FuelCell Energy had science but was not organized around customers."
+    },
+    {
+      "at": "00:04:18",
+      "title": "Reading a market signal",
+      "summary": "Look for patterns across customers, then ask whether the company has an edge before reorganizing."
+    },
+    {
+      "at": "00:07:23",
+      "title": "Power as the limit on AI",
+      "summary": "Grid connection takes years while data centers need power now, so on-site supply enters the site plan."
+    },
+    {
+      "at": "00:11:34",
+      "title": "Where fuel cells fit",
+      "summary": "Speed, small footprint, low sound and easier permitting beside turbines, renewables, storage and wires."
+    },
+    {
+      "at": "00:13:39",
+      "title": "How a fuel cell works and how long it has run",
+      "summary": "An electrochemical process instead of combustion, with commercial units since 2003."
+    },
+    {
+      "at": "00:16:57",
+      "title": "Five value propositions",
+      "summary": "Time to power, direct current readiness, modular scale, faster revenue, and capital and regulatory resilience."
+    },
+    {
+      "at": "00:23:03",
+      "title": "Community acceptance",
+      "summary": "Noise, local emissions, land use and who pays decide whether a project is accepted."
+    },
+    {
+      "at": "00:28:14",
+      "title": "Cost, fuel and limits",
+      "summary": "Few argues for full-stack economics, defends natural gas without combustion and names poor uses."
+    },
+    {
+      "at": "00:32:40",
+      "title": "From hydrogen to distributed power",
+      "summary": "Hydrogen demand has moved later; the company now ties manufacturing growth to power demand."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Few argues that AI deployment is limited by power and not by computing hardware, so value moves to companies that can deliver reliable megawatts quickly. He sells such equipment.",
+      "kind": "opinion",
+      "speaker": "Jason Few",
+      "at": "00:08:23",
+      "quote": "AI is not compute constrained, it's power constrained",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid interconnection delays can run three to seven years, longer than AI developers want to wait, which pushes them to secure power on site.",
+      "kind": "number",
+      "speaker": "Jason Few",
+      "at": "00:08:23",
+      "quote": "Grid interconnection delays, you know, can be three to seven years",
+      "concepts": [
+        "Interconnection Queue",
+        "Speed to Power",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bringing your own power means more than a generator: it combines on-site generation, storage and an uninterruptible supply with a flexible grid connection, and makes power part of the real estate decision from the first day.",
+      "kind": "mechanism",
+      "speaker": "Jason Few",
+      "at": "00:10:30",
+      "quote": "layered architecture with generation plus storage plus UPS, and power becoming part of the real estate decision from day one",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Uninterruptible Power Supply Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Community opposition to data centers is partly about cost: people do not mind progress, Few says, but do not want to pay for someone else's.",
+      "kind": "opinion",
+      "speaker": "Jason Few",
+      "at": "00:09:24",
+      "quote": "I just think they don't want to pay for other people's progress",
+      "concepts": [
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US grid planning assumed predictable load growth and centralized delivery, while new load is lumpy, urgent and concentrated in places such as Northern Virginia, so the grid alone no longer suits every use or timeline.",
+      "kind": "opinion",
+      "speaker": "Jason Few",
+      "at": "00:13:39",
+      "quote": "the grid alone is no longer sufficient for every use case, and certainly not on every timeline",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A fuel cell turns fuel into electricity through an electrochemical reaction and not by burning it, which is why its emissions, noise and efficiency differ from those of a combustion generator.",
+      "kind": "mechanism",
+      "speaker": "Jason Few",
+      "at": "00:14:44",
+      "quote": "A fuel cell makes power by converting fuel without combustion",
+      "concepts": [
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FuelCell Energy launched its first commercial product in 2003 and, by its chief executive's account, has a 60 MW project that has run continuously for 13 years.",
+      "kind": "fact",
+      "speaker": "Jason Few",
+      "at": "00:15:50",
+      "quote": "very large utility scale projects, 60 megawatts that have been running for 13 years continuously",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "For data center buyers the main advantage of fuel cells, in Few's view, is the fastest path to computing, which depends on permits and community acceptance as much as on equipment supply; he says the product avoids Title V air permit problems.",
+      "kind": "opinion",
+      "speaker": "Jason Few",
+      "at": "00:21:02",
+      "quote": "the fastest path to compute, means you have to have the fastest path to power",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "FuelCell Energy says its platform is roughly as loud as a home air conditioner, packs 33 MW onto an acre, and is certified by California's air regulator, so it has been sited in poor air quality areas where a gas generator could not be.",
+      "kind": "number",
+      "speaker": "Jason Few",
+      "at": "00:25:07",
+      "quote": "33 megawatts an acre density is is really good power density",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Few answers the charge that fuel cells are too expensive with full-stack economics, meaning avoided delay, earlier revenue and staged capital, and also claims a very competitive levelized cost, without giving a figure.",
+      "kind": "opinion",
+      "speaker": "Jason Few",
+      "at": "00:28:14",
+      "quote": "if we just talked about LCOE or levelized cost of energy as a line item, we're very competitive on that basis as well",
+      "concepts": [
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The company's fuel cells run on natural gas today and can use biofuels or a 50% hydrogen blend, which Few presents as protection against tighter emission rules during a 20-year asset life.",
+      "kind": "fact",
+      "speaker": "Jason Few",
+      "at": "00:29:20",
+      "quote": "Provide us a 50% hydrogen blend, we'll use it",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "High-temperature fuel cells are a poor fit for pure backup, the role of a diesel generator, and for short bridge power of a month or two; Few says they suit long-term distributed supply.",
+      "kind": "fact",
+      "speaker": "Jason Few",
+      "at": "00:30:21",
+      "quote": "high temperature fuel cells, not a good answer for that",
+      "concepts": [
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI training loads can swing from 100% to 30% and back within milliseconds, so on-site supply needs an integrated, layered design, while web-service data centers have a fairly steady load.",
+      "kind": "mechanism",
+      "speaker": "Jason Few",
+      "at": "00:31:26",
+      "quote": "30% low capacity, and back to 100 in milliseconds",
+      "concepts": [
+        "Computational Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FuelCell Energy has moved its focus from hydrogen to distributed power because customers' most urgent problem is power availability; Few says hydrogen has slipped later but stays important, citing a Toyota project that makes power, hydrogen and water.",
+      "kind": "fact",
+      "speaker": "Jason Few",
+      "at": "00:33:42",
+      "quote": "hydrogen is gonna play a role it's moved to the right, but we still think it's important",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Few defines success over three to five years as delivering the 350 MW of annualized capacity named on the last earnings call, holding the 100 MW run rate that brings positive adjusted earnings, and moving toward multi-gigawatt manufacturing.",
+      "kind": "number",
+      "speaker": "Jason Few",
+      "at": "00:35:45",
+      "quote": "we've delivered against the 350 megawatt of annualized capacity we talked about in our last earnings call",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Grid interconnection delay",
+      "value": "3 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Jason Few",
+      "at": "00:08:23"
+    },
+    {
+      "metric": "FuelCell Energy block size",
+      "value": "1.25",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jason Few",
+      "at": "00:26:07"
+    },
+    {
+      "metric": "Power density claimed by FuelCell Energy",
+      "value": "33",
+      "unit": "MW/acre",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jason Few",
+      "at": "00:25:07"
+    },
+    {
+      "metric": "Large utility-scale fuel cell project cited",
+      "value": "60",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jason Few",
+      "at": "00:15:50"
+    },
+    {
+      "metric": "Hydrogen share the fuel cells can accept, vendor claim",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jason Few",
+      "at": "00:29:20"
+    },
+    {
+      "metric": "FuelCell Energy annualized capacity target",
+      "value": "350",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jason Few",
+      "at": "00:35:45"
+    },
+    {
+      "metric": "Run rate for positive adjusted earnings at FuelCell Energy",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Jason Few",
+      "at": "00:35:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Anecdote, signal, edge",
+      "explanation": "One customer request is an anecdote and five similar ones are a signal, especially when policy and economics line up. Even then, reorganize only if the company can solve the problem in a way others cannot.",
+      "speaker": "Jason Few",
+      "at": "00:04:18"
+    },
+    {
+      "name": "Full-stack economics",
+      "explanation": "Compare power options by total effect on the project, including years of delay avoided, earlier revenue, permitting friction, reuse of heat and staged capital, and not by cost per megawatt-hour alone.",
+      "speaker": "Jason Few",
+      "at": "00:28:14"
+    },
+    {
+      "name": "System design, not tribes",
+      "explanation": "Ask which combination of sources meets the customer's needs for reliability, speed, emissions and cost, and not which technology should win.",
+      "speaker": "Jason Few",
+      "at": "00:22:02"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether fuel cells are still a science project",
+      "position": "Commercial units have run for 23 years, including utility-scale plants, so the label is out of date.",
+      "against": "Investors and customers who still judge fuel cells by old assumptions",
+      "speaker": "Jason Few",
+      "at": "00:15:50"
+    },
+    {
+      "topic": "Whether fuel cells are too expensive",
+      "position": "Delay, permitting and noisy or dirtier stopgaps also have a cost, and the levelized cost is competitive.",
+      "against": "Critics who call fuel cells too expensive, too limited or dependent on the wrong fuel",
+      "speaker": "Jason Few",
+      "at": "00:29:20"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Behind-the-Meter Generation",
+    "Data Center",
+    "Interconnection Queue",
+    "Large Load Interconnection",
+    "Large Load Rate Impact",
+    "Load Growth",
+    "Computational Load",
+    "Levelized Cost of Energy",
+    "Uninterruptible Power Supply Transfer"
+  ],
+  "new_concepts": [
+    {
+      "name": "Stationary Fuel Cell",
+      "definition": "Equipment that turns natural gas, biogas or hydrogen into electricity by an electrochemical reaction without combustion, installed at a fixed site for continuous power and sometimes heat.",
+      "aliases": [
+        "fuel cell power plant",
+        "on-site fuel cell"
+      ]
+    },
+    {
+      "name": "Bring Your Own Power",
+      "definition": "A site strategy in which a large load, usually a data center, supplies its own generation and storage because the grid cannot deliver enough power in time.",
+      "aliases": [
+        "BYOP",
+        "bring your own generation"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "FuelCell Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Toyota",
+      "kind": "company"
+    },
+    {
+      "name": "California Air Resources Board",
+      "kind": "agency"
+    },
+    {
+      "name": "Jason Few",
+      "kind": "person"
+    },
+    {
+      "name": "Wes Ashworth",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What levelized cost, efficiency and stack replacement interval stand behind the claim that the platform is very competitive?",
+    "How much storage does a fuel cell site need to follow AI training loads that swing within milliseconds?",
+    "Which signed data center orders support the move to 350 MW of annual capacity?",
+    "What are the carbon emissions per megawatt-hour on natural gas compared with a combined-cycle plant?"
+  ]
+}

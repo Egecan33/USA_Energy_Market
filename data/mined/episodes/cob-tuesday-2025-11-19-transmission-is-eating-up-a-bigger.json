@@ -1,0 +1,714 @@
+{
+  "episode_id": "cob-tuesday-2025-11-19-transmission-is-eating-up-a-bigger",
+  "one_liner": "A 12-year rebuild of PJM utility tariffs, paid for by the generators' trade group, finds that transmission took a growing share of many residential bills while inflation-adjusted generation cost fell until about 2021.",
+  "summary": "Jim Bride of Energy Tariff Experts presents a study commissioned by EPSA, the trade group of competitive generators, on what the June 2025 PJM capacity price change means for a typical residential bill. His team rebuilt every rate component for the studied utilities back to January 2014 from old tariff sheets, riders and dockets, held usage constant, and split the bill into generation, distribution, transmission and public policy charges. Distribution was flat or falling after inflation in most cases. Transmission was the biggest wedge in many utilities, though not all: it grew strongly at PPL and PSE&G and stayed stable at neighbouring JCP&L, which Bride traces to how much each company invested in transmission rate base. FERC formula rates turn that spending into retail charges, and FERC returns tend to be a little higher than state ones. Generation cost fell from 2014 to about 2021 on shale gas and competition, jumped after the Ukraine war, and rose again with 2025 capacity prices, yet in real terms Bride says it is not much dearer than 12 years ago. New Jersey and Maryland carry the largest policy charges. The hosts push back: transmission may itself reflect the choice of generation, so the buckets are not independent, and much of the spending may simply replace very old assets. Bride agrees there is no single cause. He says the transmission built so far cut congestion substantially, but that beyond some point it raises affordability tradeoffs, and he points to FERC Order 1920, performance-based ratemaking, storage and dynamic line rating as possible responses. He warns against assuming the PJM result holds in other regions. Michael Bradley opens with a market recap.",
+  "why_it_matters": "The method, holding usage constant and splitting each bill into four buckets, lets a reader test claims about which part of the bill is rising, utility by utility. The study was paid for by competitive generators, who have a stake in how higher bills are explained, and Bride himself says the pattern differs between utilities in the same state and between grid regions.",
+  "signal": 4,
+  "pillars": [
+    "retail-affordability",
+    "transmission-interconnection",
+    "regional-markets",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Jim Bride",
+      "role": "President",
+      "org": "Energy Tariff Experts"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:12",
+      "title": "Market recap",
+      "summary": "Michael Bradley covers rate cut odds, the AI stock pullback, oil near $60 and a fall in power stocks over the last month."
+    },
+    {
+      "at": "00:08:40",
+      "title": "How PJM was restructured",
+      "summary": "Bride explains the split into distribution, transmission and competitive generation, and the four buckets on a retail bill."
+    },
+    {
+      "at": "00:14:48",
+      "title": "Why EPSA commissioned the study",
+      "summary": "The generators' trade group wanted the June 2025 capacity price change put in dollar terms for a typical residential customer."
+    },
+    {
+      "at": "00:17:21",
+      "title": "Rebuilding twelve years of tariffs",
+      "summary": "The team rebuilt every rate component from January 2014, defined an average customer per utility and held usage steady."
+    },
+    {
+      "at": "00:23:40",
+      "title": "Transmission as the growing wedge",
+      "summary": "FERC formula rates and growing transmission rate base push charges up at PPL, PSE&G and the Ohio utilities, but not everywhere."
+    },
+    {
+      "at": "00:29:00",
+      "title": "How much transmission is enough",
+      "summary": "New lines reduced congestion, but state regulators, utilities and PJM planning are heading for a clash over cost."
+    },
+    {
+      "at": "00:33:36",
+      "title": "Generation cost since 2014",
+      "summary": "Real generation cost fell until about 2021 on shale gas, then rose after the Ukraine war and with 2025 capacity prices."
+    },
+    {
+      "at": "00:40:25",
+      "title": "Returns, performance-based rates and other regions",
+      "summary": "Bradley asks whether regulators should trade savings for returns; Bride says each RTO is its own animal."
+    },
+    {
+      "at": "00:46:29",
+      "title": "Old grid, new rate base",
+      "summary": "Byers argues that much spending replaces ageing assets, which also enlarges rate base."
+    },
+    {
+      "at": "00:49:36",
+      "title": "Pennsylvania against New Jersey",
+      "summary": "Bride reads out average bills and unit costs and shows the large public policy charge in New Jersey."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Michael Bradley rejects the IEA's estimate of a 4 million barrel a day oil surplus for the first quarter of 2026 and puts it closer to 1 million barrels a day, which he says still caps prices for 60 to 90 days.",
+      "kind": "forecast",
+      "speaker": "Michael Bradley",
+      "at": "00:04:35",
+      "quote": "That is totally ludicrous. That's not going to happen. It's probably closer to a million barrels a day or thereabouts",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Something like 85% of commercial customers in PJM's retail choice areas buy from a competitive supplier, while most residential customers stay on default service.",
+      "kind": "number",
+      "speaker": "Jim Bride",
+      "at": "00:13:18",
+      "quote": "something like 85% of all commercial customers have have competitive supply",
+      "concepts": [
+        "Retail Choice",
+        "Default Service",
+        "Competitive Retail Supplier"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Energy Tariff Experts' study of PJM utilities from 2014 to 2025, transmission was the biggest cost increase in many service areas and took a larger share of the residential bill than 10 to 12 years earlier.",
+      "kind": "fact",
+      "speaker": "Jim Bride",
+      "at": "00:22:37",
+      "quote": "the transmission part of the bill has been the biggest cost wedge in in many utilities",
+      "concepts": [
+        "Residential Electric Bill",
+        "Transmission Formula Rate",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Local distribution rates in the PJM utilities studied were generally flat or falling after inflation between 2014 and 2025, so distribution was in most cases not the biggest driver of higher bills.",
+      "kind": "fact",
+      "speaker": "Jim Bride",
+      "at": "00:22:37",
+      "quote": "distribution rates generally speaking have been fairly flat when adjusted for inflation",
+      "concepts": [
+        "Delivery Charge",
+        "Real Electricity Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A FERC formula rate works as a calculation with inputs and an output: capital spending, the rate of return, operations and maintenance and property taxes go in, and a transmission rate comes out. Many PJM transmission owners moved to such rates over the last decade or more.",
+      "kind": "mechanism",
+      "speaker": "Jim Bride",
+      "at": "00:24:40",
+      "quote": "you input all the capital expenditures, the rate of return and the operations and maintenance",
+      "concepts": [
+        "Transmission Formula Rate",
+        "Rate Base",
+        "Annual Transmission Revenue Requirement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Transmission has been the way utilities delivered earnings growth, because the business consists of investing capital and earning a return on it, although Bride adds that more transmission is also needed to a degree.",
+      "kind": "opinion",
+      "speaker": "Jim Bride",
+      "at": "00:24:40",
+      "quote": "watching transmission as being the way that utilities have been able to deliver growth",
+      "concepts": [
+        "Rate Base Growth",
+        "Transmission Formula Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Two neighbouring New Jersey utilities show different patterns: PSE&G's transmission charge grew tremendously relative to distribution while JCP&L's stayed fairly stable. Bride says the driver is how much each invested in transmission rate base.",
+      "kind": "fact",
+      "speaker": "Jim Bride",
+      "at": "00:26:31",
+      "quote": "transmission has grown tremendously as a part of the bill relative to distribution",
+      "concepts": [
+        "Rate Base",
+        "Transmission Formula Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Transmission investment over about 15 years substantially reduced congestion between cheap western PJM and the expensive east, so power flows more freely across the grid.",
+      "kind": "fact",
+      "speaker": "Jim Bride",
+      "at": "00:29:00",
+      "quote": "there's been so much transmission investment that congestion um has been reduced substantially",
+      "concepts": [
+        "Transmission Congestion",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "More transmission helps up to a point, after which affordability tradeoffs appear and storage at a bottleneck or dynamic line rating might be more effective.",
+      "kind": "opinion",
+      "speaker": "Jim Bride",
+      "at": "00:31:02",
+      "quote": "more transmission is good up to a certain point and then there there becomes some real affordability tradeoffs",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The split between transmission, policy and generation charges is not clean, because transmission cost can itself reflect the choice of generation, so a study that clears generation may still lead back to resource choice.",
+      "kind": "opinion",
+      "speaker": "Maynard Holt",
+      "at": "00:32:05",
+      "quote": "those other things may reflect your choice of generation system",
+      "concepts": [
+        "Residential Electric Bill",
+        "Cost Causation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM sells generation as two products, energy when it is used and capacity to be available at peak, whereas in ERCOT's energy-only market the energy price alone has to be enough to sustain new investment.",
+      "kind": "mechanism",
+      "speaker": "Jim Bride",
+      "at": "00:33:36",
+      "quote": "it's an energyonly market where the the energy price has to be enough to sustain new investment",
+      "concepts": [
+        "Capacity Market",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Inflation-adjusted generation cost for residential customers fell across the PJM utilities studied from 2014 to about 2021, because shale gas made gas cheaper than coal and nuclear and competitive markets passed the fuel saving on.",
+      "kind": "fact",
+      "speaker": "Jim Bride",
+      "at": "00:35:36",
+      "quote": "we were in a declining price environment from 2014 through um through about 2021 across the board",
+      "concepts": [
+        "Supply Charge",
+        "Coal-Gas Switching",
+        "Real Electricity Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Even with the higher June 2025 capacity price, total generation cost to PJM residential customers in 2025 was not much higher in real terms than 12 years earlier. Bride's study was commissioned by the generators' trade group EPSA.",
+      "kind": "fact",
+      "speaker": "Jim Bride",
+      "at": "00:37:02",
+      "quote": "2025 even with the higher capacity prices um isn't really that expensive in in historical context",
+      "concepts": [
+        "Supply Charge",
+        "Capacity Market",
+        "Real Electricity Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The return on equity FERC allows on transmission in PJM tends to be a little higher than what utilities get from state regulators, which makes transmission a more attractive place for capital than local distribution.",
+      "kind": "mechanism",
+      "speaker": "Jim Bride",
+      "at": "00:40:25",
+      "quote": "roe for fk transmission assets tend to be a little bit higher than what they can get at the state level",
+      "concepts": [
+        "Authorized Return on Equity",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "High single-digit annual growth in transmission or policy charges cannot go on for ever, Bride says, because it is already running into affordability limits; he names performance-based ratemaking and more state involvement under FERC Order 1920 as possible answers.",
+      "kind": "opinion",
+      "speaker": "Jim Bride",
+      "at": "00:42:28",
+      "quote": "at some point you're going to run into and we're seeing this now affordability constraints",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Energy Affordability",
+        "Long-Term Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The PJM finding should not be carried over to other grid regions: single-state operators, MISO and SPP, where utilities own much of the generation, and New England, with its winter gas pipeline bottleneck, are each different.",
+      "kind": "opinion",
+      "speaker": "Jim Bride",
+      "at": "00:43:43",
+      "quote": "it seems kind of cliche but each one really is different",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's higher capacity price is a signal to investors that more supply is needed at peak, Bride says, and the answer need not be a traditional plant: load response, batteries and other new entrants can also meet it.",
+      "kind": "mechanism",
+      "speaker": "Jim Bride",
+      "at": "00:45:21",
+      "quote": "that's a price signal to investors to say, \"Hey, come build some more capacity here.\"",
+      "concepts": [
+        "Capacity Market",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Part of the rise in wires cost has nothing to do with new demand or new capacity: distribution and transmission assets are among the oldest on the grid and need replacement.",
+      "kind": "opinion",
+      "speaker": "Deborah Byers",
+      "at": "00:46:29",
+      "quote": "Distribution and transmission assets are some of the oldest assets on the grid",
+      "concepts": [
+        "Asset Condition Project",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Replacing an old asset raises rates even when it does the same job, because the new asset enters rate base and is depreciated, while an old, recovered asset such as a 40-year-old power plant only needs to cover its running costs.",
+      "kind": "mechanism",
+      "speaker": "Jim Bride",
+      "at": "00:46:29",
+      "quote": "when you replace things with things that are new, you've got more rate base and you have to depreciate them",
+      "concepts": [
+        "Rate Base",
+        "Cost of New Entry"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Maryland and New Jersey have the largest public policy charges of the states studied, a pattern Bride links to aggressive decarbonization policies.",
+      "kind": "fact",
+      "speaker": "Jim Bride",
+      "at": "00:56:16",
+      "quote": "Maryland and New Jersey have the biggest orange bar here for public policy charges",
+      "concepts": [
+        "Societal Benefits Charge",
+        "Renewable Portfolio Standard",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "While gas and generation prices were falling, bills had room for policy programs without an affordability problem. That room shrank as generation prices, capacity rates and transmission charges rose together.",
+      "kind": "mechanism",
+      "speaker": "Jim Bride",
+      "at": "00:57:31",
+      "quote": "there's space on the bill to have those programs and and not really cause affordability problems",
+      "concepts": [
+        "Energy Affordability",
+        "Societal Benefits Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Public policy charges, taxes and other items at PSE&G came to about 5 cents per kWh in 2025. The figure includes New Jersey's sales and use tax, which is built into the rates, so it is not the cost of clean energy programs alone.",
+      "kind": "number",
+      "speaker": "Jim Bride",
+      "at": "00:59:21",
+      "quote": "public policy taxes and other would be about 5 cents right now",
+      "concepts": [
+        "Residential Electric Bill",
+        "Societal Benefits Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PSE&G's transmission charge rose in nominal terms from under 1 cent per kWh until about 2014 to almost 6 cents per kWh in 2025.",
+      "kind": "number",
+      "speaker": "Jim Bride",
+      "at": "01:01:22",
+      "quote": "now you're getting to about almost 6 cents a kilowatt hour for transmission",
+      "concepts": [
+        "Transmission Formula Rate",
+        "Delivery Charge"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Total average monthly residential bill, PPL",
+      "value": "just under 200",
+      "unit": "$/month",
+      "as_of": "2025",
+      "region": "Pennsylvania (PPL)",
+      "speaker": "Jim Bride",
+      "at": "00:50:42"
+    },
+    {
+      "metric": "Distribution, transmission and policy part of the average PPL bill",
+      "value": "about 116",
+      "unit": "$/month",
+      "as_of": "2025",
+      "region": "Pennsylvania (PPL)",
+      "speaker": "Jim Bride",
+      "at": "00:50:42"
+    },
+    {
+      "metric": "Generation part of the average PPL bill",
+      "value": "75 to 78",
+      "unit": "$/month",
+      "as_of": "2025",
+      "region": "Pennsylvania (PPL)",
+      "speaker": "Jim Bride",
+      "at": "00:50:42"
+    },
+    {
+      "metric": "Total average monthly residential bill, PSE&G",
+      "value": "about 140 or so",
+      "unit": "$/month",
+      "as_of": "2025",
+      "region": "New Jersey (PSE&G)",
+      "speaker": "Jim Bride",
+      "at": "00:52:12"
+    },
+    {
+      "metric": "Total average monthly residential bill, JCP&L",
+      "value": "a little under 160",
+      "unit": "$/month",
+      "as_of": "2025",
+      "region": "New Jersey (JCP&L)",
+      "speaker": "Jim Bride",
+      "at": "00:52:12"
+    },
+    {
+      "metric": "Typical annual residential use, PSE&G",
+      "value": "less than 7,000",
+      "unit": "kWh/year",
+      "as_of": null,
+      "region": "New Jersey (PSE&G)",
+      "speaker": "Jim Bride",
+      "at": "00:18:22"
+    },
+    {
+      "metric": "Typical annual residential use, PPL",
+      "value": "almost 11,000",
+      "unit": "kWh/year",
+      "as_of": null,
+      "region": "Pennsylvania (PPL)",
+      "speaker": "Jim Bride",
+      "at": "00:18:22"
+    },
+    {
+      "metric": "Residential generation unit cost, PPL (Bride says 2015, answering a question about current cost)",
+      "value": "just under about 8",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": "Pennsylvania (PPL)",
+      "speaker": "Jim Bride",
+      "at": "00:55:11"
+    },
+    {
+      "metric": "Residential generation unit cost, PSE&G (Bride says both around 9 and around nine and a half)",
+      "value": "around 9 to 9.5",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": "New Jersey (PSE&G)",
+      "speaker": "Jim Bride",
+      "at": "00:55:11"
+    },
+    {
+      "metric": "All-in residential unit cost, PSE&G",
+      "value": "low 20s",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "New Jersey (PSE&G)",
+      "speaker": "Jim Bride",
+      "at": "00:55:11"
+    },
+    {
+      "metric": "All-in residential unit cost, PPL",
+      "value": "high teens",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "Pennsylvania (PPL)",
+      "speaker": "Jim Bride",
+      "at": "00:55:11"
+    },
+    {
+      "metric": "Public policy, taxes and other charges, PSE&G",
+      "value": "about 5",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "New Jersey (PSE&G)",
+      "speaker": "Jim Bride",
+      "at": "00:59:21"
+    },
+    {
+      "metric": "Transmission charge, PSE&G, nominal",
+      "value": "almost 6",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "New Jersey (PSE&G)",
+      "speaker": "Jim Bride",
+      "at": "01:01:22"
+    },
+    {
+      "metric": "Transmission charge, PSE&G, nominal, until about 2014",
+      "value": "under 1",
+      "unit": "cents/kWh",
+      "as_of": "2014",
+      "region": "New Jersey (PSE&G)",
+      "speaker": "Jim Bride",
+      "at": "01:01:22"
+    },
+    {
+      "metric": "Yearly policy and tax charges per PSE&G household, host's multiplication that Bride calls about right",
+      "value": "about 350",
+      "unit": "$/year",
+      "as_of": "2025",
+      "region": "New Jersey (PSE&G)",
+      "speaker": "Maynard Holt",
+      "at": "01:02:54"
+    },
+    {
+      "metric": "Public policy charges as share of the Pennsylvania bill",
+      "value": "maybe 10",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Pennsylvania",
+      "speaker": "Jim Bride",
+      "at": "00:50:42"
+    },
+    {
+      "metric": "Generation share of the residential bill, as Bradley read the study",
+      "value": "around 45",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "PJM",
+      "speaker": "Michael Bradley",
+      "at": "00:40:25"
+    },
+    {
+      "metric": "Fall in independent power producer stocks over one month",
+      "value": "about 11",
+      "unit": "percent",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:05:37"
+    },
+    {
+      "metric": "Fall in small modular reactor stocks over one month",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:05:37"
+    },
+    {
+      "metric": "Year-to-date gain of electric utility stocks",
+      "value": "18",
+      "unit": "percent",
+      "as_of": "2025-11",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:05:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Four buckets competing for space on the bill",
+      "explanation": "Split a retail bill into generation, distribution, transmission and public policy charges and track each one's share over time. A fall in one bucket makes room for growth in another, and the affordability problem appears when several rise together.",
+      "speaker": "Jim Bride",
+      "at": "00:26:31"
+    },
+    {
+      "name": "Hold usage constant to see the rate",
+      "explanation": "To learn why bills changed, fix a typical customer's usage from recent years and price that same customer under every past tariff. Changes then come from rates and not from weather or housing.",
+      "speaker": "Jim Bride",
+      "at": "00:22:37"
+    },
+    {
+      "name": "Recency bias in power prices",
+      "explanation": "A jump over the last two years can look extreme although the same charge is close to its inflation-adjusted level of a decade ago. Compare against a long real series before naming a culprit.",
+      "speaker": "Jim Bride",
+      "at": "00:37:02"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The IEA's projected oil surplus of 4 million barrels a day in the first quarter of 2026 will not happen; the surplus will be closer to 1 million barrels a day.",
+      "speaker": "Michael Bradley",
+      "at": "00:04:35",
+      "quote": "It's probably closer to a million barrels a day or thereabouts",
+      "deadline": "2026-03-31"
+    },
+    {
+      "text": "Oil prices, around $60 a barrel in mid-November 2025, will probably stay capped by oversupply for the next 60 to 90 days.",
+      "speaker": "Michael Bradley",
+      "at": "00:05:37",
+      "quote": "prices are going to be capped here probably for the next 60, 90 days or so",
+      "deadline": "2026-02-17"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What is raising PJM residential bills",
+      "position": "In many service areas transmission, and in New Jersey and Maryland public policy charges, grew most over 12 years; generation is not much dearer in real terms.",
+      "against": "The common assumption, described by Michael Bradley, that generation and the PJM capacity auction explain the whole cost increase",
+      "speaker": "Jim Bride",
+      "at": "00:37:02"
+    },
+    {
+      "topic": "Whether transmission can be blamed separately from generation",
+      "position": "Transmission cost partly reflects which generation is chosen, so the buckets cannot be fully separated and the question returns to policy choice.",
+      "against": "A reading of the EPSA study in which generation choice does not matter",
+      "speaker": "Maynard Holt",
+      "at": "00:32:05"
+    },
+    {
+      "topic": "Size of the early 2026 oil surplus",
+      "position": "A surplus of 4 million barrels a day is ludicrous; about 1 million is more likely.",
+      "against": "The International Energy Agency's November 2025 estimate",
+      "speaker": "Michael Bradley",
+      "at": "00:04:35"
+    }
+  ],
+  "concepts": [
+    "Residential Electric Bill",
+    "Transmission Formula Rate",
+    "Rate Base",
+    "Rate Base Growth",
+    "Annual Transmission Revenue Requirement",
+    "Authorized Return on Equity",
+    "Delivery Charge",
+    "Supply Charge",
+    "Real Electricity Price",
+    "Energy Affordability",
+    "Electricity Restructuring",
+    "Independent Power Producer",
+    "Retail Choice",
+    "Default Service",
+    "Competitive Retail Supplier",
+    "Rate Rider",
+    "Regulatory Lag",
+    "Societal Benefits Charge",
+    "Renewable Portfolio Standard",
+    "Zero-Emission Credit",
+    "Capacity Market",
+    "Energy-Only Market",
+    "Transmission Congestion",
+    "Regional Transmission Planning",
+    "Long-Term Regional Transmission Planning",
+    "Dynamic Line Rating",
+    "Performance-Based Regulation",
+    "Cost of New Entry",
+    "Asset Condition Project",
+    "Coal-Gas Switching",
+    "Load Growth",
+    "Demand Response",
+    "Cost Causation",
+    "Regional Transmission Organization",
+    "Vertically Integrated Utility"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Tariff Experts",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Supply Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "Public Service Electric and Gas",
+      "kind": "company"
+    },
+    {
+      "name": "Jersey Central Power & Light",
+      "kind": "company"
+    },
+    {
+      "name": "PPL Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "FirstEnergy",
+      "kind": "company"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "Josh Shapiro",
+      "kind": "person"
+    },
+    {
+      "name": "Jim Bride",
+      "kind": "person"
+    },
+    {
+      "name": "Deborah Byers",
+      "kind": "person"
+    },
+    {
+      "name": "Maynard Holt",
+      "kind": "person"
+    },
+    {
+      "name": "Michael Bradley",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Energy Tariff Experts study for EPSA of PJM generation costs and residential electric bills (2025)",
+      "author": "Energy Tariff Experts",
+      "at": "00:14:48"
+    }
+  ],
+  "open_questions": [
+    "How much of PJM transmission spending since 2014 replaces old assets, how much relieves congestion and how much serves new generation or load?",
+    "Why did transmission charges grow so differently at PSE&G and JCP&L, beyond the size of the rate base?",
+    "Bride gives the unit generation cost for PPL and PSE&G as a 2015 figure while answering a question about current prices. Does the study show these values for 2015 or for 2025?",
+    "How much of the roughly 5 cents per kWh of policy, tax and other charges at PSE&G is sales and use tax rather than clean energy programs?",
+    "Would the same bill analysis reach a different conclusion if it were paid for by utilities or consumer advocates?"
+  ]
+}

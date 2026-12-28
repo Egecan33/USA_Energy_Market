@@ -1,0 +1,432 @@
+{
+  "episode_id": "oil-ground-up-2025-07-10-how-kpler-is-revolutionizing-oil-market",
+  "one_liner": "Kpler co-founder François Cazor says ship tracking turned oil's private information into a shared screen, so rumors are tested in real time and the edge moves from knowing flows to owning hard data.",
+  "summary": "Rory Johnston interviews François Cazor, co-founder and executive chairman of Kpler, about how tanker tracking changed oil analysis. Cazor, a former bond trader, looked for a market with large information gaps that Bloomberg did not yet cover. Kpler first sold carbon credit data for more than four years and could not grow, because the market was small and driven only by regulation. It then moved to LNG, LPG and crude, joining two older sources: official trade data that arrived late, and shipping tools that showed only where a ship was. He says large traders such as BP, Shell and Vitol already had something similar inside, and some objected to losing their advantage. In his view, traders can no longer make up stories about flows, since others can check them. His example is the June 2025 Hormuz scare, when tracking showed tankers still moving and prices did not run away. Johnston adds two limits. The data levels the field among serious players but sets a price of entry that an IEA subscription never did. And seaborne exports are often confused with total exports, as with Canada, where a news report counted only ship cargoes, and Russia, where ship volumes rose while the Druzhba pipeline drained. Cazor says Kpler keeps people in ports so clients can tell a fact from a model result. He describes how OPEC chose Kpler as a secondary source by phone. On AI, he expects models to become a commodity and faster pricing of signals, while unique physical data stays valuable. He speaks for a company that sells this data.",
+  "why_it_matters": "Anyone who quotes tanker data should ask two things: is it seaborne or total trade, and is it an observed cargo or a model estimate. The interview also shows that OPEC's list of secondary sources, which feeds its production tracking, now includes a commercial tracker that, by Cazor's account, most of the other sources were already using. The claims on accuracy and market impact come from the seller of the data and are not tested in the talk.",
+  "signal": 3,
+  "pillars": [
+    "data-analytics",
+    "oil-refined-products",
+    "trading-risk"
+  ],
+  "guests": [
+    {
+      "name": "François Cazor",
+      "role": "Co-founder and executive chairman",
+      "org": "Kpler"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:17",
+      "title": "Oil data before ship tracking",
+      "summary": "Official surveys came monthly with long delays, and weekly at best from the EIA."
+    },
+    {
+      "at": "00:02:31",
+      "title": "From bonds and carbon to oil",
+      "summary": "Cazor looked for markets with information gaps, spent years on carbon credits, then found demand in gas and oil."
+    },
+    {
+      "at": "00:10:32",
+      "title": "The day the data moved the market",
+      "summary": "A floating storage number from a team of about 30 people shifted oil prices."
+    },
+    {
+      "at": "00:11:51",
+      "title": "Losing the private edge",
+      "summary": "Big traders had internal tools; some clients objected and one tried to buy exclusivity."
+    },
+    {
+      "at": "00:16:10",
+      "title": "Hormuz and testing rumors",
+      "summary": "Real-time tanker counts calmed the June 2025 scare and made false stories harder."
+    },
+    {
+      "at": "00:22:45",
+      "title": "A flatter field with an entry price",
+      "summary": "Data is open to more firms, but those without it are now shut out, as with a Bloomberg terminal."
+    },
+    {
+      "at": "00:30:53",
+      "title": "Misreading tanker data",
+      "summary": "Seaborne exports are confused with total exports, as shown by Canada and Russia."
+    },
+    {
+      "at": "00:33:10",
+      "title": "New users",
+      "summary": "Compliance teams, financiers and defense and intelligence agencies now use the data."
+    },
+    {
+      "at": "00:36:38",
+      "title": "Shadow fleet and human sources",
+      "summary": "Kpler relies on people in ports as well as models to separate fact from estimate."
+    },
+    {
+      "at": "00:39:46",
+      "title": "OPEC secondary source",
+      "summary": "Kpler was chosen by a phone call and now gets more questions from member states."
+    },
+    {
+      "at": "00:44:40",
+      "title": "AI and what comes next",
+      "summary": "Software and models get cheap; new physical data and speed of pricing matter more."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Before tanker tracking, oil market fundamentals came mostly from government or quasi-government surveys, published weekly at best by the EIA and more often monthly with delays of several months.",
+      "kind": "fact",
+      "speaker": "Rory Johnston",
+      "at": "00:01:21",
+      "quote": "It was published weekly in the absolute best case in the EIA, but much more commonly monthly with multi month lags",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Kpler's method joins two older sources: late official import and export statistics, and ship tracking tools that showed only position. Inferring cargo from ship movements gives the trade figures in near real time.",
+      "kind": "mechanism",
+      "speaker": "François Cazor",
+      "at": "00:03:33",
+      "quote": "if you do a bit more than where is the ship with uh the ship tracking engine, you can uh get these dated uh after the action numbers happy real time",
+      "concepts": [
+        "Very Large Crude Carrier"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kpler began by tracking carbon credits and struggled for more than four years, because that market was very small and driven purely by regulation, so clients bought only what they had to.",
+      "kind": "fact",
+      "speaker": "François Cazor",
+      "at": "00:06:15",
+      "quote": "this market was back then extremely small, extremely small, and driven purely by regulation",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "BP, Shell and Vitol had internal tools similar to Kpler when it entered the oil market, and Cazor supposes they earned large returns from being the only ones with that view.",
+      "kind": "fact",
+      "speaker": "François Cazor",
+      "at": "00:12:53",
+      "quote": "at least BP Shell Vital had something that looked like Kepler internally",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some traders objected to Kpler because information asymmetry was how they made money; one offered to pay for exclusive use of the data and gave up when asked for 100 times the price.",
+      "kind": "fact",
+      "speaker": "François Cazor",
+      "at": "00:12:53",
+      "quote": "My job is information asymmetry. I know more than the others, and that's how I make money",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Cazor recalls that a floating storage figure published by Kpler, when the company had about 30 people, moved the oil market. He does not give the date or the size of the move.",
+      "kind": "fact",
+      "speaker": "François Cazor",
+      "at": "00:10:32",
+      "quote": "we pushed our floating storage number and the market moved",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Public tracking data limits talk that moves prices, because a large player's statement about imports or exports can now be checked by others. Before, the market had no way to test it.",
+      "kind": "mechanism",
+      "speaker": "François Cazor",
+      "at": "00:16:10",
+      "quote": "they know that they're gonna be back tested, they know that they cannot tell whatever they want",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "During the June 2025 Israel and Iran conflict, fears of a Hormuz closure faded quickly partly because tracking showed no material change in tanker flows, so traders could wait for a real drop in traffic before buying protection.",
+      "kind": "mechanism",
+      "speaker": "Rory Johnston",
+      "at": "00:18:21",
+      "quote": "that's how many tankers were there last week, and that's how many tankers are here this week",
+      "concepts": [
+        "Oil Supply Shock"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tracking data describes the physical present and cannot predict political shocks such as a new tariff announcement or a conflict, so event risk stays in the oil price.",
+      "kind": "opinion",
+      "speaker": "François Cazor",
+      "at": "00:20:40",
+      "quote": "we're removing the basic risk, which is what is the physical reality of the world",
+      "concepts": [
+        "Oil Supply Shock"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Paid tanker data widens access among professional firms but raises the entry cost for small analysts, who could once compete with an IEA subscription and good historical work.",
+      "kind": "opinion",
+      "speaker": "Rory Johnston",
+      "at": "00:25:12",
+      "quote": "it is substantially more expensive than an IEA subscription",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Market data services grow through a network effect: smaller firms sign first, and the largest traders follow because they need to see what their counterparties see.",
+      "kind": "mechanism",
+      "speaker": "François Cazor",
+      "at": "00:26:19",
+      "quote": "all my counterparties have it, so I need to know what they're saying",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tanker export figures are often reported as if they were total exports. Johnston saw a news report give Canadian exports as 530,000 barrels a day with about 60% going to the United States, when the total is about ten times that with 95% going there.",
+      "kind": "number",
+      "speaker": "Rory Johnston",
+      "at": "00:32:05",
+      "quote": "the number is actually like 10 times that with 95% going to the United States",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "After the EU import ban, Russian oil on ships rose even as total exports may have fallen, because tanker data does not show the drop in pipeline flows such as Druzhba. Some observers read the visible increase as cheating on OPEC+ cuts, which Johnston calls a mistake.",
+      "kind": "mechanism",
+      "speaker": "Rory Johnston",
+      "at": "00:32:05",
+      "quote": "total exports may be falling, but visible exports are rising",
+      "concepts": [
+        "Required Production"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand for commodity tracking data has spread from trading desks to financiers, insurers, compliance teams and, more recently, defense and intelligence agencies.",
+      "kind": "fact",
+      "speaker": "François Cazor",
+      "at": "00:35:15",
+      "quote": "interest from the defense and intelligence community",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kpler keeps staff and sources at ports to record what was loaded, and tells clients whether a number is a sourced fact or a model result.",
+      "kind": "fact",
+      "speaker": "François Cazor",
+      "at": "00:38:41",
+      "quote": "being able to make the difference between okay, that's a model saying that might have happened, and this is a fact",
+      "concepts": [
+        "Ship-to-Ship Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "OPEC added Kpler to its secondary sources in 2025 through a phone call, without an application. OPEC averages these sources' estimates to track member production against quotas.",
+      "kind": "fact",
+      "speaker": "François Cazor",
+      "at": "00:40:49",
+      "quote": "I received a call from someone over there saying, All right, you've been chosen",
+      "concepts": [
+        "Required Production"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most of OPEC's existing secondary sources already used Kpler data before Kpler joined the list, so the averaged estimates share a common input.",
+      "kind": "fact",
+      "speaker": "François Cazor",
+      "at": "00:40:49",
+      "quote": "most of the existing secondary sources before us were using Kepler",
+      "concepts": [
+        "Required Production"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some traders build strategies on the gap between Kpler's figures and those of other reference sources.",
+      "kind": "fact",
+      "speaker": "François Cazor",
+      "at": "00:42:05",
+      "quote": "Some guys are gonna build trading strategies on the delta between our numbers and some others' references",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Short-term cargo forecasting works because physics limits where a ship can be in ten days and most cargoes go where they earn the most.",
+      "kind": "mechanism",
+      "speaker": "François Cazor",
+      "at": "00:45:43",
+      "quote": "if a ship is here today, it can only be in a certain number of places in 10 days",
+      "concepts": [
+        "Export Arbitrage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cazor expects AI models to become a commodity like spreadsheets, so the advantage in market analysis will come from the data fed into them, which must still be collected in the physical world.",
+      "kind": "opinion",
+      "speaker": "François Cazor",
+      "at": "00:49:08",
+      "quote": "what will make the big difference is like what are the data sets you can fit in your AI model",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Age of Kpler, with commercial traction in the last ten years",
+      "value": "15",
+      "unit": "years",
+      "as_of": "2025-07",
+      "region": null,
+      "speaker": "François Cazor",
+      "at": "00:02:31"
+    },
+    {
+      "metric": "Canadian tanker exports misreported as total exports",
+      "value": "530,000",
+      "unit": "b/d",
+      "as_of": "2025",
+      "region": "Canada",
+      "speaker": "Rory Johnston",
+      "at": "00:32:05"
+    },
+    {
+      "metric": "Share of Canada's total oil exports going to the United States",
+      "value": "95",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Canada",
+      "speaker": "Rory Johnston",
+      "at": "00:32:05"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Visible is not total",
+      "explanation": "A tracker counts what moves on ships. When flows shift between pipeline and sea, visible exports can rise while total exports fall, so check what the measure leaves out before drawing a conclusion.",
+      "speaker": "Rory Johnston",
+      "at": "00:32:05"
+    },
+    {
+      "name": "A tanker cannot be in two places",
+      "explanation": "Physical limits make shipping claims testable. A story about supply must fit the ships that exist, where they are now and how far they can go.",
+      "speaker": "François Cazor",
+      "at": "00:19:26"
+    },
+    {
+      "name": "Measurement or estimate",
+      "explanation": "Johnston separates a flow measurement, which starts from something seen, from a flow estimate, which comes from a model. Both have error, but they deserve different trust.",
+      "speaker": "Rory Johnston",
+      "at": "00:39:46"
+    },
+    {
+      "name": "The one big screen",
+      "explanation": "Markets tend to settle on one shared data source. Once most counterparties watch it, being without it costs more than the subscription.",
+      "speaker": "François Cazor",
+      "at": "00:26:19"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "AI tools will make commodity markets react faster to signals now hidden in separate data sets.",
+      "speaker": "François Cazor",
+      "at": "00:47:48",
+      "quote": "react much faster and will price much faster the signals",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether paid data levels the market",
+      "position": "It has flattened the field among serious players but built a barrier around basic participation for smaller analysts.",
+      "against": "Cazor's view that more transparency is good for everyone and that the service is not that expensive",
+      "speaker": "Rory Johnston",
+      "at": "00:25:12"
+    },
+    {
+      "topic": "Transparency against private information",
+      "position": "More transparency helps risk management and lets firms find new counterparties.",
+      "against": "Traders who told Kpler that information asymmetry is how they earn their living",
+      "speaker": "François Cazor",
+      "at": "00:13:58"
+    }
+  ],
+  "concepts": [
+    "Required Production",
+    "Very Large Crude Carrier",
+    "Ship-to-Ship Transfer",
+    "Export Arbitrage",
+    "Oil Supply Shock"
+  ],
+  "new_concepts": [
+    {
+      "name": "Tanker Tracking",
+      "definition": "Estimating oil and gas trade in near real time from ship positions, cargo capacity and port information, before official statistics appear.",
+      "aliases": [
+        "ship tracking",
+        "cargo tracking",
+        "vessel tracking"
+      ]
+    },
+    {
+      "name": "OPEC Secondary Sources",
+      "definition": "The outside agencies whose production estimates OPEC averages to judge how members follow their output quotas.",
+      "aliases": [
+        "secondary sources",
+        "secondary source estimates"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Kpler",
+      "kind": "company"
+    },
+    {
+      "name": "François Cazor",
+      "kind": "person"
+    },
+    {
+      "name": "Rory Johnston",
+      "kind": "person"
+    },
+    {
+      "name": "Organization of the Petroleum Exporting Countries",
+      "kind": "organization"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Bloomberg",
+      "kind": "company"
+    },
+    {
+      "name": "Vitol",
+      "kind": "company"
+    },
+    {
+      "name": "Gunvor",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Oil Ground Up episode with a guest from S&P Global Commodity Insights on geopolitical risk premium",
+      "author": "Rory Johnston",
+      "at": "00:17:15"
+    }
+  ],
+  "open_questions": [
+    "How close are Kpler's figures to audited terminal or customs data, and who has tested them independently?",
+    "If most OPEC secondary sources use the same tracker, how independent is the average that OPEC publishes?",
+    "Does real-time tracking lower oil price volatility over time, or does it move volatility to political events it cannot see?",
+    "How large is the error on cargoes moved by ships that hide their position?"
+  ]
+}

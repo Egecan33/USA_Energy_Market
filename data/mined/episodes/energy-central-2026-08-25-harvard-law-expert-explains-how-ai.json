@@ -1,0 +1,297 @@
+{
+  "episode_id": "energy-central-2026-08-25-harvard-law-expert-explains-how-ai",
+  "one_liner": "Harvard's Ari Peskoe argues that utilities should charge data centers directly for the infrastructure they cause: new rate classes and long contracts are a start, but transmission costs are still mostly spread over everyone.",
+  "summary": "Matt Chester asks Ari Peskoe of Harvard Law School who should pay for the grid that AI data centers need. Peskoe starts from the rate case, in which a state regulator sets a utility's total revenue and then divides it among customer groups. That system was built to share costs. It breaks down when a single gigawatt-scale customer drives billions of dollars of spending, so the goal should be to isolate those costs and assign them to the data center. He credits AEP in Ohio for proposing a separate data center rate class in 2024, and calls the White House pledge signed by companies and politicians performative, since only tariffs and contracts bind anyone. Old practice is no guide: in the 1950s and 1960s a new plant lowered average cost, so discounts for large users could help everyone, while today new capacity raises it. In a number of states long-term contracts now protect the public if a data center never arrives, but the price in them is often picked out of the air, and high-voltage transmission built for data centers is still mostly shared by all. He would go further with cost allocation, more transparency about sealed deals and more competition, so that data centers can contract privately with developers outside the utility. Lower bills for others are possible if a data center pays both for the upgrades it causes and for its share of the existing system, but he says that is not happening. He accepts that off-grid supply suits companies that want speed, although linking it to the grid later is not trivial.",
+  "why_it_matters": "The interview gives a simple test for any data center tariff: does the customer pay for the upgrades it causes and for a share of the old system, and is the price tied to a real cost study? It also points to transmission as the big cost that is still mostly shared. Peskoe is an academic with a clear position in favor of competition and against utility monopoly protections, and no utility or data center company answers him in the episode.",
+  "signal": 4,
+  "pillars": ["retail-affordability", "demand-load-growth", "regulation-institutions", "transmission-interconnection"],
+  "guests": [
+    {"name": "Ari Peskoe", "role": "Director, Electricity Law Initiative", "org": "Harvard Law School"}
+  ],
+  "sections": [
+    {"at": "00:02:08", "title": "How a rate case works", "summary": "State regulators set the utility's total revenue, then decide how customer groups share it."},
+    {"at": "00:04:12", "title": "Why data centers break cost sharing", "summary": "One customer can drive billions in spending, so Peskoe wants its costs isolated and not shared."},
+    {"at": "00:06:27", "title": "Pledges against rate classes", "summary": "He calls the White House pledge performative and points to AEP's 2024 proposal in Ohio as real progress."},
+    {"at": "00:08:36", "title": "Utilities, tech companies and monopoly", "summary": "Utilities write the contracts; their interests overlap with those of data centers except on supply from outside the utility."},
+    {"at": "00:12:00", "title": "Secrecy", "summary": "Sealed deals and missing load data feed public resistance, although advocates now follow these cases closely."},
+    {"at": "00:15:12", "title": "What changed since the aluminum smelters", "summary": "New supply used to lower average cost and now raises it, so old-style discounts no longer make sense."},
+    {"at": "00:19:39", "title": "Transmission is still shared", "summary": "Regional and local allocation rules spread the cost of lines built for data centers over all customers."},
+    {"at": "00:21:55", "title": "Off-grid supply", "summary": "A few states allow it, and it can be fast, but connecting later raises hard questions."},
+    {"at": "00:26:23", "title": "Better policy", "summary": "Long-term contracts, detailed cost allocation, federal action and private competition."},
+    {"at": "00:29:39", "title": "Community questions", "summary": "Behind-the-meter power, the chance of lower bills, climate costs, noise and cost causation."}
+  ],
+  "claims": [
+    {
+      "text": "A US utility rate case has two steps: the state regulator decides how much money the utility may collect in total, covering expenses plus a return on its investments, and then how customers share that amount.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:02:08",
+      "quote": "there's basically two steps to a rate case",
+      "concepts": ["General Rate Case", "Revenue Requirement", "Public Utility Commission"],
+      "confidence": "high"
+    },
+    {
+      "text": "Traditional utility rates spread the cost of new plants and lines over all customers by formula, which fails when a single gigawatt-scale data center can cause billions of dollars of infrastructure spending.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:04:12",
+      "quote": "there is a single customer that's one of these giant gigawatt scale facilities that can drive billions of dollars in infrastructure costs",
+      "concepts": ["Cost Shifting", "Large Load", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulators should not look for a better way to share data center costs; they should isolate those costs and assign all of them directly to the data center.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:05:14",
+      "quote": "can we isolate those costs and assign them all directly to the data center",
+      "concepts": ["Cost Causation", "Large Load Tariff", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The White House pledge that companies and politicians signed on data center power costs is performative; accountability comes from tariffs and contracts reviewed by state and sometimes federal regulators.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:07:33",
+      "quote": "these sort of White House pledges are performative. They don't mean anything",
+      "concepts": ["Large Load Tariff", "Public Utility Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AEP in Ohio was a first mover when it proposed a separate rate class for data centers in 2024, which gives regulators a way to hold that class responsible for its own share of system costs.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:07:33",
+      "quote": "they put forward a proposal in 2024 to actually create a new class of rate payers, a data center rate class",
+      "concepts": ["Large Load Tariff", "Cost Causation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Responsibility for protecting ratepayers lies mainly with utilities and their regulators, not with tech companies, because the utility writes the contracts and tariffs and files them.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:08:36",
+      "quote": "it's the utility that has sort of the pen on these contracts and on these tariffs",
+      "concepts": ["Large Load Tariff", "Public Utility Commission"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities and data centers mostly want the same thing, new load and fast construction, but they split when a data center could get power sooner from a private developer and state monopoly rules stop it.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:09:46",
+      "quote": "We have some pretty strong monopoly protections in many states that can prevent a data center from going outside the utility system",
+      "concepts": ["Natural Monopoly", "Off-Grid Data Center", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Many contracts between utilities and data centers are filed under seal, so the public cannot see their terms, although ratepayer advocates can often review them under a protective order.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:12:00",
+      "quote": "deals are filed under seal between a utility and a data center",
+      "concepts": ["Large Load Tariff", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "In August 2026 the Louisiana Public Service Commission held a hearing on whether to make Meta say more about how much electricity its giant data center will use.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:12:00",
+      "quote": "whether or not the Public Service Commission will compel Meta to provide more information",
+      "concepts": ["Hyperscale Data Center", "Public Utility Commission"],
+      "confidence": "high"
+    },
+    {
+      "text": "In the 1950s and 1960s a new power plant was cheaper than the existing fleet, so new demand lowered average costs; today new infrastructure is expensive, so shared costs from new load probably raise everyone's rates.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:16:19",
+      "quote": "a utility building a new power plant, you could actually lower the costs for everyone",
+      "concepts": ["Large Load Rate Impact", "Cost Shifting"],
+      "confidence": "high"
+    },
+    {
+      "text": "Discounted industrial rates were justified by lasting local jobs, and it is not clear that data centers create many jobs once construction ends.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:17:29",
+      "quote": "it's not clear that these are, you know, real, real job creators",
+      "concepts": ["Cross-Subsidization", "Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Some US utilities see their load rising by 30, 40, 50 or even 100 percent because of data centers alone, a scale that old economic development discounts were not made for.",
+      "kind": "number",
+      "speaker": "Ari Peskoe",
+      "at": "00:18:32",
+      "quote": "there are some utilities now that are seeing their loads with these new data centers increase by 30, 40, 50, 100%",
+      "concepts": ["Load Growth", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "High-voltage transmission is the big data center cost that is still shared by everyone: utilities are building tens of billions of dollars of projects for data centers, and for the most part all customers pay.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:19:39",
+      "quote": "the big one that we're still socializing for the most part is the high voltage transmission system",
+      "concepts": ["Transmission Cost Allocation", "Cost Shifting"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Costs of a utility's local transmission projects are split by a state formula based on how much energy each customer class uses, even if a data center is the only reason for the project.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:20:52",
+      "quote": "even if the only reason utility is expanding the system is because of a data center, we're still beholden to that old way",
+      "concepts": ["Transmission Cost Allocation", "Cost Causation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Utah and West Virginia have passed laws that allow off-grid data centers outside the utility system, and Texas already allowed them; many of these projects expect to be off-grid at least at first.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:21:55",
+      "quote": "Utah, West Virginia have kind of allowed this sort of off grid",
+      "concepts": ["Off-Grid Data Center", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center cases take regulators' limited time and staff away from other work, such as grid-enhancing technologies and local grid improvements.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:25:11",
+      "quote": "a lot of those resources right now are going to issues related to data centers",
+      "concepts": ["Public Utility Commission", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "If a utility builds for a data center that never arrives, it may ask regulators to charge everyone; long-term contracts signed before construction protect the public, and a number of states have made progress on them.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:26:23",
+      "quote": "the data center never materializes",
+      "concepts": ["Stranded Cost", "Minimum Billing Demand", "Large Load Tariff"],
+      "confidence": "high"
+    },
+    {
+      "text": "What data centers pay under their contracts is often picked out of the air, for example 80 percent of a charge from an earlier cost allocation, and does not reflect how the new load changes the system.",
+      "kind": "opinion",
+      "speaker": "Ari Peskoe",
+      "at": "00:27:28",
+      "quote": "the amount that these data centers are paying is often kind of picked out of the air",
+      "concepts": ["Minimum Billing Demand", "Large Load Tariff", "Cost Causation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Private contracts between data centers and power plant or line developers would protect the public, because only a utility can put costs on everyone's bill, but monopoly rules defended by utilities block this in many states.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:28:32",
+      "quote": "the utility has the unique ability to put the costs on everyone's bill",
+      "concepts": ["Natural Monopoly", "Cost Shifting", "Off-Grid Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers can lower other customers' transmission rates only if they pay the full cost of the upgrades they cause and also their share of the existing system; Peskoe says this is not happening so far.",
+      "kind": "mechanism",
+      "speaker": "Ari Peskoe",
+      "at": "00:31:43",
+      "quote": "you're going to pay for the full cost of all of those upgrades",
+      "concepts": ["Large Load Rate Impact", "Cost Causation", "Transmission Cost Allocation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center demand is driving more gas-fired generation and keeping or bringing back old coal and oil plants, which adds greenhouse gas emissions and other environmental costs.",
+      "kind": "fact",
+      "speaker": "Ari Peskoe",
+      "at": "00:32:43",
+      "quote": "we're seeing a surge of natural gas fire generation due to data centers",
+      "concepts": ["Data Center", "Stay-Open Order"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Planned IT capacity of Meta's Hyperion data center, as cited by the host", "value": "5", "unit": "GW", "as_of": "2026-08", "region": "Louisiana", "speaker": "Matt Chester", "at": "00:03:12"},
+    {"metric": "Cost of the Hyperion project, as cited by the host", "value": "50", "unit": "$ billion", "as_of": "2026-08", "region": "Louisiana", "speaker": "Matt Chester", "at": "00:03:12"},
+    {"metric": "Hyperion demand compared with total demand of New Orleans", "value": "5 to 6", "unit": "times", "as_of": "2026-08", "region": "Louisiana", "speaker": "Matt Chester", "at": "00:03:12"},
+    {"metric": "Electricity rate increase in Los Angeles from 2019 to 2024, as cited by the host", "value": "30", "unit": "percent", "as_of": "2024", "region": "Los Angeles", "speaker": "Matt Chester", "at": "00:03:12"},
+    {"metric": "Signers of the White House pledge on data center power costs", "value": "more than 200", "unit": "companies and politicians", "as_of": "2026-08", "region": "United States", "speaker": "Matt Chester", "at": "00:06:27"},
+    {"metric": "Load increase at some utilities from data centers alone", "value": "30 to 100", "unit": "percent", "as_of": "2026-08", "region": "United States", "speaker": "Ari Peskoe", "at": "00:18:32"},
+    {"metric": "Transmission projects needed because of data centers", "value": "tens of", "unit": "$ billion", "as_of": "2026-08", "region": "United States", "speaker": "Ari Peskoe", "at": "00:19:39"},
+    {"metric": "Peskoe's example of what a data center contract might charge", "value": "80", "unit": "percent of a set charge", "as_of": "2026-08", "region": "United States", "speaker": "Ari Peskoe", "at": "00:27:28"}
+  ],
+  "mental_models": [
+    {
+      "name": "Pay twice so that others pay less",
+      "explanation": "A new large customer helps others only if it covers both the upgrades it causes and a share of the existing system. The first payment holds others harmless, the second lowers their share. With the first missing, bills can rise.",
+      "speaker": "Ari Peskoe",
+      "at": "00:31:43"
+    },
+    {
+      "name": "Is new supply cheaper or dearer than the old fleet?",
+      "explanation": "When new plants cost less than the average, growth lowers bills and a discount for new load can pay off. When they cost more, the same discount becomes a transfer from existing customers.",
+      "speaker": "Ari Peskoe",
+      "at": "00:16:19"
+    },
+    {
+      "name": "Protection against default is not cost allocation",
+      "explanation": "Long contracts signed before construction protect the public if a data center does not show up. They do not show that a data center that does show up pays what it costs. Those are two separate checks.",
+      "speaker": "Ari Peskoe",
+      "at": "00:27:28"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Value of voluntary pledges on data center costs",
+      "position": "Pledges are theater with no legal force and show that utilities failed to act two or three years earlier.",
+      "against": "The White House and the companies that signed the ratepayer pledge",
+      "speaker": "Ari Peskoe",
+      "at": "00:06:27"
+    },
+    {
+      "topic": "Discounted rates to attract data centers",
+      "position": "The old model of letting other customers subsidize a large plant does not fit, because new supply raises costs and the load is far larger.",
+      "against": "The practice of using utility rates as an economic development tool",
+      "speaker": "Ari Peskoe",
+      "at": "00:18:32"
+    },
+    {
+      "topic": "Whether data centers already lower other customers' bills",
+      "position": "It is possible with the right rate structure, but it is not happening.",
+      "against": "Some data center companies that say they reduce bills for others",
+      "speaker": "Ari Peskoe",
+      "at": "00:30:41"
+    }
+  ],
+  "concepts": [
+    "General Rate Case", "Revenue Requirement", "Public Utility Commission", "Cost Causation", "Cost Shifting",
+    "Cross-Subsidization", "Large Load", "Large Load Tariff", "Large Load Rate Impact", "Data Center",
+    "Hyperscale Data Center", "Off-Grid Data Center", "Co-Location", "Transmission Cost Allocation", "Stranded Cost",
+    "Minimum Billing Demand", "Natural Monopoly", "Speed to Power", "Load Growth", "Grid-Enhancing Technology",
+    "Stay-Open Order"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {"name": "Ari Peskoe", "kind": "person"},
+    {"name": "Matt Chester", "kind": "person"},
+    {"name": "Harvard Law School", "kind": "organization"},
+    {"name": "American Electric Power", "kind": "company"},
+    {"name": "Meta Platforms", "kind": "company"},
+    {"name": "DTE Energy", "kind": "company"},
+    {"name": "Louisiana Public Service Commission", "kind": "agency"},
+    {"name": "AEP Ohio Data Center Tariff", "kind": "law"},
+    {"name": "Ratepayer Protection Pledge", "kind": "law"}
+  ],
+  "references": [
+    {"kind": "other", "title": "New York Times article on the White House data center pledge", "author": "The New York Times", "at": "00:06:27"}
+  ],
+  "open_questions": [
+    "Which states tie data center contracts to a new cost study, and not to a fixed percentage of an old charge?",
+    "Will FERC or regional grid operators assign transmission built for data centers to those customers?",
+    "Will Louisiana regulators make Meta disclose the expected power use of its data center?",
+    "What backup service do off-grid data centers need when they later connect, and who sets its price?",
+    "Is there a utility where a data center pays for both upgrades and its share of the existing system, and did other bills fall?"
+  ]
+}

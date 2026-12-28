@@ -1,0 +1,310 @@
+{
+  "episode_id": "politico-energy-2026-03-20-inside-the-proposal-that-could-reshape",
+  "one_liner": "A draft NRC rule, as reported by E&E News, would drop the principle of keeping radiation as low as reasonably achievable and rely on dose limits; nobody has measured how much money or time that would save.",
+  "summary": "Nirmal Mulaikal interviews AJ Camacho of POLITICO's E&E News about a draft rule inside the Nuclear Regulatory Commission. Since the 1970s regulators have assumed that no level of radiation is safe, which leads to ALARA, the duty to keep exposure as low as reasonably achievable after weighing economic and social factors. The science on low doses is unsettled: some evidence shows harm, some none and some even benefit. The agency uses a rule of thumb of about $7,100 per unit of radiation per person to judge whether a further cut is worth it. The chairman has confirmed that a draft exists but not what it says. Camacho's reporting describes four changes. ALARA and the assumption behind it would go, leaving the annual limits as the main protection. Workers could carry unused dose into the next year. The hourly limit would end. The limit for caregivers of radiation patients would rise tenfold. The aim is cheaper and faster reactors, and he expects most people would agree there will be some effect, but its size is unknown because no comprehensive study of ALARA's cost exists. Startups may gain more than Westinghouse, whose designs were developed under the present system. Republicans are generally supportive and Democrats more skeptical, though Representative Jake Auchincloss questions ALARA. Most health physicists he spoke to say not to panic, since the limits themselves stay, but a large study is still running, and even some critics of ALARA are wary of changing the rules now.",
+  "why_it_matters": "ALARA is often named as a cost driver for US nuclear plants, and this episode sets out what would change and what is not known: the draft had not been published, its savings had not been measured, and the health evidence at low doses is still being collected. Anyone using ALARA repeal in a cost forecast should treat the saving as an assumption. The account rests on one reporter's sources.",
+  "signal": 3,
+  "pillars": [
+    "regulation-institutions",
+    "generation",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "AJ Camacho",
+      "role": "Reporter",
+      "org": "POLITICO's E&E News"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:11",
+      "title": "What ALARA is",
+      "summary": "The principle, the unsettled science behind it and the cost test used to apply it."
+    },
+    {
+      "at": "00:04:16",
+      "title": "What the draft rule would change",
+      "summary": "Four changes: no ALARA, a carry-over for worker doses, no hourly limit and a higher caregiver limit."
+    },
+    {
+      "at": "00:06:23",
+      "title": "Would it make reactors cheaper",
+      "summary": "Many anecdotes and no full cost study; the gain may depend on the type of company."
+    },
+    {
+      "at": "00:08:27",
+      "title": "Congress and public health",
+      "summary": "Party positions, an exception among Democrats, and health experts who urge calm but caution."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ALARA requires radiation exposure to be kept as low as reasonably achievable, taking economic and social factors into account; it follows from the regulators' assumption since the 1970s that no level of radiation is safe.",
+      "kind": "mechanism",
+      "speaker": "AJ Camacho",
+      "at": "00:02:11",
+      "quote": "once you assume, as regulators do, that there is no safe level of radiation, Alara is the natural result",
+      "concepts": [
+        "As Low As Reasonably Achievable",
+        "Linear No-Threshold Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Evidence on the health effect of low radiation doses is mixed, with some studies showing harm, some no effect and some even a benefit, and US regulators chose to err on the conservative side.",
+      "kind": "fact",
+      "speaker": "AJ Camacho",
+      "at": "00:02:11",
+      "quote": "regulators decided back in the 1970s and since to err on the conservative side",
+      "concepts": [
+        "Linear No-Threshold Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The NRC applies ALARA with a rule of thumb of about $7,100 per unit of radiation per person: a measure that costs more than that to avoid one unit is probably not worth it, and one that costs less probably is.",
+      "kind": "number",
+      "speaker": "AJ Camacho",
+      "at": "00:03:13",
+      "quote": "a rule of thumb at about $7,100 today per unit of radiation per person",
+      "concepts": [
+        "As Low As Reasonably Achievable"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In March 2026 the NRC chairman confirmed that he and the commissioners had a draft rule on the future of ALARA before them but did not confirm its contents; the details come from E&E News reporting.",
+      "kind": "fact",
+      "speaker": "AJ Camacho",
+      "at": "00:04:16",
+      "quote": "he and the commissioners had a draft rule for Alara's fate on their desk, but he did not confirm the contents",
+      "concepts": [
+        "As Low As Reasonably Achievable"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The draft NRC rule would remove ALARA and the idea that any amount of radiation is harmful, turning a two-tier system into one where the annual dose limit is close to the only test.",
+      "kind": "mechanism",
+      "speaker": "AJ Camacho",
+      "at": "00:04:16",
+      "quote": "the radiation protection would be pretty much just down to the annual dose limits",
+      "concepts": [
+        "As Low As Reasonably Achievable",
+        "Linear No-Threshold Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under the draft, a nuclear worker with a 5 rem annual limit could bank unused dose: someone who received 3 rem in one year could receive up to 7 rem in the next.",
+      "kind": "mechanism",
+      "speaker": "AJ Camacho",
+      "at": "00:05:20",
+      "quote": "if I was at three REM one year, the next year I can actually go up to seven REM",
+      "concepts": [
+        "As Low As Reasonably Achievable"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The draft would also end the hourly dose limit and raise the limit for people caring for radiation therapy patients tenfold; Camacho reports little concern about either change.",
+      "kind": "fact",
+      "speaker": "AJ Camacho",
+      "at": "00:05:20",
+      "quote": "it increases by tenfold the caregiver radiation dose limit",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Industry has many stories about the cost of ALARA, such as being told to add shielding or respirators when workers are already under the limit, but no comprehensive study has measured what it costs.",
+      "kind": "fact",
+      "speaker": "AJ Camacho",
+      "at": "00:07:26",
+      "quote": "there's never really been a comprehensive study that says what the costs are",
+      "concepts": [
+        "As Low As Reasonably Achievable"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Dropping ALARA would probably cut the cost and time of building reactors to some extent, Camacho says, but whether the effect is dramatic or minimal is hard to say.",
+      "kind": "opinion",
+      "speaker": "AJ Camacho",
+      "at": "00:08:27",
+      "quote": "whether this is going to be a dramatic reduction in cost and timelines or whether it's going to be pretty minimal, it's hard to say",
+      "concepts": [
+        "As Low As Reasonably Achievable"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Startups that have not built a reactor may gain more from ALARA repeal than Westinghouse, which developed its designs and operations around the present rule and may not find a change worthwhile.",
+      "kind": "opinion",
+      "speaker": "AJ Camacho",
+      "at": "00:08:27",
+      "quote": "if you're a startup who hasn't even built your first reactor, this might be more appealing",
+      "concepts": [
+        "As Low As Reasonably Achievable",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If low doses do prove harmful, weaker protection could also cost the industry money through fewer available workers and more compensation claims.",
+      "kind": "mechanism",
+      "speaker": "AJ Camacho",
+      "at": "00:07:26",
+      "quote": "that leads to lower manpower, that leads to more workers' compensation and things like that",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Republicans in Congress generally support dropping ALARA and Democrats tend to see its cost as the price of protecting people, but Democratic Representative Jake Auchincloss of Massachusetts is very skeptical of the principle.",
+      "kind": "fact",
+      "speaker": "AJ Camacho",
+      "at": "00:09:28",
+      "quote": "he is very skeptical of Alara",
+      "concepts": [
+        "As Low As Reasonably Achievable"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most health physicists Camacho spoke to said not to panic: harm becomes clear at about 10 rem in a lifetime, a level the public is very unlikely to reach under the dose limits, though he adds that the health effect is really not known.",
+      "kind": "fact",
+      "speaker": "AJ Camacho",
+      "at": "00:09:28",
+      "quote": "The clear connection where radiation starts to have a negative impact on your health is about 10 REM in a lifetime",
+      "concepts": [
+        "Linear No-Threshold Model"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A study of one million people is still under way and could change the answer on low doses in a few years, which is why even some critics of ALARA are wary of changing the rule now.",
+      "kind": "fact",
+      "speaker": "AJ Camacho",
+      "at": "00:10:36",
+      "quote": "even folks who think that Alara was flawed are a little bit weary about these changes being implemented",
+      "concepts": [
+        "Linear No-Threshold Model"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "NRC rule-of-thumb value for avoiding one unit of radiation dose per person",
+      "value": "about 7,100",
+      "unit": "dollars",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "AJ Camacho",
+      "at": "00:03:13"
+    },
+    {
+      "metric": "Annual dose limit for nuclear workers",
+      "value": "5",
+      "unit": "rem",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "AJ Camacho",
+      "at": "00:05:20"
+    },
+    {
+      "metric": "Increase in the caregiver dose limit under the draft rule",
+      "value": "10",
+      "unit": "times",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "AJ Camacho",
+      "at": "00:05:20"
+    },
+    {
+      "metric": "Lifetime dose at which harm to health becomes clear, per health physicists",
+      "value": "about 10",
+      "unit": "rem",
+      "as_of": "2026-03",
+      "region": null,
+      "speaker": "AJ Camacho",
+      "at": "00:09:28"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ceiling versus ceiling plus effort",
+      "explanation": "A limit says when you are in trouble. A second tier asks for more reduction whenever it is economically and socially reasonable. Without the second tier only the ceiling remains: above it is a violation, and anything below it is acceptable.",
+      "speaker": "AJ Camacho",
+      "at": "00:04:16"
+    },
+    {
+      "name": "Deregulation may help newcomers more than incumbents",
+      "explanation": "Firms that built designs and habits around a rule may not gain from its removal because changing costs money too. Firms that have not built anything can design for the new rule from the start.",
+      "speaker": "AJ Camacho",
+      "at": "00:08:27"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether ALARA should be repealed",
+      "position": "Auchincloss, as reported by Camacho, thinks repeal or strong reconsideration could be good because easier nuclear construction would help cut emissions.",
+      "against": "The typical Democratic view that ALARA's cost is the cost of protecting people",
+      "speaker": "AJ Camacho",
+      "at": "00:09:28"
+    }
+  ],
+  "concepts": [
+    "As Low As Reasonably Achievable",
+    "Linear No-Threshold Model",
+    "Small Modular Reactor"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Ho Nieh",
+      "kind": "person"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Jake Auchincloss",
+      "kind": "person"
+    },
+    {
+      "name": "AJ Camacho",
+      "kind": "person"
+    },
+    {
+      "name": "Nirmal Mulaikal",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Million Person Study of low-dose radiation health effects",
+      "author": null,
+      "at": "00:10:36"
+    },
+    {
+      "kind": "other",
+      "title": "E&E News reporting by Nico Portuondo on lawmakers' views of ALARA",
+      "author": "Nico Portuondo",
+      "at": "00:08:27"
+    }
+  ],
+  "open_questions": [
+    "How much would removing ALARA save on a new reactor or a refueling outage? No comprehensive study exists.",
+    "Will the commission adopt the draft as described, including the carry-over of unused worker dose?",
+    "Would established reactor owners change designs or outage practice if ALARA ended?",
+    "What will the million-person study show about low doses, and could it force the rule to change again?"
+  ]
+}

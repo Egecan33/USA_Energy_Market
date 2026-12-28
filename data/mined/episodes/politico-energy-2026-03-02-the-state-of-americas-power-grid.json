@@ -1,0 +1,524 @@
+{
+  "episode_id": "politico-energy-2026-03-02-the-state-of-americas-power-grid",
+  "one_liner": "EEI chief Drew Maloney argues that rising power bills are a state-by-state problem centered on PJM, and that regulated utilities can serve data centers under large load agreements that protect other customers.",
+  "summary": "Zack Colman presses Drew Maloney, who heads the Edison Electric Institute, the trade group for investor-owned utilities, on bills, data centers and federal policy. Maloney's main argument is that there is no single national price problem. He cites a study EEI did with Charles River Associates: 68% of states kept power prices below inflation, and data centers have not raised costs outside the mid-Atlantic. Where prices rose, he gives local causes: wildfires and net metering in California, too little gas pipeline capacity in the Northeast, and a shortage of new generation in PJM, where utilities own only wires. Colman objects that PJM is the country's most populated grid region. On data centers, Maloney points to large load agreements, passed in 19 states and pending in nine, that are meant to keep costs and stranded assets away from other customers. He reads the White House ratepayer pledge broadly: bringing your own power can mean buying it as well as building it, and most data centers want the reliability of the grid. Colman counters with 56 GW of planned off-grid data centers; Maloney replies that utilities have already connected 31 GW. He is not worried about federal overreach, expects states to keep regulating retail service and expects FERC to concentrate on fixing PJM, and he backs keeping existing coal plants open longer because of load growth. Asked if tech companies are killing the utility model, he says this will be remembered as a building period for regulated utilities. He does not say directly whether the president addressed the pain of higher bills, or why utilities did not sign the pledge.",
+  "why_it_matters": "This is the utility lobby's position in early 2026 in its own words, and it shows which arguments its members will take to state commissions: averages by state, local causes and data center savings claims. The study, the savings figures and the request to build generation in PJM all come from parties with a stake in the outcome.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "demand-load-growth",
+    "regulation-institutions",
+    "utilities-finance",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Drew Maloney",
+      "role": "President and CEO",
+      "org": "Edison Electric Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:08",
+      "title": "Are prices up or down",
+      "summary": "Maloney answers national price figures with a state-by-state study commissioned from Charles River Associates."
+    },
+    {
+      "at": "00:03:18",
+      "title": "Regional causes",
+      "summary": "Wildfires and net metering, missing pipelines and missing generation each explain a different region."
+    },
+    {
+      "at": "00:05:23",
+      "title": "Is the grid old",
+      "summary": "Maloney defends the grid with storm recovery and investment figures."
+    },
+    {
+      "at": "00:08:33",
+      "title": "Large load agreements and the pledge",
+      "summary": "State agreements and company deals are offered as proof that data centers can pay their way."
+    },
+    {
+      "at": "00:12:51",
+      "title": "Do data centers raise costs",
+      "summary": "The EEI study says no, except in the mid-Atlantic, which Colman notes is the largest grid region."
+    },
+    {
+      "at": "00:14:59",
+      "title": "Bring your own power and off-grid plants",
+      "summary": "Maloney expects most data centers to stay on the grid despite a large off-grid pipeline."
+    },
+    {
+      "at": "00:19:16",
+      "title": "Federal and state roles",
+      "summary": "He expects state regulation to continue, FERC to focus on PJM, and older plants to run longer."
+    },
+    {
+      "at": "00:21:21",
+      "title": "Affordability and the utility model",
+      "summary": "He argues that electricity takes a small share of spending and that the regulated model fits the moment."
+    }
+  ],
+  "claims": [
+    {
+      "text": "68% of US states have kept electricity prices below inflation, according to a study by Charles River Associates for the Edison Electric Institute, which Maloney uses to argue that high bills are a regional rather than a national problem.",
+      "kind": "number",
+      "speaker": "Drew Maloney",
+      "at": "00:01:08",
+      "quote": "68% of the states in the country have kept their prices below inflation",
+      "concepts": [
+        "Average Retail Price",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power price pressure has different causes by region, in EEI's account: wildfire costs and net metering in California, too little gas pipeline capacity in the Northeast, and a lack of new generation in the restructured mid-Atlantic.",
+      "kind": "mechanism",
+      "speaker": "Drew Maloney",
+      "at": "00:03:18",
+      "quote": "they just don't have the pipeline capacity to get more gas into the system",
+      "concepts": [
+        "Net Energy Metering",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's core problem is that nobody is building new generation there, and EEI's member utilities say they are ready to build it if states agree.",
+      "kind": "opinion",
+      "speaker": "Drew Maloney",
+      "at": "00:02:15",
+      "quote": "the challenge in PJM is nobody's building new generation",
+      "concepts": [
+        "Resource Adequacy",
+        "Investor-Owned Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EEI supports an all of the above mix and expects solar with batteries to be part of new supply alongside natural gas; asked about the president's view that solar is expensive, Maloney says only that the best resource depends on the state.",
+      "kind": "opinion",
+      "speaker": "Drew Maloney",
+      "at": "00:05:23",
+      "quote": "I think that is going to be a component of what we see",
+      "concepts": [
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers have not raised power costs in most places where they have been built, according to EEI's Charles River study, apart from the generation-constrained mid-Atlantic; Colman notes that this is the country's most populated grid region.",
+      "kind": "fact",
+      "speaker": "Drew Maloney",
+      "at": "00:12:51",
+      "quote": "it hasn't been driving costs, other than in this mid-Atlantic area",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By March 2026 19 states had passed large load agreements or rules meant to protect other customers from data center costs, and another nine had them pending, by Maloney's count.",
+      "kind": "number",
+      "speaker": "Drew Maloney",
+      "at": "00:08:33",
+      "quote": "I think 19 states have already passed these sort of large load agreements",
+      "concepts": [
+        "Large Load Tariff",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility deals with data centers are being presented as customer savings: Maloney cites a $10 billion Amazon project in Mississippi said to avoid $700 million in future costs, and a Louisiana project said to save customers $650 million over 15 years.",
+      "kind": "number",
+      "speaker": "Drew Maloney",
+      "at": "00:09:34",
+      "quote": "is gonna save customers $650 million over 15 years",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Large Load Tariff"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "State regulators and utilities plan large load agreements so that other customers are not left paying stranded costs if a data center fails.",
+      "kind": "mechanism",
+      "speaker": "Drew Maloney",
+      "at": "00:10:37",
+      "quote": "if a data center doesn't make it, that the customers aren't less left with this stranded cost",
+      "concepts": [
+        "Stranded Cost",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bringing your own power under the White House ratepayer pledge can mean buying electricity as well as building a plant, and most data center companies EEI talks to want grid service because the grid covers plant outages.",
+      "kind": "opinion",
+      "speaker": "Drew Maloney",
+      "at": "00:14:59",
+      "quote": "bring your own means a lot of different things. Bring could be building, it's buying",
+      "concepts": [
+        "Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 56 GW of off-grid data centers were in development in early 2026, according to Cleanview, against 31 GW that Maloney says utilities had already connected to the grid.",
+      "kind": "number",
+      "speaker": "Zack Colman",
+      "at": "00:16:02",
+      "quote": "there's 56 gigawatts of off-grid data centers in the pipeline according to CleanView",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers now put speed first and will take power off the grid if utilities cannot serve them quickly, which Colman presents as a threat to the utility business model.",
+      "kind": "opinion",
+      "speaker": "Zack Colman",
+      "at": "00:17:06",
+      "quote": "They think speed to power is the number one priority",
+      "concepts": [
+        "Speed to Power",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities did not sign the White House ratepayer protection pledge, which was made between tech companies and the White House; asked why, Maloney pointed to constant contact with the administration.",
+      "kind": "fact",
+      "speaker": "Zack Colman",
+      "at": "00:18:16",
+      "quote": "why is it not utilities also signing this pledge?",
+      "concepts": [
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Department of Energy announced a $26 billion loan guarantee for Southern Company shortly before this March 2, 2026 episode, which Maloney believes is the largest ever to a regulated utility and says will save customers in Georgia and Alabama $7 billion.",
+      "kind": "number",
+      "speaker": "Drew Maloney",
+      "at": "00:18:16",
+      "quote": "I think it's the largest loan to a regulated utility in history of $26 billion",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EEI is not worried about FERC's large load rulemaking taking over state authority: Maloney expects retail service to stay under state regulation and FERC to focus on fixing PJM.",
+      "kind": "forecast",
+      "speaker": "Drew Maloney",
+      "at": "00:20:19",
+      "quote": "I think FERC will end up focusing on is fixing the markets that are not working",
+      "concepts": [
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The utility trade group supports keeping existing plants, including coal units due to retire, open longer because load growth has changed since the retirement decisions were made, though Maloney says each plant is different.",
+      "kind": "opinion",
+      "speaker": "Drew Maloney",
+      "at": "00:21:21",
+      "quote": "if we can extend the life of existing generation longer, then we should be doing that",
+      "concepts": [
+        "Stay-Open Order",
+        "Planned Coal Retirement",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US investor-owned utilities are investing about $200 billion a year in the grid, and Maloney expects that investment to continue over the next ten years.",
+      "kind": "number",
+      "speaker": "Drew Maloney",
+      "at": "00:06:28",
+      "quote": "200 billion dollars a year in that in the grid to make sure it works",
+      "concepts": [
+        "Investor-Owned Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electricity takes 1.3 cents of each dollar a household spends, which EEI calls a historic low over about 20 years, against about 16 cents for health care.",
+      "kind": "number",
+      "speaker": "Drew Maloney",
+      "at": "00:22:23",
+      "quote": "1.3 cents of your energy wallet is dedicated to electricity",
+      "concepts": [
+        "Electricity Burden",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of states with electricity prices kept below inflation, EEI study",
+      "value": "68",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Maloney",
+      "at": "00:01:08"
+    },
+    {
+      "metric": "Annual grid investment by EEI's industry",
+      "value": "200",
+      "unit": "billion $/year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Maloney",
+      "at": "00:06:28"
+    },
+    {
+      "metric": "New customers connected each day",
+      "value": "3,200",
+      "unit": "customers/day",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Maloney",
+      "at": "00:07:32"
+    },
+    {
+      "metric": "States that have passed large load agreements, with nine more pending",
+      "value": "19",
+      "unit": "states",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Drew Maloney",
+      "at": "00:08:33"
+    },
+    {
+      "metric": "Claimed customer savings from a Louisiana data center over 15 years",
+      "value": "650",
+      "unit": "million $",
+      "as_of": "2026",
+      "region": "Louisiana",
+      "speaker": "Drew Maloney",
+      "at": "00:09:34"
+    },
+    {
+      "metric": "Off-grid data centers in the development pipeline, Cleanview",
+      "value": "56",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Zack Colman",
+      "at": "00:16:02"
+    },
+    {
+      "metric": "Data center load connected by utilities",
+      "value": "31",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Drew Maloney",
+      "at": "00:16:02"
+    },
+    {
+      "metric": "DOE loan guarantee to Southern Company",
+      "value": "26",
+      "unit": "billion $",
+      "as_of": "2026-03",
+      "region": "Georgia and Alabama",
+      "speaker": "Drew Maloney",
+      "at": "00:18:16"
+    },
+    {
+      "metric": "Claimed customer savings from the Southern Company loan",
+      "value": "7",
+      "unit": "billion $",
+      "as_of": "2026-03",
+      "region": "Georgia and Alabama",
+      "speaker": "Drew Maloney",
+      "at": "00:19:16"
+    },
+    {
+      "metric": "Share of household spending that goes to electricity",
+      "value": "1.3",
+      "unit": "cents per dollar",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Maloney",
+      "at": "00:22:23"
+    },
+    {
+      "metric": "Share of customers restored within seven days after Winter Storm Fern",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Southeast and mid-Atlantic",
+      "speaker": "Drew Maloney",
+      "at": "00:06:28"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "There is no national power price",
+      "explanation": "Split a national rate trend by region and look for the local cost driver, such as wildfire, pipelines or generation shortage, before choosing a remedy. The limit of the method is that a count of states ignores how many people live in each.",
+      "speaker": "Drew Maloney",
+      "at": "00:03:18"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "States will keep the main role in regulating service to large loads, despite the FERC rulemaking requested by the Department of Energy.",
+      "speaker": "Drew Maloney",
+      "at": "00:20:19",
+      "quote": "I think that will continue. I don't think that's going to change",
+      "deadline": null
+    },
+    {
+      "text": "FERC will direct its large load effort mainly at fixing markets that do not work, above all PJM.",
+      "speaker": "Drew Maloney",
+      "at": "00:20:19",
+      "quote": "I think FERC will end up focusing on is fixing the markets that are not working",
+      "deadline": null
+    },
+    {
+      "text": "Data centers that build their own plants will ultimately still want a grid connection for reliability.",
+      "speaker": "Drew Maloney",
+      "at": "00:16:02",
+      "quote": "I think they're gonna want that reliability to still be connected to the grid at the end of the day",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers will leave the grid",
+      "position": "Data center companies want grid reliability and fuel diversity, so off-grid plants will be a minority.",
+      "against": "Zack Colman's reading of the 56 GW off-grid pipeline and the White House pledge as a threat to utilities",
+      "speaker": "Drew Maloney",
+      "at": "00:16:02"
+    },
+    {
+      "topic": "Whether power costs are a national problem",
+      "position": "Most states have kept prices below inflation, so the issue is regional.",
+      "against": "Zack Colman's point that national residential rates are up and that the exception, PJM, is the most populated grid region",
+      "speaker": "Drew Maloney",
+      "at": "00:02:15"
+    },
+    {
+      "topic": "State of the grid",
+      "position": "The grid has met every past need and held up in recent storms.",
+      "against": "President Trump's description of the grid as old and unable to handle new demand",
+      "speaker": "Drew Maloney",
+      "at": "00:05:23"
+    }
+  ],
+  "concepts": [
+    "Average Retail Price",
+    "Energy Affordability",
+    "Electricity Burden",
+    "Net Energy Metering",
+    "Investor-Owned Utility",
+    "Resource Adequacy",
+    "Data Center",
+    "Large Load Tariff",
+    "Large Load Rate Impact",
+    "Large Load Interconnection",
+    "Stranded Cost",
+    "Behind-the-Meter Generation",
+    "Off-Grid Data Center",
+    "Speed to Power",
+    "Federal Loan Guarantee",
+    "Stay-Open Order",
+    "Planned Coal Retirement",
+    "Load Growth",
+    "Hybrid Power Plant"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Edison Electric Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Charles River Associates",
+      "kind": "organization"
+    },
+    {
+      "name": "Cleanview",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "Entergy",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Ratepayer Protection Pledge",
+      "kind": "law"
+    },
+    {
+      "name": "Large Load Interconnection Rulemaking",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Fern",
+      "kind": "event"
+    },
+    {
+      "name": "Drew Maloney",
+      "kind": "person"
+    },
+    {
+      "name": "Zack Colman",
+      "kind": "person"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Study of electricity costs by state and data center effects (title not given on air)",
+      "author": "Charles River Associates for the Edison Electric Institute",
+      "at": "00:01:08"
+    },
+    {
+      "kind": "dataset",
+      "title": "Tracker of data center development",
+      "author": "Cleanview",
+      "at": "00:16:02"
+    }
+  ],
+  "open_questions": [
+    "What share of customers, rather than states, saw electricity prices rise faster than inflation in the EEI study period?",
+    "How are the customer savings claimed for the Mississippi and Louisiana data centers calculated, and who checks them?",
+    "What would states in PJM require before letting wires-only utilities own generation again?",
+    "How much of the 56 GW off-grid pipeline will be built without a later grid connection?"
+  ]
+}

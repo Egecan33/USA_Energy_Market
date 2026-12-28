@@ -1,0 +1,532 @@
+{
+  "episode_id": "green-giants-2026-07-10-building-the-power-behind-ai-nuclear",
+  "one_liner": "Todd Zabelle argues that nuclear for AI is a project delivery problem: schedules and spending-based progress hide failure, and small reactors still need sites, fuel, buffering and elite labor that are not in place.",
+  "summary": "Wes Ashworth interviews Todd Zabelle, founder of Strategic Project Solutions and the Project Production Institute and author of Built to Fail. Zabelle starts with why large projects fail. The industry writes a schedule years ahead, controls to it, and measures progress by money spent, so $80 spent of $100 counts as 80% complete. Operations science says that more work in process and higher utilization make projects slower, yet incentives reward starting more work. A schedule only states demand; the production system decides what happens. He then applies this to nuclear for data centers, fresh from the Datacloud conference. Developers want power now, while nuclear engineers insist on care. Several things must match first: a site and a community that accept a reactor and its fuel movements, a buffer between a load that moves in milliseconds and a plant that wants to run flat, a supply chain that has shrunk, and a plant life of decades against data centers that may last less than one. Small modular reactors help through smaller batches that bring revenue sooner, but he puts them about five years out and expects site work and local rules to stay hard. Fuel was named the biggest challenge at the event. Nuclear-grade work needs the best welders and rebar set within one millimeter. He expects data center projects to show delays and overruns soon, and says owners must stay involved in design and procurement because no contractor can carry the risk. His closing advice is to use less energy, for example through quantum computing, and to rethink how work is done.",
+  "why_it_matters": "It moves the question about nuclear for data centers from reactor design to delivery: time, site, permit, fuel source, buffering and craft labor are the checks to run before choosing a technology. Zabelle sells project production software and advice and says he is a project person, not a nuclear one, so his fuel and reactor figures are second-hand and should be checked.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "demand-load-growth",
+    "project-finance-development",
+    "coal-nuclear-fuel"
+  ],
+  "guests": [
+    {
+      "name": "Todd Zabelle",
+      "role": "Founder and CEO; founder of the Project Production Institute; author of Built to Fail",
+      "org": "Strategic Project Solutions"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:56",
+      "title": "Why projects fail before anyone admits it",
+      "summary": "Schedules set years ahead and progress measured by spending hide problems until the end."
+    },
+    {
+      "at": "00:06:41",
+      "title": "Scheduling against production",
+      "summary": "Zabelle contrasts administrative project management with managing the production system that does the work."
+    },
+    {
+      "at": "00:11:55",
+      "title": "Culture clash at Datacloud",
+      "summary": "Data center developers push for speed; nuclear engineers and civil contractors work to different standards."
+    },
+    {
+      "at": "00:15:09",
+      "title": "What has to match",
+      "summary": "Load profile, grid connection, site, community, supply chain, labor and asset life must fit together."
+    },
+    {
+      "at": "00:20:06",
+      "title": "Questions before picking a reactor",
+      "summary": "Do you have the time, the place, the systems design and the permit?"
+    },
+    {
+      "at": "00:21:23",
+      "title": "What small reactors solve and do not solve",
+      "summary": "Smaller batches bring revenue sooner, but deployment, site work and local codes stay difficult."
+    },
+    {
+      "at": "00:27:29",
+      "title": "Fuel supply",
+      "summary": "A small, closed fuel chain built for utilities and the military lacks capacity for many new reactors."
+    },
+    {
+      "at": "00:29:41",
+      "title": "Nuclear-grade labor and quality",
+      "summary": "Top craft workers, vocational training and one-millimeter rebar tolerances."
+    },
+    {
+      "at": "00:36:04",
+      "title": "Overruns ahead and the owner's role",
+      "summary": "Data center projects will show overruns soon; owners cannot hand away responsibility."
+    },
+    {
+      "at": "00:42:24",
+      "title": "Where digital tools help, and the outlook",
+      "summary": "Sensors and AI add value in production, not in administration; use less energy and rethink delivery."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Earned value analysis and percentage-of-completion accounting treat spending as progress: a project that has spent $80 of a $100 budget is reported as 80% complete, whatever has physically been built.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:01:56",
+      "quote": "if we have $100 to spend and we spent $80, we're 80% complete",
+      "concepts": [
+        "Earned Value Management"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Zabelle cites McKinsey for a failure rate of about 98% on major capital projects. He gives no report or definition of failure.",
+      "kind": "number",
+      "speaker": "Todd Zabelle",
+      "at": "00:01:56",
+      "quote": "McKinsey puts these major capital projects about 98% failure rate",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Raising work in process and capacity utilization on a project makes it take longer, like putting more cars on a freeway, yet incentives that reward spending push teams to start more work.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:04:45",
+      "quote": "the higher we drive the capacity utilization, the more cars we put on the freeway, the longer it's gonna take",
+      "concepts": [
+        "Project Production System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A project schedule states what is demanded, while the production system (design, fabrication, delivery, installation and commissioning) decides what is actually delivered, so managing the schedule alone does not control the outcome.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:09:55",
+      "quote": "The schedule is nice to have. The production system will dictate what's gonna happen at the end of the day",
+      "concepts": [
+        "Project Production System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center cannot simply be plugged into a nuclear plant: the plant needs a grid connection for start-up and backup power, and something must sit between its steady output and a load that changes in milliseconds.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:15:09",
+      "quote": "you can't just plug a data center into a nuclear power plant, and a nuclear power plant needs to be plugged into the grid",
+      "concepts": [
+        "Data Center",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators do not want to absorb the fast swings of data center load, so developers are researching buffers such as batteries and fuel cells to place between the reactor and the data center.",
+      "kind": "fact",
+      "speaker": "Todd Zabelle",
+      "at": "00:19:24",
+      "quote": "the grid guys are saying we don't want that thing jumping up and down like that",
+      "concepts": [
+        "Data Center",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A small modular reactor is not like a household appliance: anything nuclear needs containment, a site of real size, a community that accepts it, and permission to move fuel in and out.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:17:34",
+      "quote": "a lot of people think an SMR is like your refrigerator",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nuclear plants last for decades while a data center may last less than one, which raises the question of whether the load will still be there for the reactors built to serve it.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:17:34",
+      "quote": "the life cycle of a nuclear power plant is measured in decades, and a data center in maybe less than a decade",
+      "concepts": [
+        "Data Center",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal permitting for nuclear is moving quickly, but local and state governments may not go along, and developers underrate this risk.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:20:06",
+      "quote": "that doesn't mean your local government or your state's gonna go along with that",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The main advantage of small modular reactors is smaller batch size: units of about 75 MW can come online as a data center grows, so the owner earns revenue sooner than with one large reactor.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:23:34",
+      "quote": "we could bring that data center on and get to revenue faster",
+      "concepts": [
+        "Small Modular Reactor",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Making a reactor core in a factory does not make it easy to deploy; Zabelle expects the rest of the plant to be no less challenging than today and probably more, because local codes and site conditions break standard designs.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:21:23",
+      "quote": "Because you can make something in a factory doesn't mean you could deploy it",
+      "concepts": [
+        "Small Modular Reactor",
+        "Modular Nuclear Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Phased small reactors create a site preparation dilemma: grading and preparing for a full gigawatt up front is costly, but returning to grade next to operating units is hard.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:23:34",
+      "quote": "do we clear the whole site and prepare the whole site for the gigawatt of the 75 megawatts",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zabelle says there are about 180 companies worldwide pursuing small modular reactors and that only some can survive. He offers the count loosely.",
+      "kind": "number",
+      "speaker": "Todd Zabelle",
+      "at": "00:25:41",
+      "quote": "I think there's like a hundred and eighty SMR companies in the world",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Speakers at the 2026 Datacloud Global Congress named fuel availability as the biggest challenge in nuclear, according to Zabelle: a few suppliers serve utilities and the military, and enrichment lacks capacity for a wave of small reactors.",
+      "kind": "fact",
+      "speaker": "Todd Zabelle",
+      "at": "00:27:29",
+      "quote": "There's just not the capacity in the market for the stuff",
+      "concepts": [
+        "Nuclear Fuel Cycle",
+        "Uranium Enrichment",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "There are not enough electricians and welders for data centers as it is, and nuclear work needs the best of them, able to work in a live facility; Zabelle does not know of anyone building the training program this requires.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:29:41",
+      "quote": "It's a real challenge. And I don't know if anyone's really working on it yet",
+      "concepts": [
+        "Skilled Trades Shortage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On nuclear jobs Zabelle is involved in, rebar must be set within a one-millimeter tolerance with no corrosion, and moving that work off site is hard because the prepared cut needed for welding weakens the bar.",
+      "kind": "fact",
+      "speaker": "Todd Zabelle",
+      "at": "00:33:43",
+      "quote": "Rebar has to be within a tolerance of one millimeter",
+      "concepts": [
+        "Modular Nuclear Construction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Owners who gave up engineering and construction skills in the 1990s and 2000s still carry the final responsibility, so they must stay involved in requirements, design and procurement even when others do the work.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:38:18",
+      "quote": "at the end of the day, you're the one that's gonna be held responsible",
+      "concepts": [
+        "Engineering Procurement and Construction Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI startups that raise money from chip makers and other partners commit to buy from them, so they coordinate an ecosystem of outside firms and cannot easily bring project delivery back in house.",
+      "kind": "mechanism",
+      "speaker": "Todd Zabelle",
+      "at": "00:38:18",
+      "quote": "they can't take it back in house because they made commitment to a bunch of people",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Contractors cannot carry the risk of the largest projects; Zabelle points to France taking over EDF because it needed the company to stay in business to build about twenty reactors.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:38:18",
+      "quote": "The French government took EDF over because they needed to keep them in business",
+      "concepts": [
+        "Engineering Procurement and Construction Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI, sensors and connected equipment add value to projects when they feed the production work of making, moving and installing things; Zabelle sees little value in them while project management stays administrative.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:42:24",
+      "quote": "they don't think to apply AI to that portion. But that's where the value is gonna be",
+      "concepts": [
+        "Project Production System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Asked whether AI infrastructure can be delivered in the next decade, Zabelle puts using less energy first, with quantum computing as his example, and says the industry must rethink how it builds but is still in denial about whether there is a problem.",
+      "kind": "opinion",
+      "speaker": "Todd Zabelle",
+      "at": "00:44:28",
+      "quote": "we need to be figuring out how do we use less energy",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Failure rate of major capital projects, attributed to McKinsey by the guest",
+      "value": "about 98",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Todd Zabelle",
+      "at": "00:01:56"
+    },
+    {
+      "metric": "Time until small modular reactors are available, guest's estimate",
+      "value": "5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Todd Zabelle",
+      "at": "00:20:06"
+    },
+    {
+      "metric": "Time to build a reactor such as those at Sizewell, guest's estimate",
+      "value": "15 or 20",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United Kingdom",
+      "speaker": "Todd Zabelle",
+      "at": "00:20:06"
+    },
+    {
+      "metric": "Approximate size of an Oklo unit, as recalled by the guest",
+      "value": "around 75",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Todd Zabelle",
+      "at": "00:21:23"
+    },
+    {
+      "metric": "Approximate size of the Rolls-Royce small reactor, as recalled by the guest",
+      "value": "over 300",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Todd Zabelle",
+      "at": "00:21:23"
+    },
+    {
+      "metric": "Companies pursuing small modular reactors, guest's loose count",
+      "value": "about 180",
+      "unit": "companies",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Todd Zabelle",
+      "at": "00:25:41"
+    },
+    {
+      "metric": "Rebar placement tolerance on nuclear work",
+      "value": "1",
+      "unit": "millimeter",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Todd Zabelle",
+      "at": "00:33:43"
+    },
+    {
+      "metric": "Data center investment expected this year, from a report the guest had just seen",
+      "value": "more than 1 trillion",
+      "unit": "USD",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Todd Zabelle",
+      "at": "00:36:04"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Schedule is demand, production is supply",
+      "explanation": "A schedule only says what is wanted and when. Whether it happens depends on the capacity and flow of the system that designs, makes, moves and installs things, so that system is what should be managed.",
+      "speaker": "Todd Zabelle",
+      "at": "00:09:55"
+    },
+    {
+      "name": "Burn and earn",
+      "explanation": "When progress is measured by spending, everyone is paid to start more work and use more people. That raises work in process, slows the whole job and hides the problem until the last stretch.",
+      "speaker": "Todd Zabelle",
+      "at": "00:04:45"
+    },
+    {
+      "name": "The list of matches",
+      "explanation": "Before choosing a reactor, count how many conditions fit: site and community, system design between load and plant, supply chain with fuel and labor, and plant life against customer life. Ask how many can be matched, and whether there is time.",
+      "speaker": "Todd Zabelle",
+      "at": "00:17:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Large data center projects will begin to reveal cost and schedule overruns soon, despite current optimism.",
+      "speaker": "Todd Zabelle",
+      "at": "00:36:04",
+      "quote": "I think you're gonna see the challenges on the cost and schedule overruns",
+      "deadline": null
+    },
+    {
+      "text": "AI infrastructure will not be deployed fast enough to meet demand, and more money alone will not fix it.",
+      "speaker": "Todd Zabelle",
+      "at": "00:36:04",
+      "quote": "we're not gonna get the infrastructure deployed fast enough, but we're gonna believe we are until we're not",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How projects should be controlled",
+      "position": "Critical path schedules and spending-based progress cannot work mathematically; projects should be managed as production systems.",
+      "against": "Standard project management as taught at universities and by the Project Management Institute",
+      "speaker": "Todd Zabelle",
+      "at": "00:08:48"
+    },
+    {
+      "topic": "Whether small modular reactors are plug and play",
+      "position": "Factory-made reactors still face hard site work, local codes, fuel and labor limits, and the non-reactor parts will be no easier than today.",
+      "against": "Vendors and developers who say units will be built in a factory and simply deployed",
+      "speaker": "Todd Zabelle",
+      "at": "00:21:23"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Small Modular Reactor",
+    "Battery Energy Storage System",
+    "Speed to Power",
+    "Nuclear Fuel Cycle",
+    "Uranium Enrichment",
+    "Engineering Procurement and Construction Contract"
+  ],
+  "new_concepts": [
+    {
+      "name": "Project Production System",
+      "definition": "The linked steps of design, fabrication, delivery, installation and commissioning that produce a capital project, managed through work in process, capacity and variability instead of through a schedule.",
+      "aliases": [
+        "project production management",
+        "production system"
+      ]
+    },
+    {
+      "name": "Earned Value Management",
+      "definition": "A project control method that measures progress by the budgeted value of work, usually judged from spending, against a baseline schedule and cost plan.",
+      "aliases": [
+        "earned value analysis",
+        "percentage of completion"
+      ]
+    },
+    {
+      "name": "Modular Nuclear Construction",
+      "definition": "Making large parts of a reactor plant in factories and assembling them on site to cut field labor and time.",
+      "aliases": [
+        "offsite nuclear assembly"
+      ]
+    },
+    {
+      "name": "Skilled Trades Shortage",
+      "definition": "A lack of qualified welders, electricians and other craft workers that limits how fast power plants and data centers can be built.",
+      "aliases": [
+        "craft labor shortage"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Todd Zabelle",
+      "kind": "person"
+    },
+    {
+      "name": "Wes Ashworth",
+      "kind": "person"
+    },
+    {
+      "name": "Strategic Project Solutions",
+      "kind": "company"
+    },
+    {
+      "name": "Project Production Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Oklo",
+      "kind": "company"
+    },
+    {
+      "name": "Rolls-Royce SMR",
+      "kind": "company"
+    },
+    {
+      "name": "EDF",
+      "kind": "company"
+    },
+    {
+      "name": "Datacloud Global Congress",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Built to Fail: Why Construction Projects Take So Long, Cost Too Much, and How to Fix It",
+      "author": "Todd Zabelle",
+      "at": "00:00:25"
+    },
+    {
+      "kind": "paper",
+      "title": "Project Production Institute paper on owner capability, with a maturity matrix",
+      "author": "Gary Fischer",
+      "at": "00:38:18"
+    }
+  ],
+  "open_questions": [
+    "What does the 98% failure rate credited to McKinsey measure, and which report is it from?",
+    "Which buffer between a steady reactor and a fast-moving data center load works at scale, and who pays for it?",
+    "Where will the first commercial small reactors get their fuel, and how much enrichment capacity would they need?",
+    "How is a reactor that lasts for decades financed when the data center it serves may be gone in less than ten years?",
+    "Does factory production of the core lower total plant cost if site work, containment and local codes stay the same?"
+  ]
+}

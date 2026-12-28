@@ -1,0 +1,736 @@
+{
+  "episode_id": "cob-tuesday-2025-12-10-im-a-republican-all-in-on",
+  "one_liner": "Former FERC chairman Neil Chatterjee, now working in solar, argues AI load needs every resource, that solar plus storage with gas peakers is the fastest route, and that data centers should trade curtailment for speed.",
+  "summary": "Neil Chatterjee, a Republican former FERC chairman who now works in the solar industry, tells the COB Tuesday hosts that energy policy should be handed back to 'the nerds'. He starts with FERC's design: five commissioners, no more than three from one party, staggered terms. He thinks that kept the agency steadier than EPA, which swung with each administration, although he says it went off the rails early in the Biden years. He praises DOE's new section 403 directive on large load interconnection because it states an outcome and leaves the method to FERC, and he admits he bungled Rick Perry's earlier proposal to pay coal and nuclear plants for on-site fuel by acting like a politician. On supply, he faults Biden-era FERC for suppressing capacity prices and the Trump administration for hostility to clean energy; both, he says, remove electrons the AI race needs. New gas is unlikely before 2029 and advanced nuclear is about a decade away, so he backs solar plus storage with gas peakers, citing NextEra. On data centers, behind-the-meter deals such as Talen and Amazon raise costs for others and threaten resource adequacy, while front-of-the-meter service raises the question of who pays. The bargain he likes is that hyperscalers pay for upgrades and accept curtailment in return for faster connection. He warns of the opposite risk too: if the AI bubble pops after overbuilding, ordinary customers carry the cost. He closes by defending organized markets against critics on both left and right, asking Congress for permitting reform, and naming cost allocation and local opposition as the hard parts of building anything.",
+  "why_it_matters": "It shows how a former regulator reads the DOE large load directive then before FERC: as a trade of cost responsibility and curtailment for interconnection speed, with utilities objecting on both cost recovery and state jurisdiction. His support for solar should be read alongside his job at Palmetto and his advisory role at KKR, which are in the show notes.",
+  "signal": 3,
+  "pillars": [
+    "regulation-institutions",
+    "demand-load-growth",
+    "generation",
+    "wholesale-design",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Neil Chatterjee",
+      "role": "Former FERC chairman and commissioner; Chief Government Affairs Officer at Palmetto and Senior Advisor at KKR",
+      "org": "Palmetto"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:11",
+      "title": "Market recap",
+      "summary": "Mike Bradley covers the Fed meeting, natural gas prices, NextEra's investor day and Exxon's update."
+    },
+    {
+      "at": "00:06:41",
+      "title": "What FERC does and why its structure matters",
+      "summary": "Chatterjee lists FERC's responsibilities and credits its bipartisan, staggered structure for relative stability."
+    },
+    {
+      "at": "00:12:03",
+      "title": "The DOE large load directive",
+      "summary": "He praises DOE's section 403 directive and contrasts it with the Perry proposal he says he botched as chair."
+    },
+    {
+      "at": "00:17:46",
+      "title": "AI and the end of fossil versus clean",
+      "summary": "He criticizes Biden-era capacity price policy and Trump-era hostility to clean energy as the same mistake."
+    },
+    {
+      "at": "00:23:40",
+      "title": "Where new supply can come from",
+      "summary": "Coal is mostly preservation, gas is sold out to about 2029, nuclear is about a decade off; solar plus storage with peakers is fastest."
+    },
+    {
+      "at": "00:28:10",
+      "title": "Behind the meter, in front of the meter and who pays",
+      "summary": "Co-location raises cost and resource adequacy problems; grid service raises cost allocation and jurisdiction disputes."
+    },
+    {
+      "at": "00:33:22",
+      "title": "Curtailment in exchange for speed",
+      "summary": "Peak-day conflicts between homes and data centers make flexibility the price of fast interconnection."
+    },
+    {
+      "at": "00:36:29",
+      "title": "Uncertain AI demand and stranded assets",
+      "summary": "Nobody has a firm grip on AI power use, so both underbuilding and overbuilding are risks."
+    },
+    {
+      "at": "00:40:30",
+      "title": "The case for solar without subsidies",
+      "summary": "Storage, rising power prices and leasing are said to be fixing solar's intermittency and subsidy problems."
+    },
+    {
+      "at": "00:48:10",
+      "title": "Markets against vertically integrated utilities",
+      "summary": "Left and right now both attack capacity markets for different reasons; Chatterjee defends the markets with changes."
+    },
+    {
+      "at": "00:54:25",
+      "title": "Permitting, siting and cost allocation",
+      "summary": "Pipelines and transmission lines face local opposition everywhere and need federal legislation."
+    },
+    {
+      "at": "00:59:54",
+      "title": "Distributed generation and local views on growth",
+      "summary": "He hopes for a more distributed system and describes mixed community reactions to data centers in Virginia."
+    }
+  ],
+  "claims": [
+    {
+      "text": "FERC has five commissioners at full strength, no more than three from any one party, each on a staggered five-year term, with the White House naming the chair; Chatterjee says this design is meant to provide stability across administrations.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:09:03",
+      "quote": "No more than three can come from any one political party.",
+      "concepts": [
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chatterjee says FERC 'did get a little bit off the rails' with policy proposals early in the Biden administration, which led to a change in leadership, and then stabilized again.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:10:33",
+      "quote": "FK did get a little bit off the rails in proposing some of the, you know, policy changes that I think were very controversial",
+      "concepts": [
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By December 2025 FERC was on its third chair of the year, which Chatterjee says looks unsettling but has not stopped the agency from getting its work done.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:12:03",
+      "quote": "We're on our third chair uh in 2025.",
+      "concepts": [
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "DOE's section 403 directive on large load interconnection signals the outcome DOE wants, data centers connected so the US can win the AI race, but leaves FERC enough latitude to use its own expertise on how to do it.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:14:54",
+      "quote": "they left enough latitude for the commission to basically use its expertise to try and solve this problem",
+      "concepts": [
+        "Section 403 Proposal",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee says he mishandled Energy Secretary Rick Perry's proposal to pay baseload plants, mainly coal and nuclear, for on-site fuel, because he treated it like a politician and not like a regulator.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:16:04",
+      "quote": "I handled the proposal much like a politician would, not a regulator.",
+      "concepts": [
+        "Section 403 Proposal"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chatterjee argues that Biden-era FERC artificially suppressed capacity prices to speed up the retirement of older fossil plants, namely gas peakers, and that the decision is now regretted as demand surges.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:17:46",
+      "quote": "artificially suppress capacity prices to accelerate the retirement of",
+      "concepts": [
+        "Capacity Market",
+        "Peaking Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Chatterjee says the Trump administration repeats the Biden-era mistake from the other side: by cancelling projects, scaling back tax incentives and showing hostility to clean energy it removes supply when every available electron is needed.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:19:47",
+      "quote": "I think they're making the same mistake at a moment in time when we need every available electron",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Donald Trump made two energy promises that Chatterjee calls seemingly antithetical: winning the AI race, which needs a tremendous amount of electricity, and cutting electric bills by 50% within 18 months.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:23:40",
+      "quote": "He promised 50% reduction in electric bills within 18 months. Those are seemingly antithetical goals.",
+      "concepts": [
+        "Energy Affordability",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A couple of coal plants due to retire were kept open by DOE emergency authority and were dispatched during the summer 2025 heat wave, which Chatterjee says vindicates DOE's approach.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:23:40",
+      "quote": "DOE stepped in, used its emergency authority to keep those plants operating.",
+      "concepts": [
+        "Section 202(c) Emergency",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Keeping coal plants open and adding a little new coal does not solve the supply problem in Chatterjee's view, because it preserves the existing fleet and does not add much.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:24:43",
+      "quote": "keeping existing coal on adding a little bit of new coal not necessarily really additive",
+      "concepts": [
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New gas capacity is sold out because of supply chain limits, so new gas generation may not reach the US grid until about 2029, according to Chatterjee.",
+      "kind": "forecast",
+      "speaker": "Neil Chatterjee",
+      "at": "00:24:43",
+      "quote": "we're maybe looking 2029 before we can get new gas on the grid",
+      "concepts": [
+        "Speed to Power",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Although he calls nuclear the best source of carbon-free baseload, Chatterjee is deeply skeptical of projected advanced nuclear breakthroughs and thinks new nuclear, SMRs included, is a decade away because of cost, security and public opposition.",
+      "kind": "forecast",
+      "speaker": "Neil Chatterjee",
+      "at": "00:24:43",
+      "quote": "I think we're a decade away from new nuclear being added into the equation.",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar plus storage with gas peakers to balance the grid is, in Chatterjee's view, the quickest way to add power for AI demand; he credits NextEra with showing this in an early 2025 earnings slide. He works in the solar industry.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:25:54",
+      "quote": "It's solar plus storage with gas peers to balance the grid.",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Peaking Power Plant",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Placing a data center behind the meter at an existing nuclear plant, as Talen and Amazon proposed, takes limited capacity out of the market and spreads higher costs over fewer consumers.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:28:10",
+      "quote": "If you take a slice of that already limited capacity behind the meter and out of the market, now you're spreading out even higher costs amongst fewer consumers",
+      "concepts": [
+        "Co-Location",
+        "Behind-the-Meter Generation",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The harder problem FERC faced with the Talen and Amazon co-location case was precedent: a flood of similar deals could create a real resource adequacy challenge, while the cost issue could be addressed with money.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:30:10",
+      "quote": "if you suddenly had a flood of these applications, now you might be looking at a real resource adequacy challenge",
+      "concepts": [
+        "Co-Location",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Incumbent utilities dislike making hyperscalers pay for system upgrades because utilities earn a guaranteed return on those upgrades; they argue upgrades benefit all consumers, so everybody should bear the cost.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:30:10",
+      "quote": "the incumbent utilities who get a guaranteed ROE on, you know, system upgrades, they don't like that",
+      "concepts": [
+        "Authorized Return on Equity",
+        "Cost Causation",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Giving FERC jurisdiction over large load interconnection would be a massive expansion of its authority over matters the states have historically handled, and Chatterjee grants that the utilities have some valid points on this.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:31:21",
+      "quote": "jurisdiction over large load interconnections that had historically been handled by the states",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As a commissioner Chatterjee worried most about roughly 10 hours a year over about six days, the three hottest of summer and the three coldest of winter, and he fears that on those days a grid operator would choose a data center over homes.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:33:22",
+      "quote": "there were about 10 hours a year, about six days a year that I was most concerned about",
+      "concepts": [
+        "Peak Demand",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee reads the DOE directive as a bargain: hyperscalers bear system upgrade costs and accept curtailment, FERC gains jurisdiction over large load interconnection, and the data centers get faster connection.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:34:42",
+      "quote": "The tradeoff is curtailment. uh the data centers have to be willing to to be flexible",
+      "concepts": [
+        "Load Flexibility",
+        "Section 403 Proposal",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "There is no firm grip on how much power AI will need: Chatterjee cites a rule of thumb that a simple ChatGPT query uses about 10 times the power of a Google search, and adds that advanced AI will use a million times as much.",
+      "kind": "number",
+      "speaker": "Neil Chatterjee",
+      "at": "00:36:29",
+      "quote": "a simple chat GPT search takes about 10 times as much power as a simple Google search",
+      "concepts": [
+        "Data Center",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The DeepSeek announcement, which Chatterjee calls propaganda, still showed him how fragile load forecasts are: independent power producer shares such as Constellation, Talen and Vistra fell overnight because their valuations rested on expected AI demand.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:36:29",
+      "quote": "their stocks plummeted overnight because the growth in their valuation was based on this notion that there would be this huge demand",
+      "concepts": [
+        "Independent Power Producer",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If the power sector overinvests and an AI bubble then pops, ordinary residential customers will be left paying for the stranded assets.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:38:29",
+      "quote": "if you over invest and then the AI bubble pops it is going to be grandma that is picking up that tab",
+      "concepts": [
+        "Stranded Cost",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Adoption of FERC Order 2222, which opened wholesale markets to aggregated distributed resources, has been slow in the RTOs and ISOs; Chatterjee thinks hyperscaler flexibility needs could be what finally unlocks virtual power plants.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:38:29",
+      "quote": "I think this could be the unlocking mechanism that really opens up VPPs",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The One Big Beautiful Bill Act treated solar quite fairly, in Chatterjee's view, by giving it a runway to end its dependence on policy, and rising electricity prices will make solar attractive even without the tax incentive.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:40:30",
+      "quote": "solar is going to start to look really attractive even without the tax incentive",
+      "concepts": [
+        "Wind and Solar Credit Termination",
+        "Investment Tax Credit"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Senator Ted Cruz backed residential rooftop solar in the 2025 tax debate, Chatterjee says, because leasing lets average Texans, and not only wealthy households, protect themselves from rising bills.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:42:30",
+      "quote": "resi solar was an alternative that gave energy freedom to his constituents",
+      "concepts": [
+        "Third-Party-Owned Solar",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capacity markets are under attack from both sides: the left thinks capacity payments prolong fossil plants, while the right thinks state policy interference means these are no longer pure markets and vertical integration might as well return.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:51:07",
+      "quote": "The political left doesn't like capacity markets because I think they view capacity payments as elongating the lifeline of certain fossil generators",
+      "concepts": [
+        "Capacity Market",
+        "Vertically Integrated Utility",
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Although he favors markets, Chatterjee accepts that vertical integration works in some regions and says Southern Company's utilities have kept costs relatively low in the Southeast while maintaining reliability.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:51:07",
+      "quote": "Southern Company and its utilities have had over the years in keeping costs relatively low for consumers",
+      "concepts": [
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US needs federal legislation on permitting because opposition to pipelines and transmission lines is not ideological and it is unfair to leave the problem to FERC or state regulators.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:55:28",
+      "quote": "Americans don't want energy infrastructure coming through their backyards whether it's a pipeline to deliver gas or transmission line to deliver clean energy.",
+      "concepts": [
+        "Backstop Siting Authority",
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State regulators privately told Chatterjee they would welcome FERC overruling them on transmission siting, which he took as avoiding a hard decision they should make and justify themselves.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:55:28",
+      "quote": "when it comes to citing a transmission line, we would love it if you just over ruled us",
+      "concepts": [
+        "Backstop Siting Authority",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Interstate lines stall on who pays: a state between a renewable exporter and a high-demand importer sees only the line, although Chatterjee argues its consumers benefit from relieved transmission congestion.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:56:58",
+      "quote": "What happens to state B and consumers in state B as an academic exercise?",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee is optimistic that over the next decade or two the US will move away from the traditional utility model toward more distributed generation, helped by better consumer control of energy use, though he expects the change to be tricky.",
+      "kind": "forecast",
+      "speaker": "Neil Chatterjee",
+      "at": "00:59:54",
+      "quote": "over the course of the next decade or two we will kind of move away from the traditional utility model to more distributed",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Chatterjee's own neighbors in Fairfax County welcome data centers because the tax revenue improves schools and parks and the sites are out of sight, while people living near them object to water use, power use and noise; proposed sites near his Williamsburg house have upset that community.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "01:02:15",
+      "quote": "you're starting to see more community opposition to it and it'll be very interesting to see how this plays out",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US natural gas price, recent high the week before the recording",
+      "value": "about 5.50",
+      "unit": "USD per Mcf",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:02:36"
+    },
+    {
+      "metric": "US natural gas price at the time of recording",
+      "value": "about 4.75",
+      "unit": "USD per Mcf",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:02:36"
+    },
+    {
+      "metric": "European gas price in US gas equivalent, the lowest since about March 2024",
+      "value": "about 9.50",
+      "unit": "USD per Mcf",
+      "as_of": "2025-12",
+      "region": "Europe",
+      "speaker": "Michael Bradley",
+      "at": "00:02:36"
+    },
+    {
+      "metric": "Bill cut Donald Trump promised, to be reached within 18 months",
+      "value": "50",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Neil Chatterjee",
+      "at": "00:23:40"
+    },
+    {
+      "metric": "Hours per year of greatest reliability concern while Chatterjee was at FERC, spread over about six days",
+      "value": "about 10",
+      "unit": "hours per year",
+      "as_of": null,
+      "region": null,
+      "speaker": "Neil Chatterjee",
+      "at": "00:33:22"
+    },
+    {
+      "metric": "Power use of a simple ChatGPT query relative to a simple Google search, rule of thumb heard from experts",
+      "value": "about 10",
+      "unit": "times",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Neil Chatterjee",
+      "at": "00:36:29"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Speed for flexibility",
+      "explanation": "Treat fast interconnection as something a large load buys. It pays for the grid upgrades and agrees to be curtailed at peak, and in exchange it gets time to power. Chatterjee thinks the window to strike such deals is open now.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:34:42"
+    },
+    {
+      "name": "Same mistake from opposite sides",
+      "explanation": "Judge each administration's energy policy by whether it removes supply during a demand surge, not by which fuel it favors. By that test Chatterjee faults both the Biden-era push to retire gas peakers and the Trump-era hostility to clean energy.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:19:47"
+    },
+    {
+      "name": "Make energy policy boring again",
+      "explanation": "Complex questions such as resource adequacy get better outcomes when engineers and economists decide them and politicians and celebrities lose interest. Chatterjee offers his own handling of the Perry proposal as the counterexample.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:47:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "New gas generation will not come online in the US before about 2029.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:25:54",
+      "quote": "Gas, tough to see new gas coming online before 2029.",
+      "deadline": "2029"
+    },
+    {
+      "text": "New nuclear, including SMRs, is about a decade away from adding to US supply.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:24:43",
+      "quote": "I think we're a decade away from new nuclear being added into the equation.",
+      "deadline": "2035"
+    },
+    {
+      "text": "The Trump administration will come to embrace solar plus storage with gas peakers as the quick answer to demand growth.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:25:54",
+      "quote": "I'm just waiting for the administration to kind of embrace it, and I believe they will",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Who pays for large load upgrades",
+      "position": "Asking all customers to pay for upgrades that serve hyperscalers may be defensible as an academic exercise but is a very tough political argument.",
+      "against": "Incumbent utilities, which say everyone who uses the transmission system benefits and should share the cost",
+      "speaker": "Neil Chatterjee",
+      "at": "00:31:21"
+    },
+    {
+      "topic": "Whether DOE is pushing FERC around",
+      "position": "The section 403 directive is well structured and respects FERC's independence, unlike the earlier episode over on-site fuel payments.",
+      "against": "People whose immediate reaction was that DOE was again trying to push FERC around",
+      "speaker": "Neil Chatterjee",
+      "at": "00:16:04"
+    },
+    {
+      "topic": "Organized markets against vertical integration",
+      "position": "FERC-overseen markets have delivered benefits to consumers, the economy and the environment and need iterative changes, not abandonment.",
+      "against": "Critics on the political left and right who both want to move away from capacity markets",
+      "speaker": "Neil Chatterjee",
+      "at": "00:49:44"
+    },
+    {
+      "topic": "Economics of rooftop solar",
+      "position": "The business case is improving on its own through better technology, lower costs and leasing.",
+      "against": "A COB Tuesday host's point that rooftop solar always comes out poorly in Lazard's cost comparison",
+      "speaker": "Neil Chatterjee",
+      "at": "00:44:06"
+    }
+  ],
+  "concepts": [
+    "Independent Regulatory Agency",
+    "Section 403 Proposal",
+    "Large Load Interconnection",
+    "Capacity Market",
+    "Peaking Power Plant",
+    "Load Growth",
+    "Energy Affordability",
+    "Section 202(c) Emergency",
+    "Planned Coal Retirement",
+    "Speed to Power",
+    "Combined-Cycle Gas Turbine",
+    "Small Modular Reactor",
+    "Hybrid Power Plant",
+    "Co-Location",
+    "Behind-the-Meter Generation",
+    "Cost Shifting",
+    "Resource Adequacy",
+    "Authorized Return on Equity",
+    "Cost Causation",
+    "Federal-State Jurisdictional Divide",
+    "Peak Demand",
+    "Load Flexibility",
+    "Data Center",
+    "Long-Term Load Forecast",
+    "Independent Power Producer",
+    "Stranded Cost",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Demand Response",
+    "Wind and Solar Credit Termination",
+    "Investment Tax Credit",
+    "Third-Party-Owned Solar",
+    "Behind-the-Meter Solar",
+    "Vertically Integrated Utility",
+    "Electricity Restructuring",
+    "Backstop Siting Authority",
+    "Interstate Natural Gas Pipeline",
+    "Transmission Cost Allocation",
+    "Transmission Congestion",
+    "Distributed Energy Resource"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "National Energy Dominance Council",
+      "kind": "agency"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Large Load Interconnection Rulemaking",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "NextEra Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "Palmetto",
+      "kind": "company"
+    },
+    {
+      "name": "KKR",
+      "kind": "company"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    },
+    {
+      "name": "Rick Perry",
+      "kind": "person"
+    },
+    {
+      "name": "Ted Cruz",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "DOE section 403 directive to FERC on large load interconnection",
+      "author": "US Department of Energy",
+      "at": "00:12:03"
+    },
+    {
+      "kind": "report",
+      "title": "NextEra Energy investor day presentation, December 2025",
+      "author": "NextEra Energy",
+      "at": "00:02:36"
+    },
+    {
+      "kind": "report",
+      "title": "NextEra early 2025 earnings slide on solar plus storage with gas peakers",
+      "author": "NextEra Energy",
+      "at": "00:27:05"
+    },
+    {
+      "kind": "report",
+      "title": "Lazard levelized cost of energy analysis",
+      "author": "Lazard",
+      "at": "00:44:06"
+    }
+  ],
+  "open_questions": [
+    "Will hyperscalers accept curtailment that is deep enough to matter on the few peak days Chatterjee worries about, given the security role claimed for AI data centers?",
+    "Can FERC assert jurisdiction over large load interconnection that states have historically handled?",
+    "Chatterjee says FERC sets reliability standards that NERC enforces. How is the work of writing and approving those standards actually divided?",
+    "What is the measured power use of an AI query, and where does the 'million times' figure for advanced AI come from?",
+    "Will solar deployment hold up on economics alone once the tax incentives end?"
+  ]
+}

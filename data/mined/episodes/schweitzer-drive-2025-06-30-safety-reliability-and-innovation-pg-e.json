@@ -1,0 +1,611 @@
+{
+  "episode_id": "schweitzer-drive-2025-06-30-safety-reliability-and-innovation-pg-e",
+  "one_liner": "PG&E's distribution protection lead says fast-trip settings have cut ignition counts by about 65% since 2021, and that half of what remains comes from high-impedance faults that ordinary relays struggle to see.",
+  "summary": "Dave Whitehead of the Schweitzer podcast interviews James Tuccillo, who manages distribution and asset planning at PG&E and leads its Enhanced Powerline Safety Settings program. Tuccillo describes several layers against wildfire. The long-term core is burying 10,000 miles of line, announced in 2021 after the Dixie fire: 800 miles were finished from 2022 to 2024 and 310 were targeted for 2025. Undergrounding costs at least three to four times an overhead rebuild, by his rough figure, and some ground is solid granite, but the high cost of vegetation management is improving the comparison. Fast-trip settings give the immediate reduction. They came from the lesson that Dixie started on a calm, warm day, when a tree contact caused a high-impedance fault that blew only one of three fuses and persisted for hours. In dry conditions PG&E now trips faster, disables reclosing and adds detection of downed conductors. Public safety power shutoffs are the last resort for windy days; improved weather models and more switches would halve the customers affected by a repeat of the severe 2019 event. The hard problem left is a fault that leaks less than an amp for minutes or hours. Staged fault tests on a live line showed that vegetation faults look like a slow drip more than an arc. Tuccillo therefore wants detection on a computer platform that can be updated often and records long events, joined with pole-mounted sensors that feel or hear damage. He acknowledges that false trips cut off real customers, but gives no figure for that cost.",
+  "why_it_matters": "It explains from the operator's side why wildfire protection moved from windy-day shutoffs to everyday relay settings in dry weather, and where that approach still fails. The ignition result is the utility's own, with no adjustment for weather on air and no matching outage number, and the host works for the relay maker developing the next detection product with PG&E.",
+  "signal": 4,
+  "pillars": [
+    "reliability-resilience",
+    "grid-fundamentals",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "James Tuccillo",
+      "role": "Manager, distribution and asset planning; lead engineer, Enhanced Powerline Safety Settings",
+      "org": "Pacific Gas and Electric"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:08",
+      "title": "From nuclear plant to control center",
+      "summary": "Tuccillo recounts his career and notes that wildfire has joined or replaced nuclear accidents as a top utility risk."
+    },
+    {
+      "at": "00:07:29",
+      "title": "Layers of wildfire strategy",
+      "summary": "The Camp Fire changed PG&E's thinking; undergrounding, hardening and fast-trip settings form the strategy."
+    },
+    {
+      "at": "00:11:57",
+      "title": "Burying 10,000 miles",
+      "summary": "Pace, permitting, terrain, voltage classes and the comparison with vegetation management."
+    },
+    {
+      "at": "00:16:22",
+      "title": "Public safety power shutoffs",
+      "summary": "A last resort for windy conditions, with a smaller footprint than in 2019, and a new concern about induction on de-energized lines."
+    },
+    {
+      "at": "00:20:44",
+      "title": "Generators, remote grids and vegetation cost",
+      "summary": "Alternatives at the end of long lines, and the gap between bill dollars for vegetation work and for undergrounding."
+    },
+    {
+      "at": "00:24:28",
+      "title": "What Dixie taught",
+      "summary": "A calm-day ignition from a high-impedance fault led to settings that trip fast on any fault in dry conditions."
+    },
+    {
+      "at": "00:26:35",
+      "title": "Staged faults on a live line",
+      "summary": "Tests with trees on conductors showed slow leakage, not arcing, as the signal to detect."
+    },
+    {
+      "at": "00:31:07",
+      "title": "Results and the remaining half",
+      "summary": "Ignitions down about 65%; half of those that remain are high impedance."
+    },
+    {
+      "at": "00:32:07",
+      "title": "Software platforms and pole sensors",
+      "summary": "Detection logic needs frequent updates and long recordings, and mechanical sensors can find the damage itself."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PG&E finished 800 miles of undergrounding from 2022 to 2024 toward its 10,000-mile goal, rising from about 180 miles in the first year to a target of 310 miles in 2025, and believes 400 to 500 a year is possible with multi-year planning.",
+      "kind": "fact",
+      "speaker": "James Tuccillo",
+      "at": "00:11:57",
+      "quote": "we've completed uh from 2022 to 2024, 800 miles of underground",
+      "concepts": [
+        "Undergrounding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Undergrounding a PG&E distribution line costs at least three to four times as much as rebuilding it overhead, by Tuccillo's rough figure, which he says changes every time he hears it.",
+      "kind": "number",
+      "speaker": "James Tuccillo",
+      "at": "00:15:12",
+      "quote": "it's at least, you know, three to four X uh, what would it be to rebuild an overhead line",
+      "concepts": [
+        "Undergrounding"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rising vegetation management costs are changing the economics of undergrounding for PG&E, because a buried line avoids a recurring clearing cost that overhead lines keep paying.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:15:12",
+      "quote": "as the cost of vegetation management um that that we're incurring um is uh is actually making the economics of underground much more favorable",
+      "concepts": [
+        "Undergrounding",
+        "Vegetation Management"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Undergrounding is a capital cost while vegetation management is an operating expense, a point the host raised from the accounting side and Tuccillo confirmed; neither discussed what this means for customer rates.",
+      "kind": "fact",
+      "speaker": "Dave Whitehead",
+      "at": "00:15:12",
+      "quote": "I bet undergrounding something could be uh a capital cost and vegetation management is an O and M cost, right",
+      "concepts": [
+        "Undergrounding",
+        "Capex to Operating Expense Ratio",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Of an average PG&E customer's bill, about one dollar went to undergrounding and about twenty to vegetation management in mid-2025, according to Tuccillo, who did not state the billing period.",
+      "kind": "number",
+      "speaker": "James Tuccillo",
+      "at": "00:20:44",
+      "quote": "customer's bill on undergrounding and we spend about 20 right now on veg management",
+      "concepts": [
+        "Vegetation Management",
+        "Undergrounding",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Undergrounding is not possible everywhere: utilities must obtain easements and land rights, and some PG&E areas are solid granite where a trench is not feasible.",
+      "kind": "fact",
+      "speaker": "James Tuccillo",
+      "at": "00:15:12",
+      "quote": "Some of our areas are solid granite",
+      "concepts": [
+        "Undergrounding",
+        "Right-of-Way"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E's fast-trip program changes protection settings when vegetation is dry: devices clear faults faster, automatic reclosing is switched off and extra layers of high-impedance fault detection are added.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:10:51",
+      "quote": "speeding up the clearing times and tripping of protective equipment, but also disabling reclosing and adding on additional layers of of high impedance uh fault detection",
+      "concepts": [
+        "Enhanced Powerline Safety Settings",
+        "Automatic Reclosing",
+        "High-Impedance Fault"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Dixie fire, the second largest in California, began on a calm, warm day without strong winds, which showed PG&E that dry fuel and terrain can produce a huge fire and that a windy-day shutoff rule alone misses such days.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:24:28",
+      "quote": "It was a pretty peaceful, calm day. But the fuel conditions and the topography was was uh just right",
+      "concepts": [
+        "Public Safety Power Shutoff",
+        "Enhanced Powerline Safety Settings"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the Dixie event a tree contact on a 12 kV line blew one of three fuses, and the fault was then fed backward through a service transformer winding for several hours; the substation had picked up the first stage of the fault, but it was not caught at that point.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:25:34",
+      "quote": "we went into what we call a high impedance back feed situation through a service transformer winding",
+      "concepts": [
+        "High-Impedance Fault"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In dry conditions PG&E sets upstream protection to reach past the fuses, uses gang-operated tripping and limits relay response to six cycles or less, a posture it developed from studying Dixie and similar events.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:26:35",
+      "quote": "Um, or I should say our relay response time to six cycles or less",
+      "concepts": [
+        "Enhanced Powerline Safety Settings"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E credits its fast-trip settings with reducing ignition counts by around 65% since 2021. The figure is the utility's own, and no adjustment for weather or other programs was mentioned.",
+      "kind": "number",
+      "speaker": "James Tuccillo",
+      "at": "00:31:07",
+      "quote": "we've reduced our ignition counts by around 65%",
+      "concepts": [
+        "Enhanced Powerline Safety Settings"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Half of the ignitions that still get past PG&E's fast-trip settings come from high-impedance faults, which is why the utility now focuses its research on them.",
+      "kind": "number",
+      "speaker": "James Tuccillo",
+      "at": "00:31:07",
+      "quote": "50% of the ignitions that get to get through the cracks of that protection are high impedance",
+      "concepts": [
+        "High-Impedance Fault",
+        "Enhanced Powerline Safety Settings"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A tree on a feeder that carries hundreds of amps may leak only about one amp, so from the substation it looks the same as a household appliance switching on; this is why high-impedance faults have resisted detection for decades.",
+      "kind": "mechanism",
+      "speaker": "Dave Whitehead",
+      "at": "00:28:52",
+      "quote": "from the relay back in the subset, you don't know if that's just more load somebody's a water heater turned on",
+      "concepts": [
+        "High-Impedance Fault"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Staged fault tests with vegetation on a live PG&E line indicated that such faults are better found by measuring small, slow leakage of current than by looking for arcing.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:27:36",
+      "quote": "for vegetation, it's really about um finding these slow like leaks in a pipe",
+      "concepts": [
+        "High-Impedance Fault",
+        "Vegetation Management"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PG&E runs downed-conductor detection in tripping mode and not only as an alarm, which speeds learning but means that a wrong operation cuts power to real customers. Tuccillo gives no number for such outages.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:29:56",
+      "quote": "actually turn it on on the system not only just in an alarming capability but actually in a in a tripping uh mode",
+      "concepts": [
+        "High-Impedance Fault",
+        "Distribution Reliability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Public safety power shutoffs are PG&E's last resort for winds that would likely turn any ignition into a catastrophe, and they bring their own safety risks for medical customers, water supply and fire services.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:16:22",
+      "quote": "it's a measure of last resort, basically when the wind conditions would likely drive any ignition to the size of a catastrophic event",
+      "concepts": [
+        "Public Safety Power Shutoff"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PG&E shut off upwards of two million customers in 2019, including one event of one million. It estimates that the same weather would now affect about half as many, after better forecasting, more than 1,300 new remote switches and about 1,700 radio links.",
+      "kind": "number",
+      "speaker": "James Tuccillo",
+      "at": "00:17:25",
+      "quote": "We de-energized upwards of two million customers in 2019 alone",
+      "concepts": [
+        "Public Safety Power Shutoff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Switching off a transmission line does not remove all ignition risk, because a de-energized line can carry a voltage induced from energized lines nearby, a concern PG&E says has come up more recently.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:18:30",
+      "quote": "de-energized lines aren't themselves totally safe either",
+      "concepts": [
+        "Public Safety Power Shutoff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For some customers at the end of long rural lines, PG&E replaces the line with a local system of solar, batteries and gas or propane generation, which avoids an expensive rebuild but does not fit places where the load is too large to serve economically.",
+      "kind": "fact",
+      "speaker": "James Tuccillo",
+      "at": "00:22:11",
+      "quote": "installing a solar and battery system with some supplemental uh natural gas generation typically uh or propane",
+      "concepts": [
+        "Remote Grid",
+        "Undergrounding"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electrification and vehicle mandates require PG&E to expand substations and circuits, so in fire risk areas it looks for chances to bury lines as part of the same capacity projects.",
+      "kind": "fact",
+      "speaker": "James Tuccillo",
+      "at": "00:23:24",
+      "quote": "we really look closely at the opportunity to bundle in undergrounding into those plans",
+      "concepts": [
+        "Undergrounding",
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Detection logic for high-impedance faults should run on a computer platform and not inside a traditional relay, Tuccillo argues, because it will change often, while core relay functions stay the same and should not need retesting with every update.",
+      "kind": "opinion",
+      "speaker": "James Tuccillo",
+      "at": "00:33:11",
+      "quote": "what we need is a platform to be very nimble and iterate iterate, you know, on improvements",
+      "concepts": [
+        "High-Impedance Fault"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A vegetation fault evolves over hours from below one amp through several stages as the wood dries and carbonizes, so protection needs several detection methods in parallel and a recording of the whole event.",
+      "kind": "mechanism",
+      "speaker": "James Tuccillo",
+      "at": "00:34:12",
+      "quote": "you actually need multiple safety nets kind of in place to be able to try to catch that event",
+      "concepts": [
+        "High-Impedance Fault"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pole-mounted mechanical sensors, of which PG&E has 10,000 from its partner Gridware, detect vibration, tilt, sound and fields and lead crews to the damage, while electrical methods usually narrow the location only to half a mile or a mile. PG&E is considering linking them to automatic tripping.",
+      "kind": "fact",
+      "speaker": "James Tuccillo",
+      "at": "00:35:15",
+      "quote": "with these physical sensors, you can get right to the damage location",
+      "concepts": [
+        "Proprietary Sensor Network",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wildfire has become one of the highest corporate risks for utilities, a place that a bad day at a nuclear plant used to hold, in the words of an engineer who worked in both areas.",
+      "kind": "opinion",
+      "speaker": "James Tuccillo",
+      "at": "00:05:20",
+      "quote": "a bad day at the nuclear power plant was kind of the highest corporate risk",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PG&E undergrounding goal",
+      "value": "10,000",
+      "unit": "miles",
+      "as_of": "2021-07",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:11:57"
+    },
+    {
+      "metric": "PG&E lines placed underground, 2022 to 2024",
+      "value": "800",
+      "unit": "miles",
+      "as_of": "2024",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:11:57"
+    },
+    {
+      "metric": "PG&E undergrounding target for 2025",
+      "value": "310",
+      "unit": "miles",
+      "as_of": "2025",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:13:03"
+    },
+    {
+      "metric": "Underground cost relative to an overhead rebuild",
+      "value": "at least 3 to 4",
+      "unit": "times",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "James Tuccillo",
+      "at": "00:15:12"
+    },
+    {
+      "metric": "Average bill amount for vegetation management, against about 1 for undergrounding",
+      "value": "about 20",
+      "unit": "$ (period not stated)",
+      "as_of": "2025",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:20:44"
+    },
+    {
+      "metric": "Reduction in ignition counts credited to fast-trip settings since 2021",
+      "value": "around 65",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:31:07"
+    },
+    {
+      "metric": "Share of remaining ignitions from high-impedance faults",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:31:07"
+    },
+    {
+      "metric": "Customers de-energized in PG&E safety shutoffs in 2019",
+      "value": "upwards of 2 million",
+      "unit": "customers",
+      "as_of": "2019",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:17:25"
+    },
+    {
+      "metric": "New remote-controlled switches or reclosers",
+      "value": "over 1,300",
+      "unit": "devices",
+      "as_of": "2025",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:17:25"
+    },
+    {
+      "metric": "SCADA radios added to existing equipment",
+      "value": "about 1,700",
+      "unit": "devices",
+      "as_of": "2025",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:17:25"
+    },
+    {
+      "metric": "Relay response time under fast-trip settings",
+      "value": "6 or less",
+      "unit": "cycles",
+      "as_of": "2025",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:26:35"
+    },
+    {
+      "metric": "Pole-mounted sensors installed",
+      "value": "10,000",
+      "unit": "sensors",
+      "as_of": "2025",
+      "region": "Northern and Central California",
+      "speaker": "James Tuccillo",
+      "at": "00:36:15"
+    },
+    {
+      "metric": "Lives lost in the Camp Fire",
+      "value": "85",
+      "unit": "deaths",
+      "as_of": null,
+      "region": "California",
+      "speaker": "James Tuccillo",
+      "at": "00:08:29"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ignition count versus catastrophe risk",
+      "explanation": "Shutoffs target the few windy days when any spark becomes a catastrophe. Fast-trip settings target the total number of ignitions through the whole dry season, because a calm day can also start a very large fire. The two tools answer different risks.",
+      "speaker": "James Tuccillo",
+      "at": "00:24:28"
+    },
+    {
+      "name": "Count the drips",
+      "explanation": "Treat a vegetation fault like a slow leak in a pipe. Instead of waiting for an arc or a large current, add up small flows leaving the line and act when they accumulate.",
+      "speaker": "James Tuccillo",
+      "at": "00:27:36"
+    },
+    {
+      "name": "Separate what changes from what does not",
+      "explanation": "Keep stable, proven protection functions in the relay and put experimental detection on a platform that can be updated quickly, so that learning does not force a retest of the parts that already work.",
+      "speaker": "James Tuccillo",
+      "at": "00:33:11"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PG&E will place 310 miles of line underground in 2025, its stated target.",
+      "speaker": "James Tuccillo",
+      "at": "00:13:03",
+      "quote": "in 2025, we're actually targeting 310 miles",
+      "deadline": "2025-12-31"
+    },
+    {
+      "text": "New high-impedance fault detection developed with SEL after the staged fault tests will go into service on PG&E's system in summer 2025.",
+      "speaker": "James Tuccillo",
+      "at": "00:28:52",
+      "quote": "we're really excited to put that online on the system uh this summer",
+      "deadline": "2025-09-30"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How to detect vegetation faults",
+      "position": "The useful signal is slow, small leakage, not arcing.",
+      "against": "The common industry approach of arc sensing or arcing fault detection",
+      "speaker": "James Tuccillo",
+      "at": "00:27:36"
+    },
+    {
+      "topic": "Where detection algorithms should run",
+      "position": "On an updatable computer platform with large storage.",
+      "against": "The usual assumption that high-impedance algorithms live inside a protective relay",
+      "speaker": "James Tuccillo",
+      "at": "00:32:07"
+    }
+  ],
+  "concepts": [
+    "Undergrounding",
+    "Public Safety Power Shutoff",
+    "Enhanced Powerline Safety Settings",
+    "High-Impedance Fault",
+    "Vegetation Management",
+    "Automatic Reclosing",
+    "Distribution Reliability",
+    "Remote Grid",
+    "Covered Conductor",
+    "Grid Resilience",
+    "Capex to Operating Expense Ratio",
+    "Rate Base",
+    "Residential Electric Bill",
+    "Right-of-Way",
+    "Electrification",
+    "Load Growth",
+    "Proprietary Sensor Network"
+  ],
+  "new_concepts": [
+    {
+      "name": "Enhanced Powerline Safety Settings",
+      "definition": "Protection settings used in dry conditions that trip a distribution line very quickly on any fault and disable reclosing, trading more outages for fewer ignitions.",
+      "aliases": [
+        "EPSS",
+        "fast-trip settings"
+      ]
+    },
+    {
+      "name": "High-Impedance Fault",
+      "definition": "A fault, such as a tree or a downed wire on dry ground, that draws so little current that normal overcurrent protection does not see it.",
+      "aliases": [
+        "HIF",
+        "downed conductor fault"
+      ]
+    },
+    {
+      "name": "Vegetation Management",
+      "definition": "Inspecting, trimming and removing trees and brush near power lines to prevent outages and ignitions, usually an operating expense for the utility.",
+      "aliases": [
+        "tree trimming",
+        "veg management"
+      ]
+    },
+    {
+      "name": "Remote Grid",
+      "definition": "A small permanent power system, often solar and batteries with a backup generator, that serves customers at the end of a long line so the line can be removed.",
+      "aliases": [
+        "standalone power system"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Schweitzer Engineering Laboratories",
+      "kind": "company"
+    },
+    {
+      "name": "Gridware",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "James Tuccillo",
+      "kind": "person"
+    },
+    {
+      "name": "Dave Whitehead",
+      "kind": "person"
+    },
+    {
+      "name": "Camp Fire",
+      "kind": "event"
+    },
+    {
+      "name": "Dixie Fire",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How many outages and customer hours have fast-trip settings added since 2021, and how does PG&E weigh them against avoided ignitions?",
+    "How much of the 65% fall in ignitions remains after adjusting for weather, vegetation work and line hardening?",
+    "At 400 to 500 miles a year, the roughly 9,200 miles left after 2024 would take about 18 to 23 years (our arithmetic). Does PG&E plan to bury all of them?",
+    "How often does downed-conductor detection trip without a real fault?",
+    "What duty of care applies to de-energized transmission lines that can pick up induced voltage?"
+  ]
+}

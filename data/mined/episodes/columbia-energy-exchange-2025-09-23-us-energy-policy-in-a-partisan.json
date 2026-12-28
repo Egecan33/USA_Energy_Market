@@ -1,0 +1,672 @@
+{
+  "episode_id": "columbia-energy-exchange-2025-09-23-us-energy-policy-in-a-partisan",
+  "one_liner": "Congressman Sean Casten argues that US energy policy is built to serve producers rather than consumers, and that the real divide in Congress is between extracting and consuming regions, only coincidentally between parties.",
+  "summary": "Jason Bordoff interviews Representative Sean Casten, an Illinois Democrat who ran clean energy and heat recovery companies before Congress. Casten's thesis is that energy policy should give consumers reliable, affordable energy, yet it has been structured around producers: tax subsidies for coal, liability waivers for oil wells, guaranteed cost recovery for utilities. He traces this to a national habit of extracting more rather than using less, and says the US earns a little over $200 of GDP per MMBtu of primary energy against $360 in Britain. He defends the Inflation Reduction Act's use of carrots, which create constituencies for a law, but says Senate rules allowed only fiscal measures, so the car got gas while the emergency brake stayed on. Bordoff presses him: if clean energy is cheap, why does losing tax credits matter? Casten answers that markets are distorted, that government intervenes for producers, and that clean subsidies lower the first cost while most fossil subsidies lower the running cost. On dependence on China he calls the comparison with oil a category error, since equipment is bought once and fuel is burned constantly, though he concedes critical minerals are a fair foreign policy concern. He is deeply uncomfortable with federal equity stakes such as Intel's. He calls power demand growth real, blames rate pressure on a regulated model that pays for deployed capital, and wants grid-enhancing technology, transmission built for cost reduction, and FERC siting authority for power lines like the one it holds for gas pipelines. He doubts a permitting compromise is near.",
+  "why_it_matters": "It is a compact statement of the consumer-side case in Congress from a member who has worked in the industry, including why a cheap-energy agenda splits both parties by geography. His reading of the Senate rules explains why the Inflation Reduction Act could fund clean energy but not change permitting or utility incentives. Several of his figures are from memory and come from an advocate with bills on these subjects.",
+  "signal": 4,
+  "pillars": [
+    "federal-policy-tax",
+    "regulation-institutions",
+    "retail-affordability",
+    "transmission-interconnection",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Sean Casten",
+      "role": "US Representative for Illinois's 6th congressional district; former CEO of Turbosteam Corporation",
+      "org": "US House of Representatives"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:10",
+      "title": "A clean energy operator in Congress",
+      "summary": "Casten's family company built early cogeneration under PURPA, and he ran waste heat recovery businesses."
+    },
+    {
+      "at": "00:00:17",
+      "title": "Producers or consumers",
+      "summary": "Voters rarely press Congress on energy, and policy has favored extraction and guaranteed utility recovery over lower consumer bills."
+    },
+    {
+      "at": "00:00:24",
+      "title": "Climate progress despite political retreat",
+      "summary": "Warming is near 1.5 degrees, but electric vehicles and renewables keep growing for economic reasons."
+    },
+    {
+      "at": "00:00:28",
+      "title": "What the Inflation Reduction Act could and could not do",
+      "summary": "Incentives built constituencies, but the Byrd Rule kept energy policy reforms out."
+    },
+    {
+      "at": "00:00:38",
+      "title": "Extractive America and consumptive America",
+      "summary": "Efficiency could be a very large gain, but cheaper energy moves wealth away from producing regions."
+    },
+    {
+      "at": "00:00:44",
+      "title": "Is US energy already cheap, and why subsidize clean energy",
+      "summary": "Casten looks at household cost instead of commodity prices and contrasts first-cost with running-cost subsidies."
+    },
+    {
+      "at": "00:00:54",
+      "title": "Dependence on China",
+      "summary": "Buying equipment once differs from buying fuel continuously; critical minerals remain a real concern."
+    },
+    {
+      "at": "00:01:00",
+      "title": "State equity stakes",
+      "summary": "Targeted tax policy brings in private capital; government ownership adds political risk and uncertainty."
+    },
+    {
+      "at": "00:01:05",
+      "title": "Rising electricity demand and rates",
+      "summary": "Growth is real, and capital-based regulation turns new building into higher rates unless the grid is used better."
+    },
+    {
+      "at": "00:01:11",
+      "title": "Canceled projects, permitting and FERC authority",
+      "summary": "Stopped projects worry him more than lost credits, and he wants FERC to site power lines as it sites gas pipelines."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US energy policy has favored producers over consumers, through tax subsidies for coal, liability waivers for oil wells and guaranteed cost recovery for utilities, with almost no effort spent on helping households cut their own use.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:00:17",
+      "quote": "The purpose of energy policy should be to make sure that consumers have access to reliable, affordable energy",
+      "concepts": [
+        "Energy Affordability",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US generates a little over $200 of GDP per MMBtu of primary energy, against about $360 in the UK, over $500 in Denmark and over $600 in Switzerland, which Casten calls an outlier economy.",
+      "kind": "number",
+      "speaker": "Sean Casten",
+      "at": "00:00:38",
+      "quote": "We generate a little over $200 of economic activity for every MMBT of primary energy",
+      "concepts": [
+        "Million British Thermal Units"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because Denmark and the UK have access to comparable technologies, Casten argues that the US could double or triple its economy without using more energy, or cut energy use by a factor of two or three. He assumes the economies are similarly structured.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:00:38",
+      "quote": "we could either double or triple the size of our economy without using any more energy",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "The Inflation Reduction Act was limited by Senate procedure: spending and revenue changes need 50 votes under the Byrd Rule, but changing private-sector incentives through energy policy needs 60, so structural reforms were dropped.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "00:00:28",
+      "quote": "it takes 50 votes to change government spending or government revenues under the Byrd Rule, but it takes 60 votes to change the incentives for the private sector to deploy capital",
+      "concepts": [
+        "Byrd Rule"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tax incentives create constituencies that defend a climate law, because jobs land in many districts, while penalties create a constituency for repeal.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "00:00:28",
+      "quote": "the putting carrots in place creates constituencies who want to maintain those laws",
+      "concepts": [
+        "Carbon Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 350 of roughly 700 recommendations from the House climate committee became law, mostly in the Inflation Reduction Act and some in the infrastructure law; most of what failed was ruled energy policy rather than fiscal policy.",
+      "kind": "number",
+      "speaker": "Sean Casten",
+      "at": "00:00:28",
+      "quote": "I think we had 700 recommendations and 350 of 'em became law mostly in the IRA",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC was directed in a mid-2000s energy act to develop performance-based ratemaking and has never done so; Casten would raise the return on equity of utilities that cut congestion, meet state renewable targets or lower customer costs.",
+      "kind": "fact",
+      "speaker": "Sean Casten",
+      "at": "00:00:36",
+      "quote": "I think it was the 2006 Energy Act for FERC to develop performance-based ratemaking",
+      "concepts": [
+        "Performance-Based Regulation",
+        "Authorized Return on Equity",
+        "Transmission Incentive Adder"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The political conflict over cheap energy is only coincidentally partisan: falling energy prices move wealth from regions that depend on coal mining and oil extraction to regions that consume, so both parties must protect members from producing states.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:00:38",
+      "quote": "I think the challenge we face is only coincidentally a partisan challenge",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cross-party energy work in Congress survives on local interests: Casten, from Illinois, and Iowa Republican Randy Feenstra backed the SOO Green line to bring cheap Iowa wind power to higher-priced Chicago.",
+      "kind": "fact",
+      "speaker": "Sean Casten",
+      "at": "00:00:38",
+      "quote": "bring cheap wind from Iowa into higher price markets in Chicago",
+      "concepts": [
+        "Merchant Transmission",
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In April 2020 President Trump pressed Saudi Arabia, with a threat to military aid, to cut output and raise oil prices for US producers; two years later the Biden administration declined requests from House Democrats to press for lower prices.",
+      "kind": "fact",
+      "speaker": "Sean Casten",
+      "at": "00:00:47",
+      "quote": "our government directly intervened to raise the price of energy to benefit producers",
+      "concepts": [
+        "Required Production"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most fossil subsidies lower the marginal cost of production and must continue as long as markets compete, while most clean energy subsidies lower the first cost of an asset that will then run whenever it can.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "00:00:51",
+      "quote": "most of the subsidies that fossil energy receives are designed to lower the marginal cost of production for fossil fuels",
+      "concepts": [
+        "Short-Run Marginal Cost",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Investors have preferred wind, solar and other low-running-cost plants over two decades because these earn in more hours of the year, while gas and coal plants are squeezed out of the market in many hours.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "00:00:44",
+      "quote": "investors have said, I like the return on a capital investment that produces a lower cost energy source that makes money during more hours of the year",
+      "concepts": [
+        "Merit Order",
+        "Short-Run Marginal Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Casten argues that reliance on Chinese solar panels is not like reliance on imported oil: the panel is bought once and yields energy for decades, while oil must be extracted continuously, a difference of orders of magnitude in volume.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:00:54",
+      "quote": "the value of the energy was the energy, not the thing that you build",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dependence on critical minerals from countries of geopolitical concern is a legitimate foreign policy issue, Casten concedes, because a small volume can still shut down an economy if access is cut.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:00:57",
+      "quote": "It doesn't matter that there's not a lot of it. It's critical",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Federal equity stakes, as in Intel, differ from tax credits: a 30% investment credit makes a company raise the other 70%, while a government shareholder can influence decisions or sell down, which adds uncertainty for that company and for others.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:01:02",
+      "quote": "If I give you a 30% investment tax credit, you're going to have to come up with 70% of the money",
+      "concepts": [
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US oil use is about the same as 15 years earlier and coal use is shrinking, while gas is the only fossil fuel whose domestic consumption is still growing.",
+      "kind": "fact",
+      "speaker": "Sean Casten",
+      "at": "00:01:07",
+      "quote": "gas is the only fossil fuel where domestic consumption is still growing",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US now generates more power from non-hydro renewables than from nuclear and more than from coal, and Casten attributes the growth to economics, since it continued under the Trump administration.",
+      "kind": "fact",
+      "speaker": "Sean Casten",
+      "at": "00:00:24",
+      "quote": "We now generate more power from non-hydro renewables than we do from nuclear, than we do from coal",
+      "concepts": [
+        "Net Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US power demand grew 2% to 3% a year for about a century, was flat from 2008 to 2020, and is rising again; Casten says no explanation of the flat period fully satisfies him.",
+      "kind": "fact",
+      "speaker": "Sean Casten",
+      "at": "00:01:07",
+      "quote": "power demand grew by two to 3% a year in the United States, and then it totally flatlined from 2008 to 2020",
+      "concepts": [
+        "Load Growth",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth raises electric rates under cost-of-service regulation because utilities earn a return on new capital; during the flat years old investment was amortized and there was no upward pressure.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "00:01:07",
+      "quote": "if we're going to build it in that regulated paradigm, you're forcing rates to go up",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Rate Base Growth",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Casten says almost all US transmission is built for reliability and almost none for cost reduction, and that this follows from policy choices.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:01:07",
+      "quote": "Virtually all the transmission we build in this country is for reliability. Virtually none of it is for cost reduction",
+      "concepts": [
+        "Reliability Baseline Project",
+        "Market Efficiency Project",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Casten says grid-enhancing technologies are badly underused and could cut line losses by as much as 50%, a figure he gives without a source.",
+      "kind": "number",
+      "speaker": "Sean Casten",
+      "at": "00:01:07",
+      "quote": "grid enhancing technologies that would slash our line losses by as much as 50%",
+      "concepts": [
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "At the end of 2024 about 2,000 GW was waiting to connect to a US grid of about 1,100 GW; one of the 2,000 was coal, 85 were gas and the rest solar, wind and storage. Not all of it will be built.",
+      "kind": "number",
+      "speaker": "Sean Casten",
+      "at": "00:01:11",
+      "quote": "of that 2000 gigawatt, one was coal, 85 was gas, and the balance was all solar, wind and storage",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Stopping an offshore wind project off Connecticut that was 80% complete, and canceling a loan guarantee for the Grain Belt Express line, does more harm than lost tax credits, Casten argues, because it tells large investors to stay out of the US unless they are, in his words, \"willing to bribe the president\".",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:01:11",
+      "quote": "shutting down the offshore wind plant that was 80% complete off the coast of Connecticut because that sends a signal to capital people",
+      "concepts": [
+        "Project Certainty",
+        "Offshore Wind Power",
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Repealing refundable clean energy tax credits hurts households without capital most, since solar panels and electric vehicles then go mainly to those who can pay the first cost.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:01:11",
+      "quote": "then we're saying only wealthy people can access cheap energy",
+      "concepts": [
+        "Energy Affordability",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US builds 10 to 100 times as many miles of high-pressure gas pipeline a year as high-voltage transmission, mainly because FERC alone approves gas pipelines and no single authority approves power lines.",
+      "kind": "mechanism",
+      "speaker": "Sean Casten",
+      "at": "00:01:14",
+      "quote": "FERC has sole source authority for gas pipelines and nobody has sole source authority for electric transmission",
+      "concepts": [
+        "Backstop Siting Authority",
+        "Certificate of Public Convenience and Necessity",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A bipartisan permitting deal became harder in 2025 because Republicans had already obtained most of what they wanted from it by administrative or legislative action, which leaves little to trade.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:01:14",
+      "quote": "So at this point, what is there to compromise on?",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Casten says the Trump administration's refusal to disburse funds that Congress approved undermines budget deals, because Democrats cannot be sure that any concession they win will be carried out.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:01:19",
+      "quote": "What concessions would we make that would actually be enforced in the absence of some commitment on oversight",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Casten says the Trump administration stopped clean energy projects for an anti-competitive reason, to shield the domestic gas and coal industries from cheap energy, and that the result is a preference for building the most expensive generation.",
+      "kind": "opinion",
+      "speaker": "Sean Casten",
+      "at": "00:01:11",
+      "quote": "the biggest threat to the domestic gas industry, the domestic coal industry is cheap energy",
+      "concepts": [
+        "Project Certainty",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US GDP per unit of primary energy",
+      "value": "a little over 200",
+      "unit": "$/MMBtu",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "00:00:38"
+    },
+    {
+      "metric": "UK GDP per unit of primary energy",
+      "value": "360",
+      "unit": "$/MMBtu",
+      "as_of": "2025",
+      "region": "United Kingdom",
+      "speaker": "Sean Casten",
+      "at": "00:00:38"
+    },
+    {
+      "metric": "Danish GDP per unit of primary energy",
+      "value": "over 500",
+      "unit": "$/MMBtu",
+      "as_of": "2025",
+      "region": "Denmark",
+      "speaker": "Sean Casten",
+      "at": "00:00:38"
+    },
+    {
+      "metric": "Fall in US coal use, as stated",
+      "value": "50",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "00:00:21"
+    },
+    {
+      "metric": "Electric share of new vehicle sales in Norway",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Norway",
+      "speaker": "Sean Casten",
+      "at": "00:00:24"
+    },
+    {
+      "metric": "Generation waiting for grid interconnection",
+      "value": "about 2000",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Gas generation in the interconnection queue",
+      "value": "85",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Installed US generation, as stated",
+      "value": "about 1100",
+      "unit": "GW",
+      "as_of": "2024-12",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "00:01:11"
+    },
+    {
+      "metric": "Historical annual growth of US power demand before 2008",
+      "value": "2 to 3",
+      "unit": "percent per year",
+      "as_of": "2008",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "00:01:07"
+    },
+    {
+      "metric": "Miles of high-pressure gas pipeline built per mile of high-voltage transmission",
+      "value": "10 to 100",
+      "unit": "times",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Sean Casten",
+      "at": "00:01:14"
+    },
+    {
+      "metric": "Backlog for new gas turbines, host's estimate",
+      "value": "5 to 6",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jason Bordoff",
+      "at": "00:01:10"
+    },
+    {
+      "metric": "US average gasoline price, host's estimate",
+      "value": "3.20",
+      "unit": "$/gallon",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Jason Bordoff",
+      "at": "00:00:43"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The corn lobby test",
+      "explanation": "If a nominee for agriculture secretary answered a question about hunger with a promise to plant more corn, people would hear a lobbyist. Casten applies the same test to energy: an answer about production does not answer a question about whether consumers have reliable, affordable energy.",
+      "speaker": "Sean Casten",
+      "at": "00:00:17"
+    },
+    {
+      "name": "Gas in the tank, emergency brake on",
+      "explanation": "Public money can start a transition, but if permitting rules and utility profit incentives still discourage private capital, the car drives against its own brake. Judge a law by what it funds and by what it leaves in the way.",
+      "speaker": "Sean Casten",
+      "at": "00:00:31"
+    },
+    {
+      "name": "First-cost and running-cost subsidies",
+      "explanation": "A subsidy for the first cost can end once the asset exists, because an asset with no fuel cost will run whenever it can. A subsidy for the running cost has to continue for as long as cheaper competitors appear.",
+      "speaker": "Sean Casten",
+      "at": "00:00:51"
+    },
+    {
+      "name": "Buy the machine or buy the fuel",
+      "explanation": "Dependence on a supplier of equipment is a one-time exposure followed by decades of output, while dependence on a fuel supplier is continuous. Casten excepts minerals that a rival could cut off to stop an economy.",
+      "speaker": "Sean Casten",
+      "at": "00:00:54"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Sea level on the US Gulf Coast will be two feet higher in 2050 than in 2025, a rise Casten describes as already locked in.",
+      "speaker": "Sean Casten",
+      "at": "00:00:24",
+      "quote": "sea levels on the Gulf Coast are going to be two feet higher in 2050 than they are right now",
+      "deadline": "2050"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether being the largest oil and gas producer already delivers affordable energy",
+      "position": "Households care about what they pay to heat, cool and travel, not about commodity prices, and policy has not been designed to minimize that cost.",
+      "against": "The view, put by Bordoff on behalf of critics, that cheap US gas and gasoline already give security and affordability",
+      "speaker": "Sean Casten",
+      "at": "00:00:44"
+    },
+    {
+      "topic": "Why cheap clean energy needs tax credits",
+      "position": "Energy markets do not allocate capital efficiently, government sides with producers, and consumers cannot count on policy, so support for the first cost is needed.",
+      "against": "The argument, raised by Bordoff, that technology this cheap should not depend on the repealed credits",
+      "speaker": "Sean Casten",
+      "at": "00:00:47"
+    },
+    {
+      "topic": "Swapping Middle East dependence for China dependence",
+      "position": "It is a category error, because equipment is bought once and oil is bought continuously.",
+      "against": "Members of Congress who say clean energy trades dependence on the Middle East for dependence on China",
+      "speaker": "Sean Casten",
+      "at": "00:00:54"
+    },
+    {
+      "topic": "Federal ownership stakes in strategic companies",
+      "position": "Equity stakes lead toward crony capitalism and discourage investment; targeted tax and trade policy is the healthy tool.",
+      "against": "The Trump administration's stake in Intel and similar deals",
+      "speaker": "Sean Casten",
+      "at": "00:01:00"
+    }
+  ],
+  "concepts": [
+    "Energy Affordability",
+    "Cost-of-Service Regulation",
+    "Performance-Based Regulation",
+    "Authorized Return on Equity",
+    "Investment Tax Credit",
+    "Short-Run Marginal Cost",
+    "Merit Order",
+    "Load Growth",
+    "Electrification",
+    "Rate Base Growth",
+    "Grid-Enhancing Technology",
+    "Interconnection Queue",
+    "Project Certainty",
+    "Offshore Wind Power",
+    "Federal Loan Guarantee",
+    "Backstop Siting Authority",
+    "Federal-State Jurisdictional Divide",
+    "Transmission Congestion",
+    "Qualifying Facility",
+    "Certificate of Public Convenience and Necessity"
+  ],
+  "new_concepts": [
+    {
+      "name": "Byrd Rule",
+      "definition": "The Senate rule that limits budget reconciliation bills, which pass with a simple majority, to provisions about federal spending and revenue, so changes to energy regulation or permitting need 60 votes.",
+      "aliases": [
+        "budget reconciliation limit",
+        "Senate Byrd Rule"
+      ]
+    },
+    {
+      "name": "Economic Energy Productivity",
+      "definition": "Gross domestic product per unit of primary energy used, a measure of how much economic value a country gets from its energy.",
+      "aliases": [
+        "GDP per unit of energy",
+        "energy productivity"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Sean Casten",
+      "kind": "person"
+    },
+    {
+      "name": "Jason Bordoff",
+      "kind": "person"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Public Utility Regulatory Policies Act",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Grain Belt Express",
+      "kind": "company"
+    },
+    {
+      "name": "Revolution Wind Permit Remand",
+      "kind": "event"
+    },
+    {
+      "name": "Rhodium Group",
+      "kind": "company"
+    },
+    {
+      "name": "Intel",
+      "kind": "company"
+    },
+    {
+      "name": "Trigen Energy",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "House Select Committee on the Climate Crisis report",
+      "author": "House Select Committee on the Climate Crisis",
+      "at": "00:00:30"
+    },
+    {
+      "kind": "report",
+      "title": "Rhodium Group analysis of solar and wind deployment after the tax credit rollback",
+      "author": "Rhodium Group",
+      "at": "00:00:46"
+    }
+  ],
+  "open_questions": [
+    "What explains the flat US power demand from 2008 to 2020, which Casten says no account fully settles?",
+    "Would FERC siting authority for transmission raise the pace of building to that of gas pipelines, or do cost allocation and local opposition matter as much?",
+    "How much of the difference in GDP per unit of energy between the US and Europe is industrial structure, climate and distance, and how much is efficiency?",
+    "What is the source for the claim that grid-enhancing technologies could cut line losses by as much as 50%?",
+    "Which energy act told FERC to develop performance-based ratemaking? Casten was unsure of the year."
+  ]
+}

@@ -1,0 +1,503 @@
+{
+  "episode_id": "interchange-recharged-2024-06-14-demand-for-solar-power-and-energy",
+  "one_liner": "Four conference interviews from June 2024. The most concrete is a California regulator's account of how procurement orders, a new solar tariff and planning agreements put storage on the grid.",
+  "summary": "David Banmiller records day two of Wood Mackenzie's Solar and Energy Storage Summit in San Francisco. Kelly Snyder of EDP Renewables, a developer that sells to utilities, sees more requests for proposals and more deals, driven by electrification and data centers. She says the length of power purchase agreements has barely changed, while the split of basis and interconnection cost risk has. Leuwam Tesfai of the California Public Utilities Commission gives the main substance. Storage on the California grid grew from about 500 MW in 2020 to over 10,000 MW after the commission ordered more than 30 load-serving entities to buy it. Pairing of batteries with new customer solar rose from about 11% in 2021 to near 60% after incentives and net billing were changed to fit the evening net peak. She also lists work in progress: interconnection changes at the California ISO, a proposal to update transmission permitting, a pending federal grant application for grid-enhancing technologies, and central procurement of long lead-time resources. Oscar Araujo of Canadian Solar says US panel manufacturing did not pay until the Inflation Reduction Act and that demand for domestic panels is rising because of a 10% bonus credit. He thinks solar is still a few years from not needing the investment tax credit. Shaun Laughlin of Solaris Energy, an owner and financier of small commercial projects, describes higher carrying costs, investor return targets and discounts on transferred credits. Most speakers describe their own business or agency, and few claims are tested on air.",
+  "why_it_matters": "The California figures show two different levers at work: a purchase order placed on every load-serving entity for grid-scale storage, and a changed export tariff and incentives for customer batteries. Laughlin's return and discount ranges are a rough mid-2024 reference point for commercial and community solar finance, from one firm's experience.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "transmission-interconnection",
+    "project-finance-development",
+    "federal-policy-tax",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Kelly Snyder",
+      "role": "Senior Director, Origination",
+      "org": "EDP Renewables"
+    },
+    {
+      "name": "Leuwam Tesfai",
+      "role": "Deputy Executive Director for Energy and Climate Policy",
+      "org": "California Public Utilities Commission"
+    },
+    {
+      "name": "Oscar Araujo",
+      "role": "General Manager for North America",
+      "org": "Canadian Solar"
+    },
+    {
+      "name": "Shaun Laughlin",
+      "role": null,
+      "org": "Solaris Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:04",
+      "title": "Power purchase agreements and interconnection risk",
+      "summary": "Snyder describes rising demand from utilities and data centers and a shift in who carries basis and interconnection cost risk."
+    },
+    {
+      "at": "00:11:17",
+      "title": "California's storage build and procurement orders",
+      "summary": "Tesfai credits orders to load-serving entities and the federal tax credits for a record year of additions."
+    },
+    {
+      "at": "00:14:39",
+      "title": "Interconnection, transmission permitting and grid technology",
+      "summary": "California agencies are linking resource planning to the queue, updating permit rules and seeking a federal grant for grid-enhancing technologies."
+    },
+    {
+      "at": "00:18:06",
+      "title": "Customer batteries and long lead-time resources",
+      "summary": "Net billing lifted battery pairing, and a 2023 law allows central procurement of offshore wind, geothermal and long-duration storage."
+    },
+    {
+      "at": "00:23:20",
+      "title": "Canadian Solar on tariffs and domestic content",
+      "summary": "Araujo says the Inflation Reduction Act made US manufacturing pay and that domestic panels are in strong demand."
+    },
+    {
+      "at": "00:34:18",
+      "title": "Financing commercial and community solar",
+      "summary": "Laughlin covers higher carrying costs, transfer discounts, standards that are too strict, active regions and target returns."
+    }
+  ],
+  "claims": [
+    {
+      "text": "EDP Renewables says the length of its power purchase agreements has barely changed over five years, while the allocation of risk has. Basis has become extremely difficult in some markets, and the parties now negotiate who carries it.",
+      "kind": "fact",
+      "speaker": "Kelly Snyder",
+      "at": "00:02:06",
+      "quote": "Tenor hasn't really changed all that much, but where risk allocation is and how that's divided has definitely changed",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Basis Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When a buyer wants a project whose interconnection picture is still incomplete, the parties have to agree how the timing of grid studies fits the contract and what protection each side has on interconnection cost.",
+      "kind": "mechanism",
+      "speaker": "Kelly Snyder",
+      "at": "00:03:16",
+      "quote": "we're gonna move forward with a client on a project, then we need to figure out a balance and you know what's the timing on the studies",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EDP Renewables describes data center growth as an exponential driver of its business in mid-2024, although its origination head says she does not know how large the load will be, only that it will be substantial.",
+      "kind": "opinion",
+      "speaker": "Kelly Snyder",
+      "at": "00:08:00",
+      "quote": "I don't exactly know from a a load perspective but we know it's going to be substantial",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Storage on California's grid grew from about 500 MW in 2020 to over 10,000 MW by mid-2024, after the state utility commission ordered all of its more than 30 load-serving entities to procure resources.",
+      "kind": "number",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:12:28",
+      "quote": "Now we have over 10,000 megawatts of solar on our grid. I mean, storage on our grid, excuse me",
+      "concepts": [
+        "Load-Serving Entity",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California added over 5,700 MW of nameplate capacity in 2023, the largest year on its record, and its utility commission credits the Inflation Reduction Act's extended tax credits with helping developers.",
+      "kind": "number",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:12:28",
+      "quote": "we brought over 5,700 uh megawatts of nameplate capacity onto the system in one year, the largest year of record for California",
+      "concepts": [
+        "Inflation Reduction Act"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's community choice aggregators now serve more customers than the traditional utilities, so state resource planning has to work through many smaller buyers as well as the utilities.",
+      "kind": "fact",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:11:17",
+      "quote": "community choice aggregators, which are actually serving more customers now than the traditional utilities",
+      "concepts": [
+        "Community Choice Aggregation",
+        "Load-Serving Entity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California links its agencies' steps: the Energy Commission's demand forecast feeds the utility commission's resource plan, which drives both procurement by load-serving entities and the grid operator's transmission planning.",
+      "kind": "mechanism",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:17:04",
+      "quote": "That feeds into the integrated resources planning that we do at the commission, really driving procurement from the load serving entities, but then also driving the transmission planning process at the CAISO",
+      "concepts": [
+        "Integrated Resource Plan",
+        "Load-Serving Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The California ISO adopted its interconnection process enhancements in June 2024 to ease queue congestion, working with the utility commission so that new projects match the locations chosen in resource planning.",
+      "kind": "fact",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:14:39",
+      "quote": "They adopted yesterday the interconnection enhancements process that they've been working on",
+      "concepts": [
+        "Interconnection Queue",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's utility commission staff proposed in May 2024 to update General Order 131, its transmission permitting rule, to bring new lines into service faster. The proposal was still open to stakeholders.",
+      "kind": "fact",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:15:54",
+      "quote": "we put out a staff proposal in May for that, really what I would call a once in a generation opportunity to update transmission permitting processes",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "California agencies, the grid operator, PG&E and Southern California Edison applied together for a federal grant to scale up grid-enhancing technologies. The Department of Energy was still reviewing it in June 2024.",
+      "kind": "fact",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:15:54",
+      "quote": "we're still in the review process for that with the Department of Energy, really hopeful there",
+      "concepts": [
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The share of California customer solar paired with storage rose from about 11% in 2021 to nearly 60% in 2024 after the commission changed its incentive program and net billing tariff to match the grid's needs.",
+      "kind": "number",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:18:06",
+      "quote": "numbers closer to 11% back in 2021 on behind the meter solar and storage paired together, and now we're seeing those numbers approach 60%",
+      "concepts": [
+        "Net Billing",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Customer batteries help California most at the net peak, when solar output falls away, so its regulator says incentives must both pay back in a reasonable time for the customer and reward that evening period.",
+      "kind": "mechanism",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:20:14",
+      "quote": "it's really making sure that customers are able to pay off their systems in a reasonable amount of time",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Duck Curve",
+        "Net Billing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California's AB 1373 creates the option of a central buyer for complex resources with long lead times, such as offshore wind, advanced geothermal and storage of eight hours or more.",
+      "kind": "fact",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:19:06",
+      "quote": "creates the opportunity for a central procurement entity for procuring certain what we call long lead-time complex resources",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Offshore Wind Power",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Canadian Solar looked at making panels in the US for a long time but found the financials did not work until the Inflation Reduction Act added incentives for manufacturers and for project owners who buy US-made products.",
+      "kind": "fact",
+      "speaker": "Oscar Araujo",
+      "at": "00:25:28",
+      "quote": "The the math didn't pencil out. It was not until the IRA came around that now",
+      "concepts": [
+        "Domestic Content Bonus",
+        "Inflation Reduction Act"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand for US-made solar panels is rising fast because they let a project claim an extra 10% investment tax credit. Buyers who choose the production tax credit instead still want foreign panels, according to Canadian Solar.",
+      "kind": "mechanism",
+      "speaker": "Oscar Araujo",
+      "at": "00:27:32",
+      "quote": "We're seeing an exponential increase in demand for domestic product because all of a sudden the ROI on a project is just more attractive",
+      "concepts": [
+        "Domestic Content Bonus",
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Discounts in the tax credit transfer market add another layer to project finance, perhaps 5% to 12% of the credit in mid-2024, while competition among intermediaries keeps growing.",
+      "kind": "number",
+      "speaker": "Shaun Laughlin",
+      "at": "00:39:42",
+      "quote": "those discounts maybe five, eight, ten, twelve percent",
+      "concepts": [
+        "Tax Credit Transfer",
+        "Tax Credit Transfer Price"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Laughlin says some investors make tight solar deals harder to finance by demanding engineering far above the standard. In his view projects should be built properly to standards, not two or three times beyond them.",
+      "kind": "opinion",
+      "speaker": "Shaun Laughlin",
+      "at": "00:44:20",
+      "quote": "Everything needs to be engineered to standards. Um but everything doesn't need to go hundreds of percentage points above those standards",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Investors in commercial and community solar aim for returns of 10% to 15% at the high end, which are not always realistic, while a firm in the middle probably designs most deals around 8% or 9%, says the financier Solaris Energy.",
+      "kind": "number",
+      "speaker": "Shaun Laughlin",
+      "at": "00:54:43",
+      "quote": "you're probably designing most of your stuff around eight or nine, something like that",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Commercial solar activity in mid-2024 was strong in the Northeast and mid-Atlantic, while markets west of the Mississippi had slowed a little, says the financier Solaris Energy. Louisiana, Missouri and Arkansas were starting to see projects, helped by federal agriculture grants.",
+      "kind": "opinion",
+      "speaker": "Shaun Laughlin",
+      "at": "00:50:57",
+      "quote": "we're seeing a little bit of a stall in activity west of the Mississippi",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Storage on California's grid in 2020",
+      "value": "about 500",
+      "unit": "MW",
+      "as_of": "2020",
+      "region": "California",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:12:28"
+    },
+    {
+      "metric": "Storage on California's grid",
+      "value": "over 10,000",
+      "unit": "MW",
+      "as_of": "2024-06",
+      "region": "California",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:12:28"
+    },
+    {
+      "metric": "Nameplate capacity added in California in one year",
+      "value": "over 5,700",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:12:28"
+    },
+    {
+      "metric": "Load-serving entities under California procurement orders",
+      "value": "over 30",
+      "unit": "entities",
+      "as_of": "2024-06",
+      "region": "California",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:12:28"
+    },
+    {
+      "metric": "Customer solar paired with storage in 2021",
+      "value": "closer to 11",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "California",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:18:06"
+    },
+    {
+      "metric": "Customer solar paired with storage",
+      "value": "approaching 60",
+      "unit": "percent",
+      "as_of": "2024-06",
+      "region": "California",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:18:06"
+    },
+    {
+      "metric": "Rise in solar power purchase agreement prices in the last quarter of 2023",
+      "value": "3",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "David Banmiller",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "Domestic content bonus on the investment tax credit",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2024-06",
+      "region": "United States",
+      "speaker": "Oscar Araujo",
+      "at": "00:27:32"
+    },
+    {
+      "metric": "Discount on transferred tax credits",
+      "value": "maybe 5 to 12",
+      "unit": "percent",
+      "as_of": "2024-06",
+      "region": "United States",
+      "speaker": "Shaun Laughlin",
+      "at": "00:39:42"
+    },
+    {
+      "metric": "Project size Solaris Energy focuses on",
+      "value": "1 to 10",
+      "unit": "MW",
+      "as_of": "2024-06",
+      "region": "United States",
+      "speaker": "Shaun Laughlin",
+      "at": "00:37:33"
+    },
+    {
+      "metric": "Return an intermediary designs commercial solar deals around",
+      "value": "8 or 9",
+      "unit": "percent",
+      "as_of": "2024-06",
+      "region": "United States",
+      "speaker": "Shaun Laughlin",
+      "at": "00:54:43"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fit the incentive to the grid's need and the customer's payback",
+      "explanation": "Tesfai's test for a customer incentive has two parts: the owner can pay off the system in a reasonable time, and the design rewards what the grid lacks, which in California is supply at the evening net peak.",
+      "speaker": "Leuwam Tesfai",
+      "at": "00:20:14"
+    },
+    {
+      "name": "Volume is king, velocity is queen",
+      "explanation": "When returns are thin, Laughlin expects money to come from the size of the deal flow and the speed at which projects move, not from the margin on any one of them.",
+      "speaker": "Shaun Laughlin",
+      "at": "00:56:58"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Solar will reach a point where the investment tax credit is no longer needed, but that point is a few years away.",
+      "speaker": "Oscar Araujo",
+      "at": "00:30:58",
+      "quote": "we will get to a point where the ITC is no longer needed",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How strictly small solar projects should be engineered",
+      "position": "Build to the standard and stop there, because extra requirements break thin project economics.",
+      "against": "Private equity investors whose specifications go far above the standards",
+      "speaker": "Shaun Laughlin",
+      "at": "00:44:20"
+    }
+  ],
+  "concepts": [
+    "Power Purchase Agreement",
+    "Basis Risk",
+    "Interconnection Queue",
+    "Load-Serving Entity",
+    "Integrated Resource Plan",
+    "Community Choice Aggregation",
+    "Net Billing",
+    "Behind-the-Meter Storage",
+    "Duck Curve",
+    "Long-Duration Energy Storage",
+    "Grid-Enhancing Technology",
+    "Domestic Content Bonus",
+    "Investment Tax Credit",
+    "Tax Credit Transfer",
+    "Data Center"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "California Energy Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "EDP Renewables",
+      "kind": "company"
+    },
+    {
+      "name": "Canadian Solar",
+      "kind": "company"
+    },
+    {
+      "name": "Solaris Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "California Assembly Bill 1373",
+      "kind": "law"
+    },
+    {
+      "name": "Leuwam Tesfai",
+      "kind": "person"
+    },
+    {
+      "name": "Shaun Laughlin",
+      "kind": "person"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much of the rise in battery pairing from 11% to near 60% reflects fewer solar-only installations under net billing, and how much is more batteries? Tesfai gives shares, not counts.",
+    "How do buyers and developers split interconnection costs that exceed the estimate in a power purchase agreement? Snyder says the split has changed but gives no terms.",
+    "Did the Department of Energy fund California's grid-enhancing technology application?",
+    "Are Laughlin's return figures of 8% to 15% levered or unlevered? He does not say."
+  ]
+}

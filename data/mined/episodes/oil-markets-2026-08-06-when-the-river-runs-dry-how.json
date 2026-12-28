@@ -1,0 +1,335 @@
+{
+  "episode_id": "oil-markets-2026-08-06-when-the-river-runs-dry-how",
+  "one_liner": "Platts reporters explain how a shallow point on the Rhine cut barge loads in summer 2026, pushing German diesel prices above the EU average in a market already tight from Russia's export ban.",
+  "summary": "Three Platts staff at S&P Global Energy describe how low water on the Rhine moves through Europe's diesel market. David Neef starts with the river. The gauge at Kaub in Germany marks one of its shallowest points. Below about 75 centimeters barges carry roughly a quarter of their normal load, below 55 less still, and near 40 navigation can be severely restricted or stop. The river can stay open while each cargo needs several vessels, so freight costs rise. Rail, trucks and pipelines are alternatives, but tank wagons are scarce and the problem grows with distance from the coast. Sophia Aung then covers prices. Barges of 10 ppm diesel reached $1,335.75 a tonne on July 31, 2026, the highest since April and close to wartime peaks, which she puts down largely to the river. Inland fuel now costs more than coastal fuel, and German refineries are running hard to make diesel instead of jet fuel, which raises the risk of breakdowns in hot weather. In April inland plants could send surplus back to the coast, and that flow has stopped. The German pump price rose from about 1.76 to 2.18 euros a litre during July, against an EU average of 2.01. Some projections put the Kaub gauge below 20 centimeters, and the market compares the summer with the record low of 2018. The difference in 2026 is that the river problem meets a diesel market already short because of the Russian export ban and uncertainty over the Strait of Hormuz. If prices keep rising, buyers may cut back and bring them down.",
+  "why_it_matters": "It gives a usable chain from a river gauge to a pump price, with thresholds that can be watched daily. It also shows how a local transport problem becomes a wider price problem when stocks and imports are already tight. The speakers work for the price reporting agency whose diesel assessment they quote.",
+  "signal": 3,
+  "pillars": [
+    "oil-refined-products",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "David Neef",
+      "role": "Middle distillate price reporter",
+      "org": "S&P Global Energy"
+    },
+    {
+      "name": "Sophia Aung",
+      "role": "Middle distillate price reporter",
+      "org": "S&P Global Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "The Kaub gauge",
+      "summary": "One shallow point sets how much each barge can carry, with clear loading thresholds."
+    },
+    {
+      "at": "00:02:12",
+      "title": "Freight and other routes",
+      "summary": "More vessels per cargo raise freight costs, and rail capacity cannot replace barges."
+    },
+    {
+      "at": "00:04:25",
+      "title": "Prices and refinery response",
+      "summary": "Diesel barges near wartime highs, an inland premium, and German refineries maximizing diesel output."
+    },
+    {
+      "at": "00:06:31",
+      "title": "Risks and the 2018 comparison",
+      "summary": "Projections of even lower water and a market already short of diesel."
+    },
+    {
+      "at": "00:08:44",
+      "title": "Consumers and demand",
+      "summary": "German pump prices rose faster than the EU average, and demand destruction could cap prices."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The water gauge at Kaub in Germany is the point the oil market watches on the Rhine, because it is one of the shallowest places on the river and limits what barges can carry inland.",
+      "kind": "fact",
+      "speaker": "David Neef",
+      "at": "00:01:08",
+      "quote": "it's one of the most shallow points on the river, and effectively it acts as a bottleneck for shipping",
+      "concepts": [
+        "Rhine Low Water"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When the Kaub gauge on the Rhine falls below about 75 centimeters, barges can load only about a quarter of normal capacity; below 55 it falls further, and near 40 navigation can be severely restricted or stop.",
+      "kind": "number",
+      "speaker": "David Neef",
+      "at": "00:01:08",
+      "quote": "once water levels fall below, let's say 75 centimeters, then barges can only load about a quarter of the normal capacity",
+      "concepts": [
+        "Rhine Low Water"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Low water raises fuel costs even while the river is open, because the same volume of diesel or naphtha needs several barges and vessel owners charge for the lost capacity.",
+      "kind": "mechanism",
+      "speaker": "David Neef",
+      "at": "00:02:12",
+      "quote": "instead of moving a full shipment on one vessel, well, companies may need multiple barges to move the same volume",
+      "concepts": [
+        "Rhine Low Water",
+        "Middle Distillate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rail, trucks and pipelines only partly replace Rhine barges: rail capacity is limited, tank wagons are hard to secure, and the difficulty grows with distance from the Amsterdam-Rotterdam-Antwerp hub.",
+      "kind": "fact",
+      "speaker": "David Neef",
+      "at": "00:03:17",
+      "quote": "it becomes difficult to secure enough tank wagons to replace that large barge capacity",
+      "concepts": [
+        "Rhine Low Water"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Barges of 10 ppm diesel in northwest Europe reached $1,335.75 a tonne on July 31, 2026, the highest since April and close to wartime peaks, largely because of the low Rhine, according to Platts.",
+      "kind": "number",
+      "speaker": "Sophia Aung",
+      "at": "00:04:25",
+      "quote": "barges reached 1,335.75 per metric ton on the last day of July",
+      "concepts": [
+        "Middle Distillate",
+        "Ultra-Low-Sulfur Diesel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Low Rhine water creates an inland premium, in which the same diesel costs more inland than on the coast, and German refineries respond by making as much diesel as they can at the expense of jet fuel.",
+      "kind": "mechanism",
+      "speaker": "Sophia Aung",
+      "at": "00:04:25",
+      "quote": "there is what is known as an inland premium when these river levels get so low",
+      "concepts": [
+        "Rhine Low Water",
+        "Refinery Yield",
+        "Diesel Crack Spread",
+        "Jet Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Running inland refineries at full capacity in hot weather raises the risk of unplanned maintenance, so local output can only partly cover missing barge deliveries.",
+      "kind": "mechanism",
+      "speaker": "Sophia Aung",
+      "at": "00:05:27",
+      "quote": "the risks of unplanned maintenance are quite high when these refineries are pushing their capacity as much as possible",
+      "concepts": [
+        "Refinery Utilization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Around April 2026 inland German refineries often had surplus diesel to send back up the Rhine to the coastal hub, which supplied northwest Europe; low water has ended that flow and tightened the wider market.",
+      "kind": "fact",
+      "speaker": "Sophia Aung",
+      "at": "00:05:27",
+      "quote": "they'd start pushing things back up the up the Rhine towards our Amsterdam, Rotterdam, Antwerp hub",
+      "concepts": [
+        "Rhine Low Water",
+        "Middle Distillate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Maximizing diesel output leaves fewer other products, and by August 2026 Platts was starting to see less fuel oil production and fewer blending components for some lower-sulfur grades.",
+      "kind": "mechanism",
+      "speaker": "Emma Kettley",
+      "at": "00:06:31",
+      "quote": "If you're maximizing one product, you're then producing less of another",
+      "concepts": [
+        "Refinery Yield"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Rhine disruption of 2026 differs from earlier low-water periods because it meets a diesel market already tight from Russia's diesel export ban and uncertainty over shipping through the Strait of Hormuz.",
+      "kind": "opinion",
+      "speaker": "David Neef",
+      "at": "00:07:35",
+      "quote": "the challenge this year is that Rhine disruptions are colliding with an already tight diesel market",
+      "concepts": [
+        "Diesel Export Restriction",
+        "Oil Supply Shock"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Germany's average diesel pump price rose from about 1.76 euros a litre in early July 2026 to 2.18 in the last week of July, against an EU average of 2.01, which Platts reads as a direct effect of the Rhine on consumers.",
+      "kind": "number",
+      "speaker": "Sophia Aung",
+      "at": "00:09:51",
+      "quote": "2.18 euro per litre by the last week of July. And comparatively, the EU average was 2.01 euros per liter",
+      "concepts": [
+        "Rhine Low Water"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If European diesel prices keep rising, drivers may buy less or change transport, and that demand destruction could bring wholesale prices back down.",
+      "kind": "mechanism",
+      "speaker": "Sophia Aung",
+      "at": "00:09:51",
+      "quote": "If these prices continue to rise, we may well see some of that demand come off",
+      "concepts": [
+        "Demand Destruction"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Kaub gauge level below which barges load about a quarter of capacity",
+      "value": "about 75",
+      "unit": "cm",
+      "as_of": "2026-08",
+      "region": "Germany",
+      "speaker": "David Neef",
+      "at": "00:01:08"
+    },
+    {
+      "metric": "Kaub gauge level near which navigation can stop",
+      "value": "about 40",
+      "unit": "cm",
+      "as_of": "2026-08",
+      "region": "Germany",
+      "speaker": "David Neef",
+      "at": "00:01:08"
+    },
+    {
+      "metric": "Lowest Kaub gauge level in some projections",
+      "value": "below 20",
+      "unit": "cm",
+      "as_of": "2026-08",
+      "region": "Germany",
+      "speaker": "David Neef",
+      "at": "00:06:31"
+    },
+    {
+      "metric": "10 ppm diesel barge price",
+      "value": "1,335.75",
+      "unit": "$/tonne",
+      "as_of": "2026-07-31",
+      "region": "Northwest Europe",
+      "speaker": "Sophia Aung",
+      "at": "00:04:25"
+    },
+    {
+      "metric": "German diesel pump price, early July",
+      "value": "1.76",
+      "unit": "euros per litre",
+      "as_of": "2026-07",
+      "region": "Germany",
+      "speaker": "Sophia Aung",
+      "at": "00:09:51"
+    },
+    {
+      "metric": "German diesel pump price, last week of July",
+      "value": "2.18",
+      "unit": "euros per litre",
+      "as_of": "2026-07",
+      "region": "Germany",
+      "speaker": "Sophia Aung",
+      "at": "00:09:51"
+    },
+    {
+      "metric": "EU average diesel pump price, last week of July",
+      "value": "2.01",
+      "unit": "euros per litre",
+      "as_of": "2026-07",
+      "region": "European Union",
+      "speaker": "Sophia Aung",
+      "at": "00:09:51"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "One gauge as a capacity meter",
+      "explanation": "Where a supply route has a single shallow point, its depth reading works as a daily measure of how much product can move. Convert the level into load per vessel, then into vessels per cargo, then into freight cost.",
+      "speaker": "David Neef",
+      "at": "00:02:12"
+    },
+    {
+      "name": "The same shock hits harder in a tight market",
+      "explanation": "The market has adapted to low water before. What decides the price effect is whether other supply is available when the route shrinks, so read the transport problem together with export bans and import risks.",
+      "speaker": "David Neef",
+      "at": "00:07:35"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Middle Distillate",
+    "Ultra-Low-Sulfur Diesel",
+    "Diesel Crack Spread",
+    "Diesel Export Restriction",
+    "Refinery Yield",
+    "Refinery Utilization",
+    "Jet Fuel",
+    "Demand Destruction",
+    "Oil Supply Shock"
+  ],
+  "new_concepts": [
+    {
+      "name": "Rhine Low Water",
+      "definition": "A period when low water on the Rhine, usually read at the Kaub gauge, forces barges to carry part loads and raises the cost of moving fuel and goods inland from the coast.",
+      "aliases": [
+        "Kaub gauge",
+        "low Rhine levels",
+        "Rhine water levels"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "S&P Global Commodity Insights",
+      "kind": "company"
+    },
+    {
+      "name": "Emma Kettley",
+      "kind": "person"
+    },
+    {
+      "name": "David Neef",
+      "kind": "person"
+    },
+    {
+      "name": "Sophia Aung",
+      "kind": "person"
+    },
+    {
+      "name": "Strait of Hormuz Closure",
+      "kind": "event"
+    },
+    {
+      "name": "European Commission",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "European Commission weekly pump price data",
+      "author": "European Commission",
+      "at": "00:09:51"
+    }
+  ],
+  "open_questions": [
+    "Did the Kaub gauge fall below its 2018 record later in the summer of 2026?",
+    "How much of the July rise in German diesel prices came from the river and how much from the Russian export ban and Hormuz risk?",
+    "What water level brings barges back to full loads, and how fast does the inland premium disappear after rain?",
+    "Did German refineries have unplanned outages while running at full capacity in the heat?",
+    "How much did the shift from jet fuel to diesel tighten the European jet fuel market?"
+  ]
+}

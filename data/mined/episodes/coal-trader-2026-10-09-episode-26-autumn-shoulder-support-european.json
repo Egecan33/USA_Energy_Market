@@ -1,0 +1,433 @@
+{
+  "episode_id": "coal-trader-2026-10-09-episode-26-autumn-shoulder-support-european",
+  "one_liner": "In October 2026 two coal investors argue that thermal coal, still cheap beside gas, now holds up met coal prices, with Hormuz LNG losses and low Indian stocks pushing up and a Chinese mine restart as the main risk.",
+  "summary": "Matt Warder and Joe Aldina review coal in the autumn of 2026. Thermal prices dipped after early September and came back: about 145 dollars a ton delivered to northwest Europe and over 150 at Newcastle. Aldina lists the reasons: gas above 70 euros per MWh, few US cargoes in Europe, freight up 8 to 9 dollars, low Indian stocks, dry rivers in Indonesia and war limits on Russian exports. He estimates that Asia has burned an extra 40 million tons this year by switching from gas. Warder adds that LNG through the Strait of Hormuz is still 75 percent below pre-war levels, so each year's European storage peak and trough may be lower than the last. Newcastle and semi-soft coking coal now cost nearly the same, which he says puts a floor under met coal. He sees that floor near 240 dollars for premium low-vol, against 264 today, with 225 possible if China restarts about 70 million tons a year of closed Shaanxi capacity. Aldina expects such a restart to be slow. A new US-China trade deal could bring US exports to China back to about 10 million tons, although Warder calls this musical chairs that mainly helps high-vol A prices. The second half covers shares. Warder explains how he reads the Hurst exponent, why Thungela has the most leverage to Richards Bay prices, and why he prefers mid-cycle EBITDA and asset-level models to free cash flow when valuing miners. He expects met coal to stay in a tight range for a couple of years.",
+  "why_it_matters": "It connects four markets that are often followed apart: Persian Gulf LNG, European power, Indian coal stocks and steelmaking coal. The useful idea is the floor: when thermal coal costs as much as weak coking coal, met prices have support even if steel demand is poor. The strongest argument against the bullish case comes from the hosts themselves, a warm winter or a fast Shaanxi restart. Warder says he bought Ramaco that day, holds Thungela and has his largest positions in Core and Peabody, so his share views are not neutral.",
+  "signal": 3,
+  "pillars": ["coal-nuclear-fuel", "natural-gas", "trading-risk"],
+  "guests": [],
+  "sections": [
+    {"at": "00:01:03", "title": "Thermal coal rebounds", "summary": "Aldina gives ARA and Newcastle prices and lists the drivers: gas, freight, power margins, India and supply problems."},
+    {"at": "00:05:19", "title": "Thermal puts a floor under met", "summary": "Asian fuel switching lifts demand, and Newcastle now sits close to semi-soft coking coal; Shaanxi capacity is the main risk."},
+    {"at": "00:08:38", "title": "Coal against gas, and the China trade deal", "summary": "Coal is far below gas per MWh; lower Chinese tariffs could reopen a route for US met coal."},
+    {"at": "00:12:36", "title": "Met coal curve and floor", "summary": "Warder reads the premium low-vol curve and sets a floor near 240 dollars, with 225 if China restarts fully."},
+    {"at": "00:14:38", "title": "Newcastle, API2 and the gas curve", "summary": "Hormuz volumes stay low, the TTF and JKM curves are backwardated, and Warder doubts that prices will fall as the curve implies."},
+    {"at": "00:20:10", "title": "Storage that sinks year after year", "summary": "Both hosts expect the gas shortage to carry into the next injection season."},
+    {"at": "00:24:24", "title": "US and Australian coal shares", "summary": "Trend indicators suggest the September sell-off is ending; Core and Peabody fell less than Alpha and Ramaco."},
+    {"at": "00:33:17", "title": "Thungela as the winter trade", "summary": "A small change in Richards Bay prices moves its EBITDA far more than at Core or Peabody."},
+    {"at": "00:37:29", "title": "Data centers, steel and Indian power", "summary": "Chinese billet exports compete with electric arc furnaces, and weak hydro pushes Indian utilities toward imported coal."},
+    {"at": "00:46:37", "title": "How to value a mining company", "summary": "Warder prefers asset-level cash flow models and normalized EBITDA to reported free cash flow."},
+    {"at": "00:51:56", "title": "Distributions and small caps", "summary": "Aldina expects a distribution increase at Natural Resource Partners; Warder backs Jameson's Crown Mountain project."}
+  ],
+  "claims": [
+    {
+      "text": "In early October 2026 thermal coal was back at about $145 a ton for ARA delivery and over $150 a ton for high-energy Newcastle coal, after a dip in September.",
+      "kind": "number",
+      "speaker": "Joe Aldina",
+      "at": "00:01:03",
+      "quote": "145 dollars for ARA. Um, and uh over $150 dollars on the Newcastle high C V coal",
+      "concepts": ["Thermal Coal", "Seaborne Coal Market"],
+      "confidence": "high"
+    },
+    {
+      "text": "Part of the 2026 rise in ARA coal is freight: ARA is a delivered index, and higher diesel and bunker costs added about $8 to $9 a ton on routes from the US or Colombia.",
+      "kind": "mechanism",
+      "speaker": "Joe Aldina",
+      "at": "00:01:03",
+      "quote": "Freight's probably up eight to nine bucks a ton",
+      "concepts": ["Thermal Coal", "Coal Transportation Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The European clean dark spread, the margin on running coal after paying for emissions permits, had been over 100 euros per MWh and then came way down by early October 2026 as power prices cooled.",
+      "kind": "number",
+      "speaker": "Joe Aldina",
+      "at": "00:02:07",
+      "quote": "dirty old coal with uh and paying for emissions permits were over 100 euro per megawatt-hour",
+      "concepts": ["Dark Spread", "Thermal Coal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "European winter power prices in 2026/27 depend on wind as well as temperature: a cold, dark spell with low wind could push coal, gas and power prices up together.",
+      "kind": "mechanism",
+      "speaker": "Joe Aldina",
+      "at": "00:17:49",
+      "quote": "you could have some power market dislocations that uh that push things to the upside too",
+      "concepts": ["Dark Spread", "Coal-Gas Switching"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Asia burned an estimated extra 40 million tons of thermal coal in 2026, up to early October, because of switching from gas to coal.",
+      "kind": "number",
+      "speaker": "Joe Aldina",
+      "at": "00:05:19",
+      "quote": "we've burned already this year an extra 40 million tons of uh thermal coal in Asia",
+      "concepts": ["Coal-Gas Switching", "Thermal Coal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rising thermal coal puts a floor under met coal: Newcastle was above $150 and semi-soft coking coal had fallen to $159, so if thermal reaches the $160s or $170s the whole met complex gets support.",
+      "kind": "mechanism",
+      "speaker": "Matt Warder",
+      "at": "00:06:21",
+      "quote": "that's going to put a floor under the entire Met complex",
+      "concepts": ["Metallurgical Coal", "Thermal Coal", "Second-Tier Metallurgical Coal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The biggest risk to met coal prices in late 2026 is a restart of roughly 70 million tons a year of closed mining capacity in Shaanxi, which would cut China's need for seaborne coal; Chinese officials suggest the shutdowns may begin to reverse within months.",
+      "kind": "opinion",
+      "speaker": "Matt Warder",
+      "at": "00:06:21",
+      "quote": "it's about I think 70 million tons per year of capacity that's shut down right now",
+      "concepts": ["Metallurgical Coal", "Seaborne Coal Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chinese mine shutdowns after a disaster usually support prices for longer than expected, because restructuring the industry there takes time.",
+      "kind": "opinion",
+      "speaker": "Joe Aldina",
+      "at": "00:07:31",
+      "quote": "these things are usually bullish and the bullishness usually lasts",
+      "concepts": ["Seaborne Coal Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "On a dollars per MWh basis Matt Warder put delivered Newcastle coal at about $60 and spot JKM gas at $157 in late September 2026, a gap of nearly three to one that leaves coal room to rise.",
+      "kind": "number",
+      "speaker": "Matt Warder",
+      "at": "00:08:38",
+      "quote": "I had Newcastle delivered coal at about $60 uh and gas at JKM spot and this was from two weeks ago at 157 dollars",
+      "concepts": ["Coal-Gas Switching", "Thermal Coal", "Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chinese retaliatory tariffs of something like 28 percent killed US coal exports to China: from 12.5 million short tons in 2024 to around 1 million in 2025 and almost nothing in 2026.",
+      "kind": "number",
+      "speaker": "Joe Aldina",
+      "at": "00:10:31",
+      "quote": "we did 12 and a half million um short tons of exports to China from US to China",
+      "concepts": ["Metallurgical Coal", "Seaborne Coal Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renewed Chinese buying of US met coal is musical chairs, not new demand: US high-vol tons move to China at a better price and India replaces them with Australian or Russian coal.",
+      "kind": "mechanism",
+      "speaker": "Matt Warder",
+      "at": "00:11:33",
+      "quote": "I think it'll just be musical chairs effectively",
+      "concepts": ["Seaborne Coal Market", "Metallurgical Coal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "High-vol A met coal has bottomed: several US producers sold it at breakeven in 2025 as Warrior's Blue Creek mine ramped up, and the China trade deal should now put a floor under the grade.",
+      "kind": "opinion",
+      "speaker": "Matt Warder",
+      "at": "00:11:33",
+      "quote": "selling at breakeven levels for highball A with Blue Creek especially ramping up down in Alabama",
+      "concepts": ["Metallurgical Coal", "Metallurgical Coal Price Realization"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Premium low-vol met coal stood at $264 a ton in early October 2026, down from a peak of about $275 to $279, with the third month on the curve at $258.",
+      "kind": "number",
+      "speaker": "Matt Warder",
+      "at": "00:12:36",
+      "quote": "PLV Met Coal currently sitting at 264",
+      "concepts": ["Metallurgical Coal"],
+      "confidence": "high"
+    },
+    {
+      "text": "LNG shipments through the Strait of Hormuz were still 75 percent below pre-war levels in October 2026, which Matt Warder expects to keep pressure on TTF and JKM through the winter.",
+      "kind": "fact",
+      "speaker": "Matt Warder",
+      "at": "00:14:38",
+      "quote": "are still down 75% relative to pre-war times",
+      "concepts": ["Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "TTF rose 73 percent and JKM 50 percent in the three months to early October 2026, yet the curves price a severe backwardation only six months out, which Matt Warder does not expect to come true.",
+      "kind": "number",
+      "speaker": "Matt Warder",
+      "at": "00:16:44",
+      "quote": "In three months, TTF is up 73%, JKM is up 50%",
+      "concepts": ["Backwardation", "Liquefied Natural Gas"],
+      "confidence": "high"
+    },
+    {
+      "text": "As long as the Hormuz blockade lasts, the gas problem compounds: each European storage trough and peak will be lower than the one before, winter after winter.",
+      "kind": "mechanism",
+      "speaker": "Matt Warder",
+      "at": "00:20:10",
+      "quote": "the less gas that comes out, the more the the problem compounds winter after winter",
+      "concepts": ["Injection Season", "Liquefied Natural Gas"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Europe gets through the winter of 2026/27 comfortably only if the weather is unseasonably warm; any cold, low wind or power system problem sends prices higher.",
+      "kind": "opinion",
+      "speaker": "Joe Aldina",
+      "at": "00:18:55",
+      "quote": "they'll just squeak out a winter perfectly fine only if weather is is is unseasonably warm",
+      "concepts": ["Liquefied Natural Gas", "Injection Season"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A $25 rise in Richards Bay coal would lift Thungela's EBITDA to about 2.25 times its current level by Matt Warder's estimate, while a $25 fall would put it into a loss, a far larger swing than at Core or Peabody.",
+      "kind": "number",
+      "speaker": "Matt Warder",
+      "at": "00:34:27",
+      "quote": "that's a 2.25 uh multiple on its on its EBITDA relative to where it is now",
+      "concepts": ["Thermal Coal", "Seaborne Coal Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Diversified producers with both thermal and met coal are the steadier holding: Core and Peabody fell about 10 percent in the September 2026 sell-off, against 22 percent for Alpha and about 40 percent for Ramaco.",
+      "kind": "number",
+      "speaker": "Matt Warder",
+      "at": "00:28:30",
+      "quote": "we only had a 10% drawdown over the past month relative to uh you know 40 for Ramico or 22 for alpha",
+      "concepts": ["Metallurgical Coal", "Thermal Coal"],
+      "confidence": "high"
+    },
+    {
+      "text": "China's steel exports moved in 2026 from hot rolled coil, which competes with met coal based blast furnaces abroad, to billet for rebar, which competes with electric arc furnaces instead.",
+      "kind": "mechanism",
+      "speaker": "Matt Warder",
+      "at": "00:38:32",
+      "quote": "it's not competing with met coal-driven blast furnaces, it's competing with electric arc furnaces",
+      "concepts": ["Metallurgical Coal", "Hot Metal Output"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Weak rainfall linked to El Nino cut India's hydropower by 20 percent in September 2026 and raised coal generation by over 13 percent from a year earlier, leaving stocks at many plants at critical levels.",
+      "kind": "number",
+      "speaker": "Joe Aldina",
+      "at": "00:41:41",
+      "quote": "coal generation is up strongly uh over 13% uh year-over-year gain",
+      "concepts": ["Coal Stockpile", "Conventional Hydropower", "Thermal Coal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "India dislikes paying for expensive imported coal, but with critical plant stocks in autumn 2026 it has little choice but to import in the short term, though this may not be a lasting trend.",
+      "kind": "opinion",
+      "speaker": "Joe Aldina",
+      "at": "00:41:41",
+      "quote": "India does not want to take high priced import coal, never has",
+      "concepts": ["Coal Stockpile", "Seaborne Coal Market"],
+      "confidence": "medium"
+    },
+    {
+      "text": "India has offset part of its met coal need by importing Indonesian coke at manageable prices, but its growing steel output will need more coke than imports can supply.",
+      "kind": "mechanism",
+      "speaker": "Matt Warder",
+      "at": "00:43:55",
+      "quote": "if they are growing they're gonna need a greater coke requirement than imports can can provide",
+      "concepts": ["Metallurgical Coke", "Metallurgical Coal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Met coal is likely to trade in a fairly tight range for a couple of years: deeply negative Chinese mill margins cap it, while diesel problems at Australian surface mines and high thermal prices hold it up.",
+      "kind": "forecast",
+      "speaker": "Matt Warder",
+      "at": "00:43:55",
+      "quote": "the upside's kind of capped by mill margins in China which are deeply negative",
+      "concepts": ["Metallurgical Coal", "Surface Coal Mining", "Thermal Coal"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Free cash flow is a poor way to compare mining companies because analysts treat sustaining capital, stripping, working capital and reclamation differently; an asset-level cash flow model or normalized EBITDA with a multiple is easier to reproduce.",
+      "kind": "opinion",
+      "speaker": "Matt Warder",
+      "at": "00:47:49",
+      "quote": "I really prefer uh just normalized EBITA and a multiple over uh reported free cash flow",
+      "concepts": ["Discounted Cash Flow Method"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mining companies are valued at about three to seven times EBITDA depending on the point in the cycle, not at the 20 times seen in other sectors.",
+      "kind": "number",
+      "speaker": "Matt Warder",
+      "at": "00:49:52",
+      "quote": "It gets somewhere between three to seven, uh, depending on where you are in the cycle",
+      "concepts": ["Discounted Cash Flow Method"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ramaco's coal business alone is worth about $15 to $20 a share, against a price near $8, and the company cannot fund the Brook rare earth plant from coal, so it needs outside partners or government help.",
+      "kind": "opinion",
+      "speaker": "Matt Warder",
+      "at": "00:40:34",
+      "quote": "the worry is that they'll cannibalize the med coal business to pay for Brook and the Rare Earth",
+      "concepts": ["Metallurgical Coal"],
+      "confidence": "low"
+    },
+    {
+      "text": "US natural gas prices should rise somewhat as gas-fired generation and exports grow, which helps coal producers that sell at home, Alliance above all.",
+      "kind": "forecast",
+      "speaker": "Joe Aldina",
+      "at": "00:45:37",
+      "quote": "You got higher gas gen and US gas exports that are starting to tighten the gas market a little bit",
+      "concepts": ["Coal-Gas Switching", "Liquefied Natural Gas"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "ARA delivered thermal coal price", "value": "145", "unit": "$/ton", "as_of": "2026-10", "region": "Europe", "speaker": "Joe Aldina", "at": "00:01:03"},
+    {"metric": "Newcastle high-energy thermal coal price", "value": "over 150", "unit": "$/ton", "as_of": "2026-10", "region": "Asia-Pacific", "speaker": "Joe Aldina", "at": "00:01:03"},
+    {"metric": "Richards Bay high-energy thermal coal price", "value": "128", "unit": "$/ton", "as_of": "2026-10", "region": "South Africa", "speaker": "Joe Aldina", "at": "00:03:08"},
+    {"metric": "European gas price", "value": "above 70", "unit": "EUR/MWh", "as_of": "2026-10", "region": "Europe", "speaker": "Joe Aldina", "at": "00:02:07"},
+    {"metric": "Peak in European power price", "value": "up to about 225", "unit": "EUR/MWh", "as_of": "2026", "region": "Europe", "speaker": "Joe Aldina", "at": "00:17:49"},
+    {"metric": "Rise in freight cost into ARA", "value": "8 to 9", "unit": "$/ton", "as_of": "2026", "region": "Atlantic", "speaker": "Joe Aldina", "at": "00:01:03"},
+    {"metric": "Extra thermal coal burned in Asia from gas-to-coal switching", "value": "40", "unit": "million tons", "as_of": "2026-10", "region": "Asia", "speaker": "Joe Aldina", "at": "00:05:19"},
+    {"metric": "Semi-soft coking coal price", "value": "159", "unit": "$/ton", "as_of": "2026-10", "region": "Seaborne", "speaker": "Matt Warder", "at": "00:05:19"},
+    {"metric": "Shaanxi mining capacity shut down", "value": "about 70", "unit": "million tons per year", "as_of": "2026-10", "region": "China", "speaker": "Matt Warder", "at": "00:06:21"},
+    {"metric": "Premium low-vol met coal price", "value": "264", "unit": "$/ton", "as_of": "2026-10", "region": "Seaborne", "speaker": "Matt Warder", "at": "00:12:36"},
+    {"metric": "Year-ahead met coal curve level and expected floor", "value": "around 240", "unit": "$/ton", "as_of": "2026-10", "region": "Seaborne", "speaker": "Matt Warder", "at": "00:13:38"},
+    {"metric": "US coal exports to China", "value": "12.5", "unit": "million short tons", "as_of": "2024", "region": "United States", "speaker": "Joe Aldina", "at": "00:10:31"},
+    {"metric": "US coal exports to China", "value": "around 1", "unit": "million short tons", "as_of": "2025", "region": "United States", "speaker": "Joe Aldina", "at": "00:10:31"},
+    {"metric": "Fall in Hormuz LNG shipments against pre-war levels", "value": "75", "unit": "percent", "as_of": "2026-10", "region": "Persian Gulf", "speaker": "Matt Warder", "at": "00:14:38"},
+    {"metric": "TTF price change over three months", "value": "73", "unit": "percent", "as_of": "2026-10", "region": "Europe", "speaker": "Matt Warder", "at": "00:16:44"},
+    {"metric": "JKM price change over three months", "value": "50", "unit": "percent", "as_of": "2026-10", "region": "Asia", "speaker": "Matt Warder", "at": "00:16:44"},
+    {"metric": "Price of 5,500 kcal coal, against 70 a year earlier", "value": "107", "unit": "$/ton", "as_of": "2026-10", "region": "Australia", "speaker": "Matt Warder", "at": "00:31:41"},
+    {"metric": "Rise in Indian coal generation from a year earlier", "value": "over 13", "unit": "percent", "as_of": "2026-09", "region": "India", "speaker": "Joe Aldina", "at": "00:41:41"},
+    {"metric": "Fall in Indian hydropower", "value": "20", "unit": "percent", "as_of": "2026-09", "region": "India", "speaker": "Joe Aldina", "at": "00:41:41"}
+  ],
+  "mental_models": [
+    {
+      "name": "The lower grade sets the floor for the higher grade",
+      "explanation": "When thermal coal costs almost as much as weak coking coal, thermal strength puts a floor under met prices. Watch the gap between Newcastle and semi-soft coal to see how firm that floor is.",
+      "speaker": "Matt Warder",
+      "at": "00:05:19"
+    },
+    {
+      "name": "Storage ratchet",
+      "explanation": "A lasting supply loss does not hit gas storage once. Each winter ends lower, each summer refills less, and the line through troughs and peaks slopes down until the cause is removed.",
+      "speaker": "Matt Warder",
+      "at": "00:20:10"
+    },
+    {
+      "name": "Hurst exponent for trend exhaustion",
+      "explanation": "A high reading means a price trend is strong and persistent. When the reading falls below 50, the move is over and the next step may be up or down, so it marks the end of a trend and not a new direction.",
+      "speaker": "Matt Warder",
+      "at": "00:25:27"
+    },
+    {
+      "name": "Break-even producers carry the most price leverage",
+      "explanation": "A company whose costs sit just below the market price earns little today, so a small price rise multiplies its profit and a small fall wipes it out. That is why Thungela moves more than lower-cost peers.",
+      "speaker": "Matt Warder",
+      "at": "00:34:27"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US met and thermal coal exports to China will return to about 10 million short tons a year under the new trade deal.",
+      "speaker": "Joe Aldina",
+      "at": "00:10:31",
+      "quote": "I think we go back up to the 10 million ton level",
+      "deadline": null
+    },
+    {
+      "text": "Premium low-vol met coal will not fall much below $240 a ton over the two to three months after early October 2026.",
+      "speaker": "Matt Warder",
+      "at": "00:13:38",
+      "quote": "I'd be surprised if uh med coal prices got much below that",
+      "deadline": "2027-01"
+    },
+    {
+      "text": "The January 2027 premium low-vol contract will end up nearer $270 a ton than the lower price on the October 2026 curve.",
+      "speaker": "Matt Warder",
+      "at": "00:12:36",
+      "quote": "is probably going to be more along the lines of 270 by the time we get out there",
+      "deadline": "2027-01"
+    },
+    {
+      "text": "API2 coal is more likely than not to test $175 a ton during the winter of 2026/27, and potentially $200.",
+      "speaker": "Matt Warder",
+      "at": "00:16:44",
+      "quote": "more than likely we're gonna test 175, uh, potentially over 200 as well",
+      "deadline": "2027-03"
+    },
+    {
+      "text": "Natural Resource Partners is very likely to raise its distribution in November 2026.",
+      "speaker": "Joe Aldina",
+      "at": "00:51:56",
+      "quote": "November is is very good bet for an increase in distributions",
+      "deadline": "2026-11-30"
+    },
+    {
+      "text": "Jameson Resources' Crown Mountain met coal project in British Columbia will be approved and start production before Colonial.",
+      "speaker": "Matt Warder",
+      "at": "00:53:04",
+      "quote": "I think it'll come online before colonial, to be fair",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Gas forward curve",
+      "position": "The steep fall in TTF and JKM prices six months out is unlikely to happen, because no reopening of Hormuz is in sight and storage must be refilled.",
+      "against": "The futures market, which prices severe backwardation",
+      "speaker": "Matt Warder",
+      "at": "00:16:44"
+    },
+    {
+      "topic": "Free cash flow as the main measure for coal companies",
+      "position": "It cannot be reproduced from analyst to analyst and misses what drives each mine; normalized EBITDA is a better shorthand.",
+      "against": "Generalist investors who apply free cash flow to miners, and partly Joe Aldina, who calls it a pretty good metric, above all for partnerships",
+      "speaker": "Matt Warder",
+      "at": "00:46:37"
+    },
+    {
+      "topic": "Whether Ramaco will spend its coal cash on rare earths",
+      "position": "It is not possible for the coal business to fund the Brook plant, and management would not try; outside money is the only route.",
+      "against": "Investors who fear the coal business will be cannibalized",
+      "speaker": "Matt Warder",
+      "at": "00:40:34"
+    }
+  ],
+  "concepts": [
+    "Thermal Coal", "Metallurgical Coal", "Seaborne Coal Market", "Coal-Gas Switching", "Dark Spread", "Coal Stockpile",
+    "Coal Transportation Cost", "Second-Tier Metallurgical Coal", "Metallurgical Coal Price Realization", "Metallurgical Coke",
+    "Hot Metal Output", "Backwardation", "Injection Season", "Liquefied Natural Gas", "Conventional Hydropower",
+    "Surface Coal Mining", "Discounted Cash Flow Method", "Extrinsic Value"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {"name": "Newcastle Thermal Coal Benchmark", "kind": "market"},
+    {"name": "API2 Coal Benchmark", "kind": "market"},
+    {"name": "Richards Bay Coal Benchmark", "kind": "market"},
+    {"name": "Platts Premium Low-Vol Index", "kind": "market"},
+    {"name": "Title Transfer Facility", "kind": "market"},
+    {"name": "Japan Korea Marker", "kind": "market"},
+    {"name": "Core Natural Resources", "kind": "company"},
+    {"name": "Peabody Energy", "kind": "company"},
+    {"name": "Alpha Metallurgical Resources", "kind": "company"},
+    {"name": "Warrior Met Coal", "kind": "company"},
+    {"name": "Ramaco Resources", "kind": "company"},
+    {"name": "Alliance Resource Partners", "kind": "company"},
+    {"name": "Natural Resource Partners", "kind": "company"},
+    {"name": "Thungela Resources", "kind": "company"},
+    {"name": "Yancoal", "kind": "company"},
+    {"name": "Whitehaven Coal", "kind": "company"},
+    {"name": "New Hope Group", "kind": "company"},
+    {"name": "Stanmore Resources", "kind": "company"},
+    {"name": "Jameson Resources", "kind": "company"},
+    {"name": "China Tariffs on US Coal", "kind": "event"},
+    {"name": "Strait of Hormuz Closure", "kind": "event"},
+    {"name": "Matt Warder", "kind": "person"},
+    {"name": "Joe Aldina", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "report", "title": "The Coal Trader short term met coal outlook (forthcoming)", "author": "Matt Warder", "at": "00:43:55"},
+    {"kind": "other", "title": "Politico energy article on the US-China trade deal and coal, with comments from Aldina", "author": "Ben Storrow", "at": "00:08:38"}
+  ],
+  "open_questions": [
+    "How fast does China bring back the closed Shaanxi capacity, and does that push premium low-vol coal to $225?",
+    "Warder's $60 and $157 per MWh do not say whether they are fuel or power cost. What efficiency lies behind them?",
+    "Does the US-China deal remove the coal tariffs in full, and do the tons go to China or only change route?",
+    "Will Indian utilities keep importing thermal coal once stocks recover?",
+    "Is European gas storage lower at the end of each winter while Hormuz flows stay down, as Warder expects?"
+  ]
+}

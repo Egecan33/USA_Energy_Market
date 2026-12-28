@@ -1,0 +1,521 @@
+{
+  "episode_id": "interchange-recharged-2025-04-30-an-energy-podcast-crossover-energy-gang",
+  "one_liner": "EPRI's Rob Chapman says 1% of hours absorbs 8 to 10% of utility spending, so flexible devices and data centers can protect affordability; Ed Crooks counters that few data centers or virtual power plants flex at scale today.",
+  "summary": "In a joint Energy Gang and Interchange Recharged episode from Wood Mackenzie's April 2025 solar and storage summit, Rob Chapman of EPRI argues that flexibility is critical to keeping electricity affordable. About 1% of the year's hours are peak hours, he says, yet they absorb 8 to 10% of utility investment. He describes the Mercury Consortium, which EPRI launched with Kraken: a common specification, testing and label, similar to Bluetooth, so that chargers, heat pumps and thermostats can join utility programs even if a vendor leaves the market. Sylvia Leyva Martinez adds that renewables face long queues and costly network upgrades, and Chapman says they also need transmission and clean firm power. Ed Crooks then takes the skeptical side. Technology companies talk about flexible data centers, but people go quiet when he asks who is actually doing it, and residential pilots have mostly not gone well. Chapman grants that the proof has to come from demonstrations, which EPRI's DCFlex program is preparing with Meta, Google, Microsoft and Amazon. His case is economic: a hyperscaler that is told it cannot have power on time will offer flexibility to get it, and sites have, he is told, about a megawatt of backup for each megawatt of load. For homes, he compares shared energy devices with Uber and Airbnb and says people will take part if they are paid and stay comfortable. The last part covers cost pressure. Turbine waits of about five years, tariffs, possible loss of tax credits and rising capacity prices all push bills up, and Leyva Martinez says uncertainty, more than tariffs themselves, is what stops contracts from being signed.",
+  "why_it_matters": "The peak-hour figure is a simple way to explain why flexibility has value to a utility that earns on capital. The exchange also marks where the evidence stood in April 2025: strong motive, little operating proof. EPRI is a non-profit, but it runs both programs that Chapman recommends, so its demonstrations should be judged on published results.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Rob Chapman",
+      "role": "Senior Vice President of Energy Delivery and Customer Solutions; introduced on air as chief customer and commercial officer",
+      "org": "Electric Power Research Institute"
+    },
+    {
+      "name": "Ed Crooks",
+      "role": "Host of Energy Gang and co-host of this joint episode",
+      "org": "Wood Mackenzie"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "What EPRI is",
+      "summary": "A non-profit research body with about 450 members in 45 countries and $500 million of research."
+    },
+    {
+      "at": "00:02:04",
+      "title": "The Mercury Consortium",
+      "summary": "A shared specification, certification and label so home devices can join grid programs whatever their maker."
+    },
+    {
+      "at": "00:07:15",
+      "title": "The cost of 1% of hours",
+      "summary": "Peak needs drive a large share of utility spending, which flexibility could reduce."
+    },
+    {
+      "at": "00:10:30",
+      "title": "Limits on adding renewables",
+      "summary": "Queues, network upgrades and transmission slow projects. Storage and clean firm power are part of the answer."
+    },
+    {
+      "at": "00:13:43",
+      "title": "Will data centers really flex?",
+      "summary": "Crooks doubts it. Chapman says time to power brings hyperscalers to the table and demonstrations are coming."
+    },
+    {
+      "at": "00:23:17",
+      "title": "The virtual power plant debate",
+      "summary": "Pilots have disappointed, but Chapman expects shared-economy habits and better payments to change that."
+    },
+    {
+      "at": "00:29:46",
+      "title": "Who owns the customer",
+      "summary": "Utilities, device makers and software firms compete for the relationship while bills climb."
+    },
+    {
+      "at": "00:31:54",
+      "title": "Costs, tariffs and uncertainty",
+      "summary": "Equipment waits, trade policy and tax credit doubts delay investment as demand grows."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Utilities spend about 8 to 10% of their capital and operating investment to serve the 1% of hours, about 88 a year, that are peak hours, according to Chapman, who offers it as a general statement.",
+      "kind": "number",
+      "speaker": "Rob Chapman",
+      "at": "00:07:15",
+      "quote": "eight to ten percent of a utility's investment, capital investment operating investment goes to support that one percent of hours per year",
+      "concepts": [
+        "Peak Demand",
+        "Load Factor",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Separate software interfaces for each manufacturer make device flexibility hard to scale. When one EV charging provider left the US and took its software, customers could no longer join demand response programs and utilities lost the resource, although the chargers still worked.",
+      "kind": "mechanism",
+      "speaker": "Rob Chapman",
+      "at": "00:03:04",
+      "quote": "When that provider decided to leave the US, they took their software and went home",
+      "concepts": [
+        "Demand Response",
+        "Electric Vehicle Charging Load",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Mercury Consortium, launched by EPRI and Kraken with 39 founding members, sets technical specifications and requires testing before a device can carry its label, much as Bluetooth does for electronics.",
+      "kind": "fact",
+      "speaker": "Rob Chapman",
+      "at": "00:04:06",
+      "quote": "we require a testing and certification process in order to get the Mercury label",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A utility can earn on capital and still want flexibility, Chapman argues, because unaffordable electricity would weaken adoption of its own product and there will be plenty of other investment to make.",
+      "kind": "opinion",
+      "speaker": "Rob Chapman",
+      "at": "00:08:24",
+      "quote": "if they can't support affordability for the fuel that they're producing, electricity, then adoption of that fuel going forward is going to be challenged",
+      "concepts": [
+        "Energy Affordability",
+        "Averch-Johnson Effect"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A US power project that enters the interconnection queue in 2025 may take up to 10 years to get through, as operators face high request volumes and projects face expensive network upgrades.",
+      "kind": "fact",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:10:30",
+      "quote": "a project entering now may take up to 10 years to pass interconnection queue",
+      "concepts": [
+        "Interconnection Queue",
+        "Network Upgrade"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Growth of renewables will be held back without clean firm power and transmission, Chapman says, because customers expect the same reliability after sunset or when the wind drops. He counts storage and virtual power plants among the clean firm options.",
+      "kind": "opinion",
+      "speaker": "Rob Chapman",
+      "at": "00:12:36",
+      "quote": "if we don't have clean firm power sources, storage is one of those, VPPs are another",
+      "concepts": [
+        "Clean Firm Power",
+        "Virtual Power Plant",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crooks finds that when he asks who is actually running a data center as flexible load, people go quiet: the number operating that way, and even the number proposed, seemed small in April 2025.",
+      "kind": "opinion",
+      "speaker": "Ed Crooks",
+      "at": "00:15:56",
+      "quote": "the list of data centers that are operating genuinely as flexible load right now seems small",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers would prefer uninterrupted, ideally carbon-free power. They consider flexibility when they are told that electricity will not be available in their time frame, so speed of connection is the economic argument.",
+      "kind": "mechanism",
+      "speaker": "Rob Chapman",
+      "at": "00:16:59",
+      "quote": "you can't have electricity to support that data center in this time frame, then they say, wait a minute, how can I get that",
+      "concepts": [
+        "Flexible Data Center",
+        "Speed to Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI's DCFlex program has Meta, Google, Microsoft, Amazon, Compass and Digital Realty at the table and was preparing field demonstrations in April 2025 to measure how much flexibility data centers have.",
+      "kind": "fact",
+      "speaker": "Rob Chapman",
+      "at": "00:18:04",
+      "quote": "We are in the process of actually getting ready to field a variety of demonstrations, working directly with the hyperscalers",
+      "concepts": [
+        "Flexible Data Center",
+        "Temporal Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers have about one megawatt of backup generation per megawatt of load, by what Chapman has been told. At a 500 MW Compass site in Texas, each 50 MW building had 50 MW of diesel sets, which cleaner fuels might let operators run more often.",
+      "kind": "fact",
+      "speaker": "Rob Chapman",
+      "at": "00:18:04",
+      "quote": "Every data center has equivalent of a megawatt of backup power for every megawatt of load it has",
+      "concepts": [
+        "Emergency Use of Back-up Generators",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers may have to be flexible whether they like it or not: a site that wants 1 GW but can get only 500 MW will have to run at the lower scale.",
+      "kind": "opinion",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:20:08",
+      "quote": "what I would expect is that they will have to be flexible because of all the constraints that we're seeing in the market",
+      "concepts": [
+        "Flexible Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities avoid the risk of first-of-a-kind clean technology, so hyperscalers with deep pockets can fill the gap, as Google did with Fervo's geothermal project and NV Energy in Nevada.",
+      "kind": "mechanism",
+      "speaker": "Rob Chapman",
+      "at": "00:21:08",
+      "quote": "hyperscalers have deep pockets, they recognize how significant this issue is, they're willing to invest in these emerging technologies",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Technology companies plan for AI over two to four years, so over the next five years or so Crooks expects them to rely on what can be built now: solar, storage, wind, natural gas and diesel backup.",
+      "kind": "forecast",
+      "speaker": "Ed Crooks",
+      "at": "00:22:13",
+      "quote": "they're looking at a two-year, three-year, four-year horizon, not at the time it would take to, for instance, build a new nuclear plant",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential demand response and virtual power plant pilots have not gone well on the whole, in Crooks's view, and nobody has yet found a way to make them work at large scale. Chapman calls that fair but expects the market to change.",
+      "kind": "opinion",
+      "speaker": "Ed Crooks",
+      "at": "00:24:37",
+      "quote": "Those pilots have not gone well on the whole",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most customers join flexibility programs for money, not for the environment, and will not give up comfort or reliability, so programs need to pay enough and stay unnoticed.",
+      "kind": "opinion",
+      "speaker": "Rob Chapman",
+      "at": "00:25:38",
+      "quote": "I'm not willing to have my lights go out, or I'm not willing to sit in a hot or cold house while you use my power",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flexible devices could earn more if utilities knew where each one was: relief on a strained distribution circuit is worth more than an average event, and Chapman says that locational value is not priced today.",
+      "kind": "mechanism",
+      "speaker": "Rob Chapman",
+      "at": "00:27:42",
+      "quote": "We don't have that locational and situational value right now built into it",
+      "concepts": [
+        "DER Aggregation",
+        "Dynamic Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uncertainty about tariffs and tax credits, more than their level, was stopping US solar and storage contracts in April 2025, because developers and buyers could not sign without knowing what the asset would cost.",
+      "kind": "opinion",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:33:55",
+      "quote": "you cannot negotiate a contract because you don't know how much your project is gonna cost",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Tariff Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The wait for a new combustion turbine was about five years in April 2025, by what Chapman hears, and transformers were also hard for utilities to get, so choosing gas did not solve near-term supply.",
+      "kind": "fact",
+      "speaker": "Rob Chapman",
+      "at": "00:31:54",
+      "quote": "very difficult I hear about a five-year wait time to get a combustion turbine",
+      "concepts": [
+        "Combustion Turbine",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Peak hours as a share of the year, about 88 hours",
+      "value": "1",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Rob Chapman",
+      "at": "00:07:15"
+    },
+    {
+      "metric": "Share of utility investment that serves peak hours",
+      "value": "8 to 10",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Rob Chapman",
+      "at": "00:07:15"
+    },
+    {
+      "metric": "Founding members of the Mercury Consortium",
+      "value": "39",
+      "unit": "organizations",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Rob Chapman",
+      "at": "00:05:15"
+    },
+    {
+      "metric": "Flexible load devices in homes expected within five years",
+      "value": "200",
+      "unit": "million devices",
+      "as_of": "2030",
+      "region": "World",
+      "speaker": "Rob Chapman",
+      "at": "00:24:37"
+    },
+    {
+      "metric": "Potential flexible data center load, source and region not given",
+      "value": "30",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Rob Chapman",
+      "at": "00:32:54"
+    },
+    {
+      "metric": "Wait time for a combustion turbine",
+      "value": "about 5",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Rob Chapman",
+      "at": "00:31:54"
+    },
+    {
+      "metric": "Time to pass the interconnection queue for a project entering now",
+      "value": "up to 10",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:10:30"
+    },
+    {
+      "metric": "One investment deferred because of policy uncertainty, as Crooks heard at the conference",
+      "value": "800",
+      "unit": "million $",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:33:55"
+    },
+    {
+      "metric": "EPRI research spending",
+      "value": "500",
+      "unit": "million $",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Rob Chapman",
+      "at": "00:01:03"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The 1% hours test",
+      "explanation": "Ask what share of cost serves the rarest hours. If a small number of hours drives a much larger share of investment, moving load out of those hours can avoid that investment.",
+      "speaker": "Rob Chapman",
+      "at": "00:07:15"
+    },
+    {
+      "name": "Bluetooth for energy devices",
+      "explanation": "A market of many incompatible devices grows once a neutral label guarantees that they connect. It protects the buyer if the vendor leaves and gives the grid one way to reach everything.",
+      "speaker": "Rob Chapman",
+      "at": "00:04:06"
+    },
+    {
+      "name": "Flexibility is old, only the assets are new",
+      "explanation": "Power systems have always matched supply and demand, with peaking plants and pumped storage. What changes is that the flexible assets now belong to customers, so taking part has to be worthwhile for them.",
+      "speaker": "Rob Chapman",
+      "at": "00:37:04"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Mercury Consortium will release its first technical specification, for EV charging, in May 2025.",
+      "speaker": "Rob Chapman",
+      "at": "00:06:15",
+      "quote": "come May, we are going to be releasing our first technical specifications for EV charging",
+      "deadline": "2025-05"
+    },
+    {
+      "text": "Homes worldwide will have 200 million flexible load devices within five years of April 2025.",
+      "speaker": "Rob Chapman",
+      "at": "00:24:37",
+      "quote": "next five years there's going to be 200 million different flexible load devices",
+      "deadline": "2030-04"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data center flexibility is real",
+      "position": "Much of the talk is window dressing, because these sites need round-the-clock operation and few examples exist.",
+      "against": "Rob Chapman and technology companies, who say time to power will make data centers flexible",
+      "speaker": "Ed Crooks",
+      "at": "00:15:56"
+    },
+    {
+      "topic": "Virtual power plants at scale",
+      "position": "Growing numbers of devices, familiar sharing services and better payments can make programs work where earlier pilots failed.",
+      "against": "Ed Crooks, who calls himself a bit of a VPP skeptic",
+      "speaker": "Rob Chapman",
+      "at": "00:24:37"
+    }
+  ],
+  "concepts": [
+    "Peak Demand",
+    "Load Factor",
+    "Load Flexibility",
+    "Demand Response",
+    "Electric Vehicle Charging Load",
+    "DER Aggregation",
+    "Distributed Energy Resource",
+    "Energy Affordability",
+    "Averch-Johnson Effect",
+    "Interconnection Queue",
+    "Network Upgrade",
+    "Clean Firm Power",
+    "Virtual Power Plant",
+    "Long-Duration Energy Storage",
+    "Flexible Data Center",
+    "Speed to Power",
+    "Hyperscale Data Center",
+    "Temporal Flexibility",
+    "Emergency Use of Back-up Generators",
+    "Behind-the-Meter Generation",
+    "Large Load Interconnection",
+    "First-of-a-Kind Plant",
+    "Enhanced Geothermal System",
+    "Dynamic Pricing",
+    "Power Purchase Agreement",
+    "Tariff Stacking",
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine"
+  ],
+  "new_concepts": [
+    {
+      "name": "Device Interoperability Standard",
+      "definition": "A common technical specification with testing and a label that lets chargers, heat pumps, thermostats and batteries from different makers join grid programs through one interface.",
+      "aliases": [
+        "Mercury label",
+        "device open access"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Mercury Consortium",
+      "kind": "organization"
+    },
+    {
+      "name": "Kraken",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Rob Chapman",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    },
+    {
+      "name": "Sylvia Leyva Martinez",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What did the DCFlex demonstrations measure, and how many hours a year would a hyperscaler really reduce load?",
+    "Which study supports the figure that 1% of hours takes 8 to 10% of utility investment?",
+    "What would it take, beyond cleaner fuel, for data center backup generation to run regularly as a grid resource?",
+    "What do the virtual power plant pilots that Crooks calls failures have in common?",
+    "If utilities, manufacturers and software firms all want to own the customer, who will pay for flexibility and who will keep the margin?"
+  ]
+}

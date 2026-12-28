@@ -1,0 +1,524 @@
+{
+  "episode_id": "interchange-recharged-2025-05-20-8-billion-in-clean-energy-projects",
+  "one_liner": "Leslie Abrahams of CSIS argues that broad 2025 tariffs, combined with tax credit uncertainty, hurt US clean technology manufacturing more than deployment, and that the lasting risk is the US losing its place in global supply chains.",
+  "summary": "Sylvia Leyva Martinez speaks first with Leslie Abrahams of CSIS and then with Joao Barreto, who runs EDP Renewables' distributed generation business in North America. Abrahams says tariffs on clean energy date back to 2012, but the 2025 round covers whole value chains, many countries and even factory equipment. Solar has already moved imports away from China, while batteries are the most exposed. The US has about 50 GW of module assembly but only about 2 GW of cell capacity, and developers tell her that battery tariffs discourage even final assembly at home because cells become so expensive. Tariffs and tax credits pull against each other: one raises prices while doubt over the other weakens demand. Projects that are ready rush to start construction, and later ones are at risk. She cites an E2 count of $8 billion in projects canceled in the first quarter of 2025; the host is skeptical, since 60 to 70% of announced projects are normally delayed or canceled. Abrahams expects solar, wind and especially batteries to keep growing, at a pace and cost that may hurt affordability. Manufacturing is the weaker point, and because the US imports only about 4% of China's clean technology output, she sees the risk as American rather than Chinese. She points to advanced geothermal as a field where the US could lead. Barreto reports no immediate impact on development, says an important part of EDP's investment is already safe harbored, and describes open-book pricing and risk sharing with buyers. His bigger hurdles are saturated community solar markets and utility rules that differ everywhere.",
+  "why_it_matters": "It separates two effects that are often merged: near-term projects can hurry or absorb higher costs, while factories need long planning and steady demand. The cancellation figure is disputed on air, which is a reason to compare it with normal project attrition before using it. The developer interview shows how tariff risk was being written into supply and offtake talks in spring 2025.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "generation",
+    "storage-flexibility",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Leslie Abrahams",
+      "role": "Deputy Director and Senior Fellow, Energy Security and Climate Change Program",
+      "org": "Center for Strategic and International Studies"
+    },
+    {
+      "name": "Joao Barreto",
+      "role": "CEO, distributed generation business in North America",
+      "org": "EDP Renewables"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "Cancellations and the question",
+      "summary": "The host opens with $8 billion of canceled projects and the claim that tariffs are discouraging domestic production."
+    },
+    {
+      "at": "00:04:17",
+      "title": "What is new in the tariffs",
+      "summary": "Abrahams explains the wider scope and how solar, wind and batteries depend on China to different degrees."
+    },
+    {
+      "at": "00:08:42",
+      "title": "Domestic manufacturing gaps",
+      "summary": "Module assembly is large, cell capacity is small, and battery assembly becomes less attractive."
+    },
+    {
+      "at": "00:14:03",
+      "title": "Tariffs against tax credits",
+      "summary": "Higher prices and uncertain credits push ready projects forward and leave the later pipeline exposed."
+    },
+    {
+      "at": "00:18:36",
+      "title": "How companies respond and who pays",
+      "summary": "Delay, new supply chains or higher cost, with concern about electricity affordability."
+    },
+    {
+      "at": "00:25:31",
+      "title": "Long-term position of the US",
+      "summary": "Manufacturing is at risk, global supply chains may settle without the US, and advanced geothermal is an opening."
+    },
+    {
+      "at": "00:33:22",
+      "title": "A distributed generation developer's view",
+      "summary": "Barreto describes safe harbored equipment, open-book talks with buyers, and interconnection and permitting hurdles."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Abrahams says the 2025 US tariffs differ from earlier solar tariffs because they apply across all components of the value chain, many countries and also the equipment needed to build factories.",
+      "kind": "fact",
+      "speaker": "Leslie Abrahams",
+      "at": "00:04:17",
+      "quote": "they're being applied kind of broadly across all components of the value chain",
+      "concepts": [
+        "Reciprocal Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "China is the origin of about 80% of the clean technology used worldwide, by Abrahams's figure, but US dependence differs: solar modules no longer come directly from China, while most US batteries do.",
+      "kind": "number",
+      "speaker": "Leslie Abrahams",
+      "at": "00:05:35",
+      "quote": "About 80% of the global clean tech that's used is originated in China",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Among US clean energy sectors, battery storage is probably the most affected by tariffs on China because the US imports most of its batteries from there, while wind has some domestic, European and Mexican supply.",
+      "kind": "opinion",
+      "speaker": "Leslie Abrahams",
+      "at": "00:06:36",
+      "quote": "our battery storage deployment in the US is going to be probably most impacted by tariffs on China",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of spring 2025 the US had about 50 GW of solar module assembly capacity but only about 2 GW of solar cell manufacturing, so domestic module makers were still exposed to tariffs on imported cells.",
+      "kind": "number",
+      "speaker": "Leslie Abrahams",
+      "at": "00:09:47",
+      "quote": "we only have two gigawatts of domestic manufacturing capability",
+      "concepts": [
+        "Reshoring",
+        "Antidumping and Countervailing Duty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Onshoring usually starts with final assembly because it is the easiest step; each step further back in the supply chain is more complicated, more expensive and harder to bring to the US.",
+      "kind": "mechanism",
+      "speaker": "Leslie Abrahams",
+      "at": "00:09:47",
+      "quote": "it's typical that we'd see final assembly first come to the US",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Developers told Abrahams that 2025 tariffs were discouraging US battery production, because imported cells became so expensive that even final assembly at home was not worth it.",
+      "kind": "mechanism",
+      "speaker": "Leslie Abrahams",
+      "at": "00:10:48",
+      "quote": "these tariffs are disincentivizing domestic production of batteries because the cells themselves are so expensive",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tariffs and doubts about tax credits work against each other: tariffs favor domestic manufacturing but raise product prices, while the credits, including the domestic content bonus, are what create demand for US-made equipment.",
+      "kind": "mechanism",
+      "speaker": "Leslie Abrahams",
+      "at": "00:14:03",
+      "quote": "tariffs incentivize domestic manufacturing, but they also make products more expensive",
+      "concepts": [
+        "Domestic Content Bonus",
+        "Investment Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US projects that were ready in spring 2025 were rushing into construction to secure tax credits, and Abrahams saw the greater risk in projects still earlier in the pipeline.",
+      "kind": "opinion",
+      "speaker": "Leslie Abrahams",
+      "at": "00:15:10",
+      "quote": "trying to accelerate and rush to construction so that they can take advantage of these tax credits",
+      "concepts": [
+        "Beginning of Construction",
+        "Safe-Harbored Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A report by E2, as cited by Abrahams, found about $8 billion of US clean technology projects canceled in the first quarter of 2025, three to four times the total from the start of the Inflation Reduction Act through 2024.",
+      "kind": "number",
+      "speaker": "Leslie Abrahams",
+      "at": "00:16:30",
+      "quote": "something like eight billion dollars of projects that were canceled",
+      "concepts": [
+        "Project Realization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Leyva Martinez of Wood Mackenzie doubts that the 2025 cancellation count is unusual: investment is also much higher since the Inflation Reduction Act, and about 60 to 70% of announced projects are normally delayed or canceled.",
+      "kind": "opinion",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:17:35",
+      "quote": "about 60, 70% of the projects that are announced um get delayed or canceled",
+      "concepts": [
+        "Project Realization",
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Turbine delays mean that a US gas plant not already in the pipeline in spring 2025 might not be online until about 2030, so Abrahams calls renewables both the fastest and least expensive way to meet new demand.",
+      "kind": "opinion",
+      "speaker": "Leslie Abrahams",
+      "at": "00:19:51",
+      "quote": "it could take until maybe 2030 to get that online based on based on the turbine delays",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Speed to Power",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Abrahams worries that higher project costs will hit electricity affordability at a time when prices are already up and about one in six US households are behind on their power bills.",
+      "kind": "number",
+      "speaker": "Leslie Abrahams",
+      "at": "00:20:53",
+      "quote": "something like one in six households are already behind on their power bills",
+      "concepts": [
+        "Energy Affordability",
+        "Utility Arrearage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Abrahams expects solar, wind and especially batteries to keep being added to the US grid, with the pace and cost in question, while US clean technology manufacturing is less certain because it needs more time, capital and planning.",
+      "kind": "opinion",
+      "speaker": "Leslie Abrahams",
+      "at": "00:25:31",
+      "quote": "the manufacturing side is less certain because it takes so much time, capital investment, and just planning",
+      "concepts": [
+        "Reshoring",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US imports only about 4% of the clean technology that China produces, so Abrahams sees tariffs as much less of a risk to China than to the US, which could be left out as global supply chains settle.",
+      "kind": "number",
+      "speaker": "Leslie Abrahams",
+      "at": "00:26:44",
+      "quote": "The US only imports like 4% of the clean tech that China produces",
+      "concepts": [
+        "Reciprocal Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Abrahams thinks the US is unlikely to match China's existing manufacturing base but could lead in chosen future technologies, and names advanced geothermal, where it has skills, technology and services to export.",
+      "kind": "opinion",
+      "speaker": "Leslie Abrahams",
+      "at": "00:30:03",
+      "quote": "one example is with advanced geothermal",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EDP Renewables' North American distributed generation arm had just over 300 MW operating in spring 2025, in community solar and on-site commercial projects, all under 20 MW, a segment it entered in 2021.",
+      "kind": "fact",
+      "speaker": "Joao Barreto",
+      "at": "00:34:24",
+      "quote": "we have a bit more than 300 megawatts operating capacity",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Community Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Barreto said EDP saw no immediate effect of the 2025 tariffs on developing distributed or utility-scale projects, and that an important part of its investment was already safe harbored, with a lot of equipment in hand or in transit.",
+      "kind": "fact",
+      "speaker": "Joao Barreto",
+      "at": "00:36:35",
+      "quote": "safe harbored an important part of our investment",
+      "concepts": [
+        "Safe-Harbored Pipeline",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Developers and sophisticated buyers were handling tariff risk in 2025 offtake talks by opening the books on capital cost behind a price and by agreeing mechanisms to share the risk if costs change over the next one to two years.",
+      "kind": "mechanism",
+      "speaker": "Joao Barreto",
+      "at": "00:38:52",
+      "quote": "having a more open book approach in showing what is the capex that we are considering",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Change-in-Law Clause"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Key US community solar markets were starting to saturate by spring 2025, with less suitable land and interconnection capacity, which Barreto calls a challenge unless additional markets open.",
+      "kind": "opinion",
+      "speaker": "Joao Barreto",
+      "at": "00:39:52",
+      "quote": "the key markets starting to get a bit saturated in terms of finding uh new land",
+      "concepts": [
+        "Community Solar",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Barreto names inconsistent utility interconnection rules and slow permitting as the two key hurdles for distributed generation in the US, and says that standard utility processes would go a long way.",
+      "kind": "opinion",
+      "speaker": "Joao Barreto",
+      "at": "00:40:57",
+      "quote": "each utility has its own rules, its own procedures",
+      "concepts": [
+        "Interconnection",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US clean technology projects canceled in the first quarter, E2 count",
+      "value": "about 8 billion",
+      "unit": "$",
+      "as_of": "2025-03",
+      "region": "United States",
+      "speaker": "Leslie Abrahams",
+      "at": "00:16:30"
+    },
+    {
+      "metric": "Share of announced projects normally delayed or canceled",
+      "value": "60 to 70",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:17:35"
+    },
+    {
+      "metric": "Share of global clean technology originating in China",
+      "value": "about 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Leslie Abrahams",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Share of China's clean technology output imported by the US",
+      "value": "about 4",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Leslie Abrahams",
+      "at": "00:26:44"
+    },
+    {
+      "metric": "US solar module assembly capacity",
+      "value": "about 50",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Leslie Abrahams",
+      "at": "00:08:42"
+    },
+    {
+      "metric": "US solar cell manufacturing capacity",
+      "value": "2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Leslie Abrahams",
+      "at": "00:09:47"
+    },
+    {
+      "metric": "Households behind on their power bills",
+      "value": "about 1 in 6",
+      "unit": "households",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Leslie Abrahams",
+      "at": "00:20:53"
+    },
+    {
+      "metric": "Earliest online date for a new gas plant not already in the pipeline",
+      "value": "maybe 2030",
+      "unit": "year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Leslie Abrahams",
+      "at": "00:19:51"
+    },
+    {
+      "metric": "EDP Renewables distributed generation operating capacity in North America",
+      "value": "a bit more than 300",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "Joao Barreto",
+      "at": "00:34:24"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Onshoring runs backward from assembly",
+      "explanation": "Final assembly comes first because it is the easiest step. Every step further up the supply chain is harder and more costly, so a tariff on inputs can hurt the assembly that has already returned.",
+      "speaker": "Leslie Abrahams",
+      "at": "00:09:47"
+    },
+    {
+      "name": "Supply push needs demand pull",
+      "explanation": "A tariff tries to push domestic supply, but it raises prices. Factories also need buyers, and those come from policies that support demand. If the demand side is in doubt, the push alone does not bring investment.",
+      "speaker": "Leslie Abrahams",
+      "at": "00:14:03"
+    },
+    {
+      "name": "From lab to market",
+      "explanation": "Inventing a technology does not secure the industry built on it. Solar was invented in the US and is now made mainly in China, so strategy has to cover commercialization and scale as well as research.",
+      "speaker": "Leslie Abrahams",
+      "at": "00:31:10"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US manufacturing capacity for batteries is unlikely to accelerate under the 2025 tariffs.",
+      "speaker": "Leslie Abrahams",
+      "at": "00:10:48",
+      "quote": "It's unlikely that we'll see an acceleration of domestic manufacturing capabilities for batteries",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What $8 billion of canceled projects means",
+      "position": "Cancellations rise with investment, and a large share of announced projects is always delayed or dropped, although uncertainty is adding to it.",
+      "against": "The E2 count cited by Leslie Abrahams as a sign of market impact",
+      "speaker": "Sylvia Leyva Martinez",
+      "at": "00:16:30"
+    },
+    {
+      "topic": "Whether clean technology imports weaken energy security",
+      "position": "A recent study found that relying on clean technology gives higher energy security than relying on fossil fuels, and partners can be chosen strategically.",
+      "against": "The view that dependence on foreign clean technology is mainly a security risk",
+      "speaker": "Leslie Abrahams",
+      "at": "00:32:21"
+    }
+  ],
+  "concepts": [
+    "Reciprocal Tariff",
+    "Battery Energy Storage System",
+    "Reshoring",
+    "Antidumping and Countervailing Duty",
+    "Domestic Content Bonus",
+    "Investment Tax Credit",
+    "Beginning of Construction",
+    "Safe-Harbored Pipeline",
+    "Project Realization",
+    "Development Pipeline",
+    "Combined-Cycle Gas Turbine",
+    "Speed to Power",
+    "Load Growth",
+    "Energy Affordability",
+    "Utility Arrearage",
+    "Enhanced Geothermal System",
+    "Distributed Energy Resource",
+    "Community Solar",
+    "Power Purchase Agreement",
+    "Change-in-Law Clause",
+    "Interconnection Queue",
+    "Interconnection"
+  ],
+  "new_concepts": [
+    {
+      "name": "Reciprocal Tariff",
+      "definition": "US import tariffs set country by country that were announced in spring 2025 alongside a general 10% tariff and then paused.",
+      "aliases": [
+        "reciprocal tariffs"
+      ]
+    },
+    {
+      "name": "Community Solar",
+      "definition": "A shared solar project, usually connected to the distribution grid, whose output is credited to the bills of many subscribers under a state or utility program.",
+      "aliases": [
+        "shared solar"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Center for Strategic and International Studies",
+      "kind": "organization"
+    },
+    {
+      "name": "EDP Renewables",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "E2",
+      "kind": "organization"
+    },
+    {
+      "name": "US Department of Commerce",
+      "kind": "agency"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Leslie Abrahams",
+      "kind": "person"
+    },
+    {
+      "name": "Joao Barreto",
+      "kind": "person"
+    },
+    {
+      "name": "Sylvia Leyva Martinez",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "E2 report on clean energy project cancellations in the first quarter of 2025",
+      "author": "E2",
+      "at": "00:16:30"
+    },
+    {
+      "kind": "paper",
+      "title": "Recent study comparing energy security under clean energy technologies and fossil fuels (not named on air)",
+      "author": null,
+      "at": "00:32:21"
+    }
+  ],
+  "open_questions": [
+    "How does the E2 cancellation count compare with normal attrition once it is set against the much larger pipeline after the Inflation Reduction Act?",
+    "How much new US solar cell capacity was under construction in 2025, and does it close the gap to 50 GW of modules?",
+    "Which risk-sharing terms on tariffs did buyers accept in 2025 contracts, and who carried the cost?",
+    "Can advanced geothermal create an export industry large enough to matter beside solar and batteries?"
+  ]
+}

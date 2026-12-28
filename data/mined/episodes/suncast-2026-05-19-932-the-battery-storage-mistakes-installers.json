@@ -1,0 +1,374 @@
+{
+  "episode_id": "suncast-2026-05-19-932-the-battery-storage-mistakes-installers",
+  "one_liner": "Sam Buffington of battery maker Pylontech warns that virtual power plant dispatch works home batteries hard, exposing undersized wiring and unbalanced stacks that once went unnoticed.",
+  "summary": "Nico Johnson interviews Sam Buffington, business development manager at battery supplier Pylontech, about residential storage. Buffington says demand comes from weaker net metering and, more, from peak pricing: in Texas afternoons he cites a move from 15 or 20 cents a kilowatt-hour to 40 or 50. Virtual power plants are the main way homes earn from discharging then, and some share the payment with installers. He gives installers tests for a supplier: ask for the safety certificate itself and not just the data sheet, read whether the warranty is prorated, check for payment terms, and ask about failure rates, since in his experience about 1 percent of installations have a warranty event. The most useful part is technical. Lithium iron phosphate cells can rupture if charged when too cold, so outdoor units need heat, but heating can cost 30 to 40 percent of system efficiency in a day, and insulation turns the same box into an oven in summer. Wiring is the common design mistake. Undersized or badly arranged cables do little harm in a system used only for backup, but frequent hard discharge for a virtual power plant in high heat pulls cells out of balance, and the failures appear three to five years later. Looking ahead, he expects home systems to lean less on solar and more on storage as power costs rise. He says payback in parts of Texas is already about two years, helped by plans with free night power, and expects virtual power plants to compete harder for installers.",
+  "why_it_matters": "Virtual power plant revenue and battery life are linked: a program that calls on home batteries daily also tests how they were wired, and the cost shows up years after the installer was paid. Buffington works for a battery maker, so his advice favors suppliers like his own, and his failure rate and payback figures are personal estimates without data.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Sam Buffington",
+      "role": "Business development manager",
+      "org": "Pylontech"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:10",
+      "title": "What drives home batteries",
+      "summary": "The end of generous net metering and high peak prices push owners toward storage."
+    },
+    {
+      "at": "00:02:13",
+      "title": "How installers choose products",
+      "summary": "Ease of installation, stock, tariffs and a share of virtual power plant payments."
+    },
+    {
+      "at": "00:05:32",
+      "title": "Judging a battery partner",
+      "summary": "Failure rates, safety certificates, warranty terms and payment terms."
+    },
+    {
+      "at": "00:10:48",
+      "title": "Cold, heat and cell design",
+      "summary": "Cells must be warm enough to charge and cool enough to last, in the same outdoor box."
+    },
+    {
+      "at": "00:12:54",
+      "title": "Wiring mistakes",
+      "summary": "Undersized and poorly arranged cables cause imbalance under heavy use."
+    },
+    {
+      "at": "00:14:59",
+      "title": "Home systems in five years",
+      "summary": "Less weight on solar, more on storage and price arbitrage."
+    },
+    {
+      "at": "00:17:14",
+      "title": "Virtual power plants and installers",
+      "summary": "Programs compete for installers with credits, which may turn into brand loyalty."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Peak prices now drive home battery demand more than the end of older net metering: Buffington cites Texas afternoon power going from 15 or 20 cents a kilowatt-hour to 40 or 50 cents.",
+      "kind": "number",
+      "speaker": "Sam Buffington",
+      "at": "00:01:10",
+      "quote": "they go from 15 or 20 cents a kilowatt-hour now to 40, 50 cents a kilowatt-hour",
+      "concepts": [
+        "Peak Demand",
+        "Net Energy Metering",
+        "Net Billing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virtual power plants are the main route by which home batteries respond to peak demand, and some programs pay part of the revenue to the installer as well as the homeowner.",
+      "kind": "fact",
+      "speaker": "Sam Buffington",
+      "at": "00:03:14",
+      "quote": "There are programs that you can offer to installers to get a portion of that VPP money back",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After price and supply, installers choose batteries by ease of installation: complete kits with the small parts included can save four to ten hours a job, by Buffington's estimate.",
+      "kind": "number",
+      "speaker": "Sam Buffington",
+      "at": "00:03:14",
+      "quote": "All the all the little stuff that can shave four to ten hours off of an installation",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 1 percent of residential battery installations have a warranty event, in Buffington's experience over nine years; he says others in the industry put it at half to three quarters of a percent.",
+      "kind": "number",
+      "speaker": "Sam Buffington",
+      "at": "00:05:32",
+      "quote": "experience some type of a warrantyable event in about 1% of installations",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Installers should ask to see the UL certificate and not rely on a data sheet that claims UL 9540 or UL 1741, because some suppliers stall when asked. Buffington says this was common about three years ago and is less so now.",
+      "kind": "opinion",
+      "speaker": "Sam Buffington",
+      "at": "00:06:35",
+      "quote": "when you ask for the certificate, that can gets kicked down the road and it doesn't show up",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery warranties are often prorated, so the maker gives a partial credit and looks for reasons to disqualify the claim; Buffington advises installers to read the warranty procedure and check for net payment terms first.",
+      "kind": "opinion",
+      "speaker": "Sam Buffington",
+      "at": "00:07:37",
+      "quote": "A lot of times that warranty is prorated",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lithium iron phosphate cells can rupture if they are charged when too cold, so batteries in cold climates need heating, usually resistive tape or blankets.",
+      "kind": "mechanism",
+      "speaker": "Sam Buffington",
+      "at": "00:10:48",
+      "quote": "LFP, you can actually see cell rupture if you try to charge them when they get too cold",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Keeping an outdoor home battery warm in winter can cost 30 to 40 percent of system efficiency in a day, while adding insulation overheats it in summer, so one product for the whole US has to handle both extremes.",
+      "kind": "mechanism",
+      "speaker": "Sam Buffington",
+      "at": "00:11:51",
+      "quote": "not lose 30 to 40% of your system efficiency in a day is really the challenge",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential batteries are mostly cooled through cell shape and layout: a flat pouch sheds heat better than a block and can charge and discharge faster, with most makers rating cells between half and one C.",
+      "kind": "mechanism",
+      "speaker": "Sam Buffington",
+      "at": "00:12:54",
+      "quote": "Most manufacturers are going to be between half and one C",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The most common design errors in home solar and storage are cables too small for the load or distance and stacks wired without checking the system's real demand; a voltage drop calculation takes seconds and prevents many later claims.",
+      "kind": "mechanism",
+      "speaker": "Sam Buffington",
+      "at": "00:12:54",
+      "quote": "Insufficient wire size is the big one",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Virtual power plant use exposes poor wiring that backup use hides: hard discharge at full inverter output in Texas heat creates the inefficiency and imbalance that rare outages seldom do.",
+      "kind": "mechanism",
+      "speaker": "Sam Buffington",
+      "at": "00:13:58",
+      "quote": "with the growth of all these VPPs, it's becoming really important",
+      "concepts": [
+        "Virtual Power Plant",
+        "Cycle Aging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery wiring errors usually surface as unbalanced cells and warranty claims three to five years after installation, by which time an installer may have repeated the mistake across hundreds of homes.",
+      "kind": "mechanism",
+      "speaker": "Sam Buffington",
+      "at": "00:14:59",
+      "quote": "three to five years down the road, which is where those problems usually occur with imbalanced cells",
+      "concepts": [
+        "Cycle Aging",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some Texas retail plans give free power at night and charge heavily by day. Buffington says a battery there can pay back in about two years, and claims it could be months in the best cases.",
+      "kind": "number",
+      "speaker": "Sam Buffington",
+      "at": "00:17:14",
+      "quote": "the payback period becomes two years right now",
+      "concepts": [
+        "Time-of-Use Rate",
+        "Energy Arbitrage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Buffington expects the average home system in five years to lean less on solar and more on storage, because data centers and new industry raise power costs while leaving windows of low demand.",
+      "kind": "forecast",
+      "speaker": "Sam Buffington",
+      "at": "00:14:59",
+      "quote": "is going to lean a little less heavily on solar than it used to",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tariff worries were a daily topic among battery installers until early 2026 and have calmed since; Buffington says buyers now treat tariffs as a known risk and buy what they need right away.",
+      "kind": "fact",
+      "speaker": "Sam Buffington",
+      "at": "00:04:20",
+      "quote": "everyone just kind of understands it's a risk",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Texas afternoon power price, against 15 to 20 cents at other times",
+      "value": "40 to 50",
+      "unit": "cents/kWh",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Sam Buffington",
+      "at": "00:01:10"
+    },
+    {
+      "metric": "Residential battery installations with a warranty event, his estimate",
+      "value": "about 1",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Sam Buffington",
+      "at": "00:05:32"
+    },
+    {
+      "metric": "System efficiency that can be lost in a day to cold weather heating",
+      "value": "30 to 40",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Sam Buffington",
+      "at": "00:11:51"
+    },
+    {
+      "metric": "Typical charge and discharge rate of residential batteries",
+      "value": "0.5 to 1",
+      "unit": "C",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Sam Buffington",
+      "at": "00:12:54"
+    },
+    {
+      "metric": "Time until wiring problems usually appear",
+      "value": "3 to 5",
+      "unit": "years",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Sam Buffington",
+      "at": "00:14:59"
+    },
+    {
+      "metric": "Battery payback in Texas under steep daytime prices, his estimate",
+      "value": "2",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Sam Buffington",
+      "at": "00:17:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Duty cycle reveals design",
+      "explanation": "A flaw that never matters in rare backup use becomes a failure under daily dispatch. Design and wire a battery for the hardest service it may later be sold into, not for the first one.",
+      "speaker": "Sam Buffington",
+      "at": "00:13:58"
+    },
+    {
+      "name": "Heat it without making an oven",
+      "explanation": "Outdoor equipment for the whole US faces deep cold and strong heat. A fix for one extreme, such as insulation, has to be checked against the other before it is adopted.",
+      "speaker": "Sam Buffington",
+      "at": "00:11:51"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "In five years the average US home energy system will rely somewhat less on solar panels and more on storage.",
+      "speaker": "Sam Buffington",
+      "at": "00:14:59",
+      "quote": "your average solar residential system is going to lean a little less heavily on solar",
+      "deadline": "2031-05"
+    },
+    {
+      "text": "Virtual power plants will compete harder for installers by paying them larger credits.",
+      "speaker": "Sam Buffington",
+      "at": "00:17:14",
+      "quote": "There's gonna be more and more competition for VPPs to provide higher revenue amounts to installers",
+      "deadline": "2031-05"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Adding insulation to batteries in cold regions",
+      "position": "Insulation overheats outdoor units in summer; the design must balance heating with cooling.",
+      "against": "The common instinct to insulate a battery that sits in the cold",
+      "speaker": "Sam Buffington",
+      "at": "00:11:51"
+    }
+  ],
+  "concepts": [
+    "Peak Demand",
+    "Net Energy Metering",
+    "Net Billing",
+    "Virtual Power Plant",
+    "Behind-the-Meter Storage",
+    "Battery Energy Storage System",
+    "Lithium Iron Phosphate Battery",
+    "Cycle Aging",
+    "Time-of-Use Rate",
+    "Energy Arbitrage",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "C-Rate",
+      "definition": "The speed at which a battery charges or discharges relative to its capacity: at 1C it empties in one hour, at half C in two.",
+      "aliases": [
+        "C rate",
+        "charge rate",
+        "discharge rate"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Pylontech",
+      "kind": "company"
+    },
+    {
+      "name": "Sam Buffington",
+      "kind": "person"
+    },
+    {
+      "name": "Nico Johnson",
+      "kind": "person"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much does daily virtual power plant dispatch shorten home battery life when the wiring is right, and do program payments cover it?",
+    "Do battery warranties allow virtual power plant use, and at what number of cycles?",
+    "Who pays for repairs when a battery wired only for backup is later enrolled in a grid program?",
+    "Is there independent data on residential battery failure rates to test the 1 percent estimate?"
+  ]
+}

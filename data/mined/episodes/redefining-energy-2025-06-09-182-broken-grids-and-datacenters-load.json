@@ -1,0 +1,485 @@
+{
+  "episode_id": "redefining-energy-2025-06-09-182-broken-grids-and-datacenters-load",
+  "one_liner": "One Power's Jereme Kent argues that US utilities earn more by spending more, so custom equipment and five-year waits persist, and that large customers should buy standard, repeatable power systems of their own.",
+  "summary": "Jereme Kent runs One Power, a company that builds and owns power systems for industrial sites, so his attack on utilities is also his sales pitch. He says the US grid was built around refineries and steel plants of 100 to 300 MW and now faces loads of a gigawatt arriving quickly in places like Columbus, Ohio. Supply chains fail to respond because utilities keep buying from the same few factories and order nearly every transformer as a custom unit. He gives the utilities' own defense, that engineers fit each design to its site, and then his reading: rate base regulation pays them more when they spend more, so nobody inside gains from cutting cost. One Power sells only a 30 MW transformer block, so a customer needing 40 MW gets 60. He says the company is working toward taking a substation of 100 to 450 MW from bare ground to service in 90 days, against about five years by the normal route. He prefers dull equipment with no moving parts and with oil sampled every ten minutes instead of once a year. For storage he favors one to four hours of batteries on the server racks over large separate batteries, because most grid events are short. Renewables matter to established factories as a 20-year price that gas cannot offer. Software helps a site cut cost but does little for the grid while utilities and customers refuse to share data. He fears that only a long regional outage will force change.",
+  "why_it_matters": "It explains equipment delay as a matter of buying habits and utility incentives, not only of factory capacity. It also shows the private utility model aimed at data centers and industry. The speed, cost and reliability claims come from the founder of the company selling the service, and he gives no measured results.",
+  "signal": 3,
+  "pillars": [
+    "transmission-interconnection",
+    "demand-load-growth",
+    "utilities-finance",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Jereme Kent",
+      "role": "Founder, CEO and chairman",
+      "org": "One Power"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:53",
+      "title": "A grid built for other loads",
+      "summary": "Large new loads arrive fast on a system designed around refineries and steel plants, and utilities worry about their credit ratings."
+    },
+    {
+      "at": "00:05:01",
+      "title": "Supply chains and custom equipment",
+      "summary": "Utilities wait for familiar factories, and transformer plants build nearly every unit to a different design."
+    },
+    {
+      "at": "00:07:19",
+      "title": "One standard block",
+      "summary": "One Power sells only 30 MW transformer units and refuses to customize."
+    },
+    {
+      "at": "00:09:21",
+      "title": "Why utilities customize",
+      "summary": "The engineering argument set against the rate base incentive."
+    },
+    {
+      "at": "00:12:21",
+      "title": "What One Power sells",
+      "summary": "Systems owned from the transmission tie to the customer's door, and prebuilt electrified industrial parks."
+    },
+    {
+      "at": "00:14:53",
+      "title": "Renewables and storage",
+      "summary": "Long price certainty from wind and solar, and short-duration batteries on the server rack."
+    },
+    {
+      "at": "00:16:56",
+      "title": "Software and data sharing",
+      "summary": "Grid parties do not share data, which limits what software can do; SMUD is named as a better model."
+    },
+    {
+      "at": "00:21:41",
+      "title": "Simple transformers and monitoring",
+      "summary": "Dead-break connections, FR3 oil and gas sampling every ten minutes in place of yearly tests."
+    },
+    {
+      "at": "00:25:26",
+      "title": "What would force change",
+      "summary": "Kent expects reform only after a major outage and describes his aim of a few gigawatts of private systems."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The US grid was built around refineries, steel mills and chemical plants of about 100 to 300 MW, and is now seeing gigawatt-scale new load arrive quickly, as in Columbus, Ohio, which stresses transmission lines that can be 100 years old.",
+      "kind": "fact",
+      "speaker": "Jereme Kent",
+      "at": "00:03:07",
+      "quote": "You're seeing a grid that was never built to have a gigawatt of new load in Columbus, Ohio",
+      "concepts": [
+        "Large Load",
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kent says some utilities are struggling to fund fast new load because they are used to paying dividends and cannot build quickly without risking their credit ratings.",
+      "kind": "opinion",
+      "speaker": "Jereme Kent",
+      "at": "00:03:07",
+      "quote": "we can't do that without losing our credit rating",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Equipment shortages last longer because utilities keep to a short list of approved breaker and transformer factories and wait, instead of quickly qualifying new suppliers.",
+      "kind": "mechanism",
+      "speaker": "Jereme Kent",
+      "at": "00:05:35",
+      "quote": "here are the only six facilities we buy breakers from",
+      "concepts": [
+        "Standardized Substation Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large transformer factories build almost every unit to a different design, and an order for two or three of the same is rare, by Kent's account of plants he has toured; he says this custom model fails when demand grows quickly.",
+      "kind": "fact",
+      "speaker": "Jereme Kent",
+      "at": "00:05:35",
+      "quote": "Every single transformer coming down that line is different, every single transformer is custom.",
+      "concepts": [
+        "Standardized Substation Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One Power buys only a 30 MW transformer for stepping 138 kV down to 34.5 kV, so a customer needing 20 MW gets 30 and one needing 40 gets 60; the extra capacity is the price of faster delivery and shared spares.",
+      "kind": "mechanism",
+      "speaker": "Jereme Kent",
+      "at": "00:07:33",
+      "quote": "I've only got one block, and that block is thirty megawatts.",
+      "concepts": [
+        "Standardized Substation Design",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Almost all US utilities are paid on the rate base they create, so added cost raises their earnings and nobody from the CEO to field staff gains from cutting it, Kent argues.",
+      "kind": "mechanism",
+      "speaker": "Jereme Kent",
+      "at": "00:09:38",
+      "quote": "The more they spend, the more they make. And when you have that model, there is no incentive",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Rate Base",
+        "Investor-Owned Utility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities defend custom substations and transformers on the ground that each site poses a different problem and deserves its own engineering; Kent reports this argument before rejecting it.",
+      "kind": "opinion",
+      "speaker": "Jereme Kent",
+      "at": "00:09:38",
+      "quote": "each problem is a little bit different, and so they design it each time",
+      "concepts": [
+        "Standardized Substation Design"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One Power says it is working toward building a standard substation of 100 to 450 MW in 90 days from ground breaking, and can move the same parts to another site if a utility connection is late.",
+      "kind": "opinion",
+      "speaker": "Jereme Kent",
+      "at": "00:11:14",
+      "quote": "we can build a substation from a green field to running in ninety days",
+      "concepts": [
+        "Standardized Substation Design",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Most US customers have a right to take service at the highest voltage they want, Kent says, which lets a data center connect at 138 or 345 kV and have a private company own everything from there to its door.",
+      "kind": "fact",
+      "speaker": "Jereme Kent",
+      "at": "00:12:42",
+      "quote": "most customers have a right to take voltage or service at the highest voltage they want to",
+      "concepts": [
+        "Large Load Interconnection",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The bottleneck for new large US loads is stepping power down from 138 or 345 kV to 480 volts, which Kent says takes about five years through the normal process.",
+      "kind": "number",
+      "speaker": "Jereme Kent",
+      "at": "00:12:42",
+      "quote": "is where the bottleneck is five years if you use the normal system",
+      "concepts": [
+        "Speed to Power",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Established industrial customers buy wind and solar for long-term price certainty, because a 20-year price is available from a turbine or solar system but not for natural gas.",
+      "kind": "mechanism",
+      "speaker": "Jereme Kent",
+      "at": "00:14:56",
+      "quote": "You can't get a twenty year natural gas price, I don't care who you are.",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One to four hours of batteries on data center server racks would help the grid more than a large separate battery, Kent argues, because most grid events last about five minutes and the full capacity of a big battery would rarely be used.",
+      "kind": "opinion",
+      "speaker": "Jereme Kent",
+      "at": "00:15:56",
+      "quote": "just having one hour of on rack storage at the end solves so many problems for reliability for the grid",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Flexible Data Center",
+        "Load Ride-Through"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Better software cannot fix grid reliability while utilities and industrial customers refuse to share operating data; Kent includes his own company in that refusal and says new tools mainly help sites respond to prices.",
+      "kind": "opinion",
+      "speaker": "Jereme Kent",
+      "at": "00:17:12",
+      "quote": "We don't want to share our stuff with the utilities, and the utilities definitely don't want to share their stuff with us",
+      "concepts": [
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "SMUD, the locally owned utility in Sacramento, rewards its executives for lowering power prices, and Kent names it as more inventive than large investor-owned utilities.",
+      "kind": "opinion",
+      "speaker": "Jereme Kent",
+      "at": "00:20:43",
+      "quote": "reward their executives by driving the price of power down and protecting rate payers",
+      "concepts": [
+        "Public Power Utility",
+        "Investor-Owned Utility",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kent says more than 95% of US transformers are checked by one oil sample a year, while One Power samples dissolved gases every ten minutes so it can plan a swap before a unit fails.",
+      "kind": "number",
+      "speaker": "Jereme Kent",
+      "at": "00:23:10",
+      "quote": "For like ninety five plus percent of the transformers in America, Once a year, a technician goes out",
+      "concepts": [
+        "Dissolved Gas Analysis"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Animals touching live parts are the leading cause of transformer failures, according to Kent, which is why One Power uses dead-break connections with nothing exposed on the 35 kV side.",
+      "kind": "fact",
+      "speaker": "Jereme Kent",
+      "at": "00:23:10",
+      "quote": "that's the number one reason that transformers have failures as animals",
+      "concepts": [
+        "Distribution Reliability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Kent fears the US will act on grid weakness only after a long regional outage from a polar vortex, an attack or a backbone failure, and says four or five weather events in 20 years came close to taking down large systems.",
+      "kind": "opinion",
+      "speaker": "Jereme Kent",
+      "at": "00:25:50",
+      "quote": "There have been four or five major weather events that have almost taken down PJM.",
+      "concepts": [
+        "Black Start Service",
+        "Grid Resilience",
+        "Cascading Outage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Gerard Reid sees renewables placed behind the transformer in industrial parks as one of the big growth areas for clean energy, because of lower cost and better resilience.",
+      "kind": "opinion",
+      "speaker": "Gerard Reid",
+      "at": "00:29:37",
+      "quote": "one of the big growth areas for renewables clean energy going forward is behind the transformer solutions",
+      "concepts": [
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Size of the largest traditional industrial loads",
+      "value": "100 to 300",
+      "unit": "MW",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Jereme Kent",
+      "at": "00:03:07"
+    },
+    {
+      "metric": "Industrial share of electricity use",
+      "value": "26",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jereme Kent",
+      "at": "00:04:32"
+    },
+    {
+      "metric": "One Power's single standard transformer size",
+      "value": "30",
+      "unit": "MW",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Jereme Kent",
+      "at": "00:07:33"
+    },
+    {
+      "metric": "One Power's target substation build time from ground breaking",
+      "value": "90",
+      "unit": "days",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Jereme Kent",
+      "at": "00:11:14"
+    },
+    {
+      "metric": "Size range of One Power's standard substations",
+      "value": "100 to 450",
+      "unit": "MW",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Jereme Kent",
+      "at": "00:11:14"
+    },
+    {
+      "metric": "Wait for high-voltage step-down equipment by the normal route",
+      "value": "5",
+      "unit": "years",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Jereme Kent",
+      "at": "00:12:42"
+    },
+    {
+      "metric": "Transformers checked by one oil sample a year",
+      "value": "95 or more",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jereme Kent",
+      "at": "00:23:10"
+    },
+    {
+      "metric": "One Power's transformer gas sampling interval",
+      "value": "10",
+      "unit": "minutes",
+      "as_of": "2025-06",
+      "region": "United States",
+      "speaker": "Jereme Kent",
+      "at": "00:24:16"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "One block for every problem",
+      "explanation": "Offer a single standard size and round every request up to it. Some capacity is wasted, but the part can be ordered ahead, refined, tested, kept as a spare and moved to another site.",
+      "speaker": "Jereme Kent",
+      "at": "00:07:33"
+    },
+    {
+      "name": "Follow how the buyer is paid",
+      "explanation": "A utility paid on rate base has no reason to want a cheaper design, while an industrial company keeps what it saves. Kent therefore expects change to come from the load, not from the utility.",
+      "speaker": "Jereme Kent",
+      "at": "00:14:33"
+    },
+    {
+      "name": "Match storage to event length",
+      "explanation": "Size storage for the events that happen often. If most grid disturbances last minutes, a short battery close to the load removes more trouble than a large one that is rarely emptied.",
+      "speaker": "Jereme Kent",
+      "at": "00:15:56"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Custom against standard equipment",
+      "position": "Custom design persists because spending raises utility earnings, and standard parts that are good enough would be faster and cheaper.",
+      "against": "The utility position that each site needs its own engineered solution",
+      "speaker": "Jereme Kent",
+      "at": "00:09:38"
+    },
+    {
+      "topic": "What software can do",
+      "position": "Software lets an industrial customer have cheaper and more reliable power behind the meter; Kent agrees on the economics but not that it fixes grid reliability.",
+      "against": "Jereme Kent's view that software does not do much until parties share data",
+      "speaker": "Gerard Reid",
+      "at": "00:19:15"
+    },
+    {
+      "topic": "Advanced transformers",
+      "position": "The most boring and reliable transformer is the best answer, with no automatic voltage changes and no moving parts in regular operation.",
+      "against": "Makers of new transformer types with extra functions",
+      "speaker": "Jereme Kent",
+      "at": "00:22:06"
+    }
+  ],
+  "concepts": [
+    "Large Load",
+    "Load Growth",
+    "Data Center",
+    "Investor-Owned Utility",
+    "Averch-Johnson Effect",
+    "Rate Base",
+    "Speed to Power",
+    "Large Load Interconnection",
+    "Power Purchase Agreement",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Storage",
+    "Flexible Data Center",
+    "Load Ride-Through",
+    "Public Power Utility",
+    "Distribution Reliability",
+    "Black Start Service",
+    "Grid Resilience",
+    "Cascading Outage",
+    "Load Flexibility",
+    "Performance-Based Regulation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Standardized Substation Design",
+      "definition": "Building substations from a small catalog of identical transformers and other parts, accepting some oversizing in return for faster delivery, shared spares and lower cost.",
+      "aliases": [
+        "standardized transformer",
+        "modular substation",
+        "interchangeable substation parts"
+      ]
+    },
+    {
+      "name": "Dissolved Gas Analysis",
+      "definition": "Testing the gases dissolved in a transformer's oil to find internal faults, done by periodic lab samples or by continuous on-site monitoring.",
+      "aliases": [
+        "DGA",
+        "dissolved gas monitoring",
+        "transformer oil sampling"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "One Power",
+      "kind": "company"
+    },
+    {
+      "name": "Jereme Kent",
+      "kind": "person"
+    },
+    {
+      "name": "Laurent Segalen",
+      "kind": "person"
+    },
+    {
+      "name": "Gerard Reid",
+      "kind": "person"
+    },
+    {
+      "name": "Sacramento Municipal Utility District",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Has One Power built a 100 to 450 MW substation in 90 days, or is that still a target?",
+    "How much does rounding every order up to 30 MW blocks add to the customer's capital cost?",
+    "Who is responsible to neighboring customers when a private power system causes or worsens a disturbance on the grid?",
+    "What data supports the claims that animals are the leading cause of transformer failures and that 95% of units are sampled once a year?",
+    "The show notes mention a gas price limit of about three years, a figure not heard in the interview. What is the longest fixed gas price an industrial buyer can get?"
+  ]
+}

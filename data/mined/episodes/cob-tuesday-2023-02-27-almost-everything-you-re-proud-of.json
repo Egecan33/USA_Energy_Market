@@ -1,0 +1,708 @@
+{
+  "episode_id": "cob-tuesday-2023-02-27-almost-everything-you-re-proud-of",
+  "one_liner": "DOE loan chief Jigar Shah says his office is a senior lender that follows private capital, and that a new energy sector needs about $100 billion of it to become bankable, a path nuclear and long-duration storage are not yet on.",
+  "summary": "Speaking just before CERAWeek 2023, Jigar Shah describes the DOE Loan Programs Office he has run since March 2021. It has grown from under 100 people to over 250 and holds 126 applications seeking almost $120 billion. Maynard Holt asks whether the office works like a drug company, placing ten bets and hoping one pays. Shah says no: it is closer to a commercial bank, wants each loan to repay while expecting some real losses, and sits as senior debt behind equity that is wiped out first. He puts losses on the $34 billion lent from 2009 to 2011 at under 3.5%, against $533 million of interest a year. Much of the work is teaching founders to explain what went wrong, because equity buys the future and debt studies past failures. The applications also show the office what is happening early, such as wind and solar projects stuck in interconnection queues that now plan to make hydrogen instead. Shah's main framework is that a sector needs about $100 billion of private money to pass four milestones, from the first plant to Wall Street securitization. He sees carbon management and hydrogen on track, nuclear perhaps reaching $40 billion, and long-duration storage not yet there. In nuclear, the gap is who takes cost overruns when few builders sign fixed-price contracts. In storage, the technology is ready but markets do not pay for the service. He rejects the label industrial policy: the government lowers the cost of capital and companies choose. He ends with a challenge to large companies, which he says are waiting for grants while growth companies get in line first.",
+  "why_it_matters": "It sets out how the US government office that lends to new energy projects judged risk in early 2023, and names the missing piece in each sector: an overrun guarantor in nuclear, a paid market service in long-duration storage. Shah was promoting his own office and programs, and his forecasts for hydrogen and carbon storage rest on announced projects and tax credits, so they are useful mainly as claims to test against what was built.",
+  "signal": 4,
+  "pillars": [
+    "federal-policy-tax",
+    "project-finance-development",
+    "generation",
+    "storage-flexibility",
+    "environmental-markets"
+  ],
+  "guests": [
+    {
+      "name": "Jigar Shah",
+      "role": "Director, Loan Programs Office",
+      "org": "US Department of Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:13",
+      "title": "Two years at the loan office",
+      "summary": "Staff, applications and the claim that the country has moved to a deployment-first posture."
+    },
+    {
+      "at": "00:06:44",
+      "title": "Teaching founders to borrow",
+      "summary": "Senior executives mentor founders who can sell a future to equity but struggle to explain past failures to lenders."
+    },
+    {
+      "at": "00:11:04",
+      "title": "A bank, not a venture fund",
+      "summary": "Loss rates, interest income, seniority and recovery on troubled loans, and the use of conditional commitments."
+    },
+    {
+      "at": "00:15:27",
+      "title": "What the applications reveal",
+      "summary": "The office uses confidential applications to map which sectors are nearing bankability."
+    },
+    {
+      "at": "00:20:51",
+      "title": "Nuclear and the fixed-price problem",
+      "summary": "The cost of a 300 MW reactor, who takes overruns, and how utilities and data center buyers could help."
+    },
+    {
+      "at": "00:26:01",
+      "title": "Builders and workforce",
+      "summary": "Few engineering firms take construction risk, and growth companies plan for labor too late."
+    },
+    {
+      "at": "00:31:15",
+      "title": "Industrial strategy versus industrial policy",
+      "summary": "Shah says the government follows private decisions; hydrogen announcements and brittle supply chains are his examples."
+    },
+    {
+      "at": "00:37:26",
+      "title": "Long-duration storage",
+      "summary": "Longer storage will be needed at scarce interconnection points, but markets do not pay for it, and even pumped hydro owners lose money."
+    },
+    {
+      "at": "00:39:42",
+      "title": "CHIPS Act and other countries",
+      "summary": "Chip supply chains, research next to fabs, and the answer to European complaints about US subsidies."
+    },
+    {
+      "at": "00:46:19",
+      "title": "Large companies against growth companies",
+      "summary": "The office is open to all, but large firms wait for grants and may fall two years behind."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The DOE Loan Programs Office grew from fewer than 100 people in March 2021 to over 250 by February 2023 and had received 126 applications seeking almost $120 billion.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:03:19",
+      "quote": "126 applications into the loan programs office seeking almost 120 billion dollars",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Loan Programs Office lent roughly $34 billion from 2009 to 2011 with losses of less than 3.5%, a little over $1 billion, which Shah calls basically the same as a commercial bank.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:11:04",
+      "quote": "we've had less than 3.5% losses, which is basically the same as a commercial bank",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Loan Programs Office earns $533 million of interest a year for US taxpayers, by its director's account, more than covering its losses.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:12:10",
+      "quote": "we also make 533 million dollars of interest every year for the U.S. taxpayer",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says his office makes no bets because it lends as senior debt with the assets as collateral: private equity is wiped out first, and the office recovers about 55 cents on the dollar on deals that run into problems.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:12:10",
+      "quote": "we generally average about a 55 cent on the dollar recovery rate on the deals",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A conditional commitment from the Loan Programs Office pays out no cash. It is an underwriting that some applicants seek first because equity investors are scared, then use to raise the equity needed to close the loan.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:13:13",
+      "quote": "for us to give them a conditional commitment, which is no cash it's really just an underwriting",
+      "concepts": [
+        "Conditional Commitment",
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Energy founders tend to be good at selling the future to equity investors and bad at explaining past failures, which is what lenders need to hear before they extend debt.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:06:44",
+      "quote": "they're really terrible at explaining the failures of their past, which is really what debt is",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says a clean energy sector needs about $100 billion of private capital to become bankable, passing four milestones: a first-of-a-kind plant, engineering excellence in projects two to six, the learning curve, and securitization with insurers and pension funds.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:18:33",
+      "quote": "a hundred billion dollars of private sector capital to be crowded in to a sector",
+      "concepts": [
+        "First-of-a-Kind Plant",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In February 2023 Shah saw carbon management and hydrogen on track for $100 billion of private capital, nuclear able to reach perhaps $40 billion, and long-duration storage not yet shown to be on track.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:18:33",
+      "quote": "I can't show you that it's gonna be on track on long duration energy storage yet",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Loan applications showed many wind and solar projects facing interconnection waits of over seven years planning to skip the grid and make hydrogen on site, running electrolyzers at about 56% utilization with the IRA's $3 per kilogram credit.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:17:32",
+      "quote": "They're moving directly to making hydrogen and skipping the interconnection process with the grid",
+      "concepts": [
+        "Interconnection Queue",
+        "Clean Hydrogen Production Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A first US reactor of about 300 MW would cost probably about $10 per watt, or $3 billion, and $3.9 billion with a 30% contingency, by Shah's estimate.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:21:51",
+      "quote": "these first projects are gonna cost probably like $10 a watt",
+      "concepts": [
+        "Small Modular Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Agreed power prices do not finance a first reactor by themselves. Unless a builder signs a fixed-price contract, someone else must take the overrun risk, as Ontario Power Generation did for its first GE Hitachi unit.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:22:54",
+      "quote": "we need someone else to take that cost overrun risk",
+      "concepts": [
+        "Engineering Procurement and Construction Contract",
+        "Small Modular Reactor",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The UAMPS utilities buying from the first NuScale plant had just agreed to raise the power price from $55 to $89 per megawatt-hour, Shah says in February 2023.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:22:54",
+      "quote": "just agree to up the price from $55 a megawatt-hour to $89 a megawatt-hour",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says about 20 reactors are needed to build a supply chain for a new nuclear design, so a few early utility orders are not enough.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:23:55",
+      "quote": "we need 20 reactors in order to build the supply chain for that",
+      "concepts": [
+        "Small Modular Reactor",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Technology companies seeking round-the-clock clean power might sign for nuclear at $99 per megawatt-hour, Shah suggests, because one plant would be only about 2.5% of their clean energy buying and would hardly move their average price.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:24:58",
+      "quote": "one nuclear plant's probably two and a half percent of their total procurement of clean energy",
+      "concepts": [
+        "Hourly Matching",
+        "Clean Firm Power",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Only a few US engineering firms, such as Bechtel, Fluor, Kiewit and Black & Veatch, are willing to take fixed-price risk, and the loan office expects cash reserves to fill any gap in the contract so that it never holds a 90% finished plant.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:27:02",
+      "quote": "if there's a hole in the contract structure, we expect somebody to put up cash for that hole",
+      "concepts": [
+        "Engineering Procurement and Construction Contract",
+        "Conditional Commitment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says US clean energy support is industrial strategy, not industrial policy: tax credits and loans lower the cost of capital, but nothing happens if the private sector does not want it. He allows that the Defense Department may be an exception.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:32:17",
+      "quote": "all we do is follow the private sector's lead",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says US energy support is neutral between technologies but not on supply chains: private markets over-optimized them into brittle ones, as COVID showed, so the incentives aim to bring manufacturing back to the US.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:33:18",
+      "quote": "what we're not neutral on is that the US no longer is going to be subjecting itself to fragile and brittle supply chains",
+      "concepts": [
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By February 2023 about 12.5 million tons of US clean hydrogen projects had been announced, against about 10 million tons of gray hydrogen used today. Shah expected some projects to fall apart and new ones to replace them.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:32:17",
+      "quote": "We have about 12 and a half million tons of hydrogen announcements that have already been made",
+      "concepts": [
+        "Clean Hydrogen Production Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US carbon storage was small in early 2023: the largest Class VI well, at ADM in Illinois, took about 1 million tons a year, while Shah expected 45Q to bring about 100 million tons of sequestration.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:05:27",
+      "quote": "They do about a million tons a year",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Class VI Well"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ethanol, ammonia and natural gas processing plants suit carbon capture because each already produces a relatively pure CO2 stream. Shah says every such plant in the US is looking at capturing it and sending it by pipeline to a storage well.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:05:27",
+      "quote": "all three of those have a relatively pure CO2 stream that comes off of their process",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Class VI Well"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As interconnection points become scarce, Shah expects each to need a higher capacity factor, moving storage from the usual two to four hours to about 10 hours for wind farms and maybe 18 hours for solar farms.",
+      "kind": "forecast",
+      "speaker": "Jigar Shah",
+      "at": "00:37:26",
+      "quote": "you're gonna have to move to 10 hours for wind farms and maybe like 18 hours for solar farms",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Storage Duration",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long-duration storage in the US is held back by payment, not technology: owners of pumped hydro in deregulated Northeast markets tell Shah they lose money while providing ramps of 1,500 to 3,000 MW that support the grid every week.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:38:32",
+      "quote": "they don't get paid for that service",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Pumped Storage Hydropower",
+        "Missing Money"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large companies fall behind in clean energy lending because they wait to see whether they win DOE grants, which are meant for demonstration projects, before applying for loans, and Shah says this costs them about two years.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:49:28",
+      "quote": "they are waiting to see if they're gonna get free money out of the grant programs at DOE",
+      "concepts": [
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah argues that $5 billion from oil and gas companies would make the entire geothermal sector, and that their applied engineers could cut the time for the US to win in such sectors from seven years to two.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:52:43",
+      "quote": "$5 billion dollars makes the entire geothermal sector",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Loan Programs Office applications",
+      "value": "126",
+      "unit": "applications",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "Loans sought in Loan Programs Office applications",
+      "value": "almost 120",
+      "unit": "billion $",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "Loan Programs Office lending in its first version, 2009 to 2011",
+      "value": "roughly 34",
+      "unit": "billion $",
+      "as_of": "2011",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:11:04"
+    },
+    {
+      "metric": "Loss rate on that lending",
+      "value": "less than 3.5",
+      "unit": "percent",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:11:04"
+    },
+    {
+      "metric": "Interest earned by the Loan Programs Office",
+      "value": "533",
+      "unit": "million $ per year",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:12:10"
+    },
+    {
+      "metric": "Average recovery on loans with problems",
+      "value": "about 55",
+      "unit": "cents per $",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:12:10"
+    },
+    {
+      "metric": "Private capital needed to make a sector bankable",
+      "value": "about 100",
+      "unit": "billion $",
+      "as_of": "2023-02",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:18:33"
+    },
+    {
+      "metric": "Private capital Shah thinks nuclear could reach",
+      "value": "40",
+      "unit": "billion $",
+      "as_of": "2023-02",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:19:35"
+    },
+    {
+      "metric": "Estimated cost of a first 300 MW reactor",
+      "value": "probably 10, maybe more",
+      "unit": "$/W",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:21:51"
+    },
+    {
+      "metric": "UAMPS price for NuScale power after the increase from 55",
+      "value": "89",
+      "unit": "$/MWh",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:22:54"
+    },
+    {
+      "metric": "Estimated interconnection wait for some wind and solar projects",
+      "value": "over 7",
+      "unit": "years",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:17:32"
+    },
+    {
+      "metric": "Clean hydrogen project announcements",
+      "value": "about 12.5",
+      "unit": "million tons",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:32:17"
+    },
+    {
+      "metric": "Gray hydrogen use",
+      "value": "10",
+      "unit": "million tons",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:32:17"
+    },
+    {
+      "metric": "Share of US storage that is pumped hydro",
+      "value": "over 90",
+      "unit": "percent",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:38:32"
+    },
+    {
+      "metric": "Industrial real estate vacancy",
+      "value": "less than 2",
+      "unit": "percent",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:34:18"
+    },
+    {
+      "metric": "Fully commercial digesters, against 2,000 needed",
+      "value": "about 100",
+      "unit": "digesters",
+      "as_of": "2023-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:53:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Four milestones to bankability",
+      "explanation": "A sector moves from a first-of-a-kind plant, to engineering excellence in projects two to six, to the learning curve, to securitization with insurers and pension funds. Shah's rule of thumb is about $100 billion of private capital to get through all four; one project is rarely a game changer.",
+      "speaker": "Jigar Shah",
+      "at": "00:18:33"
+    },
+    {
+      "name": "Equity buys the future, debt studies the past",
+      "explanation": "A pitch that raises equity can fail with lenders. A borrower has to show its flaws, list how the lender could lose money and explain how each risk is covered.",
+      "speaker": "Jigar Shah",
+      "at": "00:06:44"
+    },
+    {
+      "name": "Find who takes the overrun",
+      "explanation": "For a first plant, ask who pays if cost rises: the builder under a fixed price, the utility buyer, or equity through cash reserves. If nobody does, an agreed power price alone does not get the plant financed.",
+      "speaker": "Jigar Shah",
+      "at": "00:22:54"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The US will produce 10 million tons of clean hydrogen by 2030, whatever Fortune 500 companies do.",
+      "speaker": "Jigar Shah",
+      "at": "00:47:26",
+      "quote": "we have no doubt in our mind that we're gonna get to 10 million tons of clean hydrogen by 2030",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "The US will sequester 100 million tons of CO2 through projects supported by 45Q. Shah gives no year and does not repeat whether the figure is annual.",
+      "speaker": "Jigar Shah",
+      "at": "00:48:26",
+      "quote": "We have no doubt in my mind that we'll sequester 100 million tons of CO2",
+      "deadline": null
+    },
+    {
+      "text": "The US will have enough domestic battery capacity to meet the president's goal of 50% of all cars being electric by 2030.",
+      "speaker": "Jigar Shah",
+      "at": "00:03:19",
+      "quote": "we're gonna have enough battery capacity here in this country",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Large companies that wait for DOE grants before applying for loans will end up two years behind.",
+      "speaker": "Jigar Shah",
+      "at": "00:50:37",
+      "quote": "they're gonna be two years behind as a result",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the US now has industrial policy",
+      "position": "The US has an industrial strategy. Government does not choose sectors and force companies in; it follows private decisions and lowers their cost of capital.",
+      "against": "A friend of Maynard Holt who said the US now has industrial policy",
+      "speaker": "Jigar Shah",
+      "at": "00:31:15"
+    },
+    {
+      "topic": "Whether the loan office makes moonshot bets",
+      "position": "It works like a commercial bank that wants each loan to repay and expects only a small share of losses, with private equity taking the first loss.",
+      "against": "The idea, passed on by Maynard Holt, of ten huge bets with one or two big winners",
+      "speaker": "Jigar Shah",
+      "at": "00:11:04"
+    },
+    {
+      "topic": "European complaints about the IRA",
+      "position": "The US was criticized for not leading and should not be criticized for showing up; crowding in private capital lowers costs for every country, unlike Europe's heavier subsidies through feed-in tariffs.",
+      "against": "Governments that object to US clean energy incentives",
+      "speaker": "Jigar Shah",
+      "at": "00:43:10"
+    }
+  ],
+  "concepts": [
+    "Reshoring",
+    "Direct Air Capture",
+    "Federal Loan Guarantee",
+    "Conditional Commitment",
+    "First-of-a-Kind Plant",
+    "Learning Rate",
+    "Long-Duration Energy Storage",
+    "Carbon Capture and Storage",
+    "Interconnection Queue",
+    "Clean Hydrogen Production Credit",
+    "Small Modular Reactor",
+    "Engineering Procurement and Construction Contract",
+    "Hourly Matching",
+    "Clean Firm Power",
+    "Data Center",
+    "Class VI Well",
+    "Storage Duration",
+    "Pumped Storage Hydropower",
+    "Missing Money",
+    "Enhanced Geothermal System"
+  ],
+  "new_concepts": [
+    {
+      "name": "Clean Hydrogen Production Credit",
+      "definition": "The federal tax credit in section 45V of the tax code, created by the IRA, that pays up to $3 per kilogram of clean hydrogen depending on its emissions.",
+      "aliases": [
+        "45V",
+        "hydrogen production tax credit"
+      ]
+    },
+    {
+      "name": "Class VI Well",
+      "definition": "A federal permit class for wells that inject carbon dioxide deep underground for long-term storage.",
+      "aliases": [
+        "class six well",
+        "CO2 injection well"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Loan Programs Office",
+      "kind": "agency"
+    },
+    {
+      "name": "Tennessee Valley Authority",
+      "kind": "agency"
+    },
+    {
+      "name": "Ontario Power Generation",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova Hitachi Nuclear Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NuScale Power",
+      "kind": "company"
+    },
+    {
+      "name": "TerraPower",
+      "kind": "company"
+    },
+    {
+      "name": "Monolith Materials",
+      "kind": "company"
+    },
+    {
+      "name": "Bechtel",
+      "kind": "company"
+    },
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Archer Daniels Midland",
+      "kind": "company"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "CHIPS and Science Act",
+      "kind": "law"
+    },
+    {
+      "name": "CERAWeek",
+      "kind": "event"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Maynard Holt",
+      "kind": "person"
+    },
+    {
+      "name": "Jeff Tillery",
+      "kind": "person"
+    },
+    {
+      "name": "Brett Rampal",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Pathways to Commercial Liftoff reports on nuclear, hydrogen and long-duration energy storage",
+      "author": "US Department of Energy",
+      "at": "00:17:32"
+    }
+  ],
+  "open_questions": [
+    "How many of the 126 applications closed a loan, and at what loss rate?",
+    "Is the 100 million tons of sequestered CO2 a yearly rate, and by when?",
+    "How much of the 12.5 million tons of announced hydrogen reached a final investment decision?",
+    "Which market operator, if any, will send a systematic price signal for long-duration storage, or will it stay with one-off utility contracts?",
+    "Who took the overrun risk in the US reactor projects that followed the Ontario model?"
+  ]
+}

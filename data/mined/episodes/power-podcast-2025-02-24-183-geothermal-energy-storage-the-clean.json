@@ -1,0 +1,460 @@
+{
+  "episode_id": "power-podcast-2025-02-24-183-geothermal-energy-storage-the-clean",
+  "one_liner": "Sage Geosystems CEO Cindy Taff explains how a fracture in tight rock can store pressurized water like an underground pumped hydro lake, and why hot dry rock removes much of geothermal's exploration risk.",
+  "summary": "Cindy Taff, who led Shell's unconventional well operations before co-founding Sage Geosystems, describes one subsurface platform with three products: energy storage, district heating and geothermal power. Conventional geothermal needs heat, water and permeable rock in one place, which she says covers only about 2% of the world's geothermal resource. Hot dry rock needs heat alone, and heat is easier to predict, so exploration risk falls. Sage aims for rock at 150 degrees Celsius less than 20,000 feet deep, within reach of ordinary oil and gas rigs. Its method is to fracture low-permeability rock and use the fracture like a balloon or a lung. Water pumped in under pressure is stored, or gathers heat, until a valve opens and the closing fracture pushes it back up through a Pelton turbine. Because the earth does part of the pumping and the fracture stays open, she argues that input energy and friction are lower and net output higher, and she names net output as the main challenge for next-generation geothermal. Storage is moving fastest. A first commercial facility south of San Antonio was being commissioned in February 2025, and it does not need hot rock, so it could be built almost anywhere. Geothermal power is limited to hotter areas, perhaps 35% to 40% of the lower 48 states, where a company paper estimates 6 to 7 TW of resource. She targets 6 to 7 cents per kWh at scale and says cost reduction depends on drilling many similar wells. Tax credits matter early but are not in the long-run business model. Federal land permits of five to seven years are a larger obstacle than Texas permits, which take months.",
+  "why_it_matters": "It is a clear description of a storage method that would compete with pumped hydro without needing a mountain, and of the logic behind moving oil and gas crews into geothermal. The physics is explained well, but the evidence is early: the first plant had not started, the cost figure is a target at scale, and round-trip efficiency, storage duration and fracture life were not discussed. Taff is selling the technology, so treat the comparative claims as the company's position.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Cindy Taff",
+      "role": "CEO and co-founder; former Shell vice president for unconventional operations",
+      "org": "Sage Geosystems"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:02",
+      "title": "Conventional versus hot dry rock geothermal",
+      "summary": "Conventional plants need a rare hot reservoir; hot dry rock needs only heat at drillable depth."
+    },
+    {
+      "at": "00:04:10",
+      "title": "The fracture as a lung",
+      "summary": "Oil field equipment creates a fracture that holds water under pressure, gathers heat and pushes the water back up."
+    },
+    {
+      "at": "00:06:15",
+      "title": "Three products and where each stands",
+      "summary": "Storage is first with a plant in commissioning; district heating is in Europe; geothermal power has a contract with Meta."
+    },
+    {
+      "at": "00:08:21",
+      "title": "How the storage works",
+      "summary": "Pump water into the fracture when demand is low, then release it through a Pelton turbine at the peak."
+    },
+    {
+      "at": "00:10:29",
+      "title": "Geology and resource size",
+      "summary": "Tight rock is common below about 5,000 feet, so storage can go almost anywhere, while power needs hotter areas."
+    },
+    {
+      "at": "00:13:02",
+      "title": "Exploration risk, drilling cost and people",
+      "summary": "Repeated drilling on pads and oil and gas skills are the route to lower cost."
+    },
+    {
+      "at": "00:16:19",
+      "title": "Costs and European projects",
+      "summary": "The target is 6 to 7 cents per kWh at scale; Lithuania and Romania need funding and permits."
+    },
+    {
+      "at": "00:18:37",
+      "title": "Policy: visibility, credits and permits",
+      "summary": "Bipartisan attention helps, credits matter in the early phase and federal land permits are slow."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Conventional geothermal supplies about 17 GW of power worldwide but depends on a large hot body of water near the surface, a geology that Taff says makes up only about 2% of the world's geothermal resources.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:02:08",
+      "quote": "it's a very unique geology in that it only represents about two percent of the geothermal resources around the world",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hot dry rock geothermal needs only heat, not a water reservoir or permeable rock, and Taff puts it at about 50% to 60% of the world's geothermal resources.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:02:08",
+      "quote": "So that represents about 50 to 60 percent of the geothermal resources around the world",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Exploration risk is lower in hot dry rock than in conventional geothermal because one property has to be found, not three, and the thermal gradient is easier to predict than water or permeability.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:13:02",
+      "quote": "It's easier to predict than whether you have water down there or whether you have permeability",
+      "concepts": [
+        "Geothermal Exploration Risk",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sage targets rock at 150 degrees Celsius at depths under 20,000 feet, because that range can be reached with existing oil and gas drilling equipment.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:03:08",
+      "quote": "we're targeting a formation temperature of 150 degrees C at a depth less than 20,000 feet",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sage's storage works like pumped hydro underground: when demand is low, an electric pump forces water into a fracture in low-permeability rock, and at the peak a valve opens, the fracture closes and the water drives a Pelton turbine.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:08:21",
+      "quote": "We pump water into the fracture, we balloon that fracture open and store the water under pressure until a time of day that that power demand peaks",
+      "concepts": [
+        "Geopressured Energy Storage",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Taff argues that Sage's design nets more power than other hot dry rock systems, since the closing fracture pushes water to the surface and open fractures reduce friction losses; no test results are given.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:05:11",
+      "quote": "we're using the earth to drive the water back to the surface. So our input energy is lower",
+      "concepts": [
+        "Geopressured Energy Storage",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Net power output, after the energy used to circulate water, is in Taff's view the largest challenge for next-generation geothermal, because it determines the cost per kilowatt-hour.",
+      "kind": "opinion",
+      "speaker": "Cindy Taff",
+      "at": "00:06:15",
+      "quote": "the biggest challenge right now with next generation or hot dry rock geothermal is that net power output",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Levelized Cost of Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sage's first commercial energy storage facility, south of San Antonio, Texas, was in commissioning in February 2025, with operation expected within weeks.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:07:15",
+      "quote": "we've built our first commercial energy storage facility. We're right now in the middle of commissioning",
+      "concepts": [
+        "Geopressured Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sage has a 150 MW contract with Meta to supply geothermal power for one of its data centers, and reports interest from the Department of Defense and other hyperscalers.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:07:15",
+      "quote": "we've got a uh 150 megawatt contract with Meta to power one of their data centers",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pressure storage does not need hot rock and tight formations are common below about 5,000 feet, so Taff says it can be built almost anywhere in the lower 48, including the Northeast, while geothermal power suits about 35% to 40% of that area.",
+      "kind": "mechanism",
+      "speaker": "Cindy Taff",
+      "at": "00:10:29",
+      "quote": "energy storage is is again can be done just about anywhere. Geothermal is probably 35 to 40 percent of the lower 48",
+      "concepts": [
+        "Geopressured Energy Storage",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Sage paper at the 2025 Stanford Geothermal Workshop estimated 6 to 7 TW of geothermal resource in the lower 48 states after excluding national parks and slopes above 20% and assuming limited access to the rest.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:10:29",
+      "quote": "we estimated it to be between six and seven terawatts, and that's a very conservative estimate",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Taff expects geothermal at scale to cost 6 to 7 cents per kWh, but says volume is needed first, with learning carried from well to well until about the tenth project.",
+      "kind": "forecast",
+      "speaker": "Cindy Taff",
+      "at": "00:16:19",
+      "quote": "geothermal at scale, we're looking at six to seven cents per kilowatt-hour",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Learning Rate"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Repetition on multi-well pads is the model for cutting geothermal cost: at Shell, Taff's team lowered drilling costs 50% in five years while wells got longer and fracture stages increased.",
+      "kind": "number",
+      "speaker": "Cindy Taff",
+      "at": "00:13:02",
+      "quote": "My team was able to drive drilling costs down 50% over a five year period while lateral length got longer",
+      "concepts": [
+        "Learning Rate",
+        "Hydraulic Fracturing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oil and gas rigs and crews transfer directly to geothermal and storage wells: the rig that drilled Sage's storage well near San Antonio was drilling an oil and gas well a few months later.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:15:18",
+      "quote": "a drilling rig can drill an oil and gas well, and then the next day they can drill an energy storage well",
+      "concepts": [
+        "Geopressured Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tax credits help geothermal through its early learning phase, but Sage plans its business at scale without counting on them.",
+      "kind": "opinion",
+      "speaker": "Cindy Taff",
+      "at": "00:19:48",
+      "quote": "we build our business model so that we're not taking into account tax credits once we start scaling",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Geothermal permits on US federal land can take upwards of five to seven years with no certainty of approval, while Texas permits take a few months or even weeks, so Sage does not focus on federal land.",
+      "kind": "fact",
+      "speaker": "Cindy Taff",
+      "at": "00:20:49",
+      "quote": "to get a permit on federal land can take upwards of five to seven years",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Conventional geothermal power capacity worldwide",
+      "value": "17",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Cindy Taff",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "Share of world geothermal resources that is conventional",
+      "value": "about 2",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Cindy Taff",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "Share of world geothermal resources in hot dry rock that Sage can target",
+      "value": "about 50 to 60",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Cindy Taff",
+      "at": "00:02:08"
+    },
+    {
+      "metric": "Target cost of geothermal power at scale",
+      "value": "6 to 7",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Cindy Taff",
+      "at": "00:16:19"
+    },
+    {
+      "metric": "Geothermal power contract with Meta",
+      "value": "150",
+      "unit": "MW",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Cindy Taff",
+      "at": "00:07:15"
+    },
+    {
+      "metric": "Estimated geothermal resource in the lower 48 states, company paper",
+      "value": "6 to 7",
+      "unit": "TW",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Cindy Taff",
+      "at": "00:10:29"
+    },
+    {
+      "metric": "Time to permit geothermal on federal land",
+      "value": "upwards of 5 to 7",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Cindy Taff",
+      "at": "00:20:49"
+    },
+    {
+      "metric": "Drilling cost reduction achieved by Taff's team at Shell over five years",
+      "value": "50",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Cindy Taff",
+      "at": "00:13:02"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Count the things you must find",
+      "explanation": "Exploration risk grows with the number of rare conditions that have to occur together. Conventional geothermal needs heat, water and permeability. A design that needs heat alone, and creates the rest, turns an exploration problem into a drilling cost problem.",
+      "speaker": "Cindy Taff",
+      "at": "00:11:59"
+    },
+    {
+      "name": "Pumped hydro turned upside down",
+      "explanation": "Storage needs a place to hold water at pressure, not a mountain. Rock closing on a fracture can supply the pressure that height gives a reservoir, which widens the set of possible sites.",
+      "speaker": "Cindy Taff",
+      "at": "00:08:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Sage's first commercial storage facility in Texas will be operating within a few weeks of late February 2025.",
+      "speaker": "Cindy Taff",
+      "at": "00:07:15",
+      "quote": "we'll be operating that facility here in the next few weeks",
+      "deadline": "2025-04"
+    },
+    {
+      "text": "Next-generation geothermal, at Sage and across the industry, is only a few years from being commercial and able to scale.",
+      "speaker": "Cindy Taff",
+      "at": "00:21:55",
+      "quote": "only a few way years away from being commercial and being able to scale",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What rock a geothermal developer should look for",
+      "position": "Low-permeability rock is the better target, because it holds a fracture that can store water under pressure.",
+      "against": "Oil and gas producers and most geothermal technologies, which look for permeability",
+      "speaker": "Cindy Taff",
+      "at": "00:08:21"
+    }
+  ],
+  "concepts": [
+    "Hydrothermal Geothermal Power",
+    "Enhanced Geothermal System",
+    "Pumped Storage Hydropower",
+    "Levelized Cost of Energy",
+    "Learning Rate",
+    "Hyperscale Data Center",
+    "Clean Firm Power",
+    "Hydraulic Fracturing",
+    "Investment Tax Credit",
+    "Production Tax Credit"
+  ],
+  "new_concepts": [
+    {
+      "name": "Geopressured Energy Storage",
+      "definition": "Storing energy by pumping water under pressure into a fracture in low-permeability rock and releasing it later through a turbine as the fracture closes.",
+      "aliases": [
+        "underground pressure storage",
+        "subsurface pumped storage"
+      ]
+    },
+    {
+      "name": "Geothermal Exploration Risk",
+      "definition": "The risk that a drilled geothermal site lacks the heat, water or permeability needed to produce power.",
+      "aliases": [
+        "dry hole risk"
+      ]
+    },
+    {
+      "name": "District Heating",
+      "definition": "Supply of heat to many buildings from a central source through a shared pipe network.",
+      "aliases": [
+        "district heat",
+        "heat network"
+      ]
+    },
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to siting and approval rules meant to shorten the time needed to build energy infrastructure, including projects on federal land.",
+      "aliases": [
+        "permitting overhaul"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Sage Geosystems",
+      "kind": "company"
+    },
+    {
+      "name": "Cindy Taff",
+      "kind": "person"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Shell plc",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Defense",
+      "kind": "agency"
+    },
+    {
+      "name": "National Laboratory of the Rockies",
+      "kind": "organization"
+    },
+    {
+      "name": "Executive Order 14156",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Sage Geosystems paper on geothermal resources in the lower 48 states, Stanford Geothermal Workshop 2025",
+      "author": "Sage Geosystems",
+      "at": "00:10:29"
+    },
+    {
+      "kind": "report",
+      "title": "NREL feasibility study of district heating for a Bucharest energy provider using Sage technology",
+      "author": "National Renewable Energy Laboratory",
+      "at": "00:17:27"
+    }
+  ],
+  "open_questions": [
+    "What round-trip efficiency, duration and cycle life does the San Antonio storage plant achieve, since none of them came up in the interview?",
+    "How much water does a fracture lose per cycle in low-permeability rock?",
+    "Did the Texas facility begin operating in spring 2025, and what has it reported since?",
+    "What is the current cost per kWh, compared with the 6 to 7 cent target at scale?",
+    "How does repeated opening and closing of a fracture affect seismicity and well integrity?"
+  ]
+}

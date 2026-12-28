@@ -1,0 +1,380 @@
+{
+  "episode_id": "politico-energy-2026-07-06-gov-spanberger-on-affordability-data-centers",
+  "one_liner": "Virginia Governor Abigail Spanberger defends taxing data center electricity use over a moratorium or an end to sales tax breaks, and says she is cautious but undecided on the NextEra-Dominion merger.",
+  "summary": "Josh Siegel interviews Governor Abigail Spanberger in her first year in office. She ran on affordability and concedes that no single lever lowers bills: Virginia has several utilities and co-ops, it is subject to PJM auctions, and she blames trade policy, the 2025 federal budget law and the Iran war for higher costs. Her tools are legislation for clean energy, storage and local solar, and a new cabinet-level chief energy officer who presses PJM for changes, including how its auctions treat small distributed solar. She rejects the idea that Democrats must choose between affordability and climate. The main topic is the state budget, which created what she calls a first-of-its-kind consumption tax on data center energy use. The Senate wanted to end the sales and use tax exemption, while the House wanted a commission on wider standards. She chose the consumption tax because the goal was for data centers to pay their fair share, not to leave, and because some localities get half of their revenue from them. She opposes a moratorium, citing jobs, local control, national security and the point that facilities built elsewhere in PJM still affect Virginia's prices. Republicans said she did not go far enough and the industry group said Virginia was no longer reliable, but she cites a large company going ahead with its full investment. On the merger she has taken no position until the full filing reaches the State Corporation Commission. She will weigh ratepayer impact, jobs and zero-carbon generation, and says her administration can take part in the case.",
+  "why_it_matters": "Virginia hosts the largest data center cluster, so its choice of a usage-based tax over a moratorium or repeal of tax breaks is a model other states may study. The three merger tests show what NextEra and Dominion will need to answer in Virginia. This is a politician's account of her own policy: she gives no tax rate, no revenue figure and no estimate of the effect on bills.",
+  "signal": 3,
+  "pillars": [
+    "retail-affordability",
+    "demand-load-growth",
+    "regulation-institutions",
+    "utilities-finance",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Abigail Spanberger",
+      "role": "Governor",
+      "org": "Commonwealth of Virginia"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:04",
+      "title": "Affordability in office",
+      "summary": "Rising bills, few direct levers and a new chief energy officer who works with PJM."
+    },
+    {
+      "at": "00:06:39",
+      "title": "Affordability and climate",
+      "summary": "Spanberger rejects a binary choice and presses PJM on small distributed solar."
+    },
+    {
+      "at": "00:08:52",
+      "title": "The data center tax",
+      "summary": "Why the budget taxed consumption instead of ending the sales and use tax exemption."
+    },
+    {
+      "at": "00:12:18",
+      "title": "Against a moratorium",
+      "summary": "Jobs, local revenue, local control and national security."
+    },
+    {
+      "at": "00:14:34",
+      "title": "Criticism from both sides",
+      "summary": "She argues for high standards at home over pushing data centers to other PJM states."
+    },
+    {
+      "at": "00:16:43",
+      "title": "NextEra and Dominion",
+      "summary": "No position yet; ratepayers, jobs and zero-carbon generation are the tests."
+    },
+    {
+      "at": "00:21:18",
+      "title": "Democratic politics",
+      "summary": "She calls the party a big tent and puts winning the House majority first."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Virginia's 2026 state budget created what the governor calls a first-of-its-kind consumption tax on data centers, based on how much energy they use.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:05:23",
+      "quote": "we created the kind of first of its kind consumption tax on data centers and their energy usage",
+      "concepts": [
+        "Data Center Consumption Fee",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spanberger preferred a consumption tax to ending the sales and use tax exemption because the goal was to make data centers pay their fair share by energy use, not to drive them out of Virginia.",
+      "kind": "opinion",
+      "speaker": "Abigail Spanberger",
+      "at": "00:10:58",
+      "quote": "we want data centers to pay their fair share, the way to get at that is by ensuring that they're paying this consumption tax",
+      "concepts": [
+        "Data Center Consumption Fee",
+        "Data Center Sales Tax Exemption"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Virginia uses its sales and use tax exemption to attract 82 types of industry, and the governor argues it is not a special giveaway to data centers.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:09:53",
+      "quote": "We use it across 82 different types of industries from aquaculture to agriculture to data centers",
+      "concepts": [
+        "Data Center Sales Tax Exemption"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the 2026 budget debate Virginia's Senate moved to end the data center sales and use tax exemption, while the House proposed a broad commission on water, batteries and diesel backup led by the state's chief energy officer.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:09:53",
+      "quote": "so we're going to eliminate the sales and use tax",
+      "concepts": [
+        "Data Center Sales Tax Exemption"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some Virginia localities get about 50% of their local revenue from data centers through sales, use and property taxes, which pays for schools and fire stations and holds down local property taxes.",
+      "kind": "number",
+      "speaker": "Abigail Spanberger",
+      "at": "00:10:58",
+      "quote": "the localities that get 50% of their local revenue from data centers",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spanberger rejects a data center moratorium, as favored by Representative Frank Pallone and some other Democrats, because it would hit union and construction jobs and rural communities that choose to host the facilities.",
+      "kind": "opinion",
+      "speaker": "Abigail Spanberger",
+      "at": "00:12:18",
+      "quote": "if we were to end that kind of in one fail swoop, that has a major impact on jobs in Virginia",
+      "concepts": [
+        "Data Center Moratorium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Turning data centers away does not shield Virginia from their cost: if they locate elsewhere in PJM they still affect Virginia's energy prices, and possibly under weaker environmental standards.",
+      "kind": "mechanism",
+      "speaker": "Abigail Spanberger",
+      "at": "00:15:35",
+      "quote": "if they're not coming to Virginia and they go somewhere else in PJM, that's an impact on our energy prices",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Virginia's data center tax drew criticism from both sides: Republicans said it did not go far enough and the Data Center Coalition said the state was no longer a reliable partner, as the host summarized.",
+      "kind": "fact",
+      "speaker": "Josh Siegel",
+      "at": "00:14:34",
+      "quote": "you had the data center coalition saying, well, Virginia is no longer a reliable partner",
+      "concepts": [
+        "Data Center Consumption Fee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spanberger says an unnamed large company announced after the tax that it will go ahead with its full multi-stage data center investment in Virginia and spoke somewhat favorably of the tax's fairness.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:16:43",
+      "quote": "they've spoken somewhat favorably of the consumption tax in terms of its level of fairness",
+      "concepts": [
+        "Data Center Consumption Fee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spanberger created a cabinet-level chief energy officer who works across state agencies to lower costs and deals directly with PJM on new generation and auction rules.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:04:11",
+      "quote": "I appointed and created the role of chief energy officer",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Virginia has pressed PJM to change its auction rules because small distributed solar is not counted the way large projects are, which the governor says raises costs for ratepayers in PJM states.",
+      "kind": "opinion",
+      "speaker": "Abigail Spanberger",
+      "at": "00:07:42",
+      "quote": "small-scale distributed solar is not kind of counted in the way that you know certainly large-scale projects would be",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Governors have many partial levers on energy bills but no single one that lowers them, because several utilities, co-ops, PJM auctions and global markets set the cost.",
+      "kind": "opinion",
+      "speaker": "Abigail Spanberger",
+      "at": "00:03:05",
+      "quote": "there's not one single thing that you can do to say, okay, we're gonna wave this magic wand",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center companies in Virginia have partnered on on-site small modular reactors and on fusion, which the governor puts a couple of years off; she wants fuel cell backup in the interim in place of diesel.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:12:18",
+      "quote": "We've got another data center company partnering on fusion technology, also a couple years off",
+      "concepts": [
+        "Small Modular Reactor",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "As of July 2026 Spanberger had taken no position on the NextEra-Dominion merger and was waiting for the full filing with Virginia's State Corporation Commission.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:17:46",
+      "quote": "So I haven't taken a position on this yet",
+      "concepts": [
+        "Utility Merger"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spanberger notes that regulators have turned down earlier mergers involving NextEra and says her approach to the Dominion deal is to be very cautious.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:17:46",
+      "quote": "mergers with Nextera that have been turned down by uh regulatory boards",
+      "concepts": [
+        "Utility Merger"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spanberger will judge the NextEra-Dominion merger on its effect on ratepayers, on jobs in Virginia and on the path of zero-carbon generation, and asks how promised savings would work in detail.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:17:46",
+      "quote": "what is going to be the impact on ratepayers",
+      "concepts": [
+        "Utility Merger",
+        "Merger Condition"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Asked twice whether she can block the NextEra-Dominion merger, Spanberger said her administration can be a party to the case and raise concerns, and stopped short of claiming a veto.",
+      "kind": "fact",
+      "speaker": "Abigail Spanberger",
+      "at": "00:20:17",
+      "quote": "we can be a a party to the case there's all sorts of um mechanisms",
+      "concepts": [
+        "Utility Merger"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Industry types eligible for Virginia's sales and use tax exemption",
+      "value": "82",
+      "unit": "industry types",
+      "as_of": "2026",
+      "region": "Virginia",
+      "speaker": "Abigail Spanberger",
+      "at": "00:09:53"
+    },
+    {
+      "metric": "Share of local revenue from data centers in some localities",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Virginia",
+      "speaker": "Abigail Spanberger",
+      "at": "00:10:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Match the tool to the complaint",
+      "explanation": "Name the problem first, then pick the instrument that acts on it. If the complaint is that large users do not pay for their energy use, charge energy use; ending a general tax incentive or banning the industry solves a different problem.",
+      "speaker": "Abigail Spanberger",
+      "at": "00:10:58"
+    },
+    {
+      "name": "Refusal does not remove the load",
+      "explanation": "In a shared regional market a state that turns a large customer away still pays part of the price effect when it locates next door, but loses the jobs, the tax base and the power to set standards.",
+      "speaker": "Abigail Spanberger",
+      "at": "00:15:35"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Data center moratorium",
+      "position": "Keep building under high standards and a usage tax, because stopping would cost jobs and local revenue and give up national leadership.",
+      "against": "Frank Pallone and Democrats who want a moratorium first and a long-term strategy later",
+      "speaker": "Abigail Spanberger",
+      "at": "00:12:18"
+    },
+    {
+      "topic": "Affordability against climate in Democratic messaging",
+      "position": "It is not a binary choice, since zero-carbon generation adds supply and stability that help ratepayers.",
+      "against": "Democrats who say the party has leaned too far into affordability at the expense of climate",
+      "speaker": "Abigail Spanberger",
+      "at": "00:06:39"
+    }
+  ],
+  "concepts": [
+    "Data Center Consumption Fee",
+    "Data Center",
+    "Data Center Moratorium",
+    "Load Growth",
+    "Behind-the-Meter Solar",
+    "Capacity Market",
+    "Energy Affordability",
+    "Small Modular Reactor",
+    "Merger Condition"
+  ],
+  "new_concepts": [
+    {
+      "name": "Data Center Sales Tax Exemption",
+      "definition": "A state rule that waives sales and use tax on data center equipment purchases to attract investment, now debated as energy costs rise.",
+      "aliases": [
+        "sales and use tax exemption",
+        "data center tax break"
+      ]
+    },
+    {
+      "name": "Utility Merger",
+      "definition": "The combination of two utility companies, which needs approval from state commissions and federal agencies that may attach conditions to protect customers.",
+      "aliases": [
+        "utility acquisition"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Abigail Spanberger",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Siegel",
+      "kind": "person"
+    },
+    {
+      "name": "Frank Pallone",
+      "kind": "person"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NextEra Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NextEra-Dominion Merger",
+      "kind": "event"
+    },
+    {
+      "name": "Virginia State Corporation Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Data Center Coalition",
+      "kind": "organization"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What is the rate of Virginia's data center consumption tax, how much will it raise, and where does the money go?",
+    "Does the tax lower household bills, or does it only fund the state budget?",
+    "Which PJM rule keeps small distributed solar from counting, and has Virginia proposed specific language?",
+    "What conditions on rates, jobs and clean generation would lead Virginia to support or oppose the NextEra-Dominion merger?",
+    "Which localities depend on data centers for half of their revenue, and how exposed are they if growth moves elsewhere?"
+  ]
+}

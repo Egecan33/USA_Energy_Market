@@ -1,0 +1,318 @@
+{
+  "episode_id": "back-on-the-grid-2024-10-09-power-plant-retirements-and-demand-response",
+  "one_liner": "Duke student Nick Sorokin doubts the Sierra Club's case for counting plants kept open for reliability in PJM's capacity auction, and argues that demand response sold in advance is close enough to a wholesale trade.",
+  "summary": "Nick Sorokin, a master's student at Duke University, works through two questions on his own and says openly that he may be wrong. The first is about reliability must-run plants, which want to retire but are paid under cost-based contracts to stay because the grid operator needs them. PJM left such plants out of its latest capacity auction. The Sierra Club complained to FERC that this raised prices artificially and made customers around Baltimore pay twice: about $830 million in fixed costs over three and a half years for two Talen Energy plants, plus the cost of buying further backup through the auction. Sorokin grants the double payment on its face but is not persuaded. A capacity market, in his view, buys future reliability and signals new construction, so a plant that has announced its exit should not be counted in it. He also concedes the weak point of that logic: supply chains and the interconnection queue take longer than the three years between auction and delivery, so the signal may not work anyway. The second question is whether demand response is a retail or a wholesale activity, which decides whether states or FERC regulate it. Using a sandwich shop as an example, he argues that a buyer who gives up a booked purchase frees supply for the next in line, so reductions sold a day ahead resemble wholesale trades. Very close to real time he sees guesswork about what would have been consumed, and room for fraud. He has not yet read the Supreme Court case that settled the issue.",
+  "why_it_matters": "The first half sets out both sides of the dispute over must-run plants in PJM in plain terms, including the double payment argument and the question of what a capacity price is for. Treat it as a student's reasoning and not as authority: the legal half is offered before reading the governing case, and the single-state description of ISOs is too simple.",
+  "signal": 2,
+  "pillars": [
+    "capacity-adequacy",
+    "wholesale-design",
+    "storage-flexibility",
+    "regulation-institutions"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "What must-run plants are",
+      "summary": "FERC's primer defines them as plants that would retire but are needed for reliability."
+    },
+    {
+      "at": "00:02:10",
+      "title": "Three markets and the purpose of capacity",
+      "summary": "Energy, ancillary services and capacity, with capacity payments keeping seldom-used plants open."
+    },
+    {
+      "at": "00:03:17",
+      "title": "The Sierra Club complaint",
+      "summary": "Leaving must-run plants out of the auction is said to raise prices and make customers pay twice."
+    },
+    {
+      "at": "00:05:38",
+      "title": "Why Sorokin disagrees",
+      "summary": "A capacity market should reward supply that will be there and signal new plants."
+    },
+    {
+      "at": "00:07:40",
+      "title": "Coal plants that now want to stay",
+      "summary": "Rising demand lets owners reconsider retirement and ask for payment."
+    },
+    {
+      "at": "00:08:45",
+      "title": "Retail or wholesale demand response",
+      "summary": "The question decides whether states or the federal regulator have authority."
+    },
+    {
+      "at": "00:10:54",
+      "title": "The sandwich shop argument",
+      "summary": "Giving up a booked purchase frees supply, much like adding supply."
+    },
+    {
+      "at": "00:14:16",
+      "title": "Where the argument fails",
+      "summary": "Near real time, claimed reductions are hard to verify and open to abuse."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Reliability must-run units are plants that would retire but are kept open because the grid operator needs them, under cost-based contracts whose costs go to transmission customers and must cover upkeep even if the plant never runs.",
+      "kind": "mechanism",
+      "speaker": "Nick Sorokin",
+      "at": "00:01:03",
+      "quote": "generating plants that would otherwise retire, but the RTO-ISO has determined they're needed to ensure reliability",
+      "concepts": [
+        "Reliability Must-Run"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Capacity payments exist because plants that run only a few days a year, such as oil peakers, do not earn enough from energy sales to stay open for the hours when demand is very high.",
+      "kind": "mechanism",
+      "speaker": "Nick Sorokin",
+      "at": "00:02:10",
+      "quote": "these plants don't really make enough money just selling energy to stick around on their own",
+      "concepts": [
+        "Capacity Market",
+        "Missing Money",
+        "Peaking Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Sierra Club told FERC that PJM's capacity prices were artificially high because must-run plants were left out of the auction, which it says leads buyers and sellers to inefficient decisions.",
+      "kind": "fact",
+      "speaker": "Nick Sorokin",
+      "at": "00:03:17",
+      "quote": "artificially elevated prices that harm the markets",
+      "concepts": [
+        "Reliability Must-Run",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By the Sierra Club's figures, customers in the Baltimore zone would pay about $830 million in fixed costs to keep two Talen Energy plants open for three and a half years.",
+      "kind": "number",
+      "speaker": "Nick Sorokin",
+      "at": "00:04:19",
+      "quote": "eight hundred and thirty million dollars in fixed costs to keep two of Talon Energy's power plants operating",
+      "concepts": [
+        "Reliability Must-Run"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The double payment argument is that customers pay must-run plants directly to stay open and, because those plants are kept out of the auction, must also pay for further backup supply through the capacity market.",
+      "kind": "mechanism",
+      "speaker": "Nick Sorokin",
+      "at": "00:05:38",
+      "quote": "now you have to pay for even more reliability backup power through that capacity auction market",
+      "concepts": [
+        "Reliability Must-Run",
+        "Double Compensation",
+        "Base Residual Auction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sorokin argues that must-run plants should not count in a capacity auction, because the market is meant to secure future supply and signal new construction, and these plants have said they will leave.",
+      "kind": "opinion",
+      "speaker": "Nick Sorokin",
+      "at": "00:06:39",
+      "quote": "if you have power plants that say we will no longer be here, why would you pay them anything",
+      "concepts": [
+        "Reliability Must-Run",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sorokin admits the build signal is weak: PJM's auction is designed three years ahead, but equipment supply chains and the interconnection queue both take longer, so the construct may need rethinking.",
+      "kind": "mechanism",
+      "speaker": "Nick Sorokin",
+      "at": "00:05:38",
+      "quote": "it's a three-year forward auction and supply chains right now are longer than three years for new projects",
+      "concepts": [
+        "Base Residual Auction",
+        "Interconnection Queue",
+        "Forward Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Growing demand gives coal owners leverage: plants that planned to retire around 2028 or 2030 now say, in Sorokin's telling, that the grid needs them and must pay them to stay.",
+      "kind": "opinion",
+      "speaker": "Nick Sorokin",
+      "at": "00:08:45",
+      "quote": "We're not gonna retire because you need us and you need to pay us to stick around",
+      "concepts": [
+        "Reliability Must-Run",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Whether demand response is retail or wholesale decides who regulates it, states or FERC. The customers who cut use are retail customers, but the Supreme Court allowed demand response to take part in wholesale markets.",
+      "kind": "fact",
+      "speaker": "Nick Sorokin",
+      "at": "00:08:45",
+      "quote": "the Supreme Court case that basically okayed demand response participating in wholesale markets",
+      "concepts": [
+        "Demand Response",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand response sold a day ahead works like supply, Sorokin argues: a factory with steady use can sell a block it had booked, another buyer uses it, and the operator avoids starting a peaking plant.",
+      "kind": "mechanism",
+      "speaker": "Nick Sorokin",
+      "at": "00:13:14",
+      "quote": "if you know you need less demand, well, you don't have to clear as much supply",
+      "concepts": [
+        "Demand Response",
+        "Day-Ahead Market",
+        "Merit Order"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sorokin thinks demand response makes less sense very close to real time, because payment rests on what someone would have consumed the next moment, a claim that is hard to check and easy to abuse.",
+      "kind": "opinion",
+      "speaker": "Nick Sorokin",
+      "at": "00:14:16",
+      "quote": "Once you get really, really close, I think it's counterfactual",
+      "concepts": [
+        "Demand Response",
+        "Customer Baseline",
+        "Real-Time Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand response fraud is not only theoretical: Sorokin mentions public investigations of parties that signed up customers in the Midwest and offered capacity from load reductions that did not exist. He names no case.",
+      "kind": "fact",
+      "speaker": "Nick Sorokin",
+      "at": "00:14:16",
+      "quote": "you're just bidding in these blocks of demand response that don't even exist in the first place",
+      "concepts": [
+        "Demand Response",
+        "Curtailment Service Provider"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Fixed cost of keeping two Talen Energy plants open, as the Sierra Club states it",
+      "value": "830",
+      "unit": "million $",
+      "as_of": "2024",
+      "region": "PJM, Baltimore zone",
+      "speaker": "Nick Sorokin",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Period covered by the must-run payments",
+      "value": "3.5",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "PJM, Baltimore zone",
+      "speaker": "Nick Sorokin",
+      "at": "00:04:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The sandwich queue",
+      "explanation": "If buyer 100 gives up a sandwich already on order, buyer 101 can have it and nobody has to pay the next, more expensive maker. A booked purchase given up in advance does the work of new supply.",
+      "speaker": "Nick Sorokin",
+      "at": "00:10:54"
+    },
+    {
+      "name": "Two jobs of a capacity price",
+      "explanation": "A capacity price secures supply for a coming year and tells investors to build. A plant that stays for part of the period and then leaves fits the first job but does not serve the second.",
+      "speaker": "Nick Sorokin",
+      "at": "00:07:40"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether must-run plants belong in PJM's capacity auction",
+      "position": "They should stay out, because they have announced their exit and the market is meant to secure future supply and signal new plants.",
+      "against": "The Sierra Club, which says leaving them out raises prices and makes customers pay twice",
+      "speaker": "Nick Sorokin",
+      "at": "00:04:19"
+    }
+  ],
+  "concepts": [
+    "Reliability Must-Run",
+    "Capacity Market",
+    "Missing Money",
+    "Peaking Power Plant",
+    "Double Compensation",
+    "Base Residual Auction",
+    "Interconnection Queue",
+    "Forward Capacity Market",
+    "Load Growth",
+    "Demand Response",
+    "Federal-State Jurisdictional Divide",
+    "Day-Ahead Market",
+    "Merit Order",
+    "Customer Baseline",
+    "Real-Time Market",
+    "Curtailment Service Provider"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Sierra Club",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Exelon",
+      "kind": "company"
+    },
+    {
+      "name": "FERC v. Electric Power Supply Association",
+      "kind": "law"
+    },
+    {
+      "name": "Nick Sorokin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Energy Primer (2020)",
+      "author": "Federal Energy Regulatory Commission",
+      "at": "00:00:00"
+    },
+    {
+      "kind": "other",
+      "title": "Utility Dive article on the FERC complaint over must-run plants and PJM's capacity auction",
+      "author": "Utility Dive",
+      "at": "00:03:17"
+    }
+  ],
+  "open_questions": [
+    "How much would PJM's capacity price have changed if the Baltimore area must-run plants had been counted as supply?",
+    "Should a must-run plant's megawatts lower the amount PJM buys, even if the plant cannot set the price?",
+    "How should a market prove what a customer would have used, when reductions are sold close to real time?",
+    "What payment would make a coal plant that has announced retirement reverse its decision?"
+  ]
+}

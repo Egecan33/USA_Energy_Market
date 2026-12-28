@@ -1,0 +1,67 @@
+{
+  "episode_id": "politico-energy-2025-08-22-trump-wants-more-nuclear-power-hes",
+  "one_liner": "Reporter AJ Camacho says DOE's fast-track reactor pilot drew mostly tech-linked startups, while established nuclear firms praise it in public and worry in private that sidelining the NRC will cost public trust.",
+  "summary": "POLITICO's Josh Siegel interviews AJ Camacho of E&E News about the companies chosen in August 2025 for the Department of Energy's reactor pilot program. The program comes from executive orders signed in May, which aim to quadruple US nuclear capacity by 2050. It asks DOE to have three advanced reactors reach criticality outside the national laboratories by July 4, 2026. Camacho calls that deadline incredibly ambitious and notes that these are proofs of concept that need not supply power.\n\nThe larger change is legal. A commercial reactor has always needed the Nuclear Regulatory Commission. The orders assert that DOE and the Defense Department can license reactors for national security uses and that AI data centers can count as such, so a basically commercial plant might avoid the full NRC process.\n\nOn the picks, Camacho corrects the simple story of favoritism: his reporting suggests the list mostly reflects who applied, and the large reactor builders probably did not. He still sees the program as shaped with startups in mind, given shared views on deregulation and personal ties, such as Oklo's to Energy Secretary Chris Wright.\n\nPublicly, established firms support the goals. Privately, they and the more advanced startups say the NRC works for good applications, is already getting faster, and gives an independence that the public trusts. Camacho sees two risks: an accident linked to the new route could set the industry back, and even with strict safety, the companies taking part are those furthest behind, so little may get built. DOE says its standards are as strict as the NRC's.",
+  "why_it_matters": "It identifies the point on which the new licensing route depends: whether commercial reactors can count as national security assets and so avoid full NRC review. It also explains why faster approval may not be welcome to firms that have already invested in the NRC process. The industry's private worries come from unnamed sources through one reporter, and no company or DOE official speaks in the episode.",
+  "signal": 3,
+  "pillars": ["generation", "regulation-institutions", "federal-policy-tax"],
+  "guests": [
+    {"name": "Francisco \"A.J.\" Camacho", "role": "Reporter", "org": "POLITICO's E&E News"}
+  ],
+  "sections": [
+    {"at": "00:01:10", "title": "What the pilot program asks for", "summary": "Three advanced reactors critical by July 4, 2026, under executive orders that aim to quadruple nuclear capacity by 2050."},
+    {"at": "00:02:11", "title": "A route around the NRC", "summary": "DOE and the Defense Department would license reactors hosted for national security purposes, including AI data centers."},
+    {"at": "00:03:17", "title": "Why startups dominate the list", "summary": "Established builders probably did not apply; shared views and ties link startups and the White House."},
+    {"at": "00:05:25", "title": "Public praise, private worry", "summary": "Established firms and advanced startups fear instability and loss of regulatory independence."},
+    {"at": "00:07:29", "title": "Two ways it could fail", "summary": "An accident could sour public support, or the least prepared companies could deliver little."},
+    {"at": "00:08:38", "title": "Wind turbine import probe", "summary": "The Commerce Department opened a national security investigation that could raise tariffs."}
+  ],
+  "claims": [
+    {"text": "DOE's reactor pilot program, created by a May 2025 executive order, aims to have three advanced reactors outside the national laboratories reach criticality by July 4, 2026, a deadline Camacho calls incredibly ambitious.", "kind": "fact", "speaker": "AJ Camacho", "at": "00:01:10", "quote": "three advanced nuclear reactors sort of operating critical to use the nuclear term by July 4th of next year", "concepts": ["DOE Reactor Pilot Program", "First-of-a-Kind Plant"], "confidence": "high"},
+    {"text": "The four nuclear executive orders of May 2025 set a goal of roughly quadrupling US nuclear capacity by 2050, along with more nuclear exports.", "kind": "fact", "speaker": "AJ Camacho", "at": "00:01:10", "quote": "the goal was to basically quadruple U.S. nuclear capacity by 2050", "concepts": [], "confidence": "high"},
+    {"text": "Pilot reactors are proofs of concept that will not necessarily supply power; turning one into a commercial plant would in all likelihood need a further approval process.", "kind": "fact", "speaker": "AJ Camacho", "at": "00:01:10", "quote": "these reactors will not necessarily be providing power to anyone, but just sort of proof of concept", "concepts": ["DOE Reactor Pilot Program"], "confidence": "high"},
+    {"text": "The 2025 executive orders argue that DOE and the Defense Department can license reactors for national security needs, and that AI data centers can qualify, so basically commercial reactors they host might avoid full NRC approval.", "kind": "mechanism", "speaker": "AJ Camacho", "at": "00:03:17", "quote": "you can still have basically a commercial reactor, but technically you're serving national security purposes", "concepts": ["DOE Reactor Pilot Program", "Data Center"], "confidence": "medium"},
+    {"text": "Large reactor builders such as Westinghouse and GE Hitachi were absent from DOE's August 2025 pilot list more likely because they did not apply than because they were rejected; X-energy told POLITICO that it did not apply.", "kind": "fact", "speaker": "AJ Camacho", "at": "00:03:17", "quote": "is more likely because they didn't apply", "concepts": ["DOE Reactor Pilot Program", "Small Modular Reactor"], "confidence": "medium"},
+    {"text": "Camacho sees the pilot as designed with tech-linked startups in mind, since they share the White House's taste for deregulation and have personal ties, such as Oklo's CEO with Energy Secretary Chris Wright.", "kind": "opinion", "speaker": "AJ Camacho", "at": "00:04:23", "quote": "a lot of these companies sort of have ties with the White House", "concepts": ["DOE Reactor Pilot Program"], "confidence": "medium"},
+    {"text": "Established nuclear companies, and startups that have made progress at the NRC, back the president's goals in public but tell POLITICO in private that a second approval route creates instability.", "kind": "fact", "speaker": "AJ Camacho", "at": "00:05:25", "quote": "Privately, they're really worried about this because this is sort of creating instability", "concepts": ["DOE Reactor Pilot Program"], "confidence": "medium"},
+    {"text": "The private case for keeping the NRC in charge has three parts: good applications get through in reasonable time, reviews are already getting faster, as with Kairos Power's construction license, and independence protects public trust.", "kind": "opinion", "speaker": "AJ Camacho", "at": "00:06:27", "quote": "you're removing that independence. That's going to create a lot of public distrust around nuclear reactors", "concepts": ["DOE Reactor Pilot Program"], "confidence": "medium"},
+    {"text": "An accident that people connect with the faster approval route, even if it had another cause, could set nuclear power back a long way, much as concern after Fukushima made the whole industry pull back.", "kind": "opinion", "speaker": "AJ Camacho", "at": "00:07:29", "quote": "if you have an accident and people think of it as in connection with this, then you kind of push nuclear power back a lot", "concepts": [], "confidence": "medium"},
+    {"text": "Even if DOE is as strict on safety as the NRC, as it says it is, the pilot may deliver little, because the companies using it are the ones furthest behind in building and in nuclear engineering experience.", "kind": "opinion", "speaker": "AJ Camacho", "at": "00:07:29", "quote": "you might just not get much progress out of it", "concepts": ["DOE Reactor Pilot Program", "First-of-a-Kind Plant"], "confidence": "medium"},
+    {"text": "In August 2025 the Commerce Department opened a national security investigation into wind turbine imports, which could lead to higher tariffs on renewable energy components.", "kind": "fact", "speaker": "Josh Siegel", "at": "00:08:38", "quote": "the commerce department says it's opened a national security investigation into imports of wind turbines", "concepts": ["Section 232 Tariff", "Onshore Wind Power"], "confidence": "high"}
+  ],
+  "numbers": [
+    {"metric": "Advanced reactors to reach criticality under the DOE pilot by July 4, 2026", "value": "3", "unit": "reactors", "as_of": "2026-07-04", "region": "United States", "speaker": "AJ Camacho", "at": "00:01:10"},
+    {"metric": "Goal for US nuclear capacity by 2050 against the 2025 level", "value": "basically quadruple", "unit": null, "as_of": "2050", "region": "United States", "speaker": "AJ Camacho", "at": "00:01:10"}
+  ],
+  "mental_models": [
+    {"name": "Read the applicant list, not only the winners", "explanation": "Before calling a government programme biased, ask who applied. A list of winners may show which firms needed the shortcut and which already had a working route.", "speaker": "AJ Camacho", "at": "00:03:17"},
+    {"name": "Independence as an industry asset", "explanation": "A slow and independent regulator costs time but supplies public trust. If firms bypass it, one accident can hurt every company, including those that kept to the strict route.", "speaker": "AJ Camacho", "at": "00:06:27"}
+  ],
+  "predictions": [],
+  "disagreements": [
+    {"topic": "Whether reactors should bypass the NRC", "position": "The NRC process works for good applications, is getting faster and protects public trust, so a second route adds risk.", "against": "The White House and tech-linked startups that favour approval through DOE or the Defense Department; the position is that of unnamed industry sources", "speaker": "AJ Camacho", "at": "00:05:25"},
+    {"topic": "Why established firms are missing from the pilot", "position": "The list mainly reflects who chose to apply.", "against": "The reading, put by the host, that the president's picks favoured startups over established companies", "speaker": "AJ Camacho", "at": "00:03:17"}
+  ],
+  "concepts": ["DOE Reactor Pilot Program", "First-of-a-Kind Plant", "Small Modular Reactor", "Data Center", "Section 232 Tariff", "Onshore Wind Power"],
+  "new_concepts": [
+    {"name": "DOE Reactor Pilot Program", "definition": "A Department of Energy program from 2025 that authorizes advanced test reactors outside the national laboratories, with a goal of three reaching criticality by July 4, 2026.", "aliases": ["reactor pilot program", "nuclear reactor pilot program"]}
+  ],
+  "entities": [
+    {"name": "US Department of Energy", "kind": "agency"},
+    {"name": "Nuclear Regulatory Commission", "kind": "agency"},
+    {"name": "US Department of Defense", "kind": "agency"},
+    {"name": "US Department of Commerce", "kind": "agency"},
+    {"name": "Oklo", "kind": "company"},
+    {"name": "X-energy", "kind": "company"},
+    {"name": "Kairos Power", "kind": "company"},
+    {"name": "Westinghouse Electric Company", "kind": "company"},
+    {"name": "Chris Wright", "kind": "person"}
+  ],
+  "references": [],
+  "open_questions": [
+    "Would a court accept that an AI data center reactor serves national security and so needs no NRC license?",
+    "Did any pilot reactor reach criticality by July 4, 2026?",
+    "How would DOE's safety review differ in practice from the NRC's?",
+    "Could a pilot reactor approved by DOE later obtain an NRC license to sell power commercially, and how long would that take?"
+  ]
+}

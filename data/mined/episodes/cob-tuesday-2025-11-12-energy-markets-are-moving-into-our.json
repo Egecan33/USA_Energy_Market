@@ -1,0 +1,552 @@
+{
+  "episode_id": "cob-tuesday-2025-11-12-energy-markets-are-moving-into-our",
+  "one_liner": "Wärtsilä CEO Håkan Agnevall says decades-old piston engines now fit US data centers and grid balancing, helped by shorter delivery times than gas turbines, an edge he expects may fade within three to four years.",
+  "summary": "Håkan Agnevall runs Wärtsilä, which earns about 60% of its business from ships and 40% from power plants, both built on the same large piston engines. He starts with shipping. The International Maritime Organization set a goal of net zero around 2050, but its vote on a global carbon price was postponed for a year after US opposition, so he expects a patchwork of regional rules. Shipowners planning for 30-year vessels cannot know the winning fuel, so he tells them to buy fuel flexibility and fuel efficiency. He agrees with a statement in the company's investor deck that European rules will double marine fuel costs by 2030. Most vessels already exist, so compliance begins with sailing slower, then energy savings, batteries and new fuels. On US shipbuilding, he warns that labor cost and lost skills make a revival slow and expensive. The power half is a supplier's pitch with useful detail. Utilities that once connected 20 MW data centers now tell gigawatt customers to come back in eight years, so developers look at off-grid plants. Wärtsilä offers units of about 20 MW, which he says make redundancy cheaper than with gas turbines and avoid losses in heat or altitude. It still had delivery slots for the second half of 2027. He concedes that the delivery advantage may not last, because everyone is adding capacity, and that Wärtsilä is the new kid on the block in data centers. Forecasts for added US data center demand run from 20 to 100 GW, which he says makes sizing the market very hard. Services are half of the business, and he wants customers to move from spare parts up to long performance contracts.",
+  "why_it_matters": "It shows how a non-turbine supplier sells against the gas turbine shortage: smaller units, spare units for reliability and 2027 delivery. It also gives a supplier's own view of when that window could close. The comparisons with turbines on cost, water and derating are Wärtsilä's claims, with no competing view in the episode.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "demand-load-growth",
+    "storage-flexibility",
+    "environmental-markets",
+    "oil-refined-products"
+  ],
+  "guests": [
+    {
+      "name": "Håkan Agnevall",
+      "role": "President and CEO",
+      "org": "Wärtsilä"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:19",
+      "title": "Market opening",
+      "summary": "Michael Bradley covers the government reopening, COP 30, Chevron's investor day and the utility conference themes of affordability and speed to market."
+    },
+    {
+      "at": "00:07:23",
+      "title": "Shipping rules and fuel choice",
+      "summary": "With global carbon pricing delayed, Agnevall advises owners to hedge with fuel flexibility and efficiency."
+    },
+    {
+      "at": "00:13:21",
+      "title": "What a multi-fuel ship looks like",
+      "summary": "Engines handle two or three fuels, but tanks and vessel layout must change too."
+    },
+    {
+      "at": "00:17:56",
+      "title": "Bringing shipbuilding back",
+      "summary": "Labor intensity and lost skills make a Western revival slow and costly; countries must rank strategic goals."
+    },
+    {
+      "at": "00:27:14",
+      "title": "Two industries, one engine",
+      "summary": "Marine and power share engines, research and service crews but differ in rules and dynamics."
+    },
+    {
+      "at": "00:28:28",
+      "title": "Baseload, balancing and data centers",
+      "summary": "Long utility waits push large data centers toward off-grid plants."
+    },
+    {
+      "at": "00:32:28",
+      "title": "Engines against turbines",
+      "summary": "Agnevall argues for modular redundancy, no derating and low water use, with delivery slots in late 2027."
+    },
+    {
+      "at": "00:38:40",
+      "title": "Engine sizes and building blocks",
+      "summary": "The main power engine makes about 20 MW and plants are built by adding units."
+    },
+    {
+      "at": "00:41:57",
+      "title": "Is data center demand hype",
+      "summary": "He expects growth but notes outside forecasts range from 20 to 100 GW."
+    },
+    {
+      "at": "00:46:20",
+      "title": "The service business",
+      "summary": "Services are half the company and move from spare parts to performance contracts."
+    },
+    {
+      "at": "00:50:33",
+      "title": "European marine fuel costs",
+      "summary": "Emissions trading and fuel levies are expected to double fuel costs, changing fleet strategy."
+    },
+    {
+      "at": "00:55:14",
+      "title": "Investors and targets",
+      "summary": "Operating margin rose from 5 or 6% to 12 or 13%, with a new target of 14%."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The International Maritime Organization postponed its vote on a global carbon price for shipping by a year after strong US opposition, which Agnevall expects to leave shipowners facing a patchwork of regional rules in Europe, China and elsewhere.",
+      "kind": "forecast",
+      "speaker": "Håkan Agnevall",
+      "at": "00:12:05",
+      "quote": "it's likely that we will have a kind of you know patchwork of different regulations in different parts of the world",
+      "concepts": [
+        "Carbon Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because a ship lasts about 30 years and no single green fuel will win, Agnevall advises owners to value fuel flexibility and fuel efficiency over betting on one fuel. Wärtsilä sells the engines that provide both.",
+      "kind": "opinion",
+      "speaker": "Håkan Agnevall",
+      "at": "00:10:05",
+      "quote": "what you need to deal with that landscape over a 30-year period is fuel flexibility",
+      "concepts": [
+        "Dual-Fuel Capability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Current estimates put green marine fuels at two to four times the cost of present fuels, and many are not available in significant quantities.",
+      "kind": "number",
+      "speaker": "Håkan Agnevall",
+      "at": "00:10:05",
+      "quote": "they will be two to four times more costly than the current",
+      "concepts": [
+        "Carbon Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Making a ship able to burn several fuels is not only an engine question: fuels differ in energy density, so some need bigger tanks, which changes the architecture of the whole vessel.",
+      "kind": "mechanism",
+      "speaker": "Håkan Agnevall",
+      "at": "00:13:21",
+      "quote": "it's not only about the engines, also the tank systems because these different fuels they they have different energy density",
+      "concepts": [
+        "Dual-Fuel Capability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bringing shipbuilding back to the US would be slow and costly because it is labor intensive, large vessels are hard to build with robots, and skills would take several years to rebuild even if the government paid.",
+      "kind": "opinion",
+      "speaker": "Håkan Agnevall",
+      "at": "00:17:56",
+      "quote": "it is very labor intensive and and so therefore the cost of labor becomes highly critical",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers that once needed 10 to 30 MW took grid power and bought backup engines; now they ask for hundreds of megawatts or more and utilities tell them to come back in about eight years, which pushes them to off-grid generation.",
+      "kind": "mechanism",
+      "speaker": "Håkan Agnevall",
+      "at": "00:30:29",
+      "quote": "come back in 8 years we might be ready for you and it doesn't work",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Speed to Power",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reciprocating engines suit grid balancing because they ramp up and down quickly and often, which helps power systems absorb wind and solar; Agnevall names Texas as one of the hottest markets.",
+      "kind": "mechanism",
+      "speaker": "Håkan Agnevall",
+      "at": "00:28:28",
+      "quote": "they are really good at ramping up and down frequently and doing it quickly",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Redundancy for a data center costs less with engines than with gas turbines because each engine is smaller, so spare units are smaller too, according to Wärtsilä's CEO.",
+      "kind": "mechanism",
+      "speaker": "Håkan Agnevall",
+      "at": "00:32:28",
+      "quote": "it's more affordable to build a redundancy concept on engines compared to to the gas turbines because our engines are smaller",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wärtsilä's CEO claims its engines do not lose output in hot weather or at high altitude and use about a thousand times less water than gas turbine plants; he gives no source for the water figure.",
+      "kind": "number",
+      "speaker": "Håkan Agnevall",
+      "at": "00:32:28",
+      "quote": "A thousand times less water than the the the gas guy",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In November 2025 Wärtsilä still had engine delivery capacity open for the second half of 2027.",
+      "kind": "fact",
+      "speaker": "Håkan Agnevall",
+      "at": "00:33:56",
+      "quote": "we still have you know slots available or capacity available for the second half of 2027",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Slot Reservation Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Engine power plants used to cost more to build than gas turbine plants, but Wärtsilä's CEO thinks that is no longer true in late 2025.",
+      "kind": "opinion",
+      "speaker": "Håkan Agnevall",
+      "at": "00:33:56",
+      "quote": "we used to be higher on the capex side than our gas turbine competitors, but I think that's not true anymore",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The delivery-time advantage of engines over gas turbines may be temporary, since all manufacturers are expanding and turbine lead times will probably fall within three to four years.",
+      "kind": "forecast",
+      "speaker": "Håkan Agnevall",
+      "at": "00:35:41",
+      "quote": "in three four years you know there will the lead times for for gas turbines will probably go down again",
+      "concepts": [
+        "Speed to Power",
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wärtsilä's most common power engine, the W50, produces around 20 MW, and plants are assembled by adding units, so 100 MW takes five and 200 MW takes ten; smaller engines run 10 to 15 MW.",
+      "kind": "number",
+      "speaker": "Håkan Agnevall",
+      "at": "00:39:40",
+      "quote": "Each one is 20 megawatt and you just add them",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wärtsilä's power engines run mostly on gas, and dual-fuel versions can also burn heavy fuel, diesel or biodiesel. Some customers want that as security if gas supply fails, while others choose gas only.",
+      "kind": "fact",
+      "speaker": "Håkan Agnevall",
+      "at": "00:39:40",
+      "quote": "they really want a few flexibility because it gives them certainty",
+      "concepts": [
+        "Dual-Fuel Capability",
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Estimates by well-known consultancies and institutions of US data center capacity to be added by about 2030 range from 20 GW to 100 GW, which makes the size of the market very hard to state.",
+      "kind": "number",
+      "speaker": "Håkan Agnevall",
+      "at": "00:43:58",
+      "quote": "20 gawatt to 100 gawatt so it's very hard to to say how much it will but it will continue to grow",
+      "concepts": [
+        "Data Center",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Agnevall answers the question of a data center bubble by pointing to corporate AI use, which he says is only beginning in industry and banking and will need more data and storage.",
+      "kind": "opinion",
+      "speaker": "Håkan Agnevall",
+      "at": "00:41:57",
+      "quote": "the corporate use of AI is just at the very very beginning",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Services make up half of Wärtsilä's business, and many data center developers want the engine maker to run full operation and maintenance because their plants run around the clock.",
+      "kind": "fact",
+      "speaker": "Håkan Agnevall",
+      "at": "00:49:32",
+      "quote": "many of the data center developers they they want us to do full operation and maintenance",
+      "concepts": [
+        "Long-Term Service Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "European Union rules, emissions trading plus yearly levies on fossil marine fuel, will roughly double fuel cost for many ships by 2030; a voyage between China and Europe already pays for the European leg.",
+      "kind": "forecast",
+      "speaker": "Håkan Agnevall",
+      "at": "00:50:33",
+      "quote": "you will double the fuel cost",
+      "concepts": [
+        "Cap-and-Invest",
+        "Carbon Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 100,000 large ships already exist and cannot be scrapped, so shipping emissions fall in steps: sailing slower, energy savings, battery hybrids, then new fuels, with some oversized engines shrunk to match the lower speed.",
+      "kind": "mechanism",
+      "speaker": "Håkan Agnevall",
+      "at": "00:52:33",
+      "quote": "it mean normally means first you slow steam",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Affordability and speed to market were the two main themes at the November 2025 Edison Electric Institute conference, according to Michael Bradley, who attended.",
+      "kind": "fact",
+      "speaker": "Michael Bradley",
+      "at": "00:04:21",
+      "quote": "It was affordability and speed to market",
+      "concepts": [
+        "Energy Affordability",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Marine share of Wärtsilä's business",
+      "value": "about 60",
+      "unit": "percent",
+      "as_of": "2025-11",
+      "region": "World",
+      "speaker": "Håkan Agnevall",
+      "at": "00:01:15"
+    },
+    {
+      "metric": "Energy share of Wärtsilä's business",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2025-11",
+      "region": "World",
+      "speaker": "Håkan Agnevall",
+      "at": "00:01:15"
+    },
+    {
+      "metric": "Shipping's share of global carbon emissions",
+      "value": "2 to 3",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Håkan Agnevall",
+      "at": "00:08:44"
+    },
+    {
+      "metric": "Cost of green marine fuels relative to current fuel, current estimates",
+      "value": "2 to 4",
+      "unit": "times",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Håkan Agnevall",
+      "at": "00:10:05"
+    },
+    {
+      "metric": "Renewable share of installed power capacity in Texas, as stated",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Håkan Agnevall",
+      "at": "00:28:28"
+    },
+    {
+      "metric": "US share of the world's data centers, as stated",
+      "value": "half",
+      "unit": null,
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Håkan Agnevall",
+      "at": "00:28:28"
+    },
+    {
+      "metric": "Typical utility wait quoted to large data centers, as an illustration",
+      "value": "8",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Håkan Agnevall",
+      "at": "00:30:29"
+    },
+    {
+      "metric": "Earliest open delivery slots for Wärtsilä engines",
+      "value": "second half of 2027",
+      "unit": null,
+      "as_of": "2025-11",
+      "region": "World",
+      "speaker": "Håkan Agnevall",
+      "at": "00:33:56"
+    },
+    {
+      "metric": "Output of one Wärtsilä W50 engine",
+      "value": "around 20",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Håkan Agnevall",
+      "at": "00:39:40"
+    },
+    {
+      "metric": "Range of outside estimates for added US data center demand to about 2030",
+      "value": "20 to 100",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Håkan Agnevall",
+      "at": "00:43:58"
+    },
+    {
+      "metric": "Expected effect of EU rules on marine fuel cost",
+      "value": "double",
+      "unit": null,
+      "as_of": "2030",
+      "region": "European Union",
+      "speaker": "Håkan Agnevall",
+      "at": "00:50:33"
+    },
+    {
+      "metric": "Large vessels in the world fleet",
+      "value": "about 100,000",
+      "unit": "vessels",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Håkan Agnevall",
+      "at": "00:52:33"
+    },
+    {
+      "metric": "Wärtsilä's new operating margin target",
+      "value": "14",
+      "unit": "percent of sales (EBIT)",
+      "as_of": "2025-11",
+      "region": "World",
+      "speaker": "Håkan Agnevall",
+      "at": "00:57:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Buy flexibility when the asset outlives the rules",
+      "explanation": "If an asset lasts 30 years and nobody can predict fuel prices or regulation for that long, pay for the ability to switch fuels and for lower fuel use, which help under every outcome, instead of betting on one winner.",
+      "speaker": "Håkan Agnevall",
+      "at": "00:10:05"
+    },
+    {
+      "name": "The service value ladder",
+      "explanation": "An equipment maker can move a customer through four steps: spare parts, service agreements, retrofits, and long performance contracts in which the supplier commits to uptime and shares gains and losses.",
+      "speaker": "Håkan Agnevall",
+      "at": "00:46:20"
+    },
+    {
+      "name": "Go at the speed of your segment",
+      "explanation": "In a regulated transition, moving too fast makes a company uncompetitive and moving too slowly leaves its assets unable to qualify under the rules, so each owner has to find the pace that fits its own segment.",
+      "speaker": "Håkan Agnevall",
+      "at": "00:16:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Gas turbine lead times will probably fall again within three to four years as manufacturers add capacity.",
+      "speaker": "Håkan Agnevall",
+      "at": "00:35:41",
+      "quote": "in three four years you know there will the lead times for for gas turbines will probably go down again",
+      "deadline": "2029-11"
+    },
+    {
+      "text": "European Union rules will roughly double fuel cost for many ships by 2030.",
+      "speaker": "Håkan Agnevall",
+      "at": "00:50:33",
+      "quote": "it's pretty you know gamechanging. you will double the fuel cost",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Wärtsilä's energy business will see significant continued growth, driven by balancing power and data centers.",
+      "speaker": "Håkan Agnevall",
+      "at": "00:30:29",
+      "quote": "I foresee that we will see significant continued growth in our energy business",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Engines against gas turbines for data center power",
+      "position": "Engines give cheaper redundancy, no loss in heat or altitude, very low water use and competitive cost, and these remain after delivery times even out.",
+      "against": "Gas turbine suppliers, the competitors he names",
+      "speaker": "Håkan Agnevall",
+      "at": "00:35:41"
+    },
+    {
+      "topic": "Whether data center growth is hype",
+      "position": "Demand will keep growing because corporate use of AI has barely begun, though its size cannot be stated with confidence.",
+      "against": "Skeptics who ask whether the boom will crash",
+      "speaker": "Håkan Agnevall",
+      "at": "00:41:57"
+    }
+  ],
+  "concepts": [
+    "Reciprocating Internal Combustion Engine",
+    "Dual-Fuel Capability",
+    "Carbon Price",
+    "Cap-and-Invest",
+    "Off-Grid Data Center",
+    "Speed to Power",
+    "Behind-the-Meter Gas Generation",
+    "Slot Reservation Agreement",
+    "Combined-Cycle Gas Turbine",
+    "Data Center",
+    "Long-Term Load Forecast",
+    "Load Growth",
+    "Long-Term Service Agreement",
+    "Energy Affordability"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Wärtsilä",
+      "kind": "company"
+    },
+    {
+      "name": "Håkan Agnevall",
+      "kind": "person"
+    },
+    {
+      "name": "International Maritime Organization",
+      "kind": "organization"
+    },
+    {
+      "name": "European Union Emissions Trading System",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Edison Electric Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Caterpillar",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Wärtsilä investor presentation on EU marine fuel costs",
+      "author": "Wärtsilä",
+      "at": "00:50:33"
+    }
+  ],
+  "open_questions": [
+    "How do engines compare with gas turbines on fuel efficiency, air emissions and maintenance cost, none of which the episode covers?",
+    "What happens to engine orders if turbine lead times fall in three to four years as Agnevall expects?",
+    "Where in the 20 to 100 GW range will US data center additions land?",
+    "Will the International Maritime Organization adopt a carbon price when the vote returns, or will regional rules take over?",
+    "How many data centers will stay off-grid once utilities can connect them?"
+  ]
+}

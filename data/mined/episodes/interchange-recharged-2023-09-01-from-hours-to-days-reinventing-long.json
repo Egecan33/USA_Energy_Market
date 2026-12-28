@@ -1,0 +1,572 @@
+{
+  "episode_id": "interchange-recharged-2023-09-01-from-hours-to-days-reinventing-long",
+  "one_liner": "Coal piles and gas storage gave the grid storage at no separate price, so Shannon Miller and Melissa Lott argue that a net zero system must replace that attribute too, partly with storable clean fuels.",
+  "summary": "David Banmiller hosts Shannon Miller, CEO of generator maker Mainspring Energy, and Melissa Lott of Columbia University's Center on Global Energy Policy. Miller's central idea is that fossil fuels supply energy and storage together, and the storage came free. Replacing them with wind and solar replaces only the energy, so the storage has to be planned and paid for on its own. Lott widens this to every attribute the old system supplied without being asked. Lott defines long duration far more broadly than batteries do, as weeks, months and seasons. Miller adds the reason for seasonal storage: solar output away from the equator can be three times higher in summer than in winter. That leads to fuels. Miller favors ammonia, which is denser and easier to move than hydrogen and already stored at scale for fertilizer, provided it is used directly, since turning it back into hydrogen wastes much of the energy. Lott says studies allow hydrogen blends of up to 20 to 30 percent in modern pipes but not in old cast iron, and that existing pipelines and rights-of-way are often dismissed too fast. Miller concedes the main weakness: no clean fuel infrastructure is at scale, so it cannot compete with fossil fuels on cost. The rest is about building. Capacity markets do not value storage consistently, state mandates name particular technologies, interconnection queues hold up finished units, and large lenders ignore small projects. Both credit the Inflation Reduction Act, and Lott says the next task is the processes and market rules that let its money be spent. Lott closes by rejecting a pass or fail reading of 2050, since each step lowers health damage.",
+  "why_it_matters": "The attribute framing helps when judging any plan that swaps fossil plants for wind and solar: ask who now pays for the stored energy. Miller sells a generator that runs on natural gas today and can use clean fuels, so her case for technology-neutral storage rules matches her company's interest. The episode gives almost no cost figures for clean fuels, which is the point on which the argument depends.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "wholesale-design",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Shannon Miller",
+      "role": "CEO and co-developer of the linear generator",
+      "org": "Mainspring Energy"
+    },
+    {
+      "name": "Melissa Lott",
+      "role": "Director of research",
+      "org": "Center on Global Energy Policy, Columbia University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:05",
+      "title": "What a linear generator does",
+      "summary": "Mainspring's modular generator runs on several fuels and sits between storage and firm power."
+    },
+    {
+      "at": "00:05:08",
+      "title": "Storage that came free with fossil fuels",
+      "summary": "Fossil fuels store energy cheaply, so replacing them means replacing storage as well as energy."
+    },
+    {
+      "at": "00:07:12",
+      "title": "What counts as long duration",
+      "summary": "Seconds to seasons: Lott means weeks and months, and Miller explains the seasonal gap in solar."
+    },
+    {
+      "at": "00:10:26",
+      "title": "Beyond batteries",
+      "summary": "Heat storage, fuels and fuel flexibility as sources of resilience."
+    },
+    {
+      "at": "00:14:36",
+      "title": "Hydrogen in existing pipelines",
+      "summary": "Which pipes can take hydrogen, and why existing rights-of-way deserve a second look."
+    },
+    {
+      "at": "00:17:50",
+      "title": "The case for ammonia",
+      "summary": "Ammonia is dense, movable and already stored in large volumes, if it is used without conversion."
+    },
+    {
+      "at": "00:21:15",
+      "title": "Barriers: cost, market value and mandates",
+      "summary": "Clean fuels lack scale, capacity value is unsettled and some mandates name technologies."
+    },
+    {
+      "at": "00:26:35",
+      "title": "Why capital does not reach small projects",
+      "summary": "Bank rules, minimum deal sizes and higher rates work against first projects."
+    },
+    {
+      "at": "00:37:23",
+      "title": "Progress toward 2050",
+      "summary": "Both see progress and a very large build ahead; Lott rejects a win or lose framing."
+    },
+    {
+      "at": "00:41:35",
+      "title": "Roadblocks to deployment",
+      "summary": "Queues, policy, cautious buyers and slow hardware cycles, with new load as the opening."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Fossil fuels supply both energy and very cheap storage, so a grid that replaces them with wind and solar has to replace the storage separately, a step Miller says planners often forget.",
+      "kind": "mechanism",
+      "speaker": "Shannon Miller",
+      "at": "00:05:08",
+      "quote": "we've been getting the storage for free with fossil",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Value of Stored Energy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lott argues that a net zero grid must replace every attribute of the fossil system, including those taken for granted such as managed coal piles and gas storage, not only the electricity.",
+      "kind": "opinion",
+      "speaker": "Melissa Lott",
+      "at": "00:06:10",
+      "quote": "it's about replacing every single attribute",
+      "concepts": [
+        "Clean Firm Power",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Long-duration storage has no agreed definition: some people the host asked meant 12 to 18 hours, while Lott means weeks, months and seasons.",
+      "kind": "fact",
+      "speaker": "Melissa Lott",
+      "at": "00:07:12",
+      "quote": "when I talk long duration, um, it's again way beyond a number of days",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Away from the equator solar output can be about three times higher in summer than in winter, so without seasonal storage a solar-heavy system must overbuild panels to cover winter.",
+      "kind": "mechanism",
+      "speaker": "Shannon Miller",
+      "at": "00:08:14",
+      "quote": "You have three times more solar in the summer than you do in the winter",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Without firm power and long-duration storage, Lott says, costs spike, reliability falls, or both happen at once.",
+      "kind": "mechanism",
+      "speaker": "Melissa Lott",
+      "at": "00:04:07",
+      "quote": "costs spike and reliability goes down, or worse, both things happen",
+      "concepts": [
+        "Clean Firm Power",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fuel flexibility gives resilience in the way oil backup does for Northeast gas plants in winter; Lott thinks oil backup will probably not survive net zero, because the numbers for adding carbon capture to it do not work.",
+      "kind": "mechanism",
+      "speaker": "Melissa Lott",
+      "at": "00:11:30",
+      "quote": "the numbers don't pencil in terms of putting carbon capture on those things",
+      "concepts": [
+        "Dual-Fuel Capability",
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Studies so far show modern gas pipes can take hydrogen blends of perhaps 20 to 30 percent, while old cast iron pipes embrittle and should not carry hydrogen; some others may need lining or coating at extra cost.",
+      "kind": "fact",
+      "speaker": "Melissa Lott",
+      "at": "00:14:36",
+      "quote": "we can at least blend hydrogen in, maybe up to the 20 to 30% level",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lott found that people accept reusing wires once the electrons are clean but resist the same logic for pipelines, even where a pipeline could carry zero-carbon gas or its right-of-way could host a power line.",
+      "kind": "opinion",
+      "speaker": "Melissa Lott",
+      "at": "00:15:38",
+      "quote": "The wires are clean now, so it's fine",
+      "concepts": [
+        "Right-of-Way"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ammonia is denser in energy and easier to move and store than hydrogen, but Miller says converting it back to hydrogen uses a large fraction of the energy, so it is most compelling when the generator uses ammonia directly.",
+      "kind": "mechanism",
+      "speaker": "Shannon Miller",
+      "at": "00:17:50",
+      "quote": "You end up using a large fraction of the energy in the system",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Miller says existing US-scale ammonia storage would hold about three and a half days of power for the entire country if it were not already committed to fertilizer. She offers it as a measure of scale, not a plan.",
+      "kind": "number",
+      "speaker": "Shannon Miller",
+      "at": "00:17:50",
+      "quote": "you'd have enough storage for three and a half days of power for the entire US",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Cost is the first barrier for clean fuels: none of the infrastructure is at scale, so in 2023 it could not compete with fossil fuels, although the Inflation Reduction Act was helping.",
+      "kind": "fact",
+      "speaker": "Shannon Miller",
+      "at": "00:21:15",
+      "quote": "None of none of the clean fuels infrastructure is at scale and so it's not competitive with fossil fuels",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Miller says capacity markets differ among grid operators and nobody is sure how to value storage and capacity, which matters more as storage becomes separate from generation and resilience has to be paid for.",
+      "kind": "opinion",
+      "speaker": "Shannon Miller",
+      "at": "00:22:25",
+      "quote": "We need to pay for that resilience",
+      "concepts": [
+        "Capacity Market",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some state storage mandates specify electrochemical or thermal storage, which leaves out clean fuels; Miller, whose generator can use such fuels, wants technology-neutral rules.",
+      "kind": "fact",
+      "speaker": "Shannon Miller",
+      "at": "00:22:25",
+      "quote": "they'll specify that they want electrochemical or thermal storage",
+      "concepts": [
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mineral supply limits how fast batteries and electrification can grow: Lott notes that permitting a mine can take 14 to 16 years, a reason to draw on several technologies with different supply chains.",
+      "kind": "mechanism",
+      "speaker": "Melissa Lott",
+      "at": "00:23:27",
+      "quote": "if it takes 14, 15, 16 years to permit a mine",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large lenders want big transactions, so small early projects go unfunded: Banmiller quotes a senior banker who will not engage below a deployment of $200 million to $250 million.",
+      "kind": "number",
+      "speaker": "David Banmiller",
+      "at": "00:28:44",
+      "quote": "until they had can minimally deploy 200 to 250 million",
+      "concepts": [
+        "Project Finance",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Banmiller relays that regulated banks must hold heavy reserves against energy transition companies without cash flow, which makes such loans unprofitable even when the bank wants to lend.",
+      "kind": "mechanism",
+      "speaker": "David Banmiller",
+      "at": "00:26:35",
+      "quote": "you've got to reserve a tremendous amount of capital and makes it unprofitable for them",
+      "concepts": [
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New energy technology is penalized twice: it lacks scale, and investors charge more for its risk, so its cost of capital is higher than that of incumbent plants.",
+      "kind": "mechanism",
+      "speaker": "Shannon Miller",
+      "at": "00:29:44",
+      "quote": "the cost of capital is often higher, which just adds to the fact that these new technologies aren't at scale",
+      "concepts": [
+        "Weighted Average Cost of Capital",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NextEra helped provide project finance for Mainspring's generators and owns units, and Miller credits an energy partner able to judge the technology with helping the company begin to scale.",
+      "kind": "fact",
+      "speaker": "Shannon Miller",
+      "at": "00:30:47",
+      "quote": "we have a partnership with Nextera who has helped provide our project finance",
+      "concepts": [
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lott describes a budding consensus that a net zero US grid probably needs at least as much firm capacity as it has today, or the same order of magnitude, though it may be used differently.",
+      "kind": "opinion",
+      "speaker": "Melissa Lott",
+      "at": "00:35:01",
+      "quote": "it's probably at least as much as we have today in the United States",
+      "concepts": [
+        "Clean Firm Power",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mainspring can install units and then wait a long time to switch them on, because its generators face interconnection queues much as solar and wind projects do.",
+      "kind": "fact",
+      "speaker": "Shannon Miller",
+      "at": "00:41:35",
+      "quote": "we can install units, but then it takes a long time for us to be able to turn them on",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Energy infrastructure buyers are cautious for good reason, since nobody wants to risk the lights going out, but Miller says that caution conflicts with replacing fossil plants quickly.",
+      "kind": "opinion",
+      "speaker": "Shannon Miller",
+      "at": "00:43:43",
+      "quote": "it's at odds with replacing existing fossil infrastructure with something that's cleaner",
+      "concepts": [
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth from electric vehicles and buildings is an opening for clean technology, because it lets new equipment meet new demand instead of having to displace a working plant.",
+      "kind": "opinion",
+      "speaker": "Shannon Miller",
+      "at": "00:44:48",
+      "quote": "you're also having opportunity to build out new infrastructure that's clean",
+      "concepts": [
+        "Load Growth",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Asked what policy should follow the Inflation Reduction Act, Lott names the processes for getting projects built, which go well beyond federal environmental review, and power markets redesigned to pay for what the future grid needs.",
+      "kind": "opinion",
+      "speaker": "Melissa Lott",
+      "at": "00:25:32",
+      "quote": "the processes we need to be able to deploy the capital that the IRA could deploy",
+      "concepts": [
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Funding raised by Mainspring Energy",
+      "value": "more than 530",
+      "unit": "million $",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "David Banmiller",
+      "at": "00:01:03"
+    },
+    {
+      "metric": "Fossil share of the grid in most parts of the world",
+      "value": "60 to 80",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Shannon Miller",
+      "at": "00:05:08"
+    },
+    {
+      "metric": "Summer solar output relative to winter, away from the equator",
+      "value": "3",
+      "unit": "times",
+      "as_of": null,
+      "region": null,
+      "speaker": "Shannon Miller",
+      "at": "00:08:14"
+    },
+    {
+      "metric": "Storage technologies tracked by the Department of Energy, as the host recalls",
+      "value": "about 120",
+      "unit": "technologies",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "David Banmiller",
+      "at": "00:09:20"
+    },
+    {
+      "metric": "Hydrogen blend modern gas pipes can take",
+      "value": "up to 20 to 30",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Melissa Lott",
+      "at": "00:14:36"
+    },
+    {
+      "metric": "Power demand that existing ammonia infrastructure could store",
+      "value": "3.5",
+      "unit": "days of US power",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Shannon Miller",
+      "at": "00:17:50"
+    },
+    {
+      "metric": "Time to permit a mine",
+      "value": "14 to 16",
+      "unit": "years",
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Melissa Lott",
+      "at": "00:23:27"
+    },
+    {
+      "metric": "Smallest deployment one large bank will discuss",
+      "value": "200 to 250",
+      "unit": "million $",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "David Banmiller",
+      "at": "00:28:44"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Unbundle the free storage",
+      "explanation": "A fuel is energy and storage sold as one product. When a fuel plant is replaced, list the storage and the energy as two separate items and check that each has a replacement and someone who pays for it.",
+      "speaker": "Shannon Miller",
+      "at": "00:05:08"
+    },
+    {
+      "name": "Horses for courses",
+      "explanation": "No storage or firm technology wins every distance. Match each one to the gap it fills, from seconds to seasons, and give extra value to those that cover several gaps.",
+      "speaker": "Melissa Lott",
+      "at": "00:19:01"
+    },
+    {
+      "name": "Progress is not binary",
+      "explanation": "Do not judge a climate target only by whether it is met on the date. Each step toward it lowers emissions and health damage, so a near miss is far better than not trying.",
+      "speaker": "Melissa Lott",
+      "at": "00:39:33"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "What long-duration storage means",
+      "position": "It should cover weeks, months and seasons.",
+      "against": "People in the industry who told the host that 12 to 18 hours is long duration",
+      "speaker": "Melissa Lott",
+      "at": "00:07:12"
+    },
+    {
+      "topic": "Single-technology answers to net zero",
+      "position": "Studies do not show one technology delivering affordable, reliable and clean power; a mix of attributes is needed.",
+      "against": "Advocates who say one favorite technology will fix it",
+      "speaker": "Melissa Lott",
+      "at": "00:33:55"
+    },
+    {
+      "topic": "Using existing pipelines in a net zero system",
+      "position": "Pipelines and their rights-of-way may speed the transition and should be considered.",
+      "against": "Those who accept reused wires but rule out reused pipelines",
+      "speaker": "Melissa Lott",
+      "at": "00:15:38"
+    }
+  ],
+  "concepts": [
+    "Long-Duration Energy Storage",
+    "Value of Stored Energy",
+    "Clean Firm Power",
+    "Storage Duration",
+    "Dual-Fuel Capability",
+    "Carbon Capture and Storage",
+    "Right-of-Way",
+    "Capacity Market",
+    "Capacity Accreditation",
+    "Project Finance",
+    "First-of-a-Kind Plant",
+    "Weighted Average Cost of Capital",
+    "Resource Adequacy",
+    "Interconnection Queue",
+    "Grid Resilience",
+    "Load Growth",
+    "Electrification",
+    "Project Certainty"
+  ],
+  "new_concepts": [
+    {
+      "name": "Linear Generator",
+      "definition": "A modular, dispatchable generator that makes power from the straight-line motion driven by a fuel reaction and can switch among fuels such as natural gas, biogas, hydrogen and ammonia.",
+      "aliases": [
+        "Mainspring linear generator"
+      ]
+    },
+    {
+      "name": "Ammonia Power",
+      "definition": "Use of ammonia as a storable, transportable fuel for electricity, either directly in a generator or after conversion back to hydrogen.",
+      "aliases": [
+        "ammonia-to-power",
+        "green ammonia for power"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mainspring Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Shannon Miller",
+      "kind": "person"
+    },
+    {
+      "name": "Melissa Lott",
+      "kind": "person"
+    },
+    {
+      "name": "Center on Global Energy Policy",
+      "kind": "organization"
+    },
+    {
+      "name": "NextEra Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Form Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Paper on using existing pipeline infrastructure to speed the energy transition (title not given)",
+      "author": "Melissa Lott, Erin Blanton and Kirsten Smith",
+      "at": "00:13:32"
+    },
+    {
+      "kind": "paper",
+      "title": "Study of a multi-day blackout during a heat wave, covered by the New York Times",
+      "author": null,
+      "at": "00:00:00"
+    },
+    {
+      "kind": "report",
+      "title": "IEA technology roadmap on energy storage",
+      "author": "International Energy Agency",
+      "at": "00:07:12"
+    },
+    {
+      "kind": "other",
+      "title": "Future Power Markets Forum",
+      "author": "Center on Global Energy Policy and Johns Hopkins University",
+      "at": "00:25:32"
+    },
+    {
+      "kind": "other",
+      "title": "Department of Energy video on the Inflation Reduction Act and the loan programs",
+      "author": "Jigar Shah",
+      "at": "00:24:31"
+    }
+  ],
+  "open_questions": [
+    "What delivered price must green ammonia or hydrogen reach to beat gas with carbon capture as seasonal storage?",
+    "How should a capacity market pay for energy that is stored for months and used only a few days a year?",
+    "Would technology-neutral state storage mandates bring clean fuels, or mostly generators running on natural gas?",
+    "How efficient and how clean at the exhaust is a linear generator on ammonia? The episode gives no figures.",
+    "Who will finance energy projects too small for large banks and for the federal loan office?"
+  ]
+}

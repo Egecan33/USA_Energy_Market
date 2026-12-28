@@ -1,0 +1,316 @@
+{
+  "episode_id": "solar-maverick-2026-04-01-smp-272-the-feoc-playbook-how",
+  "one_liner": "Tax adviser Dorian Hunt says the February 2026 FEOC notice made equipment sourcing workable but left ownership and effective control unclear, and that this gap holds back capital and hits smaller developers hardest.",
+  "summary": "Benoy Thanjan interviews Dorian Hunt of Leo Berwick on March 24, 2026, about the foreign entity of concern limits that the One Big Beautiful Bill Act placed on clean energy tax credits. Hunt splits the rules into three tests: how much equipment comes from such entities, who owns the parties involved, and whether an arrangement gives one of them effective control over the project. The first is the clearest. It works like an inverse of the domestic content calculation, with thresholds that rise each year, 40 percent for solar and 55 percent for storage if construction starts in 2026. IRS Notice 2026-15 lets developers use standard cost tables and rely on vendor certificates unless they have reason to doubt them. The other two tests got almost no guidance. Hunt gives firmware with a remote lock and long-term service agreements as examples that might count as control, and calls much of the talk speculation. In the meantime some investors wait, tax insurers move slowly and advisers differ in what they will sign. Compliant cells and batteries are hard to find, and new US factories cannot arrive quickly enough. Large developers can buy scarce equipment or finance without credits, while small ones depend on the investment credit, which now carries a ten-year clawback risk. He hopes for proposed regulations before the end of 2026 and expects more safe harbors. His advice is to finish projects that began before 2026, put clear-cut projects first, and build every file as if an audit will come. He supports the security aim behind the rules despite his criticism.",
+  "why_it_matters": "It separates the part of the FEOC rules that can be managed today, material assistance, from the part that cannot yet be priced, effective control. For anyone who finances solar or storage, that shows where a deal can stall. It also explains why the production credit may be safer than the investment credit, and why that choice is mostly open to well-funded developers. Hunt earns fees from advising on these rules, and his account of investor and insurer behavior is his own observation, not data.",
+  "signal": 3,
+  "pillars": ["federal-policy-tax", "project-finance-development", "storage-flexibility", "generation"],
+  "guests": [
+    {"name": "Dorian Hunt", "role": "Partner, head of renewables and energy transition tax", "org": "Leo Berwick"}
+  ],
+  "sections": [
+    {"at": "00:05:10", "title": "What the FEOC rules are", "summary": "Three tests decide whether a project keeps its federal credits: equipment, ownership and effective control."},
+    {"at": "00:07:19", "title": "Material assistance thresholds", "summary": "The test mirrors domestic content rules, with percentages that depend on technology and the year construction starts."},
+    {"at": "00:11:41", "title": "Proving where equipment comes from", "summary": "Notice 2026-15 offers safe harbors based on cost tables and vendor certificates."},
+    {"at": "00:13:43", "title": "Investors, lenders and tax insurers", "summary": "Some wait for clarity, some take the risk for a price, and insurers have been slow to join."},
+    {"at": "00:16:58", "title": "Can the supply chain comply", "summary": "Cells, wafers and lithium mostly come from abroad, and new US factories take too long."},
+    {"at": "00:19:30", "title": "Large and small developers", "summary": "Size brings access to equipment and cheaper capital; the ten-year recapture risk weighs on users of the investment credit."},
+    {"at": "00:22:39", "title": "Effective control", "summary": "Hunt lists arrangements that might count, from software locks to service contracts, and says guidance is thin."},
+    {"at": "00:29:12", "title": "Gray areas and advice for developers", "summary": "He expects more safe harbors and tells developers to finish older projects and rank new ones by clarity."},
+    {"at": "00:32:31", "title": "Mood in the market and enforcement", "summary": "Conference sessions on FEOC were full, opinions vary, and Hunt advises preparing for an audit whatever the IRS's capacity."}
+  ],
+  "claims": [
+    {
+      "text": "A US clean energy project loses its federal tax credits under the FEOC rules if too much equipment comes from foreign entities of concern, mainly Chinese ones, or if such an entity has effective control over the project.",
+      "kind": "fact",
+      "speaker": "Dorian Hunt",
+      "at": "00:06:13",
+      "quote": "the fiak rules are effectively three-pronged at the end of the day",
+      "concepts": ["Prohibited Foreign Entity", "Effective Control", "Material Assistance Cost Ratio"],
+      "confidence": "high"
+    },
+    {
+      "text": "The material assistance test works like an inverse of the domestic content calculation: a project must show that it did not take too large a share of its equipment cost from foreign entities of concern.",
+      "kind": "mechanism",
+      "speaker": "Dorian Hunt",
+      "at": "00:08:20",
+      "quote": "it's kind of the inverse of the domestic content calculation",
+      "concepts": ["Material Assistance Cost Ratio", "Domestic Content Bonus"],
+      "confidence": "high"
+    },
+    {
+      "text": "The required share of equipment from outside foreign entities of concern rises with the year construction starts: 40 percent in 2026 and 45 percent in 2027 for solar, and from 55 percent in 2026 for battery storage.",
+      "kind": "number",
+      "speaker": "Dorian Hunt",
+      "at": "00:09:20",
+      "quote": "then 2026 it's it's 40%, then 2027, it's 45%",
+      "concepts": ["Material Assistance Threshold Percentage", "Beginning of Construction"],
+      "confidence": "high"
+    },
+    {
+      "text": "Many US developers rushed to start construction before 2026 partly to stay outside the FEOC material assistance limits.",
+      "kind": "fact",
+      "speaker": "Dorian Hunt",
+      "at": "00:10:33",
+      "quote": "that push was built around the desire to avoid to the extent one can, these foreign entity of concern assistance",
+      "concepts": ["Beginning of Construction", "Safe-Harbored Pipeline", "Material Assistance Cost Ratio"],
+      "confidence": "high"
+    },
+    {
+      "text": "Projects that show a start of construction before July 4, 2026 have a longer time to enter service with federal credits than those that start later.",
+      "kind": "fact",
+      "speaker": "Dorian Hunt",
+      "at": "00:10:33",
+      "quote": "we have a longer runway to place these things in service than we would if we were after July 4th",
+      "concepts": ["Beginning of Construction", "Placed-in-Service Date"],
+      "confidence": "high"
+    },
+    {
+      "text": "IRS Notice 2026-15 lets a developer use the domestic content cost tables in place of vendors' actual labor and material costs when it calculates its material assistance ratio.",
+      "kind": "mechanism",
+      "speaker": "Dorian Hunt",
+      "at": "00:12:41",
+      "quote": "you use the currently the new updated elective safe harbor domestic content tables to get a percentage",
+      "concepts": ["Material Assistance Safe Harbor", "Material Assistance Cost Ratio"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under Notice 2026-15 a developer can rely on a vendor's certificate that equipment is not from a foreign entity of concern, as long as it has no reason to believe the certificate is wrong.",
+      "kind": "fact",
+      "speaker": "Dorian Hunt",
+      "at": "00:12:41",
+      "quote": "you don't have a reason to believe that it's incorrect, right? Then you can have you know reliance on that certification",
+      "concepts": ["Supplier Certification", "Material Assistance Safe Harbor"],
+      "confidence": "high"
+    },
+    {
+      "text": "Practice on vendor certificates varies widely in early 2026: some buyers accept them at face value, while others investigate who holds the vendor's equity and debt.",
+      "kind": "fact",
+      "speaker": "Dorian Hunt",
+      "at": "00:12:41",
+      "quote": "across the spectrum in terms of how scrutinized or not those certification letters from vendors are",
+      "concepts": ["Supplier Certification", "Foreign-Influenced Entity", "Specified Foreign Entity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Unclear FEOC rules limit the supply of capital: some investors will not proceed without clarity, while others study the supply chain and take the risk if they are paid for it.",
+      "kind": "mechanism",
+      "speaker": "Dorian Hunt",
+      "at": "00:14:47",
+      "quote": "that clarity is lacking in a lot of instances and that can be a throttle on the availability of capital",
+      "concepts": ["Prohibited Foreign Entity", "Tax Credit Transfer"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tax insurers have been slow to cover FEOC risk because they cannot yet see how far the rules reach, although they have an appetite to do so.",
+      "kind": "fact",
+      "speaker": "Dorian Hunt",
+      "at": "00:15:58",
+      "quote": "that kind of participation of tax insurance, at least from where I sit, has been slow to develop",
+      "concepts": ["Tax Credit Insurance", "Prohibited Foreign Entity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cells and similar core parts carry such a large share of the assigned cost of solar panels and batteries that it is hard to pass the FEOC threshold without a compliant source for them, and the US has little capacity to make them.",
+      "kind": "mechanism",
+      "speaker": "Dorian Hunt",
+      "at": "00:16:58",
+      "quote": "it's difficult to find the compositions of equipment and components that are going to meet the right thresholds",
+      "concepts": ["Material Assistance Cost Ratio", "Battery Energy Storage System"],
+      "confidence": "high"
+    },
+    {
+      "text": "Section 45X credits encourage US production of solar and storage parts, but even with fast permits it is very difficult to build enough factories in time for the FEOC schedule.",
+      "kind": "opinion",
+      "speaker": "Dorian Hunt",
+      "at": "00:18:05",
+      "quote": "it's very difficult to put manufacturing a kind of uh infrastructure in place that can serve the demand",
+      "concepts": ["Reshoring", "Material Assistance Threshold Percentage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "FEOC rules favor large developers, who can secure scarce compliant equipment and may have a cost of capital low enough to build without tax credits at all.",
+      "kind": "opinion",
+      "speaker": "Dorian Hunt",
+      "at": "00:19:30",
+      "quote": "your cost of capital would be so low anyway that you can make these things pencil out without the incentives",
+      "concepts": ["Prohibited Foreign Entity", "Weighted Average Cost of Capital"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The new ten-year recapture for payments to foreign entities with effective control makes the investment tax credit riskier, because the credit is taken at the start and can be clawed back later.",
+      "kind": "mechanism",
+      "speaker": "Dorian Hunt",
+      "at": "00:20:31",
+      "quote": "there's a new kind of 10 year recapture exposure we have right for the investment tax credit in particular",
+      "concepts": ["Foreign Entity Payment Recapture", "Investment Tax Credit", "Effective Control"],
+      "confidence": "high"
+    },
+    {
+      "text": "Choosing the production tax credit can reduce FEOC recapture risk, but small developers often cannot wait out the years over which it pays.",
+      "kind": "mechanism",
+      "speaker": "Dorian Hunt",
+      "at": "00:20:31",
+      "quote": "the production tax credit alternative for a qualified facility could be a way to mitigate that recapture risk",
+      "concepts": ["Production Tax Credit", "Foreign Entity Payment Recapture", "Investment Tax Credit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some large independent power producers talk about skipping the investment tax credit for community solar, because its margins are high enough without the credit and its structuring costs.",
+      "kind": "fact",
+      "speaker": "Benoy Thanjan",
+      "at": "00:21:35",
+      "quote": "they're talking about not even wanting to use the ITC because the margins are high enough",
+      "concepts": ["Investment Tax Credit"],
+      "confidence": "low"
+    },
+    {
+      "text": "Notice 2026-15 gave almost no guidance on ownership or effective control, apart from saying that intellectual property licenses and royalties with a specified foreign entity count as control.",
+      "kind": "fact",
+      "speaker": "Dorian Hunt",
+      "at": "00:22:39",
+      "quote": "it didn't give us really much of anything on ownership and effective control",
+      "concepts": ["Effective Control", "Specified Foreign Entity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Firmware that lets a foreign vendor shut down or lock equipment is a good argument for effective control, by Hunt's reading, because the vendor could decide whether the project runs.",
+      "kind": "opinion",
+      "speaker": "Dorian Hunt",
+      "at": "00:24:51",
+      "quote": "effectively has the keys to shut that off or brick you",
+      "concepts": ["Effective Control"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A long-term service agreement with a foreign vendor might also count as effective control, which would force a project to find another provider that may cost more or do the work less well.",
+      "kind": "opinion",
+      "speaker": "Dorian Hunt",
+      "at": "00:25:56",
+      "quote": "if that LTSA were deemed to be an effective control arrangement, what do you do",
+      "concepts": ["Effective Control", "Long-Term Service Agreement"],
+      "confidence": "low"
+    },
+    {
+      "text": "What slows development most is not a strict rule but not knowing where the rules are going, since nobody wants to commit money to a position that later fails.",
+      "kind": "opinion",
+      "speaker": "Dorian Hunt",
+      "at": "00:27:02",
+      "quote": "the most chilling effect on development is not understanding where the rules are going",
+      "concepts": ["Prohibited Foreign Entity", "Project Certainty"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In early 2026 tax advisers and insurers showed little consistency in their willingness to give opinions or bind policies on FEOC questions.",
+      "kind": "fact",
+      "speaker": "Dorian Hunt",
+      "at": "00:33:51",
+      "quote": "I'm not seeing a lot of consistency and appetite to either write those positions, those memoranda or bind those policies",
+      "concepts": ["Tax Credit Insurance", "Prohibited Foreign Entity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The IRS may lack the staff to check many FEOC positions in detail, but developers should still document each project as if an audit will take place.",
+      "kind": "opinion",
+      "speaker": "Dorian Hunt",
+      "at": "00:37:06",
+      "quote": "I always try to assemble my projects and guide my clients as if an audit is going to occur",
+      "concepts": ["Prohibited Foreign Entity", "Supplier Certification"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {"metric": "Material assistance threshold for solar, construction start in 2026", "value": "40", "unit": "percent", "as_of": "2026", "region": "United States", "speaker": "Dorian Hunt", "at": "00:09:20"},
+    {"metric": "Material assistance threshold for solar, construction start in 2027", "value": "45", "unit": "percent", "as_of": "2027", "region": "United States", "speaker": "Dorian Hunt", "at": "00:09:20"},
+    {"metric": "Material assistance threshold for energy storage, construction start in 2026", "value": "55", "unit": "percent", "as_of": "2026", "region": "United States", "speaker": "Dorian Hunt", "at": "00:09:20"},
+    {"metric": "Recapture period for payments that give a foreign entity effective control", "value": "10", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "Dorian Hunt", "at": "00:20:31"},
+    {"metric": "Project size above which wind and solar must use the physical work standard", "value": "1.5", "unit": "MW", "as_of": "2025-08", "region": "United States", "speaker": "Dorian Hunt", "at": "00:40:16"}
+  ],
+  "mental_models": [
+    {
+      "name": "Who holds the keys",
+      "explanation": "To judge effective control, ask who could stop the project from running or decide to whom its power is sold. Look beyond the main contract at software licenses, service agreements and implied rights.",
+      "speaker": "Dorian Hunt",
+      "at": "00:24:51"
+    },
+    {
+      "name": "Rank projects by clarity",
+      "explanation": "When rules are unfinished, do not spread effort evenly. Put work into projects whose tax position is already clear, and let the unclear ones wait for guidance.",
+      "speaker": "Dorian Hunt",
+      "at": "00:31:19"
+    },
+    {
+      "name": "Safe harbors serve the regulator too",
+      "explanation": "A simple checklist helps developers, and it also lets a small tax agency check many projects. That need for administrability is Hunt's reason to expect safe harbors for ownership and control.",
+      "speaker": "Dorian Hunt",
+      "at": "00:29:12"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Proposed regulations on the FEOC rules will come out before the end of 2026; Hunt is hopeful, not certain, that they settle ownership and effective control.",
+      "speaker": "Dorian Hunt",
+      "at": "00:27:02",
+      "quote": "the expectation of proposed regulations to come up but before the end of the year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "The government will offer safe harbors, or some variant of them, for the ownership and effective control tests.",
+      "speaker": "Dorian Hunt",
+      "at": "00:30:18",
+      "quote": "I am optimistic that those safe harbors or some variant of that is going to be available",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How much the IRS will enforce FEOC",
+      "position": "Projects should be built to stand up to a full audit, whatever the odds of one.",
+      "against": "People in the market who count on weak IRS enforcement after staff cuts, a view the host raises",
+      "speaker": "Dorian Hunt",
+      "at": "00:37:06"
+    },
+    {
+      "topic": "Value of the February 2026 notice",
+      "position": "Helpful on equipment sourcing, but mostly a repeat of domestic content methods and not revelatory.",
+      "against": "Treasury and the IRS, whose Notice 2026-15 left ownership and effective control largely open",
+      "speaker": "Dorian Hunt",
+      "at": "00:23:43"
+    }
+  ],
+  "concepts": [
+    "Prohibited Foreign Entity", "Material Assistance Cost Ratio", "Material Assistance Threshold Percentage",
+    "Material Assistance Safe Harbor", "Supplier Certification", "Effective Control", "Foreign Entity Payment Recapture",
+    "Specified Foreign Entity", "Foreign-Influenced Entity", "Beginning of Construction", "Physical Work Test",
+    "Placed-in-Service Date", "Domestic Content Bonus", "Investment Tax Credit", "Production Tax Credit",
+    "Tax Credit Insurance", "Tax Credit Transfer", "Long-Term Service Agreement", "Battery Energy Storage System",
+    "Safe-Harbored Pipeline", "Reshoring", "Project Certainty", "Weighted Average Cost of Capital"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {"name": "Leo Berwick", "kind": "company"},
+    {"name": "Reneu Energy", "kind": "company"},
+    {"name": "Internal Revenue Service", "kind": "agency"},
+    {"name": "US Department of the Treasury", "kind": "agency"},
+    {"name": "One Big Beautiful Bill Act", "kind": "law"},
+    {"name": "IRS Notice 2026-15", "kind": "law"},
+    {"name": "Clean Electricity Investment Credit", "kind": "law"},
+    {"name": "Clean Electricity Production Credit", "kind": "law"},
+    {"name": "Advanced Manufacturing Production Credit", "kind": "law"},
+    {"name": "July 4, 2026 Construction Deadline", "kind": "event"},
+    {"name": "Dorian Hunt", "kind": "person"},
+    {"name": "Benoy Thanjan", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "other", "title": "IRS Notice 2026-15", "author": "Internal Revenue Service", "at": "00:11:41"},
+    {"kind": "other", "title": "IRS Notice 2023-38 on domestic content", "author": "Internal Revenue Service", "at": "00:07:19"},
+    {"kind": "podcast", "title": "Solar Maverick Podcast episode 231 on safe harbor guidance", "author": "Benoy Thanjan", "at": "00:02:00"}
+  ],
+  "open_questions": [
+    "Which service, software and maintenance contracts count as effective control?",
+    "How far up the ownership chain must a developer look before it can rely on a vendor's certificate?",
+    "Will Treasury issue proposed regulations by the end of 2026, and will they include safe harbors for ownership and control?",
+    "How much compliant battery and solar cell supply exists for projects that start construction in 2026 and 2027, and at what premium?",
+    "Do more developers choose the production credit over the investment credit because of the ten-year recapture risk?"
+  ]
+}

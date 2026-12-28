@@ -1,0 +1,344 @@
+{
+  "episode_id": "data-center-frontier-2024-07-02-ark-data-centers-ceo-brett-lindsey",
+  "one_liner": "Brett Lindsey of ark data centers says smaller cities can still offer power that big data center hubs cannot, and expects load growth to push some US utilities into private ownership to fund it.",
+  "summary": "Matt Vincent interviews Brett Lindsey, chief executive of Carlyle-backed ark data centers, about renaming the company from Involta and moving from a mix of cloud, managed services and fiber toward colocation. Lindsey wants about 75% of the business in colocation by 2027, with expansions of 2 MW announced at four sites and a possible total near 60 MW. The energy content comes in the middle. In the best-known data center markets, he says, a developer that has not reserved power could wait years, while ark works in second and third tier cities where the local utility still has some to commit, such as up to 20 MW in Green Bay. AI customers care less about location than about a built shell, land and power that can grow, for example by a megawatt a quarter. He points to a Minnesota utility that he says was recently acquired by an infrastructure fund because it needed to deploy about $4 billion, and expects a number of utilities to go private. He believes small modular reactors are unavoidable and could start to appear around 2030, first in thinly populated places. The company's own carbon neutral target for 2030 depends heavily on its utilities. On cooling, he sees no single answer. One large customer spaces its racks to stay with air at 35 kW, while loads of 80 to 100 kW per rack need liquid, which took a new ten-year contract to finance. Much of the interview is company promotion, and his views on reactors come from what he reads.",
+  "why_it_matters": "It gives a small operator's view of the power shortage in data center hubs: power reserved with a local utility is what it can offer AI customers who care less about location. The remark on utilities going private is a customer's view, based on one example, of how growth capital might be raised.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "utilities-finance",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Brett Lindsey",
+      "role": "CEO",
+      "org": "ark data centers"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:16",
+      "title": "Rebranding from Involta",
+      "summary": "Lindsey explains a shift from mixed IT services to colocation, networks and AI."
+    },
+    {
+      "at": "00:03:35",
+      "title": "Four customer groups",
+      "summary": "Mid-market, Fortune 1000, AI firms and hyperscalers want different sizes and locations."
+    },
+    {
+      "at": "00:05:48",
+      "title": "Defense and state cloud demand",
+      "summary": "New Defense Department supplier rules and state-based clouds create demand for certified local facilities."
+    },
+    {
+      "at": "00:09:03",
+      "title": "Power in smaller cities and utility ownership",
+      "summary": "Smaller markets still have power to reserve, and utilities may turn to private capital to grow."
+    },
+    {
+      "at": "00:13:49",
+      "title": "Small modular reactors and carbon targets",
+      "summary": "He sees reactors as necessary from about 2030 and says ark's targets depend on its utilities."
+    },
+    {
+      "at": "00:20:35",
+      "title": "Air or liquid cooling",
+      "summary": "Cooling depends on each customer's workload, and liquid systems need long contracts to pay for them."
+    },
+    {
+      "at": "00:23:46",
+      "title": "Finding skilled staff",
+      "summary": "Lindsey looks to electricians, HVAC workers and school leavers, and finds smaller markets less competitive."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In leading US data center markets such as Northern Virginia, Phoenix and Columbus, a developer that had not already reserved power by mid-2024 could wait years for it, according to a colocation operator in smaller cities.",
+      "kind": "fact",
+      "speaker": "Brett Lindsey",
+      "at": "00:09:03",
+      "quote": "if you hadn't already reserved your power, you could be years into the future",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI data center customers are less tied to a location than other users. They ask first for space, a built shell, land and power that can grow, such as one megawatt more each quarter for two years.",
+      "kind": "mechanism",
+      "speaker": "Brett Lindsey",
+      "at": "00:09:03",
+      "quote": "they're going to need you know a megawatt a quarter over the next two years",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ark data centers says it has reserved utility power in each of its markets ahead of customers, including up to 20 MW available in Green Bay, Wisconsin.",
+      "kind": "fact",
+      "speaker": "Brett Lindsey",
+      "at": "00:09:03",
+      "quote": "in Green Bay, for example, we have up to 20 megawatts of available power",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI cloud companies' requests grew fast in the first half of 2024, from deployments of perhaps 2 to 8 MW to a firm such as CoreWeave asking for about 15 MW to begin and up to 30 MW.",
+      "kind": "number",
+      "speaker": "Brett Lindsey",
+      "at": "00:03:35",
+      "quote": "core weave might not be saying that they need like 15 megawatts to begin and up to 30 megawatts",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lindsey says a Minnesota utility, apparently Allete, was recently acquired by a large infrastructure fund because it needed to deploy about $4 billion of capital and would have found that very difficult to finance in public markets.",
+      "kind": "mechanism",
+      "speaker": "Brett Lindsey",
+      "at": "00:10:13",
+      "quote": "they needed to be able to deploy four billion dollars of capital to continue moving their utility",
+      "concepts": [
+        "Take-Private",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors have to be part of the supply for data center demand, in Lindsey's view, and could come online as early as 2030. He says this rests on interviews he has read and watched.",
+      "kind": "opinion",
+      "speaker": "Brett Lindsey",
+      "at": "00:13:49",
+      "quote": "you're gonna have an opportunity to have SMRs coming online as early as 2030",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Lindsey expects the first small modular reactors in thinly populated areas rather than near a city such as Atlanta, so that the public can watch them run safely, which could suit large remote data center sites.",
+      "kind": "opinion",
+      "speaker": "Brett Lindsey",
+      "at": "00:14:55",
+      "quote": "I think you're gonna start to see them built in less populated places where people can watch them happen over a period of time",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A small data center operator's carbon targets depend largely on its utilities. ark can choose its supplier in deregulated Ohio and expected to be able to buy 100% green power in Minnesota from 2025 at a somewhat higher price.",
+      "kind": "mechanism",
+      "speaker": "Brett Lindsey",
+      "at": "00:15:58",
+      "quote": "a lot of that is relying on the utilities that we partner with",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center cooling will not move to liquid everywhere. One hyperscaler spaces racks of 35 kW widely to keep using air, while Lindsey does not see how racks of 80 to 100 kW could be cooled without liquid.",
+      "kind": "mechanism",
+      "speaker": "Brett Lindsey",
+      "at": "00:21:39",
+      "quote": "that workload is gonna be, you know, 80 to 100 kilowatts per rack. You know, I don't know how you can cool that without liquid cooling",
+      "concepts": [
+        "Liquid Cooling",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Adding liquid cooling for one Fortune 1000 customer was costly enough that ark needed a new ten-year contract with that customer to pay for the equipment.",
+      "kind": "fact",
+      "speaker": "Brett Lindsey",
+      "at": "00:21:39",
+      "quote": "that necessitated a new contract with that customer for a new 10-year period to help cover the cost",
+      "concepts": [
+        "Liquid Cooling"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers cannot simply hire experienced staff, so ark looks to electricians, HVAC workers and even high school graduates and trains them. Its CEO says this is somewhat easier in smaller markets than in Northern Virginia or Atlanta.",
+      "kind": "opinion",
+      "speaker": "Brett Lindsey",
+      "at": "00:23:46",
+      "quote": "I think they're coming out of the skilled trades directly, and then you're educating them on how to morph that into the data center",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Colocation share of ark's business targeted by 2027",
+      "value": "roughly 75",
+      "unit": "percent",
+      "as_of": "2027",
+      "region": "United States",
+      "speaker": "Brett Lindsey",
+      "at": "00:02:19"
+    },
+    {
+      "metric": "Maximum capacity across ark's existing sites under its three-year model",
+      "value": "approaching 60",
+      "unit": "MW",
+      "as_of": "2024-07",
+      "region": "United States",
+      "speaker": "Brett Lindsey",
+      "at": "00:02:19"
+    },
+    {
+      "metric": "Utility power available to ark in Green Bay",
+      "value": "up to 20",
+      "unit": "MW",
+      "as_of": "2024-07",
+      "region": "Wisconsin",
+      "speaker": "Brett Lindsey",
+      "at": "00:09:03"
+    },
+    {
+      "metric": "Edge deployments hyperscalers want in smaller cities",
+      "value": "1 to 10",
+      "unit": "MW",
+      "as_of": "2024-07",
+      "region": "United States",
+      "speaker": "Brett Lindsey",
+      "at": "00:03:35"
+    },
+    {
+      "metric": "Capital the Minnesota utility needed to deploy, as recalled by a data center CEO",
+      "value": "4",
+      "unit": "billion $",
+      "as_of": "2024",
+      "region": "Minnesota",
+      "speaker": "Brett Lindsey",
+      "at": "00:10:13"
+    },
+    {
+      "metric": "Rack density one hyperscaler cools with air",
+      "value": "35",
+      "unit": "kW/rack",
+      "as_of": "2024-07",
+      "region": "United States",
+      "speaker": "Brett Lindsey",
+      "at": "00:20:35"
+    },
+    {
+      "metric": "Rack density that Lindsey says needs liquid cooling",
+      "value": "80 to 100",
+      "unit": "kW/rack",
+      "as_of": "2024-07",
+      "region": "United States",
+      "speaker": "Brett Lindsey",
+      "at": "00:21:39"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Reserve the power first, then sell the space",
+      "explanation": "For a load that can sit almost anywhere, secured and expandable utility power is the scarce part of the offer. An operator that has land, a shell and a utility commitment can compete from a small city against a hub with a waiting list.",
+      "speaker": "Brett Lindsey",
+      "at": "00:09:03"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "A number of US electric utilities will go from public to private ownership over the 24 to 36 months from mid-2024 to fund the growth that new demand requires.",
+      "speaker": "Brett Lindsey",
+      "at": "00:10:13",
+      "quote": "I think you're gonna see a number of them go from public to private with new money coming in",
+      "deadline": "2027-07"
+    },
+    {
+      "text": "The first small modular reactors could come online as early as 2030, and not sooner.",
+      "speaker": "Brett Lindsey",
+      "at": "00:14:55",
+      "quote": "I think that's as soon as you're gonna start to see them",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How fast liquid cooling will spread",
+      "position": "It is needed for the densest workloads but will stay a tailored solution for quite some time.",
+      "against": "Industry talk that liquid cooling is already happening everywhere",
+      "speaker": "Brett Lindsey",
+      "at": "00:22:44"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Edge Data Center",
+    "Speed to Power",
+    "Load Growth",
+    "Take-Private",
+    "Small Modular Reactor",
+    "Liquid Cooling"
+  ],
+  "new_concepts": [
+    {
+      "name": "Edge Data Center",
+      "definition": "A smaller data center placed near users in second or third tier cities, often serving deployments of about 1 to 10 MW rather than large campuses.",
+      "aliases": [
+        "edge deployment"
+      ]
+    },
+    {
+      "name": "Liquid Cooling",
+      "definition": "Removing heat from servers with liquid instead of air, used where power density per rack is too high for air cooling.",
+      "aliases": [
+        "liquid-cooled racks"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "ark data centers",
+      "kind": "company"
+    },
+    {
+      "name": "Brett Lindsey",
+      "kind": "person"
+    },
+    {
+      "name": "Carlyle",
+      "kind": "company"
+    },
+    {
+      "name": "CoreWeave",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Allete",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Defense",
+      "kind": "agency"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How long will smaller cities keep spare utility power once more data center operators move there?",
+    "Who bears the cost if a customer that was promised a megawatt a quarter does not grow as planned?",
+    "Will utility customers pay more when a utility goes private to finance data center growth? The episode does not ask.",
+    "Had the sale of the Minnesota utility closed when Lindsey spoke? He calls it recently acquired."
+  ]
+}

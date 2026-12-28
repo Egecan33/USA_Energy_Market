@@ -1,0 +1,544 @@
+{
+  "episode_id": "green-giants-2026-03-13-the-hidden-complexity-of-battery-storage",
+  "one_liner": "TWAICE's Lennart Hinrichs says grid batteries often underperform because of imbalances and errors that owners cannot see, and that a few bad cells can pull a whole site below nameplate.",
+  "summary": "Lennart Hinrichs runs the Americas for TWAICE, which sells battery analytics, and he argues that a storage site is far harder to run than its white containers suggest. The company began with electric cars in 2018 and moved to grid storage as projects grew from 30 MWh to gigawatt-hours. The question also changed: first cell degradation, then fires, and now usable energy, meaning how much capacity is lost to imbalances, state-of-charge errors and faulty parts, and how much can be recovered. He explains imbalance with glasses filled through one pipe: charging stops when the first glass is full and discharging stops when the first is empty, so the rest goes unused. In a California case, about 25 faulty units kept a site with roughly 30% overbuild below nameplate; replacing them returned about $1 million a year. Overbuild hides such faults early on, but they grow. He cites a TWAICE survey in which 85% of operators say they have their data, yet using it remains a main challenge, and a study with EPRI in which only 11% of battery fires were tied to the cell. He then turns to scaling. One engineer's dashboard works for a pilot and not for a mixed portfolio, and owners must decide which parts of the value chain to own, how service agreements can be enforced and what happens if a supplier fails, as Powin did. One tolling owner sends the same invoice each month because it does not know its own cycling or availability. He ends with load growth, data centers and a shortage of skilled people. His examples come from his company's own customers and contacts.",
+  "why_it_matters": "It gives storage owners and lenders a list of places where capacity disappears between the cell and the point of interconnection, and it links those losses to penalties, warranties and tolling invoices. The points on service agreements that a supplier can hardly breach, and on guarantees lost when a supplier fails, apply to contracts signed before construction. The guest sells the remedy, so the revenue figures are vendor figures.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "data-analytics",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Lennart Hinrichs",
+      "role": "Executive Vice President and General Manager for the Americas",
+      "org": "TWAICE"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:13",
+      "title": "From car batteries to grid storage",
+      "summary": "TWAICE started with automotive battery health in 2018 and shifted to energy storage as projects grew in size."
+    },
+    {
+      "at": "00:08:34",
+      "title": "From degradation to usable energy",
+      "summary": "The focus moved from cell aging to fires and then to recoverable energy lost across the storage hierarchy."
+    },
+    {
+      "at": "00:14:05",
+      "title": "The white box misconception",
+      "summary": "Overbuild masks problems early, and solar and wind habits do not fit an asset with billions of data points a day."
+    },
+    {
+      "at": "00:17:17",
+      "title": "Two California cases",
+      "summary": "A few faulty units held one site under nameplate; at another, staff ran from alert to alert before analytics."
+    },
+    {
+      "at": "00:23:41",
+      "title": "Why imbalances waste capacity",
+      "summary": "The first full or empty cell stops the rest, and balancing takes time and the right state of charge."
+    },
+    {
+      "at": "00:26:52",
+      "title": "Owning data and using it",
+      "summary": "Most operators say they have access to data, but moving and interpreting it at scale is a main challenge."
+    },
+    {
+      "at": "00:31:03",
+      "title": "Scaling beyond the pilot",
+      "summary": "Home-built dashboards depend on one person, and long-term service agreements must be enforceable."
+    },
+    {
+      "at": "00:38:06",
+      "title": "Fires, controls and system causes",
+      "summary": "A study with EPRI found controls and balance of system behind most fires, not cells."
+    },
+    {
+      "at": "00:43:22",
+      "title": "Load growth, data centers and talent",
+      "summary": "Hinrichs expects data centers to be paired with large batteries and sees staff shortages as a bottleneck."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Battery energy storage performance is now judged by usable energy rather than degradation alone: operators separate recoverable losses, such as imbalances and state-of-charge errors, from the permanent capacity loss of aging cells.",
+      "kind": "mechanism",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:09:40",
+      "quote": "what used to be degradation is now a perspective that we call usable energy",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Cycle Aging",
+        "State of Charge",
+        "Usable Energy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cells charged together stop when the first one is full and stop discharging when the first one is empty, so imbalances leave capacity unused in all the others; Hinrichs uses 20% as an illustration and says the real figure varies widely.",
+      "kind": "mechanism",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:24:46",
+      "quote": "you need to stop though when the first glass is kind of reaching its limit, because if you charge more, it will spill over",
+      "concepts": [
+        "Cell Imbalance",
+        "State of Charge",
+        "Thermal Runaway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Balancing a battery takes time and only works inside specific state-of-charge windows, so an operator who waits too long may find that some cells can no longer reach the level needed to start it.",
+      "kind": "mechanism",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:25:52",
+      "quote": "that takes time and that needs to happen in specific state-of-charge windows",
+      "concepts": [
+        "Cell Imbalance",
+        "State of Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hinrichs says most batteries are massively overbuilt so that they can still deliver nameplate and avoid market penalties; that may work in years one and two but gets worse as degradation and other problems add up.",
+      "kind": "mechanism",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:14:05",
+      "quote": "Now, that might work in year one and two, but it gets worse and worse over time with degradation",
+      "concepts": [
+        "Battery Overbuild",
+        "Battery Augmentation",
+        "Cycle Aging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A California storage site of a few hundred megawatt-hours with about 30% overbuild still missed its nameplate and paid penalties; TWAICE says it traced the fault to about 25 units with a manufacturing defect among hundreds of thousands of cells.",
+      "kind": "fact",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:18:22",
+      "quote": "we pointed them to the I think 25 that were causing problems immediately",
+      "concepts": [
+        "Battery Overbuild",
+        "Cell Imbalance",
+        "Liquidated Damages"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fixing the defective units at that California storage site returned the equivalent of about $1 million a year in revenue, by the estimate of TWAICE, the analytics vendor.",
+      "kind": "number",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:19:24",
+      "quote": "we brought back, I think the equivalent of one million dollars in revenue to that asset per year",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Battery warranties are often back to back, so an integrator that owes damages to the owner can claim against the cell maker, but Hinrichs says they are never perfect and leave each party with its own share or a deductible.",
+      "kind": "mechanism",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:19:24",
+      "quote": "you see these kind of back-to-back warranties that you have very often in this industry. They're never perfect",
+      "concepts": [
+        "Liquidated Damages"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 30 MWh battery system in Germany produces in the order of two billion cell data points a day, which Hinrichs says is magnitudes more than anything seen in solar.",
+      "kind": "number",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:15:08",
+      "quote": "has two billion data points, I think. Something somewhere in that magnitude per day, just sell data",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In a TWAICE survey of about 117 active battery operators, 85% said they own and can access their data and another 10% were working on it, yet making that data usable was still one of the main challenges.",
+      "kind": "number",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:26:52",
+      "quote": "85% said they have ownership and access to data",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State-of-charge readings on grid batteries can be wrong by as much as 20 percentage points, and the errors accumulate across components, so raw values need a correcting layer before anyone acts on them.",
+      "kind": "mechanism",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:28:59",
+      "quote": "see sometimes 20% uh percentage points of uh errors",
+      "concepts": [
+        "State of Charge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A tripping inverter can be a symptom of cell imbalance on the DC side, so sending a crew to the inverter may treat the wrong part of the battery system.",
+      "kind": "mechanism",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:30:03",
+      "quote": "Typical thing is that imbalances can cause an inverter or PCS to trip",
+      "concepts": [
+        "Cell Imbalance",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A study that TWAICE did with EPRI tied only 11% of battery fires to the cell itself, against 45% to controls and about 43% to the balance of system, such as electrical faults and failed cooling, as Hinrichs recalls it.",
+      "kind": "number",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:38:06",
+      "quote": "only 11% was actually tied to the battery cell",
+      "concepts": [
+        "Thermal Runaway",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hinrichs says home-built battery dashboards usually depend on the one person who made them, which works for a pilot but becomes a problem at scale, when mixed suppliers bring different data logic and cloud costs can rise quickly.",
+      "kind": "opinion",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:32:05",
+      "quote": "Usually it's only one person that really understands it, and that's the person that build it",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some long-term service agreements for batteries are written so that the supplier can hardly breach them; TWAICE engineers judged that one customer would never collect any money, and the terms cannot be repaired after signing.",
+      "kind": "fact",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:34:13",
+      "quote": "the way the LTSAs are written is almost impossible for their supplier to break it",
+      "concepts": [
+        "Long-Term Service Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Powin's failure in 2025 left battery operators without a party to stand behind their guarantees, which is why Hinrichs says contracts must settle in advance how the owner keeps access to technology, software and data.",
+      "kind": "fact",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:34:13",
+      "quote": "caused this entire cascade of uh operators suddenly not having someone to stand in for their guarantees",
+      "concepts": [
+        "Long-Term Service Agreement",
+        "Counterparty Credit Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One battery owner with a tolling agreement sends the same invoice every month because it does not know how much the battery was cycled or available, so it cannot charge for extra cycles or check penalties.",
+      "kind": "fact",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:37:00",
+      "quote": "they send the same invoice every month because they don't really know how much the battery has been cycled",
+      "concepts": [
+        "Battery Toll",
+        "Tolling Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hinrichs argues that safer batteries are usually also the better earners, because components replaced for poor performance are often the ones that would later become a safety risk, though each fix still needs a cost and revenue case.",
+      "kind": "opinion",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:41:16",
+      "quote": "these are usually also components that in due time might cause a safety risk",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Raising cooling power to cure thermal imbalances can lower a battery's round-trip efficiency, so fixes for one fault have costs elsewhere in the system.",
+      "kind": "mechanism",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:39:07",
+      "quote": "your round trip efficiency might suffer from that",
+      "concepts": [
+        "Round-Trip Efficiency",
+        "Cell Imbalance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hinrichs expects data centers almost automatically to be paired with massive batteries, to protect uptime, manage oscillations and curtailment risk, and avoid becoming too much of a liability for the grid.",
+      "kind": "forecast",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:44:31",
+      "quote": "they almost automatically will be coupled with massive batteries",
+      "concepts": [
+        "Data Center",
+        "Battery Energy Storage System",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hinrichs says a shortage of people, from site technicians to performance engineers and asset managers, is already a massive bottleneck for companies that want to scale and operate battery portfolios.",
+      "kind": "opinion",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:45:32",
+      "quote": "there's a huge lack of talent in the industry",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Early monitored battery system in Germany",
+      "value": "30",
+      "unit": "MWh",
+      "as_of": "2018",
+      "region": "Germany",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:02:16"
+    },
+    {
+      "metric": "Cell data points from a 30 MWh battery system",
+      "value": "about 2 billion",
+      "unit": "data points per day",
+      "as_of": "2026-03",
+      "region": "Germany",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:15:08"
+    },
+    {
+      "metric": "Overbuild at a California storage site that still missed nameplate",
+      "value": "30",
+      "unit": "percent",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:17:17"
+    },
+    {
+      "metric": "Container capacity lost because of a few defective cells",
+      "value": "20 to 25",
+      "unit": "percent",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:18:22"
+    },
+    {
+      "metric": "Annual revenue restored at the California site, vendor estimate",
+      "value": "about 1 million",
+      "unit": "$/year",
+      "as_of": null,
+      "region": "California",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:19:24"
+    },
+    {
+      "metric": "Battery operators reporting ownership of and access to data, TWAICE survey",
+      "value": "85",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Lennart Hinrichs",
+      "at": "00:26:52"
+    },
+    {
+      "metric": "Operators surveyed by TWAICE",
+      "value": "about 117",
+      "unit": "operators",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Lennart Hinrichs",
+      "at": "00:26:52"
+    },
+    {
+      "metric": "Battery fires tied to the cell, TWAICE and EPRI study",
+      "value": "11",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Lennart Hinrichs",
+      "at": "00:38:06"
+    },
+    {
+      "metric": "Battery fires tied to controls, TWAICE and EPRI study",
+      "value": "45",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Lennart Hinrichs",
+      "at": "00:38:06"
+    },
+    {
+      "metric": "Battery fires tied to balance of system, TWAICE and EPRI study",
+      "value": "about 43",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Lennart Hinrichs",
+      "at": "00:39:07"
+    },
+    {
+      "metric": "State-of-charge error sometimes seen",
+      "value": "20",
+      "unit": "percentage points",
+      "as_of": "2026-03",
+      "region": null,
+      "speaker": "Lennart Hinrichs",
+      "at": "00:28:59"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Glasses on one pipe",
+      "explanation": "Cells in a string behave like glasses filled and drained through the same pipe. The first to fill or empty stops all of them, so the usable amount is set by the extremes and not by the average.",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:23:41"
+    },
+    {
+      "name": "Symptom or disease",
+      "explanation": "One red light is a symptom. Before resetting or replacing the part, ask which linked component caused it and whether a systematic fix exists, because a repeated reset can hide a safety problem.",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:40:14"
+    },
+    {
+      "name": "Decide which part of the value chain to own",
+      "explanation": "Before scaling, an owner should decide what it runs itself, what it outsources, how the outside duties are enforced, and how it steps in if the supplier does not perform or goes out of business. Data access is needed in every version.",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:34:13"
+    },
+    {
+      "name": "Overbuild as a mask",
+      "explanation": "Extra capacity lets a battery meet nameplate in years one and two while imbalances, offline parts and degradation build up behind it, so good early results say little about later life.",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:14:05"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "How simple a battery is to run",
+      "position": "A battery is a dynamic system with many parts that needs constant analysis and management.",
+      "against": "The view that a battery is a white box that just works, which he says many vendors want customers to hold",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:14:05"
+    },
+    {
+      "topic": "Using solar and wind practice for storage",
+      "position": "Storage has far more data and different faults and remedies, so the operating habits of solar and wind miss the point.",
+      "against": "Renewable owners who apply their solar and wind framework to batteries",
+      "speaker": "Lennart Hinrichs",
+      "at": "00:16:15"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Cycle Aging",
+    "State of Charge",
+    "Usable Energy",
+    "Cell Imbalance",
+    "Thermal Runaway",
+    "Battery Overbuild",
+    "Battery Augmentation",
+    "Liquidated Damages",
+    "Inverter-Based Resource",
+    "Long-Term Service Agreement",
+    "Counterparty Credit Risk",
+    "Battery Toll",
+    "Tolling Agreement",
+    "Round-Trip Efficiency",
+    "Data Center",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "Cell Imbalance",
+      "definition": "Differences in charge level between battery cells that are operated together, which make charging or discharging stop at the first full or empty cell and leave capacity in the others unused.",
+      "aliases": [
+        "battery imbalance",
+        "rack imbalance"
+      ]
+    },
+    {
+      "name": "Usable Energy",
+      "definition": "The energy a battery system can actually deliver at the point of interconnection after permanent degradation, imbalances, state-of-charge errors and offline components are taken off its installed energy.",
+      "aliases": [
+        "recoverable energy"
+      ]
+    },
+    {
+      "name": "Battery Overbuild",
+      "definition": "Energy capacity installed above the contracted or nameplate level so that a battery can still deliver its rating despite degradation, imbalances and offline components.",
+      "aliases": [
+        "storage overbuild"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "TWAICE",
+      "kind": "company"
+    },
+    {
+      "name": "Powin",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Lennart Hinrichs",
+      "kind": "person"
+    },
+    {
+      "name": "Wes Ashworth",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "TWAICE survey of battery storage professionals (heard as the Best Pro survey)",
+      "author": "TWAICE",
+      "at": "00:26:52"
+    },
+    {
+      "kind": "report",
+      "title": "Study of the causes of battery storage fires, done with EPRI (not named exactly on air)",
+      "author": "TWAICE and Electric Power Research Institute",
+      "at": "00:38:06"
+    }
+  ],
+  "open_questions": [
+    "Do the published EPRI and TWAICE results match the shares given on air (11% cell, 45% controls, about 43% balance of system), and how many incidents do they cover?",
+    "The show notes speak of millions of dollars in restored annual revenue, while Hinrichs says about $1 million a year. Which figure is right for the California site?",
+    "How much of the capacity lost across US batteries is recoverable through balancing and software, and how much is permanent?",
+    "What clauses make a battery long-term service agreement enforceable, and who checks them before financing?",
+    "How do toll buyers verify availability and cycling when the owner itself does not have the data?"
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "episode_id": "crossroads-infrastructure-2025-09-18-jp-morgan-chestnut-carbon-discuss-pioneering",
+  "one_liner": "JPMorgan and Chestnut Carbon explain how a $210 million project financing for US tree planting became bankable: a 25-year take-or-pay contract with Microsoft and tree growth modeled like wind or solar output.",
+  "summary": "Fuat Savas of JPMorgan and Greg Adams, CFO of Chestnut Carbon, describe the $210 million loan they closed, presented as the first commercial project financing for carbon removal credits. Chestnut, founded by the private equity firm Kimmeridge, buys marginal pasture and farmland in the US Southeast, plants trees on it and sells the resulting removal credits. The financed project covers 60,000 acres in several states. The lenders treated it as a new asset class but built it from familiar parts. Tree growth curves took the place of wind and solar data: decades of forestry records gave a known variance, from which the bank drew P90 curves to size the debt, with extra haircuts for unknown risks. Insurance and a technical adviser filled other gaps. The foundation was Microsoft's 25-year take-or-pay contract, which Adams compares to a power purchase agreement. Both guests say the spot market for credits is too young to finance against, because buyers still disagree on what counts as quality and permanence. Adams adds that trees need four and a half to five years before their carbon is worth measuring and certifying, so cash comes late while land is paid for up front. He argues that buyers care about reputation more than price, that few companies can copy Microsoft's in-house review team, and that developers must be open about needing a profit if they want bank and equity money. Savas expects copies with other investment-grade buyers or leased land, and possibly biomass with carbon capture, but he is not sure a first-of-a-kind direct air capture plant could be financed within a year.",
+  "why_it_matters": "It shows which parts of standard energy project finance carry over to carbon removal and which had to be invented. The key dependence is plain: without a long contract from a very strong buyer there was no loan, so the model spreads only as fast as other companies sign similar terms. Both guests are parties to the deal, and the credit price, loan terms and expected volumes were not disclosed.",
+  "signal": 4,
+  "pillars": [
+    "project-finance-development",
+    "environmental-markets"
+  ],
+  "guests": [
+    {
+      "name": "Greg Adams",
+      "role": "Chief Financial Officer",
+      "org": "Chestnut Carbon"
+    },
+    {
+      "name": "Fuat Savas",
+      "role": "Global Co-Head of Infrastructure Finance and Advisory",
+      "org": "JPMorgan Chase"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:09",
+      "title": "What Chestnut Carbon does",
+      "summary": "Forest management with family landowners and tree planting on owned land, with credits sold to buyers such as Microsoft."
+    },
+    {
+      "at": "00:03:12",
+      "title": "Measuring and issuing credits",
+      "summary": "Registry rules, third-party audits and why verification waits until trees are about five years old."
+    },
+    {
+      "at": "00:06:15",
+      "title": "Why the bank took the deal",
+      "summary": "JPMorgan wanted to help shape a new asset class and found a developer that met all its tests."
+    },
+    {
+      "at": "00:08:27",
+      "title": "Adapting project finance",
+      "summary": "Growth curves as the energy resource, P90 debt sizing, haircuts, contract flexibility and insurance."
+    },
+    {
+      "at": "00:12:43",
+      "title": "The Microsoft contract",
+      "summary": "Why a take-or-pay contract was essential while the spot market is still forming."
+    },
+    {
+      "at": "00:15:54",
+      "title": "The buyer pool and reputation",
+      "summary": "Other buyers are interested but find the market complicated and risky for their name."
+    },
+    {
+      "at": "00:19:05",
+      "title": "Can it be repeated",
+      "summary": "Likely next deals include other buyers, leased land and possibly other removal technologies."
+    },
+    {
+      "at": "00:21:12",
+      "title": "Outlook for the voluntary market",
+      "summary": "Capital is scarce, weaker developers are dropping out and buyers are moving toward quality."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Chestnut Carbon closed a $210 million project financing in 2025, presented as the first commercial one for carbon removal credits, to support tree planting on about 60,000 acres across several US states.",
+      "kind": "fact",
+      "speaker": "Natalie Boyer",
+      "at": "00:06:15",
+      "quote": "the first commercial project financing for carbon credits. It supports, like you said, Greg, a multi-state afforestation project across 60,000 acres of land",
+      "concepts": [
+        "Afforestation",
+        "Project Finance",
+        "Carbon Removal"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lenders can treat tree growth curves the way they treat wind speed or solar irradiance: historical forestry data gives a variance and confidence intervals, from which a P90 growth curve is used to size the debt.",
+      "kind": "mechanism",
+      "speaker": "Fuat Savas",
+      "at": "00:09:30",
+      "quote": "we knew the variance, and we could come up with P90 growth curves to then think about sizing debt",
+      "concepts": [
+        "P90 Output",
+        "Afforestation",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Beyond the statistical growth model, JPMorgan added haircuts for unknown risks, allowed some deviation in the contract without bringing down the project, and used insurance to cover remaining gaps.",
+      "kind": "mechanism",
+      "speaker": "Fuat Savas",
+      "at": "00:09:30",
+      "quote": "We layered on haircuts for the unknown unknowns, as we do in other asset classes",
+      "concepts": [
+        "Project Finance",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Microsoft's take-or-pay contract was a keystone of the financing, because spot prices for carbon credits are too immature to support long-dated debt while the market still debates quality, permanence and cost.",
+      "kind": "mechanism",
+      "speaker": "Fuat Savas",
+      "at": "00:13:48",
+      "quote": "the take or pay, off-take construct from Microsoft is uh really one of the pillars",
+      "concepts": [
+        "Bankability",
+        "Voluntary Carbon Market",
+        "Carbon Removal"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chestnut's contract with Microsoft runs 25 years and works much like a take-or-pay power purchase agreement with an investment-grade buyer, which is how the company sought power-sector borrowing costs.",
+      "kind": "fact",
+      "speaker": "Greg Adams",
+      "at": "00:14:53",
+      "quote": "that has that looks and smells like something like a PPA that's take or pay",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Bankability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "One-off carbon removal deals might take some merchant price risk, but that will not raise the billions of dollars the market needs to grow.",
+      "kind": "opinion",
+      "speaker": "Fuat Savas",
+      "at": "00:13:48",
+      "quote": "you could have one-off deals that take some merchant market risk, but it's not going to get you the billions of dollars",
+      "concepts": [
+        "Voluntary Carbon Market",
+        "Bankability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Newly planted trees in the US Southeast need about four and a half to five years before auditing and registering their carbon is worth the cost, so an afforestation project has no verified credits in its first years.",
+      "kind": "mechanism",
+      "speaker": "Greg Adams",
+      "at": "00:04:14",
+      "quote": "they need to be four and a half, five years old to really get critical scale",
+      "concepts": [
+        "Afforestation",
+        "Carbon Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chestnut buys its planting land outright, so it has a large early capital outlay and wants most of its cash flow under contract with investment-grade buyers to recover that cost.",
+      "kind": "mechanism",
+      "speaker": "Greg Adams",
+      "at": "00:15:54",
+      "quote": "we have the big capital outlay early on. We own that land fee simple",
+      "concepts": [
+        "Afforestation",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chestnut runs two businesses: improved forest management with family landowners in about 38 states, and tree planting on marginal pasture and farmland it owns in eight southeastern states.",
+      "kind": "fact",
+      "speaker": "Greg Adams",
+      "at": "00:02:09",
+      "quote": "we have land that we own for the forestation projects in eight states and counting",
+      "concepts": [
+        "Improved Forest Management",
+        "Afforestation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chestnut registers its planting projects with Gold Standard, which costs more and takes more work than other options, because it believes buyers such as Microsoft will pay for credits they see as higher quality.",
+      "kind": "fact",
+      "speaker": "Greg Adams",
+      "at": "00:03:12",
+      "quote": "it connotes a higher quality product that customers such as Microsoft are going to want to will pay for",
+      "concepts": [
+        "Carbon Credit",
+        "Voluntary Carbon Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Each carbon credit carries a unique identifier and is issued once and then retired, which is meant to prevent the same ton from being sold twice.",
+      "kind": "mechanism",
+      "speaker": "Greg Adams",
+      "at": "00:05:14",
+      "quote": "It has a unique identifier. And so it's issued and then retired and not resold",
+      "concepts": [
+        "Credit Retirement",
+        "Carbon Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large companies buying voluntary carbon credits risk their reputation far more than the purchase price, so confidence that a credit is genuine matters more to them than a small saving.",
+      "kind": "opinion",
+      "speaker": "Greg Adams",
+      "at": "00:18:01",
+      "quote": "the reputational damage to Microsoft is going to be so much greater than whatever price they paid",
+      "concepts": [
+        "Voluntary Carbon Market",
+        "Carbon Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microsoft can assess carbon projects because it has a large internal team, perhaps 15 or 20 people, which most companies cannot copy, so the market needs simpler ways for ordinary buyers to take part.",
+      "kind": "opinion",
+      "speaker": "Greg Adams",
+      "at": "00:16:55",
+      "quote": "we shouldn't have to have a market that just requires that level of kind of internal 15 or 20 people",
+      "concepts": [
+        "Voluntary Carbon Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "JPMorgan had seen other nature-based developers seek project finance, but Chestnut was the first with a credible team, strict quality standards and a bankable buyer contract together.",
+      "kind": "opinion",
+      "speaker": "Fuat Savas",
+      "at": "00:07:20",
+      "quote": "Chestnut was not the first company that wanted to project finance a nature-based solutions project",
+      "concepts": [
+        "Bankability",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Savas cites a statistic that 41% of globally listed companies have net zero targets as evidence of future demand for long-term bilateral carbon removal contracts. He does not name the source.",
+      "kind": "number",
+      "speaker": "Fuat Savas",
+      "at": "00:13:48",
+      "quote": "41% of global listed companies have net zero targets",
+      "concepts": [
+        "Carbon Removal",
+        "Voluntary Carbon Market"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Carbon developers that run for profit should tell customers they need a return, because without a clear profit model they will struggle to attract bank debt and equity, which has been scarce in the sector.",
+      "kind": "opinion",
+      "speaker": "Greg Adams",
+      "at": "00:21:12",
+      "quote": "not being afraid to explain to their customers they need to make money",
+      "concepts": [
+        "Voluntary Carbon Market",
+        "Development Capital"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The voluntary carbon market in 2025 is disorderly and many developers are running out of capital, while buyers move toward higher quality credits, which is thinning out the field of developers.",
+      "kind": "opinion",
+      "speaker": "Greg Adams",
+      "at": "00:22:27",
+      "quote": "There's a lot of folks that have been starved of capital or kind of running out of capital",
+      "concepts": [
+        "Voluntary Carbon Market"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Chestnut Carbon project financing",
+      "value": "210",
+      "unit": "million $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Greg Adams",
+      "at": "00:20:07"
+    },
+    {
+      "metric": "Area of the financed tree planting project",
+      "value": "60,000",
+      "unit": "acres",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Natalie Boyer",
+      "at": "00:06:15"
+    },
+    {
+      "metric": "Term of Microsoft's credit purchase contract",
+      "value": "25",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Greg Adams",
+      "at": "00:14:53"
+    },
+    {
+      "metric": "Period over which the contract obligates Chestnut, including growth before delivery",
+      "value": "effectively 30",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Greg Adams",
+      "at": "00:22:27"
+    },
+    {
+      "metric": "Tree age at first carbon verification",
+      "value": "4.5 to 5",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "US Southeast",
+      "speaker": "Greg Adams",
+      "at": "00:04:14"
+    },
+    {
+      "metric": "States where Chestnut works with forest landowners",
+      "value": "about 38",
+      "unit": "states",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Greg Adams",
+      "at": "00:02:09"
+    },
+    {
+      "metric": "States where Chestnut owns planting land",
+      "value": "8",
+      "unit": "states",
+      "as_of": "2025",
+      "region": "US Southeast",
+      "speaker": "Greg Adams",
+      "at": "00:02:09"
+    },
+    {
+      "metric": "Globally listed companies with net zero targets, source not named",
+      "value": "41",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Fuat Savas",
+      "at": "00:13:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Finance a new asset class by analogy",
+      "explanation": "List every risk, find the closest match in an asset class lenders already know, borrow its method, and apply extra haircuts, contract tolerance and insurance only where the analogy breaks.",
+      "speaker": "Fuat Savas",
+      "at": "00:08:27"
+    },
+    {
+      "name": "Contract first, spot later",
+      "explanation": "A young market starts on long contracts with strong buyers and takes more price risk as its spot market deepens. Adams compares carbon removal today with the power sector about 20 years ago.",
+      "speaker": "Greg Adams",
+      "at": "00:15:54"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "More project financings of tree planting for carbon credits will follow the Chestnut deal in the near future, in the US and abroad.",
+      "speaker": "Fuat Savas",
+      "at": "00:19:05",
+      "quote": "I believe that in the near future we will see more afforestation deals",
+      "deadline": null
+    },
+    {
+      "text": "Greenfield, first-of-a-kind direct air capture projects may not get project financing by September 2026; Savas says he is not sure they will.",
+      "speaker": "Fuat Savas",
+      "at": "00:20:07",
+      "quote": "I'm not sure that green fields, first of a kind, direct air capture projects are going to get financed in the next 12 months",
+      "deadline": "2026-09"
+    },
+    {
+      "text": "Chestnut Carbon will close further project financings after its first one.",
+      "speaker": "Fuat Savas",
+      "at": "00:08:27",
+      "quote": "It definitely won't be Chestnut's last financing",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How to approach a new asset class",
+      "position": "Much can be borrowed from power, LNG and other financed assets, so carbon removal need not be treated as wholly new.",
+      "against": "The assumption that a brand new space needs a brand new financing approach",
+      "speaker": "Greg Adams",
+      "at": "00:11:37"
+    }
+  ],
+  "concepts": [
+    "Afforestation",
+    "Project Finance",
+    "Carbon Removal",
+    "P90 Output",
+    "First-of-a-Kind Plant",
+    "Bankability",
+    "Voluntary Carbon Market",
+    "Power Purchase Agreement",
+    "Carbon Credit",
+    "Improved Forest Management",
+    "Credit Retirement",
+    "Development Capital",
+    "Direct Air Capture",
+    "Merchant Tail"
+  ],
+  "new_concepts": [
+    {
+      "name": "Afforestation",
+      "definition": "Planting trees on land that has no forest now, such as marginal pasture or farmland, to capture carbon that can be sold as removal credits.",
+      "aliases": [
+        "tree planting",
+        "afforestation project"
+      ]
+    },
+    {
+      "name": "Bankability",
+      "definition": "The quality of a project, set by its contracts, counterparties, data and risk cover, that lets lenders provide long-term debt against its cash flow.",
+      "aliases": [
+        "bankable project"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Chestnut Carbon",
+      "kind": "company"
+    },
+    {
+      "name": "JPMorgan Chase",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Kimmeridge",
+      "kind": "company"
+    },
+    {
+      "name": "Greg Adams",
+      "kind": "person"
+    },
+    {
+      "name": "Fuat Savas",
+      "kind": "person"
+    },
+    {
+      "name": "Natalie Boyer",
+      "kind": "person"
+    },
+    {
+      "name": "Gold Standard Foundation",
+      "kind": "organization"
+    },
+    {
+      "name": "CoBank",
+      "kind": "organization"
+    },
+    {
+      "name": "Bank of Montreal",
+      "kind": "company"
+    },
+    {
+      "name": "East West Bank",
+      "kind": "company"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What price per ton does Microsoft pay, and how many tons does the contract cover?",
+    "What haircut to the P90 growth curve and what debt level did the lenders accept?",
+    "Which risks did the insurance cover, for example fire, storms or reversal of stored carbon?",
+    "How does the project service its debt before the first credits are verified in year four or five?",
+    "Will lenders accept a buyer with a weaker credit rating than Microsoft, or land that is leased?",
+    "What is the source of the figure that 41% of listed companies have net zero targets?"
+  ]
+}

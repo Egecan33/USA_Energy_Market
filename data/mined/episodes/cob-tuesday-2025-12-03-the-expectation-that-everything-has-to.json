@@ -1,0 +1,410 @@
+{
+  "episode_id": "cob-tuesday-2025-12-03-the-expectation-that-everything-has-to",
+  "one_liner": "Economist Kruti Lehenbauer argues that panic hides the long-run trend, that the Fed should already be near 3%, and that official inflation measures miss how people now use electricity.",
+  "summary": "The show opens with a market review. Mike Bradley says crude trades just under $59 on an expected first-half 2026 surplus, a view so widely held that he is tempted to go the other way. OPEC+ paused output increases and wants third-party checks of members' sustainable capacity. Natural gas is near $5 on cold weather, while Lower 48 output jumped in a month and LNG exports neared 18 Bcf a day. Jeff Tillery notes that oilfield service shares rose about 15% last quarter while oil fell. The rest is general economics with Dr. Kruti Lehenbauer, a statistician and consultant. She says news works by hooks, which creates panic, and that a look at 25 or 50 years shows nothing unique. In her view the Fed raised rates irresponsibly, made the federal debt worse, and should have cut by quarter points to about 3% by now. Using supply and demand curves, she argues that high rates shrink output and government spending hides it. Tariffs, she says, raise costs in an import-dependent economy and so lift the real interest rate above the official one, but they are not a tax because buyers can refuse. When Bradley proposes watching the price at the plug instead of the price at the pump, she agrees and says the inflation basket is out of date; she would run a new measure beside the old one. She sees fear of AI job losses as a reaction to unfamiliar things, worries more about the quality of higher education, and wants a leaner government. She offers few figures, and the hosts seldom press her on the evidence.",
+  "why_it_matters": "For energy readers the useful part is short: the market snapshot of early December 2025, and the argument that electricity prices matter more to households than the inflation basket suggests. The macroeconomic claims are one consultant's opinions, stated with little evidence on air.",
+  "signal": 2,
+  "pillars": [
+    "oil-refined-products",
+    "natural-gas",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Kruti Lehenbauer",
+      "role": "Founder",
+      "org": "Analytics TX"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:13",
+      "title": "Market review: oil, gas and bonds",
+      "summary": "Bradley covers the oil surplus consensus, the OPEC+ meeting, $5 gas and the jump in gas production."
+    },
+    {
+      "at": "00:06:16",
+      "title": "Three themes for the next quarters",
+      "summary": "Tillery points to oilfield service shares, a sorting of new power technologies, and capital spending against customer rate pressure."
+    },
+    {
+      "at": "00:09:21",
+      "title": "Is the economy in a unique moment",
+      "summary": "Lehenbauer says attention-seeking news creates panic and that long trends look ordinary."
+    },
+    {
+      "at": "00:14:15",
+      "title": "Debt and interest rates",
+      "summary": "She blames rate increases and government spending for the debt and says rates should already be near 3%."
+    },
+    {
+      "at": "00:21:35",
+      "title": "Supply, demand and growth",
+      "summary": "A short lesson on aggregate supply and demand, productivity and why 2% growth is normal for a developed country."
+    },
+    {
+      "at": "00:31:48",
+      "title": "Tariffs",
+      "summary": "Tariffs raise the real interest rate, she says, but consumers can avoid them, so they are not a tax."
+    },
+    {
+      "at": "00:36:32",
+      "title": "Price at the plug and outdated inflation data",
+      "summary": "Bradley raises electricity inflation; Lehenbauer says the consumer basket and its weights are out of date."
+    },
+    {
+      "at": "00:51:18",
+      "title": "India as a partner",
+      "summary": "English, a savings culture and fast productivity growth make India a natural trade partner in her view."
+    },
+    {
+      "at": "00:53:45",
+      "title": "AI fears, household debt and leaner government",
+      "summary": "She compares AI fear with early air travel, criticizes 30-year debt and asks for a smaller government."
+    }
+  ],
+  "claims": [
+    {
+      "text": "WTI traded just under $59 a barrel in early December 2025, held down by an expected first-half 2026 surplus that estimates put between 1.5 and 4 million barrels a day.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:03:29",
+      "quote": "you've got estimates, you know, down in 1.5 million barrel surplus to as high as 4 million barrel surplus",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The view that oil would stay weak into 2026 was so widely shared that Bradley leaned the other way, though he expected a period of pain first.",
+      "kind": "opinion",
+      "speaker": "Michael Bradley",
+      "at": "00:03:29",
+      "quote": "anytime we see something very consensus, I tend to want to go the other way",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "OPEC+ paused output increases through the first quarter of 2026 and asked for third-party verification of members' maximum sustainable capacity as the reference for 2027 production baselines.",
+      "kind": "fact",
+      "speaker": "Michael Bradley",
+      "at": "00:04:32",
+      "quote": "they want to have third party verification of OPEC of OPEC members maximum sustainable capacity as a reference for the 2027 baseline production estimates",
+      "concepts": [
+        "Effective Spare Capacity",
+        "Required Production"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US Lower 48 natural gas production jumped by four or five Bcf a day in about a month, from 107 to 108 to a peak near 114, then settled near 112. Bradley does not know the source of the increase and guesses that producers responded to $5 gas.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:04:32",
+      "quote": "It spiked to as high as 114 BCF. Now we're back down to 112 BCF",
+      "concepts": [
+        "Dry Natural Gas Production"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Prompt US natural gas was near $5/MMBtu in early December 2025 because of cold weather, while the 12-month strip had barely moved from about $4.15 and storage was a little above average.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:04:32",
+      "quote": "the reason why gas is up at $5, the prompt price is because cold weather is upon us",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Oilfield service shares rise before earnings recover: Tillery says most of the sector's gains have historically come before earnings hit bottom, and its share index rose about 15% in a quarter when oil fell by almost double digits.",
+      "kind": "fact",
+      "speaker": "Jeff Tillery",
+      "at": "00:06:16",
+      "quote": "the vast majority of the the upside is achieved before earnings ever bottom",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Existing US power producers face demand growth and large investment opportunities on one side and cost inflation, project execution and customer rate pressure on the other, and it is open how investors will react.",
+      "kind": "opinion",
+      "speaker": "Jeff Tillery",
+      "at": "00:06:16",
+      "quote": "how do investors react to significant capex as it comes to fruition and projects have to be executed",
+      "concepts": [
+        "Load Growth",
+        "Energy Affordability",
+        "Capital Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lehenbauer says the Federal Reserve should have cut rates a quarter point at a time since March 2025 and should already be at about 3%, because it took about two years to raise them from under 2% to 4.5%.",
+      "kind": "opinion",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:20:04",
+      "quote": "since March by now we should have been down to maybe 3%",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Lehenbauer blames the growth of US federal debt on interest rate increases she calls irresponsible, together with government spending added by both parties.",
+      "kind": "opinion",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:13:10",
+      "quote": "there were some very irresponsible decisions made in raising the interest rates in a claim to combat inflation but actually has made the debt worse",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Tariffs raise manufacturing costs in a country that depends on certain critical imports, so the economy already faces a higher real interest rate than the official one; for Lehenbauer that is a reason to cut rates, not to wait.",
+      "kind": "mechanism",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:32:52",
+      "quote": "we are at a higher interest rate in real world than what the Fed is claiming it is doing",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Tariffs differ from a tax because buyers can choose alternatives: car buyers who faced higher prices moved to used cars, in Lehenbauer's example.",
+      "kind": "opinion",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:36:32",
+      "quote": "They're not buying new cars. There's a reason why the used car market has blown up",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "As households electrify, inflation should be judged by the price at the plug more than the price at the pump: oil and gasoline are low, but electricity prices, a smaller part of the index, are rising substantially.",
+      "kind": "opinion",
+      "speaker": "Michael Bradley",
+      "at": "00:37:42",
+      "quote": "we think we should look at price the plug rather than price at the pump",
+      "concepts": [
+        "Real Electricity Price",
+        "Electrification",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US consumer inflation basket has not kept up with how people live and use electricity. Lehenbauer says it still uses a base year of 1981 and relies on outdated weights, a statement nobody checks on air.",
+      "kind": "opinion",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:37:42",
+      "quote": "when we are still measuring inflation based on the numbers as the base year from 1981 we are doing everybody a huge disservice",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Lehenbauer ties rising natural gas prices to electric vehicle charging. She gives no data, and Bradley had put the same price rise down to cold weather earlier in the episode.",
+      "kind": "opinion",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:37:42",
+      "quote": "the electricity usage is no longer being used maybe for manufacturing in households as much as for charging cars",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A country can change its inflation measure without losing comparability by running the old and new measures side by side until the new one has enough history. Lehenbauer says India changed its basket this way.",
+      "kind": "mechanism",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:49:09",
+      "quote": "you maintain the current measure as you transition into the new measure",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fear of mass job loss from AI is far worse than the reality and will fade as people get used to the technology, in Lehenbauer's view, though she worries that declining higher education will weaken skilled labor.",
+      "kind": "opinion",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:53:45",
+      "quote": "I actually think that the fears are far worse than the reality",
+      "concepts": [],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "WTI crude oil price",
+      "value": "just under 59",
+      "unit": "$/bbl",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:03:29"
+    },
+    {
+      "metric": "Estimated global oil surplus, first half of 2026",
+      "value": "1.5 to 4",
+      "unit": "million bbl/d",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Michael Bradley",
+      "at": "00:03:29"
+    },
+    {
+      "metric": "Prompt US natural gas price",
+      "value": "almost 5",
+      "unit": "$/MMBtu",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:04:32"
+    },
+    {
+      "metric": "US natural gas 12-month strip",
+      "value": "around 4.15",
+      "unit": "$/MMBtu",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:04:32"
+    },
+    {
+      "metric": "Lower 48 natural gas production, recent peak",
+      "value": "114",
+      "unit": "Bcf/d",
+      "as_of": "2025-11",
+      "region": "Lower 48",
+      "speaker": "Michael Bradley",
+      "at": "00:04:32"
+    },
+    {
+      "metric": "Lower 48 natural gas production, latest",
+      "value": "112",
+      "unit": "Bcf/d",
+      "as_of": "2025-12",
+      "region": "Lower 48",
+      "speaker": "Michael Bradley",
+      "at": "00:04:32"
+    },
+    {
+      "metric": "US LNG exports",
+      "value": "almost 18",
+      "unit": "Bcf/d",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:06:16"
+    },
+    {
+      "metric": "Oilfield services share index change over last quarter",
+      "value": "up 15",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jeff Tillery",
+      "at": "00:06:16"
+    },
+    {
+      "metric": "Policy rate Lehenbauer says the Fed should have reached",
+      "value": "maybe 3",
+      "unit": "percent",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:20:04"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Look at the long trend before reacting",
+      "explanation": "News is written to hook attention. Pull the public data for employment, growth and prices over decades, see the trend, and only then decide whether today's position is worth worrying about.",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:18:53"
+    },
+    {
+      "name": "Price at the plug, not price at the pump",
+      "explanation": "When households and industry electrify, cheap gasoline says less about living costs than the electricity price does, even though electricity has a smaller weight in the index.",
+      "speaker": "Michael Bradley",
+      "at": "00:37:42"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "An oil surplus in the first half of 2026 will keep a lid on crude oil prices.",
+      "speaker": "Michael Bradley",
+      "at": "00:03:29",
+      "quote": "There's going to be a surplus that's going to keep a lid on crude oil prices",
+      "deadline": "2026-06"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Holding rates because of tariffs",
+      "position": "Tariffs already raise the real interest rate, so the Fed should have cut instead of waiting.",
+      "against": "The argument, put by the host as the Fed's reason for going slower, that tariffs could add to inflation",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:32:52"
+    },
+    {
+      "topic": "Changing the inflation measure",
+      "position": "The basket and weights should be rebuilt, with both measures run in parallel for a time.",
+      "against": "Economists who say a change would destroy consistency over time",
+      "speaker": "Kruti Lehenbauer",
+      "at": "00:49:09"
+    }
+  ],
+  "concepts": [
+    "Dry Natural Gas Production",
+    "Effective Spare Capacity",
+    "Required Production",
+    "Liquefied Natural Gas",
+    "Real Electricity Price",
+    "Energy Affordability",
+    "Electrification",
+    "Electric Vehicle Charging Load",
+    "Load Growth"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "OPEC+",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Reserve",
+      "kind": "agency"
+    },
+    {
+      "name": "West Texas Intermediate",
+      "kind": "market"
+    },
+    {
+      "name": "Henry Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Kruti Lehenbauer",
+      "kind": "person"
+    },
+    {
+      "name": "Analytics TX",
+      "kind": "company"
+    },
+    {
+      "name": "Kevin Hassett",
+      "kind": "person"
+    },
+    {
+      "name": "Veriten",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Joan Robinson's articles answering Keynes on the long run",
+      "author": "Joan Robinson",
+      "at": "00:11:56"
+    }
+  ],
+  "open_questions": [
+    "What drove the jump of four to five Bcf a day in Lower 48 gas production within one month?",
+    "How much weight does electricity carry in the consumer price index, and which base period does the index use? Lehenbauer's 1981 figure needs a check.",
+    "Do the 2027 OPEC+ baselines change once members' sustainable capacity is verified by a third party?",
+    "How will utility and power producer shares react if large investment plans meet customer rate pressure?",
+    "The audio gives an oil surplus of 1.5 to 4 million barrels a day, the show notes about 2 to 4 million. Which estimates stand behind each range?"
+  ]
+}

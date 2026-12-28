@@ -1,0 +1,668 @@
+{
+  "episode_id": "solar-maverick-2026-04-23-smp-277-energy-storage-explained-from",
+  "one_liner": "Storage veteran Marek Kubik argues lithium-ion now owns daily shifting up to about 10 to 12 hours, so longer-duration technologies must compete with rarely run gas plants, not with batteries.",
+  "summary": "Marek Kubik, part of the founding team at Fluence and now working on storage in the Middle East, tells Benoy Thanjan how grid batteries moved from a niche service to bulk energy shifting. Batteries follow Wright's law: costs fall roughly 20 to 30% for each doubling of output. When they cost over $2,000/kWh, only 15 to 20 minute systems made sense, and they earned their keep in fast frequency services that let thermal plants run more efficiently. Today 10 to 12 hour batteries are being built in certain markets. He adds a geographic use: a long-duration battery at a solar site can fill the same power line day and night instead of requiring a bigger one. Asked about the grid in 20 to 30 years, he is cautious, but expects solar plus 8 to 10 hours of storage to reach 90 to 95%, maybe 99%, of reliable supply in sunny regions. Windy northern Europe is harder because its lulls last days. He would let gas cover the last few percent on cost grounds, since e-fuels are still expensive. Nuclear has a structural investor problem of long, risky construction, though closing running plants is foolish. On technologies, he maps storage by duration and cycles. Lithium-ion has pushed pumped hydro's competitive range from above four hours to about ten or more, flow batteries have been squeezed out by upfront cost, and compressed air and similar mechanical storage start to win around 12 to 14 hours. Sodium-ion interests him most, as a hedge against lithium price spikes and possibly a cheaper successor, although its cells still cost more today. He closes on larger stationary-only cells, passive systems without cooling, and the Iran conflict, which strengthens the case for fuel-free power while raising the cost of Chinese-made equipment.",
+  "why_it_matters": "It gives a usable rule for sorting storage proposals: ask how long and how often the asset cycles before asking which chemistry it uses. On Kubik's account the eight to ten hour space is already lithium territory, so a pitch for multi-day storage should be tested against a gas peaker's cost rather than a battery's. The figures are his own spoken estimates with no source given, and he has built his career in battery storage, first at Fluence and now at NEOM's ENOWA.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "transmission-interconnection",
+    "grid-fundamentals"
+  ],
+  "guests": [
+    {
+      "name": "Marek Kubik",
+      "role": "Energy storage lead at ENOWA (NEOM); part of the founding team at Fluence",
+      "org": "ENOWA"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:10",
+      "title": "Why storage looked inevitable in 2009",
+      "summary": "Kubik came from renewable integration research and saw batteries as a factory-made technology that would follow solar down the cost curve."
+    },
+    {
+      "at": "00:07:34",
+      "title": "Wright's law and early uses",
+      "summary": "Costs fall about 20 to 30% per doubling of output; early short batteries served frequency because they respond in milliseconds."
+    },
+    {
+      "at": "00:12:57",
+      "title": "Batteries instead of power lines",
+      "summary": "A long-duration battery at a solar site can raise the use of an existing line and defer new transmission."
+    },
+    {
+      "at": "00:17:26",
+      "title": "The grid in 20 to 30 years",
+      "summary": "Sunny regions run mostly on solar and long-duration batteries, with gas or e-fuels covering the last few percent."
+    },
+    {
+      "at": "00:23:51",
+      "title": "The three Ds and e-fuels",
+      "summary": "Decarbonized, decentralized and digitized systems, and why green hydrogen is still dearer than fossil-based hydrogen."
+    },
+    {
+      "at": "00:29:27",
+      "title": "Nuclear's structural problem",
+      "summary": "Long construction, overrun risk and late payback deter private money; existing plants should keep running."
+    },
+    {
+      "at": "00:33:49",
+      "title": "Lithium-ion's spread and sodium-ion",
+      "summary": "The 2022 lithium price spike started the search for alternatives; sodium-ion is the most interesting drop-in replacement."
+    },
+    {
+      "at": "00:41:16",
+      "title": "The duration and cycling map",
+      "summary": "Where lithium-ion, pumped hydro, compressed air, iron-air, flow batteries and flywheels each fit."
+    },
+    {
+      "at": "00:47:47",
+      "title": "Specialized cells, modular products and passive design",
+      "summary": "Stationary storage is moving away from vehicle cells toward larger formats, modular blocks and possibly no active cooling."
+    },
+    {
+      "at": "00:51:01",
+      "title": "The Iran conflict and storage",
+      "summary": "A fuel shock helps the case for storage while indirectly raising the cost of Chinese-made equipment."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Lithium-ion batteries now make up about half of the world's grid storage by power, level with pumped hydro, so the often repeated figure that pumped hydro is 90% of storage is out of date. Measured in energy, pumped hydro is still ahead.",
+      "kind": "number",
+      "speaker": "Marek Kubik",
+      "at": "00:41:16",
+      "quote": "lithium ion batteries are now 50% by power of all the world's stored energy on the grid",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery costs follow Wright's law: plotted on logarithmic scales, price falls roughly 20 to 30% for every doubling of production, though estimates of the exact rate differ.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:08:34",
+      "quote": "it's somewhere around a 20 to 30 percent decline for every doubling of production",
+      "concepts": [
+        "Learning Rate",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid batteries cost more than $2,000/kWh over 15 years ago, so projects were limited to 15 to 20 minutes of duration, yet they still paid off in fast frequency services because they let thermal plants run at higher, more efficient output.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:10:37",
+      "quote": "batteries were over $2,000 a kilowatt-hour, right? The cost was massively higher than it is today",
+      "concepts": [
+        "Ancillary Service",
+        "Battery Energy Storage System",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries suit frequency control better than fossil plants because they move from zero to full output in milliseconds, have no minimum generation level and can charge as well as discharge, while a coal plant may need hours to warm up and minutes to change output.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:10:37",
+      "quote": "You can switch it on from zero to a hundred in milliseconds",
+      "concepts": [
+        "Ancillary Service",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries of 10 to 12 hours are now economical and being built in certain markets, mainly for moving solar output from day to night, and Kubik says the Middle East can do this at a cost competitive with thermal or nuclear generation.",
+      "kind": "fact",
+      "speaker": "Marek Kubik",
+      "at": "00:11:39",
+      "quote": "we're now starting to see 10, 11, 12-hour batteries in certain markets be economical and be built",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Energy Arbitrage",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Placing a long-duration battery at a solar site can raise use of the existing power line from about 30 to 40% to near 100%, because the battery exports after sunset. The effect is weaker for wind, whose output is less predictable.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:15:05",
+      "quote": "It can go up from somewhere around 30, 40% usage if you just had the solar power line and the demand to near 100%",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Hybrid Power Plant",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even when storage cannot replace a new power line, pushing the line back five or ten years has real value because the capital can be invested elsewhere in the meantime.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:15:05",
+      "quote": "maybe you can push it back five or ten years",
+      "concepts": [
+        "Non-Wires Alternative"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In sunny regions such as the southern US, the Middle East, North Africa and India, solar plus about 8 to 10 hours of storage can reliably deliver 90 to 95%, maybe 99%, of power over the long term, because the gap is mainly day to night.",
+      "kind": "forecast",
+      "speaker": "Marek Kubik",
+      "at": "00:19:30",
+      "quote": "you can get to sort of 90, 95, maybe even 99% power delivery, reliable power delivery over the long term with just sort of eight, 10 hours of storage plus PV",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wind-driven systems such as northern Europe's are harder to firm than solar-driven ones, because they face multi-day lulls and need multi-day storage rather than day-to-night shifting.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:19:30",
+      "quote": "in northern Europe, you have a lot of wind power and you need really multi-day storage to solve that",
+      "concepts": [
+        "Multi-Day Storage",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "On cost alone, the last few percent of a near-100% renewable system is best covered by natural gas plants that run sparingly; the overbuild of solar and storage needed to avoid that is very difficult, and e-fuels such as green hydrogen are the likely route only if zero emissions is the goal.",
+      "kind": "opinion",
+      "speaker": "Marek Kubik",
+      "at": "00:21:44",
+      "quote": "the last 5%, the amount you have to overbuild storage and solar to do it on a purist basis is very difficult",
+      "concepts": [
+        "Multi-Day Storage",
+        "Green Hydrogen"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Multi-day storage should be compared with the incumbent fossil plant that runs less and less often, not with batteries, because above daily shifting the default way to fill gaps is peaking generation.",
+      "kind": "opinion",
+      "speaker": "Marek Kubik",
+      "at": "00:21:44",
+      "quote": "it's more competing with the incumbent fossil fuel, which will run less and less often like a gas plant",
+      "concepts": [
+        "Multi-Day Storage",
+        "Iron-Air Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Green hydrogen costs more to make than hydrogen from fossil fuel processes, which is why it is not yet a cheap way to cover the last few percent of a renewable system.",
+      "kind": "fact",
+      "speaker": "Marek Kubik",
+      "at": "00:27:04",
+      "quote": "to make green hydrogen is currently more expensive than to make gray or black hydrogen",
+      "concepts": [
+        "Green Hydrogen"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New nuclear lacks what private investors want, a good return, low risk and fast payback, because capital is locked up through long, overrun-prone construction, while solar, wind and batteries start earning in one to two years.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:30:41",
+      "quote": "good return on investment, low risk, and fast payback. And you don't really have any of those things with nuclear",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors could fix nuclear's construction problem through factory standardization, but they were described as a few years away in 2009 and still are in 2026.",
+      "kind": "opinion",
+      "speaker": "Marek Kubik",
+      "at": "00:31:46",
+      "quote": "that was back in 2009, and now we're we're in 2026 and it's still a few years away",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shutting nuclear plants that already run is a mistake: Germany's closures, in Kubik's view, created a massive exposure to Russian gas and oil because something had to fill the gap.",
+      "kind": "opinion",
+      "speaker": "Marek Kubik",
+      "at": "00:32:47",
+      "quote": "if you have it running, it's very foolish to switch it off",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lithium-ion's cost-competitive range has moved from about four hours to roughly 10 to 12 hours, pushing pumped hydro out to longer durations.",
+      "kind": "fact",
+      "speaker": "Marek Kubik",
+      "at": "00:41:16",
+      "quote": "So now it used to be above four hours. Now it's kind of above 10, 11, 12 hours, this boundary",
+      "concepts": [
+        "Levelized Cost of Storage",
+        "Storage Duration",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Buyers could get about three times more batteries for the same money in 2025 than at the 2022 price peak. Kubik says the comparison is partly cherry-picked because prices had spiked in 2022.",
+      "kind": "number",
+      "speaker": "Marek Kubik",
+      "at": "00:37:09",
+      "quote": "So you could buy three times more batteries today or in 2025 than you could in 2022",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most uses for long-duration storage, defined as eight hours or more, are daily: an eight to ten hour battery is roughly what it takes to carry solar through the night, so falling lithium-ion costs solved the most important part of the problem.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:35:57",
+      "quote": "most of the use cases for long duration energy storage, which is defined as eight plus hours, are actually daily storage",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lithium is abundant and is not a rare earth; the main price risk for lithium-ion batteries is that extraction cannot scale fast enough to meet demand, which causes a price spike like the one in 2022.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:38:14",
+      "quote": "you just can't scale up production quickly enough to meet the demand, and that leads to a price spike",
+      "concepts": [
+        "Critical Mineral",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sodium-ion caps the damage a lithium price spike can do, because its raw materials are globally abundant and buyers now have something to switch to, which they lacked in 2022.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:39:14",
+      "quote": "if lithium prices spike, they can't spike very much anymore before you'll start switching",
+      "concepts": [
+        "Sodium-Ion Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sodium-ion cells were still more expensive than lithium-ion cells in early 2026 and store less energy per volume and weight, although their material cost floor is theoretically lower if production scales up.",
+      "kind": "fact",
+      "speaker": "Marek Kubik",
+      "at": "00:40:16",
+      "quote": "The cell is still more expensive today at a cell level than the lithium ion",
+      "concepts": [
+        "Sodium-Ion Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Compressed air, liquid air and gravity storage start to have the lowest levelized cost at about 12 to 14 hours, and more of their parts can be factory made than in pumped hydro, which needs suitable geology and slow civil works.",
+      "kind": "fact",
+      "speaker": "Marek Kubik",
+      "at": "00:44:28",
+      "quote": "when you get to about this 12, 14 hour space, you're starting to see those technologies be the most cost effective form of storage",
+      "concepts": [
+        "Compressed Air Energy Storage",
+        "Levelized Cost of Storage",
+        "Pumped Storage Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Very long storage is hard to make pay because duration limits cycling: a 24-hour battery needs at least 24 hours to discharge and 24 to recharge, so it can do no more than half a cycle a day.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:44:28",
+      "quote": "If you have a 24-hour battery, you can't cycle more than half of a cycle a day",
+      "concepts": [
+        "Multi-Day Storage",
+        "Levelized Cost of Storage",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Flow batteries have been squeezed out of the market: their near-zero degradation helps most in high-cycle use, but it does not offset an upfront cost several times that of lithium-ion.",
+      "kind": "opinion",
+      "speaker": "Marek Kubik",
+      "at": "00:45:32",
+      "quote": "that degradation advantage just isn't enough to offset the physical cost of the system",
+      "concepts": [
+        "Flow Battery",
+        "Cycle Aging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Stationary storage is moving away from electric-vehicle cells toward larger-format cells that are worse at high-power cycling but may bring cost and density benefits at six to ten hours.",
+      "kind": "fact",
+      "speaker": "Marek Kubik",
+      "at": "00:48:49",
+      "quote": "these lot larger format cells potentially bring a lot of cost benefits and density benefits to the system",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sodium-ion batteries tolerate a much wider temperature range than lithium-ion, which suppliers want kept near 25 degrees, so they could allow passive systems without heating or cooling equipment that can fail and needs maintenance.",
+      "kind": "mechanism",
+      "speaker": "Marek Kubik",
+      "at": "00:50:00",
+      "quote": "sodium iron batteries have a much wider temperature range they can operate in",
+      "concepts": [
+        "Sodium-Ion Battery",
+        "Cycle Aging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2026 Iran conflict cuts both ways for storage: it shows the value of power that needs no shipped fuel, but it raises input costs for China, which imports Middle East fuel, and so probably raises battery project costs if it continues.",
+      "kind": "opinion",
+      "speaker": "Marek Kubik",
+      "at": "00:52:18",
+      "quote": "that means battery projects are probably, if this you know continues, going to get more expensive in an indirect sense",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Lithium-ion share of world grid storage by power",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Marek Kubik",
+      "at": "00:41:16"
+    },
+    {
+      "metric": "Battery cost decline per doubling of production",
+      "value": "20 to 30",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Marek Kubik",
+      "at": "00:08:34"
+    },
+    {
+      "metric": "Battery cost more than 15 years ago",
+      "value": "over 2,000",
+      "unit": "$/kWh",
+      "as_of": null,
+      "region": null,
+      "speaker": "Marek Kubik",
+      "at": "00:10:37"
+    },
+    {
+      "metric": "Affordable battery duration in the early market",
+      "value": "15 to 20",
+      "unit": "minutes",
+      "as_of": null,
+      "region": null,
+      "speaker": "Marek Kubik",
+      "at": "00:10:37"
+    },
+    {
+      "metric": "Battery durations now being built in certain markets",
+      "value": "10 to 12",
+      "unit": "hours",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Marek Kubik",
+      "at": "00:11:39"
+    },
+    {
+      "metric": "Power line use with solar alone, against near 100% with a long-duration battery",
+      "value": "30 to 40",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Marek Kubik",
+      "at": "00:15:05"
+    },
+    {
+      "metric": "Storage needed with overbuilt solar for 90 to 99% supply in sunny regions",
+      "value": "8 to 10",
+      "unit": "hours",
+      "as_of": null,
+      "region": "Sunny regions",
+      "speaker": "Marek Kubik",
+      "at": "00:19:30"
+    },
+    {
+      "metric": "Batteries purchasable for the same money, 2025 against the 2022 price peak",
+      "value": "3",
+      "unit": "times",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Marek Kubik",
+      "at": "00:37:09"
+    },
+    {
+      "metric": "Duration where compressed air and similar storage become cheapest",
+      "value": "12 to 14",
+      "unit": "hours",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Marek Kubik",
+      "at": "00:44:28"
+    },
+    {
+      "metric": "Duration where pumped hydro becomes cost competitive",
+      "value": "8 to 12",
+      "unit": "hours",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Marek Kubik",
+      "at": "00:43:18"
+    },
+    {
+      "metric": "Lithium-ion's old competitive limit",
+      "value": "4 hours and 1 to 2 cycles per day",
+      "unit": null,
+      "as_of": null,
+      "region": null,
+      "speaker": "Marek Kubik",
+      "at": "00:34:54"
+    },
+    {
+      "metric": "Operating temperature lithium-ion batteries are kept at",
+      "value": "about 25",
+      "unit": "degrees",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Marek Kubik",
+      "at": "00:50:00"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Map storage by duration and cycles",
+      "explanation": "Plot storage technologies on two axes, how long they store and how often they cycle. Each technology has a sweet spot with the lowest levelized cost, and the two axes constrain each other because a long-duration asset cannot cycle often.",
+      "speaker": "Marek Kubik",
+      "at": "00:34:54"
+    },
+    {
+      "name": "Pick the right competitor",
+      "explanation": "Up to daily shifting, compare a storage technology with lithium-ion. Beyond that, compare it with the plant that fills rare gaps today, usually a gas peaker, because that is what it has to beat.",
+      "speaker": "Marek Kubik",
+      "at": "00:45:32"
+    },
+    {
+      "name": "Lead by cost, not by ideology",
+      "explanation": "Ask first whether the goal is zero emissions at any cost or the cheapest system. Cost optimization gets most of the way to renewables by itself, and the last few percent becomes a separate choice.",
+      "speaker": "Marek Kubik",
+      "at": "00:28:11"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Lithium-ion batteries will overtake pumped hydro in stored energy worldwide, as they already have in power, within four to five years of April 2026.",
+      "speaker": "Marek Kubik",
+      "at": "00:41:16",
+      "quote": "On energy, it's still hydro is ahead, but it's again going to be overtaken in a within the next four, five years",
+      "deadline": "2031"
+    },
+    {
+      "text": "Annual battery use in stationary storage will at some point exceed use in electric vehicles.",
+      "speaker": "Marek Kubik",
+      "at": "00:06:19",
+      "quote": "at some point it will overtake the EV applications",
+      "deadline": null
+    },
+    {
+      "text": "Over a 20 to 30 year horizon most markets will likely stop at around 95% clean supply rather than pay for the last 5%.",
+      "speaker": "Marek Kubik",
+      "at": "00:21:44",
+      "quote": "I think what we're likely to do in most markets is stop around that 95% level",
+      "deadline": "2056"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Pumped hydro's share of grid storage",
+      "position": "The 90% figure was true about five years ago but is wrong now; batteries are about half of the total by power.",
+      "against": "The commonly cited statistic that pumped hydro is over 90% of world storage capacity",
+      "speaker": "Marek Kubik",
+      "at": "00:41:16"
+    },
+    {
+      "topic": "Lithium-ion beyond four hours",
+      "position": "Falling cell costs have made lithium-ion very hard to displace even at eight to ten hours.",
+      "against": "The strong narrative of a few years ago that storage above four hours would not be lithium-ion",
+      "speaker": "Marek Kubik",
+      "at": "00:34:54"
+    },
+    {
+      "topic": "Reliability of high-renewable grids",
+      "position": "The stability problems are real but solvable by pairing technologies, and the system can be as reliable or more so.",
+      "against": "The incumbent power industry, which he says has not always agreed",
+      "speaker": "Marek Kubik",
+      "at": "00:22:44"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Pumped Storage Hydropower",
+    "Learning Rate",
+    "Ancillary Service",
+    "Storage Duration",
+    "Long-Duration Energy Storage",
+    "Energy Arbitrage",
+    "Hybrid Power Plant",
+    "Non-Wires Alternative",
+    "Multi-Day Storage",
+    "Green Hydrogen",
+    "Iron-Air Battery",
+    "Small Modular Reactor",
+    "Levelized Cost of Storage",
+    "Critical Mineral",
+    "Sodium-Ion Battery",
+    "Compressed Air Energy Storage",
+    "Flow Battery",
+    "Cycle Aging",
+    "Grid-Forming Inverter",
+    "Virtual Inertia",
+    "Ride-Through",
+    "Levelized Cost of Energy"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "A set of solutions, such as storage placed at a generation site, used to avoid or defer building new power lines or to raise the use of existing ones.",
+      "aliases": [
+        "NWA",
+        "non-wires alternatives"
+      ]
+    },
+    {
+      "name": "Flow Battery",
+      "definition": "A battery with very low degradation from cycling, suited to frequent use, whose upfront cost has kept it from competing widely with lithium-ion.",
+      "aliases": [
+        "flow batteries",
+        "redox flow battery"
+      ]
+    },
+    {
+      "name": "Green Hydrogen",
+      "definition": "Hydrogen made in an electrolyzer with electricity from clean sources such as wind and solar, so that no carbon is emitted in making or burning it.",
+      "aliases": [
+        "renewable hydrogen"
+      ]
+    },
+    {
+      "name": "Critical Mineral",
+      "definition": "A raw material such as lithium whose supply is important and may not scale quickly enough to meet demand.",
+      "aliases": [
+        "critical minerals"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Marek Kubik",
+      "kind": "person"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "kind": "person"
+    },
+    {
+      "name": "Fluence Energy",
+      "kind": "company"
+    },
+    {
+      "name": "ENOWA",
+      "kind": "company"
+    },
+    {
+      "name": "Reneu Energy",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Soliverse podcast interview with Marek Kubik (name as transcribed)",
+      "author": null,
+      "at": "00:03:09"
+    }
+  ],
+  "open_questions": [
+    "What dataset supports the claim that batteries passed pumped hydro in power worldwide in 2025, and how is power counted?",
+    "At what annual production volume would sodium-ion cells become cheaper than lithium-ion cells?",
+    "How much solar overbuild does the 90 to 99% range assume with 8 to 10 hours of storage, and at what cost?",
+    "Can iron-air or compressed air beat a rarely run gas peaker on total cost in any market today?",
+    "Will passive sodium-ion systems without cooling prove reliable in desert or very cold sites?"
+  ]
+}

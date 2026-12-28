@@ -1,0 +1,249 @@
+{
+  "episode_id": "politico-energy-2023-10-17-inside-pjms-new-plan-to-keep",
+  "one_liner": "PJM's October 2023 plan would credit every power plant, gas included, by how it really performs, which won broad support, while its limit on penalties for plants that fail to show up drew objections.",
+  "summary": "POLITICO's Catherine Morehouse explains the capacity market filing that PJM, the largest US grid operator, made in October 2023. The trigger was Winter Storm Elliott in 2022, one of several winter events that pushed the grid close to outages. Clean energy groups had long argued that power markets overvalue natural gas plants, which often failed to run when needed although they were paid to be available. The plan assigns each resource a capacity value based on its performance over the year. Coal and nuclear, which perform well all year, get higher values. Gas is marked down for the first time, and wind and solar might also get less. Support came from groups that rarely agree. Clean energy advocates thought it unfair that only wind and solar had been put through this test, and plant owners saw a more accurate forecast of what will be available and hoped to avoid a repeat of the penalties. Those penalties are the disputed part. PJM fined owners $1.8 billion after Elliott, a settlement cut about $600 million, and PJM now wants to limit how often a plant can be penalized. Environmental groups say that weakens the reason to perform, and the independent market monitor says the penalty model has already proved ineffective. Wider reform may follow, and Morehouse describes a seasonal version in which gas and solar would be worth less in winter and wind much more. The episode ends with a news item on a possible easing of US oil sanctions on Venezuela.",
+  "why_it_matters": "It records the start of the accreditation change in PJM: gas plants would lose capacity value for poor performance, a test that wind and solar already faced. That affects what each type of plant is paid. It also shows the trade in the filing, with stricter counting beforehand and softer penalties afterward. This is a short news interview about a proposal, so the final rule should be checked elsewhere. The episode is sponsored by Chevron.",
+  "signal": 3,
+  "pillars": [
+    "capacity-adequacy",
+    "regional-markets",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Catherine Morehouse",
+      "role": "Energy reporter",
+      "org": "POLITICO"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "The plan and why it came",
+      "summary": "Winter Storm Elliott and repeated gas plant failures led PJM to change how it values capacity."
+    },
+    {
+      "at": "00:03:11",
+      "title": "An unusual coalition of support",
+      "summary": "Clean energy groups wanted gas judged by the same test, and plant owners wanted a fairer forecast and fewer fines."
+    },
+    {
+      "at": "00:04:14",
+      "title": "The penalty dispute",
+      "summary": "PJM would limit how often plants can be penalized, against objections from environmental groups and the market monitor."
+    },
+    {
+      "at": "00:06:23",
+      "title": "Toward seasonal accreditation",
+      "summary": "A seasonal model would lower winter values for gas and solar and raise them for wind."
+    },
+    {
+      "at": "00:06:23",
+      "title": "News item on Venezuela",
+      "summary": "The Washington Post reported a deal to ease oil sanctions in return for a monitored election."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM's October 2023 proposal gives every resource a capacity value based on its performance across the year: coal and nuclear get higher accreditation, gas is lower for the first time, and wind and solar might also be lower.",
+      "kind": "mechanism",
+      "speaker": "Catherine Morehouse",
+      "at": "00:02:08",
+      "quote": "it essentially assigns a capacity value to that resource based on its performance throughout the year",
+      "concepts": [
+        "Capacity Accreditation",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas plants have repeatedly failed to run during major winter storms despite being committed in PJM's capacity market, which clean energy groups say had not been adequately addressed.",
+      "kind": "fact",
+      "speaker": "Catherine Morehouse",
+      "at": "00:02:08",
+      "quote": "were not showing up when called upon, despite being committed to this capacity market",
+      "concepts": [
+        "Capacity Market",
+        "Correlated Failure",
+        "Capacity Accreditation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clean energy groups backed PJM's plan although it may lower payments to solar, because wind and solar already went through accreditation while the shortfalls of gas plants were ignored.",
+      "kind": "opinion",
+      "speaker": "Catherine Morehouse",
+      "at": "00:03:11",
+      "quote": "ignoring some of the shortfalls of natural gas fire plants",
+      "concepts": [
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power plant owners backed the plan as a fairer and more accurate forecast of available capacity, and because they did not want a repeat of the fines that followed Winter Storm Elliott.",
+      "kind": "opinion",
+      "speaker": "Catherine Morehouse",
+      "at": "00:03:11",
+      "quote": "folks don't want a repeat of what happened last year when a lot of gas plant owners were penalized",
+      "concepts": [
+        "Capacity Accreditation",
+        "Capacity Performance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM levied $1.8 billion in penalties on power plant owners after Winter Storm Elliott in 2022, and a later settlement reduced them by about $600 million.",
+      "kind": "number",
+      "speaker": "Catherine Morehouse",
+      "at": "00:04:14",
+      "quote": "PJM levied 1.8 billion dollars in fines against power plant owners",
+      "concepts": [
+        "Capacity Performance",
+        "Performance Shortfall"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM proposed limiting how often generators can be penalized, to lower the risk that one event causes a plant owner serious financial loss.",
+      "kind": "mechanism",
+      "speaker": "Catherine Morehouse",
+      "at": "00:05:18",
+      "quote": "what PJM is proposing is to limit how often generators can be penalized",
+      "concepts": [
+        "Capacity Performance",
+        "Stop-Loss Limit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Environmental groups fear that limited penalties weaken the motive to perform, and PJM's independent market monitor calls the penalty model ineffective because it did not prevent the outages during Winter Storm Elliott.",
+      "kind": "opinion",
+      "speaker": "Catherine Morehouse",
+      "at": "00:05:18",
+      "quote": "a penalty model that he says is clearly ineffective",
+      "concepts": [
+        "Capacity Performance",
+        "Independent Market Monitor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under a seasonal model that PJM might consider later, gas and solar could be credited with less in winter and onshore and offshore wind with much more, while nuclear and coal would stay about the same.",
+      "kind": "mechanism",
+      "speaker": "Catherine Morehouse",
+      "at": "00:06:23",
+      "quote": "under a seasonal model, you would see a much different accreditation of resources",
+      "concepts": [
+        "Capacity Accreditation",
+        "Seasonal Capacity Product"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Washington Post reported in October 2023 that the Biden administration was expected to ease oil sanctions on Venezuela in return for an internationally monitored presidential election.",
+      "kind": "fact",
+      "speaker": "Nirmal Mulaikal",
+      "at": "00:06:23",
+      "quote": "ease the sanctions the United States placed on the country's oil industry",
+      "concepts": [
+        "Oil Sanctions"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM penalties on generators after Winter Storm Elliott",
+      "value": "1.8",
+      "unit": "$ billion",
+      "as_of": "2022",
+      "region": "PJM",
+      "speaker": "Catherine Morehouse",
+      "at": "00:04:14"
+    },
+    {
+      "metric": "Reduction in those penalties under a settlement",
+      "value": "about 600",
+      "unit": "$ million",
+      "as_of": "2023",
+      "region": "PJM",
+      "speaker": "Catherine Morehouse",
+      "at": "00:04:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Count honestly first, punish less later",
+      "explanation": "A capacity market can protect reliability by crediting plants accurately in advance or by fining them after a failure. PJM's plan leans on the first and eases the second, which leaves open what motivates a plant on the day. The contrast is drawn from Morehouse's account and is not her wording.",
+      "speaker": "Catherine Morehouse",
+      "at": "00:05:18"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Limits on performance penalties",
+      "position": "PJM's case: penalties need a limit so that a single event does not cause a plant owner serious financial loss.",
+      "against": "Environmental groups, who fear weaker motivation, and the independent market monitor, who thinks the penalty model itself does not work",
+      "speaker": "Catherine Morehouse",
+      "at": "00:05:18"
+    },
+    {
+      "topic": "How markets value natural gas",
+      "position": "Clean energy groups' case: power markets have overvalued gas plants, which repeatedly failed during winter storms.",
+      "against": "The earlier PJM practice of putting wind and solar through accreditation while not marking down gas",
+      "speaker": "Catherine Morehouse",
+      "at": "00:03:11"
+    }
+  ],
+  "concepts": [
+    "Capacity Accreditation",
+    "Capacity Market",
+    "Correlated Failure",
+    "Capacity Performance",
+    "Performance Shortfall",
+    "Stop-Loss Limit",
+    "Independent Market Monitor",
+    "Seasonal Capacity Product",
+    "Oil Sanctions"
+  ],
+  "new_concepts": [
+    {
+      "name": "Oil Sanctions",
+      "definition": "Government limits on buying, shipping, insuring or financing oil from a named country, company or ship, which change who buys the crude, by which route and at what discount.",
+      "aliases": [
+        "energy sanctions"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "organization"
+    },
+    {
+      "name": "Catherine Morehouse",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Did federal regulators accept the accreditation change and the penalty limit together, or treat them separately?",
+    "How far did capacity values for gas fall under the plan, and what did that do to auction prices?",
+    "With fewer penalties, what gives a plant owner enough reason to spend on fuel security and winter preparation?",
+    "Would seasonal accreditation bring more wind into PJM's capacity market, or only shift payments among existing plants?"
+  ]
+}

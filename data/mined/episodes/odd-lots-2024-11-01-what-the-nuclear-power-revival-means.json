@@ -1,0 +1,552 @@
+{
+  "episode_id": "odd-lots-2024-11-01-what-the-nuclear-power-revival-means",
+  "one_liner": "Bernstein's Bob Brackett argues uranium has almost no price ceiling from its buyers, because fuel is a rounding error once a reactor is built, and that accidents, not substitution or cost, are what have ended its rallies.",
+  "summary": "Bob Brackett, a geologist who leads Bernstein's Americas energy and transition research, reads commodities as cycles built on depletion. He starts with how small uranium is: about 200 million pounds a year, or 100,000 tons, a tenth of what one big copper mine moves. Most of it is drilled for rather than dug. His price framework is that marginal cost sets the middle of a cycle and mine shutdowns the bottom, while the top is normally set by substitution or demand destruction. Uranium lacks both. Fuel costs little beside the billions spent on the reactor, utilities can often pass it through to customers, and the market is hard to short. What has broken prices is accidents such as Fukushima and Three Mile Island, after which they fall toward $20 to $40 a pound. He assumes about $100. Tech company interest in restarts and small reactors is an inflection, he says, but nuclear will not dominate: he sees growth near GDP from a base of about 10% of electricity, perhaps 15% at the high end. New mines need a price signal, regulatory approval and local consent, so a large supply response in under five years looks unlikely to him. The rest is a tour of other commodities. Lithium was over-capitalized and hybrids need little of it; direct extraction from old oil fields could disrupt its cost curve. Gold tends to rise when the Fed succeeds in lowering long rates. Silver supply barely reacts to price because it is a byproduct. Oil investors were waiting because three separate geopolitical outcomes had to be guessed right.",
+  "why_it_matters": "It gives a compact argument for why uranium prices can rise without hurting nuclear demand, and names the risk, a reactor accident, that this argument leaves open. The figures date from late October 2024, before the US election, and are a sell-side analyst's round numbers given without notice of the topic, so they suit reasoning about the market better than valuation. The host's closing doubt is worth keeping: cheaper solar could still weaken the appetite for nuclear.",
+  "signal": 4,
+  "pillars": [
+    "coal-nuclear-fuel",
+    "generation",
+    "oil-refined-products"
+  ],
+  "guests": [
+    {
+      "name": "Bob Brackett",
+      "role": "Head of Americas energy and transition research",
+      "org": "Bernstein Research"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:07",
+      "title": "Depletion and what uranium is",
+      "summary": "Brackett's lens on cyclical commodities, in-situ leaching, yellowcake and enrichment."
+    },
+    {
+      "at": "00:07:30",
+      "title": "A very small market",
+      "summary": "About 200 million pounds a year, one kind of buyer, and mines that local communities do not want."
+    },
+    {
+      "at": "00:10:11",
+      "title": "What sets the price",
+      "summary": "Marginal cost in the middle, mine shutdowns at the bottom, and no usual ceiling at the top."
+    },
+    {
+      "at": "00:12:29",
+      "title": "Speculators and accidents",
+      "summary": "Investment vehicles follow the trend; nuclear accidents are what have ended rallies."
+    },
+    {
+      "at": "00:15:19",
+      "title": "Demand from tech and supply from mines",
+      "summary": "Restarts and small reactors on one side, slow mine reactivation in the US and Canada on the other."
+    },
+    {
+      "at": "00:19:12",
+      "title": "Nuclear's share of the mix",
+      "summary": "Levelized cost against full system cost, three ways to solve intermittency, and a share near 10%."
+    },
+    {
+      "at": "00:23:27",
+      "title": "Lithium, hybrids and gold",
+      "summary": "Why lithium fell, why hybrids matter for metals, and how rate cuts affect gold."
+    },
+    {
+      "at": "00:30:00",
+      "title": "Silver as a byproduct",
+      "summary": "Few mines exist for silver, so its supply barely responds to price."
+    },
+    {
+      "at": "00:32:39",
+      "title": "Oil's coin flips",
+      "summary": "Iran and Israel, the US election, OPEC and Chinese demand kept investors on the sidelines."
+    },
+    {
+      "at": "00:36:00",
+      "title": "Direct lithium extraction",
+      "summary": "Shale-style learning applied to brines in old oil fields."
+    },
+    {
+      "at": "00:39:26",
+      "title": "Secondary uranium supply",
+      "summary": "Tailings, government stockpiles and warheads, and why governments are unlikely to sell into a high price."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The uranium market is about 200 million pounds a year, or 100,000 tons, so ten years of world uranium supply would fit in one year of copper output from Escondida, the largest copper mine.",
+      "kind": "number",
+      "speaker": "Bob Brackett",
+      "at": "00:07:58",
+      "quote": "you could fit ten of the entire uranium industry within a single copper mind",
+      "concepts": [
+        "Uranium Ore Concentrate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most uranium is drilled for rather than mined in pits: wells send fluid into a sandstone reservoir and the dissolved uranium is pumped up and processed into yellowcake.",
+      "kind": "mechanism",
+      "speaker": "Bob Brackett",
+      "at": "00:04:52",
+      "quote": "the majority of uranium yellow cake U three eight comes out of the ground through insituo leaching",
+      "concepts": [
+        "In Situ Recovery",
+        "Uranium Ore Concentrate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In commodity cycles the marginal cost of production sets the middle price and the shutdown of loss-making mines sets the bottom; the top is hardest to call and normally comes from demand destruction or substitution.",
+      "kind": "mechanism",
+      "speaker": "Bob Brackett",
+      "at": "00:10:11",
+      "quote": "It's the top of the cycle where pricing is the hardest to figure out",
+      "concepts": [
+        "Uranium Spot Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Nuclear plants show very little sign of ever shutting because of uranium prices: fuel is tiny beside the billions spent on construction, and a regulated utility can pass its cost on to ratepayers.",
+      "kind": "mechanism",
+      "speaker": "Bob Brackett",
+      "at": "00:11:16",
+      "quote": "there is very little evidence that that plant ever shuts in on uranium price",
+      "concepts": [
+        "Uranium Spot Price",
+        "Rate Base"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Uranium lacks the usual brakes at the top of a price cycle: Brackett sees no substitution, no real demand destruction, and a market that is very hard to short.",
+      "kind": "mechanism",
+      "speaker": "Bob Brackett",
+      "at": "00:11:16",
+      "quote": "So we don't see substitution on fly ups for uranium. We don't really see demand destruction",
+      "concepts": [
+        "Uranium Spot Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large uranium price falls have followed nuclear accidents such as Three Mile Island and Fukushima, which Brackett calls the main risk for anyone holding uranium or uranium stocks.",
+      "kind": "fact",
+      "speaker": "Bob Brackett",
+      "at": "00:12:29",
+      "quote": "the price corrections down on uranium always came on the back of Fukushima, or they came on the back of Three Mile Island",
+      "concepts": [
+        "Uranium Spot Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uranium's past peaks, in real terms, were never much above its late-2024 level; Bernstein's price deck was about $100 a pound, and after disasters the price typically falls to $20 to $40, the cash cost at which producers leave it in the ground.",
+      "kind": "number",
+      "speaker": "Bob Brackett",
+      "at": "00:13:48",
+      "quote": "in real terms they never get much above where we are now",
+      "concepts": [
+        "Uranium Spot Price"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brackett does not believe that speculators or physical uranium funds can move a commodity price for any sustained period; they saw a fairly obvious trend and joined it.",
+      "kind": "opinion",
+      "speaker": "Bob Brackett",
+      "at": "00:12:29",
+      "quote": "I don't believe that the speculators can move for any sustained period of time in the commodity",
+      "concepts": [
+        "Physical Uranium Fund"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uranium supply is slow to respond even to a clear price signal: mines need regulatory approval and local consent, so Brackett would be stunned by a big response in under five years and expects one to start in five to ten.",
+      "kind": "forecast",
+      "speaker": "Bob Brackett",
+      "at": "00:18:03",
+      "quote": "If there's a big supply response in less than five years, that seems hard to see",
+      "concepts": [
+        "Uranium Ore Concentrate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Getting local consent for a uranium mine is harder than for a copper mine, and the clash between local objections and global climate goals points to a tight uranium market.",
+      "kind": "opinion",
+      "speaker": "Bob Brackett",
+      "at": "00:07:58",
+      "quote": "the ability to rapidly bring on uranium is pretty challenging, which kind of suggests market tightness",
+      "concepts": [
+        "Uranium Ore Concentrate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Levelized cost of energy flatters wind and solar because it prices a unit of energy at whatever time it comes; for round-the-clock supply the backup must be counted, and on that full-system basis nuclear starts to shine.",
+      "kind": "mechanism",
+      "speaker": "Bob Brackett",
+      "at": "00:19:12",
+      "quote": "if my sun shines one percent and I need the other ninety nine on batteries, I got to buy a lot of batteries",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "System Levelized Cost of Energy",
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Brackett expects nuclear to stay at about a tenth of electricity or less, growing roughly with GDP, and accepts about 15% as the high case; the limit is how many reactors would have to be built, and how fast.",
+      "kind": "forecast",
+      "speaker": "Bob Brackett",
+      "at": "00:22:11",
+      "quote": "it's not going to be a dominant form of energy simply because we would have to build so many reactors so quickly",
+      "concepts": [
+        "Small Modular Reactor",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Intermittent power can be balanced in three competing ways: always-on nuclear, batteries, or a grid large enough to move wind from one region to demand in another. Brackett says the world invests too little in the grid.",
+      "kind": "mechanism",
+      "speaker": "Bob Brackett",
+      "at": "00:21:10",
+      "quote": "if I've got a cross European grid and it's windy and Norway, but I need my AC in Spain, the grid can solve it",
+      "concepts": [
+        "Clean Firm Power",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hybrids are weakening the case for lithium, copper and oil at once: they carry batteries of about 15 kWh against 50 to 100 kWh in a full electric car, use less fuel, and were growing about 50% a year in 2024 while battery-electric growth was heading toward flat.",
+      "kind": "mechanism",
+      "speaker": "Bob Brackett",
+      "at": "00:24:38",
+      "quote": "Hybrid vehicle sales have been growing fifty percent year after year",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Silver supply hardly responds to price because only one or two of the forty largest silver-producing mines are silver mines; in the rest it is a byproduct of copper, gold, lead or zinc and does not drive investment.",
+      "kind": "mechanism",
+      "speaker": "Bob Brackett",
+      "at": "00:30:30",
+      "quote": "one or two of them are silver mines. The rest are lead zinc mines, or gold mines or copper minds",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Shale disrupted oil because wells are small units of capital (about $10 million each), start producing within about two quarters rather than five years, and were repeated a hundred thousand times; Brackett sees direct lithium extraction from oil-field brines as the same kind of disruption.",
+      "kind": "mechanism",
+      "speaker": "Bob Brackett",
+      "at": "00:37:29",
+      "quote": "we drilled one hundred thousand shale wells and we got smarter and smarter and smarter",
+      "concepts": [
+        "Learning Rate",
+        "Tight Oil"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ExxonMobil plans to extract lithium from Smackover brines in Arkansas and wants to supply about a million cars' worth by 2030; Equinor has similar plans next door, and Rio Tinto paid a premium of almost 100% for a company leading in the method.",
+      "kind": "fact",
+      "speaker": "Bob Brackett",
+      "at": "00:37:29",
+      "quote": "by twenty thirty they want to have a million cars worth of lithium",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Brackett argued before the 2024 election that a Trump presidency would support oil prices, because tighter sanctions on Iran could remove one to two million barrels a day, while a disciplined industry would be hard to push into drilling more.",
+      "kind": "forecast",
+      "speaker": "Bob Brackett",
+      "at": "00:34:26",
+      "quote": "you could take a million or two barrels off the market from Iran",
+      "concepts": [
+        "Capital Discipline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Governments are unlikely to release uranium stockpiles or warhead material because prices are high; Brackett expects them to treat uranium as a strategic reserve, as they do gold.",
+      "kind": "opinion",
+      "speaker": "Bob Brackett",
+      "at": "00:39:26",
+      "quote": "it's highly unlikely that governments are like, let's make a quick buck",
+      "concepts": [
+        "Secondary Uranium Supply",
+        "Strategic Uranium Reserve"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "World uranium supply per year",
+      "value": "roughly 200",
+      "unit": "million pounds",
+      "as_of": "2024",
+      "region": "World",
+      "speaker": "Bob Brackett",
+      "at": "00:07:30"
+    },
+    {
+      "metric": "Copper output of the Escondida mine",
+      "value": "1",
+      "unit": "million tons per year",
+      "as_of": "2024",
+      "region": "Chile",
+      "speaker": "Bob Brackett",
+      "at": "00:07:58"
+    },
+    {
+      "metric": "Bernstein uranium price deck",
+      "value": "about 100",
+      "unit": "$/lb",
+      "as_of": "2024-10",
+      "region": "World",
+      "speaker": "Bob Brackett",
+      "at": "00:13:48"
+    },
+    {
+      "metric": "Uranium price after nuclear accidents, near cash cost",
+      "value": "20 to 40",
+      "unit": "$/lb",
+      "as_of": null,
+      "region": "World",
+      "speaker": "Bob Brackett",
+      "at": "00:13:48"
+    },
+    {
+      "metric": "Time from first resource to first production for a copper mine",
+      "value": "about 10",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "World",
+      "speaker": "Bob Brackett",
+      "at": "00:18:03"
+    },
+    {
+      "metric": "Lithium price, against about $80 two years earlier",
+      "value": "about 10",
+      "unit": "$/kg",
+      "as_of": "2024-10",
+      "region": "World",
+      "speaker": "Bob Brackett",
+      "at": "00:23:27"
+    },
+    {
+      "metric": "Growth in hybrid vehicle sales",
+      "value": "50",
+      "unit": "percent per year",
+      "as_of": "2024",
+      "region": "World",
+      "speaker": "Bob Brackett",
+      "at": "00:24:38"
+    },
+    {
+      "metric": "One-day fall in the oil price after Israel's measured response to Iran",
+      "value": "5",
+      "unit": "percent",
+      "as_of": "2024-10",
+      "region": "World",
+      "speaker": "Bob Brackett",
+      "at": "00:32:39"
+    },
+    {
+      "metric": "Capital cost of a shale well",
+      "value": "about 10",
+      "unit": "million $",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Bob Brackett",
+      "at": "00:36:00"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Bottom, middle and top of a commodity cycle",
+      "explanation": "The bottom is where marginal mines stop producing, the middle is marginal cost, and the top is where buyers substitute or quit. To judge how high a price can go, ask what the buyer would do instead.",
+      "speaker": "Bob Brackett",
+      "at": "00:10:11"
+    },
+    {
+      "name": "Living on a depletion treadmill",
+      "explanation": "A resource company loses its product every day, so it feels constant pressure to replace it. That can drive reckless spending when incentives are bad, and it also means that supply falls and the market rebalances if investment stops.",
+      "speaker": "Bob Brackett",
+      "at": "00:06:43"
+    },
+    {
+      "name": "This too shall pass",
+      "explanation": "Treat extreme commodity prices as temporary in both directions. High prices pull in too much capital and low prices stop production, so the default forecast is a move back toward marginal cost.",
+      "speaker": "Bob Brackett",
+      "at": "00:23:27"
+    },
+    {
+      "name": "Three coin flips",
+      "explanation": "When a trade needs several independent outcomes to go right, even good judgment on each leaves poor odds overall: three even chances give one in eight. Waiting can then be the rational choice.",
+      "speaker": "Bob Brackett",
+      "at": "00:32:39"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "A big uranium supply response is unlikely within five years; one should start to appear in five to ten.",
+      "speaker": "Bob Brackett",
+      "at": "00:18:03",
+      "quote": "If five to ten you start to get a response",
+      "deadline": "2029-11"
+    },
+    {
+      "text": "Lithium will recover from about $10 a kilogram to perhaps $15 in the near term and then toward $20, without returning to $80.",
+      "speaker": "Bob Brackett",
+      "at": "00:23:27",
+      "quote": "building back from ten to maybe fifteen dollars a kilogram in the near term towards twenty",
+      "deadline": null
+    },
+    {
+      "text": "Gold will rise from its late-October 2024 level if the Federal Reserve succeeds in bringing long-term interest rates down.",
+      "speaker": "Bob Brackett",
+      "at": "00:26:49",
+      "quote": "if you think the FED succeeds, then gold goes up",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether one technology will supply the whole power system",
+      "position": "Modern economies rarely settle on a single product, and there is no obvious reason electricity should need one source; the mix will be a balance.",
+      "against": "Advocates of all-solar or all-nuclear futures, as described by Joe Weisenthal",
+      "speaker": "Bob Brackett",
+      "at": "00:21:10"
+    },
+    {
+      "topic": "What a Trump presidency would do to oil prices",
+      "position": "It would support them, because sanctions on Iran or Venezuela are easier to impose than extra drilling is to induce.",
+      "against": "A majority of investors he spoke with, who feared that 'drill, baby, drill' would lower prices",
+      "speaker": "Bob Brackett",
+      "at": "00:34:26"
+    },
+    {
+      "topic": "Whether financial buyers drove uranium higher",
+      "position": "Speculators can join a trend early but cannot hold a price up for a sustained period.",
+      "against": "The view, raised by Tracy Alloway, that a physical fund buying in a small market pushed prices up",
+      "speaker": "Bob Brackett",
+      "at": "00:12:29"
+    }
+  ],
+  "concepts": [
+    "Uranium Ore Concentrate",
+    "In Situ Recovery",
+    "Uranium Enrichment",
+    "Uranium Spot Price",
+    "Physical Uranium Fund",
+    "Secondary Uranium Supply",
+    "Strategic Uranium Reserve",
+    "Nuclear Plant Restart",
+    "Small Modular Reactor",
+    "Levelized Cost of Energy",
+    "System Levelized Cost of Energy",
+    "Clean Firm Power",
+    "Battery Energy Storage System",
+    "Rate Base",
+    "Learning Rate",
+    "Tight Oil",
+    "Capital Discipline"
+  ],
+  "new_concepts": [
+    {
+      "name": "Direct Lithium Extraction",
+      "definition": "Industrial processing that takes lithium out of brine in tanks instead of letting the brine evaporate in ponds, which opens oil-field brines such as the Smackover formation to production.",
+      "aliases": [
+        "DLE"
+      ]
+    },
+    {
+      "name": "Byproduct Supply",
+      "definition": "Output of a commodity that comes from mines or wells built for something else, so its supply responds weakly to its own price.",
+      "aliases": [
+        "byproduct metal",
+        "co-product supply"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Bernstein Research",
+      "kind": "company"
+    },
+    {
+      "name": "Cameco",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "ExxonMobil",
+      "kind": "company"
+    },
+    {
+      "name": "Equinor",
+      "kind": "company"
+    },
+    {
+      "name": "Rio Tinto",
+      "kind": "company"
+    },
+    {
+      "name": "Crane Clean Energy Center Restart",
+      "kind": "event"
+    },
+    {
+      "name": "Organization of the Petroleum Exporting Countries",
+      "kind": "organization"
+    },
+    {
+      "name": "Bob Brackett",
+      "kind": "person"
+    },
+    {
+      "name": "Joe Weisenthal",
+      "kind": "person"
+    },
+    {
+      "name": "Tracy Alloway",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Lazard levelized cost of energy analysis",
+      "author": "Lazard",
+      "at": "00:19:12"
+    },
+    {
+      "kind": "report",
+      "title": "Bernstein research note on uranium",
+      "author": "Bob Brackett",
+      "at": "00:09:38"
+    },
+    {
+      "kind": "podcast",
+      "title": "The Three Big Things Driving the Nuclear Energy Revival",
+      "author": "Odd Lots",
+      "at": "00:00:37"
+    }
+  ],
+  "open_questions": [
+    "How high could uranium go if neither substitution nor demand destruction limits it and no accident occurs?",
+    "Will falling solar and battery costs weaken the appetite for nuclear power, as Tracy Alloway suggests?",
+    "Will tech company money bring small modular reactors forward enough to change uranium demand?",
+    "Will most new lithium come from old oil fields through direct extraction or from high-altitude brines?"
+  ]
+}

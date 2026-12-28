@@ -1,0 +1,454 @@
+{
+  "episode_id": "solar-maverick-2026-03-02-smp-266-how-feoc-guidance-impacts",
+  "one_liner": "Treasury's first foreign entity guidance makes supply chain proof a condition for finance, while New York's queues show batteries crowding Con Edison and withdrawing upstate where towns block permits.",
+  "summary": "This short episode of The League, recorded on February 13, 2026, has two parts. Benoy Thanjan, who runs the solar developer and consultancy Reneu Energy, covers the foreign entity of concern guidance that Treasury released the day before, months later than expected. The rule decides whether clean energy projects from 2026 qualify for tax credits, by testing Chinese ownership, influence and share of components. He says tax equity and credit buyers will now have to examine sourcing, which turns supply chain records into a condition for finance. He expects some delays and a period of adjustment, because most battery storage still comes from China and US supply needs time. This is initial guidance and will be finalized later. David Magid then reviews New York's interconnection queues utility by utility. The state grid operator received more than 1 GW of load applications in a year, from data centers and advanced manufacturing, but Magid calls them speculative. In the generation cluster study, storage projects are withdrawing in large numbers because fires led to local moratoriums, and holding a queue position costs millions of dollars. On the distribution side, Con Edison has more than 1 GW of standalone batteries in 5 MW blocks and is saturated, he says, although New York City is among the easier places to get a permit because it has a defined process. National Grid and Orange and Rockland have many battery applications, but Magid doubts that they will get permits soon. Community solar is slowing upstate, while Long Island may see a tariff increase of about 30%. The view is that of two solar professionals reading public queues, with few exact figures.",
+  "why_it_matters": "It gives a practitioner's map of where distributed solar and storage can still be built in New York in early 2026, and why a queue figure is not a pipeline: Magid expects many battery projects to leave because towns do not issue permits. The foreign entity part is a first reading one day after release, so the thresholds must be taken from the Treasury text.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "transmission-interconnection",
+    "storage-flexibility",
+    "project-finance-development",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "David Magid",
+      "role": "Co-host of The League and renewable energy executive",
+      "org": null
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:11",
+      "title": "Treasury releases foreign entity guidance",
+      "summary": "Thanjan explains the late initial guidance, what it tests and which projects it covers."
+    },
+    {
+      "at": "00:02:18",
+      "title": "Effects on supply chains and finance",
+      "summary": "Developers must recheck vendors, and US or restructured supply will take time, above all for batteries."
+    },
+    {
+      "at": "00:04:40",
+      "title": "New York load applications",
+      "summary": "More than 1 GW of load applied in a year, much of it speculative."
+    },
+    {
+      "at": "00:06:48",
+      "title": "The state cluster study and storage withdrawals",
+      "summary": "Local moratoriums after battery fires lead developers to give up costly queue positions."
+    },
+    {
+      "at": "00:08:52",
+      "title": "Central Hudson, NYSEG and RG&E, Long Island",
+      "summary": "Flat activity in Central Hudson, slowing community solar at NYSEG and RG&E, and a tariff increase expected on Long Island."
+    },
+    {
+      "at": "00:11:00",
+      "title": "Orange and Rockland and National Grid",
+      "summary": "Many 5 MW battery applications, with doubts about permits and economics."
+    },
+    {
+      "at": "00:13:04",
+      "title": "Con Edison",
+      "summary": "Record larger rooftop projects and a battery market that is close to saturated."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Treasury released initial foreign entity of concern guidance on February 12, 2026, months after the industry expected it, and will finalize the rules later.",
+      "kind": "fact",
+      "speaker": "Benoy Thanjan",
+      "at": "00:02:18",
+      "quote": "This is not the final guidance, this is the initial guidance",
+      "concepts": [
+        "Prohibited Foreign Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clean energy projects from January 1, 2026 can lose tax credits in two ways: a prohibited foreign entity has significant ownership or influence, or too many key components come from one.",
+      "kind": "mechanism",
+      "speaker": "Benoy Thanjan",
+      "at": "00:01:12",
+      "quote": "projects can be disqualified if key components or inputs come from fiak beyond set thresholds",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Material Assistance Cost Ratio",
+        "Effective Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Foreign entity rules make supply chain transparency a condition for project finance, because tax equity investors and credit buyers must examine sourcing and ownership.",
+      "kind": "opinion",
+      "speaker": "Benoy Thanjan",
+      "at": "00:01:12",
+      "quote": "Supply chain transparency is now a financing requirement",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Tax Equity",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery storage is the most exposed to foreign entity rules because most of it still comes from China, and US supply or restructured ownership will take time to arrive.",
+      "kind": "opinion",
+      "speaker": "Benoy Thanjan",
+      "at": "00:02:18",
+      "quote": "right now, too, mostly battery storage is materially from China",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "More than 1 GW of load interconnection applications entered the New York grid operator's queue in the past year, from data centers and advanced manufacturing, but Magid calls them speculative and not approved.",
+      "kind": "number",
+      "speaker": "David Magid",
+      "at": "00:04:40",
+      "quote": "there's been over a gigawatt of load interconnection applications that have been submitted",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Speculative Load",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A load interconnection application in New York costs about $250,000 in deposits and fees, and the process is lengthy but far lighter than what Magid hears about PJM.",
+      "kind": "number",
+      "speaker": "David Magid",
+      "at": "00:05:45",
+      "quote": "Costs somewhere around the neighborhood of 250,000 deposits",
+      "concepts": [
+        "Large Load Interconnection"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Battery projects are withdrawing from New York's interconnection queues in large numbers, mainly because local moratoriums after several fires leave no permit in sight.",
+      "kind": "fact",
+      "speaker": "David Magid",
+      "at": "00:07:50",
+      "quote": "Permitting is a major, major issue in the state of New York for battery storage",
+      "concepts": [
+        "Interconnection Queue",
+        "Battery Energy Storage System",
+        "Energy Storage Moratorium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Holding a position in New York's cluster study costs millions of dollars, so developers give it up when a town moratorium has no clear end.",
+      "kind": "mechanism",
+      "speaker": "David Magid",
+      "at": "00:07:50",
+      "quote": "multi millions of dollars to maintain these queue positions",
+      "concepts": [
+        "Interconnection Queue",
+        "Cluster Study",
+        "Energy Storage Moratorium"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Offshore wind projects remain in New York's interconnection queue despite federal pressure, probably to keep their positions over a long time horizon.",
+      "kind": "fact",
+      "speaker": "David Magid",
+      "at": "00:06:48",
+      "quote": "there is still offshore wind applications within the queue",
+      "concepts": [
+        "Offshore Wind Power",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Con Edison has more than 1 GW of standalone battery projects in its queue, built up from 5 MW units, and its maps show few places left to connect.",
+      "kind": "number",
+      "speaker": "David Magid",
+      "at": "00:14:10",
+      "quote": "there is over a gigawatt of battery energy storage projects that are just aggregates of five megawatt projects",
+      "concepts": [
+        "Standalone Storage",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York City is probably one of the easier places in the state to get a battery permit, because it has one defined process, while other utility areas involve many separate municipalities.",
+      "kind": "opinion",
+      "speaker": "David Magid",
+      "at": "00:15:15",
+      "quote": "it's probably one of the easier places um to get a permit because at least there's a process",
+      "concepts": [
+        "Standalone Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar projects above 1 MW in Con Edison's area are at the highest level Magid has seen, helped by a state incentive block of about 40 cents a watt or more.",
+      "kind": "number",
+      "speaker": "David Magid",
+      "at": "00:14:10",
+      "quote": "in the neighborhood of 40 cents uh a watt plus",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "National Grid has New York's largest utility territory and a huge distributed queue, dominated by a few developers with 70 to 90 MW or more of community solar each, plus many 5 MW batteries near Niagara Falls whose economics and permits Magid doubts.",
+      "kind": "fact",
+      "speaker": "David Magid",
+      "at": "00:12:03",
+      "quote": "National grid is really dominated by a few players who have 70, 90 plus megawatts of community solar projects",
+      "concepts": [
+        "Community Solar",
+        "Standalone Storage",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In the Orange and Rockland area, community solar returns are weak because of the state's distributed resource tariff, land cost and high interconnection cost, so developers are turning to 5 MW batteries.",
+      "kind": "fact",
+      "speaker": "David Magid",
+      "at": "00:12:03",
+      "quote": "When you look at the Veter tariff in ONR and the cost of lands, you don't really get a good thresholds",
+      "concepts": [
+        "Community Solar",
+        "Value of Distributed Energy Resources",
+        "Standalone Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Moratoriums aimed at large batteries can also stop small ones, because a town may see a 5 MW site in the same way as a project of 100 MW or more.",
+      "kind": "opinion",
+      "speaker": "David Magid",
+      "at": "00:11:00",
+      "quote": "are going to look identical to 100 plus megawatt projects from the municipality standpoint",
+      "concepts": [
+        "Energy Storage Moratorium",
+        "Standalone Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long Island's payments to distributed solar are expected to rise by about 30%, which should bring new activity, but batteries there have no charging tariff yet.",
+      "kind": "forecast",
+      "speaker": "David Magid",
+      "at": "00:09:53",
+      "quote": "expecting somewhere in the neighborhood of a 30% increase",
+      "concepts": [
+        "Value of Distributed Energy Resources",
+        "Standalone Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New community solar applications in the NYSEG and RG&E areas are slowing because of worries about foreign entity rules, safe harbor and the coming loss of the investment tax credit.",
+      "kind": "fact",
+      "speaker": "David Magid",
+      "at": "00:09:53",
+      "quote": "It is slowing down of the applications with additional worries",
+      "concepts": [
+        "Community Solar",
+        "Prohibited Foreign Entity",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Load interconnection applications in New York over the last year",
+      "value": "over 1",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "NYISO",
+      "speaker": "David Magid",
+      "at": "00:04:40"
+    },
+    {
+      "metric": "Deposits and fees for a New York load interconnection application",
+      "value": "around 250,000",
+      "unit": "$",
+      "as_of": "2026-02",
+      "region": "NYISO",
+      "speaker": "David Magid",
+      "at": "00:05:45"
+    },
+    {
+      "metric": "Standalone battery projects in Con Edison's queue",
+      "value": "over 1",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "Con Edison service area",
+      "speaker": "David Magid",
+      "at": "00:14:10"
+    },
+    {
+      "metric": "State incentive for solar projects above 1 MW in Con Edison's area",
+      "value": "about 0.40 or more",
+      "unit": "$/W",
+      "as_of": "2026-02",
+      "region": "Con Edison service area",
+      "speaker": "David Magid",
+      "at": "00:14:10"
+    },
+    {
+      "metric": "Expected increase in Long Island distributed resource payments",
+      "value": "about 30",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Long Island",
+      "speaker": "David Magid",
+      "at": "00:09:53"
+    },
+    {
+      "metric": "Community solar held by each of the leading developers in National Grid's area",
+      "value": "70 to 90 or more",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "National Grid New York service area",
+      "speaker": "David Magid",
+      "at": "00:12:03"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Read a queue by who can get a permit",
+      "explanation": "Drawn from Magid's review by utility: queue size says how many applied, not how many will be built. Check the local permit process, the cost of holding the position and the number of towns involved; places with one clear process keep their projects.",
+      "speaker": "David Magid",
+      "at": "00:07:50"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "New York's next generation cluster study window will open around May 2026, after the 2024 study is completed.",
+      "speaker": "David Magid",
+      "at": "00:06:48",
+      "quote": "next cluster study window is actually going to be opening, you know, in the coming months, you know, around May",
+      "deadline": "2026-05"
+    },
+    {
+      "text": "Many battery projects will withdraw from New York's interconnection queue because they cannot get permits.",
+      "speaker": "David Magid",
+      "at": "00:07:50",
+      "quote": "we are expecting lots and lots of these projects to withdraw",
+      "deadline": null
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Prohibited Foreign Entity",
+    "Material Assistance Cost Ratio",
+    "Effective Control",
+    "Tax Equity",
+    "Investment Tax Credit",
+    "Interconnection Queue",
+    "Cluster Study",
+    "Load Interconnection Queue",
+    "Speculative Load",
+    "Standalone Storage",
+    "Battery Energy Storage System",
+    "Community Solar",
+    "Value of Distributed Energy Resources",
+    "Energy Storage Moratorium",
+    "Offshore Wind Power",
+    "Data Center Moratorium"
+  ],
+  "new_concepts": [
+    {
+      "name": "Community Solar",
+      "definition": "A shared solar project, usually on the distribution grid, whose output is credited to the bills of subscribers who do not host the panels, normally at a discount.",
+      "aliases": [
+        "community distributed generation",
+        "shared solar"
+      ]
+    },
+    {
+      "name": "Value of Distributed Energy Resources",
+      "definition": "New York's method of paying distributed resources through a stack of separately calculated value components.",
+      "aliases": [
+        "VDER",
+        "value stack"
+      ]
+    },
+    {
+      "name": "Energy Storage Moratorium",
+      "definition": "A temporary local ban on permits for battery storage projects, usually adopted after fires or safety concerns while a town writes its rules.",
+      "aliases": [
+        "battery storage moratorium",
+        "BESS moratorium"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "US Department of the Treasury",
+      "kind": "agency"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Consolidated Edison",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "New York State Electric & Gas",
+      "kind": "company"
+    },
+    {
+      "name": "Orange and Rockland Utilities",
+      "kind": "company"
+    },
+    {
+      "name": "Central Hudson Gas & Electric",
+      "kind": "company"
+    },
+    {
+      "name": "PSEG Long Island",
+      "kind": "company"
+    },
+    {
+      "name": "New York State Energy Research and Development Authority",
+      "kind": "agency"
+    },
+    {
+      "name": "David Magid",
+      "kind": "person"
+    },
+    {
+      "name": "Benoy Thanjan",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "US Treasury initial guidance on foreign entities of concern, released February 12, 2026",
+      "author": "US Department of the Treasury",
+      "at": "00:00:11"
+    }
+  ],
+  "open_questions": [
+    "Thanjan ties the guidance to an executive order of July 6, 2025. Which legal text sets the foreign entity tests and the deadline?",
+    "What component thresholds does the Treasury guidance set for solar and for batteries by year?",
+    "How much of the 1 GW of batteries in Con Edison's queue will be built?",
+    "Did New York adopt a moratorium on data center permits, which Magid says was under discussion?",
+    "Did the Long Island tariff increase of about 30% take effect?"
+  ]
+}

@@ -1,0 +1,440 @@
+{
+  "episode_id": "data-center-frontier-2024-09-24-prometheus-hyperscale-expands-data-center-horizons",
+  "one_liner": "Prometheus Hyperscale's founders describe a 1 GW Wyoming campus built up in stages: utility supply first, then contracted distributed generation and gas engines on their own ranch, and Oklo reactors only when the land runs out.",
+  "summary": "Matt Vincent interviews three people behind Prometheus Hyperscale, the renamed and enlarged Wyoming Hyperscale project near Evanston: CEO Trenton Thornock, president Trevor Neilson and cooling engineer John Gross. Thornock tells how the site was chosen. A data center needs a lot of power and long-haul fiber, and an earlier plan was dropped because the fiber there was only metro grade. His family's ranch had several long-haul routes, nearby wind farms and a gas pipeline network. The first plan was 120 MW, which some in the industry thought too large at the time. Neilson, a climate investor, says his job is to explain the project's sustainability and investment case. Gross says a colocation building must support several cooling methods side by side, because chip makers see only 18 months to two years ahead while a data center is a 15 to 20 year asset. On power, Thornock lays out a sequence. The utility supplies the base, a signed 140 MW take-or-pay contract with a distributed generation developer comes next, and another 860 MW could be built on the ranch with solar and gas engines as backup. When the land is used up the campus would turn to Oklo's small reactors. He notes that TerraPower is the first mover in Wyoming and that a 2020 state law streamlined permits at state level but not at the Nuclear Regulatory Commission. He warns that distributed generation projects take five to seven years, so companies that turn to them now should not expect relief before 2030. The conversation is friendly and promotional, and nobody tests the claims on cost, customers or financing.",
+  "why_it_matters": "It shows how a landowner who is new to data center development planned to assemble a gigawatt in 2024: control land, contract power in layers and treat nuclear as the last step. The guests are selling the project to investors, so the useful parts are the siting checks and the lead times, not the claims about demand or sustainability.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Trenton Thornock",
+      "role": "Founder of Wyoming Hyperscale and Chief Executive Officer",
+      "org": "Prometheus Hyperscale"
+    },
+    {
+      "name": "Trevor Neilson",
+      "role": "President",
+      "org": "Prometheus Hyperscale"
+    },
+    {
+      "name": "John Gross",
+      "role": "President; responsible for the project's liquid cooling",
+      "org": "J.M. Gross Engineering"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:17",
+      "title": "How the site was found",
+      "summary": "Thornock explains the need for power and long-haul fiber and why the ranch near Evanston qualified."
+    },
+    {
+      "at": "00:04:44",
+      "title": "From 120 MW to a gigawatt",
+      "summary": "Wind farms, changed expectations of campus size and work already done on the ground."
+    },
+    {
+      "at": "00:07:53",
+      "title": "Neilson's investment case",
+      "summary": "A climate entrepreneur describes why he joined and what demand looks like since the announcement."
+    },
+    {
+      "at": "00:13:50",
+      "title": "Designing for changing cooling needs",
+      "summary": "Gross argues for mixed cooling on adjacent rows and for flexibility over the life of the building."
+    },
+    {
+      "at": "00:18:08",
+      "title": "Power in layers and Oklo",
+      "summary": "Wind at the switchgear, distributed generation, gas engines and then small reactors."
+    },
+    {
+      "at": "00:22:55",
+      "title": "Distributed generation timelines",
+      "summary": "Thornock warns of five to seven year projects and explains the siting checks for other states."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A large data center needs both a quantity of power that outsiders underestimate and long-haul fiber; Thornock canceled his first site after diligence showed that the fiber there was only metro fiber.",
+      "kind": "fact",
+      "speaker": "Trenton Thornock",
+      "at": "00:02:26",
+      "quote": "I found that it was metro fiber. And David told me you need long haul fiber",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "When Wyoming Hyperscale was planned at 120 MW, an industry contact told Thornock that nobody needed a campus that large; by September 2024 the plan was for 1 GW.",
+      "kind": "fact",
+      "speaker": "Trenton Thornock",
+      "at": "00:04:44",
+      "quote": "what the hell are you doing building 120 megawatt campus? Nobody needs a campus that large",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Prometheus Hyperscale has signed a 140 MW firm, take-or-pay power purchase agreement with a distributed generation developer in addition to its contract with Rocky Mountain Power, according to its CEO.",
+      "kind": "fact",
+      "speaker": "Trenton Thornock",
+      "at": "00:06:51",
+      "quote": "signed 140 megawatt uh firm power purchase agreement, which is take or pay with a distributed generation developer",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Neilson, the company's president, says Prometheus has struggled to keep up with demand since announcing the 1 GW plan. He names no customers.",
+      "kind": "opinion",
+      "speaker": "Trevor Neilson",
+      "at": "00:11:26",
+      "quote": "drinking from a fire hose",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Colocation providers have to support several cooling technologies at once, Gross argues, because the market has not settled on one and even a single pre-engineered cluster mixes racks with different power and cooling needs.",
+      "kind": "mechanism",
+      "speaker": "John Gross",
+      "at": "00:13:50",
+      "quote": "you have to be able as as a colo provider to be able to support multiple technologies",
+      "concepts": [
+        "Data Center Liquid Cooling"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers are built to last 15 to 20 years or more, but chip makers see only 18 months to two years ahead, so cooling has to be replaceable at each customer hardware refresh with little change to the building.",
+      "kind": "mechanism",
+      "speaker": "John Gross",
+      "at": "00:15:46",
+      "quote": "the silicon manufacturers only have visibility out, you know, 18 months, two years",
+      "concepts": [
+        "Data Center Liquid Cooling"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gross has deployed high-performance computing racks of up to 300 kW each and says AI products had not reached that density in September 2024 but were heading there.",
+      "kind": "number",
+      "speaker": "John Gross",
+      "at": "00:16:56",
+      "quote": "deployed racks up to 300 kilowatts per rack in practical application",
+      "concepts": [
+        "Data Center Liquid Cooling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thornock says the campus contracted for power at the switchgear where four large wind farms join the grid, to take actual wind output, and contrasts this with offsets and what he calls paper swaps.",
+      "kind": "fact",
+      "speaker": "Trenton Thornock",
+      "at": "00:19:16",
+      "quote": "to actually go and get the electrons that are coming from the wind switch gear",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wyoming's legislature streamlined state-level permitting for small modular reactors in 2020, but that does not change the Nuclear Regulatory Commission's process, and TerraPower, not Oklo, is the first mover there.",
+      "kind": "fact",
+      "speaker": "Trenton Thornock",
+      "at": "00:19:16",
+      "quote": "at the state level, there's a very streamlined process for permitting SMRs",
+      "concepts": [
+        "Small Modular Reactor",
+        "Oklo",
+        "TerraPower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The planned gigawatt comes in layers: utility supply as the base, a 140 MW distributed generation contract, up to 860 MW more on 4,000 of the ranch's 12,000 acres with gas reciprocating engines as backup, and Oklo reactors once that land is used.",
+      "kind": "fact",
+      "speaker": "Trenton Thornock",
+      "at": "00:20:30",
+      "quote": "We can do 860 megawatts more on our own land bank on gas pipelines that are already in the ground",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Buying land next to a gas transmission line does not give a data center the right to connect to it, since a FERC permitting process comes first; the Prometheus ranch already has connections through a refinery on the property.",
+      "kind": "fact",
+      "speaker": "Trenton Thornock",
+      "at": "00:20:30",
+      "quote": "there's a whole permitting process that you've got to go through before you can start pulling in Nat gas gen sets",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small reactors are attractive to the project mainly for their land use: solar with gas backup can supply about a gigawatt on the ranch, after which it needs a source that takes much less land.",
+      "kind": "mechanism",
+      "speaker": "Trenton Thornock",
+      "at": "00:21:47",
+      "quote": "at that point we've run out of land bank, and we need to switch to a power source that uses much less land",
+      "concepts": [
+        "Small Modular Reactor",
+        "Oklo"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed generation for data centers takes five to seven years to develop, so companies that started looking for it in 2024 should not expect it to solve their power needs before 2030, Thornock says.",
+      "kind": "opinion",
+      "speaker": "Trenton Thornock",
+      "at": "00:23:56",
+      "quote": "good luck, because these projects are five to seven year projects",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Wyoming project was planned from the start with liquid cooling, a geothermal system and heat reuse as one design, which Thornock says is why distributed generation developers began to approach it.",
+      "kind": "fact",
+      "speaker": "Trenton Thornock",
+      "at": "00:23:56",
+      "quote": "we had this uh geothermal system that was paired with a liquid cooled data center",
+      "concepts": [
+        "Data Center Liquid Cooling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For sites outside Wyoming, Prometheus lets power developers come to it, then checks for power, long-haul fiber and an aquifer that can support its cooling system; Thornock says poor water quality can be handled with other heat exchanger materials.",
+      "kind": "fact",
+      "speaker": "Trenton Thornock",
+      "at": "00:26:07",
+      "quote": "We know that it's sufficient to support what we do on the cooling side",
+      "concepts": [
+        "Data Center Liquid Cooling"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Planned IT capacity of the Evanston campus",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2024-09",
+      "region": "Wyoming",
+      "speaker": "Matt Vincent",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "Original campus size",
+      "value": "120",
+      "unit": "MW",
+      "as_of": "2022",
+      "region": "Wyoming",
+      "speaker": "Trenton Thornock",
+      "at": "00:04:44"
+    },
+    {
+      "metric": "Firm take-or-pay contract with a distributed generation developer",
+      "value": "140",
+      "unit": "MW",
+      "as_of": "2024-09",
+      "region": "Wyoming",
+      "speaker": "Trenton Thornock",
+      "at": "00:06:51"
+    },
+    {
+      "metric": "Further generation possible on the project's own land",
+      "value": "860",
+      "unit": "MW",
+      "as_of": "2024-09",
+      "region": "Wyoming",
+      "speaker": "Trenton Thornock",
+      "at": "00:20:30"
+    },
+    {
+      "metric": "Ranch land to be used for generation, out of 12,000 acres",
+      "value": "4,000",
+      "unit": "acres",
+      "as_of": "2024-09",
+      "region": "Wyoming",
+      "speaker": "Trenton Thornock",
+      "at": "00:20:30"
+    },
+    {
+      "metric": "Highest rack density that Gross has deployed in high-performance computing",
+      "value": "up to 300",
+      "unit": "kW per rack",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "John Gross",
+      "at": "00:16:56"
+    },
+    {
+      "metric": "Chip makers' visibility of their own next products",
+      "value": "18 to 24",
+      "unit": "months",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "John Gross",
+      "at": "00:15:46"
+    },
+    {
+      "metric": "Development time for distributed generation projects",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Trenton Thornock",
+      "at": "00:23:56"
+    },
+    {
+      "metric": "Other locations under review by the company",
+      "value": "more than a dozen",
+      "unit": "sites",
+      "as_of": "2024-09",
+      "region": "United States",
+      "speaker": "Trenton Thornock",
+      "at": "00:05:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Power, then fiber, then water",
+      "explanation": "Screen a data center site in order: confirm the power, confirm long-haul fiber, then confirm that local water supports the cooling design. Failing an early test ends the review before money goes into land.",
+      "speaker": "Trenton Thornock",
+      "at": "00:24:57"
+    },
+    {
+      "name": "Design for the refresh, not the chip",
+      "explanation": "When a building outlives several generations of equipment, the design target is the ability to swap one cooling method for another, not the best fit for the current processor.",
+      "speaker": "John Gross",
+      "at": "00:15:46"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Companies that turned to distributed generation in 2024 will not get relief from it before 2030, because the projects take five to seven years.",
+      "speaker": "Trenton Thornock",
+      "at": "00:23:56",
+      "quote": "if you're expecting DG to save you between 2024 and 2020 and 2030, it's not gonna happen",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Distributed generation as a quick fix",
+      "position": "Permitting and development take five to seven years, and money does not remove that.",
+      "against": "Data center companies that plan to solve near-term power shortages with distributed generation",
+      "speaker": "Trenton Thornock",
+      "at": "00:23:56"
+    },
+    {
+      "topic": "Whether the cooling design works outside Wyoming",
+      "position": "It can be used almost anywhere by changing wells and heat exchanger materials to suit the water.",
+      "against": "Critics who say the system will not work elsewhere",
+      "speaker": "Trenton Thornock",
+      "at": "00:26:07"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Power Purchase Agreement",
+    "Additionality",
+    "Small Modular Reactor",
+    "Reciprocating Internal Combustion Engine",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Distributed Energy Resource",
+    "Speed to Power",
+    "Data Center Liquid Cooling"
+  ],
+  "new_concepts": [
+    {
+      "name": "Data Center Liquid Cooling",
+      "definition": "Cooling of servers by liquid at the chip, the rack or in immersion tanks in place of air, used as rack power density rises.",
+      "aliases": [
+        "liquid cooling",
+        "liquid-cooled data center"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Prometheus Hyperscale",
+      "kind": "company"
+    },
+    {
+      "name": "Oklo",
+      "kind": "company"
+    },
+    {
+      "name": "TerraPower",
+      "kind": "company"
+    },
+    {
+      "name": "PacifiCorp",
+      "kind": "company"
+    },
+    {
+      "name": "J.M. Gross Engineering",
+      "kind": "company"
+    },
+    {
+      "name": "Trenton Thornock",
+      "kind": "person"
+    },
+    {
+      "name": "Trevor Neilson",
+      "kind": "person"
+    },
+    {
+      "name": "John Gross",
+      "kind": "person"
+    },
+    {
+      "name": "Matt Vincent",
+      "kind": "person"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Data Center Frontier article on the Wyoming Hyperscale project (2022)",
+      "author": "Rich Miller",
+      "at": "00:22:55"
+    }
+  ],
+  "open_questions": [
+    "The show notes promise 100% renewable energy, but on air Thornock plans natural gas engines as backup for up to 860 MW. How much of the campus energy would come from gas?",
+    "The show notes expect the first facilities within 18 months of September 2024. Did phase 1 open on that schedule?",
+    "Who are the project's customers, and who finances the step from 120 MW to 1 GW?",
+    "The show notes mention a 20-year agreement for 100 MW from Oklo. Is it binding, and what depends on the reactor's federal license?",
+    "Is the wind power bought at the switchgear additional, or does it only change which customer is credited with existing output?"
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "episode_id": "suncast-2024-08-20-731-the-bess-book-a-cell",
+  "one_liner": "The authors of The BESS Book say the IRA's standalone tax credit freed batteries from solar sites, and that denser containers, falling costs and cell makers turned integrators are reshaping utility-scale storage.",
+  "summary": "Nico Johnson interviews Drew Lebowitz and Swetha Sundaram, two of the three authors of a new handbook on utility-scale lithium-ion storage. Much of the hour promotes the book, but the market comments stand on their own. Lebowitz started it at DNV around 2020 because he found PhD-level texts on cell chemistry and guides to home batteries, and nothing that covered the breadth of utility-scale work. The authors kept to lithium-ion because that is where the project money goes, though he does not expect it to rule forever. Sundaram, who runs storage project design at RWE, explains why batteries used to sit beside solar: under the old rules a battery earned the investment tax credit only if it charged from a renewable source at least 75% of the time. The IRA gave standalone storage its own credit, which opened congested urban sites and markets such as ERCOT and California. DC coupling has also lost ground, which she puts down to complicated design, construction and maintenance for little extra value. Lebowitz says controls are what set batteries apart from wind and solar, since the owner must keep choosing between stacked services. On safety, Sundaram urges early talks with local fire authorities, which in rural areas are often volunteer departments, and cites an EPRI report of a fall in incidents of as much as 97%. The last part covers supply. China dominates cells, and cell suppliers such as CATL and BYD now sell complete systems, which puts pressure on integrators. Five megawatt-hours in a 20-foot container should be normal by 2026. Lebowitz puts cells below $100 per kilowatt-hour and systems near $250 to $300. US cell plants will need years to match mature Chinese factories.",
+  "why_it_matters": "It is a developer-side view from mid-2024 of why US storage moved toward standalone projects and AC coupling, and of which parts of the supply chain were gaining power. The cost and density figures are spoken estimates by two authors selling a book, one employed by a developer, so treat them as orientation and check them against a price survey.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "federal-policy-tax",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Drew Lebowitz",
+      "role": "Principal manager and co-author of The BESS Book",
+      "org": "PowerSwitch"
+    },
+    {
+      "name": "Swetha Sundaram",
+      "role": "Director of energy storage project design and co-author of The BESS Book",
+      "org": "RWE"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:16",
+      "title": "Why the book was written",
+      "summary": "Lebowitz found cell chemistry texts and residential guides at DNV, but nothing covering the breadth of utility-scale storage."
+    },
+    {
+      "at": "00:12:49",
+      "title": "Structure of the book and careers",
+      "summary": "The book builds from cell to system, then construction, operations and finance, and ends with three routes into storage work."
+    },
+    {
+      "at": "00:19:43",
+      "title": "Transferable skills and the controls gap",
+      "summary": "Development, procurement and electrical design carry over from solar and wind; controls and data work are what differ."
+    },
+    {
+      "at": "00:25:02",
+      "title": "Why only lithium-ion",
+      "summary": "Investment flows to lithium-ion, though sodium-ion and vehicle-to-grid may challenge it later."
+    },
+    {
+      "at": "00:28:09",
+      "title": "From solar-paired to standalone, from DC to AC",
+      "summary": "The old tax credit rules tied batteries to solar until the IRA; DC coupling has faded because it is complicated to build and run."
+    },
+    {
+      "at": "00:34:30",
+      "title": "Commercial, industrial and microgrid storage",
+      "summary": "Smaller systems share the same cells but often sell resiliency instead of market revenue."
+    },
+    {
+      "at": "00:42:19",
+      "title": "Safety, codes and local authorities",
+      "summary": "NFPA 855 acts as an umbrella standard, and early contact with local fire services is the main advice."
+    },
+    {
+      "at": "00:50:22",
+      "title": "Who makes cells and who integrates",
+      "summary": "China leads in cells, and its suppliers are moving up into integrated systems as margins tighten."
+    },
+    {
+      "at": "00:55:47",
+      "title": "Efficiency, density and cost",
+      "summary": "The best systems reach about 90% round trip, containers head to 5 MWh and costs keep falling."
+    },
+    {
+      "at": "00:59:59",
+      "title": "US-made cells",
+      "summary": "The 45X credit could bring US cells to cost parity, but only after a multi-year ramp."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Before the IRA, a US battery had no investment tax credit of its own and had to show that it charged from a renewable source at least 75% of the time, which is the main reason storage was paired with solar.",
+      "kind": "mechanism",
+      "speaker": "Swetha Sundaram",
+      "at": "00:29:10",
+      "quote": "needs to charge from a renewable source at least 75% of the time",
+      "concepts": [
+        "Investment Tax Credit",
+        "Hybrid Power Plant",
+        "Co-Located Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The IRA opened the way for standalone batteries in the US, including in more urban, congested areas where price spikes and basis differences create more arbitrage opportunity.",
+      "kind": "mechanism",
+      "speaker": "Swetha Sundaram",
+      "at": "00:30:11",
+      "quote": "it has really opened the floodgates for for BES as by itself for standalone BES",
+      "concepts": [
+        "Standalone Storage",
+        "Investment Tax Credit",
+        "Energy Arbitrage",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "By mid-2024 about half of the projects that RWE's storage engineering team was looking at were standalone batteries, as host Nico Johnson repeats from what Sundaram told him before the recording.",
+      "kind": "number",
+      "speaker": "Nico Johnson",
+      "at": "00:28:09",
+      "quote": "fully half of the projects RTWE engineering teams are looking at our now standalone battery energy storage",
+      "concepts": [
+        "Standalone Storage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "DC-coupled solar and storage was attractive under the old tax credit because it captured solar clipping losses and proved the battery charged from solar, but it has lost ground because battery containers spread across the solar field are harder to design, build and maintain.",
+      "kind": "mechanism",
+      "speaker": "Swetha Sundaram",
+      "at": "00:31:13",
+      "quote": "they were able to capture clipping losses from the from the PV",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sundaram expects AC coupling to remain the usual design for solar with storage, because the battery can be designed, permitted and built almost as its own plant on the shared site.",
+      "kind": "opinion",
+      "speaker": "Swetha Sundaram",
+      "at": "00:32:23",
+      "quote": "AC coupled systems are definitely I think here to stay",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Co-Located Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A battery does not create energy and always loses some, so its revenue comes from services such as frequency regulation, arbitrage and being ready to discharge on critical hot days, often several at once.",
+      "kind": "mechanism",
+      "speaker": "Drew Lebowitz",
+      "at": "00:22:56",
+      "quote": "the way that they're making their revenues is that they're providing all these different services",
+      "concepts": [
+        "Revenue Stacking",
+        "Energy Arbitrage",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Controls are one of the biggest differences between batteries and wind or solar: large systems can have over a million cells, with voltage, current and temperature measured every few seconds, and the operator must keep choosing which service to provide.",
+      "kind": "mechanism",
+      "speaker": "Drew Lebowitz",
+      "at": "00:22:56",
+      "quote": "big systems can have over a million cells every few seconds, can be measuring voltage, current, and temperature",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Revenue Stacking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Development, electrical engineering and procurement skills from solar and wind carry over to storage, and Sundaram argues the storage industry needs them because it is only starting to face supply chain bottlenecks, tariffs and project execution at scale.",
+      "kind": "opinion",
+      "speaker": "Swetha Sundaram",
+      "at": "00:23:58",
+      "quote": "the best industry is at its infancy in this aspect of like really facing these issues",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lebowitz said in August 2024 that lithium-ion had overtaken pumped storage within the past few months. He gave neither the region nor whether he meant power or energy.",
+      "kind": "fact",
+      "speaker": "Drew Lebowitz",
+      "at": "00:26:03",
+      "quote": "actually just in the past uh few months, uh uh lithium ion overtook um uh pump storage",
+      "concepts": [
+        "Pumped Storage Hydropower",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Lithium-ion takes most of the money going into storage projects, but Lebowitz does not expect it to lead forever and names sodium-ion as a technology that may challenge it.",
+      "kind": "opinion",
+      "speaker": "Drew Lebowitz",
+      "at": "00:27:05",
+      "quote": "I I don't think lithium will be king forever",
+      "concepts": [
+        "Sodium-Ion Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lebowitz says many people think electric vehicle batteries used together through vehicle-to-grid may one day dwarf stationary storage; the book treats this as a future topic.",
+      "kind": "opinion",
+      "speaker": "Drew Lebowitz",
+      "at": "00:27:05",
+      "quote": "many people think that that may come to dwarf the stationary storage",
+      "concepts": [
+        "Virtual Power Plant",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Commercial and residential batteries use the same cells and chemistry as utility-scale systems, but utility-scale projects are mostly built for market or contract revenue, while resiliency can be worth a lot to a smaller site even when it earns no direct revenue.",
+      "kind": "mechanism",
+      "speaker": "Drew Lebowitz",
+      "at": "00:37:40",
+      "quote": "resiliency is also very important",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Grid Resilience",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Off-grid does not mean small: some mines pair about 50 MW of solar with a 30 MW battery and run without a grid connection.",
+      "kind": "number",
+      "speaker": "Drew Lebowitz",
+      "at": "00:37:40",
+      "quote": "there's a 50 megawatt PV coupled with a 30 megawatt battery",
+      "concepts": [
+        "Hybrid Power Plant",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery developers should contact local authorities early, because many projects are in rural areas served by volunteer fire departments whose knowledge of energy storage varies widely.",
+      "kind": "opinion",
+      "speaker": "Swetha Sundaram",
+      "at": "00:43:45",
+      "quote": "please reach out to the local authorities that you're working with at your project sites early enough",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Thermal Runaway"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sundaram cites an EPRI report for a fall in battery storage safety incidents of as much as 97% over the past six or seven years. She recalled the figure on air and did not say whether it is a count or a rate per installed capacity.",
+      "kind": "number",
+      "speaker": "Swetha Sundaram",
+      "at": "00:45:55",
+      "quote": "the number of safety incidents has come down dramatically, I believe as much as by 97% in the last six, seven years",
+      "concepts": [
+        "Thermal Runaway",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Large battery cell suppliers led by CATL, BYD, EVE and REPT have moved up the value chain and now sell complete integrated systems, competing with the integrators that used to buy their cells, modules and racks.",
+      "kind": "fact",
+      "speaker": "Drew Lebowitz",
+      "at": "00:51:34",
+      "quote": "whereas before they only manufactured cells, modules, or maybe racks that they sold uh to those integrators, they've become integrators themselves",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Integrator margins are getting tighter as cell makers take on more of the scope, which Sundaram, speaking as a developer, sees as giving buyers more options.",
+      "kind": "opinion",
+      "speaker": "Swetha Sundaram",
+      "at": "00:52:37",
+      "quote": "the margins are getting tighter and tighter",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Suppliers are announcing AC blocks, which put the inverter inside the battery container; Sundaram says it makes things easier but is still a trend to watch, to see if it picks up.",
+      "kind": "fact",
+      "speaker": "Swetha Sundaram",
+      "at": "00:53:37",
+      "quote": "we're seeing a lot of announcements of AC blocks where the the inverter is actually inside the battery container",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The best lithium-ion systems return high 80s to 90% of the energy put in, measured at the high-voltage connection through transformers, inverters and batteries, against perhaps 80% in earlier systems.",
+      "kind": "number",
+      "speaker": "Drew Lebowitz",
+      "at": "00:56:47",
+      "quote": "the best systems are getting up to 90% uh efficiency, um, or maybe high 80s or right up to 90",
+      "concepts": [
+        "Round-Trip Efficiency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Container density was racing toward 5 MWh in a 20-foot unit after many announcements at the RE+ show in 2023, with pressure to reach about 7 MWh, which Sundaram thinks is probably the upper limit.",
+      "kind": "number",
+      "speaker": "Swetha Sundaram",
+      "at": "00:56:47",
+      "quote": "how many announcements there were that were around the five megawatt-hours in uh in a container",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lithium-ion cell costs fell from about $200/kWh five or six years before 2024 to below $100/kWh, and total system costs fell from above $400/kWh to between $250 and $300/kWh, by Lebowitz's estimate.",
+      "kind": "number",
+      "speaker": "Drew Lebowitz",
+      "at": "00:58:56",
+      "quote": "Now that's coming down below 300, down to 250 dollars a kilowatt-hour",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 45X manufacturing credit, which Sundaram gives as a $35 incentive, could at some point bring US-made cells level with Chinese or Korean cells if makers pass it on, but she did not expect that for a few years.",
+      "kind": "opinion",
+      "speaker": "Swetha Sundaram",
+      "at": "00:59:59",
+      "quote": "I think uh we're not going to be at that point for a few years",
+      "concepts": [
+        "Advanced Manufacturing Production Credit",
+        "Domestic Content Bonus"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New US cell factories face a ramp-up period, while mature Chinese plants already run at about 98% of production output, so Sundaram puts a fair comparison of production cost five to six years away.",
+      "kind": "forecast",
+      "speaker": "Swetha Sundaram",
+      "at": "01:01:01",
+      "quote": "it will be a good five, six years when we reach that steady state",
+      "concepts": [
+        "Advanced Manufacturing Production Credit"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Minimum renewable charging share for a battery to earn the investment tax credit before the IRA",
+      "value": "at least 75",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Swetha Sundaram",
+      "at": "00:29:10"
+    },
+    {
+      "metric": "Share of projects under review by RWE storage engineers that are standalone",
+      "value": "fully half",
+      "unit": null,
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Nico Johnson",
+      "at": "00:28:09"
+    },
+    {
+      "metric": "US jobs directly related to energy storage",
+      "value": "around 70,000",
+      "unit": "jobs",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Drew Lebowitz",
+      "at": "00:15:15"
+    },
+    {
+      "metric": "Size of a big battery project when Lebowitz joined DNV",
+      "value": "around 10, maybe 20",
+      "unit": "MW",
+      "as_of": "2019",
+      "region": null,
+      "speaker": "Drew Lebowitz",
+      "at": "00:04:16"
+    },
+    {
+      "metric": "Size of large battery projects now seen",
+      "value": "700 or 800",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Drew Lebowitz",
+      "at": "00:04:16"
+    },
+    {
+      "metric": "Fall in battery storage safety incidents over six to seven years, EPRI report recalled on air",
+      "value": "as much as 97",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Swetha Sundaram",
+      "at": "00:45:55"
+    },
+    {
+      "metric": "Round-trip efficiency of the best lithium-ion systems at high voltage",
+      "value": "high 80s to 90",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Drew Lebowitz",
+      "at": "00:56:47"
+    },
+    {
+      "metric": "Energy per 20-foot container, expected norm by 2026",
+      "value": "5",
+      "unit": "MWh",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Swetha Sundaram",
+      "at": "00:56:47"
+    },
+    {
+      "metric": "Energy per container, probable upper threshold",
+      "value": "maybe 7",
+      "unit": "MWh",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Swetha Sundaram",
+      "at": "00:56:47"
+    },
+    {
+      "metric": "Battery cell cost, five or six years earlier",
+      "value": "about 200",
+      "unit": "$/kWh",
+      "as_of": "2018",
+      "region": null,
+      "speaker": "Drew Lebowitz",
+      "at": "00:57:54"
+    },
+    {
+      "metric": "Battery cell cost",
+      "value": "below 100",
+      "unit": "$/kWh",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Drew Lebowitz",
+      "at": "00:57:54"
+    },
+    {
+      "metric": "Battery system cost",
+      "value": "below 300, down to 250",
+      "unit": "$/kWh",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Drew Lebowitz",
+      "at": "00:58:56"
+    },
+    {
+      "metric": "Production output reached by mature Chinese cell plants",
+      "value": "about 98",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "China",
+      "speaker": "Swetha Sundaram",
+      "at": "01:01:01"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A battery sells choices, not energy",
+      "explanation": "Wind and solar earn by producing. A battery loses energy and earns by choosing which service to provide at each moment, so the control and data layer decides much of its value.",
+      "speaker": "Drew Lebowitz",
+      "at": "00:22:56"
+    },
+    {
+      "name": "Tax rules shape the layout",
+      "explanation": "Storage sat beside solar, often DC coupled, because the tax credit needed proof of renewable charging. Once standalone storage qualified, batteries could go where congestion and price spikes made them more valuable.",
+      "speaker": "Swetha Sundaram",
+      "at": "00:31:13"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Five megawatt-hours per 20-foot container will be the norm for utility-scale batteries by 2026.",
+      "speaker": "Swetha Sundaram",
+      "at": "00:56:47",
+      "quote": "safely by 2026, five megawatt-hour per 20 foot container would be the norm",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Battery system costs will continue to fall from the 2024 range of $250 to $300/kWh as systems get bigger and experience grows.",
+      "speaker": "Drew Lebowitz",
+      "at": "00:58:56",
+      "quote": "we expect that to continue to fall as systems get bigger, the technology gets better",
+      "deadline": null
+    },
+    {
+      "text": "Cell suppliers will keep moving up the value chain into integrated battery products.",
+      "speaker": "Drew Lebowitz",
+      "at": "00:51:34",
+      "quote": "we've seen that as a trend, um, and I think that will continue as the industry evolves",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "DC coupling of solar and storage",
+      "position": "It adds complexity in design, construction, operation and control for not as much value, so AC coupling is here to stay.",
+      "against": "The earlier case for DC coupling, built on clipping recovery and tax credit compliance",
+      "speaker": "Swetha Sundaram",
+      "at": "00:32:23"
+    },
+    {
+      "topic": "How safe containerized batteries are",
+      "position": "Large containerized systems have many layers of safety and could be argued to be much safer than electric vehicles or other appliances with batteries, though they hold a huge amount of energy.",
+      "against": "Local worries about fire risk that Johnson raises",
+      "speaker": "Swetha Sundaram",
+      "at": "00:44:54"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Engineering Procurement and Construction Contract",
+    "Investment Tax Credit",
+    "Hybrid Power Plant",
+    "Co-Located Storage",
+    "Standalone Storage",
+    "Energy Arbitrage",
+    "Transmission Congestion",
+    "Battery Energy Storage System",
+    "Revenue Stacking",
+    "Ancillary Service",
+    "Pumped Storage Hydropower",
+    "Sodium-Ion Battery",
+    "Behind-the-Meter Storage",
+    "Grid Resilience",
+    "Thermal Runaway",
+    "Round-Trip Efficiency",
+    "Advanced Manufacturing Production Credit",
+    "Domestic Content Bonus",
+    "Electric Vehicle Charging Load"
+  ],
+  "new_concepts": [
+    {
+      "name": "AC and DC Coupling",
+      "definition": "The two ways to join a battery and a solar plant: DC coupling shares one inverter and can store clipped solar output, while AC coupling gives the battery its own inverter so that it works almost as a separate plant.",
+      "aliases": [
+        "DC-coupled storage",
+        "AC-coupled storage",
+        "DC coupling",
+        "AC coupling"
+      ]
+    },
+    {
+      "name": "Advanced Manufacturing Production Credit",
+      "definition": "The federal tax credit in section 45X of the tax code, created by the IRA, that pays US makers per unit of eligible parts such as battery cells and solar modules.",
+      "aliases": [
+        "45X",
+        "45X credit"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "RWE",
+      "kind": "company"
+    },
+    {
+      "name": "DNV",
+      "kind": "company"
+    },
+    {
+      "name": "PowerSwitch",
+      "kind": "company"
+    },
+    {
+      "name": "CATL",
+      "kind": "company"
+    },
+    {
+      "name": "BYD",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Fluence Energy",
+      "kind": "company"
+    },
+    {
+      "name": "EPRI",
+      "kind": "organization"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "NFPA 855",
+      "kind": "law"
+    },
+    {
+      "name": "Drew Lebowitz",
+      "kind": "person"
+    },
+    {
+      "name": "Swetha Sundaram",
+      "kind": "person"
+    },
+    {
+      "name": "Sean Daly",
+      "kind": "person"
+    },
+    {
+      "name": "Nico Johnson",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "The BESS Book: A Cell to Grid Guide to Utility-Scale Battery Energy Storage Systems",
+      "author": "Drew Lebowitz, Swetha Sundaram and Sean Daly",
+      "at": "00:01:00"
+    },
+    {
+      "kind": "report",
+      "title": "EPRI report on battery energy storage safety incidents",
+      "author": "EPRI",
+      "at": "00:45:55"
+    },
+    {
+      "kind": "other",
+      "title": "NFPA 855, standard for stationary energy storage systems",
+      "author": "NFPA",
+      "at": "00:43:45"
+    }
+  ],
+  "open_questions": [
+    "Does the EPRI figure of 97% measure the number of incidents or the rate per installed capacity, and over which years?",
+    "In what region and in which unit, megawatts or megawatt-hours, had lithium-ion passed pumped storage by August 2024?",
+    "Do the quoted system costs of $250 to $300/kWh include installation and grid connection, or only the equipment?",
+    "Will AC blocks with inverters inside the container gain share, or stay a set of announcements?",
+    "How will integrators defend their margins when their cell suppliers sell complete systems?"
+  ]
+}

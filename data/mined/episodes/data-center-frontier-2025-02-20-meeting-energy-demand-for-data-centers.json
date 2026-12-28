@@ -1,0 +1,337 @@
+{
+  "episode_id": "data-center-frontier-2025-02-20-meeting-energy-demand-for-data-centers",
+  "one_liner": "Xendee's CEO argues that data centers should build on-site microgrids now and add small modular reactors later, citing his company's modeling of large operating cost savings against waiting on the grid.",
+  "summary": "Adib Nasle, chief executive of Xendee, which sells microgrid planning and operating software, makes a vendor's case to host Matt Vincent. His premise is that utilities cannot serve AI data centers in time, since transmission and distribution upgrades take seven to fifteen years. His answer is to place a power plant beside the data center: a microgrid of generators, batteries and other units that covers both electricity and cooling, can be deployed in less than a year, and leaves a connection point for small modular reactors. He expects those reactors in five to seven years. The central evidence is a study with Idaho National Laboratory and the University of Illinois of sites in Santa Clara, California, and Ashburn, Virginia. It compared three paths: grid only, grid until reactors arrive, and on-site resources now with reactors later. For California he recalls a levelized cost near 47 cents a kilowatt-hour on the grid alone and 11 to 12 cents with reactors added. Starting with on-site resources then cut operating cost by almost 80% in Santa Clara and almost 60% in Ashburn against the path of grid then reactors, with carbon about 8% lower. He does not give the capital cost, the fuel price or the size of the modeled plants. He adds resilience arguments: some sites have two feeds that end at the same substation, and an independent system is less exposed to attacks on the grid. He says that most, if not all, customers are choosing microgrids first. The host asks no challenging questions.",
+  "why_it_matters": "It shows the pitch that data center developers were hearing in early 2025: on-site power as a bridge, with reactors as the later upgrade. The savings are operating costs only, come from the software seller's own model, and depend on reactors that were not commercially available, so they support a hypothesis and not a budget.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "reliability-resilience",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Adib Nasle",
+      "role": "Co-founder and CEO",
+      "org": "Xendee"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:09",
+      "title": "Why the grid cannot serve AI data centers in time",
+      "summary": "Grid upgrades take seven to fifteen years, so supply should be built on site."
+    },
+    {
+      "at": "00:04:38",
+      "title": "The role of small modular reactors",
+      "summary": "Reactors are seen as firm, low-carbon supply in five to seven years, with useful heat as well as power."
+    },
+    {
+      "at": "00:08:59",
+      "title": "Research with Idaho National Laboratory",
+      "summary": "Xendee worked with a national laboratory, a university and equipment firms on a multi-step plan."
+    },
+    {
+      "at": "00:12:01",
+      "title": "Three paths compared",
+      "summary": "Grid only, grid then reactors, and on-site resources then reactors, modeled for Santa Clara and Ashburn."
+    },
+    {
+      "at": "00:16:30",
+      "title": "Resilience and cybersecurity",
+      "summary": "Redundant feeds can share one substation, and on-site supply separates a facility from grid failures and attacks."
+    },
+    {
+      "at": "00:18:34",
+      "title": "From planning to operation",
+      "summary": "The software designs a system and then forecasts and dispatches it to keep the financial promises made at the design stage."
+    },
+    {
+      "at": "00:24:02",
+      "title": "What customers are doing",
+      "summary": "Most are said to deploy microgrids quickly and leave room for reactors."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Grid transmission and distribution upgrades take seven to fifteen years, too slow for AI data centers, so supply should be built on site, says the CEO of a microgrid software company.",
+      "kind": "opinion",
+      "speaker": "Adib Nasle",
+      "at": "00:01:09",
+      "quote": "Upgrading the grid, the transmission lines, the distribution lines, these projects are seven to fifteen years",
+      "concepts": [
+        "Speed to Power",
+        "Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On-site distributed energy systems can be designed with a connection point for small modular reactors, so a data center gets supply now and can add nuclear units later without starting over.",
+      "kind": "mechanism",
+      "speaker": "Adib Nasle",
+      "at": "00:25:16",
+      "quote": "connection point for an SMR or several SMR units is already baked into the plan",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors suit data centers because they supply firm low-carbon power at a single site and their heat can serve cooling needs, Nasle argues; they were not commercially available in February 2025.",
+      "kind": "opinion",
+      "speaker": "Adib Nasle",
+      "at": "00:05:48",
+      "quote": "it addresses both the electrical and the thermal needs for any infrastructure",
+      "concepts": [
+        "Small Modular Reactor",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Xendee's modeling of a California data center put the levelized cost of energy near 47 cents a kilowatt-hour on grid supply alone, and about 11 to 12 cents if small modular reactors later take over the load.",
+      "kind": "number",
+      "speaker": "Adib Nasle",
+      "at": "00:13:23",
+      "quote": "you're going from 47 cents to around 11, 12 cents a kilowatt-hour",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In the Santa Clara case Xendee's model showed almost 80% lower operating cost for on-site resources now and reactors later than for grid supply until reactors arrive, with about 8% less carbon. Capital cost was not given.",
+      "kind": "number",
+      "speaker": "Adib Nasle",
+      "at": "00:14:23",
+      "quote": "what we saw was opex savings of around almost 80%",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In the Ashburn, Virginia case the same Xendee comparison showed almost 60% lower operating cost for on-site resources first than for grid supply first and reactors later.",
+      "kind": "number",
+      "speaker": "Adib Nasle",
+      "at": "00:15:30",
+      "quote": "it was a 60% almost reduction in OpEx",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Redundant grid feeds can give false security: Nasle has visited data centers whose two incoming lines run to the same substation, so one substation failure removes both.",
+      "kind": "fact",
+      "speaker": "Adib Nasle",
+      "at": "00:16:30",
+      "quote": "I've been to data centers where those two lines are going to the same substation",
+      "concepts": [
+        "Correlated Failure",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "AI training and inference couple electrical and thermal load, because heat rises with compute, so a data center energy plan has to size power and cooling together.",
+      "kind": "mechanism",
+      "speaker": "Adib Nasle",
+      "at": "00:16:30",
+      "quote": "as uh the workload increases, the thermal load increases as well, and you got to address them both",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload",
+        "IT Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most, if not all, of the data center planners Xendee works with are looking at microgrids with cogeneration that can be deployed in less than a year and expanded with reactors later, according to its CEO.",
+      "kind": "opinion",
+      "speaker": "Adib Nasle",
+      "at": "00:24:02",
+      "quote": "the majority, if not all, are looking at is to deploy the microgrids and these on site power systems with co-generation",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "An on-site system described by Nasle starts with gas generation, electric chillers and cold storage, adds gas units as load grows, then perhaps 10 to 15 small modular reactors, and more a few years later.",
+      "kind": "mechanism",
+      "speaker": "Adib Nasle",
+      "at": "00:25:16",
+      "quote": "you perhaps bring gas generation in, electric chillers, uh, cold storage",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Time to upgrade transmission and distribution lines",
+      "value": "7 to 15",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Adib Nasle",
+      "at": "00:01:09"
+    },
+    {
+      "metric": "Time until small modular reactors are commercially available",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2025-02",
+      "region": "United States",
+      "speaker": "Adib Nasle",
+      "at": "00:04:38"
+    },
+    {
+      "metric": "Modeled levelized cost of energy, grid only, California case",
+      "value": "close to 47",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "Santa Clara, California",
+      "speaker": "Adib Nasle",
+      "at": "00:13:23"
+    },
+    {
+      "metric": "Modeled levelized cost of energy, grid then reactors, California case",
+      "value": "around 11 to 12",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "Santa Clara, California",
+      "speaker": "Adib Nasle",
+      "at": "00:13:23"
+    },
+    {
+      "metric": "Modeled operating cost saving, on-site resources first, against grid then reactors",
+      "value": "almost 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Santa Clara, California",
+      "speaker": "Adib Nasle",
+      "at": "00:14:23"
+    },
+    {
+      "metric": "Modeled operating cost saving, on-site resources first, against grid then reactors",
+      "value": "almost 60",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Ashburn, Virginia",
+      "speaker": "Adib Nasle",
+      "at": "00:15:30"
+    },
+    {
+      "metric": "Modeled carbon reduction from on-site resources first",
+      "value": "around 8",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Santa Clara, California",
+      "speaker": "Adib Nasle",
+      "at": "00:14:23"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Bridge now, plug in later",
+      "explanation": "When the preferred supply is years away, build a flexible system that works today and leave a designed connection for the later technology, so that waiting is not the only way to get it.",
+      "speaker": "Adib Nasle",
+      "at": "00:03:36"
+    },
+    {
+      "name": "Promise maker, promise keeper",
+      "explanation": "Planning software makes promises on cost and performance, and investors commit money on them. Operating software then has to keep those promises, so the two phases should use the same model.",
+      "speaker": "Adib Nasle",
+      "at": "00:20:58"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Small modular reactors will come online within five to seven years of February 2025.",
+      "speaker": "Adib Nasle",
+      "at": "00:04:38",
+      "quote": "they're projected to come online within the next five to seven years",
+      "deadline": "2032"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether utilities can serve new data centers",
+      "position": "Grid upgrades are too slow and would have to be repeated as load grows, so data centers should build their own supply.",
+      "against": "The plan of relying on the utility grid, alone or until reactors arrive",
+      "speaker": "Adib Nasle",
+      "at": "00:13:23"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Distributed Energy Resource",
+    "Small Modular Reactor",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Speed to Power",
+    "Levelized Cost of Energy",
+    "Clean Firm Power",
+    "Correlated Failure",
+    "Off-Grid Data Center",
+    "Microgrid"
+  ],
+  "new_concepts": [
+    {
+      "name": "Microgrid",
+      "definition": "A local group of generators, storage and loads with its own controls that can run connected to the grid or independently of it.",
+      "aliases": [
+        "microgrids",
+        "on-site energy system"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Xendee",
+      "kind": "company"
+    },
+    {
+      "name": "Adib Nasle",
+      "kind": "person"
+    },
+    {
+      "name": "Matt Vincent",
+      "kind": "person"
+    },
+    {
+      "name": "Idaho National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "University of Illinois Urbana-Champaign",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Xendee study of distributed energy resources and small modular reactors for data centers in Santa Clara and Ashburn",
+      "author": "Xendee, Idaho National Laboratory and University of Illinois",
+      "at": "00:08:59"
+    }
+  ],
+  "open_questions": [
+    "What capital cost, gas price and reactor cost does Xendee's model assume, and how do total costs compare once capital is included?",
+    "Nasle speaks of triple-digit savings against the grid-only case, which cannot be a percentage of cost saved. What was measured?",
+    "Can on-site plants of the size AI data centers need really be installed in less than a year, given equipment lead times?",
+    "Is an on-site gas system for a data center lower in carbon than grid supply in California and Virginia? The 8% figure is given without detail."
+  ]
+}

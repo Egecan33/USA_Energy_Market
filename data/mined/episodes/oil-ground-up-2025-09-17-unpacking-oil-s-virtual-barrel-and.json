@@ -1,0 +1,612 @@
+{
+  "episode_id": "oil-ground-up-2025-09-17-unpacking-oil-s-virtual-barrel-and",
+  "one_liner": "Ilia Bouchouev, who ran derivatives trading at Koch, argues that oil prices now follow how different groups of futures traders react to news and flows, and that supply and demand matter only through those reactions.",
+  "summary": "Ilia Bouchouev built and ran Koch's oil derivatives business for over 20 years. He is now managing partner of Pentathlon Investments, teaches at NYU, and has a book and YouTube channel on these ideas. He tells Rory Johnston, on September 16, 2025, that the ratio of futures traded to oil consumed went from about one to one in the mid-1990s to about 60 to one. Electronic trading brought the first wave and quantitative funds the second. He says recent correlations between fundamentals and price are close to zero, so the thing to model is how market participants react to many inputs, fundamentals among them. He then takes apart the Commitments of Traders report. The producer category holds trading companies, true producer hedging sits with swap dealers, and risk parity funds are split across two categories. Managed money positions correlate with price at nearly 80%, though he stops short of claiming cause. In his study no broad category earned a clear risk-adjusted profit, but the fast part of managed money did, and retail traders generally lost. On the curve, professionals trade spreads, using carry and convexity to get ahead of storage hedgers. He reads the dip around December 2026 as consistent with both expected surplus and concentrated producer hedging. He doubts that more data improves forecasts, since nobody can map a surplus to a price, and criticizes EIA's $51 Brent forecast for 2026. On macro, trend funds hold oil shorts as recession insurance while others may buy it against inflation. He does not know which side wins.",
+  "why_it_matters": "Readers of the weekly positioning reports learn that the labels mislead: producer hedges are not in the producer line, and the group whose positions track price most closely is managed money. It also offers one explanation of why a widely expected surplus had not pushed prices lower by September 2025. The study results are the guest's own, described without published detail here, and he says the split between trend followers and fundamental funds is unfinished.",
+  "signal": 4,
+  "pillars": [
+    "trading-risk",
+    "oil-refined-products",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "Ilia Bouchouev",
+      "role": "Managing partner; adjunct professor at NYU; former president of Koch Global Partners",
+      "org": "Pentathlon Investments"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:35",
+      "title": "From mathematics to a trading book",
+      "summary": "Bouchouev built pricing models at Koch in the mid-1990s and was soon given risk capital to trade them."
+    },
+    {
+      "at": "00:04:46",
+      "title": "The virtual barrel",
+      "summary": "Futures volume grew to 60 times daily consumption through electronic trading and then quants."
+    },
+    {
+      "at": "00:07:53",
+      "title": "The reaction function",
+      "summary": "Price comes from how agents react to fundamentals, flows, macro data and politics."
+    },
+    {
+      "at": "00:08:58",
+      "title": "Who is who in the positioning report",
+      "summary": "Hedger and speculator labels do not fit oil, and true producer hedges sit with swap dealers."
+    },
+    {
+      "at": "00:16:30",
+      "title": "Fast money",
+      "summary": "Managed money tracks price, and only its fast part has made money over 20 years."
+    },
+    {
+      "at": "00:22:46",
+      "title": "Quantamental funds against trend followers",
+      "summary": "Multi-manager pods grew fast, and trend followers' share moves with volatility."
+    },
+    {
+      "at": "00:27:54",
+      "title": "Carry, convexity and the smiley curve",
+      "summary": "Professionals trade spreads, and the curve's low point sits where hedges cluster."
+    },
+    {
+      "at": "00:40:00",
+      "title": "Limits of data and price forecasts",
+      "summary": "Alternative data adds little when a surplus cannot be mapped to a price."
+    },
+    {
+      "at": "00:44:09",
+      "title": "Modeling agents as a neural network",
+      "summary": "Inputs are weighted, turned into a position size and added up by trader type."
+    },
+    {
+      "at": "00:46:31",
+      "title": "Recession shorts against inflation longs",
+      "summary": "Two macro uses of oil futures pull in opposite directions."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Oil futures trading grew from about one barrel per barrel of physical consumption in the mid-1990s to about 60 in 2025: roughly six billion barrels a day of trading against 100 million barrels consumed.",
+      "kind": "number",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:05:50",
+      "quote": "So basically we're trading now 60 times more than we consume on a daily basis",
+      "concepts": [
+        "Futures Contract",
+        "Average Daily Volume"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Oil trading grew financial in two waves, by Bouchouev's account: electronic trading from about 2005 and the period of the financial crisis, then quantitative funds drawn in by the availability of data.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:06:51",
+      "quote": "So we went electronic, and that's when futures volumes exploded",
+      "concepts": [
+        "Futures Contract",
+        "Average Daily Volume"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bouchouev says recent direct correlations between oil supply and demand data and price are close to zero, so the traditional model in which supply and demand set the price no longer works.",
+      "kind": "opinion",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:07:53",
+      "quote": "Those direct correlations pretty much close to zero now",
+      "concepts": [
+        "Crude Oil Benchmark",
+        "Futures Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fundamentals still matter for oil, in Bouchouev's view, but only as one of several inputs that traders react to, along with flows, macro data, interest rates, inflation and Trump's posts.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:07:53",
+      "quote": "they use fundamentals in their decision making for sure, but they also use a lot of other factors",
+      "concepts": [
+        "Futures Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many traders reported as producers and merchants in the oil positioning data are sophisticated trading companies that own physical assets, sometimes bought to support proprietary trading, so they should not be modeled as passive hedgers.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:11:06",
+      "quote": "they're not really producers, they are highly sophisticated trading companies",
+      "concepts": [
+        "Commitments of Traders Report",
+        "Asset-Backed Trading"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "True oil producer hedging shows up in the swap dealer category of the Commitments of Traders report, not in the producer category, because swap dealers execute on producers' behalf.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:14:24",
+      "quote": "So the true producer hedging is being reported in a swap dealer category",
+      "concepts": [
+        "Commitments of Traders Report",
+        "Fixed-for-Floating Swap"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Swap dealers tend to be short WTI but long Brent, because state producers in Europe and Asia do not hedge while European airlines and utilities hedge quite a bit.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:14:24",
+      "quote": "swap dealers tend to be short in WTI, but they're actually long in brand",
+      "concepts": [
+        "Commitments of Traders Report",
+        "Brent-WTI Spread"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Risk parity funds hold long oil positions to hedge stocks and bonds against inflation, but they are not passive: they resize as volatilities and correlations change, and part of their exposure is reported under swap dealers.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:13:21",
+      "quote": "they can be more long or less long when correlations and volatilities and equities and bonds change",
+      "concepts": [
+        "Commitments of Traders Report",
+        "Managed Money Position"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Managed money positions recently correlated with oil prices at nearly 80%, against about zero for fundamentals. Bouchouev calls this contemporaneous and not proof of cause, yet holds this group responsible for the moves.",
+      "kind": "number",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:17:32",
+      "quote": "I'm not implying anything about causality, but clearly they are the one responsible for the market move",
+      "concepts": [
+        "Managed Money Position",
+        "Historical Volatility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When Bouchouev mapped historical positions to prices by report category, no broad category showed a clear risk-adjusted profit or loss, which goes against the textbook idea that producers pay speculators to take their risk.",
+      "kind": "fact",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:18:33",
+      "quote": "So on a risk adjusted basis, there was no cleaner winners and losers",
+      "concepts": [
+        "Commitments of Traders Report",
+        "Backwardation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fast money, the part of managed money left after removing a long-term moving average of positions, earned a Sharpe ratio above 0.5 over about 20 years in Bouchouev's calculation, and retail traders were generally the losers.",
+      "kind": "number",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:19:37",
+      "quote": "they were able to generate sharp ratio above 0.5 over like 20 years",
+      "concepts": [
+        "Managed Money Position"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Commodity trading advisors size positions inversely to volatility, so when oil volatility jumped in 2022 they had to cut positions and their share of the market fell.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:25:52",
+      "quote": "because they sized their position inversely to volatility, they had to decrease their position",
+      "concepts": [
+        "Managed Money Position",
+        "Historical Volatility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Multi-manager funds with many separate oil teams were probably the fastest-growing part of the oil fund world in 2025, combining quantitative signals with macro and fundamental judgment.",
+      "kind": "opinion",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:23:46",
+      "quote": "They use quantitative signals as well, but they trade what we call quantamentally",
+      "concepts": [
+        "Managed Money Position"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Among professional quantamental oil traders very few, perhaps 5% at most by Bouchouev's estimate, bet on price direction; they trade spreads because those tie back to fundamentals.",
+      "kind": "opinion",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:30:05",
+      "quote": "nobody trades directionally, very few, five percent, maybe at most",
+      "concepts": [
+        "Forward Curve",
+        "Spread Option"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A carry strategy in oil front-runs storage hedgers, whom Bouchouev calls the largest futures participants: they sell futures in contango when the spread covers storage cost and buy them back in backwardation.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:31:06",
+      "quote": "what financial traders do, they are basically front-running the behavior of storage hedger",
+      "concepts": [
+        "Contango",
+        "Backwardation",
+        "Forward Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Oil spread traders use the curve's convexity as a signal: when nearby spreads are steeper than later ones they buy the later spreads, expecting them to roll up toward the front spread as time passes.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:31:06",
+      "quote": "if the market is, for example, convex, then you buy the spreads. If the market is concave, you sell the spreads",
+      "concepts": [
+        "Forward Curve",
+        "Backwardation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The low point of the WTI curve in September 2025 sat near December 2026, which Bouchouev links both to expected oversupply and to producer hedges that dealers concentrate in the liquid December contract.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:35:31",
+      "quote": "it's heavily concentrated around December 2026",
+      "concepts": [
+        "Forward Curve",
+        "Contango",
+        "Backwardation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Trend followers and fundamental oil traders are slowly converging: trend funds add term-structure signals as a stand-in for fundamentals, while oil companies hire quantitative staff to optimize hedging.",
+      "kind": "fact",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:37:47",
+      "quote": "there is a huge demand now in quantitative talent uh from a traditional oil companies, including hedgers",
+      "concepts": [
+        "Forward Curve",
+        "Managed Money Position"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bouchouev sees little value so far in alternative oil data, because quality is not good enough and strategies built on it tend to be overfitted; the harder problem is mapping any balance to a price.",
+      "kind": "opinion",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:41:05",
+      "quote": "The data quality is still not good enough, honestly",
+      "concepts": [
+        "Days of Supply"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bouchouev faults EIA's forecast of $51 average Brent for 2026: a surplus estimate may be sound, but with near-zero correlation between balances and price there is no valid way to turn it into that number.",
+      "kind": "opinion",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:42:06",
+      "quote": "how do you map it to price when the correlation is zero",
+      "concepts": [
+        "Crude Oil Benchmark"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some trend funds hold oil shorts as recession insurance, accepting small losses in range-bound markets, because oil tends to rise slowly and fall fast; WTI shorts were at a record in early September 2025, Bouchouev says.",
+      "kind": "mechanism",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:48:41",
+      "quote": "there is a fair amount of shorts, oil shorts being held as part of what I call crisis alpha portfolio",
+      "concepts": [
+        "Managed Money Position",
+        "Cross-Hedge"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Oil could draw buyers who want inflation protection: Bouchouev cites a paper that ranks it first among assets in periods of high unexpected inflation, and says the oil-to-gold ratio is at a hundred-year low.",
+      "kind": "opinion",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:50:49",
+      "quote": "oil uh to gold ratio is at a hundred year low",
+      "concepts": [
+        "Cross-Hedge"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Oil futures traded on an average day",
+      "value": "6",
+      "unit": "billion barrels",
+      "as_of": "2025-09",
+      "region": "Global",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "Oil futures traded on recent peak days",
+      "value": "up to 10",
+      "unit": "billion barrels",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "Futures volume relative to daily oil consumption",
+      "value": "60",
+      "unit": "times",
+      "as_of": "2025-09",
+      "region": "Global",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "Futures volume relative to consumption, mid-1990s",
+      "value": "roughly 1",
+      "unit": "times",
+      "as_of": "1995",
+      "region": "Global",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:05:50"
+    },
+    {
+      "metric": "Correlation of managed money positions with oil prices",
+      "value": "nearly 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:17:32"
+    },
+    {
+      "metric": "Sharpe ratio of fast money over about 20 years",
+      "value": "above 0.5",
+      "unit": "ratio",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:19:37"
+    },
+    {
+      "metric": "Share of professional quantamental traders who trade direction",
+      "value": "5 at most",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:30:05"
+    },
+    {
+      "metric": "EIA forecast of average Brent price for 2026, as cited",
+      "value": "51",
+      "unit": "$/bbl",
+      "as_of": "2025-09",
+      "region": "Global",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:41:05"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The reaction function",
+      "explanation": "Do not ask what a surplus does to price. Ask how each type of trader reacts to it, given everything else they watch, how much weight they put on it and how they size positions. The same news can move price differently when a different group dominates.",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:07:53"
+    },
+    {
+      "name": "Agents as a neural network",
+      "explanation": "Each trader type takes in many features, weights them, passes them through a buy or sell decision and scales the position by the strength of the signal. Adding up the types gives a model of flow that need not follow any single trader.",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:44:09"
+    },
+    {
+      "name": "Front-run the largest hedger",
+      "explanation": "Find the biggest participant with a predictable, rule-based need, here the storage hedger, and trade ahead of it. Carry strategies in oil are this idea applied to the futures curve.",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:31:06"
+    },
+    {
+      "name": "Up the stairs, down the elevator",
+      "explanation": "Oil tends to rise slowly and fall quickly, so a short position costs a little most of the time and pays in a crash. That makes it a macro hedge even for holders with no view on oil.",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:49:46"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Brent is highly unlikely to fall below about $50, whatever the size of the oversupply, because oil is also a financial asset. No date was given.",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:43:06",
+      "quote": "the oil price is highly unlikely to go below, say $50 brand, regardless of the size of the oversupply",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What sets the oil price",
+      "position": "Reactions of market participants to many inputs set it, and direct correlation with fundamentals is close to zero.",
+      "against": "The traditional view that supply and demand determine the oil price",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:07:53"
+    },
+    {
+      "topic": "Hedgers and speculators",
+      "position": "The line is blurred in oil, and the producer label in the positioning report is a misnomer.",
+      "against": "The Keynesian theory behind the reports, in which producers pay speculators to carry risk",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:11:06"
+    },
+    {
+      "topic": "Forecasting price from balances",
+      "position": "Turning a surplus into $51 Brent relies on guesswork or on old regressions that no longer hold.",
+      "against": "EIA's short-term outlook in September 2025",
+      "speaker": "Ilia Bouchouev",
+      "at": "00:42:06"
+    },
+    {
+      "topic": "What a futures curve says",
+      "position": "A downward-sloping curve signals tightness now, not a market bet that prices will fall.",
+      "against": "The common reading of the curve as a price forecast",
+      "speaker": "Rory Johnston",
+      "at": "00:36:31"
+    }
+  ],
+  "concepts": [
+    "Futures Contract",
+    "Average Daily Volume",
+    "Commitments of Traders Report",
+    "Managed Money Position",
+    "Historical Volatility",
+    "Forward Curve",
+    "Contango",
+    "Backwardation",
+    "Brent-WTI Spread",
+    "Asset-Backed Trading",
+    "Fixed-for-Floating Swap",
+    "Cross-Hedge",
+    "Crude Oil Benchmark",
+    "Spread Option"
+  ],
+  "new_concepts": [
+    {
+      "name": "Commodity Trading Advisor",
+      "definition": "A registered futures fund, usually systematic and mostly following momentum, that sizes positions inversely to volatility.",
+      "aliases": [
+        "CTA",
+        "trend follower"
+      ]
+    },
+    {
+      "name": "Carry Trade in Commodities",
+      "definition": "A futures strategy that buys backwardated and sells contango markets, earning the roll and trading ahead of storage hedgers.",
+      "aliases": [
+        "carry strategy",
+        "roll yield strategy"
+      ]
+    },
+    {
+      "name": "Hedging Pressure",
+      "definition": "The effect on futures prices of one-sided hedging demand, such as US producers selling the December contract a year or two out where few natural buyers exist.",
+      "aliases": [
+        "normal backwardation",
+        "producer hedging pressure"
+      ]
+    },
+    {
+      "name": "Virtual Barrel",
+      "definition": "A barrel of oil traded only on paper through futures and options, used to describe trading volume far above physical consumption.",
+      "aliases": [
+        "paper barrel"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Ilia Bouchouev",
+      "kind": "person"
+    },
+    {
+      "name": "Rory Johnston",
+      "kind": "person"
+    },
+    {
+      "name": "Pentathlon Investments",
+      "kind": "company"
+    },
+    {
+      "name": "Koch Industries",
+      "kind": "company"
+    },
+    {
+      "name": "New York University",
+      "kind": "organization"
+    },
+    {
+      "name": "Commodity Futures Trading Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Intercontinental Exchange",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "NYMEX Light Sweet Crude Oil Futures",
+      "kind": "market"
+    },
+    {
+      "name": "Brent Crude Oil",
+      "kind": "market"
+    },
+    {
+      "name": "Oxford Institute for Energy Studies",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Virtual Barrels",
+      "author": "Ilia Bouchouev",
+      "at": "00:01:22"
+    },
+    {
+      "kind": "dataset",
+      "title": "Commitments of Traders report",
+      "author": "Commodity Futures Trading Commission",
+      "at": "00:08:58"
+    },
+    {
+      "kind": "other",
+      "title": "Virtual Barrels YouTube channel",
+      "author": "Ilia Bouchouev",
+      "at": "00:15:26"
+    },
+    {
+      "kind": "paper",
+      "title": "Oil quantamental series",
+      "author": "Oxford Institute for Energy Studies",
+      "at": "00:26:53"
+    },
+    {
+      "kind": "report",
+      "title": "Short-Term Energy Outlook",
+      "author": "Energy Information Administration",
+      "at": "00:41:05"
+    },
+    {
+      "kind": "paper",
+      "title": "Paper ranking asset performance in periods of high unexpected inflation",
+      "author": null,
+      "at": "00:49:46"
+    }
+  ],
+  "open_questions": [
+    "Can managed money be cleanly split into trend followers and fundamentally driven funds? Bouchouev called this unfinished work.",
+    "Does the near-zero correlation between fundamentals and price hold over longer horizons or only in recent data?",
+    "How much of the dip in the curve near December 2026 comes from producer hedging and how much from expected surplus?",
+    "Will long-only investors return to oil as an inflation hedge, given how cheap it looks against gold?",
+    "If managed money positions and prices move together, which one leads?"
+  ]
+}

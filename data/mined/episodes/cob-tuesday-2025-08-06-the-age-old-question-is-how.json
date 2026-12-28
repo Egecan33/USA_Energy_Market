@@ -1,0 +1,661 @@
+{
+  "episode_id": "cob-tuesday-2025-08-06-the-age-old-question-is-how",
+  "one_liner": "Emrgy's CEO and CTO pitch small turbines dropped into existing water canals as fast, solar-like hydropower, now $3 to $4 per watt and targeting $2, with revenue from both power and saved water.",
+  "summary": "Recorded at Emrgy's test site on a Denver Water canal, the episode is a detailed company pitch from CEO Emily Morris and CTO Tom Cuthbert. Mike Bradley first covers markets, including Brookfield's $6 billion purchase of 19.7% of Duke Energy Florida, which he reads as utilities raising capital with less dilution before a large spending wave. Morris then argues that conventional hydro is hard to build because of permitting in natural waterways, while built canals carry controlled, contracted water with no fish or recreation issues. She cites counts of over two million miles of canals worldwide and 150,000 in the US. Emrgy places turbines in the flow without anchoring or damming, collects their output on a DC bus and connects through standard solar inverters, which utilities already accept. She says two changes made this possible in the last decade: cheap power electronics and rules that keep canal projects up to 40 MW outside FERC oversight. Cuthbert puts deployed cost at $3 to $4 per watt with 40 to 60% capacity factors and expects about $2 per watt once a pipeline of roughly 300 MW is built. The levelized cost target is 3 to 6 cents per kWh, with the tax credit. Lining earthen canals could save 30 to 50% of the water and add power, so Emrgy also wants to be paid per gallon saved, which one hyperscaler told Morris it needs urgently. Morris says the 2025 tax law keeps hydro's full credit through 2033. The company claims exclusive rights on more than 10,000 miles of canals and 30-year agreements covering over 350 MW, but beyond the test site names only one operating project, in New Zealand, and gives no figure for installed capacity.",
+  "why_it_matters": "It describes a niche where hydropower avoids the permitting that stops new dams and borrows solar's inverter supply chain, with a tax credit that Morris says is kept in full through 2033. Every cost, pipeline and water saving figure comes from the company itself. The claim of round-the-clock output sits beside a stated 40 to 60% capacity factor, so the operating record deserves a check before the economics are used.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "project-finance-development",
+    "federal-policy-tax",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Emily Morris",
+      "role": "CEO and Founder",
+      "org": "Emrgy"
+    },
+    {
+      "name": "Tom Cuthbert",
+      "role": "Chief Technology Officer",
+      "org": "Emrgy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:29",
+      "title": "Market update",
+      "summary": "Bradley covers bond yields, falling oil service costs, utility minority stake sales and OPEC+ supply increases."
+    },
+    {
+      "at": "00:07:40",
+      "title": "From Navy project to canal hydro",
+      "summary": "Morris explains why water energy is not growing and how a defense prototype became a canal turbine company."
+    },
+    {
+      "at": "00:11:51",
+      "title": "How the turbines work",
+      "summary": "Cuthbert describes modular hydrokinetic turbines repeated along a canal and connected like a solar array."
+    },
+    {
+      "at": "00:14:42",
+      "title": "The size of the canal network",
+      "summary": "Counts of canal miles, plus the electronics and regulatory changes that made the idea workable."
+    },
+    {
+      "at": "00:21:03",
+      "title": "Underwriting contracted water",
+      "summary": "Controlled flows with decades of records make output easier to model than natural rivers."
+    },
+    {
+      "at": "00:22:45",
+      "title": "Canal lining and water revenue",
+      "summary": "Lining earthen canals saves water, raises turbine output and creates a second revenue stream."
+    },
+    {
+      "at": "00:24:48",
+      "title": "Reclamation and local water districts",
+      "summary": "Federal lease of power privilege rules and long-term leases with districts."
+    },
+    {
+      "at": "00:28:19",
+      "title": "Tax credits, cost and scale",
+      "summary": "Hydro keeps its credit through 2033; cost is $3 to $4 per watt today with a target near $2."
+    },
+    {
+      "at": "00:34:20",
+      "title": "Pipeline and speed",
+      "summary": "Development rights, 30-year agreements and why speed matters against gas plants and traditional hydro."
+    },
+    {
+      "at": "00:42:40",
+      "title": "Hyperscalers and water",
+      "summary": "Water-positive goals may matter to data center buyers as much as the power itself."
+    },
+    {
+      "at": "00:52:29",
+      "title": "Site tour and the power system",
+      "summary": "Turbines, floating solar, a shared DC bus and off-the-shelf solar inverters at the Denver Water site."
+    },
+    {
+      "at": "00:58:05",
+      "title": "The rising value of water",
+      "summary": "Data centers and industry are adding demand for water whose value was long tied to farming."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Brookfield agreed in August 2025 to invest $6 billion for a 19.7% non-controlling stake in Duke Energy Florida, following AEP's sale of about 20% of its transmission business to KKR and PSP Investments for $2.8 billion.",
+      "kind": "fact",
+      "speaker": "Michael Bradley",
+      "at": "00:02:53",
+      "quote": "Brookfield announced an investment of $6 billion for a 19.7% non-controlling equity interest in Duke Energy, Florida",
+      "concepts": [
+        "Minority Stake Sale"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulated utilities sell minority stakes in operating and transmission companies because infrastructure investors pay well and the cash lets them speed up capital spending with less dilution than they would otherwise face.",
+      "kind": "mechanism",
+      "speaker": "Michael Bradley",
+      "at": "00:02:53",
+      "quote": "allows these electric utilities to accelerate their capital expenditures in a less dilutive way",
+      "concepts": [
+        "Minority Stake Sale"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New traditional hydropower is very hard to build because operating in natural waterways brings permitting, environmental and recreational conflicts, so water energy is not growing despite its benefits.",
+      "kind": "opinion",
+      "speaker": "Emily Morris",
+      "at": "00:07:40",
+      "quote": "ultimately it is very hard to build new traditional hydro facilities today",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Emrgy's design places hydrokinetic turbines, long used in tidal and marine settings, in water canals with almost no construction and repeats them along the channel, using the same building blocks from 5 kW to 25 kW.",
+      "kind": "fact",
+      "speaker": "Tom Cuthbert",
+      "at": "00:13:02",
+      "quote": "whether it's a 5 kilowatt turbine or 25 kowatt turbine, it's the same fundamental building blocks",
+      "concepts": [
+        "Hydrokinetic Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "There are upwards of 2 million linear miles of open canals worldwide by a UN Food and Agriculture Organization estimate, and upwards of 150,000 miles by a recent Pacific Northwest National Laboratory count, which Morris later uses as the US figure.",
+      "kind": "number",
+      "speaker": "Emily Morris",
+      "at": "00:16:43",
+      "quote": "upwards of 2 million linear miles of canals open channel conveyance around the world",
+      "concepts": [
+        "Hydrokinetic Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power projects within canals of up to 40 MW each fall outside FERC oversight, according to Morris, and without that rule and cheap smart inverters the canal turbine business could not have existed ten years ago.",
+      "kind": "fact",
+      "speaker": "Emily Morris",
+      "at": "00:17:43",
+      "quote": "has no oversight for power projects within canals of up to 40 megawws per project",
+      "concepts": [
+        "Hydrokinetic Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Canal hydropower is easier to underwrite than river hydropower because the water is bought, sold and moved for a set purpose, and decades of flow records, including severe droughts, allow accurate modeling of output.",
+      "kind": "mechanism",
+      "speaker": "Emily Morris",
+      "at": "00:21:03",
+      "quote": "these are purchased and sold feed stocks that are running from one location to another",
+      "concepts": [
+        "Hydrokinetic Power",
+        "Run-of-River Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lining an earthen canal with an impermeable non-concrete liner can conserve 30 to 50% of the water passing through and also cuts friction, which raises the energy the turbines can capture.",
+      "kind": "number",
+      "speaker": "Tom Cuthbert",
+      "at": "00:22:45",
+      "quote": "conserves anywhere from 30 to 50% of the water going through that",
+      "concepts": [
+        "Hydrokinetic Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Emrgy proposes to pay for canal lining the way an energy service company does, by earning a payment for each gallon of water saved, so a project draws revenue from water markets as well as power sales.",
+      "kind": "mechanism",
+      "speaker": "Emily Morris",
+      "at": "00:24:48",
+      "quote": "just monetize it on the performance of every gallon of water saved",
+      "concepts": [
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US Bureau of Reclamation directly manages only about 7,000 miles of canals, but they carry high flows all year, and its lease of power privilege process gives hydropower developers a 40-year low-cost lease.",
+      "kind": "fact",
+      "speaker": "Emily Morris",
+      "at": "00:26:50",
+      "quote": "they developed the lease a power privilege process where hydropower developers",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 budget law keeps the investment tax credit for hydropower at full value through 2033: a 30% base plus adders for domestic content, energy communities and low-income communities.",
+      "kind": "fact",
+      "speaker": "Emily Morris",
+      "at": "00:28:19",
+      "quote": "is retained at 100% of the credit through 2033",
+      "concepts": [
+        "Investment Tax Credit",
+        "Domestic Content Bonus",
+        "Energy Community Bonus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Emrgy says its canal projects cost $3 to $4 per watt in August 2025 with capacity factors of 40 to 60%, and could fall to about $2 per watt as a pipeline of about 300 MW is built.",
+      "kind": "number",
+      "speaker": "Tom Cuthbert",
+      "at": "00:31:38",
+      "quote": "anywhere in the three to $4 a watt uh range of deployed um projects",
+      "concepts": [
+        "Overnight Capital Cost",
+        "Capacity Factor",
+        "Hydrokinetic Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Emrgy targets a levelized cost of 3 to 6 cents per kWh at scale, depending on the energy intensity of the site and including the investment tax credit.",
+      "kind": "number",
+      "speaker": "Tom Cuthbert",
+      "at": "00:33:18",
+      "quote": "we're targeting at scale somewhere in the neighborhood of uh 3 to six cents",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Investment Tax Credit"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Emrgy reports exclusive development rights on over 10,000 miles of canals, which it values at well over 1 GW as a rough estimate, and 30-year agreements with 10 water districts managing over 3,500 miles and well over 350 MW.",
+      "kind": "number",
+      "speaker": "Emily Morris",
+      "at": "00:36:23",
+      "quote": "we have secured 30-year agreements with 10 different water districts that manage over 3,500 miles of canals",
+      "concepts": [
+        "Site Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Water districts are slow to try new things and plan across generations, so Emrgy starts with a small first project and shares part of the power revenue with the district through the lease.",
+      "kind": "mechanism",
+      "speaker": "Emily Morris",
+      "at": "00:36:23",
+      "quote": "we give a portion of the revenue generation to the district as part of that lease agreement",
+      "concepts": [
+        "Site Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Traditional hydropower projects are often killed by time: Cuthbert says it takes five to ten years just to reach notice to proceed, and a new gas plant faces a wait of more than five years for equipment.",
+      "kind": "fact",
+      "speaker": "Tom Cuthbert",
+      "at": "00:39:31",
+      "quote": "it's five to 10 years to even get to like an NTP on a traditional hydropowered project",
+      "concepts": [
+        "Conventional Hydropower",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cuthbert says in August 2025 that Emrgy can ramp up very quickly to hundreds of megawatts of deployed canal turbines, starting in the fall and winter into 2026. The episode names only a test site near Denver and one commercial project, in New Zealand.",
+      "kind": "opinion",
+      "speaker": "Tom Cuthbert",
+      "at": "00:38:24",
+      "quote": "hundreds of megawatts of deployed assets is something that we're able to ramp up very quickly",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "One hyperscaler told Emrgy that small power projects do not fit its contracting scale, but that it would take a combined power and water saving project of any size at once because its water-positive goals are at risk.",
+      "kind": "fact",
+      "speaker": "Emily Morris",
+      "at": "00:43:52",
+      "quote": "if you can provide us a power and water solution, we don't care what size it is, we need it right now",
+      "concepts": [
+        "Data Center Water Consumption",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Planned and existing data centers tend to sit close to canals, because a permit to draw water from a natural river takes far more time, cost and community engagement than taking water from a canal.",
+      "kind": "mechanism",
+      "speaker": "Emily Morris",
+      "at": "00:45:54",
+      "quote": "getting a permit to pull water off of a natural river to pull your data center is a whole different cost timeline",
+      "concepts": [
+        "Data Center Water Consumption",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Emrgy converts turbine output to DC with variable frequency drives and feeds a standard solar inverter, accepting some efficiency loss so that utilities see a familiar inverter-based project and grant interconnection quickly.",
+      "kind": "mechanism",
+      "speaker": "Tom Cuthbert",
+      "at": "00:54:02",
+      "quote": "that's fed into what is a a standard off-the-shelf solar grid interfacing inverter",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Hydrokinetic Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Because canal turbines already need a low to medium voltage network along the channel, floating solar placed between them adds output and project value on the same wires.",
+      "kind": "mechanism",
+      "speaker": "Tom Cuthbert",
+      "at": "00:54:02",
+      "quote": "taking the space between these turbons to also be able to put floating solar in just increases the overall energy density",
+      "concepts": [
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large companies such as GE look for massive projects, which leaves small, repeatable, decentralized energy projects to startups that can focus on one problem.",
+      "kind": "opinion",
+      "speaker": "Tom Cuthbert",
+      "at": "00:49:18",
+      "quote": "that's tough to do in a big company, but that's something that small companies and startups",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Brookfield investment for 19.7% of Duke Energy Florida",
+      "value": "6",
+      "unit": "billion $",
+      "as_of": "2025-08",
+      "region": "Florida",
+      "speaker": "Michael Bradley",
+      "at": "00:02:53"
+    },
+    {
+      "metric": "Price of AEP's 20% transmission stake sold to KKR and PSP",
+      "value": "2.8",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:02:53"
+    },
+    {
+      "metric": "OPEC+ output increase decided for September 2025",
+      "value": "about 550",
+      "unit": "thousand barrels per day",
+      "as_of": "2025-09",
+      "region": "OPEC+",
+      "speaker": "Michael Bradley",
+      "at": "00:03:56"
+    },
+    {
+      "metric": "OPEC+ supply returned since early April 2025",
+      "value": "roughly 2.2",
+      "unit": "million barrels per day",
+      "as_of": "2025-09",
+      "region": "OPEC+",
+      "speaker": "Michael Bradley",
+      "at": "00:03:56"
+    },
+    {
+      "metric": "Open canals worldwide",
+      "value": "upwards of 2 million",
+      "unit": "miles",
+      "as_of": null,
+      "region": "World",
+      "speaker": "Emily Morris",
+      "at": "00:16:43"
+    },
+    {
+      "metric": "Canals counted by Pacific Northwest National Laboratory",
+      "value": "upwards of 150,000",
+      "unit": "miles",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Emily Morris",
+      "at": "00:16:43"
+    },
+    {
+      "metric": "Canal project size below which FERC has no oversight, as stated",
+      "value": "40",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Emily Morris",
+      "at": "00:17:43"
+    },
+    {
+      "metric": "Water conserved by lining an earthen canal",
+      "value": "30 to 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Tom Cuthbert",
+      "at": "00:22:45"
+    },
+    {
+      "metric": "Canals managed directly by the Bureau of Reclamation",
+      "value": "about 7,000",
+      "unit": "miles",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Emily Morris",
+      "at": "00:24:48"
+    },
+    {
+      "metric": "Emrgy deployed project cost",
+      "value": "3 to 4",
+      "unit": "$/W",
+      "as_of": "2025-08",
+      "region": null,
+      "speaker": "Tom Cuthbert",
+      "at": "00:31:38"
+    },
+    {
+      "metric": "Emrgy project capacity factor",
+      "value": "40 to 60",
+      "unit": "percent",
+      "as_of": "2025-08",
+      "region": null,
+      "speaker": "Tom Cuthbert",
+      "at": "00:31:38"
+    },
+    {
+      "metric": "Emrgy cost target at scale",
+      "value": "about 2",
+      "unit": "$/W",
+      "as_of": null,
+      "region": null,
+      "speaker": "Tom Cuthbert",
+      "at": "00:31:38"
+    },
+    {
+      "metric": "Emrgy levelized cost target at scale, with tax credit",
+      "value": "3 to 6",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": null,
+      "speaker": "Tom Cuthbert",
+      "at": "00:33:18"
+    },
+    {
+      "metric": "Capacity density of canals, from weaker to stronger sites",
+      "value": "0.25 to more than 1",
+      "unit": "MW per mile",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Emily Morris",
+      "at": "00:34:20"
+    },
+    {
+      "metric": "Development opportunity under 30-year agreements with 10 water districts",
+      "value": "well over 350",
+      "unit": "MW",
+      "as_of": "2025-08",
+      "region": null,
+      "speaker": "Emily Morris",
+      "at": "00:36:23"
+    },
+    {
+      "metric": "Extra power output from better channelized flow, as stated",
+      "value": "300",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Emily Morris",
+      "at": "00:59:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Look like what the utility already knows",
+      "explanation": "Connect a new generation source through the same inverter and electrical layout as solar, even at some efficiency cost, so that interconnection, codes and equipment supply come ready made.",
+      "speaker": "Tom Cuthbert",
+      "at": "00:56:41"
+    },
+    {
+      "name": "Many small installations rather than one large design",
+      "explanation": "Install the first megawatt now, learn, then add the next tens of megawatts, rather than spend years on a very large system. Emrgy contrasts this with the elephant hunting of large equipment companies.",
+      "speaker": "Emily Morris",
+      "at": "00:42:40"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Emrgy's canal hydropower will reach costs that work without any tax incentive by the time the hydropower credit phases out from 2033.",
+      "speaker": "Tom Cuthbert",
+      "at": "00:33:18",
+      "quote": "as you move towards that 2033 phase out, this is going to be at a scale where that's doable without any kind of incentive",
+      "deadline": "2033"
+    },
+    {
+      "text": "More regulated utilities will sell minority stakes in their electric or transmission businesses to infrastructure investors.",
+      "speaker": "Michael Bradley",
+      "at": "00:03:56",
+      "quote": "we're going to expect more deals like this are going to be in the offing",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether hydropower can grow again",
+      "position": "Hydro can expand quickly if it moves into built canals with modular equipment rather than natural rivers.",
+      "against": "The common view, voiced by the host, that hydropower's best days are behind it because large dams are no longer built",
+      "speaker": "Emily Morris",
+      "at": "00:07:40"
+    },
+    {
+      "topic": "Scale in energy",
+      "position": "A steady build-out of small, reliable community-level projects can become a meaningful part of the energy mix.",
+      "against": "The elephant hunting approach she attributes to GE, which depends on a few very large deals",
+      "speaker": "Emily Morris",
+      "at": "00:51:13"
+    }
+  ],
+  "concepts": [
+    "Minority Stake Sale",
+    "Conventional Hydropower",
+    "Hydrokinetic Power",
+    "Run-of-River Hydropower",
+    "Revenue Stacking",
+    "Investment Tax Credit",
+    "Domestic Content Bonus",
+    "Energy Community Bonus",
+    "Overnight Capital Cost",
+    "Capacity Factor",
+    "Levelized Cost of Energy",
+    "Site Control",
+    "Speed to Power",
+    "Data Center Water Consumption",
+    "Data Center",
+    "Inverter-Based Resource",
+    "Hybrid Power Plant",
+    "Distributed Energy Resource",
+    "Grid Resilience"
+  ],
+  "new_concepts": [
+    {
+      "name": "Hydrokinetic Power",
+      "definition": "Electricity from turbines placed directly in moving water, such as tides or canals, without a dam or impoundment.",
+      "aliases": [
+        "hydrokinetic turbine",
+        "canal hydropower",
+        "in-canal hydro"
+      ]
+    },
+    {
+      "name": "Run-of-River Hydropower",
+      "definition": "Hydropower that depends on a river's natural flow with little or no storage, so output follows droughts and seasons.",
+      "aliases": [
+        "run of river"
+      ]
+    },
+    {
+      "name": "Data Center Water Consumption",
+      "definition": "Water used by data centers, mainly for cooling, and the permits, community effects and corporate water goals that come with it.",
+      "aliases": [
+        "data center water use",
+        "water-positive goals"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Emrgy",
+      "kind": "company"
+    },
+    {
+      "name": "Emily Morris",
+      "kind": "person"
+    },
+    {
+      "name": "Tom Cuthbert",
+      "kind": "person"
+    },
+    {
+      "name": "Denver Water",
+      "kind": "organization"
+    },
+    {
+      "name": "US Bureau of Reclamation",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Pacific Northwest National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Brookfield Asset Management",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "American Electric Power",
+      "kind": "company"
+    },
+    {
+      "name": "KKR",
+      "kind": "company"
+    },
+    {
+      "name": "OPEC+",
+      "kind": "organization"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "UN Food and Agriculture Organization estimate of canal miles worldwide",
+      "author": "UN Food and Agriculture Organization",
+      "at": "00:16:43"
+    },
+    {
+      "kind": "report",
+      "title": "Pacific Northwest National Laboratory count of canal miles",
+      "author": "Pacific Northwest National Laboratory",
+      "at": "00:16:43"
+    }
+  ],
+  "open_questions": [
+    "How many megawatts does Emrgy have in commercial operation, and what capacity factors have those sites recorded?",
+    "How does a 40 to 60% capacity factor fit with the claim of round-the-clock baseload output, and how many canals run only seasonally?",
+    "The stated 350 MW across 3,500 miles works out to about 0.1 MW per mile (miner's arithmetic), below the 0.25 to 1 MW per mile Morris cites. How much of each canal is usable?",
+    "What does the levelized cost target of 3 to 6 cents per kWh become without the investment tax credit?",
+    "Who pays for each gallon of water saved, at what price and under what contract?",
+    "Which rule sets the 40 MW threshold for canal projects outside FERC oversight, and does it need a filing?",
+    "The host thanks Emrgy as partners and mentions a fund at the close. Does his firm hold a stake in the company?"
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "episode_id": "power-podcast-2025-03-04-184-nuclear-power-renaissance-underway-in",
+  "one_liner": "Natura's founder explains its route from a 1 MW university molten salt reactor, licensed for construction in 2024, to 100 MW commercial units he expects before 2030, first for Permian water treatment and a Texas A&M campus.",
+  "summary": "Doug Robison, a third-generation West Texas oil man, explains why he funds molten salt reactors and how Natura Resources plans to sell them. The technology was picked by Rusty Towell's lab at Abilene Christian University, which Robison first backed as a donor. He argues that it is proven, because Oak Ridge ran such a reactor in the 1960s before the Navy's needs favored solid fuel. Salt carries heat at about atmospheric pressure, so there is no steam to contain, no large dome and no high-pressure forging, and a leak would freeze solid. Fuel dissolved in the salt can, he says, be burned almost completely, and spent fuel from other plants could be used. He insists that there are no technical obstacles, then names what the research reactor must still demonstrate: chemistry, off-gas and corrosion data that Oak Ridge did not collect to modern standards. The Nuclear Regulatory Commission issued a construction permit in September 2024 after 15,000 staff hours. He expects the 1 MW thermal unit to start in 2026 or, more likely, early 2027, and commercial 100 MW units before 2030, depending on licensing and capital. Scarce high-assay fuel shapes the plan: the first unit uses old Oak Ridge salt and stored Idaho fuel, while commercial units shift to a lower enrichment. Two commercial sites have been announced, one to clean produced water and power oil operations in the Permian Basin and one at Texas A&M's RELLIS campus. He also hints at the Stargate data center being built within sight of his Abilene office, but reports no agreement.",
+  "why_it_matters": "It is a developer's account of a two-step route to market: license and build a small research reactor first, then use its data, suppliers and costs for the commercial version. The dates can be scored. Everything here comes from the company's founder, with no figure for cost per megawatt or power price and little challenge from the host, and the commercial application had not yet been filed when it was recorded.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "coal-nuclear-fuel",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Doug Robison",
+      "role": "Founder and CEO",
+      "org": "Natura Resources"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "From Permian oil to nuclear",
+      "summary": "Robison's background and the Texas committees that turned him toward nuclear power."
+    },
+    {
+      "at": "00:02:13",
+      "title": "Why molten salt",
+      "summary": "The university lab that chose the technology, the Oak Ridge precedent and why solid fuel won in the 1960s."
+    },
+    {
+      "at": "00:04:34",
+      "title": "Low pressure and liquid fuel",
+      "summary": "How salt coolant and dissolved fuel change safety, containment and waste."
+    },
+    {
+      "at": "00:08:55",
+      "title": "What still has to be shown",
+      "summary": "Chemistry, off-gas and corrosion data needed to license the commercial reactor."
+    },
+    {
+      "at": "00:11:11",
+      "title": "The Abilene project and its permit",
+      "summary": "Energy Department support, a four-university alliance and the NRC construction permit."
+    },
+    {
+      "at": "00:16:37",
+      "title": "Scale and schedule",
+      "summary": "A 1 MW thermal research unit, a 100 MW electric commercial unit and the licensing steps for each."
+    },
+    {
+      "at": "00:22:09",
+      "title": "Supply chain and fuel",
+      "summary": "Industrial partners, no high-pressure forgings, and a shift away from scarce high-assay fuel."
+    },
+    {
+      "at": "00:30:50",
+      "title": "First commercial sites",
+      "summary": "Produced water treatment in the Permian, the RELLIS campus and the Stargate data center nearby."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A molten salt reactor ran at Oak Ridge in the 1960s for about five years and was shelved in favor of solid-fuel light-water designs, which suited the military customer of the time.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:03:25",
+      "quote": "then was shelved in favor of solid fuel or light water reactors",
+      "concepts": [
+        "Pressurized Water Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A salt-cooled reactor can run very hot at atmospheric pressure because the salt melts near 450 degrees C and does not boil until about 1,400, so there is no steam pressure to contain and no need for a containment dome.",
+      "kind": "mechanism",
+      "speaker": "Doug Robison",
+      "at": "00:05:36",
+      "quote": "we operate at atmospheric pressure because the salt never transfers into a gas",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Natura's design the only thing that must work in a shutdown is gravity: the fueled salt drains away from the moderator, fission stops and the salt cools into a solid block.",
+      "kind": "mechanism",
+      "speaker": "Doug Robison",
+      "at": "00:34:03",
+      "quote": "the only thing that has to work in a shutdown is gravity",
+      "concepts": [
+        "Passive Safety"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solid fuel rods must be pulled after 3% to 5% of the fuel is used, leaving 95% to 97% in the spent fuel. Robison says a liquid-fueled reactor burns practically all of it and can also run on existing spent fuel; he offers no operating data for it.",
+      "kind": "mechanism",
+      "speaker": "Doug Robison",
+      "at": "00:07:53",
+      "quote": "we burn practically 100% of the fuel",
+      "concepts": [
+        "Spent Nuclear Fuel",
+        "Fuel Burnup"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Robison says molten salt reactors face no technical challenges, only engineering ones, mainly chemistry: which fission products leave as off-gas, stay dissolved or plate out, and whether oxygen-free salt prevents corrosion, all of which still has to be demonstrated.",
+      "kind": "opinion",
+      "speaker": "Doug Robison",
+      "at": "00:10:06",
+      "quote": "if you keep the oxygen out of the salt, so you keep the salt pure, then you pretty much answer your corrosion issues",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The Nuclear Regulatory Commission issued a construction permit for Natura's liquid-fueled research reactor at Abilene Christian University in September 2024, after about two years and 15,000 staff hours of review.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:13:29",
+      "quote": "The NRC spent 15,000 man hours, up to 80 examiners reviewing the application",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of early 2025 only two advanced reactors had been licensed in the United States, and both are molten salt designs, a technology that had been rated less ready than others a few years before.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:34:03",
+      "quote": "The only two advanced reactors licensed in the nation are both molten salt",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Natura put about $30 million of sponsored research into four universities and, with Abilene Christian, $23 million into a reactor building that opened in September 2023, a year before the permit was granted.",
+      "kind": "number",
+      "speaker": "Doug Robison",
+      "at": "00:13:29",
+      "quote": "Natura deployed initially about $30 million of sponsored research agreements into the four universities",
+      "concepts": [
+        "Development Capital"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Abilene reactor is limited to 1 MW of heat and cannot connect to the grid because it is a research unit; Natura's commercial design is 250 MW thermal and 100 MW electric in a vessel he calls only slightly larger.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:17:42",
+      "quote": "the commercial reactor will be a 250 megawatt thermal, 100 megawatt electric reactor",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Because molten salt reactors run at low pressure they avoid high-pressure forgings, which Robison says the United States cannot make and other reactor builders must buy overseas.",
+      "kind": "mechanism",
+      "speaker": "Doug Robison",
+      "at": "00:23:11",
+      "quote": "we cannot do high-pressure forgings in the United States",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "High-assay low-enriched uranium, enriched to about 19.9%, is very scarce, a problem made more pressing by the war in Ukraine, so Natura plans to use the lower-enriched LEU Plus in its commercial reactors.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:25:26",
+      "quote": "we're going to shift for our commercial reactors to what's called LEU plus",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium",
+        "Low-Enriched Uranium Plus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Natura's first reactor plans to reuse coolant salt left from the 1960s Oak Ridge experiment and about 5% of the fuel stored from a closed breeder reactor project in Idaho, and to be fueled once for its whole life.",
+      "kind": "fact",
+      "speaker": "Doug Robison",
+      "at": "00:24:18",
+      "quote": "the salt we're going to be using is actually the coolant salt that was used at the Oak Ridge in the 1960s",
+      "concepts": [
+        "High-Assay Low-Enriched Uranium"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Building the small reactor first lets Natura settle suppliers, contractors and component costs before it commits to commercial units.",
+      "kind": "opinion",
+      "speaker": "Doug Robison",
+      "at": "00:25:26",
+      "quote": "we're going to have the supply chain set and we're going to know what those costs are",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Produced water in the Permian Basin is about three times as salty as seawater, and reinjecting the growing volumes is causing earthquakes and over-pressured formations; Natura's first announced commercial reactor would use 600 degree heat to desalinate it.",
+      "kind": "mechanism",
+      "speaker": "Doug Robison",
+      "at": "00:30:50",
+      "quote": "that is now causing seismic events, which are problematic, obviously, and even over pressurizing those formations",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Robison says a Texas energy supply committee he chaired in 2004 found that nuclear was the only technology able to replace coal and natural gas for grid-level power.",
+      "kind": "opinion",
+      "speaker": "Doug Robison",
+      "at": "00:01:09",
+      "quote": "the only technology that can do it is nuclear",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Thermal power of the Abilene Christian University research reactor",
+      "value": "1",
+      "unit": "MW thermal",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Doug Robison",
+      "at": "00:16:37"
+    },
+    {
+      "metric": "Electric output of Natura's commercial reactor design (250 MW thermal)",
+      "value": "100",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Doug Robison",
+      "at": "00:17:42"
+    },
+    {
+      "metric": "NRC staff hours spent on the construction permit review",
+      "value": "15,000",
+      "unit": "hours",
+      "as_of": "2024-09",
+      "region": "United States",
+      "speaker": "Doug Robison",
+      "at": "00:13:29"
+    },
+    {
+      "metric": "Natura's initial sponsored research funding to four universities",
+      "value": "about 30",
+      "unit": "million $",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Doug Robison",
+      "at": "00:13:29"
+    },
+    {
+      "metric": "Cost of the reactor building at Abilene Christian University",
+      "value": "23",
+      "unit": "million $",
+      "as_of": "2023-09",
+      "region": "Texas",
+      "speaker": "Doug Robison",
+      "at": "00:15:33"
+    },
+    {
+      "metric": "Expected NRC review time for the operating stage of the research reactor",
+      "value": "18 to 24",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Doug Robison",
+      "at": "00:20:00"
+    },
+    {
+      "metric": "Upper enrichment of high-assay low-enriched uranium",
+      "value": "about 19.9",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Doug Robison",
+      "at": "00:25:26"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Demonstrate small, then sell large",
+      "explanation": "Use a small licensed unit to collect the regulator's data, test suppliers and learn costs, while designing it from the start so that as much as possible carries over to the commercial product.",
+      "speaker": "Doug Robison",
+      "at": "00:18:50"
+    },
+    {
+      "name": "Partner instead of building capability",
+      "explanation": "Rather than create an engineering firm or a vessel factory, a new reactor company can contract with firms that have done that work for decades, and keep only the design and the program in-house.",
+      "speaker": "Doug Robison",
+      "at": "00:23:11"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Natura's research reactor at Abilene Christian University will go critical in 2026 or, more likely, early 2027.",
+      "speaker": "Doug Robison",
+      "at": "00:20:00",
+      "quote": "we expect the demonstration or research reactor to go critical 2026, more likely early 2027",
+      "deadline": "2027-06"
+    },
+    {
+      "text": "Commercial advanced reactors will be deployed before 2030, perhaps sooner, depending on licensing and capital.",
+      "speaker": "Doug Robison",
+      "at": "00:22:09",
+      "quote": "I think we will see commercial reactors deployed before 2030",
+      "deadline": "2029-12-31"
+    },
+    {
+      "text": "Natura will file for the construction permit of its commercial reactor sometime in the second or third quarter of 2025, a date Robison gives with hesitation.",
+      "speaker": "Doug Robison",
+      "at": "00:21:00",
+      "quote": "sometime within the second or third quarter of this year",
+      "deadline": "2025-09-30"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Readiness of molten salt technology",
+      "position": "Molten salt designs are advancing faster than others and hold both advanced reactor licenses issued so far.",
+      "against": "The view of a few years earlier that molten salt had a lower technical readiness level than other designs",
+      "speaker": "Doug Robison",
+      "at": "00:34:03"
+    }
+  ],
+  "concepts": [
+    "Small Modular Reactor",
+    "First-of-a-Kind Plant",
+    "Pressurized Water Reactor",
+    "Passive Safety",
+    "Spent Nuclear Fuel",
+    "Fuel Burnup",
+    "High-Assay Low-Enriched Uranium",
+    "Low-Enriched Uranium Plus",
+    "Clean Firm Power",
+    "Development Capital"
+  ],
+  "new_concepts": [
+    {
+      "name": "Molten Salt Reactor",
+      "definition": "A fission reactor cooled by liquid salt near atmospheric pressure, in some designs with the fuel dissolved in the salt, which gives high-temperature heat without a high-pressure vessel.",
+      "aliases": [
+        "MSR",
+        "liquid-fueled reactor"
+      ]
+    },
+    {
+      "name": "Produced Water",
+      "definition": "Very salty water that comes up with oil and gas and must be reinjected or treated; reinjection of large volumes is linked to earthquakes in the Permian Basin.",
+      "aliases": [
+        "oilfield brine",
+        "oilfield wastewater"
+      ]
+    },
+    {
+      "name": "Passive Safety",
+      "definition": "A reactor design approach in which physics such as gravity, natural cooling or fuel that cannot melt keeps the plant safe without operators, pumps or outside power.",
+      "aliases": [
+        "walkaway safe",
+        "intrinsic safety",
+        "inherent safety"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Natura Resources",
+      "kind": "company"
+    },
+    {
+      "name": "Abilene Christian University",
+      "kind": "organization"
+    },
+    {
+      "name": "Texas A&M University",
+      "kind": "organization"
+    },
+    {
+      "name": "Oak Ridge National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Nuclear Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Permian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Greg Abbott",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Robison",
+      "kind": "person"
+    },
+    {
+      "name": "Aaron Larson",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What will a Natura 100 MW reactor cost to build, and at what price will it sell power and heat?",
+    "Can a liquid-fueled reactor reach near-complete fuel use in commercial service?",
+    "Who will supply LEU Plus fuel in the volumes that commercial units need?",
+    "Will the Stargate data center in Abilene buy power from Natura?"
+  ]
+}

@@ -1,0 +1,525 @@
+{
+  "episode_id": "interchange-recharged-2025-04-25-in-uncertain-times-is-a-greater",
+  "one_liner": "Three April 2025 interviews: NextEra's Petter Skantze says solar and storage now bridge data centers to later gas plants, Key Capture's Jenny Fink on running batteries, and Jeff Cramer's case for community solar.",
+  "summary": "Sylvia Leyva Martinez records three short interviews at Wood Mackenzie's solar and storage summit in Denver. Jenny Fink runs asset management for Key Capture Energy, which owns about 600 MW of standalone batteries. She says the economics of a battery depend on the market team, the analytics team and the site team working together, because high prices no longer arrive on predictable hot summer afternoons. Contracts are getting more precise about availability and round-trip efficiency, while data on degradation and cell-level behavior is still thin. Petter Skantze of NextEra gives the strongest interview. Until about two years ago the industry replaced old plants, so a late project mattered little. Now projects enable new factories and data centers, and delay blocks growth. A new gas plant is an end-of-decade project, while a storage project can be built in 12 months behind an existing renewable connection. Customers with gigawatt loads therefore ask for renewables and storage first, to start up early and lower cost, and gas later. He says this turns the idea of gas as a bridge upside down. Fully off-grid gas campuses lose appeal once customers count backup on top of backup and the risk of stranded plants. Jeff Cramer, who leads the community solar trade association, says distribution-connected solar with storage can come online in six months to two years, and that support now includes Republican sponsors in several states. He blames slow growth on utility incentives and calls the cost-shift debate selective. All three speak for companies or members that sell these products, and the host does not press them on it.",
+  "why_it_matters": "Skantze's sequence, existing grid capacity first, then renewables and storage, then gas or nuclear, is a workable template for how large loads get energized in stages. It comes from a company that calls itself the world's largest renewable developer, so the cost and speed claims are a seller's view. Fink's points on availability guarantees and data access are practical checks for anyone reading a battery tolling contract.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "project-finance-development",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Jenny Fink",
+      "role": "Director of Asset Management",
+      "org": "Key Capture Energy"
+    },
+    {
+      "name": "Petter Skantze",
+      "role": "Vice President of Infrastructure Development",
+      "org": "NextEra Energy"
+    },
+    {
+      "name": "Jeff Cramer",
+      "role": "President and CEO",
+      "org": "Coalition for Community Solar Access"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:02",
+      "title": "Running a battery fleet",
+      "summary": "Fink describes safety, the three teams behind each dispatch decision and why deal terms must match how the battery will be used."
+    },
+    {
+      "at": "00:06:21",
+      "title": "Less predictable price spikes",
+      "summary": "High prices move away from summer afternoons, so availability matters all year."
+    },
+    {
+      "at": "00:08:24",
+      "title": "Contracts and performance data",
+      "summary": "Tolls dominate, guarantees are better defined and operators still lack data and experienced contractors."
+    },
+    {
+      "at": "00:14:43",
+      "title": "From replacement to growth enablement",
+      "summary": "Skantze explains why delay now costs customers growth, and how NextEra spreads supply and tariff risk."
+    },
+    {
+      "at": "00:21:17",
+      "title": "What can be built now",
+      "summary": "Gas arrives around 2030, storage in 12 months, and large loads are served in stages."
+    },
+    {
+      "at": "00:24:32",
+      "title": "Why off-grid gas loses appeal",
+      "summary": "Layers of backup and stranded asset risk push hyperscalers back to the grid."
+    },
+    {
+      "at": "00:27:43",
+      "title": "Community solar",
+      "summary": "Cramer covers the subscription model, state programs, bipartisan bills and friction with utilities."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Battery revenue is harder to time: Fink says a hot summer afternoon in ERCOT is no longer guaranteed to bring the year's highest prices, so units must be available in less predictable seasons as well.",
+      "kind": "mechanism",
+      "speaker": "Jenny Fink",
+      "at": "00:06:21",
+      "quote": "it's no longer guaranteed that a nice hot summer ERCOT afternoon is gonna have the highest pricing of the year",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Merchant Storage",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A battery's planned services, technology, offtake contract and financing have to be settled together before signing, or the project will not match its model. Fink calls this one of the biggest changes in storage development.",
+      "kind": "opinion",
+      "speaker": "Jenny Fink",
+      "at": "00:05:11",
+      "quote": "all of these different components have to be complementary before anything is executed",
+      "concepts": [
+        "Revenue Stacking",
+        "Battery Toll",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tolling agreements are the most common contract for standalone storage. As the technology matures, parties are writing out how availability and round-trip efficiency guarantees are calculated and proved, where earlier contracts were vague.",
+      "kind": "fact",
+      "speaker": "Jenny Fink",
+      "at": "00:09:24",
+      "quote": "How do you substantiate an availability and round trip efficiency guarantee",
+      "concepts": [
+        "Battery Toll",
+        "Round-Trip Efficiency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Even an owner of about 600 MW of batteries said in 2025 that it lacked enough operating history to know what degradation, round-trip efficiency, availability and maintenance hours to expect.",
+      "kind": "fact",
+      "speaker": "Jenny Fink",
+      "at": "00:10:30",
+      "quote": "I don't think we've had any assets and operations long enough",
+      "concepts": [
+        "Cycle Aging",
+        "Round-Trip Efficiency",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery operators often cannot get cell-level data, because early supply agreements did not spell out what data the owner would receive, and many maintenance contractors have little battery experience.",
+      "kind": "fact",
+      "speaker": "Jenny Fink",
+      "at": "00:11:34",
+      "quote": "it would be really helpful to have cell level data, and that's not always readily provided",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fink expects ERCOT's real-time co-optimization launch in December 2025 to support storage by giving batteries a more logical market design, while many grid operator requirements still do not suit a storage site.",
+      "kind": "opinion",
+      "speaker": "Jenny Fink",
+      "at": "00:12:41",
+      "quote": "ERCOT RTC plus B is happening in December, which is a fundamental market shift",
+      "concepts": [
+        "Real-Time Co-Optimization",
+        "Single-Model Energy Storage Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US power developers moved about 2023 from replacing old plants to enabling growth. A late project used to delay a coal retirement; now it delays a factory or data center.",
+      "kind": "opinion",
+      "speaker": "Petter Skantze",
+      "at": "00:15:51",
+      "quote": "if our projects don't show up, that economic growth can't happen or it gets delayed",
+      "concepts": [
+        "Load Growth",
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NextEra handles tariff risk by moving solar and storage supply out of China to Southeast Asia, India and the US where possible, having suppliers underwrite part of the risk, and warning customers early about possible price increases.",
+      "kind": "fact",
+      "speaker": "Petter Skantze",
+      "at": "00:17:58",
+      "quote": "we need you to underwrite a portion of that risk",
+      "concepts": [
+        "Tariff Stacking",
+        "Circumvention Inquiry",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NextEra tells customers up front that if all incentives were removed, projects could not be delivered at the contracted prices, and it asks for contract provisions to cover that case.",
+      "kind": "fact",
+      "speaker": "Petter Skantze",
+      "at": "00:19:01",
+      "quote": "If if you take away all the incentives and all these projects, they're not going to be able to be delivered at these prices and costs",
+      "concepts": [
+        "Change-in-Law Clause",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A new US gas plant ordered in 2025 would come online around the end of the decade, even for NextEra with its turbine partnerships, because of turbine queues, construction contracts and permits.",
+      "kind": "forecast",
+      "speaker": "Petter Skantze",
+      "at": "00:21:17",
+      "quote": "you're looking at the end of this decade, you know, 2030 to bring that project online",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Speed to Power",
+        "Slot Reservation Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NextEra says it can build a storage project within 12 months of a customer's call by using the grid connection of one of its existing renewable plants, which avoids the interconnection queue.",
+      "kind": "fact",
+      "speaker": "Petter Skantze",
+      "at": "00:22:22",
+      "quote": "we can build a storage project in 12 months",
+      "concepts": [
+        "Surplus Interconnection Service",
+        "Co-Located Storage",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas demand from gigawatt data centers brings extra demand for renewables: customers ask for solar, wind and storage first so they can start ramping before the gas plant is ready, and to lower the blended cost.",
+      "kind": "mechanism",
+      "speaker": "Petter Skantze",
+      "at": "00:24:32",
+      "quote": "the gas demand is feeding additional renewable demand onto the system",
+      "concepts": [
+        "Large Load",
+        "Load Ramp",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An off-grid gas plant for a data center needs main generation, backup and then diesel behind that to reach 99.999% reliability, and it could be stranded if the site needs less power in five or ten years. Skantze says many hyperscalers then choose the grid.",
+      "kind": "mechanism",
+      "speaker": "Petter Skantze",
+      "at": "00:25:39",
+      "quote": "It is stranded in there. So as they start to dig into those options, I think a lot of them pull back and say, I want to be on the grid",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Behind-the-Meter Gas Generation",
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Optimizing plants already on the grid and adding storage and solar can sometimes supply several hundred megawatts to a gigawatt for a large customer before longer-term gas or nuclear arrives, according to Skantze.",
+      "kind": "opinion",
+      "speaker": "Petter Skantze",
+      "at": "00:26:42",
+      "quote": "get to five, six, eight hundred, sometimes a gigawatt of capacity with that combination",
+      "concepts": [
+        "Large Load",
+        "Co-Located Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Community solar moved from rural cooperatives that sold shares to customers, often with $10,000 to $20,000 loans, to subscriptions in projects owned by third parties under state programs.",
+      "kind": "fact",
+      "speaker": "Jeff Cramer",
+      "at": "00:28:43",
+      "quote": "take out, you know, 10,000, $20,000 loans to a subscription-based service",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Electric Cooperative"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Community solar is gaining Republican support: Cramer says six states had bills in 2025 whose original sponsor was a conservative or Republican, with votes in Pennsylvania, Ohio, Iowa and Montana.",
+      "kind": "fact",
+      "speaker": "Jeff Cramer",
+      "at": "00:31:18",
+      "quote": "advanced community solar with bipartisan support and to some extent majority Republican support",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cramer, who leads the industry's trade group, calls community solar a no-regrets resource that can be online in six months to two years, though in states with much distributed solar already it needs storage to help with capacity.",
+      "kind": "opinion",
+      "speaker": "Jeff Cramer",
+      "at": "00:32:18",
+      "quote": "there are only a few that you can bring online in the course of six months to two years",
+      "concepts": [
+        "Resource Adequacy",
+        "Distributed Energy Resource",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Arguments that distributed solar shifts costs to other customers are selective, Cramer says, because the whole utility system is built on cost shifts. He wants utility incentives and the valuation of resources to change.",
+      "kind": "opinion",
+      "speaker": "Jeff Cramer",
+      "at": "00:33:49",
+      "quote": "the entire utility system is built inherently on cost shifts",
+      "concepts": [
+        "Cost Shifting",
+        "Vertically Integrated Utility",
+        "Cost Causation"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Key Capture Energy batteries in operation",
+      "value": "about 600",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jenny Fink",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "Key Capture Energy storage contracted with LIPA",
+      "value": "105",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "New York",
+      "speaker": "Jenny Fink",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "NextEra renewables and storage contracted in the last year",
+      "value": "12",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Petter Skantze",
+      "at": "00:22:22"
+    },
+    {
+      "metric": "NextEra renewables and storage added in the last three months",
+      "value": "3",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "United States",
+      "speaker": "Petter Skantze",
+      "at": "00:22:22"
+    },
+    {
+      "metric": "Time for NextEra to build a storage project at an existing connection",
+      "value": "12",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Petter Skantze",
+      "at": "00:22:22"
+    },
+    {
+      "metric": "NextEra infrastructure built to date",
+      "value": "over 100",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Petter Skantze",
+      "at": "00:17:58"
+    },
+    {
+      "metric": "Community solar on the system in New York",
+      "value": "over 2",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "New York",
+      "speaker": "Jeff Cramer",
+      "at": "00:30:16"
+    },
+    {
+      "metric": "Community solar planned under a California program over 20 years",
+      "value": "about 5",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Jeff Cramer",
+      "at": "00:30:16"
+    },
+    {
+      "metric": "Typical community solar project size",
+      "value": "1 to 10",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jeff Cramer",
+      "at": "00:30:16"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Replacement cycle versus growth enablement",
+      "explanation": "The cost of delay depends on what a project is for. If it replaces an old plant, a delay keeps the old one running a little longer. If it serves new load, the delay stops the customer's business, so certainty and speed become worth more.",
+      "speaker": "Petter Skantze",
+      "at": "00:15:51"
+    },
+    {
+      "name": "Staged power for a gigawatt load",
+      "explanation": "Serve a very large load in layers: free up capacity from plants already on the grid, add storage and renewables that can be built quickly, then bring in gas or nuclear that takes longer. The load ramps as each layer arrives.",
+      "speaker": "Petter Skantze",
+      "at": "00:25:39"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Far more renewables and storage than before will be built in the next several years to support large US load projects.",
+      "speaker": "Petter Skantze",
+      "at": "00:22:22",
+      "quote": "what we expect to happen is a lot more renewables and storage being built to support these projects",
+      "deadline": null
+    },
+    {
+      "text": "ERCOT will launch real-time co-optimization plus batteries in December 2025.",
+      "speaker": "Jenny Fink",
+      "at": "00:12:41",
+      "quote": "ERCOT RTC plus B is happening in December",
+      "deadline": "2025-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether gas is the bridge to renewables",
+      "position": "The order is reversed: renewables and storage bridge the years until gas plants can be built.",
+      "against": "The usual idea, raised by the host, that gas covers the gap until more renewables exist",
+      "speaker": "Petter Skantze",
+      "at": "00:24:32"
+    },
+    {
+      "topic": "Off-grid gas plants for data centers",
+      "position": "Backup layers and stranded asset risk make them slow and very expensive, so staying connected is better.",
+      "against": "People who say a large off-grid gas plant is an easy way to power a data center",
+      "speaker": "Petter Skantze",
+      "at": "00:24:32"
+    },
+    {
+      "topic": "Cost shifting by distributed solar",
+      "position": "The debate singles out community solar in a utility system that is itself built on cost shifts.",
+      "against": "Critics who say distributed solar moves grid costs to other customers",
+      "speaker": "Jeff Cramer",
+      "at": "00:33:49"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Merchant Storage",
+    "Scarcity Pricing",
+    "Revenue Stacking",
+    "Battery Toll",
+    "Project Finance",
+    "Round-Trip Efficiency",
+    "Cycle Aging",
+    "Real-Time Co-Optimization",
+    "Single-Model Energy Storage Resource",
+    "Load Growth",
+    "Speed to Power",
+    "Data Center",
+    "Tariff Stacking",
+    "Circumvention Inquiry",
+    "Power Purchase Agreement",
+    "Change-in-Law Clause",
+    "Combined-Cycle Gas Turbine",
+    "Slot Reservation Agreement",
+    "Surplus Interconnection Service",
+    "Co-Located Storage",
+    "Interconnection Queue",
+    "Large Load",
+    "Load Ramp",
+    "Off-Grid Data Center",
+    "Behind-the-Meter Gas Generation",
+    "Stranded Cost",
+    "Distributed Energy Resource",
+    "Electric Cooperative",
+    "Resource Adequacy",
+    "Cost Shifting",
+    "Vertically Integrated Utility",
+    "Cost Causation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Community Solar",
+      "definition": "A solar project on the distribution system, often 1 to 10 MW and owned by a third party, whose output earns bill credits for subscribers under a state program.",
+      "aliases": [
+        "shared solar",
+        "solar garden"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "NextEra Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Key Capture Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Coalition for Community Solar Access",
+      "kind": "organization"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Long Island Power Authority",
+      "kind": "organization"
+    },
+    {
+      "name": "ERCOT RTC+B Go-Live",
+      "kind": "event"
+    },
+    {
+      "name": "Petter Skantze",
+      "kind": "person"
+    },
+    {
+      "name": "Jenny Fink",
+      "kind": "person"
+    },
+    {
+      "name": "Jeff Cramer",
+      "kind": "person"
+    },
+    {
+      "name": "Sylvia Leyva Martinez",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What does a staged renewables, storage and gas supply cost per megawatt-hour against gas alone? Skantze gives no figures.",
+    "How many existing NextEra sites have enough spare connection capacity for the 12-month storage offer?",
+    "Which battery degradation and availability levels will become standard in tolling contracts once more operating history exists?",
+    "How large is the cost shift from community solar once its grid value is counted? Cramer disputes the framing but gives no estimate.",
+    "Which of the 2025 community solar bills in Pennsylvania, Ohio, Iowa and Montana became law?"
+  ]
+}

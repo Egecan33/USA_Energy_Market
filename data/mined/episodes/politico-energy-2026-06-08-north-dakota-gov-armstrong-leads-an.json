@@ -1,0 +1,85 @@
+{
+  "episode_id": "politico-energy-2026-06-08-north-dakota-gov-armstrong-leads-an",
+  "one_liner": "North Dakota Governor Kelly Armstrong accepts his state's existing wind but is wary of much more, arguing that coal and gas plants need income all year to be there on the coldest winter nights.",
+  "summary": "POLITICO's Zack Colman interviews Governor Kelly Armstrong, a Republican and former congressman, about a state that is a top oil producer, gets about 35% of its electricity from wind and, Colman says, has the lowest power rates in the country. Colman uses that record to challenge the Trump administration's claim that wind raises prices. Armstrong does not claim that wind has raised rates. He calls the present mix about right and says his worry is reliability: wind is favored by the production tax credit, repowering and grid priority, and if much more is added, dispatchable plants will lose the income they need in mild months and will not be there at 35 below zero. He defends the Interior Department's sign-off on wind and solar projects on that ground, while objecting to Minnesota telling North Dakota how to produce power. Colman presses the contradiction, and points out that batteries exist; Armstrong answers that they are not close to an affordable scale. The second half turns to oil. The Bakken is a mature play with 80 to 85% of its oil still in the ground, and the state wants private companies to prove enhanced oil recovery there. That needs carbon dioxide from ethanol plants in other states, hence interstate pipelines and lasting permitting law. The two argue over whether the higher 45Q credit for such use is a subsidy or, in Armstrong's word, parity. He says Democrats should not hold up a permitting bill over offshore wind, and that drillers are not chasing the price spike caused by the war with Iran.",
+  "why_it_matters": "It shows how a governor with a large wind fleet reasons about limits: his argument is not about average cost but about whether dispatchable plants earn enough across the year to survive for winter peaks. It also puts on record what the state needs for enhanced recovery in the Bakken, and the reported restraint of its drillers during the 2026 price spike. Armstrong's state takes more than half of its revenue from oil and gas, by the interviewer's account.",
+  "signal": 3,
+  "pillars": ["generation", "federal-policy-tax", "oil-refined-products", "reliability-resilience", "retail-affordability"],
+  "guests": [
+    {"name": "Kelly Armstrong", "role": "Governor", "org": "State of North Dakota"}
+  ],
+  "sections": [
+    {"at": "00:02:12", "title": "Wind and the lowest rates", "summary": "Armstrong separates onshore from offshore and existing from new wind, and points to federal incentives."},
+    {"at": "00:05:17", "title": "States telling states", "summary": "He accepts other states' choices but resents Minnesota's demands on North Dakota's power."},
+    {"at": "00:06:31", "title": "Interior's sign-off on wind and solar", "summary": "Colman asks whether Burgum is blocking supply; Armstrong defends a focus on dispatchable power."},
+    {"at": "00:10:46", "title": "The coal plant's year", "summary": "Plants must earn money in June to be able to run in February."},
+    {"at": "00:12:59", "title": "Carbon pipelines and permitting", "summary": "Enhanced oil recovery needs out-of-state carbon dioxide and durable federal legislation."},
+    {"at": "00:15:03", "title": "A permitting deal and offshore wind", "summary": "He rejects tying a linear infrastructure bill to offshore wind permits."},
+    {"at": "00:18:09", "title": "A mature Bakken", "summary": "Steep decline, resilient late production, most oil left in the ground, and a savings fund."},
+    {"at": "00:20:25", "title": "Subsidy or parity", "summary": "A dispute over the higher 45Q credit for carbon dioxide used in oil recovery."},
+    {"at": "00:23:34", "title": "Drillers and the Iran war", "summary": "Some workovers but no plans for a production spike."}
+  ],
+  "claims": [
+    {"text": "North Dakota generates about 35% of its electricity from wind and has the lowest electricity rates in the United States, which the interviewer uses to dispute the claim that wind raises prices.", "kind": "fact", "speaker": "Zack Colman", "at": "00:02:12", "quote": "you also have the lowest electricity rates in the entire country", "concepts": ["Onshore Wind Power", "Average Retail Price"], "confidence": "medium"},
+    {"text": "Armstrong thinks North Dakota's share of wind is about right and would be pretty concerned if it rose a lot, because the question is not total power but enough power at winter peaks.", "kind": "opinion", "speaker": "Kelly Armstrong", "at": "00:03:12", "quote": "I think North Dakota's wind mix is probably about right now", "concepts": ["Onshore Wind Power", "Winter Peaking", "Resource Adequacy"], "confidence": "medium"},
+    {"text": "Coal and gas plants must earn money all year to be available on the few worst winter days; when wind has priority and supply exceeds need in mild months, those plants lose the income that keeps them open.", "kind": "mechanism", "speaker": "Kelly Armstrong", "at": "00:10:46", "quote": "I need the coal plant to make money on Tuesday in June so it can run on Tuesday in February", "concepts": ["Missing Money", "Resource Adequacy", "Winter Peaking"], "confidence": "medium"},
+    {"text": "Armstrong says wind growth followed federal policy rather than a free market: an average turbine lasts 18 years, he says, but the average wind farm is repowered at ten, when the tax credit becomes available again.", "kind": "mechanism", "speaker": "Kelly Armstrong", "at": "00:07:32", "quote": "The average wind farm is repowered at 10 years", "concepts": ["Wind Repowering", "Production Tax Credit"], "confidence": "medium"},
+    {"text": "A policy at the US Interior Department requires Secretary Doug Burgum's sign-off on wind and solar projects that involve a federal decision, and it has also stopped projects on private land, according to the interviewer.", "kind": "fact", "speaker": "Zack Colman", "at": "00:05:17", "quote": "he must provide sign off on every solar and wind project that has a federal nexus", "concepts": ["Federal Permitting Nexus"], "confidence": "high"},
+    {"text": "Armstrong defends federal limits on new wind and solar because storage is not available at meaningful scale, and adding more would raise the risk of losing dispatchable plants.", "kind": "opinion", "speaker": "Kelly Armstrong", "at": "00:08:36", "quote": "if we continue to put more weather dependent power on the grid, we are gonna lose dispatchable power", "concepts": ["Resource Adequacy", "Battery Energy Storage System"], "confidence": "low"},
+    {"text": "Armstrong accepts that Minnesota may build as much wind as it likes but objects to it telling North Dakota how to produce the power Minnesota takes from the shared MISO grid, a dispute that has led to lawsuits.", "kind": "opinion", "speaker": "Kelly Armstrong", "at": "00:05:17", "quote": "What I'm not fine with is Minnesota telling North Dakota how to produce the power", "concepts": ["Regional Transmission Organization"], "confidence": "medium"},
+    {"text": "If wind and solar could power the country 360 days a year, Armstrong asks, someone would still have to pay dispatchable plants for standing by, through subsidies or higher rates, to cover the other five.", "kind": "opinion", "speaker": "Kelly Armstrong", "at": "00:11:57", "quote": "do we subsidize dispatchable power for 360 days a year because they can't make a profit or raise rates on consumers", "concepts": ["Missing Money", "Capacity Mechanism"], "confidence": "medium"},
+    {"text": "Data center developers accept wind and solar in the mix but not as their primary supply, because they run around the clock and want natural gas, according to Armstrong.", "kind": "opinion", "speaker": "Kelly Armstrong", "at": "00:08:36", "quote": "they're not asking for wind and solar as their primary source of power", "concepts": ["Data Center", "Clean Firm Power"], "confidence": "medium"},
+    {"text": "North Dakota does not produce enough carbon dioxide for commercial enhanced oil recovery, so it depends on interstate pipelines from ethanol plants in Iowa and Minnesota, and Armstrong wants durable permitting law for them.", "kind": "fact", "speaker": "Kelly Armstrong", "at": "00:14:00", "quote": "we are reliant on interstate pipelines to get that CO2", "concepts": ["Enhanced Oil Recovery", "Carbon Capture and Storage"], "confidence": "high"},
+    {"text": "Shale drilling in the Bakken still leaves 80 to 85% of the oil in the ground, and Armstrong says recovering another 15% would amount to a second oil boom for North Dakota.", "kind": "number", "speaker": "Kelly Armstrong", "at": "00:18:09", "quote": "we're still leaving 80 to 85 percent of oil in the ground", "concepts": ["Enhanced Oil Recovery", "Tight Oil"], "confidence": "medium"},
+    {"text": "Enhanced oil recovery is known in conventional fields but not yet proven in tight shale such as the Bakken; North Dakota's approach is to set policy that lets private companies risk capital and fail until it works.", "kind": "fact", "speaker": "Kelly Armstrong", "at": "00:19:11", "quote": "we haven't proved it up yet, and I'm not gonna prove it up in this office", "concepts": ["Enhanced Oil Recovery", "Tight Oil"], "confidence": "high"},
+    {"text": "Bakken and other shale wells have a steep early decline but have proved very resilient at the low end of their output, which operators did not know at the start; Armstrong denies that new wells are less productive.", "kind": "fact", "speaker": "Kelly Armstrong", "at": "00:18:09", "quote": "once they come down, they're incredibly resilient at the bottom end of it", "concepts": ["Production Decline Rate", "Legacy Production Decline", "Tight Oil"], "confidence": "medium"},
+    {"text": "The 2025 tax law raised the 45Q credit for carbon dioxide used in oil recovery to the level paid for pure storage, about $85 a ton. Colman calls that a larger subsidy; Armstrong calls it parity that removed a $25 gap.", "kind": "fact", "speaker": "Zack Colman", "at": "00:22:33", "quote": "it was in the $60 per ton range and now it's in $85 per ton", "concepts": ["Carbon Capture Credit Parity", "Enhanced Oil Recovery"], "confidence": "high"},
+    {"text": "North Dakota puts 10% off every barrel of oil, as Armstrong describes it, into a legacy fund modelled on Norway's sovereign wealth fund, to replace revenue as oil declines.", "kind": "fact", "speaker": "Kelly Armstrong", "at": "00:19:11", "quote": "we take 10% off of every barrel of oil", "concepts": ["Legacy Production Decline"], "confidence": "medium"},
+    {"text": "North Dakota drillers answered the 2026 Iran war price spike with some workover rigs but no plan to raise output sharply: annual budgets were mostly set, acreage is held by production, and they follow plans of five to ten years.", "kind": "fact", "speaker": "Kelly Armstrong", "at": "00:23:34", "quote": "they're not reacting on chasing short-term price spikes anymore", "concepts": ["Capital Discipline", "Oil Supply Shock"], "confidence": "medium"},
+    {"text": "Permitting rules need to be set in law because energy projects take 8 to 15 years and pass through two or three presidential elections; Armstrong cites Keystone XL, canceled by executive action after long review.", "kind": "opinion", "speaker": "Kelly Armstrong", "at": "00:16:05", "quote": "projects where you're gonna have two or three presidential elections in between", "concepts": ["Project Certainty"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Wind share of North Dakota electricity generation", "value": "35", "unit": "percent", "as_of": "2026", "region": "North Dakota", "speaker": "Zack Colman", "at": "00:02:12"},
+    {"metric": "Average life of a wind turbine, as stated", "value": "18", "unit": "years", "as_of": "2026", "region": null, "speaker": "Kelly Armstrong", "at": "00:07:32"},
+    {"metric": "Age at which an average wind farm is repowered, as stated", "value": "10", "unit": "years", "as_of": "2026", "region": null, "speaker": "Kelly Armstrong", "at": "00:07:32"},
+    {"metric": "Share of oil left in the ground in shale formations", "value": "80 to 85", "unit": "percent", "as_of": "2026", "region": "Bakken Formation", "speaker": "Kelly Armstrong", "at": "00:18:09"},
+    {"metric": "45Q credit for carbon dioxide used in oil recovery after the 2025 law", "value": "85", "unit": "$/ton", "as_of": "2026", "region": "United States", "speaker": "Zack Colman", "at": "00:22:33"},
+    {"metric": "Former gap between the 45Q credit for storage and for oil recovery", "value": "25", "unit": "$/ton", "as_of": "2025", "region": "United States", "speaker": "Kelly Armstrong", "at": "00:21:31"},
+    {"metric": "Share of state revenue from oil and gas production", "value": "over half", "unit": null, "as_of": "2026", "region": "North Dakota", "speaker": "Zack Colman", "at": "00:19:11"},
+    {"metric": "Share of oil taken for the state legacy fund, as described", "value": "10", "unit": "percent", "as_of": "2026", "region": "North Dakota", "speaker": "Kelly Armstrong", "at": "00:19:11"}
+  ],
+  "mental_models": [
+    {"name": "June pays for February", "explanation": "Judge a new resource by what it does to the yearly income of the plants needed on the worst day. If cheap power in mild months takes that income away, someone must pay the plants another way or accept that they close.", "speaker": "Kelly Armstrong", "at": "00:10:46"}
+  ],
+  "predictions": [
+    {"text": "North Dakota oil producers will not sharply raise output in response to the 2026 price spike from the Iran war and will keep to their long-term plans.", "speaker": "Kelly Armstrong", "at": "00:24:36", "quote": "they had no plans to really spike up production", "deadline": null}
+  ],
+  "disagreements": [
+    {"topic": "Whether federal limits on wind and solar are consistent with cheap power", "position": "Limits are acceptable because the priority is power at the worst hours, and wind depends on tax credits and grid priority.", "against": "Zack Colman, who points to North Dakota's low rates, rising demand and existing batteries, and says nobody proposes wind on its own", "speaker": "Kelly Armstrong", "at": "00:07:32"},
+    {"topic": "Whether the higher 45Q credit is a subsidy", "position": "It is equal treatment within an existing subsidy: carbon dioxide stored two miles down should earn the same whatever it is used for.", "against": "Zack Colman, who says a rise from about $60 to $85 a ton paid by taxpayers is an increased subsidy", "speaker": "Kelly Armstrong", "at": "00:22:33"},
+    {"topic": "Tying permitting reform to offshore wind", "position": "A bill for linear infrastructure should pass on its own merits.", "against": "Democrats in Congress who say they cannot trust the administration while it cancels or pays off offshore wind projects", "speaker": "Kelly Armstrong", "at": "00:17:08"}
+  ],
+  "concepts": ["Onshore Wind Power", "Average Retail Price", "Winter Peaking", "Resource Adequacy", "Missing Money", "Production Tax Credit", "Wind Repowering", "Federal Permitting Nexus", "Data Center", "Carbon Capture and Storage", "Carbon Capture Credit Parity", "Tight Oil", "Production Decline Rate", "Legacy Production Decline", "Capital Discipline", "Oil Supply Shock", "Offshore Wind Power", "Project Certainty"],
+  "new_concepts": [
+    {"name": "Enhanced Oil Recovery", "definition": "Injecting carbon dioxide or another fluid into a producing formation to recover oil that primary production leaves in the ground.", "aliases": ["EOR", "CO2 enhanced oil recovery"]}
+  ],
+  "entities": [
+    {"name": "Kelly Armstrong", "kind": "person"},
+    {"name": "Doug Burgum", "kind": "person"},
+    {"name": "Chris Wright", "kind": "person"},
+    {"name": "US Department of the Interior", "kind": "agency"},
+    {"name": "Bakken Formation", "kind": "market"},
+    {"name": "Midcontinent Independent System Operator", "kind": "market"},
+    {"name": "Carbon Oxide Sequestration Credit", "kind": "law"},
+    {"name": "One Big Beautiful Bill Act", "kind": "law"},
+    {"name": "2026 Iran War", "kind": "event"}
+  ],
+  "references": [],
+  "open_questions": [
+    "How often have North Dakota's coal and gas plants run at a loss in mild months, and has any cited wind as a reason to close?",
+    "Can carbon dioxide injection recover oil from tight shale at a commercial cost, and which companies are testing it in the Bakken?",
+    "Which carbon dioxide pipelines from Iowa and Minnesota can still be built, given the hurdles the interviewer mentions?",
+    "Did North Dakota output rise after the 2026 price spike, despite what producers told the governor?",
+    "What would it cost to hold dispatchable plants in reserve for a handful of days a year, compared with batteries or imports?"
+  ]
+}

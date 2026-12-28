@@ -1,0 +1,347 @@
+{
+  "episode_id": "factor-this-2025-09-08-california-utility-reflects-on-learnings-from",
+  "one_liner": "PG&E's Kendrick Li says a July 2025 test showed that customer batteries across California can deliver over 500 MW together for two hours, and that ramping, enrollment rules and unpaid exports now need work.",
+  "summary": "Paul Gerke talks to Kendrick Li, director of clean energy programs at PG&E, about a July 2025 test in which PG&E, Southern California Edison, San Diego Gas & Electric and the state's Demand Side Grid Support program discharged customer batteries at the same time. Li starts with the idea: since solar and wind do not follow demand, demand has to be shaped to match supply. The older method asked people to use less in an emergency; internet-connected thermostats, chargers and batteries can now respond by signal. For two hours, from 7 to 9 p.m., the fleet delivered slightly over half a gigawatt, or 535 megawatts by the host's figure, which Li compares with about half of a Diablo Canyon reactor. The technology was known to work; the coordination was new. The grid operator noticed the effect. Because batteries switch on and off at once, Li expects to add a ramp next time, and says that at 1,000 megawatts there would probably be a frequency change on the Western grid, so the operator wants such events planned a day ahead. He then turns to obstacles. Batteries are still expensive for the average home, enrollment needs a few clicks in place of forms, home batteries are not necessarily paid for power beyond the home's own use, and much local equipment was designed for one-way flow. Vehicle batteries are a huge resource that lacks conversion devices. He says no new subsidies are needed, only better rules. He gives no cost, payment or customer performance figures for the test.",
+  "why_it_matters": "It is a utility manager's own account of what a large virtual power plant asks of the grid: a ramp in place of instant switching, day-ahead notice to the market operator, and pay for energy sent beyond the home. PG&E ran part of the test and this interview offers no independent measurement, so the results need an outside source before they are reused.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "regional-markets",
+    "reliability-resilience",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Kendrick Li",
+      "role": "Director of Clean Energy Programs; works in demand response",
+      "org": "Pacific Gas and Electric"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:07",
+      "title": "What a virtual power plant does",
+      "summary": "Load is shaped to match supply, first by asking customers and now by machine signals to batteries and thermostats."
+    },
+    {
+      "at": "00:03:21",
+      "title": "The July 2025 test",
+      "summary": "Three utilities and a state program discharged customer batteries together from 7 to 9 p.m."
+    },
+    {
+      "at": "00:05:25",
+      "title": "Instant response and ramping",
+      "summary": "Batteries start and stop at once, so larger events need a ramp and day-ahead planning."
+    },
+    {
+      "at": "00:08:32",
+      "title": "Partners and an invisible customer experience",
+      "summary": "Sunrun, Tesla, customers and policymakers made it possible; customers are paid and may not notice."
+    },
+    {
+      "at": "00:13:42",
+      "title": "Vehicles, wildfires and other storage",
+      "summary": "Vehicle batteries are large but hard to connect; local batteries and pre-cooling could respond quickly."
+    },
+    {
+      "at": "00:16:49",
+      "title": "Coordinating appliances with AI",
+      "summary": "Devices that know about each other can take turns without changing comfort."
+    },
+    {
+      "at": "00:21:04",
+      "title": "Rules, compensation and one-way equipment",
+      "summary": "Enrollment, unpaid exports and old distribution equipment are the remaining hurdles."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In July 2025 PG&E, Southern California Edison, San Diego Gas & Electric and the state's DSGS program discharged customer-owned batteries together from 7 to 9 p.m., delivering over 500 MW in a planned test, not an emergency.",
+      "kind": "fact",
+      "speaker": "Kendrick Li",
+      "at": "00:04:25",
+      "quote": "we exercised slightly over half a gigawatt, so over 500 megawatts of batteries",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "What was new in the July 2025 California test was joint dispatch: the utilities had used their batteries in unison before, but never together with the state program's batteries operated by Sunrun and Tesla.",
+      "kind": "fact",
+      "speaker": "Kendrick Li",
+      "at": "00:07:30",
+      "quote": "the three utilities have actually exercised our battery fleet in unison a few times before",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Virtual power plants shape demand to match supply, up or down, because solar and wind produce at hours that may not align with when people use energy.",
+      "kind": "mechanism",
+      "speaker": "Kendrick Li",
+      "at": "00:02:07",
+      "quote": "the load curve now has to start matching the supply curve in its face",
+      "concepts": [
+        "Virtual Power Plant",
+        "Net Load",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery virtual power plants differ from older demand response because the machines cannot refuse and switch on and off at once, so PG&E expects to add a ramping curve to make the next large event smoother for the grid.",
+      "kind": "mechanism",
+      "speaker": "Kendrick Li",
+      "at": "00:05:25",
+      "quote": "these things are machine to machine, so they don't say no. They turn on instantly and they turn off instantly",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Li expects that discharging 1,000 MW of customer batteries at once would probably move frequency on the Western grid, and says CAISO has asked that events of that size be planned a day ahead in the energy market.",
+      "kind": "forecast",
+      "speaker": "Kendrick Li",
+      "at": "00:06:27",
+      "quote": "would there be actually a frequency change on the Western grid? And yes, there probably would be",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Planning large battery events a day ahead could let California's grid operator buy somewhat less energy for those hours, which Li links to the operator's request for notice.",
+      "kind": "mechanism",
+      "speaker": "Kendrick Li",
+      "at": "00:07:30",
+      "quote": "So maybe we procure a little less energy during such an event",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home batteries in California can earn compensation up to roughly the home's normal use, but extra energy sent to the grid is not necessarily paid for, which Li calls an inefficiency to fix.",
+      "kind": "mechanism",
+      "speaker": "Kendrick Li",
+      "at": "00:22:08",
+      "quote": "that amount extra on top isn't necessarily compensated by the market",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Export Compensation Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Li argues that virtual power plants in California do not need subsidies, only rules that make participation easy, including enrollment by a few clicks on a phone in place of forms.",
+      "kind": "opinion",
+      "speaker": "Kendrick Li",
+      "at": "00:08:32",
+      "quote": "I don't think we even need subsidies. We just need to create rule sets that make this easy",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home batteries remain far less affordable than ordinary appliances, and Li says the economics are the last piece he is waiting for, since storage and dispatch technology already exist.",
+      "kind": "opinion",
+      "speaker": "Kendrick Li",
+      "at": "00:12:40",
+      "quote": "it's not nearly as affordable as your washer and dryer",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Customers install batteries mainly for backup and to save on bills in high-price hours, so a virtual power plant works best when it is nearly invisible to them and pays them for the discharge.",
+      "kind": "opinion",
+      "speaker": "Kendrick Li",
+      "at": "00:09:35",
+      "quote": "it's relatively invisible, it doesn't cause any inconvenience, and they get paid for that benefit",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Li would bet that electric vehicles in California hold more battery capacity than all utility-scale and customer batteries combined, though he has no figure, and most cannot feed the grid without devices to convert and regulate the power.",
+      "kind": "opinion",
+      "speaker": "Kendrick Li",
+      "at": "00:13:42",
+      "quote": "I'm willing to bet that the capacity battery of all electric vehicles exceeds that of all utility scale batteries and custom owned batteries combined",
+      "concepts": [
+        "Vehicle-to-Grid"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Batteries already installed at homes and businesses can respond faster than vehicles driven to a site, so in a wildfire or transmission loss PG&E can call on those near the outage; some coordination of this kind exists today.",
+      "kind": "mechanism",
+      "speaker": "Kendrick Li",
+      "at": "00:14:47",
+      "quote": "we can definitely activate VPCs around that transmission loss to compensate for the power that could not be delivered that way",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most equipment between a customer's meter and the local substation was probably designed decades ago for one-way flow, so transformers, switches and breakers must be able to handle power in both directions as virtual power plants grow.",
+      "kind": "mechanism",
+      "speaker": "Kendrick Li",
+      "at": "00:23:12",
+      "quote": "every device between your meter and your local electric substation, probably was designed for one-way power flow decades ago",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Connected thermostats that know about each other can take turns running air conditioners, which lowers the combined peak without changing indoor temperature; Li expects most customers would let software do this and a few would opt out.",
+      "kind": "mechanism",
+      "speaker": "Kendrick Li",
+      "at": "00:18:55",
+      "quote": "if my thermostat and your thermostat are aware of each other",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Power delivered in the coordinated July 2025 test, as stated by the host",
+      "value": "535",
+      "unit": "MW",
+      "as_of": "2025-07",
+      "region": "California",
+      "speaker": "Paul Gerke",
+      "at": "00:00:02"
+    },
+    {
+      "metric": "Length of the test, 7 to 9 p.m.",
+      "value": "2",
+      "unit": "hours",
+      "as_of": "2025-07",
+      "region": "California",
+      "speaker": "Kendrick Li",
+      "at": "00:05:25"
+    },
+    {
+      "metric": "Event size at which Li expects a frequency effect on the Western grid",
+      "value": "1,000",
+      "unit": "MW",
+      "as_of": "2025-09",
+      "region": "Western Interconnection",
+      "speaker": "Kendrick Li",
+      "at": "00:06:27"
+    },
+    {
+      "metric": "Time customers like to spend interacting with their utility",
+      "value": "about 3",
+      "unit": "minutes/year",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Kendrick Li",
+      "at": "00:10:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Storage as inventory",
+      "explanation": "Electricity never had inventory. Anything that holds energy for later, including a pre-cooled house, gives the grid stock it can draw on, and unlike goods this stock moves almost instantly.",
+      "speaker": "Kendrick Li",
+      "at": "00:15:47"
+    },
+    {
+      "name": "Taking turns beats chance",
+      "explanation": "If two air conditioners each need seven minutes, leaving it to chance may overlap them; coordination spreads the same use with no loss of comfort. The gain grows with the number of devices.",
+      "speaker": "Kendrick Li",
+      "at": "00:18:55"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "California will see a larger virtual power plant event, test or real, in the year after September 2025.",
+      "speaker": "Kendrick Li",
+      "at": "00:26:30",
+      "quote": "we can look forward to a bigger VTP going in the year to come",
+      "deadline": "2026-09"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Virtual Power Plant",
+    "Behind-the-Meter Storage",
+    "Net Load",
+    "DER Aggregation",
+    "Demand Response",
+    "Export Compensation Rate",
+    "Vehicle-to-Grid",
+    "Distributed Energy Resource",
+    "Load Flexibility"
+  ],
+  "new_concepts": [
+    {
+      "name": "Vehicle-to-Grid",
+      "definition": "Discharging an electric vehicle's battery back to the power grid through equipment that converts and regulates its power.",
+      "aliases": [
+        "V2G"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Pacific Gas and Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "San Diego Gas & Electric",
+      "kind": "company"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Demand Side Grid Support",
+      "kind": "law"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Kendrick Li",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much did participating customers earn, and what did the 535 MW cost compared with other evening supply?",
+    "What share of enrolled batteries actually responded during the two hours?",
+    "Will California pay home batteries for energy sent beyond the home's own use?",
+    "What ramp rate and notice would CAISO need for events of 1,000 MW or more?"
+  ]
+}

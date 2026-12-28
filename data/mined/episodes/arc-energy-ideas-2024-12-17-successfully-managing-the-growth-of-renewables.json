@@ -1,0 +1,663 @@
+{
+  "episode_id": "arc-energy-ideas-2024-12-17-successfully-managing-the-growth-of-renewables",
+  "one_liner": "CAISO chief Elliot Mainzer credits California's renewable growth to policy and its reliability to four-hour batteries, joint planning and forward procurement; what replaces the flexibility of the gas fleet is still open.",
+  "summary": "Elliot Mainzer, head of the California grid operator, explains to two Alberta hosts how a system with close to half its power from renewables stays reliable. Growth was driven by policy, from the 2002 portfolio standard to Senate Bill 100, which requires 60% renewables by 2030 and carbon-free retail sales by 2045. Plant retirements, extreme weather and the evening net peak made 2020 to 2022 acute. The change came from four-hour batteries, which grew from about 250 MW to almost 11,000 MW in four years. That addressed the sunset problem but not the larger one: gas still supplies about 44% of generation, and Mainzer says planners have no absolute answer on how to replace its energy density and flexibility. He lists what has worked. Transmission planning now leads procurement and the interconnection queue, under a memorandum with the state's utility and energy commissions, and new scoring rules already removed about half of one queue cluster. The market rests on planning and resource adequacy: utilities must buy most of their supply forward, so generators are paid for availability and can bid near marginal cost. He describes this as effectively a state-level capacity market, not a central one like PJM's. Trading across the West has saved more than $6.5 billion in dispatch costs, by CAISO's count. On prices, he rejects the claim that clean energy alone made California expensive, while conceding that renewables are one factor beside wildfire hardening, efficiency and low-income programs, and noting that retail rates are not his field. Demand is the next test, with a state forecast of 20% higher peak and 27% more annual load in ten years, data centers still unsized, and a possible shift toward winter peaks by 2040.",
+  "why_it_matters": "It shows how California answers the missing money problem that energy-only markets such as Alberta's face as renewables cut the running hours of gas plants: pay for availability through forward procurement. It also gives a transferable sequence for interconnection, with transmission planning first and queue priority for projects that fit it. Mainzer speaks as head of the organization that runs these programs, so the results, including the savings figure, are CAISO's own account.",
+  "signal": 4,
+  "pillars": [
+    "regional-markets",
+    "capacity-adequacy",
+    "transmission-interconnection",
+    "storage-flexibility",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Elliot Mainzer",
+      "role": "President and CEO",
+      "org": "California Independent System Operator"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:32",
+      "title": "Canadian politics and the tariff threat",
+      "summary": "The hosts discuss turmoil in Ottawa and Ontario's threat to cut electricity exports in reply to US tariffs."
+    },
+    {
+      "at": "00:06:22",
+      "title": "Growth driven by policy",
+      "summary": "Mainzer traces the build-out to portfolio standards, Senate Bill 100 and the replacement of aging plants."
+    },
+    {
+      "at": "00:08:47",
+      "title": "Net peak, extreme weather and batteries",
+      "summary": "Fossil retirements and heat made 2020 to 2022 hard; four-hour batteries largely solved the sunset problem."
+    },
+    {
+      "at": "00:10:48",
+      "title": "The future of gas, nuclear and geothermal",
+      "summary": "Old gas plants sit in a strategic reserve, Diablo Canyon was extended, and what replaces gas flexibility is unknown."
+    },
+    {
+      "at": "00:14:09",
+      "title": "Transmission planning and queue reform",
+      "summary": "Zoned planning, $13 billion of approved lines and a scored queue that favors projects matching the plan."
+    },
+    {
+      "at": "00:21:09",
+      "title": "Federal and local permitting",
+      "summary": "Federal easing could help interstate lines on public land, while many in-state issues are state or county matters."
+    },
+    {
+      "at": "00:24:05",
+      "title": "Load growth and changing seasons",
+      "summary": "The state forecast points to 20% more peak in ten years, with data centers uncertain and winter peaks catching up."
+    },
+    {
+      "at": "00:27:53",
+      "title": "Are renewables to blame for high prices?",
+      "summary": "Mainzer calls the charge not entirely fair and lists three levers CAISO uses on cost."
+    },
+    {
+      "at": "00:32:20",
+      "title": "Paying gas plants to stay",
+      "summary": "Planning, resource adequacy requirements and forward procurement support generators that run less."
+    },
+    {
+      "at": "00:37:10",
+      "title": "Offshore wind, land use and interties",
+      "summary": "Offshore wind goals are staged behind transmission planning, siting is local, and wider day-ahead trading is being built."
+    }
+  ],
+  "claims": [
+    {
+      "text": "California's renewable build-out was driven mainly by policy: a portfolio standard first passed in 2002 and later tightened, now under Senate Bill 100, which requires 60% renewables by 2030 and decarbonized retail sales by 2045.",
+      "kind": "fact",
+      "speaker": "Elliot Mainzer",
+      "at": "00:06:22",
+      "quote": "mandates that California gets to 60% renewables by 2030 and then actually fully decarbonizes all retail sales by 2045",
+      "concepts": [
+        "Renewable Portfolio Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery capacity on the CAISO grid rose from about 200 to 250 MW of four-hour units in fall 2020 to almost 11,000 MW in late 2024.",
+      "kind": "number",
+      "speaker": "Elliot Mainzer",
+      "at": "00:07:24",
+      "quote": "we had about 200, 250 megawatts of four-hour batteries on our grid. We're now at almost 11,000 megawatts",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's reliability problem in 2020 to 2022 was the net peak: solar faded in the evening while demand stayed high, just as fossil plants were retiring and extreme heat struck the West. Four-hour batteries that absorb midday power and return it in the evening changed that.",
+      "kind": "mechanism",
+      "speaker": "Elliot Mainzer",
+      "at": "00:08:47",
+      "quote": "our net peak problem associated with the decline of solar energy in the evenings, just at the time that loads were still very, very high",
+      "concepts": [
+        "Net Load",
+        "Net Load Ramp",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries have largely addressed California's short evening net peak, but a large fossil fleet still has to be displaced over coming decades, and Mainzer says the strategy for that is still evolving.",
+      "kind": "opinion",
+      "speaker": "Elliot Mainzer",
+      "at": "00:09:54",
+      "quote": "we still have a lot of fossil fuel generation that we're gonna have to displace in the coming decades",
+      "concepts": [
+        "Net Load",
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Mainzer calls replacing the energy density and flexibility of California's gas fleet, with a mix of supply and demand resources, probably the single biggest question facing the state's energy planners.",
+      "kind": "opinion",
+      "speaker": "Elliot Mainzer",
+      "at": "00:11:52",
+      "quote": "how do you replace the energy density and the flexibility of the natural gas fleet with a combination of both supply side and demand side resources",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California keeps several very old gas plants, once slated for retirement, running for a few more years in a strategic reliability reserve, and planners expect gas capacity and flexibility to play a role for years.",
+      "kind": "fact",
+      "speaker": "Elliot Mainzer",
+      "at": "00:10:48",
+      "quote": "We're actually running them for a few more years in what's known as a strategic reliability reserve",
+      "concepts": [
+        "Strategic Reliability Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California extended the Diablo Canyon nuclear plant by five years, reversing a planned closure, because of reliability problems; Mainzer calls the future of nuclear in the state very much a question mark.",
+      "kind": "fact",
+      "speaker": "Elliot Mainzer",
+      "at": "00:11:52",
+      "quote": "It was actually slated for closure, but because of the reliability issues he ran into, the decision was made to extend it for another five years",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Geothermal will grow in California, mainly near the Salton Sea and through Nevada imports, but Mainzer doubts it can reach the scale needed to replace the gas fleet.",
+      "kind": "opinion",
+      "speaker": "Elliot Mainzer",
+      "at": "00:13:02",
+      "quote": "I don't know if it's going to be at the scale that's going to be sufficient to replace the kind of generating capacity you talked about from our gas fleet",
+      "concepts": [
+        "Hydrothermal Geothermal Power",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CAISO approved about $13 billion of new transmission in its planning cycles of the previous two to three years, drawing on a 20-year outlook and on policy and load data from state planning agencies.",
+      "kind": "number",
+      "speaker": "Elliot Mainzer",
+      "at": "00:14:09",
+      "quote": "We've had about $13 billion worth of new transmission approved in just our last couple of planning cycles",
+      "concepts": [
+        "Long-Term Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Splitting power planning, transmission planning, interconnection and procurement among separate bodies has created a lot of problems; Mainzer says the four functions are one set of gearing and must be synchronized.",
+      "kind": "mechanism",
+      "speaker": "Elliot Mainzer",
+      "at": "00:16:53",
+      "quote": "power planning, transmission planning, interconnection queuing, and even the procurement of new resources all have to be synchronized",
+      "concepts": [
+        "Interconnection Queue",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under rules FERC approved in 2024, CAISO scores interconnection requests and gives priority to projects in zones with planned transmission capacity, with modest grid impact and with interest from load-serving entities.",
+      "kind": "mechanism",
+      "speaker": "Elliot Mainzer",
+      "at": "00:17:55",
+      "quote": "those projects are going to get scored and are going to get advanced through the planning process at a higher priority",
+      "concepts": [
+        "Interconnection Queue",
+        "Cluster Study"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About half of the projects in CAISO's Cluster 15 left the interconnection queue within months of the reform, because they did not match the new criteria.",
+      "kind": "number",
+      "speaker": "Elliot Mainzer",
+      "at": "00:18:57",
+      "quote": "We've already seen about half of the projects that were in that cluster come out of the queue",
+      "concepts": [
+        "Interconnection Queue",
+        "Cluster Study"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Transmission should be a leading indicator for procurement and interconnection, not a reaction to them, which reverses the usual order of operations in grid expansion.",
+      "kind": "opinion",
+      "speaker": "Elliot Mainzer",
+      "at": "00:18:57",
+      "quote": "transmission has to be a leading indicator of procurement and queuing rather than a reactive indicator",
+      "concepts": [
+        "Long-Term Regional Transmission Planning",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Alberta's government said in December 2024 that it would end the zero-congestion policy that guaranteed transmission to new projects, leaving developers unsure of access while some sites already saw curtailment.",
+      "kind": "fact",
+      "speaker": "Jackie Forrest",
+      "at": "00:19:43",
+      "quote": "if you were to put up a project, you were guaranteed to get your transmission, but now that's changed",
+      "concepts": [
+        "Transmission Congestion",
+        "Renewable Curtailment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Mainzer finds it hard to say how much federal permitting relief under the incoming Trump administration would matter in California; it could help multi-state lines, for example on Bureau of Land Management land, but many in-state obstacles are state or county matters.",
+      "kind": "opinion",
+      "speaker": "Elliot Mainzer",
+      "at": "00:21:09",
+      "quote": "But many of the issues that we're grappling with inside the state really are state level jurisdictional issues",
+      "concepts": [
+        "Interregional Transmission Planning",
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The California Energy Commission forecast in use at CAISO since February 2024 shows peak demand up about 20% and annual load up about 27% over ten years, with a refresh due within months.",
+      "kind": "number",
+      "speaker": "Elliot Mainzer",
+      "at": "00:24:05",
+      "quote": "a 20% increase in peak demand growth in California in the next 10 years, and I think a 27% increase in sort of annualized load growth",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electrified transport, home heating and industrial heat could make California more of a winter-peaking system by 2040, as the gap between summer and winter peaks narrows.",
+      "kind": "forecast",
+      "speaker": "Elliot Mainzer",
+      "at": "00:25:09",
+      "quote": "we could become more of a winter peaking system as well by 2040",
+      "concepts": [
+        "Winter Peaking",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Mainzer says it is not entirely fair to blame renewables for California's high power prices: rates were already relatively high in the late 1970s and also carry efficiency, low-income and wildfire-hardening costs, though the incremental cost of renewables is another factor.",
+      "kind": "opinion",
+      "speaker": "Elliot Mainzer",
+      "at": "00:29:01",
+      "quote": "I don't think by any stretch of the imagination, you can say that it's just California's clean energy goals that have been responsible",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "CAISO names three levers it can use on cost: choosing the cheapest transmission solution, including non-wire options and grid-enhancing technology; market design that dispatches new resources such as batteries well; and trading across a wide area.",
+      "kind": "opinion",
+      "speaker": "Elliot Mainzer",
+      "at": "00:31:14",
+      "quote": "efficient transmission development, efficient market dispatch, and wide area market coordination have been the sort of three pillars",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Western Energy Imbalance Market spans 23 balancing authorities and has saved consumers over $6.5 billion in dispatch costs, by CAISO's account, while moving power to where extreme weather makes it scarce.",
+      "kind": "number",
+      "speaker": "Elliot Mainzer",
+      "at": "00:30:05",
+      "quote": "we've been able to save electricity consumers over $6.5 billion in lower dispatch costs",
+      "concepts": [
+        "Balancing Authority"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In energy-only markets such as Alberta's, more renewable output lowers the running hours and returns of gas plants and weakens the incentive to build them, an effect made worse by the prospect of tighter greenhouse gas rules.",
+      "kind": "mechanism",
+      "speaker": "Jackie Forrest",
+      "at": "00:31:25",
+      "quote": "as more renewable generation comes on, it reduces the utilization of these baseload power plants",
+      "concepts": [
+        "Energy-Only Market",
+        "Missing Money"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center companies are considering many ways to connect, including sites next to existing generation and off-grid supply, and CAISO describes the period as one of major due diligence on how much demand will come, how flexible it is and who pays for transmission.",
+      "kind": "fact",
+      "speaker": "Elliot Mainzer",
+      "at": "00:26:29",
+      "quote": "co-locating with the existing generation, building off-grid, interstate collaboration",
+      "concepts": [
+        "Data Center",
+        "Co-Location",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California eases the missing money problem by making utilities buy most of their supply forward: generators recover a significant part of embedded costs through resource adequacy payments for being available and bidding, then run close to marginal cost in the energy market.",
+      "kind": "mechanism",
+      "speaker": "Elliot Mainzer",
+      "at": "00:33:25",
+      "quote": "you've sort of solved some of that missing money problem for those generators because they're getting paid for being available",
+      "concepts": [
+        "Missing Money",
+        "Resource Adequacy",
+        "Bilateral Capacity Contract",
+        "Planning Reserve Margin"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Mainzer describes California's design as effectively a state-level capacity market, unlike the central capacity market in PJM, with the day-ahead market clearing whatever deficits or surpluses remain.",
+      "kind": "fact",
+      "speaker": "Elliot Mainzer",
+      "at": "00:35:02",
+      "quote": "We have effectively a state-level capacity market, and then our day-ahead market, you know, picks up any additional deficits or surpluses",
+      "concepts": [
+        "Resource Adequacy",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California aims for upwards of 25,000 MW of offshore wind over the next couple of decades, starting near Humboldt, but CAISO does not want to commit to transmission too far ahead of permitting, procurement and port supply chains.",
+      "kind": "fact",
+      "speaker": "Elliot Mainzer",
+      "at": "00:37:10",
+      "quote": "I think it's as upwards of 25,000 megawatts the next couple decades",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of electricity generated by renewables, including hydro",
+      "value": "almost 48",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Jackie Forrest",
+      "at": "00:05:56"
+    },
+    {
+      "metric": "Share of generation from natural gas, with about 40 GW of capacity",
+      "value": "44",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Jackie Forrest",
+      "at": "00:10:26"
+    },
+    {
+      "metric": "Battery capacity on the CAISO grid, up from 200 to 250 MW in fall 2020",
+      "value": "almost 11,000",
+      "unit": "MW",
+      "as_of": "2024-12",
+      "region": "CAISO",
+      "speaker": "Elliot Mainzer",
+      "at": "00:07:24"
+    },
+    {
+      "metric": "Increase in solar over the last four years",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Elliot Mainzer",
+      "at": "00:06:22"
+    },
+    {
+      "metric": "New generation expected online in the next several years",
+      "value": "close to 15,000",
+      "unit": "MW",
+      "as_of": "2024-12",
+      "region": "CAISO",
+      "speaker": "Elliot Mainzer",
+      "at": "00:07:24"
+    },
+    {
+      "metric": "New transmission approved in the last two to three years",
+      "value": "about 13",
+      "unit": "billion $",
+      "as_of": "2024-12",
+      "region": "CAISO",
+      "speaker": "Elliot Mainzer",
+      "at": "00:14:09"
+    },
+    {
+      "metric": "Transmission package approved by MISO in December 2024",
+      "value": "30",
+      "unit": "billion $",
+      "as_of": "2024-12",
+      "region": "MISO",
+      "speaker": "Elliot Mainzer",
+      "at": "00:22:13"
+    },
+    {
+      "metric": "Forecast peak demand growth over ten years",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2024-02",
+      "region": "California",
+      "speaker": "Elliot Mainzer",
+      "at": "00:24:05"
+    },
+    {
+      "metric": "Forecast annual load growth over ten years",
+      "value": "27",
+      "unit": "percent",
+      "as_of": "2024-02",
+      "region": "California",
+      "speaker": "Elliot Mainzer",
+      "at": "00:24:05"
+    },
+    {
+      "metric": "Dispatch cost savings from the Western Energy Imbalance Market",
+      "value": "over 6.5",
+      "unit": "billion $",
+      "as_of": "2024",
+      "region": "Western United States",
+      "speaker": "Elliot Mainzer",
+      "at": "00:30:05"
+    },
+    {
+      "metric": "Balancing authorities in the Western Energy Imbalance Market",
+      "value": "23",
+      "unit": "balancing authorities",
+      "as_of": "2024",
+      "region": "Western United States",
+      "speaker": "Elliot Mainzer",
+      "at": "00:30:05"
+    },
+    {
+      "metric": "Capacity of the Geysers geothermal field",
+      "value": "about 1,500",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Elliot Mainzer",
+      "at": "00:13:02"
+    },
+    {
+      "metric": "Rated capacity of the Montana-Alberta tie line",
+      "value": "about 300",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "Alberta and Montana",
+      "speaker": "Elliot Mainzer",
+      "at": "00:40:13"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "One set of gearing",
+      "explanation": "Resource planning, transmission planning, interconnection and procurement are gears of one machine. If different bodies turn them separately, projects queue where no line is planned and lines are planned where no one buys. Fix the coupling before speeding up any single gear.",
+      "speaker": "Elliot Mainzer",
+      "at": "00:16:53"
+    },
+    {
+      "name": "Transmission first",
+      "explanation": "Let the transmission plan lead and rank queue requests by fit with it. Requests that do not fit then tend to withdraw, which shortens the queue without studying each one in full.",
+      "speaker": "Elliot Mainzer",
+      "at": "00:18:57"
+    },
+    {
+      "name": "Markets need an adequacy foundation",
+      "explanation": "A spot market dispatches efficiently but prices scarcity as readily as surplus. If adequacy is weak underneath, the market can turn a shortage into a crisis, so planning and forward procurement come first and spot trading handles the remainder.",
+      "speaker": "Elliot Mainzer",
+      "at": "00:32:20"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "California peak demand grows about 20% and annual load about 27% over ten years, in the state forecast CAISO was using in December 2024.",
+      "speaker": "Elliot Mainzer",
+      "at": "00:24:05",
+      "quote": "a 20% increase in peak demand growth in California in the next 10 years",
+      "deadline": "2034"
+    },
+    {
+      "text": "Close to 15,000 MW of new generation will come online on the CAISO grid within several years.",
+      "speaker": "Elliot Mainzer",
+      "at": "00:07:24",
+      "quote": "we're going to bring another, you know, close to 15,000 megawatts of generation online in the next several years",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether renewables caused California's high power prices",
+      "position": "Not entirely fair: high rates are decades old and include efficiency, low-income and wildfire costs, with renewables as only one factor.",
+      "against": "Detractors, cited by Peter Tertzakian, who blame the rapid renewables push",
+      "speaker": "Elliot Mainzer",
+      "at": "00:27:53"
+    },
+    {
+      "topic": "Cutting electricity exports in answer to US tariffs",
+      "position": "Even the threat can deter investment and raise energy costs on both sides, because the systems are integrated.",
+      "against": "Ontario Premier Doug Ford's suggestion to cut power exports, though she understands the wish for leverage",
+      "speaker": "Jackie Forrest",
+      "at": "00:01:52"
+    }
+  ],
+  "concepts": [
+    "Renewable Portfolio Standard",
+    "Battery Energy Storage System",
+    "Storage Duration",
+    "Net Load",
+    "Net Load Ramp",
+    "Duck Curve",
+    "Clean Firm Power",
+    "Hydrothermal Geothermal Power",
+    "Long-Term Regional Transmission Planning",
+    "Interconnection Queue",
+    "Integrated Resource Plan",
+    "Cluster Study",
+    "Transmission Congestion",
+    "Renewable Curtailment",
+    "Interregional Transmission Planning",
+    "Long-Term Load Forecast",
+    "Load Growth",
+    "Winter Peaking",
+    "Electrification",
+    "Energy Affordability",
+    "Energy-Only Market",
+    "Missing Money",
+    "Resource Adequacy",
+    "Bilateral Capacity Contract",
+    "Planning Reserve Margin",
+    "Capacity Market",
+    "Offshore Wind Power",
+    "Grid-Enhancing Technology",
+    "Balancing Authority",
+    "Co-Location",
+    "Off-Grid Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Strategic Reliability Reserve",
+      "definition": "A set of plants, such as old gas units due to retire, that a state keeps available outside normal market supply for use in grid emergencies.",
+      "aliases": [
+        "strategic reserve",
+        "SRR"
+      ]
+    },
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to siting and approval rules meant to shorten the time needed to build energy infrastructure such as interstate transmission.",
+      "aliases": [
+        "permitting overhaul"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Elliot Mainzer",
+      "kind": "person"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "California Energy Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Bonneville Power Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    },
+    {
+      "name": "California Senate Bill 100",
+      "kind": "law"
+    },
+    {
+      "name": "Energy Imbalance Market",
+      "kind": "market"
+    },
+    {
+      "name": "Extended Day-Ahead Market",
+      "kind": "market"
+    },
+    {
+      "name": "SunZia",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "2023 Total System Electric Generation for California",
+      "author": "California Energy Commission",
+      "at": "00:05:56"
+    },
+    {
+      "kind": "report",
+      "title": "CAISO 20-year transmission outlook",
+      "author": "California Independent System Operator",
+      "at": "00:14:09"
+    },
+    {
+      "kind": "podcast",
+      "title": "ARC Energy Ideas episode with Vittoria Bellissimo on Alberta's market redesign",
+      "author": "Vittoria Bellissimo (guest)",
+      "at": "00:03:35"
+    }
+  ],
+  "open_questions": [
+    "Which mix of storage, geothermal, small modular reactors and demand flexibility could replace the flexibility of about 40 GW of gas capacity, and at what cost?",
+    "How large will data center demand in California be, how flexible can it be, and who pays for the transmission it needs?",
+    "How much of California's retail price comes from renewables compared with wildfire hardening and social programs?",
+    "How is the $6.5 billion of savings from the Western Energy Imbalance Market calculated, and against what baseline?",
+    "Would forward procurement on the California model work in a market with retail choice and no central planner, such as Alberta?"
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "episode_id": "data-center-frontier-2025-12-12-beyond-the-grid-natural-gas-speed",
+  "one_liner": "A turbine maker, a merchant power developer and a data center operator argue that on-site gas is becoming permanent supply for data centers, and that firm fuel, unit size and load swings decide whether it works.",
+  "summary": "Stu Dyer of CBRE opens this 2025 Data Center Frontier Trends Summit panel by contrasting a 48 MW campus in 2014 with customers who now refuse sites under 500 MW. Creede Williams, an independent power developer, says nothing but gas offers speed and scale, and that merchant plants get hard to finance below 750 MW. Aad den Elzen of Solar Turbines, a Caterpillar company that sells turbines up to 40 MW, agrees only in part: gas also fits smaller sites, and it is a permanent solution, not just a bridge to the grid. Adam Michaelis of PointOne says data center firms still find gas new and scary, but expects it to stay once it proves itself. Williams then sets out what makes a plant bankable: water, gas and transmission, with gas on a firm contract. He contrasts two 750 MW plants in one market, where the one with two pipelines paid off in 72 months and the other failed. The panel compares technologies. Reciprocating engines start faster and burn less fuel; turbines take less space and staff, switch fuels on the fly and may later run on hydrogen. Many small units suit phased campuses better than one large one, because a single outage costs less and financing can follow the load. The hard part is AI load that can swing 30 to 40 percent in 200 milliseconds, which no rotating machine can follow alone, so batteries and capacitors are needed. On rates, the panel says self-supply spares other customers, and Williams describes utilities as betting citizens' money if they build ahead of uncertain load. They split on policy: Williams sees air permits loosening, while Michaelis sees no change locally.",
+  "why_it_matters": "It shows how suppliers and developers of on-site gas were framing it in 2025: as lasting infrastructure, sized in small blocks and dependent on firm pipeline contracts. All three panelists sell or buy such plants, so the claims that gas is cheap, clean and good for ratepayers come from interested parties, and nobody gave a current cost per megawatt-hour.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "demand-load-growth",
+    "natural-gas",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Stu Dyer",
+      "role": "First Vice President (moderator)",
+      "org": "CBRE"
+    },
+    {
+      "name": "Aad den Elzen",
+      "role": "Vice President of Power Generation",
+      "org": "Solar Turbines (Caterpillar)"
+    },
+    {
+      "name": "Creede Williams",
+      "role": "CEO",
+      "org": "Exigent Energy Partners"
+    },
+    {
+      "name": "Adam Michaelis",
+      "role": "Vice President of Engineering",
+      "org": "PointOne Data Centers"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:21",
+      "title": "From 48 MW to a gigawatt",
+      "summary": "Dyer recounts how campus demand grew from tens of megawatts to minimums of 500 MW."
+    },
+    {
+      "at": "00:06:31",
+      "title": "Bridge or permanent supply",
+      "summary": "The panel argues gas is the only fast option at scale and will stay after the grid arrives."
+    },
+    {
+      "at": "00:14:14",
+      "title": "Financing and firm gas",
+      "summary": "Williams explains why lenders want firm fuel, and Michaelis how on-site plants are permitted in Virginia."
+    },
+    {
+      "at": "00:19:39",
+      "title": "Engines versus turbines",
+      "summary": "Den Elzen compares lead time, start speed, footprint, fuel, efficiency and staffing."
+    },
+    {
+      "at": "00:25:02",
+      "title": "Who knows how to build this",
+      "summary": "Data center firms hire power specialists; Williams warns about unproven consultants and developers."
+    },
+    {
+      "at": "00:30:17",
+      "title": "Phasing, finance and small units",
+      "summary": "Staged load makes early megawatts expensive, and modular turbines ease both financing and outages."
+    },
+    {
+      "at": "00:33:44",
+      "title": "Long-term mix and efficiency",
+      "summary": "Gas alongside SMRs and the grid, and a shift from simple cycle to combined cycle and cooling."
+    },
+    {
+      "at": "00:40:17",
+      "title": "Rates and ratepayers",
+      "summary": "Audience question on whether data centers raise power bills, and who carries the risk of grid upgrades."
+    },
+    {
+      "at": "00:48:45",
+      "title": "Pipelines and siting",
+      "summary": "New gas lines are unlikely in dense metros, so sites move to the pipelines."
+    },
+    {
+      "at": "00:50:56",
+      "title": "AI load swings",
+      "summary": "Rotating machines cannot follow the swings, and the target keeps moving with each chip."
+    },
+    {
+      "at": "00:54:11",
+      "title": "Permitting under the new administration",
+      "summary": "Williams reports faster air permitting; Michaelis sees decisions still made locally."
+    }
+  ],
+  "claims": [
+    {
+      "text": "By 2025 large data center customers would not look at campuses under 500 MW of critical load, and some wanted more than 1 GW, compared with 36 to 72 MW purchases in 2016 and 2017.",
+      "kind": "fact",
+      "speaker": "Stu Dyer",
+      "at": "00:05:25",
+      "quote": "customers that are not willing to look at campuses that are less than 500 megawatts critical",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Williams, who develops gas plants, says no other option delivers both speed and scale for data centers, and that merchant gas economics get really tough below about 750 MW.",
+      "kind": "opinion",
+      "speaker": "Creede Williams",
+      "at": "00:06:31",
+      "quote": "I don't think there is another viable solution beyond gas if you are interested in speed and scale",
+      "concepts": [
+        "Speed to Power",
+        "Merchant Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar Turbines, whose largest unit is 40 MW, had more than 5 GW of gas turbines on order for over 25 data centers in 2025, according to its power generation head.",
+      "kind": "number",
+      "speaker": "Aad den Elzen",
+      "at": "00:07:40",
+      "quote": "we have over five gigawatt in order for over 25 different data centers today",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Den Elzen argues on-site gas at many data centers will remain as permanent supply, possibly combined with a grid connection, and will not be set aside after three to seven years as a bridge.",
+      "kind": "opinion",
+      "speaker": "Aad den Elzen",
+      "at": "00:08:42",
+      "quote": "it's actually not just a bridge. Gas is a permanent solution",
+      "concepts": [
+        "Bridge Power",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center users were split on gas in 2025: some called it a necessary evil until the grid arrives, some had moved from flat refusal to talks within about six months, and some fully embraced it.",
+      "kind": "fact",
+      "speaker": "Adam Michaelis",
+      "at": "00:12:07",
+      "quote": "it's a necessary evil until the grid's going to be there",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center site with only interruptible gas has interruptible power: without firm supply at a known price and term, a developer cannot model the project or promise reliability to customers and lenders.",
+      "kind": "mechanism",
+      "speaker": "Creede Williams",
+      "at": "00:16:23",
+      "quote": "It's interruptible gas. I call it interruptible power",
+      "concepts": [
+        "Interruptible Transportation",
+        "Firm Fuel"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pipeline redundancy decided the fate of two 750 MW gas plants in the same market: one with two gas pipelines paid itself off in 72 months, while one without a second line could not trade its power or honor its hedges and failed.",
+      "kind": "fact",
+      "speaker": "Creede Williams",
+      "at": "00:28:16",
+      "quote": "one project had two pipelines for gas and the other didn't",
+      "concepts": [
+        "Firm Fuel",
+        "Merchant Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Virginia an on-site gas plant is approved as auxiliary equipment of the data center, not as a power plant, so it needs the same site plan, zoning and air permit and cannot send surplus power off the property.",
+      "kind": "fact",
+      "speaker": "Adam Michaelis",
+      "at": "00:17:28",
+      "quote": "this is not a permitted as a power plant. This is auxiliary equipment to your data center",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Reciprocating engines reach full load about two minutes sooner than gas turbines, a gap larger batteries can cover at a cost, while turbines take less space.",
+      "kind": "mechanism",
+      "speaker": "Aad den Elzen",
+      "at": "00:21:56",
+      "quote": "it can be solved by larger batteries to take care of the two minutes that you have more with a turbine to get to full load",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reciprocating engines are more efficient than gas turbines and so cost less to fuel, but need many more staff and more logistics on site, especially in larger plants; den Elzen admits a turbine bias.",
+      "kind": "mechanism",
+      "speaker": "Aad den Elzen",
+      "at": "00:24:01",
+      "quote": "efficiency is way higher on recips than on turbines. So the fuel cost for a recipe engine is lower than for a turbine",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Heat Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A financier of one European data center power plant refused to fund it without a route to much lower carbon, which made the turbine's ability to run on hydrogen the main selection criterion.",
+      "kind": "fact",
+      "speaker": "Aad den Elzen",
+      "at": "00:22:57",
+      "quote": "if there is no route to a much lower carbon footprint of your power plant, I'm not prepared to finance this plant",
+      "concepts": [
+        "Combustion Turbine",
+        "Fuel-Switchable Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PointOne hired a specialist with 18 years in behind-the-meter projects and works with an outside power plant owner, because it considers it ludicrous for a data center company to assume it can build a power plant.",
+      "kind": "fact",
+      "speaker": "Adam Michaelis",
+      "at": "00:26:07",
+      "quote": "just to think that because we do a data center, we can do a power plant is kind of ludicrous",
+      "concepts": [
+        "Independent Power Producer",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A gigawatt request that arrives in 188 MW blocks over five years means five separate financings, and because shared infrastructure is built up front the first block carries a very high power cost.",
+      "kind": "mechanism",
+      "speaker": "Creede Williams",
+      "at": "00:30:17",
+      "quote": "Your first 188 megawatts is effing expensive because it has to be",
+      "concepts": [
+        "Load Ramp",
+        "Phased Generation Financing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On-site plants built before the grid arrives have no other buyer: with nothing to interconnect to, the lender can only underwrite the data center's own success in using the power.",
+      "kind": "mechanism",
+      "speaker": "Adam Michaelis",
+      "at": "00:30:17",
+      "quote": "you can't underwrite an unknown of whether you'll be able to interconnect two years down the road",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many small turbines can suit a data center better than a 250 or 320 MW unit, because one outage loses less supply and capacity can be added in steps; one customer that first wanted only large units later ordered 400 MW of small ones.",
+      "kind": "mechanism",
+      "speaker": "Aad den Elzen",
+      "at": "00:32:34",
+      "quote": "if you have this 250 or 320 megawatt gas turbine, if it's out, you miss a lot",
+      "concepts": [
+        "Combustion Turbine",
+        "Phased Generation Financing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In 2025 data center customers were taking simple-cycle turbines for speed, with no time for efficiency; den Elzen expects later plants to use exhaust heat for more power and cooling, which could take PUE below 1.2.",
+      "kind": "forecast",
+      "speaker": "Aad den Elzen",
+      "at": "00:38:09",
+      "quote": "give me those turbines as quick as you can and get them up and running, simple cycle, we don't care",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Power Usage Effectiveness",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Den Elzen, a turbine supplier, argues that data centers building their own generation, preferably islanded, keep utilities from having to raise other customers' rates.",
+      "kind": "opinion",
+      "speaker": "Aad den Elzen",
+      "at": "00:41:18",
+      "quote": "data centers building their own infrastructure keeps the regulated utility from having to increase their rate",
+      "concepts": [
+        "Cost Shifting",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "If a utility builds substations and lines years ahead of an uncertain data center load, ratepayers carry the bet, which is why Williams expects large load tariffs to keep demanding more financial sophistication from power producers.",
+      "kind": "mechanism",
+      "speaker": "Creede Williams",
+      "at": "00:42:19",
+      "quote": "They don't underwrite it that differently than me, however, they're betting with citizens' money, and I'm not",
+      "concepts": [
+        "Large Load Tariff",
+        "Stranded Cost",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On-site units could support the grid once a data center gets its utility connection, and with a suitable tariff that could offset some of the cost to ratepayers.",
+      "kind": "opinion",
+      "speaker": "Aad den Elzen",
+      "at": "00:43:35",
+      "quote": "that asset can be utilized to firm the grid, to help the grid be stable",
+      "concepts": [
+        "Bridge Power",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PointOne once turned down Williams's offer of cheaper power in return for letting him optimize its units on the market, which he reads as a sign that data center firms see power trading as outside their business.",
+      "kind": "fact",
+      "speaker": "Creede Williams",
+      "at": "00:44:39",
+      "quote": "I'm gonna get you like five and a half power, but I get to optimize these units",
+      "concepts": [
+        "Merchant Generation",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Carbon footprint was the main topic with data center customers until about a year to 18 months earlier, then was put aside when speed of development became more important.",
+      "kind": "fact",
+      "speaker": "Aad den Elzen",
+      "at": "00:47:43",
+      "quote": "that was put to the side when the when speed of development became more important",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An AI data center in Tennessee showed load swings of 30 to 40 percent in 200 milliseconds, which no turbine or engine can follow alone, so the system also needs capacitors and batteries with fast inverters.",
+      "kind": "mechanism",
+      "speaker": "Aad den Elzen",
+      "at": "00:51:57",
+      "quote": "It's like 30-40 percent load swings in 200 milliseconds",
+      "concepts": [
+        "AI Training Workload",
+        "AI Load Swing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "There is no settled design for matching gas turbines to AI load, because each new chip brings a different load profile and answers become outdated within months.",
+      "kind": "fact",
+      "speaker": "Aad den Elzen",
+      "at": "00:51:57",
+      "quote": "the newest chip have a different load profile than the ones that we have experienced with just a few months ago",
+      "concepts": [
+        "AI Load Swing",
+        "AI Training Workload"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers that avoid on-site gas may still run on it: Williams is building a gas plant next to a data center whose power goes to the utility, which passes it back to the data center customer.",
+      "kind": "fact",
+      "speaker": "Creede Williams",
+      "at": "00:35:01",
+      "quote": "I'm building a power plant that I am selling to the utility, selling the power of the utility, and they're sleeving it back to the data center customer",
+      "concepts": [
+        "Merchant Generation",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Williams works on small modular reactors and likes them, but having been protested over a gas plant that replaced coal, he expects local permitting for nuclear to be harder.",
+      "kind": "opinion",
+      "speaker": "Creede Williams",
+      "at": "00:35:01",
+      "quote": "I'm right in the middle of SMRs, and I have been, and I think they're fantastic",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Williams says air permits that were stalled 18 months earlier were moving in 2025, for example by co-locating power next to a site under a separate air permit.",
+      "kind": "fact",
+      "speaker": "Creede Williams",
+      "at": "00:54:11",
+      "quote": "my ability to co-locate power adjacent to sites and filed under a different air permit, for instance",
+      "concepts": [
+        "Clean Air Act",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Michaelis has seen no effect from the change of federal administration at PointOne's sites, because permitting there is still controlled by the county or city.",
+      "kind": "fact",
+      "speaker": "Adam Michaelis",
+      "at": "00:55:21",
+      "quote": "everything that we've seen so far on our sites are still within local jurisdictions",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US data center vacancy",
+      "value": "below 2",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stu Dyer",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "US data center pre-leasing",
+      "value": "above 90",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Stu Dyer",
+      "at": "00:01:04"
+    },
+    {
+      "metric": "Solar Turbines orders for data centers",
+      "value": "over 5",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Aad den Elzen",
+      "at": "00:07:40"
+    },
+    {
+      "metric": "Largest gas turbine sold by Solar Turbines",
+      "value": "40",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Aad den Elzen",
+      "at": "00:07:40"
+    },
+    {
+      "metric": "Power Williams says he can deliver on one current project by 2029, with the first 250 MW by 2027",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2029",
+      "region": null,
+      "speaker": "Creede Williams",
+      "at": "00:14:14"
+    },
+    {
+      "metric": "Gas projects Williams says he has built",
+      "value": "about 8",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Creede Williams",
+      "at": "00:03:19"
+    },
+    {
+      "metric": "Payback time of a 750 MW merchant gas plant with two pipelines",
+      "value": "72",
+      "unit": "months",
+      "as_of": null,
+      "region": null,
+      "speaker": "Creede Williams",
+      "at": "00:28:16"
+    },
+    {
+      "metric": "AI data center load swing within 200 milliseconds",
+      "value": "30 to 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Tennessee",
+      "speaker": "Aad den Elzen",
+      "at": "00:51:57"
+    },
+    {
+      "metric": "Extra time a turbine needs to reach full load compared with a reciprocating engine",
+      "value": "about 2",
+      "unit": "minutes",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Aad den Elzen",
+      "at": "00:21:56"
+    },
+    {
+      "metric": "On-site gas capacity one PointOne site can support from a main pipeline",
+      "value": "almost 350",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Adam Michaelis",
+      "at": "00:49:52"
+    },
+    {
+      "metric": "CO2 cut per 5 MW of behind-the-meter gas generation, audience member's figure with no baseline or period given",
+      "value": "5,000",
+      "unit": "metric tons",
+      "as_of": null,
+      "region": "Maryland",
+      "speaker": "Unclear speaker",
+      "at": "00:45:41"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The holy trinity of plant siting",
+      "explanation": "A gas plant needs water, gas and transmission. If one is missing there is no project, so check all three before price or design.",
+      "speaker": "Creede Williams",
+      "at": "00:15:20"
+    },
+    {
+      "name": "Interruptible gas is interruptible power",
+      "explanation": "The reliability promised to a customer cannot exceed that of the fuel contract behind it. Ask how the gas is contracted before asking about the machine.",
+      "speaker": "Creede Williams",
+      "at": "00:16:23"
+    },
+    {
+      "name": "Match unit size to the load's shape",
+      "explanation": "When load arrives in steps and outages are costly, several small units beat one large one: each failure removes less and each step can be added and financed on its own.",
+      "speaker": "Aad den Elzen",
+      "at": "00:32:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "New gas pipelines will not be approved into congested urban areas, so more data centers will be built where pipelines already run.",
+      "speaker": "Creede Williams",
+      "at": "00:49:52",
+      "quote": "I don't think that we're going to see pipelines get approved to be brought into more congested areas",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Minimum scale for data center gas plants",
+      "position": "Gas works from about a 36 MW data center up to a gigawatt, using turbines, engines or other technologies.",
+      "against": "Creede Williams, who says economics get really tough below 750 MW on a merchant basis",
+      "speaker": "Aad den Elzen",
+      "at": "00:07:40"
+    },
+    {
+      "topic": "Whether federal policy has eased permitting",
+      "position": "Nothing has filtered down to PointOne's sites, which remain under county and city control.",
+      "against": "Creede Williams, who says stalled air permits are now moving",
+      "speaker": "Adam Michaelis",
+      "at": "00:55:21"
+    },
+    {
+      "topic": "Bridge or permanent supply",
+      "position": "On-site gas is a permanent solution that will later work alongside a grid connection.",
+      "against": "The common industry view of gas as a bridge until the utility connection arrives",
+      "speaker": "Aad den Elzen",
+      "at": "00:08:42"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Load Growth",
+    "Speed to Power",
+    "Merchant Generation",
+    "Behind-the-Meter Gas Generation",
+    "Combustion Turbine",
+    "Bridge Power",
+    "Interruptible Transportation",
+    "Firm Fuel",
+    "Reciprocating Internal Combustion Engine",
+    "Heat Rate",
+    "Fuel-Switchable Turbine",
+    "Independent Power Producer",
+    "Load Ramp",
+    "Phased Generation Financing",
+    "Off-Grid Data Center",
+    "Combined-Cycle Gas Turbine",
+    "Power Usage Effectiveness",
+    "Cost Shifting",
+    "Large Load Tariff",
+    "Stranded Cost",
+    "Behind-the-Meter Generation",
+    "AI Training Workload",
+    "AI Load Swing",
+    "Dual-Fuel Capability",
+    "Small Modular Reactor"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bridge Power",
+      "definition": "Temporary on-site generation that serves a large load for the months or years until its grid connection is ready.",
+      "aliases": [
+        "bridging power",
+        "bridge-to-grid power"
+      ]
+    },
+    {
+      "name": "AI Load Swing",
+      "definition": "A very fast change in an AI data center's power draw, tens of percent within a fraction of a second, that rotating generators cannot follow without batteries or capacitors.",
+      "aliases": [
+        "AI load swings",
+        "AI load volatility"
+      ]
+    },
+    {
+      "name": "Fuel-Switchable Turbine",
+      "definition": "A gas turbine that can later be moved to another fuel such as hydrogen at modest cost, used to protect the plant's financing against future carbon limits.",
+      "aliases": [
+        "hydrogen-ready turbine",
+        "hydrogen-capable turbine"
+      ]
+    },
+    {
+      "name": "Phased Generation Financing",
+      "definition": "Raising money for on-site generation in stages that follow a data center's load ramp, which is easier with modular units than with one large plant.",
+      "aliases": [
+        "iterative financing",
+        "modular build-out financing"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Stu Dyer",
+      "kind": "person"
+    },
+    {
+      "name": "Aad den Elzen",
+      "kind": "person"
+    },
+    {
+      "name": "Creede Williams",
+      "kind": "person"
+    },
+    {
+      "name": "Adam Michaelis",
+      "kind": "person"
+    },
+    {
+      "name": "CBRE",
+      "kind": "company"
+    },
+    {
+      "name": "Solar Turbines",
+      "kind": "company"
+    },
+    {
+      "name": "Caterpillar",
+      "kind": "company"
+    },
+    {
+      "name": "Exigent Energy Partners",
+      "kind": "company"
+    },
+    {
+      "name": "PointOne Data Centers",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Clean Air Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What does on-site gas power cost per megawatt-hour against grid supply? The panel calls it cheap but gives no comparison.",
+    "What baseline lies behind the audience claim that each 5 MW of on-site gas cuts 5,000 metric tons of CO2?",
+    "Which mix of batteries, capacitors and controls will settle as the standard for AI load swings, and who pays for it?",
+    "Would utilities offer tariffs that pay data centers to use their on-site units to support the grid?",
+    "How long will the looser federal approach to air permits last? Williams expects a different picture in two years."
+  ]
+}

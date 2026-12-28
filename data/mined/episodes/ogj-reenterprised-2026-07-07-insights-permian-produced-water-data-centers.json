@@ -1,0 +1,462 @@
+{
+  "episode_id": "ogj-reenterprised-2026-07-07-insights-permian-produced-water-data-centers",
+  "one_liner": "Treated Permian produced water could cool West Texas data centers and data center waste heat could help treat it, but no system has yet proved itself at industrial scale, OGJ's Alex Procyk says.",
+  "summary": "Oil & Gas Journal upstream editor Alex Procyk records a solo episode on using oilfield produced water to cool data centers. The first half is commentary on two newspaper opinion pieces about Texas data centers. He accepts that they are coming but expects far fewer than the permit count suggests, and he wants careful records kept of effects on livestock, air, noise and water. The second half has the substance. A hyperscale site needs one to five million gallons of water a day, and Texas brings up roughly 20 to 23 million barrels of produced water daily, about a billion gallons. The obstacle is salinity, which runs from about 1.5 to five times that of seawater and makes reverse osmosis inefficient and expensive. Researchers at Oklahoma State University and the Hamm Institute are testing a loop in which data center waste heat evaporates the brine, leaving clean water and a concentrate from which lithium and other minerals might be recovered. Western Midstream and four producers have started a second pilot that turns 2,000 barrels a day into about 1,000 barrels of fresh water. Drawing on a white paper from the Produced Water Society, he lists four conditions: standard permits that investors can bank on, treatment shown to work economically at full Permian salinity, new long-term contracts that cross the two industries, and disciplined handling of seismic risk, because the concentrate still has to go somewhere. If these are met, producers with the most water could see it as an advantage in attracting data centers and not only a disposal cost. The framework is the white paper's, and its author is the founder of a company called Badwater Alchemy.",
+  "why_it_matters": "It gives a short checklist for judging claims that Permian data centers will run on oilfield water: permits, treatment cost at full salinity, contract form and brine disposal. The scale gap is large, since the pilot described makes about 1,000 barrels a day while a single hyperscale site needs millions of gallons.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "oil-refined-products",
+    "project-finance-development"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:01:17",
+      "title": "Commentary on Texas data center opinion pieces",
+      "summary": "Procyk weighs claims about livestock harm and Texas exceptionalism and asks for data."
+    },
+    {
+      "at": "00:08:41",
+      "title": "How many data centers will really be built",
+      "summary": "Grid requests near five times the state's record demand include duplicates and projects without financing."
+    },
+    {
+      "at": "00:11:46",
+      "title": "Land and water needs",
+      "summary": "Data centers compete with agriculture for land, and hyperscale sites need millions of gallons a day."
+    },
+    {
+      "at": "00:14:57",
+      "title": "Produced water and its salinity",
+      "summary": "Volumes are large but the water is far saltier than the sea, which defeats conventional reverse osmosis."
+    },
+    {
+      "at": "00:16:12",
+      "title": "Waste heat treatment and pilots",
+      "summary": "A university system would use data center heat, and Western Midstream has a second pilot running."
+    },
+    {
+      "at": "00:21:48",
+      "title": "From waste stream to siting advantage",
+      "summary": "Large water volumes might attract data centers, though concentrated brine still needs disposal."
+    },
+    {
+      "at": "00:22:50",
+      "title": "Four conditions for success",
+      "summary": "Permitting, treatment economics, new contracts and seismic risk decide whether the idea works."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Procyk expects many Texas data centers but not as many as advertised, because grid requests of nearly five times the state's record demand include duplicate applications and projects that may not secure financing or equipment.",
+      "kind": "forecast",
+      "speaker": "Alex Procyk",
+      "at": "00:08:41",
+      "quote": "some companies are submitting multiple grid applications across the state, even though they plan to develop only one project",
+      "concepts": [
+        "Speculative Load",
+        "Duplicate Load Request"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Claims that data center noise harms livestock are so far hearsay: Procyk found no independent study and calls for detailed records on animals, air, water and noise around the sites.",
+      "kind": "opinion",
+      "speaker": "Alex Procyk",
+      "at": "00:04:22",
+      "quote": "the time is now to start keeping detailed records of animal behavior around data centers",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A hyperscale data center requires between one and five million gallons of water a day, and at gigawatt scale the need climbs to tens of millions of gallons a day.",
+      "kind": "number",
+      "speaker": "Alex Procyk",
+      "at": "00:13:49",
+      "quote": "A hyperscale data center requires between one and five million gallons of water per day",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas brings up about 20 to 23 million barrels of produced water a day, roughly one billion gallons, with projections toward 26 million barrels a day by 2030.",
+      "kind": "number",
+      "speaker": "Alex Procyk",
+      "at": "00:13:49",
+      "quote": "Texas alone produces about 20 to 23 million barrels per day of produced water with projections towards 26 million barrels per day by 2030",
+      "concepts": [
+        "Produced Water"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "West Texas produced water carries roughly 45,000 to more than 150,000 milligrams per liter of dissolved solids, about 1.5 to five times the salinity of seawater.",
+      "kind": "number",
+      "speaker": "Alex Procyk",
+      "at": "00:14:57",
+      "quote": "range from roughly 45,000 milligrams per liter to above 150,000 milligrams per liter",
+      "concepts": [
+        "Produced Water"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Reverse osmosis suits much lower salt levels: near 150,000 milligrams per liter desalination runs at about 50% efficiency, with scaling and membrane fouling, unless expensive pretreatment such as thermal evaporation is added.",
+      "kind": "mechanism",
+      "speaker": "Alex Procyk",
+      "at": "00:16:12",
+      "quote": "Reverse osmosis only works for much lower concentrations efficiently unless there is a lot of expensive pretreatment going on",
+      "concepts": [
+        "Produced Water Desalination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nearly all the electricity a data center uses ends up as heat, and that low-grade heat could drive evaporation of produced water, which might make an otherwise uneconomic treatment plant viable.",
+      "kind": "mechanism",
+      "speaker": "Alex Procyk",
+      "at": "00:17:15",
+      "quote": "uses that low grade waste heat to drive evaporation and concentration of produced water, reducing brine volume while generating a clean water stream",
+      "concepts": [
+        "Produced Water Desalination",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The brine left after treatment can be suitable for recovering lithium, salts and rare earth elements; concentrations per gallon are small, but Permian volumes run to billions of gallons.",
+      "kind": "mechanism",
+      "speaker": "Alex Procyk",
+      "at": "00:18:19",
+      "quote": "that concentrated solution is then suitable for downstream mineral recovery where lithium, salts, and rare earth elements can be extracted for profit",
+      "concepts": [
+        "Produced Water Desalination"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Western Midstream, with Chevron, ConocoPhillips, Devon and ExxonMobil, started a second pilot in Reeves County, Texas, designed to turn 2,000 barrels a day of produced water into about 1,000 barrels a day of fresh water.",
+      "kind": "fact",
+      "speaker": "Alex Procyk",
+      "at": "00:20:43",
+      "quote": "The facility is designed to receive 2,000 barrels per day of produced water and produce about 1,000 barrels per day of reclaimed fresh water",
+      "concepts": [
+        "Produced Water Desalination",
+        "Beneficial Reuse of Produced Water"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "No produced water treatment system for this use has been proven at industrial scale or at industrial economics, Procyk cautions.",
+      "kind": "fact",
+      "speaker": "Alex Procyk",
+      "at": "00:21:48",
+      "quote": "None of these systems have been proven at industrial scale",
+      "concepts": [
+        "Produced Water Desalination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center demand could turn large produced water volumes from a disposal burden into a competitive advantage for operators seeking to attract sites.",
+      "kind": "opinion",
+      "speaker": "Alex Procyk",
+      "at": "00:21:48",
+      "quote": "are now looking at that resource as a competitive advantage in the data center siting race rather than a cost of disposal burden",
+      "concepts": [
+        "Beneficial Reuse of Produced Water",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Texas rules for beneficial reuse of produced water exist only in outline, says the white paper Procyk quotes, and the state environmental agency must turn them into standard permits before investors can rely on costs over a 10 to 20 year recovery period.",
+      "kind": "opinion",
+      "speaker": "Alex Procyk",
+      "at": "00:22:50",
+      "quote": "The regulatory framework for produced water beneficial reuse in Texas exists in outline form only.",
+      "concepts": [
+        "Beneficial Reuse of Produced Water",
+        "Project Certainty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The next 12 to 18 months will show which treatment platforms have the throughput, consistency and capital efficiency to make data center reuse competitive across the full Permian salinity range, according to the white paper Procyk quotes.",
+      "kind": "forecast",
+      "speaker": "Alex Procyk",
+      "at": "00:22:50",
+      "quote": "The next 12 to 18 months will determine which platforms can demonstrate the throughput",
+      "concepts": [
+        "Produced Water Desalination"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Treatment does not remove seismic risk: concentrated brine still needs disposal, limits on injection are tightening, and a plan without funded treatment and reuse as a substitute for injection carries an unquantified tail risk, in the argument Procyk takes from the white paper.",
+      "kind": "mechanism",
+      "speaker": "Alex Procyk",
+      "at": "00:24:02",
+      "quote": "The regulatory trajectory is towards tighter disposal restrictions, and these can change on the spot",
+      "concepts": [
+        "Saltwater Disposal Well",
+        "Produced Water"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Supplying data centers with treated oilfield water would need a new contract type, between a disposal contract and a water purchase agreement, with volume commitments over 10 to 20 years.",
+      "kind": "opinion",
+      "speaker": "Alex Procyk",
+      "at": "00:25:11",
+      "quote": "contracts will be some hybrid of produced water disposal contracts and water purchase agreements",
+      "concepts": [
+        "Beneficial Reuse of Produced Water"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Water use of a hyperscale data center",
+      "value": "1 to 5",
+      "unit": "million gallons per day",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Alex Procyk",
+      "at": "00:13:49"
+    },
+    {
+      "metric": "Water use of large non-hyperscale data centers",
+      "value": "up to 88,000",
+      "unit": "gallons per day",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Alex Procyk",
+      "at": "00:12:49"
+    },
+    {
+      "metric": "Data center share of total Texas water use by 2040, from unnamed studies",
+      "value": "3 to 9",
+      "unit": "percent",
+      "as_of": "2040",
+      "region": "Texas",
+      "speaker": "Alex Procyk",
+      "at": "00:13:49"
+    },
+    {
+      "metric": "Texas produced water volume",
+      "value": "20 to 23",
+      "unit": "million barrels per day",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Alex Procyk",
+      "at": "00:13:49"
+    },
+    {
+      "metric": "Projected Texas produced water volume",
+      "value": "26",
+      "unit": "million barrels per day",
+      "as_of": "2030",
+      "region": "Texas",
+      "speaker": "Alex Procyk",
+      "at": "00:13:49"
+    },
+    {
+      "metric": "US produced water from oil and gas operations",
+      "value": "over 900",
+      "unit": "billion gallons per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Alex Procyk",
+      "at": "00:17:15"
+    },
+    {
+      "metric": "Input capacity of the second Western Midstream pilot, yielding about 1,000 barrels a day of fresh water",
+      "value": "2,000",
+      "unit": "barrels per day",
+      "as_of": "2026",
+      "region": "Reeves County, Texas",
+      "speaker": "Alex Procyk",
+      "at": "00:20:43"
+    },
+    {
+      "metric": "Produced water Western Midstream moves through 1,600 miles of pipeline",
+      "value": "3",
+      "unit": "million barrels per day",
+      "as_of": "2026",
+      "region": "West Texas",
+      "speaker": "Alex Procyk",
+      "at": "00:20:43"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Four tracks that must all succeed",
+      "explanation": "Judge the plan to run Permian data centers on produced water by four linked tests: permits at commercial speed, treatment economics at full salinity, contracts that cross both industries, and disciplined seismic risk management. The framework comes from the Produced Water Society white paper Procyk cites.",
+      "speaker": "Alex Procyk",
+      "at": "00:22:50"
+    },
+    {
+      "name": "Two waste streams that can pay for each other",
+      "explanation": "Data centers need to get rid of heat and oil producers need to get rid of water. Where the heat can drive the water treatment, one party's disposal problem becomes the other's input.",
+      "speaker": "Alex Procyk",
+      "at": "00:17:15"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Fewer data centers will be built in Texas than the number of permits and grid requests suggests.",
+      "speaker": "Alex Procyk",
+      "at": "00:08:41",
+      "quote": "not as many data centers will be built as advertised",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Texas data center boom",
+      "position": "Data centers are coming, but success is not automatic for Texas and depends on vigilance, standards and accountability.",
+      "against": "Garrett Foltz's Houston Chronicle piece, which relies on Texas exceptionalism and calls critics Luddites",
+      "speaker": "Alex Procyk",
+      "at": "00:06:28"
+    },
+    {
+      "topic": "Livestock harm from data centers",
+      "position": "The reports are hearsay until someone studies them, although their absence from the literature does not prove there is no effect.",
+      "against": "Clayton Tucker's Houston Chronicle piece, which cites reports of animals harmed by data center noise",
+      "speaker": "Alex Procyk",
+      "at": "00:02:20"
+    }
+  ],
+  "concepts": [
+    "Produced Water",
+    "Produced Water Desalination",
+    "Beneficial Reuse of Produced Water",
+    "Saltwater Disposal Well",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Speculative Load",
+    "Duplicate Load Request",
+    "Project Certainty"
+  ],
+  "new_concepts": [
+    {
+      "name": "Produced Water",
+      "definition": "Very salty water that comes to the surface with oil and gas and must be injected underground, recycled or treated.",
+      "aliases": [
+        "oilfield produced water",
+        "oilfield wastewater"
+      ]
+    },
+    {
+      "name": "Produced Water Desalination",
+      "definition": "Removing salts and contaminants from produced water to make usable clean water, leaving a concentrated brine stream for disposal or mineral recovery.",
+      "aliases": [
+        "produced water treatment"
+      ]
+    },
+    {
+      "name": "Beneficial Reuse of Produced Water",
+      "definition": "Using treated produced water outside the oilfield, as for data center cooling or agriculture, instead of injecting it.",
+      "aliases": [
+        "beneficial reuse"
+      ]
+    },
+    {
+      "name": "Saltwater Disposal Well",
+      "definition": "A well that injects produced water or concentrated brine underground for permanent disposal, a practice restricted where it is linked to earthquakes.",
+      "aliases": [
+        "SWD",
+        "saltwater disposal"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Permian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Railroad Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Commission on Environmental Quality",
+      "kind": "agency"
+    },
+    {
+      "name": "Western Midstream Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Chevron Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "ConocoPhillips",
+      "kind": "company"
+    },
+    {
+      "name": "Devon Energy",
+      "kind": "company"
+    },
+    {
+      "name": "ExxonMobil",
+      "kind": "company"
+    },
+    {
+      "name": "Produced Water Society",
+      "kind": "organization"
+    },
+    {
+      "name": "Hamm Institute for American Energy",
+      "kind": "organization"
+    },
+    {
+      "name": "Oklahoma State University",
+      "kind": "organization"
+    },
+    {
+      "name": "Alex Procyk",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "The Permian's Next Boom Has a Water Problem",
+      "author": "Founder of Badwater Alchemy (called Raj on air), for the Produced Water Society",
+      "at": "00:14:57"
+    },
+    {
+      "kind": "other",
+      "title": "Don't Sacrifice Texans to Greedy AI Tech Barons, Houston Chronicle, June 14, 2026",
+      "author": "Clayton Tucker",
+      "at": "00:02:20"
+    },
+    {
+      "kind": "other",
+      "title": "Data Centers Can Power Texas's Next Boom, Houston Chronicle, June 14, 2026",
+      "author": "Garrett Foltz",
+      "at": "00:05:22"
+    },
+    {
+      "kind": "podcast",
+      "title": "Insights: Produced water in the Permian basin, Parts I and II",
+      "author": "Oil & Gas Journal",
+      "at": "00:01:17"
+    }
+  ],
+  "open_questions": [
+    "What does treatment cost per barrel at 150,000 milligrams per liter once it runs at commercial scale?",
+    "How much of a hyperscale site's cooling demand could its own waste heat supply through produced water treatment?",
+    "Procyk gives US data center electricity use as over 75 billion kWh a year. Which year and source is that, and does it match current federal estimates?",
+    "Where would the concentrated brine go if disposal wells near data centers are restricted because of earthquakes?",
+    "When will the Texas Commission on Environmental Quality set a standard permit for beneficial reuse of produced water?"
+  ]
+}

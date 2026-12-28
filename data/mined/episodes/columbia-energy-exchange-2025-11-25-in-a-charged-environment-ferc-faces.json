@@ -1,0 +1,616 @@
+{
+  "episode_id": "columbia-energy-exchange-2025-11-25-in-a-charged-environment-ferc-faces",
+  "one_liner": "Former FERC chairman Neil Chatterjee argues that the AI race and lower power bills conflict unless both parties accept gas, renewables and demand-side resources, and that FERC must stay independent.",
+  "summary": "Neil Chatterjee, twice FERC chairman and once known as Mitch McConnell's coal guy, now advises and invests in energy firms and handles government affairs at Palmetto, a residential solar company. He tells Jason Bordoff that President Trump promised both to win the AI race and to cut power bills, and that the two goals clash unless each side gives something up: the left must accept new gas, the right must accept renewables, storage and demand-side tools. He faults both administrations. In his account Biden-era market changes suppressed capacity prices and sped up gas peaker retirements, and since July 2025 Republicans have moved from ending subsidies to punishing renewables. For data centers, he supports behind-the-meter supply but separates two problems. Cost shifting can be negotiated; reliability is harder, because on the hottest day power may go to a data center instead of homes. New infrastructure needs Congress, since FERC lacks the authority to act alone, and cost allocation is harder than siting because customers in the middle state get little visible benefit. He doubts a deal is possible under one-party control and thinks it may take a data center moving abroad to force one. FERC's staggered terms and party balance have kept it steadier than the EPA, and he worries that new chair Laura Swett will have to clear decisions with the White House. Existing coal is worth keeping but adds nothing new, gas turbines are largely sold out through 2032, and advanced nuclear is about a decade away. That leaves solar, storage, gas peakers and demand-side savings, which favors the industry he works in.",
+  "why_it_matters": "A Republican former regulator gives a clear map of where federal power policy is stuck: cost allocation, one-party control and White House review of FERC. It also shows how he ties the case for rooftop solar and virtual power plants to AI demand. His forecasts line up with his job at Palmetto and should be read that way.",
+  "signal": 3,
+  "pillars": [
+    "regulation-institutions",
+    "demand-load-growth",
+    "transmission-interconnection",
+    "retail-affordability",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Neil Chatterjee",
+      "role": "Former FERC chairman; Distinguished Visiting Fellow; Chief Government Affairs Officer at Palmetto",
+      "org": "Center on Global Energy Policy, Columbia University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:13",
+      "title": "From McConnell's coal guy to FERC chair",
+      "summary": "Chatterjee describes his change of view on climate and his effort to act independently."
+    },
+    {
+      "at": "00:00:18",
+      "title": "Breaking the red and blue energy split",
+      "summary": "Manchin's red supply for blue demand, and the conflict between the AI race and lower bills."
+    },
+    {
+      "at": "00:00:22",
+      "title": "How the IRA became partisan",
+      "summary": "Reconciliation and celebration turned tax incentives into a target, and each administration overreached."
+    },
+    {
+      "at": "00:00:31",
+      "title": "Make energy policy boring",
+      "summary": "Flat demand let politics into technical decisions; he wants engineers and economists back in charge."
+    },
+    {
+      "at": "00:00:34",
+      "title": "Powering data centers",
+      "summary": "Queue delays, behind-the-meter supply, cost shifting, and the risk to homes on the few hardest days."
+    },
+    {
+      "at": "00:00:40",
+      "title": "Permitting and who pays",
+      "summary": "Why siting and especially cost allocation need a federal deal, and what might finally force one."
+    },
+    {
+      "at": "00:00:48",
+      "title": "Stability and FERC's independence",
+      "summary": "Policy swings hurt investment; he fears White House clearance of FERC decisions."
+    },
+    {
+      "at": "00:00:54",
+      "title": "FERC's staff",
+      "summary": "He is not worried by the hiring freeze or falling head count, given the quality of applicants."
+    },
+    {
+      "at": "00:00:56",
+      "title": "Coal, gas, nuclear and what can be added",
+      "summary": "Keeping old plants is acceptable but not additive; new supply comes from solar, storage, peakers and demand-side savings."
+    },
+    {
+      "at": "00:01:02",
+      "title": "The grid in ten years",
+      "summary": "A more distributed system, helped by FERC Orders 841 and 2222 and by rising prices."
+    }
+  ],
+  "claims": [
+    {
+      "text": "President Trump's two energy promises, winning the AI race and cutting electricity costs, conflict with each other unless Republicans and Democrats both drop their partisan positions on which resources to build.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:18",
+      "quote": "Those two goals are seemingly antithetical unless you bust out of your partisan political corners",
+      "concepts": [
+        "Load Growth",
+        "Energy Affordability",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities have resisted demand response, efficiency, virtual power plants and grid-enhancing technologies because they cannot earn on them through rate base, and conservatives historically opposed these tools as a result.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:18",
+      "quote": "Things that conservatives have historically opposed because utilities have resisted these things because they can't recapture their value in rate base",
+      "concepts": [
+        "Rate Base",
+        "Demand Response",
+        "Virtual Power Plant",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Clean energy tax incentives partly survived the 2025 One Big Beautiful Bill Act because Joe Manchin designed the IRA so that red states and districts would benefit from supplying clean power to blue-state demand.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:18",
+      "quote": "a lot of the critical ones were maintained because Manchin was right to tee up that red state supplied blue state demand paradigm",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee thinks 12 to 24 Republican senators might have supported the IRA's tax incentives if Democrats had not passed it through budget reconciliation, which is built to bypass the minority.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:22",
+      "quote": "I think you would've had a dozen to two dozen Republicans in the Senate that might've supported that",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Chatterjee says market design changes in the Biden years suppressed capacity prices and sped up retirement of fossil plants, mainly gas peakers, which left the system short of capacity as demand surged.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:26",
+      "quote": "there were steps taken in market reform design methodology to suppress capacity prices to accelerate the retirement of existing fossil generation, mainly gas peaker plants",
+      "concepts": [
+        "Capacity Market",
+        "Resource Adequacy"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "After July 2025 Republican policy went from ending renewable subsidies to punitive steps against renewables, which Chatterjee, a Republican who works in solar, calls as damaging as the capacity price suppression he blames on Biden.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:26",
+      "quote": "we've gone since July 4th from renewables shouldn't be subsidized to now outright punitive steps against renewables",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "New front-of-the-meter generation cannot meet data center timelines because interconnection queues in some US regions mean a three to seven year wait.",
+      "kind": "number",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:34",
+      "quote": "interconnection queues in some regions of this country, enough three to seven year wait",
+      "concepts": [
+        "Interconnection Queue",
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Moving existing generation behind the meter for a data center removes scarce capacity from the market and spreads higher prices over fewer ratepayers, a cost problem that Chatterjee thinks can be solved through cost allocation.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:34",
+      "quote": "you take that power out of the market, you're now spreading even higher prices out over even fewer rate payers",
+      "concepts": [
+        "Co-Location",
+        "Cost Shifting",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The larger risk of approving many behind-the-meter data center deals is to resource adequacy: Chatterjee worries that on the hottest day a grid operator would serve a 24/7 data center before household air conditioning.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:34",
+      "quote": "The bigger challenge is around resource adequacy, around reliability",
+      "concepts": [
+        "Co-Location",
+        "Resource Adequacy",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC cannot fix siting and permitting on its own, because the Federal Power Act and Natural Gas Act do not give it the tools, so permitting reform needs federal legislation.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:40",
+      "quote": "FERC doesn't have the tools under the Federal Power Act and the Natural Gas Act to do this unilaterally",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Cost allocation is a harder barrier to interstate transmission than siting, because ratepayers in a state the line only crosses would pay for relief from congestion while getting neither its generation nor its power.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:40",
+      "quote": "you'll benefit neither from the generation nor the consumption of this power, we're going to build a transmission line through your backyard that you don't want and we're going to make you pay for it",
+      "concepts": [
+        "Transmission Cost Allocation",
+        "Transmission Congestion"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "State regulators privately asked Chatterjee, while he was at FERC, to overrule them on transmission lines so that they could avoid the local backlash of approving the lines themselves.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:40",
+      "quote": "We would love it if FERC would overrule us and just roll over us. That's the only way we can get this transmission line built",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chatterjee doubts bipartisan permitting reform can pass under one-party control of government and fears it needs divided government, because neither party will end the Senate filibuster for it.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:40",
+      "quote": "when you have one party control of government, whether it's all Democrats or all Republicans, they're not willing to make the necessary compromises",
+      "concepts": [
+        "Permitting Reform"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC has been steadier than the EPA, whose rules reversed with each administration, because FERC has up to five members on staggered five-year terms with no more than three from one party.",
+      "kind": "mechanism",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:51",
+      "quote": "has five members. No more than three that can come from one political party and all five members serve staggered, independent five-year terms",
+      "concepts": [
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chatterjee fears that new FERC chairwoman Laura Swett will have to clear decisions through OIRA and OMB, which would make her in effect an administration staffer, and says Mark Christie was not renominated because he would not bend the knee.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:51",
+      "quote": "What I worry about is that she's going to have to clear every decision through OIRA and OMB",
+      "concepts": [
+        "Independent Regulatory Agency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long-lived fossil assets approved on the politics of 2025 could be stranded if leadership changes in 2029, just as clean energy investors should not sell in panic now, Chatterjee tells both sides.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:48",
+      "quote": "if you get a change in policy and political leadership in 2029, you may wind up with a bunch of stranded assets",
+      "concepts": [
+        "Stranded Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas turbines are largely sold out through 2032 and new gas plants are probably not online before 2029, while advanced nuclear is probably a decade away, by Chatterjee's estimate.",
+      "kind": "forecast",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:56",
+      "quote": "I think gas is largely sold out through 2032, and because of supply chain constraints, we're probably not going to see new gas online before 2029",
+      "concepts": [
+        "Slot Reservation Agreement",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Keeping existing coal, nuclear and hydro plants open helps but adds no new supply; Chatterjee expects new megawatts to come from solar with storage, gas peakers for balance, and demand-side savings.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:56",
+      "quote": "In my view, it's solar plus storage with gas peakers to balance the grid, and then negawatts like demand response",
+      "concepts": [
+        "Load Growth",
+        "Demand Response",
+        "Virtual Power Plant",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coal plants that DOE stopped from retiring in 2025 were dispatched during the summer heatwave, which Chatterjee says validated the intervention, though he agrees that it amounts to a coal subsidy.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:56",
+      "quote": "those plants actually wound up being dispatched during the summer heatwave, which I think validated DOE's approach",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC Orders 841 and 2222 let storage and aggregated distributed resources be paid for capacity, energy and ancillary services, but Chatterjee, who pushed them as a commissioner, admits rollout is taking longer than he hoped.",
+      "kind": "fact",
+      "speaker": "Neil Chatterjee",
+      "at": "00:01:02",
+      "quote": "It's taking a little bit longer than I would've hoped at the time that I promulgated these rules",
+      "concepts": [
+        "Distributed Energy Resource",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chatterjee is confident that the US grid will be far more distributed by 2030 to 2035, as AI-driven demand raises prices and drives deployment of aggregated distributed resources; he works for a residential solar company.",
+      "kind": "forecast",
+      "speaker": "Neil Chatterjee",
+      "at": "00:01:02",
+      "quote": "I am confident that by 2030, 2035, we are going to have a very, very different looking grid",
+      "concepts": [
+        "Distributed Energy Resource",
+        "DER Aggregation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "AI could shorten interconnection queues by helping to carry out the studies that hold back generation that is ready to be deployed, Chatterjee suggests.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:34",
+      "quote": "I actually think that's one area where AI can help us in doing some of the key and critical interconnection studies",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Northern Virginia residents accept data centers because local tax benefits are visible, but Chatterjee expects anger if homes lose cooling or heat on the hardest days, more than over higher bills.",
+      "kind": "opinion",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:34",
+      "quote": "Where the pitchforks will come out is when we don't have air conditioning on the hottest day of summer",
+      "concepts": [
+        "Data Center",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Interconnection queue wait in some regions",
+      "value": "3 to 7",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:34"
+    },
+    {
+      "metric": "Days a year that most worried him as FERC chair (three hottest, three coldest)",
+      "value": "6",
+      "unit": "days/year",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:34"
+    },
+    {
+      "metric": "Year through which gas turbines are largely sold out",
+      "value": "2032",
+      "unit": "year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:56"
+    },
+    {
+      "metric": "Earliest year new gas generation is likely online",
+      "value": "2029",
+      "unit": "year",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:56"
+    },
+    {
+      "metric": "Time until advanced nuclear comes online",
+      "value": "probably 10",
+      "unit": "years",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:56"
+    },
+    {
+      "metric": "FERC commissioners at full strength (no more than three from one party)",
+      "value": "5",
+      "unit": "members",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:51"
+    },
+    {
+      "metric": "Republican senators who might have backed the IRA outside reconciliation (his guess)",
+      "value": "12 to 24",
+      "unit": "senators",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:22"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "State A, state B, state C",
+      "explanation": "Test any interstate line by asking what the state in the middle gets. State A sells the power, state C uses it, and state B hosts and helps pay for a line whose benefit, less congestion, is real but hard to see. If B has no reason to agree, the line stalls.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:40"
+    },
+    {
+      "name": "New electrons against kept electrons",
+      "explanation": "Separate measures that keep existing supply from those that add supply. Delaying a retirement prevents a loss but does not meet new demand, so a plan built only on keeping old plants cannot cover load growth.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:56"
+    },
+    {
+      "name": "Boring policy is good policy",
+      "explanation": "When demand was flat, politicians, executives and celebrities could influence technical questions such as resource adequacy at little cost. Under rising demand those choices should return to engineers and economists.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:31"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "New US gas generation will probably not come online before 2029.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:56",
+      "quote": "we're probably not going to see new gas online before 2029",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "By 2029 or 2030 electricity prices will be high enough that US homeowners will not need a subsidy or tax incentive to install rooftop solar.",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:59",
+      "quote": "I think resi solar come 2029, 2030 when prices unfortunately are going to be so high for consumers, consumers won't need a subsidy or a tax incentive",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Climate limits and all of the above",
+      "position": "Engineers can meet AI demand affordably and reliably without backsliding on decarbonization if politics steps aside.",
+      "against": "The view, put to him by Bordoff, that carbon limits are themselves a math problem that current fossil fuel use cannot satisfy",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:31"
+    },
+    {
+      "topic": "Subsidizing coal while opposing renewable subsidies",
+      "position": "Out-of-market support is never ideal, but if government keeps coal open for the surge it should not also pull permits for nearly built renewables.",
+      "against": "Trump administration policy that supports coal and blocks renewable projects",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:59"
+    },
+    {
+      "topic": "FERC staffing",
+      "position": "Efficiency gains and turnover are manageable because the agency attracts highly qualified people.",
+      "against": "Bordoff's concern about the hiring freeze and loss of key staff",
+      "speaker": "Neil Chatterjee",
+      "at": "00:00:54"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Energy Affordability",
+    "Data Center",
+    "Rate Base",
+    "Demand Response",
+    "Virtual Power Plant",
+    "Grid-Enhancing Technology",
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Capacity Market",
+    "Resource Adequacy",
+    "Interconnection Queue",
+    "Speed to Power",
+    "Co-Location",
+    "Cost Shifting",
+    "Permitting Reform",
+    "Transmission Cost Allocation",
+    "Transmission Congestion",
+    "Independent Regulatory Agency",
+    "Stranded Cost",
+    "Slot Reservation Agreement",
+    "Combined-Cycle Gas Turbine",
+    "Planned Coal Retirement",
+    "Distributed Energy Resource",
+    "DER Aggregation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to federal or state law that shorten or simplify the approvals needed to build energy infrastructure such as pipelines and transmission lines.",
+      "aliases": [
+        "federal permitting reform",
+        "infrastructure permitting reform"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Neil Chatterjee",
+      "kind": "person"
+    },
+    {
+      "name": "Jason Bordoff",
+      "kind": "person"
+    },
+    {
+      "name": "Laura Swett",
+      "kind": "person"
+    },
+    {
+      "name": "Mark Christie",
+      "kind": "person"
+    },
+    {
+      "name": "Joe Manchin",
+      "kind": "person"
+    },
+    {
+      "name": "Mitch McConnell",
+      "kind": "person"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Center on Global Energy Policy",
+      "kind": "organization"
+    },
+    {
+      "name": "Palmetto",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Information and Regulatory Affairs",
+      "kind": "agency"
+    },
+    {
+      "name": "Office of Management and Budget",
+      "kind": "agency"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "Natural Gas Act",
+      "kind": "law"
+    },
+    {
+      "name": "National Environmental Policy Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 841",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "Seven County Infrastructure Coalition v. Eagle County",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Breakneck",
+      "author": "Dan Wang",
+      "at": "00:00:33"
+    }
+  ],
+  "open_questions": [
+    "Which FERC decisions does Chatterjee have in mind when he says market design changes suppressed capacity prices and drove peaker retirements?",
+    "Will Laura Swett's FERC submit decisions to OIRA and OMB, and what would that change in practice?",
+    "How would curtailment priority between data centers and homes actually be set on a peak day when load is served behind the meter?",
+    "Is a data center moving abroad a real trigger for permitting reform, given Bordoff's point that hyperscalers already build many of them overseas?",
+    "What did the coal plants kept open by DOE in 2025 cost customers for the hours they were dispatched?"
+  ]
+}

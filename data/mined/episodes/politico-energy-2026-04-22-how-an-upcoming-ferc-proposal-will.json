@@ -1,0 +1,271 @@
+{
+  "episode_id": "politico-energy-2026-04-22-how-an-upcoming-ferc-proposal-will",
+  "one_liner": "Before FERC's large load proposal, A.J. Camacho explains two open questions: whether federal rules should replace state control of data center connections, and whether data centers should pay for all upgrades they request.",
+  "summary": "Nirmal Mulaikal asks E&E News reporter A.J. Camacho what to expect from a FERC proposal, due within weeks, on connecting data centers to the grid. Camacho traces it to October 2025, when Energy Secretary Chris Wright asked FERC for new rules because the administration treats AI as a national security priority and worries, with tech companies, that connections are too slow. He repeats that nobody knows what FERC will do: it could accept the request, reject it or land anywhere between, though many read Chairman Laura Swett's remarks about pushing jurisdiction to its limits as a sign she will act. Two questions stand out. The first is federalism. States have always regulated end-use customers and the law is unclear, so a federal takeover may be challenged in court and leave years of uncertainty, which would defeat the aim of speed; in its favor, one framework would give developers similar rules everywhere. The second is who pays. Grid costs have been socialized for decades, while Wright wants large loads to pay for every upgrade they request. Many see that as a win-win. The counterargument is that a utility paid by one customer may build straight to that customer and not plan for later ones, which could cost more and, some argue, raise blackout risk. Camacho says there is little concrete evidence for that so far. The episode ends with news that President Trump used the Defense Production Act for grid, gas, coal and petroleum projects.",
+  "why_it_matters": "It sets out the trade-off in plain terms before the rule came out: federal preemption, meant to speed connections, may bring years of litigation, and charging data centers for upgrades may protect bills but, some argue, distort network planning. It is a preview by a reporter with no inside knowledge of the draft, so it should be replaced by FERC's actual text where that is available.",
+  "signal": 2,
+  "pillars": [
+    "regulation-institutions",
+    "transmission-interconnection",
+    "demand-load-growth",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "A.J. Camacho",
+      "role": "Reporter",
+      "org": "POLITICO's E&E News"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:14",
+      "title": "Why the Energy Department asked",
+      "summary": "The administration wants data centers connected faster and asked FERC for a national framework in October 2025."
+    },
+    {
+      "at": "00:04:29",
+      "title": "What FERC might do",
+      "summary": "Nothing is known, though the chairman's comments suggest to many that she will push jurisdiction."
+    },
+    {
+      "at": "00:06:35",
+      "title": "Federal or state control",
+      "summary": "States have always regulated end users, so a takeover invites legal challenge and delay."
+    },
+    {
+      "at": "00:08:38",
+      "title": "Who pays for upgrades",
+      "summary": "Wright wants large loads to pay in full; critics fear a network planned around those who can pay."
+    },
+    {
+      "at": "00:12:02",
+      "title": "Stakes for industry and consumers",
+      "summary": "The rule could move data centers by months or years, and effects on bills depend on details."
+    },
+    {
+      "at": "00:13:11",
+      "title": "Defense Production Act news",
+      "summary": "The president signed determinations covering the grid, gas, LNG, coal and petroleum."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Energy Secretary Chris Wright asked FERC in October 2025 to write a national framework so that data centers and other large loads can connect to the grid faster, on the premise that AI is a national security priority.",
+      "kind": "fact",
+      "speaker": "A.J. Camacho",
+      "at": "00:03:15",
+      "quote": "we need you guys to make a new set of rules, a new framework to make sure that these data centers and other facilities that require a large amount of electricity can get on the grid faster",
+      "concepts": [
+        "Large Load Interconnection",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In April 2026 a US data center connects by applying to the local utility under rules set by state regulators, with only a minor federal role and no overall federal framework.",
+      "kind": "fact",
+      "speaker": "A.J. Camacho",
+      "at": "00:04:29",
+      "quote": "the utility will follow rules that were laid down by the state's regulators",
+      "concepts": [
+        "Large Load Interconnection",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC has never regulated end-use customers the way Wright's request implies; states have always done it, some argue the law requires that, and Camacho calls the law a little unclear.",
+      "kind": "mechanism",
+      "speaker": "A.J. Camacho",
+      "at": "00:06:35",
+      "quote": "This issue of regulating end use customers has always been a state thing",
+      "concepts": [
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A federal takeover of data center connections could slow them down, because a legally uncertain rule may be challenged in court and not take effect for years.",
+      "kind": "mechanism",
+      "speaker": "A.J. Camacho",
+      "at": "00:07:38",
+      "quote": "this rule might not go into effect for years because it might be challenged in courts",
+      "concepts": [
+        "Federal-State Jurisdictional Divide",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A national framework for large loads would give developers more certainty, since the rules in one state would be similar to those in another.",
+      "kind": "mechanism",
+      "speaker": "A.J. Camacho",
+      "at": "00:07:38",
+      "quote": "when you get a more centralized system, it does in some ways create more confidence and stability",
+      "concepts": [
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US grid connection costs have for decades been spread across the network, so a new building does not pay every cost of its own connection; Wright wants large loads to pay for all upgrades they request.",
+      "kind": "mechanism",
+      "speaker": "A.J. Camacho",
+      "at": "00:09:50",
+      "quote": "Secretary Wright wants the commission to make these large loads, these data centers pay for all of the upgrades that they are requesting",
+      "concepts": [
+        "Participant Funding",
+        "Cost Causation",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Making data centers pay for their own upgrades may lead a utility to build directly to the paying customer and not to the wider area, so serving later customers such as apartment buildings would be less efficient.",
+      "kind": "mechanism",
+      "speaker": "A.J. Camacho",
+      "at": "00:10:57",
+      "quote": "if the data center is paying you and not the apartment building, then maybe you're just going to build it directly for the data center",
+      "concepts": [
+        "Participant Funding",
+        "Cost Causation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Some critics argue that a grid planned around high-paying data centers could raise the chance of blackouts, but Camacho says there is little concrete evidence and much of it is theory.",
+      "kind": "opinion",
+      "speaker": "A.J. Camacho",
+      "at": "00:13:11",
+      "quote": "there's not a lot of concrete evidence that that type of stuff is going to happen",
+      "concepts": [
+        "Participant Funding"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Whether other customers currently pay for data center connections is disputed, according to Camacho, who declines to state how it works in practice and describes only the traditional theory.",
+      "kind": "fact",
+      "speaker": "A.J. Camacho",
+      "at": "00:08:38",
+      "quote": "there is some disputed evidence about whether the interconnection of data centers to the grid is being paid for by others",
+      "concepts": [
+        "Cost Shifting",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC Chairman Laura Swett said in April 2026 that she is willing to push the commission's jurisdiction to its limits, which many took as a sign that FERC would do what Wright asked, though nothing was confirmed.",
+      "kind": "fact",
+      "speaker": "A.J. Camacho",
+      "at": "00:04:29",
+      "quote": "she's willing to push FERC jurisdiction to its limits",
+      "concepts": [
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "President Trump signed Defense Production Act determinations in April 2026 to strengthen federal funding for energy projects, covering the power grid, natural gas, LNG, coal and domestic petroleum.",
+      "kind": "fact",
+      "speaker": "Nirmal Mulaikal",
+      "at": "00:13:11",
+      "quote": "President Donald Trump invoked the Defense Production Act on Monday to strengthen federal funding for a host of energy projects",
+      "concepts": [],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Electricity needed by some data centers, compared with hundreds of thousands of US homes",
+      "value": "hundreds",
+      "unit": "MW",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "A.J. Camacho",
+      "at": "00:03:15"
+    },
+    {
+      "metric": "Average home's power use at any given time",
+      "value": "1/800",
+      "unit": "MW",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "A.J. Camacho",
+      "at": "00:08:38"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Speed against legal certainty",
+      "explanation": "A bold rule can be slower than a modest one. If the authority behind it is unclear, litigation adds the delay the rule was meant to remove, so judge a proposal by when it can take effect, not when it is issued.",
+      "speaker": "A.J. Camacho",
+      "at": "00:07:38"
+    },
+    {
+      "name": "Who pays shapes what gets built",
+      "explanation": "Cost allocation is also a planning rule. When everyone pays, planners look for the network that serves all at least cost; when one customer pays, the shortest line to that customer can win.",
+      "speaker": "A.J. Camacho",
+      "at": "00:10:57"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Full payment of upgrades by large loads",
+      "position": "Participant payment may favor those who can afford it and lead to a less efficient network, as some people argue.",
+      "against": "Secretary Wright and many others who see payment by the data center as a win-win for other customers",
+      "speaker": "A.J. Camacho",
+      "at": "00:09:50"
+    }
+  ],
+  "concepts": [
+    "Large Load Interconnection",
+    "Data Center",
+    "Federal-State Jurisdictional Divide",
+    "Participant Funding",
+    "Cost Causation",
+    "Cost Shifting",
+    "Large Load Rate Impact"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Large Load Interconnection Rulemaking",
+      "kind": "law"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Laura Swett",
+      "kind": "person"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    },
+    {
+      "name": "Defense Production Act",
+      "kind": "law"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Will FERC claim authority over the connection of end-use customers, and would courts uphold it?",
+    "What size threshold will define a large load?",
+    "Is there measured evidence that other customers already pay for data center connections?",
+    "Can large loads pay for their upgrades while planners still design the network for later customers?"
+  ]
+}

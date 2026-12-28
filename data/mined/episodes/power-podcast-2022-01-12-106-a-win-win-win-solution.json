@@ -1,0 +1,275 @@
+{
+  "episode_id": "power-podcast-2022-01-12-106-a-win-win-win-solution",
+  "one_liner": "Voltus CEO Gregg Dixon explains why customers with batteries, generators or flexible load need an aggregator: wholesale markets want these resources, but almost no customer can take on the complexity of joining alone.",
+  "summary": "Gregg Dixon, co-founder and CEO of Voltus, explains his company's business to Aaron Larson of POWER magazine. He compares Voltus to Airbnb: it finds underused distributed energy resources behind customer meters and sells their services in wholesale power markets. Such resources come in four types: demand response, distributed generation, storage and efficiency. Customers are mainly large commercial and industrial users, though he says anything from a car in a garage to a steel mill can be aggregated. Market operators once could only call power stations when demand rose; now they can also lower demand, and to a certain extent do not care which they use. As an example he describes cutting consumption in Nevada to help CAISO balance the West through its energy imbalance market. Each resource has its own limits: a battery must charge, and a cold store can cut its use for four to eight hours. The market decides which service each one provides, from capacity to price response to fast reserves. Asked if customers could do this themselves, he says virtually none could, because joining a market means financial assurance, scheduling, dispatch, settlement and tariff compliance, and an operator such as PJM cannot recruit millions of small sites. He stresses that customers do not buy these assets for market income. A retailer such as Walmart invests in backup power or car charging for its own reasons, and market revenue is a side gig that strengthens the case. He closes with rising blackout risk and says the business needs no subsidies.",
+  "why_it_matters": "The side gig point is the useful one: forecasts of distributed resources should start from customers' own reasons to invest, with market revenue as a supplement. The episode is a vendor's pitch. Dixon's retention, satisfaction and savings figures are his own, and nobody on air asks about payment levels, measurement of performance, or how often such resources fail to deliver.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "wholesale-design",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Gregg Dixon",
+      "role": "Co-founder and CEO",
+      "org": "Voltus"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "What Voltus does",
+      "summary": "An aggregator that connects underused customer assets to wholesale markets, compared with Airbnb."
+    },
+    {
+      "at": "00:03:15",
+      "title": "Selling across state lines",
+      "summary": "Load cuts in Nevada can serve CAISO through the Western energy imbalance market."
+    },
+    {
+      "at": "00:05:39",
+      "title": "Who the customers are",
+      "summary": "Large commercial and industrial users with storage, generators, flexible load or car charging."
+    },
+    {
+      "at": "00:08:58",
+      "title": "Matching resources to services",
+      "summary": "Operating limits and economics decide which asset supplies capacity, price response or fast reserves."
+    },
+    {
+      "at": "00:12:03",
+      "title": "Why customers do not do it alone",
+      "summary": "Market participation needs financial assurance, scheduling, settlement and compliance work."
+    },
+    {
+      "at": "00:14:21",
+      "title": "The side gig argument",
+      "summary": "Customers invest for business continuity or to attract shoppers; market income improves the case."
+    },
+    {
+      "at": "00:19:08",
+      "title": "Blackouts and policy",
+      "summary": "Dixon says outages are more frequent and that the model works without subsidies and with support from FERC Order 2222."
+    }
+  ],
+  "claims": [
+    {
+      "text": "An aggregator such as Voltus earns its place by finding underused distributed energy resources behind customer meters and selling their services to wholesale power markets that need them.",
+      "kind": "mechanism",
+      "speaker": "Gregg Dixon",
+      "at": "00:01:00",
+      "quote": "We connect those underutilized distributed energy resources, typically behind uh customer meters, to those wholesale power markets",
+      "concepts": ["DER Aggregation", "Distributed Energy Resource", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "Behind-the-meter resources in Nevada can help CAISO balance the wider Western grid, because Nevada is part of the energy imbalance market that CAISO operates.",
+      "kind": "mechanism",
+      "speaker": "Gregg Dixon",
+      "at": "00:04:28",
+      "quote": "because Nevada is part of the energy imbalance market operated by CAISO",
+      "concepts": ["DER Aggregation", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wholesale market operators are, to a certain extent, indifferent between more generation and less consumption, because both serve their goal of balancing supply and demand.",
+      "kind": "mechanism",
+      "speaker": "Gregg Dixon",
+      "at": "00:04:28",
+      "quote": "they're indifferent to a certain extent whether you inject power onto the grid through, say, traditional power generation, or you curtail electricity",
+      "concepts": ["Demand Response", "Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Market operators once had only power stations to balance the grid; now they can also lower demand by dispatching resources behind customer meters.",
+      "kind": "mechanism",
+      "speaker": "Gregg Dixon",
+      "at": "00:05:39",
+      "quote": "They can reduce demand by dispatching distributed energy resources behind a meter and therefore reducing the burden on the grid",
+      "concepts": ["Demand Response", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Voltus works mainly with large commercial and industrial energy users, such as data centers, hospitals and cold stores, not mainly with homeowners.",
+      "kind": "fact",
+      "speaker": "Gregg Dixon",
+      "at": "00:06:42",
+      "quote": "The core of our business tends to be commercial and industrial energy consumers, large energy consumers",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "Distributed energy resources fall into four types, which Dixon attributes to FERC: demand response, distributed generation, energy storage and energy efficiency.",
+      "kind": "fact",
+      "speaker": "Gregg Dixon",
+      "at": "00:07:51",
+      "quote": "You've got demand response, distributed generation, energy storage, and energy efficiency",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A cold storage warehouse works like a battery: its frozen mass lets it cut the power used for chilling for four, six or even eight hours.",
+      "kind": "mechanism",
+      "speaker": "Gregg Dixon",
+      "at": "00:09:59",
+      "quote": "gives it four hours or six hours or even eight hours of dis dispatch capability",
+      "concepts": ["Load Flexibility", "Storage Duration"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed resources can sell wholesale markets three kinds of service: capacity, a response to high energy prices, and ancillary services such as fast operating reserves or frequency regulation.",
+      "kind": "mechanism",
+      "speaker": "Gregg Dixon",
+      "at": "00:11:01",
+      "quote": "deliver what are known as ancillary services, quick response operating reserves or frequency regulation",
+      "concepts": ["Ancillary Service", "Operating Reserve", "Frequency Regulation", "Economic Demand Response"],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM deals with a few thousand supply-side generators and cannot itself recruit and equip millions of small resources, so it relies on aggregators.",
+      "kind": "mechanism",
+      "speaker": "Gregg Dixon",
+      "at": "00:12:03",
+      "quote": "there are only a few thousand supply side generators that operate in that market",
+      "concepts": ["DER Aggregation", "Curtailment Service Provider"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even the largest energy users rarely join a wholesale market alone, because it means financial assurance, scheduling, dispatch, settlement and compliance with transmission tariffs; Dixon, who sells the service, says virtually none could.",
+      "kind": "mechanism",
+      "speaker": "Gregg Dixon",
+      "at": "00:13:13",
+      "quote": "There's really a mind-boggling amount of complexity that needs to be addressed",
+      "concepts": ["Curtailment Service Provider", "Open Access Transmission Tariff"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large energy users do not buy batteries, generators or chargers to earn market income; they buy them for business continuity or to attract customers, and market revenue strengthens that case.",
+      "kind": "mechanism",
+      "speaker": "Gregg Dixon",
+      "at": "00:15:25",
+      "quote": "the side gig value of doing that makes the primary use business case a whole lot stronger",
+      "concepts": ["Distributed Energy Resource", "Revenue Stacking"],
+      "confidence": "high"
+    },
+    {
+      "text": "Voltus claims more than 100% customer retention, meaning that customers more often than not expand their contracts at renewal, and a net promoter score of about 55; both figures come from its CEO.",
+      "kind": "number",
+      "speaker": "Gregg Dixon",
+      "at": "00:15:25",
+      "quote": "we have a 100% plus customer retention rate",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Walmart's onsite power let its stores keep serving customers during events such as Winter Storm Uri in Texas, and Dixon says market income helps it expand such investments faster.",
+      "kind": "fact",
+      "speaker": "Gregg Dixon",
+      "at": "00:17:59",
+      "quote": "because of the investments that somebody like Walmart makes, they're able to continue to serve their consumers",
+      "concepts": ["Behind-the-Meter Generation", "Winter Storm Uri"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dixon says blackouts in ERCOT used to come once every 10 to 15 years and by 2022 came every few years, counting small ones, and that this drives investment in distributed systems.",
+      "kind": "opinion",
+      "speaker": "Gregg Dixon",
+      "at": "00:20:13",
+      "quote": "Now we're seeing it once every few years, whether it's a small blackout or it's a system-wide blackout",
+      "concepts": ["Grid Resilience"],
+      "confidence": "low"
+    },
+    {
+      "text": "Dixon says the aggregation business needs no subsidies or taxpayer money and is supported by federal policy such as FERC Order 2222.",
+      "kind": "opinion",
+      "speaker": "Gregg Dixon",
+      "at": "00:20:13",
+      "quote": "Our business does not rely on subsidies, it doesn't rely on taxpayers",
+      "concepts": ["DER Aggregation"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Dispatch duration of a cold storage facility",
+      "value": "4 to 8",
+      "unit": "hours",
+      "as_of": "2022-01",
+      "region": null,
+      "speaker": "Gregg Dixon",
+      "at": "00:09:59"
+    },
+    {
+      "metric": "Voltus net promoter score, as stated by its CEO",
+      "value": "55",
+      "unit": "score",
+      "as_of": "2022-01",
+      "region": null,
+      "speaker": "Gregg Dixon",
+      "at": "00:16:28"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Side gig value",
+      "explanation": "Judge a customer-owned energy asset first by its main purpose, such as backup power, and treat grid revenue as extra income that improves the case. People buy a home to live in, not to list it on Airbnb.",
+      "speaker": "Gregg Dixon",
+      "at": "00:14:21"
+    },
+    {
+      "name": "The market is the final arbiter",
+      "explanation": "Do not rank technologies in general. Each one has its own operating limits and running cost, and market prices decide which service it should supply.",
+      "speaker": "Gregg Dixon",
+      "at": "00:08:58"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether customers need an aggregator",
+      "position": "Virtually no customer could manage market participation alone, including those who spend hundreds of millions of dollars a year on electricity.",
+      "against": "Aaron Larson's suggestion that some customers could do it on their own",
+      "speaker": "Gregg Dixon",
+      "at": "00:12:03"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Economic Demand Response",
+    "Curtailment Service Provider",
+    "Load Flexibility",
+    "Storage Duration",
+    "Ancillary Service",
+    "Operating Reserve",
+    "Frequency Regulation",
+    "Open Access Transmission Tariff",
+    "Revenue Stacking",
+    "Behind-the-Meter Generation",
+    "Grid Resilience",
+    "Winter Storm Uri"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Voltus", "kind": "company" },
+    { "name": "Gregg Dixon", "kind": "person" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "Energy Imbalance Market", "kind": "market" },
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Federal Energy Regulatory Commission", "kind": "agency" },
+    { "name": "FERC Order 2222", "kind": "law" },
+    { "name": "Walmart", "kind": "company" },
+    { "name": "Winter Storm Uri", "kind": "event" }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much do customers earn per kilowatt, and what share does the aggregator keep?",
+    "How often do aggregated resources fail to deliver when dispatched, and who pays the penalty?",
+    "What source supports the claim that ERCOT blackouts went from every 10 to 15 years to every few years?",
+    "How far had PJM and other markets opened to small resources under FERC Order 2222 when this was recorded?"
+  ]
+}

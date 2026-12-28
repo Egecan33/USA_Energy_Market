@@ -1,0 +1,315 @@
+{
+  "episode_id": "energy-evolution-2025-03-12-ceraweek-ferc-chairman-lays-out-demand",
+  "one_liner": "FERC Chairman Mark Christie says US reliability is threatened by rising data center demand and the loss of dispatchable plants, and that fast-growing local transmission projects escape review of need and cost.",
+  "summary": "In a short interview during CERAWeek in March 2025, FERC Chairman Mark Christie explains his agency's duties and then sets out two worries. The first is reliability. A grid must match supply and demand at every moment, and he sees both sides moving the wrong way. Demand was flat for most of his 20 years as a regulator; now data centers, which he says may use perhaps ten times more power when they run AI, push growth to rates that once looked like fantasy. Meanwhile the country is losing plants that can be scheduled, coal but also gas, many with years of useful life left, and is not building enough replacements. The reason differs by region. In areas with a regional transmission organization, one must ask whether the markets work, and he insists that capacity markets are administrative constructs, not real markets. Elsewhere the answer lies in state resource planning. He does not prejudge whether small changes or something more fundamental is needed. The second worry is cost. The host asks how to protect customers from paying for grid upgrades that mainly serve large technology companies. Christie rejects the assumption that they are the main beneficiaries but shares the concern. His rule is that a monopoly utility exists to provide reliable power at the least cost. Regional projects are generally planned well, he says, but the growth in spending over the last decade has come from local projects inside one utility's territory, and regional operators do not vet them for need or prudent cost. He links this to his dissent from FERC's 2024 transmission planning order.",
+  "why_it_matters": "The chairman of the federal regulator says in plain terms that capacity markets are administrative designs and that a large, growing part of transmission spending is not reviewed. Both point to possible policy work, though he commits to no specific action and gives no figures for either problem.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "regulation-institutions",
+    "wholesale-design",
+    "transmission-interconnection",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Mark Christie",
+      "role": "Chairman",
+      "org": "Federal Energy Regulatory Commission"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:04",
+      "title": "What FERC does",
+      "summary": "Christie describes duties under the Federal Power Act and the Natural Gas Act."
+    },
+    {
+      "at": "00:03:12",
+      "title": "Reliability and the balancing problem",
+      "summary": "Customers of every size expect constant power, and supply must equal demand at all times."
+    },
+    {
+      "at": "00:05:21",
+      "title": "Demand up, dispatchable supply down",
+      "summary": "Data centers raise demand while schedulable plants retire and too few are built."
+    },
+    {
+      "at": "00:07:28",
+      "title": "Are the markets working",
+      "summary": "Capacity markets are called administrative constructs; outside them, state planning decides."
+    },
+    {
+      "at": "00:09:32",
+      "title": "Who pays for transmission",
+      "summary": "Projects should be needed and least cost; Christie resists assuming that data centers benefit most."
+    },
+    {
+      "at": "00:11:44",
+      "title": "Local transmission without review",
+      "summary": "The strongest spending growth is in projects that regional operators do not vet."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The largest challenge for the US power system is reliability, as demand rises while dispatchable generation is lost, according to FERC Chairman Mark Christie in March 2025.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:06:25",
+      "quote": "We're not building enough new dispatchable resources",
+      "concepts": [
+        "Resource Adequacy",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US electricity demand was essentially flat for most of the 20 years before 2025 and is now growing in some places at rates not seen in 25 years, driven largely by data centers.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "00:05:21",
+      "quote": "for most of those 20 years, demand was essentially flat",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers running AI may use about ten times the power of conventional ones, depending on the application, by Christie's rough estimate.",
+      "kind": "number",
+      "speaker": "Mark Christie",
+      "at": "00:05:21",
+      "quote": "they're using maybe 10x what a conventional data center is, depending on what the apps are",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The cause of too little new dispatchable generation differs by region: where a regional transmission organization runs markets, market design is the main issue; elsewhere it is the state integrated resource plan.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "00:06:25",
+      "quote": "If we're in an RTO, the issue is largely markets, and FERC regulates those markets",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Capacity markets are administrative constructs with some market features, not true markets, so plant retirements should be examined as a possible failure of the construct, Christie argues.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:07:28",
+      "quote": "When you move towards capacity markets, they're not really markets as much as they're these administrative constructs",
+      "concepts": [
+        "Capacity Market",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Many US generating units are retiring with years of useful, depreciable life remaining, which Christie says calls existing arrangements into question. The losses are largely coal but include natural gas.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "00:08:29",
+      "quote": "a lot of these units that are retiring, I would add this, they have years of useful life remaining",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The purpose of a utility system is to provide reliable power at the least cost to consumers, because most Americans buy from a monopoly; Christie uses this as his test for every regulatory question.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:10:44",
+      "quote": "the purpose of a utility system is to provide reliable power at the least cost to consumers",
+      "concepts": [
+        "Just and Reasonable Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The sharpest growth in US transmission spending over the last decade has come from local projects inside a single utility's territory, and these drive a large part of the rise in customer bills.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "00:12:46",
+      "quote": "We've seen an astronomical growth in what are called local transmission projects",
+      "concepts": [
+        "Asset Condition Project",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regional transmission organizations do not check local transmission projects for need or prudent cost, although they plan the larger regional projects and, in Christie's view, generally do it well.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "00:12:46",
+      "quote": "the RTOs will are not doing the vetting for local projects",
+      "concepts": [
+        "Asset Condition Project",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Christie dissented from FERC Order 1920 because he wanted transmission built for consumers, as the least-cost option, and not for other interests or in excess of need.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:11:44",
+      "quote": "the transmission projects are being built to serve consumers, not to serve other interests",
+      "concepts": [
+        "Long-Term Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC's duty under the Federal Power Act is to see that wholesale power and transmission rates are just and reasonable, which Christie translates as making sure consumers do not pay excessive costs.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "00:01:04",
+      "quote": "make sure that consumers are not paying excessive costs",
+      "concepts": [
+        "Just and Reasonable Standard"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Power use of one very large data center, as an example",
+      "value": "2 to 3",
+      "unit": "GW",
+      "as_of": "2025-03",
+      "region": "United States",
+      "speaker": "Mark Christie",
+      "at": "00:03:12"
+    },
+    {
+      "metric": "Power use of an AI data center relative to a conventional one, rough",
+      "value": "maybe 10",
+      "unit": "times",
+      "as_of": "2025-03",
+      "region": "United States",
+      "speaker": "Mark Christie",
+      "at": "00:05:21"
+    },
+    {
+      "metric": "Transmission permit cases Christie decided as a Virginia regulator, nearly all approved",
+      "value": "over 100",
+      "unit": "cases",
+      "as_of": null,
+      "region": "Virginia",
+      "speaker": "Mark Christie",
+      "at": "00:09:32"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Administrative construct failure",
+      "explanation": "When a rule-made market gives poor results, Christie calls it a failure of the construct, not of a market. That turns the question toward which administrative choices produced the result and whether they need a tweak or something more fundamental.",
+      "speaker": "Mark Christie",
+      "at": "00:08:29"
+    },
+    {
+      "name": "Find out who decides before asking why plants close",
+      "explanation": "Split the country by institution first. In organized markets look at market rules; in the rest look at state resource plans. The same shortage can need a different remedy in each.",
+      "speaker": "Mark Christie",
+      "at": "00:06:25"
+    },
+    {
+      "name": "Needed and least cost",
+      "explanation": "Test every monopoly utility project with two questions: does it give customers reliable power, and is it the cheapest of the available options? Someone has to ask both, and for local transmission nobody does so in regional planning.",
+      "speaker": "Mark Christie",
+      "at": "00:11:44"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Whether capacity markets are real markets",
+      "position": "They are administrative constructs that only share some features of markets, and should be judged as such.",
+      "against": "The common description of regional capacity auctions as markets",
+      "speaker": "Mark Christie",
+      "at": "00:07:28"
+    },
+    {
+      "topic": "Who benefits from new transmission",
+      "position": "It should not be assumed in advance that large technology companies are the main beneficiaries, though protecting consumers from excessive cost is a fair concern.",
+      "against": "The premise of host Taylor Kuykendall's question",
+      "speaker": "Mark Christie",
+      "at": "00:09:32"
+    },
+    {
+      "topic": "FERC Order 1920",
+      "position": "Transmission rules must keep projects tied to consumer need and least cost and avoid overbuilding.",
+      "against": "The FERC majority that adopted the 2024 order",
+      "speaker": "Mark Christie",
+      "at": "00:11:44"
+    }
+  ],
+  "concepts": [
+    "Resource Adequacy",
+    "Load Growth",
+    "Data Center",
+    "Regional Transmission Organization",
+    "Integrated Resource Plan",
+    "Capacity Market",
+    "Planned Coal Retirement",
+    "Just and Reasonable Standard",
+    "Asset Condition Project",
+    "Energy Affordability",
+    "Regional Transmission Planning",
+    "Long-Term Regional Transmission Planning"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Mark Christie",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "Natural Gas Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "CERAWeek",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Christie's dissent to FERC Order 1920",
+      "author": "Mark Christie",
+      "at": "00:11:44"
+    }
+  ],
+  "open_questions": [
+    "Who should review local transmission projects if regional operators do not: states, FERC or an independent monitor?",
+    "Does Christie think capacity markets need small changes or replacement? He says the question is open.",
+    "How should the cost of grid upgrades be divided between data centers and other customers?",
+    "How many retiring plants close because of market revenue, and how many because of state policy or environmental rules?"
+  ]
+}

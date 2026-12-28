@@ -1,0 +1,73 @@
+{
+  "episode_id": "tortoise-quicktake-2026-03-12-energy-outperformance-ai-power-demand-and",
+  "one_liner": "Two Tortoise Capital staff promote pipeline and power holdings in early 2026, using Williams' on-site power deals, Cheniere's buyback and TeraWulf's move from bitcoin mining to AI computing as examples.",
+  "summary": "This is a short client update from Tortoise Capital, in which portfolio manager Rob Thummel interviews the firm's own analyst, Hunter Wilcox, and names several Tortoise funds. Wilcox says energy stocks led in February 2026 while the S&P 500 fell slightly, and he puts this down to oil prices, up about 17% in the year to date on a geopolitical risk premium. He then describes the \"halo trade\", meaning heavy assets with low obsolescence: investors are buying pipelines and power plants because they are hard to replace and AI data centers need them.\n\nMost of the episode covers three companies. Williams builds gas-fired power on the customer's side of the meter, starting with the Socrates project of about 400 megawatts for Meta. Wilcox says everyone wins, including ratepayers, since the load never touches the grid. Williams now counts 1.9 gigawatts of such projects and another six gigawatts in its backlog, and has raised its growth guidance from 5% to 7% a year to 10% or more through 2030.\n\nCheniere plans to buy back $10 billion of its shares by 2030 and guides to about 51 to 53 million tonnes of LNG in 2026 after a record 2025, as Corpus Christi Stage 3 adds units. TeraWulf still earned about 90% of its 2025 revenue from bitcoin mining, but has signed about 522 megawatts of AI computing contracts lasting 10 to 25 years. Only about 18 megawatts were running, so Wilcox says to watch delivery, not current revenue. No risks to these holdings are discussed in any depth.",
+  "why_it_matters": "It is a compact set of early 2026 company figures showing how a pipeline company is moving into on-site power for data centers. Tortoise invests in Williams, places TeraWulf in its AI fund and promotes its own funds here, so the figures should be checked against company reports, and the claim that ratepayers win is an investor's argument that is not tested.",
+  "signal": 2,
+  "pillars": ["natural-gas", "demand-load-growth", "utilities-finance"],
+  "guests": [
+    {"name": "Rob Thummel", "role": "Senior Portfolio Manager", "org": "Tortoise Capital"},
+    {"name": "Hunter Wilcox", "role": "Research Analyst", "org": "Tortoise Capital"}
+  ],
+  "sections": [
+    {"at": "00:01:12", "title": "Energy leads the market", "summary": "Energy shares outperformed in February and the year to date, which Wilcox attributes to higher oil prices."},
+    {"at": "00:02:15", "title": "The halo trade", "summary": "Heavy, hard-to-replace assets attract investors as AI becomes an energy story; Tortoise names funds that offer exposure."},
+    {"at": "00:03:23", "title": "Williams and on-site power", "summary": "Pipeline company Williams builds behind-the-meter plants for data centers and raises its growth guidance."},
+    {"at": "00:05:29", "title": "Cheniere", "summary": "Buybacks, record volumes and new liquefaction units at Corpus Christi drive the results."},
+    {"at": "00:07:37", "title": "TeraWulf", "summary": "A bitcoin miner is converting to AI computing under long contracts, with most capacity still to be delivered."}
+  ],
+  "claims": [
+    {"text": "Energy stocks led the US market in February 2026, with the XLE fund up about 9.5% while the S&P 500 fell about 0.76%; Wilcox attributes this to oil prices, up about 17% in the year to date on geopolitical risk.", "kind": "number", "speaker": "Hunter Wilcox", "at": "00:01:12", "quote": "Year to date, oil is up about 17%, and this is just largely driven to the geopolitical risk premium", "concepts": ["Oil Supply Shock"], "confidence": "medium"},
+    {"text": "The \"halo trade\" is investor demand for heavy assets with low obsolescence, such as pipelines and power plants, on the view that AI data centers need infrastructure that is critical and hard to replace.", "kind": "mechanism", "speaker": "Hunter Wilcox", "at": "00:02:15", "quote": "investors are looking at these um heavy infrastructure assets that are very critical and hard to replace", "concepts": ["Data Center", "Independent Power Producer"], "confidence": "medium"},
+    {"text": "Williams' first behind-the-meter power project, Socrates, is to supply about 400 MW to a Meta data center and brings power sooner than a grid connection would because interconnection queues are long.", "kind": "fact", "speaker": "Hunter Wilcox", "at": "00:04:27", "quote": "it brings about 400 megawatts of power to a meta data center, and really it helps them out bringing power online ahead of schedule because the interconnection queues are super long", "concepts": ["Behind-the-Meter Gas Generation", "Speed to Power", "Interconnection Queue"], "confidence": "medium"},
+    {"text": "Wilcox argues that behind-the-meter data center power protects ratepayers because the load never touches the grid, so they do not subsidize the hyperscaler.", "kind": "opinion", "speaker": "Hunter Wilcox", "at": "00:04:27", "quote": "this load never touches the grid, so the ratepayers never have to subsidize the hyperscale", "concepts": ["Behind-the-Meter Gas Generation", "Energy Affordability", "Cost Shifting"], "confidence": "low"},
+    {"text": "Williams reported 1.9 GW of power projects at its most recent analyst day, including Apollo, Aquila and Socrates the Younger, with another 6 GW in its backlog.", "kind": "number", "speaker": "Hunter Wilcox", "at": "00:04:27", "quote": "they now have 1.9 gigawatts of opportunities", "concepts": ["Behind-the-Meter Gas Generation", "Contingent Backlog"], "confidence": "medium"},
+    {"text": "Power projects led Williams to raise its EBITDA growth guidance from a historical 5% to 7% a year to 10% or more a year from 2025 to 2030.", "kind": "number", "speaker": "Hunter Wilcox", "at": "00:05:29", "quote": "they're guiding that's going to be somewhere around 10% plus from 2025 to 2030", "concepts": ["Behind-the-Meter Gas Generation", "Interstate Natural Gas Pipeline"], "confidence": "medium"},
+    {"text": "Cheniere announced a $10 billion share buyback plan to 2030 that would cut its share count from about 210 million to about 175 million.", "kind": "number", "speaker": "Hunter Wilcox", "at": "00:06:32", "quote": "they're gonna be doing a $10 billion buyback plan from now to 2030", "concepts": ["Total Shareholder Return", "Capital Discipline"], "confidence": "medium"},
+    {"text": "Cheniere's volume growth comes from Corpus Christi Stage 3, where four mid-scale liquefaction trains came online in 2025 and a fifth had begun to produce LNG by early 2026.", "kind": "fact", "speaker": "Hunter Wilcox", "at": "00:06:32", "quote": "They brought online uh four uh mid-scale uh trains during 2025", "concepts": ["Liquefied Natural Gas", "Liquefaction Train"], "confidence": "medium"},
+    {"text": "TeraWulf, a bitcoin miner, signed about 522 MW of AI computing contracts lasting 10 to 25 years, worth about $13 billion in revenue over the period, a figure Wilcox ties to customers' contract options.", "kind": "number", "speaker": "Hunter Wilcox", "at": "00:07:37", "quote": "They signed about 522 megawatts of HBC workloads", "concepts": ["Cryptocurrency Mining Load", "AI Training Workload", "Data Center"], "confidence": "medium"},
+    {"text": "About 90% of TeraWulf's 2025 revenue of $168.5 million still came from crypto mining and only about 18 MW of AI capacity was running, so its value depends on delivering contracts, not on current revenue.", "kind": "opinion", "speaker": "Hunter Wilcox", "at": "00:08:38", "quote": "the KPI you want to pay attention to is the execution of their contracts, not their revenue today", "concepts": ["Cryptocurrency Mining Load", "Contingent Backlog"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "XLE energy fund return, February 2026", "value": "about 9.5", "unit": "percent", "as_of": "2026-02", "region": "United States", "speaker": "Hunter Wilcox", "at": "00:01:12"},
+    {"metric": "Oil price change, year to date", "value": "about 17", "unit": "percent", "as_of": "2026-02", "region": null, "speaker": "Hunter Wilcox", "at": "00:01:12"},
+    {"metric": "Socrates power project for Meta", "value": "about 400", "unit": "MW", "as_of": "2026-03", "region": "United States", "speaker": "Hunter Wilcox", "at": "00:04:27"},
+    {"metric": "Williams power projects", "value": "1.9", "unit": "GW", "as_of": "2026-03", "region": "United States", "speaker": "Hunter Wilcox", "at": "00:04:27"},
+    {"metric": "Williams further power project backlog", "value": "6", "unit": "GW", "as_of": "2026-03", "region": "United States", "speaker": "Hunter Wilcox", "at": "00:04:27"},
+    {"metric": "Cheniere LNG volume, 2025", "value": "46 to 47", "unit": "million tonnes per year", "as_of": "2025", "region": "United States", "speaker": "Hunter Wilcox", "at": "00:06:32"},
+    {"metric": "Cheniere LNG volume guidance, 2026", "value": "51 to 53", "unit": "million tonnes per year", "as_of": "2026", "region": "United States", "speaker": "Hunter Wilcox", "at": "00:06:32"},
+    {"metric": "TeraWulf AI computing capacity under contract", "value": "about 522", "unit": "MW", "as_of": "2025", "region": "United States", "speaker": "Hunter Wilcox", "at": "00:07:37"},
+    {"metric": "TeraWulf AI computing capacity energized", "value": "about 18", "unit": "MW", "as_of": "2026-03", "region": "United States", "speaker": "Hunter Wilcox", "at": "00:08:38"}
+  ],
+  "mental_models": [
+    {"name": "Heavy assets, low obsolescence", "explanation": "When a new technology attracts capital, look for the physical assets it cannot work without and that are slow to replace. They can gain from the trend without depending on which technology company wins (the last point is an inference).", "speaker": "Hunter Wilcox", "at": "00:02:15"}
+  ],
+  "predictions": [
+    {"text": "Williams will grow EBITDA by about 10% or more a year from 2025 to 2030, according to company guidance.", "speaker": "Hunter Wilcox", "at": "00:05:29", "quote": "somewhere around 10% plus from 2025 to 2030 for a Kager", "deadline": "2030"},
+    {"text": "Cheniere's volumes will reach a record of about 51 to 53 million tonnes in 2026, according to company guidance.", "speaker": "Hunter Wilcox", "at": "00:06:32", "quote": "for 2026, they're guiding to about 51.53 MTPA, another record year", "deadline": "2026"},
+    {"text": "Cheniere's buyback will bring its share count to about 175 million by the end of 2030.", "speaker": "Hunter Wilcox", "at": "00:06:32", "quote": "This will bring their stock share count down from like 210 million to about 175 million by the end of 2030", "deadline": "2030-12"},
+    {"text": "TeraWulf plans to energize another 420 MW of contracted AI computing capacity in 2026.", "speaker": "Hunter Wilcox", "at": "00:08:38", "quote": "in 2026, they plan on uh executing another 420 megawatts", "deadline": "2026"}
+  ],
+  "disagreements": [],
+  "concepts": ["Behind-the-Meter Gas Generation", "Data Center", "Speed to Power", "Interconnection Queue", "Energy Affordability", "Interstate Natural Gas Pipeline", "Liquefied Natural Gas", "Liquefaction Train", "Total Shareholder Return", "Cryptocurrency Mining Load", "Contingent Backlog"],
+  "new_concepts": [],
+  "entities": [
+    {"name": "Tortoise Capital", "kind": "company"},
+    {"name": "Rob Thummel", "kind": "person"},
+    {"name": "Hunter Wilcox", "kind": "person"},
+    {"name": "Williams Companies", "kind": "company"},
+    {"name": "Meta Platforms", "kind": "company"},
+    {"name": "Cheniere Energy", "kind": "company"},
+    {"name": "Corpus Christi LNG", "kind": "company"},
+    {"name": "TeraWulf", "kind": "company"},
+    {"name": "Fluidstack", "kind": "company"},
+    {"name": "Google", "kind": "company"}
+  ],
+  "references": [],
+  "open_questions": [
+    "Do ratepayers really gain when data centers build their own gas power, or do they pay through gas prices and pipeline demand?",
+    "How much of Williams' six gigawatt backlog will become signed contracts?",
+    "Can TeraWulf bring 420 MW online in 2026 after energizing about 18 MW?",
+    "How much of the energy sector's early 2026 gain would remain if the geopolitical risk premium in oil faded?"
+  ]
+}

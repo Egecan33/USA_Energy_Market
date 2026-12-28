@@ -1,0 +1,862 @@
+{
+  "episode_id": "cob-tuesday-2024-03-06-almost-no-one-understands-load-growth",
+  "one_liner": "DOE loan chief Jigar Shah argues that load growth is a peak-capacity problem: the US uses about 40% of the grid it has paid for, so flexible load fits cheaply, while round-the-clock data centers should pay for the peak they add.",
+  "summary": "Jigar Shah, who runs the DOE Loan Programs Office, talks with the Veriten team before CERAWeek 2024. He starts with load: after about 20 years of flat sales, people project 2.5 to 3% growth a year, which he says doubles electricity sales by 2050. Almost no one understands this, in his view, because only about 40% of paid-for generation, wires and last-mile capacity is used. Flexible load can fit inside that system at a discount. Data centers want 24/7 supply, so if they do not pay for the peak they cause, other customers subsidize them. His office supports both answers. The innovation program funds nuclear, geothermal and hydro, which now have customers willing to pay a premium. The 1706 program has $128 billion of utility applications, including dynamic line ratings and virtual power plants. On nuclear he puts a repeat of Vogtle Unit 4 below $130/MWh with tax credits, but says tech buyers will sign at that price and not carry cost overruns. On geothermal he credits the FORGE site and oilfield methods. He warns that a large gas build in the Southeast needs pipeline capacity that does not exist. Maynard Holt presses him on EPA rules and coal retirements; Shah answers that old plants cost about seven cents a kilowatt-hour against wholesale prices of $35 to $39/MWh. The rest covers reconductoring, methane detection, the LNG export study, permitting, lithium, loan pricing and the election. He closes on hydrogen, electric vehicles and the need for seven to eight gigawatts of orders per reactor design before suppliers invest.",
+  "why_it_matters": "Shah gives a simple test for any new large load: does it add to the peak or fit under it? That question decides who should pay and whether an economic development rate becomes a subsidy. He also names the unsolved part of new nuclear, which is who carries cost overruns. He runs the lending program he describes, so its pipeline figures are first-hand but his optimism on lithium, geothermal and nuclear is that of an advocate.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "federal-policy-tax",
+    "transmission-interconnection",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Jigar Shah",
+      "role": "Director, Loan Programs Office",
+      "org": "US Department of Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:13",
+      "title": "Market opening",
+      "summary": "Mike Bradley covers oil, the EQT gas curtailment, the Talen and AWS deal and the re-rating of nuclear-exposed power stocks."
+    },
+    {
+      "at": "00:07:35",
+      "title": "Load growth and the 40% grid",
+      "summary": "Shah says flexible load can fit in capacity already paid for, while 24/7 data centers must fund the peak they add."
+    },
+    {
+      "at": "00:11:56",
+      "title": "What the loan office is seeing",
+      "summary": "Innovation loans for firm clean power and $128 billion of utility applications under the 1706 program."
+    },
+    {
+      "at": "00:14:03",
+      "title": "Nuclear and geothermal costs, and power prices",
+      "summary": "A repeat AP1000 below $130/MWh with incentives, faster geothermal drilling, and why new assets always start at a premium."
+    },
+    {
+      "at": "00:20:39",
+      "title": "EPA rules and coal retirements",
+      "summary": "Holt sees regulation as part of the cause; Shah says age and cost are enough."
+    },
+    {
+      "at": "00:25:57",
+      "title": "Why geothermal is moving",
+      "summary": "FORGE, horizontal drilling and hydraulic fracturing turned geothermal into something oil and gas companies can reinvest in."
+    },
+    {
+      "at": "00:30:03",
+      "title": "AI demand and the gas option",
+      "summary": "Hyperscalers move from clean power goals to needing enough power; Southeast gas is limited by pipelines."
+    },
+    {
+      "at": "00:34:24",
+      "title": "Transmission, cost overruns and methane",
+      "summary": "Line sensors and reconductoring, who carries nuclear overrun risk, and the economics of leak detection."
+    },
+    {
+      "at": "00:40:53",
+      "title": "LNG study, permitting and lithium",
+      "summary": "Shah calls the LNG debate overblown and describes faster permits for reconductoring and for a Nevada lithium mine."
+    },
+    {
+      "at": "00:49:21",
+      "title": "Loan pricing and the election",
+      "summary": "Loans near Treasuries plus 50 basis points, $263 billion of requests, and the risk that priorities change."
+    },
+    {
+      "at": "00:53:46",
+      "title": "Hydrogen, electric vehicles and reactor supply chains",
+      "summary": "Green hydrogen waits for 45V rules, and suppliers want seven to eight gigawatts of orders per design."
+    },
+    {
+      "at": "00:59:09",
+      "title": "Flexibility moves past pilots",
+      "summary": "Shah cites National Grid and Rocky Mountain Power as utilities using flexible load and home batteries at scale."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Talen Energy sold AWS a data center campus backed by its Susquehanna nuclear plant in a deal of 960 MW and $650 million, one of the events behind the 2024 rise in nuclear-exposed power stocks.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:03:19",
+      "quote": "just announced a deal with AWS, 960 megawatts, 650 million dollar deal",
+      "concepts": [
+        "Co-Location",
+        "Data Center",
+        "Independent Power Producer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After about 20 years of flat sales, in which efficiency offset growth, US utilities in early 2024 face projections of 2.5 to 3% load growth a year, which Shah says means doubling electricity sales by 2050.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:07:35",
+      "quote": "people are projecting two and a half, three percent growth a year, which means doubling electricity sales by 2050",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says the US uses only about 40% of the electricity capacity it has already paid for, across generation, transmission and distribution, and the last mile, so flexible and interruptible load can fit within the existing system.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:09:41",
+      "quote": "we only use about 40% of the capacity that we've already paid for",
+      "concepts": [
+        "Load Factor",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A factory willing to shut down for about seven days of extreme heat or cold can be given a large discount on electricity, because no new infrastructure has to be built for it.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:09:41",
+      "quote": "it is willing to be paid to shut down for seven days when it's 100 degrees outside",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most of the cost of serving a data center is the cost of meeting its peak: it wants power around the clock with about five minutes of downtime a year, so if it is not charged for that peak, other customers subsidize it through higher rates.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:10:52",
+      "quote": "if you don't charge them for the full ball of wax, well, then by definition, they're getting subsidized",
+      "concepts": [
+        "Cost Shifting",
+        "Data Center",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In March 2024 the DOE Loan Programs Office had $128 billion of utility loan applications under its energy infrastructure reinvestment (1706) program, for uses such as dynamic line ratings, plus about $10 billion of requests for demand flexibility and virtual power plants.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:12:58",
+      "quote": "We have 128 billion dollars of utility uh loan applications that have come in",
+      "concepts": [
+        "Energy Dominance Financing Program",
+        "Virtual Power Plant",
+        "Dynamic Line Rating"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says grid-enhancing technologies can unlock 30% more capacity on the existing grid while adding only about 1% to the cost of new generators connecting to it.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:12:58",
+      "quote": "we can unlock 30% more capacity on the existing grid that we paid for, with only a 1% increase in the cost of new generators connecting to the grid",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Dynamic Line Rating"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Taking the exact cost of Vogtle Unit 4 and adding Inflation Reduction Act nuclear incentives, Shah puts power from a third-time AP1000 at or below $130/MWh, before any savings from learning.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:14:03",
+      "quote": "layer onto that, the inflation reduction act incentives for nuclear, you get below 130 a megawatt-hour of cost for new nuclear",
+      "concepts": [
+        "Levelized Cost of Energy",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Part of the high cost of Vogtle Units 3 and 4 came from having to build them exactly as described to the NRC in advance; Shah contrasts this with a licensing route that certifies as-built drawings, which is cheaper but feels risky for a first-of-a-kind plant.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:15:26",
+      "quote": "people had to build those reactors exactly the way that they told the NRC they would",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah says people in geothermal who would once have signed up only to an 8 MW pilot now say they are ready to build 2,000 MW by the end of 2030, about $15 to $20 billion of investment, after a 70% cut in some drilling times.",
+      "kind": "forecast",
+      "speaker": "Jigar Shah",
+      "at": "00:16:27",
+      "quote": "Now we're ready to build 2,000 megawatts of new geothermal between now and the end of 2030",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US wholesale power prices fell sharply from 2022 to 2023, and Shah says the drop in natural gas prices had not yet been fully passed on to buyers of wholesale power.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:17:28",
+      "quote": "the drop in natural gas prices were not actually fully paid out to uh buyers of wholesale power",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "New generation is always a premium when built; once amortized, plants last for decades (Shah says 80 years) at a variable cost of three or four cents per kWh, so prices stay affordable as long as new assets do not overtake the existing stock.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:18:28",
+      "quote": "it's a premium when you build new. And then once those assets are fully amortized, they last for 80 years",
+      "concepts": [
+        "Energy Affordability",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Maynard Holt argues that EPA rules do contribute to coal retirements: when compliance spending is the condition for staying open, owners decide the investment is not worth making.",
+      "kind": "opinion",
+      "speaker": "Maynard Holt",
+      "at": "00:23:49",
+      "quote": "the EPA is saying if you're gonna keep it running, you're gonna have to do the following things",
+      "concepts": [
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many old US coal plants, especially in the Southeast, generate at about seven cents per kWh while wholesale prices clear at $35 to $39/MWh, so ratepayers cover plants that are out of the money.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:24:54",
+      "quote": "they're running at seven cents a kilowatt-hour. Wholesale market prices are clearing at 35 to $39 a megawatt-hour",
+      "concepts": [
+        "Planned Coal Retirement",
+        "Short-Run Marginal Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New geothermal uses hydraulic fracturing and horizontal drilling to create heat pockets where they are wanted, instead of needing a natural hot spot, and a badly placed well loses about $5 million rather than the project.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:25:57",
+      "quote": "if we drill in the wrong spot, well, we only lost five million bucks",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says oil and gas companies trade at about eight times earnings and can rise to twelve by adding a geothermal division, which gives them a place to reinvest cash that analysts want returned to shareholders.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:26:59",
+      "quote": "a lot of the oil and gas names are still trading at eight times earnings",
+      "concepts": [
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah says a $30,000 AI chip from NVIDIA draws 700 W, and equates that with the electricity use of an average US home.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:30:03",
+      "quote": "Each one of those chips draws 700 watts of power, which means that each chip uses the same amount of electricity as an average US home",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "The five largest hyperscale data center companies suggested they need 25,000 MW of clean firm power by 2030, which gave shovel-ready nuclear, geothermal and hydro projects the customers they had lacked in 2022.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:31:11",
+      "quote": "the big five hyperscale data center companies have suggested that they need by 2030, it's 25,000 megawatts of clean firm power",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Clean Firm Power",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tech companies first set goals for clean and then hourly matched power; by 2024 their finance chiefs mainly wanted enough power for the 2030 business plan, so they would buy new gas power if that is what utilities build.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:33:17",
+      "quote": "we need sufficient power to meet our business plan by 2030",
+      "concepts": [
+        "Hourly Matching",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New gas is not an easy way to meet data center load: most of the planned plants are in the Southeast, where pipeline capacity cannot supply 20,000 to 25,000 MW of new plants, and the upgrades raise costs for everyone.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:34:24",
+      "quote": "there's not enough pipeline capacity in the Southeast for them to actually supply 20,000 megawatts or 25,000 megawatts of new gas plants",
+      "concepts": [
+        "Load Growth",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities had little reason to squeeze more from existing lines while they earned a return on new equity investment; with more to build than they can handle, they are now happy to make the existing system more efficient.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:35:35",
+      "quote": "today, they have so much stuff to invest in, they're happy to like make their existing system more efficient",
+      "concepts": [
+        "Authorized Return on Equity",
+        "Grid-Enhancing Technology",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many US transmission lines are 50 to 70 years old and were being restrung with the same old materials; newer conductors add at least 50% capacity, and some can double or triple it.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:36:36",
+      "quote": "at at the very least can increase capacity by 50% of those lines",
+      "concepts": [
+        "Reconductoring",
+        "Advanced Conductor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers will sign a nuclear contract at a price that reflects what Vogtle Unit 4 cost, but not one that makes them pay for overruns, so that risk falls to the nuclear industry, utilities and construction contractors and was still being negotiated in 2024.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:38:42",
+      "quote": "it's really the responsibility of the nuclear industry with the utilities, with the EPC contractors and others to manage that risk",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Clean Firm Power",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says methane detection pays for itself: a dollar of detection and a dollar of repair recover $5 to $10 of gas to sell. His office made a conditional commitment to LongPath Technologies, a laser detection company.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:39:52",
+      "quote": "you get five to ten dollars of additional product to sell at very high margins",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Federal permitting for reconductoring was eased after the debt ceiling deal: a project now gets either a categorical exemption or an environmental assessment of about six months.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:44:01",
+      "quote": "now you're getting either just an uh environmental assessment, which is sort of a six-month exercise",
+      "concepts": [
+        "Reconductoring",
+        "Project Certainty"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says mergers and regulation should leave room for small companies, because in hydraulic fracturing smaller firms carried the idea and the oil majors joined only much later.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:48:19",
+      "quote": "it really wasn't until much later in the process that the big oil majors bought into uh the theory",
+      "concepts": [
+        "Hydraulic Fracturing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Loans from the DOE Loan Programs Office usually cost US Treasuries plus about 50 basis points, or plus 200 for a very risky loan; Shah says the aim is liquidity where commercial lenders are too cautious, not a discounted rate.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:50:27",
+      "quote": "it's usually US Treasuries plus about 50 basis points",
+      "concepts": [
+        "Energy Dominance Financing Program"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Loan Programs Office had 205 active applications seeking $263 billion in March 2024, and Shah said some would roll into 2025, when a new administration might not treat the program as a top priority.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:51:33",
+      "quote": "they're seeking 263 billion dollars of loan proceeds",
+      "concepts": [
+        "Energy Dominance Financing Program"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In March 2024 green hydrogen projects were waiting for final 45V tax credit rules, while blue hydrogen was held up by large incumbents deciding whether to use federal loans that they said they needed to reach a final investment decision.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:53:46",
+      "quote": "it is very clear that green hydrogen is waiting for the final rules in 45V",
+      "concepts": [
+        "Clean Hydrogen Production Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nuclear suppliers will not invest for one-off orders, so Shah says the goal is seven to eight gigawatts under construction or firmly ordered for each reactor design.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:58:02",
+      "quote": "unless this stuff is going to happen at scale with regular pace, we're not gonna invest a bunch of money into our supply chain for one-off orders",
+      "concepts": [
+        "Learning Rate",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah cites National Grid as saying that making 10% of its load flexible would cut grid costs by 40%.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:59:09",
+      "quote": "if they can make 10% of their load flexible, it'll save them 40% on grid costs",
+      "concepts": [
+        "Load Flexibility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Rocky Mountain Power dispatches residential batteries four times a day for grid balancing instead of using gas plants, which Shah cites as a sign that virtual power plants are moving past pilots.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:59:09",
+      "quote": "they're now dispatching residential batteries four times a day instead of using natural gas power plants for balancing on their grid",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Projected annual US load growth",
+      "value": "2.5 to 3",
+      "unit": "percent per year",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:07:35"
+    },
+    {
+      "metric": "Share of paid-for electricity capacity in use",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:09:41"
+    },
+    {
+      "metric": "Loan funds for innovative clean energy (1703)",
+      "value": "about 74",
+      "unit": "$ billion",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:11:56"
+    },
+    {
+      "metric": "Loan authority for energy infrastructure reinvestment (1706)",
+      "value": "up to 250",
+      "unit": "$ billion",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:11:56"
+    },
+    {
+      "metric": "Utility loan applications under 1706",
+      "value": "128",
+      "unit": "$ billion",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:12:58"
+    },
+    {
+      "metric": "Active loan applications, amount sought",
+      "value": "263",
+      "unit": "$ billion",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:51:33"
+    },
+    {
+      "metric": "Active loan applications, count",
+      "value": "205",
+      "unit": "applications",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:51:33"
+    },
+    {
+      "metric": "Cost of a repeat AP1000 with IRA incentives",
+      "value": "130 or below",
+      "unit": "$/MWh",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:14:03"
+    },
+    {
+      "metric": "Generating cost of many old coal plants",
+      "value": "7",
+      "unit": "cents/kWh",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:24:54"
+    },
+    {
+      "metric": "Wholesale power prices compared with old coal plants",
+      "value": "35 to 39",
+      "unit": "$/MWh",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:24:54"
+    },
+    {
+      "metric": "Reduction in time to drill some geothermal heat pockets",
+      "value": "70",
+      "unit": "percent",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:16:27"
+    },
+    {
+      "metric": "Fervo funding round, as recalled by Shah",
+      "value": "221",
+      "unit": "$ million",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:26:59"
+    },
+    {
+      "metric": "Clean firm power need stated by the five largest hyperscalers",
+      "value": "25,000",
+      "unit": "MW by 2030",
+      "as_of": "2030",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:31:11"
+    },
+    {
+      "metric": "LNG exports, as stated by Shah",
+      "value": "14",
+      "unit": "Bcf/d",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:40:53"
+    },
+    {
+      "metric": "LNG export capacity under construction, as recalled by Shah",
+      "value": "12",
+      "unit": "Bcf/d",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:41:56"
+    },
+    {
+      "metric": "Usual spread of Loan Programs Office loans over Treasuries",
+      "value": "about 50",
+      "unit": "basis points",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:50:27"
+    },
+    {
+      "metric": "Change in electric vehicle sales since 2019",
+      "value": "+345",
+      "unit": "percent",
+      "as_of": "2024-03",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:54:50"
+    },
+    {
+      "metric": "Change in internal combustion car sales since 2019",
+      "value": "-14",
+      "unit": "percent",
+      "as_of": "2024-03",
+      "region": null,
+      "speaker": "Jigar Shah",
+      "at": "00:54:50"
+    },
+    {
+      "metric": "12-month natural gas strip",
+      "value": "around 2.85",
+      "unit": "$/MMBtu",
+      "as_of": "2024-03",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:03:19"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fit under the peak or pay for the peak",
+      "explanation": "Sort new load by whether it can stop at the peak. Load that can stop fits in capacity already paid for and deserves a discount; load that must run at every hour causes new building and should pay all of it, or others subsidize it.",
+      "speaker": "Jigar Shah",
+      "at": "00:10:52"
+    },
+    {
+      "name": "New assets are a premium, old assets are cheap",
+      "explanation": "Every new power asset looks expensive until it is paid off, then runs for decades at its variable cost. What matters for bills is the mix of new and amortized assets, so steady additions keep prices affordable.",
+      "speaker": "Jigar Shah",
+      "at": "00:18:28"
+    },
+    {
+      "name": "Order book before supply chain",
+      "explanation": "Suppliers do not invest in capacity for one-off orders. A technology needs a visible pipeline of firm orders at a regular pace for one design before its suppliers will commit money.",
+      "speaker": "Jigar Shah",
+      "at": "00:58:02"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Vogtle Unit 4 will be turned on by the end of the second quarter of 2024.",
+      "speaker": "Jigar Shah",
+      "at": "00:14:03",
+      "quote": "turning on here by the end of the second quarter",
+      "deadline": "2024-06-30"
+    },
+    {
+      "text": "Not all of the $263 billion of active Loan Programs Office applications will be processed by December 31, 2024.",
+      "speaker": "Jigar Shah",
+      "at": "00:51:33",
+      "quote": "They're not all gonna get processed by 1231, I can guarantee you that",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "The federal permit for the Rhyolite Ridge lithium project in Nevada will be completed in 2024.",
+      "speaker": "Jigar Shah",
+      "at": "00:45:06",
+      "quote": "now we're expecting it to be completed uh this year",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "The Loan Programs Office will start approving sustainable aviation fuel and biofuel projects in 2024.",
+      "speaker": "Jigar Shah",
+      "at": "00:19:30",
+      "quote": "We're gonna start seeing the first approvals there this year",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "The United States will be a net exporter of lithium by the end of the decade.",
+      "speaker": "Jigar Shah",
+      "at": "00:47:10",
+      "quote": "we're gonna be a net exporter of lithium by the end of the decade",
+      "deadline": "2030"
+    },
+    {
+      "text": "The United States will be able to produce lithium at a lower cost than China by the end of the decade.",
+      "speaker": "Jigar Shah",
+      "at": "00:46:10",
+      "quote": "I think we're gonna be able to produce lithium at lower than the cost of China here by the end of the decade",
+      "deadline": "2030"
+    },
+    {
+      "text": "Independent power producers and electric utilities of all kinds, not only nuclear owners, will be re-rated as growth stocks over the five to six years from March 2024.",
+      "speaker": "Michael Bradley",
+      "at": "00:05:30",
+      "quote": "we're going to have a re-rating of you know IPPs and electric utilities",
+      "deadline": "2030"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Why coal plants are closing",
+      "position": "Plants of about 55 years generate at seven cents per kWh against wholesale prices of $35 to $39/MWh, so many would close even without EPA rules.",
+      "against": "Maynard Holt's view that EPA compliance costs are part of the cause",
+      "speaker": "Jigar Shah",
+      "at": "00:24:54"
+    },
+    {
+      "topic": "New gas as the easy answer to load growth",
+      "position": "Gas is easy only for a plant here and there; a build of 20 to 25 GW in the Southeast runs into pipeline limits and raises costs for everyone.",
+      "against": "The common view that nuclear is expensive and gas plants are simple",
+      "speaker": "Jigar Shah",
+      "at": "00:34:24"
+    },
+    {
+      "topic": "The 2024 LNG export study",
+      "position": "Studying the price effect after a large run-up in export capacity is reasonable, and it gives investors time to catch up.",
+      "against": "Critics who treated the pause for study as a major blow",
+      "speaker": "Jigar Shah",
+      "at": "00:41:56"
+    },
+    {
+      "topic": "Whether electric vehicles are stalling",
+      "position": "Slower growth than expected does not change the end point, because combustion car sales are down since 2019 and suppliers are no longer investing in them.",
+      "against": "Commentators who read 25% growth instead of 50% as failure",
+      "speaker": "Jigar Shah",
+      "at": "00:55:53"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Load Factor",
+    "Load Flexibility",
+    "Demand Response",
+    "Cost Shifting",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Large Load Rate Impact",
+    "Energy Dominance Financing Program",
+    "Virtual Power Plant",
+    "Dynamic Line Rating",
+    "Grid-Enhancing Technology",
+    "Reconductoring",
+    "Advanced Conductor",
+    "Clean Firm Power",
+    "Enhanced Geothermal System",
+    "First-of-a-Kind Plant",
+    "Learning Rate",
+    "Power Purchase Agreement",
+    "Planned Coal Retirement",
+    "Co-Location",
+    "Clean Hydrogen Production Credit",
+    "Hourly Matching",
+    "Behind-the-Meter Storage",
+    "Hydraulic Fracturing"
+  ],
+  "new_concepts": [
+    {
+      "name": "Clean Hydrogen Production Credit",
+      "definition": "The federal tax credit under section 45V for producing hydrogen with low lifecycle emissions, whose rules decide which projects count as clean.",
+      "aliases": [
+        "45V",
+        "45V credit"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "Bureau of Land Management",
+      "kind": "agency"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Vogtle Units 3 and 4 Completion",
+      "kind": "event"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Vistra",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "EQT Corporation",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "PacifiCorp",
+      "kind": "company"
+    },
+    {
+      "name": "LongPath Technologies",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Geothermal liftoff report (to be launched at CERAWeek 2024)",
+      "author": "US Department of Energy",
+      "at": "00:01:13"
+    },
+    {
+      "kind": "book",
+      "title": "Book on mining by \"Ernie from Reuters\" (title not given on air)",
+      "author": null,
+      "at": "00:45:06"
+    }
+  ],
+  "open_questions": [
+    "Who will carry cost overruns on a third AP1000 project if hyperscalers, as Shah says, will not?",
+    "What does the 40% utilization figure measure, and is it the same for generation, transmission and distribution?",
+    "Does a chip that draws 700 W really match an average US home over a year? Shah gives no household figure to check against.",
+    "How does National Grid get from 10% flexible load to a 40% saving on grid costs?",
+    "How much of the coal retirement decision comes from EPA compliance spending and how much from age and running cost?"
+  ]
+}

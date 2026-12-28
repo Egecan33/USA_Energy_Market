@@ -1,0 +1,259 @@
+{
+  "episode_id": "power-podcast-2025-03-19-186-how-virtual-power-plants-enhance",
+  "one_liner": "Sally Jacquemin of AspenTech says virtual power plants become profitable first where renewables, congestion and power prices are high, and that utilities must renew control room software to manage a two-way grid.",
+  "summary": "Aaron Larson talks with Sally Jacquemin, who leads the power and utilities business at AspenTech, a company that sells control room software to utilities. She starts with a list of pressures on utilities: renewables, electrification, equipment that can be over 100 years old, severe weather, cyber threats and a workforce of which more than half in North America can retire in the next few years. The grid was built for one-way flow and now has two-way flow, so balancing supply and demand is harder and the demand side has to become flexible. A virtual power plant groups many assets so that together they can be dispatched. She says it is now profitable in many markets, and that the first adopters are regions with more intermittent supply, more congestion and higher rates, because power in short periods is worth more there. Changing control rooms is slow, since the systems are critical infrastructure under regulation and projects take years. Her main security advice is to upgrade every couple of years, which many utilities struggle to do. She expects data centers to open a market for independent producers, virtual power plants and microgrids that can move faster than regulated utilities, and says interest in small modular reactors has changed within a year. She compares the moment to telecoms in the 1980s. The future, in her view, needs hardware, data systems and new business models. The talk ends with AspenTech products shown at the DISTRIBUTECH event. She gives almost no costs, sizes or examples of a working virtual power plant.",
+  "why_it_matters": "It is an accessible statement of why aggregated resources earn most where supply is least steady, and of why utility software changes slowly. It should be read as a vendor's view: the guest sells the systems she recommends, and no measured results are offered.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "grid-fundamentals",
+    "demand-load-growth",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Sally Jacquemin",
+      "role": "Vice President and General Manager of Power and Utilities",
+      "org": "AspenTech"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:00",
+      "title": "Pressures on utilities",
+      "summary": "Renewables, electrification, old equipment, weather, cyber threats and retirements arrive together."
+    },
+    {
+      "at": "00:04:03",
+      "title": "Flexible demand and virtual power plants",
+      "summary": "Two-way flow and intermittent supply make load flexibility and aggregated resources more useful."
+    },
+    {
+      "at": "00:06:05",
+      "title": "Where they pay first",
+      "summary": "High renewables, congestion and electricity rates make the economics attractive."
+    },
+    {
+      "at": "00:10:05",
+      "title": "Control rooms and cybersecurity",
+      "summary": "Control systems are regulated critical infrastructure; upgrades are slow but needed."
+    },
+    {
+      "at": "00:14:08",
+      "title": "Data centers and new players",
+      "summary": "Independent producers can move faster than utilities, and small modular reactors are back in discussion."
+    },
+    {
+      "at": "00:20:18",
+      "title": "What the future grid needs",
+      "summary": "Physical investment, data systems and changed business models."
+    },
+    {
+      "at": "00:24:23",
+      "title": "DISTRIBUTECH preview",
+      "summary": "AspenTech presents its products, including network model management from the acquired Open Grid Systems."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Because more power supply is intermittent, demand also has to become flexible, through programs that move household use to the night and industrial programs that curtail load when supply is short.",
+      "kind": "mechanism",
+      "speaker": "Sally Jacquemin",
+      "at": "00:04:03",
+      "quote": "the demand side also needs to be more flexible and intermittent to match that intermittency",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A virtual power plant aggregates many distributed resources or other electrical assets so that they can be dispatched together and affect the grid more than any one of them could alone.",
+      "kind": "mechanism",
+      "speaker": "Sally Jacquemin",
+      "at": "00:06:05",
+      "quote": "a virtual power plant is essentially an aggregation of lots of different resources or assets from the grid",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jacquemin of AspenTech says virtual power plants were already profitable in many markets by March 2025 because of the value of the power they supply in periods of low supply; she gives no figures.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:06:05",
+      "quote": "it's now profitable for these virtual power plants in many markets",
+      "concepts": [
+        "Virtual Power Plant"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Regions with more renewables, more congestion and more peak demand are the first adopters of virtual power plants, since they also tend to have high electricity rates that make flexible power more valuable.",
+      "kind": "mechanism",
+      "speaker": "Sally Jacquemin",
+      "at": "00:08:05",
+      "quote": "with more congestion more Peak demand those are the areas we're seeing first adopters of the technology",
+      "concepts": [
+        "Virtual Power Plant",
+        "Transmission Congestion",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some AspenTech utility customers can meet over 100% of their power needs from renewables when sun and wind are strong, and Jacquemin says the balance can change very quickly when a cloud passes or the wind stops.",
+      "kind": "fact",
+      "speaker": "Sally Jacquemin",
+      "at": "00:08:05",
+      "quote": "over a 100% of the power can be generated by Renewables",
+      "concepts": [
+        "Net Load Ramp",
+        "Net Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Changing control room technology at a utility usually takes years, because the systems are regulated critical infrastructure and an outage would become a public crisis.",
+      "kind": "fact",
+      "speaker": "Sally Jacquemin",
+      "at": "00:10:05",
+      "quote": "a big deal and it's usually years in the making",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jacquemin recommends that utilities upgrade control software every couple of years for security, but says many struggle because each system combines servers, firewalls, third-party software and backup instances.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:12:08",
+      "quote": "upgrading every couple of years and keeping their systems fresh with the latest patches",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "More than 50% of utility workers in North America are eligible to retire in the next few years, according to Jacquemin in March 2025, which adds a skills shortage to the other pressures on utilities.",
+      "kind": "number",
+      "speaker": "Sally Jacquemin",
+      "at": "00:02:02",
+      "quote": "more than 50% of utility workers are eligible for retirement in North America in the next few years",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities do not have spare capacity ready for data centers, so a market is opening for independent power producers, virtual power plants and microgrids, which Jacquemin says can move and build faster than regulated utilities.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:16:11",
+      "quote": "they can move faster and they can build plants faster than uh regulated utility",
+      "concepts": [
+        "Data Center",
+        "Independent Power Producer",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jacquemin says the outlook for small modular reactors went from quite dismal to the forefront of discussion within about 12 months, because of AI and data center demand.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:16:11",
+      "quote": "the outlook on small modular reactors was not very attractive you know quite dismal",
+      "concepts": [
+        "Small Modular Reactor",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data from field sensors and inverters is overwhelming utilities, which need systems to capture and store it and turn it into information they can act on; Jacquemin thinks some may still be short of their goal in 10 or 20 years.",
+      "kind": "opinion",
+      "speaker": "Sally Jacquemin",
+      "at": "00:22:20",
+      "quote": "all that data is now overwhelming the utilities",
+      "concepts": [
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of utility workers eligible to retire in the next few years",
+      "value": "more than 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "Sally Jacquemin",
+      "at": "00:02:02"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Flexibility is worth most where supply is least firm",
+      "explanation": "To find where an aggregated resource will pay, look for much intermittent supply, congestion, peak demand and high rates. These conditions raise the value of power that can be called on during short periods.",
+      "speaker": "Sally Jacquemin",
+      "at": "00:08:05"
+    },
+    {
+      "name": "The telecoms comparison",
+      "explanation": "Jacquemin compares power today with telephones in the 1980s, when customers had one provider and a landline. New technology, vendors and services then changed the industry, and she thinks power is at the start of the same change.",
+      "speaker": "Sally Jacquemin",
+      "at": "00:18:15"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [],
+  "concepts": [
+    "Load Flexibility",
+    "Demand Response",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Distributed Energy Resource",
+    "Transmission Congestion",
+    "Peak Demand",
+    "Net Load Ramp",
+    "Net Load",
+    "Critical Infrastructure Protection Standard",
+    "Data Center",
+    "Independent Power Producer",
+    "Speed to Power",
+    "Small Modular Reactor"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "AspenTech",
+      "kind": "company"
+    },
+    {
+      "name": "Open Grid Systems",
+      "kind": "company"
+    },
+    {
+      "name": "POWER magazine",
+      "kind": "organization"
+    },
+    {
+      "name": "Sally Jacquemin",
+      "kind": "person"
+    },
+    {
+      "name": "Aaron Larson",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "In which markets are virtual power plants profitable, at what scale, and with what income? The guest names none.",
+    "How do virtual power plants compare in cost with batteries or peaking plants in the regions she describes?",
+    "How often do US utilities really upgrade control room software, and what does a delay cost in security or reliability?"
+  ]
+}

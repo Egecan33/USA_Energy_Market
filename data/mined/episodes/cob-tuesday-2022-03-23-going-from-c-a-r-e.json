@@ -1,0 +1,915 @@
+{
+  "episode_id": "cob-tuesday-2022-03-23-going-from-c-a-r-e",
+  "one_liner": "A year after Winter Storm Uri, ERCOT's Brad Jones and Bill Flores argue that Texas must put reliability ahead of low cost, and buy attributes such as duration and speed so dispatchable plants stay while solar and wind grow.",
+  "summary": "The show opens with market notes on Russia, Saudi Aramco and two items from Washington, then slides on ERCOT built with the data firm Orennia, which project wind and solar at possibly more than half of annual generation in 2030. Brad Jones, ERCOT's interim chief executive, explains how a list of fixes collected from retired regulators and executives became a 60-item roadmap, with 53 items done. The common thread is that for 20 years Texas had traded some reliability for low cost, and those choices were being reopened: a firm fuel requirement, over a billion dollars of transmission for the Lower Rio Grande Valley, and weatherization. Bill Flores, vice chair of ERCOT's board and a former congressman, sets out who controls what, and says wind weakened the economics of thermal plants, so policy must again support investment in them. Jones's central idea is that keeping dispatchable resources is what allows more wind and solar, because the system must survive hours that are dark and still. He would do it by defining attributes, such as a ten-minute start or eight hours of duration, and running a competitive market for each. He proposes reordering the industry's acronym from CARE to RACE, with reliability first and some affordability given up. The two men then cover slow transmission against fast solar, crypto mining as flexible load, paying for plants that will sit idle, and a planning rule for hurricanes. They split on nuclear: Jones doubts it fits a system that needs fast ramping, while Flores calls it the highest-value source. Jones closes on longer batteries and distributed generation, and Flores on land use and mining limits.",
+  "why_it_matters": "This is a record of how ERCOT's leadership framed the grid problem 13 months after Uri: keep dispatchable resources so that solar and wind can grow, and pay for defined attributes instead of named technologies. It gives a baseline for scoring later Texas choices on firm fuel, storage duration rules and coastal transmission. Both guests were describing their own organization's record, so the performance claims come from interested parties.",
+  "signal": 3,
+  "pillars": [
+    "regional-markets",
+    "reliability-resilience",
+    "wholesale-design",
+    "generation",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Brad Jones",
+      "role": "Interim President and Chief Executive Officer",
+      "org": "ERCOT"
+    },
+    {
+      "name": "Bill Flores",
+      "role": "Vice Chair and Independent Board Member",
+      "org": "ERCOT"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:27",
+      "title": "Russia, Aramco and Washington",
+      "summary": "Mike Bradley covers oil service companies pulling back from Russia and Aramco's growth plan; Colin Fenton criticizes the SEC climate disclosure proposal and a House letter on gasoline prices."
+    },
+    {
+      "at": "00:07:00",
+      "title": "ERCOT in three slides",
+      "summary": "Todd Scruggs shows the changing generation mix, the interconnection queue moving from gas to solar and storage, and a 2030 net load with two peaks."
+    },
+    {
+      "at": "00:14:38",
+      "title": "The 60-item roadmap",
+      "summary": "Jones turned suggestions from retired industry figures into 60 initiatives, revisiting places where reliability had been traded for low cost."
+    },
+    {
+      "at": "00:18:51",
+      "title": "Who controls the Texas grid",
+      "summary": "Flores maps the legislature, the utility commission, the Railroad Commission and ERCOT, and says policy is shifting from pushing wind toward resilience."
+    },
+    {
+      "at": "00:26:35",
+      "title": "Dark and still, and buying attributes",
+      "summary": "Jones argues that dispatchable resources enable renewables and that markets should define attributes, not technologies."
+    },
+    {
+      "at": "00:32:10",
+      "title": "Electrons of different value, crypto and governance",
+      "summary": "Flores ranks electrons by availability, describes crypto mining as flexible demand and explains the new independent board."
+    },
+    {
+      "at": "00:36:28",
+      "title": "From CARE to RACE",
+      "summary": "Jones moves reliability to the front of the industry's acronym and accepts some loss of affordability."
+    },
+    {
+      "at": "00:39:40",
+      "title": "Transmission is slower than everything else",
+      "summary": "Solar takes about two years to develop and transmission four to six or more, so solar is moving east of I-35."
+    },
+    {
+      "at": "00:48:44",
+      "title": "Redundancy",
+      "summary": "Solar will lower midday prices, idle plants still need to be paid, and the Gulf Coast may need its own transmission planning rule."
+    },
+    {
+      "at": "00:53:01",
+      "title": "Two views of nuclear",
+      "summary": "Jones sees no great application in Texas yet because the need is fast ramping; Flores values zero emissions, constant output and siting near load."
+    },
+    {
+      "at": "00:58:29",
+      "title": "Lessons from other regions",
+      "summary": "Both guests see impractical short-run renewable goals elsewhere and cite Germany and the closure of Indian Point."
+    },
+    {
+      "at": "01:01:44",
+      "title": "Weatherization after Uri",
+      "summary": "Jones describes the 50,000 MW loss, the new standard and the inspection of more than 300 facilities."
+    },
+    {
+      "at": "01:05:55",
+      "title": "The next ten years",
+      "summary": "Jones expects longer-duration batteries and distributed generation; Flores expects land use and materials limits and points to small reactors."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ERCOT's post-Uri reform plan was a public roadmap of 60 initiatives, built from suggestions Brad Jones gathered from former regulators and company executives; he said 53 of the 60 were complete by March 2022.",
+      "kind": "fact",
+      "speaker": "Brad Jones",
+      "at": "00:17:43",
+      "quote": "We've currently completed 53 of the 60 initiatives on the roadmap",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "For about 20 years ERCOT accepted lower reliability in some areas in exchange for lower cost, according to its interim chief executive, and the 2021 reforms reopened those choices one by one.",
+      "kind": "opinion",
+      "speaker": "Brad Jones",
+      "at": "00:16:41",
+      "quote": "we can make this system as reliable as anyone wants it to be, but there's a cost that goes with that",
+      "concepts": [
+        "Value of Service Reliability",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT and the Public Utility Commission of Texas were putting in place a firm or on-site fuel requirement so that some generators can run if the natural gas system fails, which Jones said New York, New England, PJM and many other regions already had in some form.",
+      "kind": "fact",
+      "speaker": "Brad Jones",
+      "at": "00:16:41",
+      "quote": "On that list of 60 items includes a firm fuel or on-site fuel type requirement",
+      "concepts": [
+        "Firm Fuel",
+        "Dual-Fuel Capability",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas had underbuilt transmission into the Lower Rio Grande Valley for 20 or so years; in the year after Uri the utility commission approved over a billion dollars of new lines there, which also lets more wind be built in that region.",
+      "kind": "fact",
+      "speaker": "Brad Jones",
+      "at": "00:17:43",
+      "quote": "they've already approved uh over a billion dollars of additional transmission to that area",
+      "concepts": [
+        "Regional Transmission Planning",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Texas the legislature sets the statutory framework, the Public Utility Commission holds most of the delegated authority, the Railroad Commission oversees the gas supply, and ERCOT acts as market manager and air traffic controller for assets that others own.",
+      "kind": "mechanism",
+      "speaker": "Bill Flores",
+      "at": "00:19:59",
+      "quote": "ERCOT is essentially the uh market manager and the air traffic controller, if you will, for all those assets",
+      "concepts": [
+        "Independent System Operator",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas pushed wind through state policy, federal incentives and state-backed transmission from West Texas, and the resulting wind output weakened the economics of nuclear, coal and gas plants, which left less investment in them.",
+      "kind": "mechanism",
+      "speaker": "Bill Flores",
+      "at": "00:23:17",
+      "quote": "One of the things that that wind does is it hurts the economics for your traditional thermal generations, think nuclear coal and natural gas",
+      "concepts": [
+        "Onshore Wind Power",
+        "Merit Order",
+        "Missing Money"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flores argues that a lack of resilience is itself a cost with a low probability and a very large size, as Uri showed, and that Texans had been less inclined to pay for avoiding it.",
+      "kind": "opinion",
+      "speaker": "Bill Flores",
+      "at": "00:24:26",
+      "quote": "the lack of resilience and reliability have a cost, maybe a lowest probability, but whenever that happens, like you did with URI, it has a huge cost",
+      "concepts": [
+        "Grid Resilience",
+        "Winter Storm Uri",
+        "Value of Lost Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Retaining dispatchable resources is a condition for adding more solar and wind, not a rival to them: without units that can balance the system, ERCOT could not admit as much variable generation.",
+      "kind": "mechanism",
+      "speaker": "Brad Jones",
+      "at": "00:51:53",
+      "quote": "If we don't retain that type of generation, we can't allow as much of the solar and wind to come into our state because we won't be able to balance our system",
+      "concepts": [
+        "Net Load Ramp",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A grid operator should define the attributes the system needs, such as an eight-hour duration or a quick start, and open a competitive market for each one, so that any technology able to deliver the attribute can compete.",
+      "kind": "mechanism",
+      "speaker": "Brad Jones",
+      "at": "00:30:59",
+      "quote": "We design a market for the attributes we need, not for the technology",
+      "concepts": [
+        "Ancillary Service",
+        "Wholesale Market Attribute Procurement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's ancillary service for resources that start in about ten minutes and run for two hours suits batteries and fast-moving loads, but nights last at least eight hours, so ERCOT also needs some resources able to run for six to eight hours.",
+      "kind": "mechanism",
+      "speaker": "Brad Jones",
+      "at": "00:29:51",
+      "quote": "if it's dark for at least eight hours a night, that we have to have some generation types that are available to run for six or eight hours at a time",
+      "concepts": [
+        "Ancillary Service",
+        "Duration Requirement",
+        "Storage Duration",
+        "Non-Spinning Reserve Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Megawatt-hours differ in value according to when and how reliably they can be called: nuclear output is always on, battery output is valuable for only a couple of hours, and wind has zero fuel cost but no value in an hour when it is absent.",
+      "kind": "opinion",
+      "speaker": "Bill Flores",
+      "at": "00:32:10",
+      "quote": "some electrons have more uh value than other electrons",
+      "concepts": [
+        "Clean Firm Power",
+        "Market Value of Renewable Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crypto miners in Texas take up cheap power when wind and solar are plentiful and can go offline within minutes when they are not, which Flores says gives stability to the rest of the grid. He was welcoming the industry to the state.",
+      "kind": "mechanism",
+      "speaker": "Bill Flores",
+      "at": "00:34:16",
+      "quote": "if you get in a situation where you have less wind and less solar, you can tell in the shed and they can be offline in in minutes",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Load Flexibility",
+        "Controllable Load Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fast load growth from crypto mining also strains Texas planning: Jones said ERCOT needs to work with miners as partners because their loads arrive in great size and much faster than transmission can be built.",
+      "kind": "opinion",
+      "speaker": "Brad Jones",
+      "at": "00:40:47",
+      "quote": "we need to be working with those folks as partners to make sure that we can accommodate their very, very fast movement",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After Uri, Texas replaced ERCOT's governance with an independently selected board whose members hold no interest in the state's electricity business, and it also changed the commissioners at the Public Utility Commission.",
+      "kind": "fact",
+      "speaker": "Bill Flores",
+      "at": "00:35:17",
+      "quote": "You have an independently selected board",
+      "concepts": [
+        "Independent System Operator",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jones wants the industry's long-used ordering of clean, affordable, reliable electricity changed to reliable, affordable, clean, and accepts that proving reliability means giving up a little affordability.",
+      "kind": "opinion",
+      "speaker": "Brad Jones",
+      "at": "00:37:28",
+      "quote": "in order to do that, you have to pull a little bit away from affordability",
+      "concepts": [
+        "Energy Affordability",
+        "Grid Resilience"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas transmission typically takes four to six years to approve and build, against roughly two years of development for solar or wind, so ERCOT must plan about ten years ahead and keep adjusting to what actually gets built.",
+      "kind": "fact",
+      "speaker": "Brad Jones",
+      "at": "00:40:47",
+      "quote": "It's it's four to six years typically for transmission",
+      "concepts": [
+        "Regional Transmission Planning",
+        "Long Range Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "With west-to-east transmission limits tapped out, most planned ERCOT solar in early 2022 had moved to the east side of the I-35 corridor, north of Houston and east of Dallas, where most existing solar and much of the wind were in the west.",
+      "kind": "fact",
+      "speaker": "Brad Jones",
+      "at": "00:42:54",
+      "quote": "Most solar now is planned to be built to the right side of I-35",
+      "concepts": [
+        "Transmission Congestion",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT load was growing at about 2% a year in early 2022, a rate Jones called rare among industrialized states and nations and credited to the Texas business environment.",
+      "kind": "number",
+      "speaker": "Brad Jones",
+      "at": "00:45:15",
+      "quote": "we're growing in Texas at a rate of about 2% a year in load growth",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jones put ERCOT solar at about 3,000 MW at the start of summer 2021, 9,000 MW by its end and about 12,000 MW in March 2022. His starting point of about 300 MW a year earlier looks doubtful, since it implies a tenfold rise within a few months.",
+      "kind": "number",
+      "speaker": "Brad Jones",
+      "at": "00:49:51",
+      "quote": "right now, we're somewhere around 12,000 megawatts of solar",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Solar will lower midday summer prices in Texas and push plants that used to run then onto the sideline, so the market has to find a way to pay generation that runs few hours but is needed when it is dark and still.",
+      "kind": "mechanism",
+      "speaker": "Brad Jones",
+      "at": "00:49:51",
+      "quote": "we have to also find ways to pay for that redundant generation to be on the sideline",
+      "concepts": [
+        "Missing Money",
+        "Resource Adequacy",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas transmission planning treated the Gulf Coast like any other region although a major hurricane hits about every three years; Jones was asking the utility commission for a resilience criterion that would allow extra redundancy there.",
+      "kind": "fact",
+      "speaker": "Brad Jones",
+      "at": "00:50:53",
+      "quote": "Our current planning process for transmission in the state treats the Gulf Coast just like every other region of Texas",
+      "concepts": [
+        "Grid Resilience",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Colin Fenton of Veriten says the coal capacity called on in summer 2021 was already running at only 13% utilization, went up briefly to 26% and fell back, a rate he says no business person would call healthy.",
+      "kind": "number",
+      "speaker": "Colin Fenton",
+      "at": "00:51:53",
+      "quote": "it was already running at a 13% utilization and briefly went up to 26 and then went back down to 13",
+      "concepts": [
+        "Capacity Factor",
+        "Missing Money"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "A 20,000 MW solar fleet in Texas would drop off within roughly two hours at dusk, and batteries with one to two hours of charge cover only part of that, so something else has to follow them quickly.",
+      "kind": "mechanism",
+      "speaker": "Brad Jones",
+      "at": "00:54:11",
+      "quote": "every bit of that solar turns off in roughly two hours at dusk",
+      "concepts": [
+        "Net Load Ramp",
+        "Duck Curve",
+        "Storage Duration",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Jones saw no great application for nuclear in Texas as of 2022, because the system's need is flexible, fast-moving generation and the existing nuclear type does not really modulate; he said modular reactors had been 20 years away for 20 years.",
+      "kind": "opinion",
+      "speaker": "Brad Jones",
+      "at": "00:54:11",
+      "quote": "nuclear is not the type of generation that really modulates or is dispatchable, at least not the type of nuclear we currently have in our system",
+      "concepts": [
+        "Small Modular Reactor",
+        "Net Load Ramp"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flores considers nuclear the highest-value generation source because it is always on and has zero emissions, and because new reactors could sit near load and reduce transmission spending; he grants that throttling output is a challenge and that plants cost a lot.",
+      "kind": "opinion",
+      "speaker": "Bill Flores",
+      "at": "00:55:14",
+      "quote": "it has the highest value generation source because it is always on its base load power",
+      "concepts": [
+        "Small Modular Reactor",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Jones says many states can balance a renewable portfolio with hydropower, a resource Texas lacks, and that regions without it will find a full renewable fleet difficult to achieve; East Coast states turning to offshore wind also need significant backup reserves.",
+      "kind": "opinion",
+      "speaker": "Brad Jones",
+      "at": "00:58:29",
+      "quote": "for those that don't have that resource, it's going to be difficult to achieve",
+      "concepts": [
+        "Conventional Hydropower",
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flores says New York's carbon emissions rose after it closed the Indian Point nuclear plant because natural gas replaced it. He gives no figures and defers to Jones, a former head of the New York ISO, as better informed.",
+      "kind": "fact",
+      "speaker": "Bill Flores",
+      "at": "01:00:43",
+      "quote": "So their carbon emissions are higher today than they were when they should at the point the day they turned off Indian Point",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During Winter Storm Uri ERCOT lost about 50,000 MW of generation, mostly to weather-related failures along with gas supply problems and ice on wind turbines, against a summer peak load of 74,000 MW and a California peak of about 48,000 MW.",
+      "kind": "number",
+      "speaker": "Brad Jones",
+      "at": "01:01:44",
+      "quote": "we lost 50,000 megawatts of generation capacity",
+      "concepts": [
+        "Winter Storm Uri",
+        "Correlated Failure",
+        "Freeze-Off"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas generators had weatherized to the conditions of a 2011 cold event, and 2021 was about 10 degrees colder, so meeting the previous worst case did not protect the fleet from the next one.",
+      "kind": "mechanism",
+      "speaker": "Brad Jones",
+      "at": "01:03:49",
+      "quote": "They had weatherized but they had weatherized to a 2011 standard",
+      "concepts": [
+        "Extreme Cold Weather Temperature",
+        "Winter Storm Uri"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under a weatherization rule passed in November 2021, ERCOT inspected about 300 generation facilities and all but about three units passed, and Jones reported only a few megawatts of cold-weather trouble that winter. The winter storms he cites were not compared with Uri.",
+      "kind": "fact",
+      "speaker": "Brad Jones",
+      "at": "01:03:49",
+      "quote": "So roughly a 99% passage rate on that weatherization inspection",
+      "concepts": [
+        "Extreme Cold Weather Temperature",
+        "Winter Storm Uri"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed generation behind stores or in microgrids would sit idle when wind and solar make grid power cheap and start when the grid is short, and Jones says ERCOT rules already let it take part directly in the market.",
+      "kind": "mechanism",
+      "speaker": "Brad Jones",
+      "at": "01:08:05",
+      "quote": "That level of distributed generation has the capability to both improve reliability while also support the grid",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Flores expects physical limits to slow wind, solar and storage: land use objections already visible in Iowa, and the mining, tailings, trade and national security questions raised by grid-scale storage built with 2022 technology.",
+      "kind": "opinion",
+      "speaker": "Bill Flores",
+      "at": "01:10:09",
+      "quote": "you're talking about massive amounts of mining, massive amounts of of uh tailings and environmental issues to deal with",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fenton argues that the SEC's 2022 climate disclosure proposal would double count emissions, because every reporting company includes Scope 3 with no netting, and would also omit emissions, because private and smaller companies are exempt or carved out.",
+      "kind": "opinion",
+      "speaker": "Colin Fenton",
+      "at": "00:04:31",
+      "quote": "this policy, if adopted, would guarantee double counting because each of the companies reporting would have to go through their scope three emissions",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "ERCOT roadmap initiatives completed, out of 60",
+      "value": "53",
+      "unit": "initiatives",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "00:17:43"
+    },
+    {
+      "metric": "Transmission approved for the Lower Rio Grande Valley",
+      "value": "over 1 billion",
+      "unit": "$",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "00:17:43"
+    },
+    {
+      "metric": "Generation units in the ERCOT system",
+      "value": "700",
+      "unit": "units",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Bill Flores",
+      "at": "00:19:59"
+    },
+    {
+      "metric": "Transmission lines in the ERCOT system",
+      "value": "46,000 or 47,000",
+      "unit": "miles",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Bill Flores",
+      "at": "00:19:59"
+    },
+    {
+      "metric": "Customers served in the ERCOT system",
+      "value": "about 26 million",
+      "unit": "customers",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Bill Flores",
+      "at": "00:19:59"
+    },
+    {
+      "metric": "ERCOT load growth",
+      "value": "about 2",
+      "unit": "percent per year",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "00:45:15"
+    },
+    {
+      "metric": "ERCOT solar capacity",
+      "value": "somewhere around 12,000",
+      "unit": "MW",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "00:49:51"
+    },
+    {
+      "metric": "ERCOT solar capacity at the end of summer 2021",
+      "value": "9,000",
+      "unit": "MW",
+      "as_of": "2021-09",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "00:49:51"
+    },
+    {
+      "metric": "Typical time to approve and build transmission",
+      "value": "4 to 6",
+      "unit": "years",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "00:40:47"
+    },
+    {
+      "metric": "Solar or wind development cycle",
+      "value": "about 2",
+      "unit": "years",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "00:42:54"
+    },
+    {
+      "metric": "Generation lost during Winter Storm Uri",
+      "value": "50,000",
+      "unit": "MW",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "01:01:44"
+    },
+    {
+      "metric": "ERCOT summer peak load",
+      "value": "74,000",
+      "unit": "MW",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "01:01:44"
+    },
+    {
+      "metric": "California highest hourly demand, as stated",
+      "value": "48,000",
+      "unit": "MW",
+      "as_of": "2022-03",
+      "region": "California",
+      "speaker": "Brad Jones",
+      "at": "01:01:44"
+    },
+    {
+      "metric": "Generation facilities inspected for weatherization",
+      "value": "about 300",
+      "unit": "facilities",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "01:03:49"
+    },
+    {
+      "metric": "Weatherization inspection pass rate",
+      "value": "roughly 99",
+      "unit": "percent",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Brad Jones",
+      "at": "01:03:49"
+    },
+    {
+      "metric": "Projected peak annual spending on new Texas solar, Orennia slide",
+      "value": "about 13 billion",
+      "unit": "$ per year",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Todd Scruggs",
+      "at": "00:10:20"
+    },
+    {
+      "metric": "Projected new Texas solar footprint, Orennia slide",
+      "value": "about 225,000",
+      "unit": "acres",
+      "as_of": "2022-03",
+      "region": "ERCOT",
+      "speaker": "Todd Scruggs",
+      "at": "00:11:23"
+    },
+    {
+      "metric": "Russian oil production",
+      "value": "around 10.1 million",
+      "unit": "barrels per day",
+      "as_of": "2022-03",
+      "region": "Russia",
+      "speaker": "Michael Bradley",
+      "at": "00:01:27"
+    },
+    {
+      "metric": "Rooftop solar in Germany, as stated",
+      "value": "over 30,000",
+      "unit": "MW",
+      "as_of": "2022-03",
+      "region": "Germany",
+      "speaker": "Brad Jones",
+      "at": "00:59:33"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Buy attributes, not technologies",
+      "explanation": "Write down what the system needs in physical terms, such as minutes to start and hours of duration, then run a separate competitive market for each attribute. Any resource that meets it can enter, and the missed revenue tells technologies like batteries what to become.",
+      "speaker": "Brad Jones",
+      "at": "00:30:59"
+    },
+    {
+      "name": "From CARE to RACE",
+      "explanation": "The order of priorities decides the trade-offs. With clean, affordable, reliable, reliability gives way first; with reliable, affordable, clean, some affordability is spent to keep reliability, and the other goals stay in the list.",
+      "speaker": "Brad Jones",
+      "at": "00:36:28"
+    },
+    {
+      "name": "Balancing capacity sets the ceiling on renewables",
+      "explanation": "How much wind and solar a system can admit depends on how much it keeps that can cover dark and still hours. Dispatchable units, batteries and flexible loads are therefore complements to renewables.",
+      "speaker": "Brad Jones",
+      "at": "00:27:45"
+    },
+    {
+      "name": "Electrons have different values",
+      "explanation": "Judge a power source by when it can be called and for how long as well as by its fuel cost. Free energy that is absent in the critical hour is worth nothing in that hour.",
+      "speaker": "Bill Flores",
+      "at": "00:33:14"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ERCOT will easily have 20,000 MW of solar within the next couple of years, up from about 12,000 MW in March 2022.",
+      "speaker": "Brad Jones",
+      "at": "00:49:51",
+      "quote": "we believe in the next couple of years, we'll be easily at 20,000 megawatts of solar",
+      "deadline": "2024-03"
+    },
+    {
+      "text": "Wind and solar could supply more than 50% of ERCOT's annual generation in 2030, according to an Orennia projection shown on the program.",
+      "speaker": "Todd Scruggs",
+      "at": "00:09:16",
+      "quote": "wind and solar uh could be more than 50 percent of the total annual generation that year",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Russian oil production could fall from about 10.1 million barrels a day to near 9.5 million in 2023 or 2024 as western service companies stop investing.",
+      "speaker": "Michael Bradley",
+      "at": "00:01:27",
+      "quote": "below 10, maybe near nine and a half million barrels a day in the 23, 24 time frame",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "Batteries will shift toward four-hour and longer durations because many ERCOT markets will demand it; Jones says some batteries could already run for 12 hours.",
+      "speaker": "Brad Jones",
+      "at": "01:06:56",
+      "quote": "for many of our markets, we're going to demand that those uh facilities have a four-hour duration or even longer duration capability",
+      "deadline": null
+    },
+    {
+      "text": "Texas will begin to see more land use pushback against wind and solar, as Iowa already had.",
+      "speaker": "Bill Flores",
+      "at": "01:09:06",
+      "quote": "I expect that we'll begin to see more of that in Texas",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Nuclear power in ERCOT",
+      "position": "New reactors make sense as part of the future Texas mix because they are always on, emit nothing and can sit near load.",
+      "against": "Brad Jones, who says the need is fast ramping and sees no great application for nuclear in Texas yet",
+      "speaker": "Bill Flores",
+      "at": "00:55:14"
+    },
+    {
+      "topic": "Whether protecting dispatchable plants blocks renewables",
+      "position": "It is the opposite: solar and wind can grow further only if enough balancing resources are retained.",
+      "against": "The view that supporting dispatchable resources means choosing one technology over the other",
+      "speaker": "Brad Jones",
+      "at": "00:27:45"
+    },
+    {
+      "topic": "Crypto mining and emissions",
+      "position": "Miners mostly use cheap power, which typically comes from wind and solar.",
+      "against": "Environmental groups that say crypto runs on dirty generation",
+      "speaker": "Bill Flores",
+      "at": "00:46:25"
+    },
+    {
+      "topic": "Oil company blame for gasoline prices",
+      "position": "The letter's allegations are Washington politics and in part factually wrong.",
+      "against": "The House Energy Committee chair, Congressman Frank Pallone, in his letter to energy chief executives",
+      "speaker": "Colin Fenton",
+      "at": "00:05:42"
+    }
+  ],
+  "concepts": [
+    "Winter Storm Uri",
+    "Firm Fuel",
+    "Dual-Fuel Capability",
+    "Gas-Electric Coordination",
+    "Ancillary Service",
+    "Wholesale Market Attribute Procurement",
+    "Duration Requirement",
+    "Storage Duration",
+    "Net Load Ramp",
+    "Duck Curve",
+    "Missing Money",
+    "Resource Adequacy",
+    "Energy-Only Market",
+    "Grid Resilience",
+    "Regional Transmission Planning",
+    "Transmission Congestion",
+    "Cryptocurrency Mining Load",
+    "Load Flexibility",
+    "Load Growth",
+    "Battery Energy Storage System",
+    "Small Modular Reactor",
+    "Clean Firm Power",
+    "Distributed Energy Resource",
+    "Energy Affordability",
+    "Correlated Failure",
+    "Extreme Cold Weather Temperature",
+    "Independent System Operator",
+    "Value of Service Reliability",
+    "Public Utility Commission",
+    "Onshore Wind Power",
+    "Merit Order",
+    "Value of Lost Load",
+    "Non-Spinning Reserve Service",
+    "Market Value of Renewable Generation",
+    "Controllable Load Resource",
+    "Large Load Interconnection",
+    "Long Range Transmission Planning",
+    "Interconnection Queue",
+    "Capacity Factor",
+    "Conventional Hydropower",
+    "Offshore Wind Power",
+    "Freeze-Off",
+    "Behind-the-Meter Generation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Wholesale Market Attribute Procurement",
+      "definition": "Designing power market products around a physical attribute the system needs, such as start time or hours of duration, and letting any technology that can deliver it compete.",
+      "aliases": [
+        "attribute-based market design",
+        "buying attributes, not technologies"
+      ]
+    },
+    {
+      "name": "Dunkelflaute",
+      "definition": "A German term, literally dark and still, for a period with little sun and little wind, when other resources must meet the whole load.",
+      "aliases": [
+        "dark doldrums",
+        "dark and still"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Railroad Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Orennia",
+      "kind": "company"
+    },
+    {
+      "name": "Veriten",
+      "kind": "company"
+    },
+    {
+      "name": "Saudi Aramco",
+      "kind": "company"
+    },
+    {
+      "name": "Securities and Exchange Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Texas Senate Bill 2",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Senate Bill 3",
+      "kind": "law"
+    },
+    {
+      "name": "Brad Jones",
+      "kind": "person"
+    },
+    {
+      "name": "Bill Flores",
+      "kind": "person"
+    },
+    {
+      "name": "Todd Scruggs",
+      "kind": "person"
+    },
+    {
+      "name": "Colin Fenton",
+      "kind": "person"
+    },
+    {
+      "name": "Peter Lake",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "ERCOT Roadmap to Improving Grid Reliability (60 initiatives)",
+      "author": "ERCOT",
+      "at": "00:17:43"
+    },
+    {
+      "kind": "other",
+      "title": "Pandora's Promise (documentary on nuclear power)",
+      "author": null,
+      "at": "00:55:14"
+    },
+    {
+      "kind": "report",
+      "title": "ERCOT 2021 study of west-to-east power transfer",
+      "author": "ERCOT",
+      "at": "00:41:52"
+    },
+    {
+      "kind": "other",
+      "title": "SEC proposed rule on climate risk disclosure",
+      "author": "Securities and Exchange Commission",
+      "at": "00:04:31"
+    }
+  ],
+  "open_questions": [
+    "Jones gives ERCOT solar as about 300 MW in spring 2021 and 3,000 MW by the start of summer. What does ERCOT's own capacity record show for early 2021?",
+    "How should Texas pay plants that solar pushes to the sideline: through new ancillary services, a capacity-like product or something else?",
+    "Flores says German carbon emissions were higher in 2022 than five years earlier. Do the official figures support that?",
+    "Did the utility commission adopt the hurricane resilience criterion Jones wanted for Gulf Coast transmission planning?",
+    "How would plants that passed the 2021 and 2022 inspections perform in cold as severe as Uri, which the winter discussed here did not test on air?"
+  ]
+}

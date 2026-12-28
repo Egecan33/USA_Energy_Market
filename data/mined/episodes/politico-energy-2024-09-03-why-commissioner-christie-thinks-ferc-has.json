@@ -1,0 +1,456 @@
+{
+  "episode_id": "politico-energy-2024-09-03-why-commissioner-christie-thinks-ferc-has",
+  "one_liner": "FERC Commissioner Mark Christie argues the agency has stopped protecting consumers: it presumes transmission costs are prudent, adds profit incentives he calls FERC candy, and in Order 1920 cut back the states' role.",
+  "summary": "Catherine Morehouse interviews FERC Commissioner Mark Christie, a Republican who dissented from Order 1920 after 17 years as a Virginia regulator. He says the Federal Power Act is a consumer protection statute and that Order 1920 serves developers and other special interests. He had voted for the proposed version because it gave states a strong role, which the final rule reversed. He declines to predict the Fourth Circuit case but thinks the rule exceeds FERC's authority, now that courts no longer defer to agencies under Chevron. The heart of the interview is how transmission costs reach bills. The national transmission rate base has tripled in a decade, he says, and about 80% of transmission spending in the RTO regions goes to local projects that the RTO does not plan. Many states lost the power to review those projects through certificate cases, and FERC then allows cost recovery through formula rates with a presumption that costs are prudent. On top sit incentives. Adders raise the return above the market cost of capital, construction work in progress makes consumers the bank, and abandoned plant recovery makes them the insurer. He praises RTO planning of regional projects, however, and would allow abandoned plant recovery if a state had certified the line. He links rising bills to a wider imbalance of falling dispatchable supply and demand from data centers and crypto mining, and reads PJM's 2024 capacity prices as a sign of what other regions will see. He calls this a coming reliability catastrophe. His one request to Congress is an office of consumer advocate at FERC, since the people who pay are not in the hearing room.",
+  "why_it_matters": "It is a compact statement of the consumer-side case against current transmission ratemaking, from a sitting commissioner: who reviews local projects, who carries the burden of proof and what each incentive shifts onto customers. Christie was the dissenter on Order 1920, so the case made by the order's supporters is not heard here.",
+  "signal": 4,
+  "pillars": [
+    "transmission-interconnection",
+    "regulation-institutions",
+    "utilities-finance",
+    "retail-affordability",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Mark Christie",
+      "role": "Commissioner",
+      "org": "Federal Energy Regulatory Commission"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:00",
+      "title": "Five commissioners again",
+      "summary": "Christie welcomes the return to a full commission."
+    },
+    {
+      "at": "00:02:02",
+      "title": "Why he opposed Order 1920",
+      "summary": "He says the rule serves special interests and reversed the state role that won his vote for the proposal."
+    },
+    {
+      "at": "00:04:09",
+      "title": "The court challenge",
+      "summary": "The Fourth Circuit will hear the case without Chevron deference; he thinks FERC lacks the authority."
+    },
+    {
+      "at": "00:06:13",
+      "title": "Local projects and missing checks",
+      "summary": "Transmission rate base has tripled and most RTO-area spending is on local projects with little state or federal review."
+    },
+    {
+      "at": "00:09:18",
+      "title": "FERC candy",
+      "summary": "Presumed prudence, return adders, construction work in progress and abandoned plant move cost and risk to consumers."
+    },
+    {
+      "at": "00:13:49",
+      "title": "The people not in the room",
+      "summary": "Hearings are filled with industry lawyers and lobbyists, so regulators must remember those who pay."
+    },
+    {
+      "at": "00:15:58",
+      "title": "Bills, capacity prices and reliability",
+      "summary": "Retail rates have jumped and PJM's capacity result reflects falling supply and rising demand."
+    },
+    {
+      "at": "00:19:16",
+      "title": "Congress and a consumer advocate",
+      "summary": "He likes parts of the Manchin-Barrasso bill and asks for a consumer advocate office at FERC."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Christie voted for the proposed version of FERC Order 1920 because it gave state regulators a strong role in transmission planning, and against the final rule because it reversed those provisions.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "00:03:08",
+      "quote": "The final rule went backwards on every one of those provisions for state involvement.",
+      "concepts": [
+        "Long-Term Regional Transmission Planning",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Major transmission lines are extraordinarily hard to build without state support, according to Christie, who as a Virginia regulator voted to approve more than 100 transmission projects, many of them controversial.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:03:08",
+      "quote": "unless you have state support, it's going to be extraordinarily hard to get any of these major transmission lines built",
+      "concepts": [
+        "Certificate of Public Convenience and Necessity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "With Chevron deference gone, Christie believes courts should find that Order 1920 goes beyond FERC's statutory authority, though he declines to predict how the Fourth Circuit will rule.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:05:10",
+      "quote": "if they look at it in terms of does FERC have statutory authority without Chevron deference, I don't think it does",
+      "concepts": [
+        "Chevron Deference",
+        "Long-Term Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US transmission rate base, the total of transmission assets on which utilities earn a return, has tripled in the last decade, and what goes into rate base goes into customers' monthly bills.",
+      "kind": "number",
+      "speaker": "Mark Christie",
+      "at": "00:06:13",
+      "quote": "which is the total amount of transmission assets put into rate base, has tripled in the last decade, triple",
+      "concepts": [
+        "Rate Base",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 80% of transmission spending in PJM and the other RTOs is on local projects proposed by a transmission owner in its own zone and not planned by the RTO.",
+      "kind": "number",
+      "speaker": "Mark Christie",
+      "at": "00:07:16",
+      "quote": "80% of the transmission spend in the RTOs, PJM and the others, is local projects.",
+      "concepts": [
+        "Supplemental Transmission Project",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "When some states joined an RTO, their legislatures were lobbied to take certificate review away from state regulators, which removed an important check on whether local transmission projects are needed and reasonably priced.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "00:07:16",
+      "quote": "their state legislatures were lobbied to change the laws to strip authority from the state regulators",
+      "concepts": [
+        "Certificate of Public Convenience and Necessity",
+        "Supplemental Transmission Project"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC lets transmission owners recover costs through formula rates with a presumption that the costs are prudent, whereas in state rate cases the utility has to prove its costs are reasonable; Christie says FERC could change that policy.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "00:08:17",
+      "quote": "FERC's policy is that the transmission owners get a presumption that their costs are prudent",
+      "concepts": [
+        "Presumption of Prudence",
+        "Transmission Formula Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC return on equity adders are a gift to developers in Christie's view: if the base return, for example 10%, is set correctly, another 100 basis points puts it above the market cost of capital.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "00:11:29",
+      "quote": "that's clearly above the market cost of capital if you got the ROE right. So that is nothing but a gift.",
+      "concepts": [
+        "Transmission Incentive Adder",
+        "Authorized Return on Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Energy Policy Act of 2005 told FERC to give incentives for transmission, but Christie argues that the word is broad and does not require adders to the return on equity.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:11:29",
+      "quote": "the term incentives is a very broad term, and it doesn't mean we have to give ROE adders",
+      "concepts": [
+        "Transmission Incentive Adder"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The construction work in progress incentive lets a transmission developer collect from consumers before the line is used and useful, which Christie says makes consumers the bank for the developer.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "00:11:29",
+      "quote": "the construction work in progress incentive is like making consumers the bank for the developer",
+      "concepts": [
+        "Construction Work in Progress Recovery",
+        "Used and Useful"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Abandoned plant recovery makes consumers the insurer of transmission developers; Christie would grant it only when a state has certified the project and an outside event, not the developer's fault, forces cancellation.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:11:29",
+      "quote": "Abandoned plant is making consumers the insurance company for developers.",
+      "concepts": [
+        "Abandoned Plant Incentive",
+        "Certificate of Public Convenience and Necessity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regional transmission planning by RTOs is working well, Christie says, and the broken parts of the system are those meant to protect consumers from paying too much.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:09:18",
+      "quote": "I think that the RTOs are doing an absolutely excellent job at planning regional projects",
+      "concepts": [
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US retail power costs rose about 10% in two years, Christie says, and by EIA data the average residential rate passed 16 cents per kWh in 2024.",
+      "kind": "number",
+      "speaker": "Mark Christie",
+      "at": "00:15:58",
+      "quote": "We're looking at a residential rate average across the country of over 16 cents a kilowatt-hour.",
+      "concepts": [
+        "Average Retail Price",
+        "Residential Electric Bill"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's 2024 capacity auction result reflects dispatchable plants leaving while data centers and crypto miners add demand, and Christie expects the same pattern across the country after about 20 years of flat load.",
+      "kind": "forecast",
+      "speaker": "Mark Christie",
+      "at": "00:18:14",
+      "quote": "it's indicative of what we're seeing really and going to see across the country",
+      "concepts": [
+        "Capacity Market",
+        "Base Residual Auction",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Christie has warned for about three years that the US is heading for a reliability catastrophe, driven by the loss of dispatchable generation and spikes in demand from data centers, AI and cryptocurrency miners.",
+      "kind": "forecast",
+      "speaker": "Mark Christie",
+      "at": "00:17:14",
+      "quote": "we're heading for a reliability catastrophe",
+      "concepts": [
+        "Resource Adequacy",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Manchin-Barrasso permitting bill contains a little-noticed provision requiring FERC to weigh in when other agencies' actions would harm reliability, such as EPA's power plant rule; Christie supports it.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "00:20:19",
+      "quote": "a provision in the bill to require FERC to weigh in with other agencies when other agencies are doing things that are gonna be detrimental to reliability",
+      "concepts": [
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Christie would ask Congress to create an office of consumer advocate at FERC, because consumers who pay the bills are not represented there and the existing office of public participation is not an advocate.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "00:21:23",
+      "quote": "I would ask them to create an office of consumer advocate at FERC.",
+      "concepts": [
+        "Consumer Advocate"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Local projects' share of transmission spending in RTO regions",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "US RTO regions",
+      "speaker": "Mark Christie",
+      "at": "00:07:16"
+    },
+    {
+      "metric": "Growth of the national transmission rate base in the last decade",
+      "value": "3",
+      "unit": "times",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Mark Christie",
+      "at": "00:06:13"
+    },
+    {
+      "metric": "Average US residential electricity rate",
+      "value": "over 16",
+      "unit": "cents per kWh",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Mark Christie",
+      "at": "00:15:58"
+    },
+    {
+      "metric": "Increase in monthly residential power costs over two years",
+      "value": "10",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Mark Christie",
+      "at": "00:15:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Who pays, who profits, who is not in the room",
+      "explanation": "Test any regulatory decision with two questions, who pays and who profits, and then remember the consumers who are not at the hearing because they lack the time, money or knowledge to attend. Lawyers and lobbyists for those who profit always are.",
+      "speaker": "Mark Christie",
+      "at": "00:14:57"
+    },
+    {
+      "name": "Consumers as bank and insurer",
+      "explanation": "Translate each transmission incentive into the financial role it gives customers. Construction work in progress makes them a lender before the line works; abandoned plant recovery makes them an insurer if it is never built. A return adder pays the developer extra on top.",
+      "speaker": "Mark Christie",
+      "at": "00:11:29"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The supply and demand imbalance behind PJM's 2024 capacity prices will get worse.",
+      "speaker": "Mark Christie",
+      "at": "00:17:14",
+      "quote": "I think it's a result of a supply-demand imbalance that's going to get worse.",
+      "deadline": null
+    },
+    {
+      "text": "Power prices will rise as demand grows and dispatchable supply shrinks, in PJM and across the country.",
+      "speaker": "Mark Christie",
+      "at": "00:18:14",
+      "quote": "So demand up, supply down, prices are going to rise.",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Purpose and legality of Order 1920",
+      "position": "The rule serves generation and transmission developers, exceeds FERC's authority and will not deliver reliable power at least cost.",
+      "against": "The order's supporters at FERC and elsewhere, whose arguments he calls mostly sound bites",
+      "speaker": "Mark Christie",
+      "at": "00:04:09"
+    },
+    {
+      "topic": "Transmission incentives",
+      "position": "Congress asked for incentives but did not require return adders, and together the incentives add a huge amount to consumer bills.",
+      "against": "FERC's long-standing policy, which it justifies with the Energy Policy Act of 2005",
+      "speaker": "Mark Christie",
+      "at": "00:11:29"
+    }
+  ],
+  "concepts": [
+    "Long-Term Regional Transmission Planning",
+    "Federal-State Jurisdictional Divide",
+    "Certificate of Public Convenience and Necessity",
+    "Chevron Deference",
+    "Rate Base",
+    "Residential Electric Bill",
+    "Supplemental Transmission Project",
+    "Regional Transmission Organization",
+    "Presumption of Prudence",
+    "Transmission Formula Rate",
+    "Transmission Incentive Adder",
+    "Authorized Return on Equity",
+    "Construction Work in Progress Recovery",
+    "Used and Useful",
+    "Abandoned Plant Incentive",
+    "Regional Transmission Planning",
+    "Average Retail Price",
+    "Capacity Market",
+    "Base Residual Auction",
+    "Load Growth",
+    "Interregional Transmission Planning",
+    "Consumer Advocate",
+    "Resource Adequacy"
+  ],
+  "new_concepts": [
+    {
+      "name": "Abandoned Plant Incentive",
+      "definition": "A FERC transmission incentive that lets a developer recover its costs from customers if a project is cancelled before completion, which moves the risk of cancellation from the developer to consumers.",
+      "aliases": [
+        "abandoned plant recovery",
+        "abandonment incentive"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 1920",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "Energy Policy Act of 2005",
+      "kind": "law"
+    },
+    {
+      "name": "Appalachian Voices v. FERC",
+      "kind": "law"
+    },
+    {
+      "name": "US Court of Appeals for the Fourth Circuit",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Virginia State Corporation Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Energy Permitting Reform Act of 2024",
+      "kind": "law"
+    },
+    {
+      "name": "National Association of Regulatory Utility Commissioners",
+      "kind": "organization"
+    },
+    {
+      "name": "Mark Christie",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Christie's dissent from FERC Order 1920",
+      "author": "Mark Christie",
+      "at": "00:03:08"
+    },
+    {
+      "kind": "dataset",
+      "title": "EIA average residential electricity price",
+      "author": "Energy Information Administration",
+      "at": "00:15:58"
+    },
+    {
+      "kind": "other",
+      "title": "Christie's testimony to House and Senate energy committees on reliability",
+      "author": "Mark Christie",
+      "at": "00:17:14"
+    }
+  ],
+  "open_questions": [
+    "Will the Fourth Circuit find that Order 1920 exceeds FERC's authority?",
+    "How much would transmission costs fall if FERC dropped the presumption of prudence for local projects under formula rates?",
+    "What share of customer bills comes from return adders, construction work in progress and abandoned plant recovery?",
+    "What do the order's supporters say to the claim that it raises consumer costs, a view not represented in this interview?"
+  ]
+}

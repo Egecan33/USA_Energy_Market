@@ -1,0 +1,640 @@
+{
+  "episode_id": "cob-tuesday-2025-03-10-if-you-get-energy-wrong-nothing",
+  "one_liner": "New Energy Secretary Chris Wright sets out his case for more gas, open coal plants and faster building: judge an energy system by how well it serves people, and by what it delivers at peak demand.",
+  "summary": "Weeks into the job and at the start of CERAWeek 2025, Energy Secretary Chris Wright explains his approach to Veriten's Maynard Holt and Mike Bradley, who introduce him as a good friend. He says gas supplied about 40% of the growth in world energy use over 15 years, while the US went from the largest net importer to the largest net exporter with far fewer rigs. From that history he argues that doubling US exports in five or six years need not raise prices at home. On electricity, he says average prices rose more than 20% in four years with little demand growth, and blames political mandates for weather-dependent sources. His main evidence is one hour: PJM's peak before dawn on 21 January 2025, when gas supplied 44%, nuclear and coal 22% each, and wind and solar 2% together. Because AI will add large demand, he wants existing plants kept open and new supply added fast, so data centers do not outbid households. He describes two blocked pipelines, Constitution and Northeast Supply Enhancement, as simple fixes for New England and Long Island, and Puerto Rico's grid as an urgent case study. Europe is his warning: he says most of Britain's emission cut came from using less energy as industry moved abroad. Nuclear needs a government nudge and will not solve the next five or ten years. On climate he accepts that carbon dioxide is warming the planet, but says net zero by 2050 has no chance and costs far more than it returns. He admits the limits of his office too: lasting change goes through Congress, and he will not remove everything he would like to.",
+  "why_it_matters": "This is an early statement of the reasoning Wright brought to the department: peak-hour delivery as the test of a resource, supply growth as the answer to data center demand, and pipelines as the cure for Northeast costs. Several of the statistics are given without sources by an official who previously led Liberty Energy, so they need checking before reuse.",
+  "signal": 3,
+  "pillars": [
+    "natural-gas",
+    "federal-policy-tax",
+    "demand-load-growth",
+    "generation",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Chris Wright",
+      "role": "US Secretary of Energy, former head of Liberty Energy",
+      "org": "US Department of Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:03",
+      "title": "Why energy should be less political",
+      "summary": "Wright says a decade of policy was driven by climate politics instead of an objective look at tradeoffs."
+    },
+    {
+      "at": "00:04:03",
+      "title": "Natural gas growth and exports",
+      "summary": "Bradley reports the 2025 gas rally; Wright argues more exports can come with lower prices."
+    },
+    {
+      "at": "00:10:06",
+      "title": "Why power prices rose",
+      "summary": "Wright blames mandated intermittent supply and points to PJM's January 2025 peak."
+    },
+    {
+      "at": "00:14:08",
+      "title": "Storage, permitting and manufacturing",
+      "summary": "Batteries hold little against global demand, building is slow, and energy-heavy industry has moved to China."
+    },
+    {
+      "at": "00:18:12",
+      "title": "AI demand and consumer prices",
+      "summary": "More supply is the only way to serve data centers without raising bills."
+    },
+    {
+      "at": "00:20:12",
+      "title": "States, tradeoffs and Puerto Rico",
+      "summary": "Different states need different answers; Puerto Rico has high prices and frequent blackouts."
+    },
+    {
+      "at": "00:24:13",
+      "title": "New England and blocked pipelines",
+      "summary": "Cold spells push gas to homes and oil to power plants; two pipelines would help."
+    },
+    {
+      "at": "00:28:14",
+      "title": "Running the department",
+      "summary": "Wright wants the national labs to focus on science and expects lasting change to need Congress."
+    },
+    {
+      "at": "00:36:17",
+      "title": "Europe, nuclear and Africa",
+      "summary": "Britain's emission cuts are read as lost industry; nuclear is a long project; Africa needs coal and gas."
+    },
+    {
+      "at": "00:42:20",
+      "title": "Climate views",
+      "summary": "Warming is real, but Wright rejects a 2050 net-zero goal on cost and feasibility."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Natural gas was the world's fastest growing energy source over the 15 years to 2025 and supplied about 40% of the growth in global energy use, by Wright's count.",
+      "kind": "number",
+      "speaker": "Chris Wright",
+      "at": "00:06:04",
+      "quote": "it's like 40% of all the growth in global energy consumption over the last 15 years has come from One Source natural gas",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The US moved from the largest net gas importer with well over 1,000 gas rigs to the largest net exporter with about 100 rigs, in roughly 15 to 17 years, while prices fell.",
+      "kind": "fact",
+      "speaker": "Chris Wright",
+      "at": "00:06:04",
+      "quote": "today we have 100 rigs drilling more than a 90% reduction and we become the largest net exporter of natural gas",
+      "concepts": [
+        "Rig Count",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wright expects US natural gas exports to double within five or six years of March 2025, and says that supplying them would take only about 15 or 16 more drilling rigs.",
+      "kind": "forecast",
+      "speaker": "Chris Wright",
+      "at": "00:08:06",
+      "quote": "to satisfy that additional demand we probably got to add 15 or 16 rigs",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Rig Count"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Wright argues that higher US gas exports do not raise domestic prices, because larger scale production brought efficiency, bigger infrastructure and better technology while exports grew.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:06:04",
+      "quote": "even as we've turned to a big exporter prices have actually come down not up",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "LNG Export Public Interest Test"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Natural gas supplied about 43% of US electricity in early 2025, and Wright offers the 'maybe crazy' prediction that it will reach 50% within several years.",
+      "kind": "forecast",
+      "speaker": "Chris Wright",
+      "at": "00:08:06",
+      "quote": "I'll make the maybe crazy prediction that we see it get to 50% of us electricity in the in the next several years",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Average US electricity prices rose well over 20% in the four years to March 2025 with very little demand growth. Wright says the fuel cost of gas, nuclear and coal did not rise, and blames political mandates for intermittent sources.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:10:06",
+      "quote": "we've seen well over a 20% rise in the average price of electricity even though we've seen very little demand growth",
+      "concepts": [
+        "Average Retail Price",
+        "Energy Affordability",
+        "Renewable Portfolio Standard"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "At PJM's early morning peak on 21 January 2025, Wright says supply was 44% gas, 22% nuclear, 22% coal, 6% hydro, 4% oil, 2% wind and zero solar.",
+      "kind": "number",
+      "speaker": "Chris Wright",
+      "at": "00:12:08",
+      "quote": "44% of the electricity on pjm came from natural gas 22% from nuclear 22% from coal 6% from Hydro 4% from oil",
+      "concepts": [
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Peak demand is the design criterion for a power grid, Wright argues, so a source absent at the peak leaves the need for all other plants unchanged and makes the whole system more expensive.",
+      "kind": "mechanism",
+      "speaker": "Chris Wright",
+      "at": "00:12:08",
+      "quote": "the grid you needed to meet that that demand moment was the same whether you had wind or solar or not",
+      "concepts": [
+        "Peak Demand",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "All batteries in the world, including those in electric vehicles, could store less than two minutes of global power generation, Wright says, though he calls pairing batteries with solar to cover the hours after sunset a valuable use.",
+      "kind": "number",
+      "speaker": "Chris Wright",
+      "at": "00:14:08",
+      "quote": "they can store less than two minutes of global power generation",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Storage Duration"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "US manufacturing used about 25 exajoules of energy in 2024 and China's about 70, which Wright reads as the US having outsourced its energy-intensive industry.",
+      "kind": "number",
+      "speaker": "Chris Wright",
+      "at": "00:16:09",
+      "quote": "China consumed 70 so almost three times more manufacturing intensive industry is is done in China than in the United States",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wright says AI power demand must not be met by letting data centers outbid households and push prices up 20% to 40%; the only answer is more supply, first by keeping existing plants open and then by adding capacity quickly.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:18:12",
+      "quote": "we've got to make it easier first to keep open our existing power plants and then how can we add new capacity as rapidly as possible",
+      "concepts": [
+        "Data Center",
+        "Large Load Rate Impact",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wright expects AI to speed up drug discovery and fusion energy research, with large advances in fusion in the next few years, and argues that the US must lead in AI for economic and national defense reasons.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:16:09",
+      "quote": "you're going to see huge advancements in Fusion in the next few years",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Puerto Rico had received about $18 billion from Congress to rebuild its grid after the hurricane seven years earlier, but almost none was spent, while power cost about 40 cents per kWh with frequent blackouts. Wright blames the prior administration's choice to fund only renewables.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:22:12",
+      "quote": "almost none of that money has been spent they got 40 cents a kilowatt hour electricity large significant blackouts all the time",
+      "concepts": [
+        "Grid Resilience",
+        "Energy Affordability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In New England cold spells, gas goes to home heating first, which pulls it away from power plants, and oil can then supply up to 20% of the region's electricity at high cost.",
+      "kind": "mechanism",
+      "speaker": "Chris Wright",
+      "at": "00:24:13",
+      "quote": "New England and those cold spikes oil becomes oil can be up to 20% of their total electricity",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Dual-Fuel Capability",
+        "Winter Peaking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two blocked pipelines, Constitution through New York State and Northeast Supply Enhancement to Long Island, would bring more Pennsylvania gas to the Northeast. Wright says a Long Island home would save $2,300 on average by switching from oil heat.",
+      "kind": "number",
+      "speaker": "Chris Wright",
+      "at": "00:26:13",
+      "quote": "home heating you can save each household $2300 on average by switching",
+      "concepts": [
+        "Interstate Natural Gas Pipeline",
+        "Heating Oil",
+        "Takeaway Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wind, solar and batteries supply about 3% of global energy and just over 3% in the US, Wright says, because they serve only the electricity sector and cannot take over heating, steel, cement or fertilizer.",
+      "kind": "number",
+      "speaker": "Chris Wright",
+      "at": "00:28:14",
+      "quote": "batteries are 3% of global energy and only just over 3% in the United States",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "More than two-thirds of the United Kingdom's 40% cut in greenhouse gas emissions came from using less energy, Wright says, as goods once made there were moved to coal-powered factories in Asia and shipped back.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:36:17",
+      "quote": "over two-thirds of that reduction came simply from less energy consumption in the United Kingdom",
+      "concepts": [
+        "Carbon Leakage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "New nuclear power needs regulatory change and some economic incentives, since market forces alone will not be enough, and it will not solve US electricity problems in the next five or ten years.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:38:18",
+      "quote": "Market forces themselves will not be enough it's going to take a little bit of a nudge",
+      "concepts": [
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lasting changes to US energy policy have to pass Congress, and government works like a ratchet: a wrong direction can be stopped more easily than reversed. Wright expects to remove far less than he would like.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:34:16",
+      "quote": "it's you can stop going in a crazy Direction but it's harder to go backwards",
+      "concepts": [
+        "Federal Permitting Nexus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wright accepts that fossil fuels have raised atmospheric carbon dioxide by about 50% and are adding to warming, but says there is zero chance of solving climate change by 2050 and that trying means spending a dollar for a dime or a nickel of benefit.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:42:20",
+      "quote": "if you do the math you're spending a dollar and getting a dime or a nickel of benefit",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Wright credits the growth of natural gas with most of the emission reductions achieved so far, while saying this does not mean the end of coal.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:42:20",
+      "quote": "the ways to drive down emissions that that have moved the needle so far has mostly been the growth of natural gas",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Coal is the largest global source of electricity and will be for decades, Wright says, so pressing South Africa to close coal plants and other African countries not to build them blocks access to power that about half their citizens lack.",
+      "kind": "opinion",
+      "speaker": "Chris Wright",
+      "at": "00:40:19",
+      "quote": "it's the largest global source of electricity today it has been for a hundred years and it will be for decades to come",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "US prompt natural gas was up about 20% for the year to about $4.40 by 10 March 2025, and the 12-month strip was up about 30% to between $4.75 and $4.80, while independent power producer shares were down 10% to 15%.",
+      "kind": "number",
+      "speaker": "Michael Bradley",
+      "at": "00:04:03",
+      "quote": "natural gas prompt is up about 20% to about 440",
+      "concepts": [
+        "Independent Power Producer"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of 15-year growth in global energy use from natural gas",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Chris Wright",
+      "at": "00:06:04"
+    },
+    {
+      "metric": "Rigs drilling for natural gas",
+      "value": "100",
+      "unit": "rigs",
+      "as_of": "2025-03",
+      "region": "United States",
+      "speaker": "Chris Wright",
+      "at": "00:06:04"
+    },
+    {
+      "metric": "Additional rigs to double US gas exports, Wright's estimate",
+      "value": "15 or 16",
+      "unit": "rigs",
+      "as_of": "2025-03",
+      "region": "United States",
+      "speaker": "Chris Wright",
+      "at": "00:08:06"
+    },
+    {
+      "metric": "Natural gas share of US electricity",
+      "value": "about 43",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Chris Wright",
+      "at": "00:08:06"
+    },
+    {
+      "metric": "Rise in average electricity price over four years",
+      "value": "well over 20",
+      "unit": "percent",
+      "as_of": "2025-03",
+      "region": "United States",
+      "speaker": "Chris Wright",
+      "at": "00:10:06"
+    },
+    {
+      "metric": "Natural gas share of PJM supply at the 21 January 2025 peak",
+      "value": "44",
+      "unit": "percent",
+      "as_of": "2025-01-21",
+      "region": "PJM",
+      "speaker": "Chris Wright",
+      "at": "00:12:08"
+    },
+    {
+      "metric": "Wind share of PJM supply at the 21 January 2025 peak",
+      "value": "2",
+      "unit": "percent",
+      "as_of": "2025-01-21",
+      "region": "PJM",
+      "speaker": "Chris Wright",
+      "at": "00:12:08"
+    },
+    {
+      "metric": "Energy used for manufacturing",
+      "value": "about 25",
+      "unit": "exajoules",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Chris Wright",
+      "at": "00:14:08"
+    },
+    {
+      "metric": "Energy used for manufacturing",
+      "value": "70",
+      "unit": "exajoules",
+      "as_of": "2024",
+      "region": "China",
+      "speaker": "Chris Wright",
+      "at": "00:16:09"
+    },
+    {
+      "metric": "Share of global energy used to make things",
+      "value": "44",
+      "unit": "percent",
+      "as_of": null,
+      "region": "World",
+      "speaker": "Chris Wright",
+      "at": "00:14:08"
+    },
+    {
+      "metric": "Federal money allocated to rebuild Puerto Rico's grid",
+      "value": "about 18",
+      "unit": "billion dollars",
+      "as_of": "2025-03",
+      "region": "Puerto Rico",
+      "speaker": "Chris Wright",
+      "at": "00:22:12"
+    },
+    {
+      "metric": "Electricity price in Puerto Rico",
+      "value": "40",
+      "unit": "cents/kWh",
+      "as_of": "2025-03",
+      "region": "Puerto Rico",
+      "speaker": "Chris Wright",
+      "at": "00:22:12"
+    },
+    {
+      "metric": "Oil share of New England electricity in cold spells",
+      "value": "up to 20",
+      "unit": "percent",
+      "as_of": "2025-03",
+      "region": "New England",
+      "speaker": "Chris Wright",
+      "at": "00:24:13"
+    },
+    {
+      "metric": "Average saving from switching a Long Island home from oil to gas heat",
+      "value": "2,300",
+      "unit": "$ per household, period not stated",
+      "as_of": "2025-03",
+      "region": "Long Island",
+      "speaker": "Chris Wright",
+      "at": "00:26:13"
+    },
+    {
+      "metric": "12-month natural gas strip",
+      "value": "4.75 to 4.80",
+      "unit": "$/MMBtu",
+      "as_of": "2025-03-10",
+      "region": "United States",
+      "speaker": "Michael Bradley",
+      "at": "00:04:03"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Judge a resource by the peak hour",
+      "explanation": "Grids are sized for the moment of highest demand. Ask what a resource supplies then; if the answer is little, the other plants are still needed and its cost comes on top of theirs.",
+      "speaker": "Chris Wright",
+      "at": "00:12:08"
+    },
+    {
+      "name": "Score an energy system by lives, not by source",
+      "explanation": "There is no single right fuel. Compare systems by whether power is affordable, whether energy-intensive jobs can locate there, and whether people can do what they want.",
+      "speaker": "Chris Wright",
+      "at": "00:20:12"
+    },
+    {
+      "name": "Government as a ratchet",
+      "explanation": "Programs become sticky once in place. An administration can stop further movement more easily than it can undo what exists, so it should aim at the few largest changes that can pass Congress.",
+      "speaker": "Chris Wright",
+      "at": "00:34:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US natural gas exports will double from March 2025 levels within five or six years.",
+      "speaker": "Chris Wright",
+      "at": "00:08:06",
+      "quote": "I think we will double today's US natural gas exports",
+      "deadline": "2031-03"
+    },
+    {
+      "text": "Natural gas will reach 50% of US electricity generation in the next several years.",
+      "speaker": "Chris Wright",
+      "at": "00:08:06",
+      "quote": "we see it get to 50% of us electricity in the in the next several years",
+      "deadline": null
+    },
+    {
+      "text": "The world will not solve climate change by 2050.",
+      "speaker": "Chris Wright",
+      "at": "00:42:20",
+      "quote": "we're not going to by 2050 just zero chance of that happening",
+      "deadline": "2050"
+    },
+    {
+      "text": "Coal will stay the largest global source of electricity for decades to come.",
+      "speaker": "Chris Wright",
+      "at": "00:40:19",
+      "quote": "it will be for decades to come that's independent of policy that's just fact",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether gas exports raise US prices",
+      "position": "History shows scale and technology lowered prices while exports grew, so doubling exports is manageable.",
+      "against": "Consumers and businesses who fear that exports drive up domestic gas prices",
+      "speaker": "Chris Wright",
+      "at": "00:06:04"
+    },
+    {
+      "topic": "Funding only renewables in Puerto Rico",
+      "position": "The choice left the money largely unspent and the island with costly, unreliable power.",
+      "against": "The Biden administration",
+      "speaker": "Chris Wright",
+      "at": "00:22:12"
+    },
+    {
+      "topic": "Europe as a climate leader",
+      "position": "Emission cuts achieved by losing industry will not be copied, because other countries will not lower their standard of living.",
+      "against": "European leaders who say they are showing the rest of the world the way",
+      "speaker": "Chris Wright",
+      "at": "00:38:18"
+    }
+  ],
+  "concepts": [
+    "Rig Count",
+    "Liquefied Natural Gas",
+    "LNG Export Public Interest Test",
+    "Load Growth",
+    "Average Retail Price",
+    "Energy Affordability",
+    "Renewable Portfolio Standard",
+    "Peak Demand",
+    "Capacity Accreditation",
+    "Battery Energy Storage System",
+    "Storage Duration",
+    "Data Center",
+    "Large Load Rate Impact",
+    "Planned Coal Retirement",
+    "Grid Resilience",
+    "Gas-Electric Coordination",
+    "Dual-Fuel Capability",
+    "Winter Peaking",
+    "Interstate Natural Gas Pipeline",
+    "Heating Oil",
+    "Takeaway Capacity",
+    "Carbon Leakage",
+    "Clean Firm Power",
+    "Federal Permitting Nexus",
+    "Independent Power Producer"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Liberty Energy",
+      "kind": "company"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Constitution Pipeline",
+      "kind": "company"
+    },
+    {
+      "name": "Northeast Supply Enhancement",
+      "kind": "company"
+    },
+    {
+      "name": "National Environmental Policy Act",
+      "kind": "law"
+    },
+    {
+      "name": "Doug Burgum",
+      "kind": "person"
+    },
+    {
+      "name": "Donald Trump",
+      "kind": "person"
+    },
+    {
+      "name": "Jim Ratcliffe",
+      "kind": "person"
+    },
+    {
+      "name": "CERAWeek 2025",
+      "kind": "event"
+    },
+    {
+      "name": "Henry Hub",
+      "kind": "market"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Bettering Human Lives",
+      "author": "Chris Wright, Liberty Energy",
+      "at": "00:04:03"
+    },
+    {
+      "kind": "other",
+      "title": "Letter on the state of Europe's chemical industry",
+      "author": "Jim Ratcliffe",
+      "at": "00:36:17"
+    }
+  ],
+  "open_questions": [
+    "Wright's peak figures come from one hour before dawn in January; what do the same shares look like at PJM's summer peak?",
+    "He says fuel costs did not rise over the four years in which power prices went up; what do delivered gas and coal prices show for 2021 to 2025?",
+    "If scale alone kept gas cheap, why was the 12-month strip up about 30% in early 2025?",
+    "How do the department's own export studies compare with his estimate of 15 or 16 more rigs for doubled exports?",
+    "How much of Puerto Rico's $18 billion was obligated or spent by March 2025, and on which projects?",
+    "What share of the drop in UK energy use came from efficiency and not from lost industry?"
+  ]
+}

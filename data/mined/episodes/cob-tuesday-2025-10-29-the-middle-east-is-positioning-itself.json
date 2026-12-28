@@ -1,0 +1,611 @@
+{
+  "episode_id": "cob-tuesday-2025-10-29-the-middle-east-is-positioning-itself",
+  "one_liner": "IFC data center lead Obinna Isiadinso sizes the global market: about 30 GW in the US against 500 MW in all of Africa, with emerging markets 5 to 10 years behind and the Gulf offering neutral AI hosting between the US and China.",
+  "summary": "Obinna Isiadinso runs data center investments at the International Finance Corporation, the private sector arm of the World Bank Group. He explains the IFC first: a $100 billion balance sheet, about 70% debt and 30% equity, equity stakes capped at 20%, and a rule that every deal needs both a commercial return and a development impact. It has moved from sub-megawatt retail sites in 2005 to loans for hyperscale and AI campuses. He then sizes the market. The US is probably around 30 GW and Northern Virginia alone 3 to 4 GW, while all of South America is about 1 GW and all of Africa about 500 MW. US hyperscalers are said to want another 30 to 50 GW in three to five years. Building costs run about $10 to $12 million per megawatt before chips, which add about the same again. Large campuses leased to hyperscalers earn lower EBITDA margins than colocation because big tenants negotiate hard and pay for power at cost, yet US assets trade near 25 times EBITDA against a ten-year average of 17. On energy, the IFC looks for 30 to 40% renewable supply and a power usage effectiveness of 1.5 or lower, and it also supports gas-powered sites. Many of its markets, above all in Africa, are short of power, but projects of 20 MW and more start to attract energy producers as buyers. The Middle East, he says, is presenting itself as a Switzerland of AI infrastructure for customers who do not want to choose between American and Chinese hosts. He expects many models instead of one winner, constant retraining, and more debt, including private credit. He is excited about the jobs and connectivity and watchful about environmental impact.",
+  "why_it_matters": "The size, cost, margin and multiple figures give a reference set for judging how far the US data center build is ahead of everyone else. They come from a lender and shareholder in the sector, mostly as rules of thumb or numbers he is hearing. The 20 MW point is useful for power developers: data centers in weak grids become attractive buyers for energy producers once they pass a certain size.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "project-finance-development",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Obinna Isiadinso",
+      "role": "Global Sector Lead, Data Center Investments",
+      "org": "International Finance Corporation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:06",
+      "title": "Market recap and hyperscaler balance sheets",
+      "summary": "Michael Bradley covers oil, rates and earnings. Jeff Tillery shows how capital intensive Meta, Microsoft and Google have become."
+    },
+    {
+      "at": "00:08:47",
+      "title": "What the IFC does",
+      "summary": "The private sector arm of the World Bank Group lends and takes minority stakes across infrastructure, with a digital portfolio of about $3 billion."
+    },
+    {
+      "at": "00:13:44",
+      "title": "From mobile networks to AI campuses",
+      "summary": "The IFC followed clients from mobile operators to towers, fiber and data centers, and made its first AI data center loan in Malaysia."
+    },
+    {
+      "at": "00:23:03",
+      "title": "Sizing the global market",
+      "summary": "Capacity by country and region, with emerging markets small today but growing from young populations and falling data prices."
+    },
+    {
+      "at": "00:29:52",
+      "title": "What a megawatt costs",
+      "summary": "Building shell and power cost $10 to $12 million per megawatt, chips add about as much, and power takes a larger share as projects grow."
+    },
+    {
+      "at": "00:34:39",
+      "title": "Margins and valuation",
+      "summary": "Hyperscale campuses have lower margins than colocation but trade at high multiples."
+    },
+    {
+      "at": "00:39:51",
+      "title": "Where the power comes from",
+      "summary": "Renewable share and efficiency targets, a more open view of gas, and weak grids across many IFC markets."
+    },
+    {
+      "at": "00:51:22",
+      "title": "Middle East as neutral ground",
+      "summary": "Gulf states use energy profits and fast decisions to offer hosting outside the US and China."
+    },
+    {
+      "at": "00:57:13",
+      "title": "Trends to watch and a balanced verdict",
+      "summary": "Many models, continuous training and more private credit, with excitement about jobs and caution on the environment."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The IFC funds private projects in emerging markets from a balance sheet of about $100 billion, roughly 70% debt and 30% equity, and never takes more than a 20% stake in a company or project.",
+      "kind": "fact",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:21:02",
+      "quote": "So we never take anything more than 20% you know in any business or in any project",
+      "concepts": [
+        "Capital Stack",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Isiadinso puts the US data center market at probably 30 GW and Northern Virginia, the world's largest cluster, at probably 3 to 4 GW, as of October 2025.",
+      "kind": "number",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:24:28",
+      "quote": "Northern Virginia is the largest data center market in the world which is probably 3 to four gigawatts",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "All of Africa has about 500 MW of data center capacity for roughly 1.2 billion people, and about half of it is in South Africa.",
+      "kind": "number",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:24:28",
+      "quote": "All of Africa is about 500 megawatts",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Emerging data center markets lag the United States by roughly 5 to 10 years depending on the region, so Isiadinso expects US trends to reach them later, some faster than others.",
+      "kind": "opinion",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:28:29",
+      "quote": "still depending on the region 5 to 10 years behind where the US market is today",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand for data center space worldwide is dominated by 10 to 15 customers, three of them US hyperscalers.",
+      "kind": "fact",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:24:28",
+      "quote": "you have 10 to 15 customers you know three of them are US hyperscalers",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building a data center costs about $10 to $12 million per megawatt for shell, power, water, cooling and electrical systems, up from $7 to $9 million four or five years earlier. Isiadinso sees $8 to $15 million in Africa and $7 to $9 million in Asia, where more inputs are local.",
+      "kind": "number",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:29:52",
+      "quote": "it cost about 10 to 12 million per megawatt to build data centers these days",
+      "concepts": [
+        "Data Center",
+        "Overnight Capital Cost"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chips add about another $10 to $12 million per megawatt, so at least half of an AI data center's cost is chips. He has heard totals from $10 billion to $50 billion for a 1 GW project.",
+      "kind": "number",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:32:37",
+      "quote": "the chips essentially is going to be another 10 to 12 million per megawatt",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power is about 10 to 20% of a data center's project cost at ordinary size, but above roughly 100 MW developers start to look at a dedicated power asset, and gigawatt projects essentially need one.",
+      "kind": "mechanism",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:31:05",
+      "quote": "power can be anywhere from, let's say, 10 to 20% of the overall project cost",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Isiadinso is not really seeing gigawatt campuses in emerging markets yet: projects in Brazil, India and Malaysia run at about 100 to 300 MW. He thinks Brazil, India and potentially Malaysia could reach that scale in three to five years because they combine land, renewable energy and technical skill.",
+      "kind": "opinion",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:32:37",
+      "quote": "we're not really seeing 1 gigawatt campuses in emerging markets yet",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large campuses leased to hyperscalers earn EBITDA margins of maybe 30 to 40%, below the 40 to 50% of colocation sites, because big tenants have negotiating power and treat electricity as a pass-through with no markup.",
+      "kind": "mechanism",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:36:40",
+      "quote": "power tends to be a pass through for them. So they're not paying any margins on power",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US data center assets trade at about 25 times EBITDA, with deals at 25 to 30 times, against 18 to 20 times in Asia and a ten-year sector average near 17. Isiadinso calls valuations elevated.",
+      "kind": "number",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:38:10",
+      "quote": "the 10-year average of of valuation multiples is around 17 times",
+      "concepts": [
+        "Enterprise Value"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers are a fixed-cost business: once occupancy passes about 50 to 60%, much of the revenue from extra leasing falls straight to profit.",
+      "kind": "mechanism",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:39:51",
+      "quote": "north of 50 60% occupancy uh you know a lot of that additional um you know utilization is dropping down to the bottom line",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The IFC typically wants 30 to 40% of a data center's energy to come from renewable sources and a power usage effectiveness of 1.5 or lower, compared with a global average of about 1.6 and about 2 in the past.",
+      "kind": "fact",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:41:36",
+      "quote": "30 to 40% of the energy being supplied to the data center should be coming from renewable",
+      "concepts": [
+        "Power Usage Effectiveness"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Power usage effectiveness is all power delivered to a data center divided by the power used by its IT equipment alone, so a higher ratio means a less efficient site.",
+      "kind": "mechanism",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:43:37",
+      "quote": "all of the power that is being used by the data center or delivered to the data center divided by the power that's being used by just by the IT equipment",
+      "concepts": [
+        "Power Usage Effectiveness",
+        "IT Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The IFC supports data centers powered by natural gas and expects the US trend to spread, but gas is not yet a big source for data centers in its markets, where most sites draw on the grid with diesel or renewables as backup.",
+      "kind": "fact",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:45:34",
+      "quote": "we're supportive of data centers that are being powered by natural gas",
+      "concepts": [
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most African power markets run an energy deficit, so data centers compete with other sectors for new supply, although the sector is still small there. Brazil is an exception, with potentially 3 to 4 GW of renewable energy available.",
+      "kind": "fact",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:49:19",
+      "quote": "most of the African markets are in an energy deficient position",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The IFC has an initiative called M300 to bring more capital into African electricity generation, transmission and distribution. For data center power it studies each market separately, including wheeling rules, on-site supply and corporate power purchase agreements.",
+      "kind": "fact",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:49:19",
+      "quote": "we have an initiative in the Africa region called M300",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers start to attract energy producers as buyers at around 20 MW. The IFC's typical project has grown from 2 to 4 MW four or five years ago to about 100 MW, which makes plants built for a single data center customer viable.",
+      "kind": "mechanism",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:51:22",
+      "quote": "anything that is uh 20 megawatts and above tends to tends to start to become attractive",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Independent Power Producer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gulf states are presenting themselves as a Switzerland of AI infrastructure, where governments and companies can host workloads without choosing between US and Chinese providers. Their advantages are fast decisions, energy profits to invest and a location between Europe, Africa and Asia.",
+      "kind": "opinion",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:53:11",
+      "quote": "the Middle East is is essentially positioning itself as sort of a Switzerland of AI infrastructure",
+      "concepts": [
+        "Data Center",
+        "Spatial Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Isiadinso expects many large, medium, small and national AI models instead of one winner, so training continues permanently in shorter runs while inference grows with the number of models in use.",
+      "kind": "forecast",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:58:21",
+      "quote": "we're going to be training models forever",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI data centers are typically financed with 50 to 70% debt, and capital needs of perhaps a trillion dollars or more over the next few years open the field to new lenders, including private credit.",
+      "kind": "mechanism",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:58:21",
+      "quote": "we're seeing somewhere between 50 to 70% leverage",
+      "concepts": [
+        "Private Credit",
+        "Project Finance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meta, Microsoft and Google each spent roughly $25 to $30 billion a year on capital investment in 2022 and 2023. Tillery expects about $100 billion each in 2027, against the roughly $150 billion of property and equipment each now holds.",
+      "kind": "number",
+      "speaker": "Jeff Tillery",
+      "at": "00:05:19",
+      "quote": "it rounds to hundred billion a piece",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The World Bank has said it now supports nuclear power, big news at the World Nuclear Symposium in London and, Holt thinks, a first since 1959. Isiadinso does not comment on what it means for data center lending.",
+      "kind": "fact",
+      "speaker": "Maynard Holt",
+      "at": "01:03:04",
+      "quote": "It was the first time I think since 1959 that the World Bank had that",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US data center capacity",
+      "value": "about 30",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:24:28"
+    },
+    {
+      "metric": "Northern Virginia data center capacity",
+      "value": "3 to 4",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "Northern Virginia",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:24:28"
+    },
+    {
+      "metric": "South America data center capacity, of which Brazil about 0.7",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "South America",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:24:28"
+    },
+    {
+      "metric": "Africa data center capacity, half in South Africa",
+      "value": "about 500",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Africa",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:24:28"
+    },
+    {
+      "metric": "India data center capacity, with 2 to 3 GW more in the pipeline",
+      "value": "1.2 to 1.3",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "India",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:26:29"
+    },
+    {
+      "metric": "China data center capacity, with significant oversupply",
+      "value": "maybe 3 to 4 or more",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:26:29"
+    },
+    {
+      "metric": "Malaysia data center capacity, with about 1 GW in the pipeline",
+      "value": "about 250",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Malaysia",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:26:29"
+    },
+    {
+      "metric": "Data center capacity in Saudi Arabia and in the UAE",
+      "value": "200 to 250",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "Middle East",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:26:29"
+    },
+    {
+      "metric": "Planned US hyperscaler additions over three to five years, as heard by the guest",
+      "value": "30 to 50",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:28:29"
+    },
+    {
+      "metric": "Hyperscaler capital spending this year",
+      "value": "about 400",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:28:29"
+    },
+    {
+      "metric": "Data center build cost excluding chips",
+      "value": "10 to 12",
+      "unit": "million $/MW",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:29:52"
+    },
+    {
+      "metric": "Data center build cost excluding chips, Africa",
+      "value": "8 to 15",
+      "unit": "million $/MW",
+      "as_of": "2025",
+      "region": "Africa",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:29:52"
+    },
+    {
+      "metric": "Trading multiple of US data center assets",
+      "value": "about 25",
+      "unit": "times EBITDA",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:38:10"
+    },
+    {
+      "metric": "Global average power usage effectiveness",
+      "value": "about 1.6",
+      "unit": "ratio",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:41:36"
+    },
+    {
+      "metric": "IFC data center investments, across 10 deals",
+      "value": "a little over 300",
+      "unit": "million $",
+      "as_of": "2025",
+      "region": "Emerging markets",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:15:44"
+    },
+    {
+      "metric": "Alibaba's planned AI infrastructure investment over three years",
+      "value": "50",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:53:11"
+    },
+    {
+      "metric": "Time to build out large hyperscale AI campuses",
+      "value": "2 to 4",
+      "unit": "years",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Obinna Isiadinso",
+      "at": "00:34:39"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Strategic assets become financial assets at coverage",
+      "explanation": "Mobile operators in emerging markets treat assets such as towers as strategic while they build coverage. Once coverage of the population or territory reaches roughly 70 to 80%, certain assets stop being strategic and can be sold or outsourced, which frees the operator to focus on services. He sees the same in data centers.",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:16:52"
+    },
+    {
+      "name": "Neutral hosting ground",
+      "explanation": "When two rivals dominate a technology, a third region can win customers by letting them avoid taking sides, provided it has capital, fast decisions and good connections to several regions.",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:53:11"
+    },
+    {
+      "name": "Offtaker scale threshold",
+      "explanation": "Past a certain size, about 20 MW in the IFC's markets, a load becomes an attractive buyer that energy producers will develop plants for.",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:51:22"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "About 1 GW of new data center capacity will come online in Malaysia within three to five years of October 2025.",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:26:29",
+      "quote": "it has about a gigawatt in the pipeline that's coming online over the next 3 to 5 years",
+      "deadline": "2030-10"
+    },
+    {
+      "text": "Saudi Arabia and the UAE expect at least 1 to 2 GW of data center capacity to come online within three to five years of October 2025.",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:26:29",
+      "quote": "they're expecting at least one to two gigawatts to come online",
+      "deadline": "2030-10"
+    },
+    {
+      "text": "Private credit and other debt will finance a growing amount of AI data center construction.",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:59:56",
+      "quote": "private credit is going to be sort of a welcome uh beneficiary of that trend",
+      "deadline": null
+    },
+    {
+      "text": "The first half of 2026 will be choppy for oil, and the second half of 2026 and 2027 much more constructive.",
+      "speaker": "Michael Bradley",
+      "at": "00:03:17",
+      "quote": "second half of 26 and into 27 being much more constructive for oil markets",
+      "deadline": "2027-12"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether AI models are a winner-takes-all market",
+      "position": "Large, medium, small and country-level models will coexist, so training and inference demand both persist.",
+      "against": "The sense that AI models are a zero-sum game with one winner",
+      "speaker": "Obinna Isiadinso",
+      "at": "00:57:13"
+    }
+  ],
+  "concepts": [
+    "Capital Stack",
+    "Project Finance",
+    "Data Center",
+    "Load Growth",
+    "Hyperscale Data Center",
+    "Overnight Capital Cost",
+    "Behind-the-Meter Generation",
+    "Enterprise Value",
+    "Power Usage Effectiveness",
+    "IT Load",
+    "Behind-the-Meter Gas Generation",
+    "Power Purchase Agreement",
+    "Independent Power Producer",
+    "Spatial Flexibility",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Private Credit"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "International Finance Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "World Bank",
+      "kind": "organization"
+    },
+    {
+      "name": "Obinna Isiadinso",
+      "kind": "person"
+    },
+    {
+      "name": "Jeff Tillery",
+      "kind": "person"
+    },
+    {
+      "name": "Alibaba",
+      "kind": "company"
+    },
+    {
+      "name": "NVIDIA",
+      "kind": "company"
+    },
+    {
+      "name": "Teraco",
+      "kind": "company"
+    },
+    {
+      "name": "Yondr Group",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Global Data Center Hub (Substack)",
+      "author": "Obinna Isiadinso",
+      "at": "00:00:01"
+    }
+  ],
+  "open_questions": [
+    "Isiadinso says Northern Virginia is almost as big as the five main European markets combined, yet his own figures of 1 to 1.5 GW each would add up to more. Which count is right?",
+    "Is the trillion dollars of capital spending he mentions an annual figure or a total for three to five years?",
+    "If building and chips cost $20 to $24 million per megawatt by his rule of thumb, what explains estimates of up to $50 billion for a 1 GW project?",
+    "Where African grids are already short, do new data centers bring extra generation or take supply from other users?",
+    "Will gas-powered data centers spread to emerging markets, and how will the IFC square them with its 30 to 40% renewable target?"
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "episode_id": "green-giants-2026-07-24-kellie-macpherson-on-nerc-compliance-cybersecurity",
+  "one_liner": "Kellie Macpherson of Radian Generation argues that NERC's Category 2 rule makes smaller solar, wind and storage sites answerable for reliability, and that owners should add cybersecurity controls before NERC requires them.",
+  "summary": "Kellie Macpherson runs compliance and security at Radian Generation, which sells these services to renewable owners, and sits on the SEIA board. She starts with a night at the California ISO in 2001, when she was an 18-year-old intern and had to choose which of two hospitals to trip offline, as proof that reliability is about lives. After working on NERC compliance for conventional plants she moved to Recurrent Energy in 2012 and found developers who did not understand why utilities cared about relays and voltage, and utilities that distrusted newcomers. Her case is that good compliance is what makes utilities comfortable with more solar and batteries, which she calls the quickest answer to an \"electron crisis\" driven by technology use and old grid equipment. She then explains the rule change. The 2007 criteria caught dispersed sites only at 75 megawatts in aggregate; the new category covers sites of 20 megawatts connected at 60 kilovolts or higher, with registration due by May 15, 2026. Compliance duties start at registration, so a filed form is not audit readiness, which needs training records and monthly evidence. Eight standards applied when they recorded on July 1, 2026, and five more were due by December. None of the eight covers cybersecurity, but she expects that to change within 12 to 18 months and full parity with larger sites by 2029, while noting that others in the industry think the eight are all there will be. The rest is practical: lock down access before commercial operation, patch equipment that sat on a shelf, check inverter settings in the first 90 days, and give executives basic training.",
+  "why_it_matters": "Owners of older or smaller sites who never dealt with NERC may now carry audit exposure and civil penalties, and Macpherson expects the list of applicable standards to keep growing. Her advice on commissioning access, patching and inverter settings is specific enough to use as a checklist. She sells the services that the rule creates demand for, so her forecasts of wider rules should be read with that interest in mind.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "regulation-institutions",
+    "generation",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Kellie Macpherson",
+      "role": "COO, Compliance and Security; SEIA board member",
+      "org": "Radian Generation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:06",
+      "title": "Two hospitals and a short grid",
+      "summary": "Macpherson's internship at the California ISO in 2001 made reliability personal."
+    },
+    {
+      "at": "00:06:58",
+      "title": "From conventional plants to renewables",
+      "summary": "Moving to Recurrent Energy in 2012, she became a translator between finance-minded developers and cautious utilities."
+    },
+    {
+      "at": "00:12:46",
+      "title": "Compliance as a trump card",
+      "summary": "Good compliance makes utilities willing to accept more solar and storage."
+    },
+    {
+      "at": "00:15:02",
+      "title": "The electron crisis",
+      "summary": "New technology raises demand on an old grid, and she sees batteries and solar as the quickest supply."
+    },
+    {
+      "at": "00:20:21",
+      "title": "What NERC Category 2 changes",
+      "summary": "The threshold for dispersed sites falls from 75 to 20 megawatts at 60 kilovolts or higher."
+    },
+    {
+      "at": "00:25:15",
+      "title": "Late owners and audit readiness",
+      "summary": "Compliance starts on registration, and audit readiness needs evidence that policies are followed."
+    },
+    {
+      "at": "00:28:24",
+      "title": "Eight standards now, more to come",
+      "summary": "Five standards are added by December 2026; she expects parity by 2029 and cybersecurity rules sooner."
+    },
+    {
+      "at": "00:34:54",
+      "title": "Commissioning as the weak point",
+      "summary": "Crowded sites, open networks and schedule pressure leave access and patches uncontrolled."
+    },
+    {
+      "at": "00:40:27",
+      "title": "Executives, penalties and the first 90 days",
+      "summary": "Leaders should learn NERC basics, plan for time and fines, and verify inverter settings first."
+    }
+  ],
+  "claims": [
+    {
+      "text": "NERC's Category 2 registration covers inverter-based sites of 20 megawatts or more connected at 60 kilovolts or higher, so sites connected at lower, sub-distribution voltage may not be affected.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:23:31",
+      "quote": "So it's 20 megawatts connected at 60 kV or higher",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under the registration criteria that took effect in June 2007, conventional plants had to register with NERC from 20 megawatts, while spread-out wind and solar sites were caught only at 75 megawatts in aggregate because nobody expected them to grow so large.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:20:21",
+      "quote": "to say an aggregate of 75 megawatts and above then had to be registered",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Bulk Electric System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "NERC lowered the threshold after about a decade of analysis, roughly 2012 to 2022, showed that losing solar sites between 20 and 75 megawatts matters to the grid, for example on a very hot day in Texas.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:20:21",
+      "quote": "there's all this analysis of all of those smaller solar sites between 20 megawatts and 75 megawatts",
+      "concepts": [
+        "Category 2 Generator Owner",
+        "Inverter-Based Resource",
+        "Bulk Power System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Owners of borderline sites should check rather than assume they are exempt: Macpherson has seen a site of about 18.2 megawatts that turned out, after review, to need NERC registration.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:23:31",
+      "quote": "we actually saw a site that was like 18.2 megawatts and then you know went through some reviews and turns out like it did need to be registered",
+      "concepts": [
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Registering a Category 2 site with NERC, due by May 15, 2026, starts the duty to comply at once, so owners must already follow the applicable standards before audits and monitoring begin.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:26:26",
+      "quote": "As soon as you register, then compliance starts, and you have to be compliant with the standards",
+      "concepts": [
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Being audit-ready under NERC means proving that policies are carried out, with training records and monthly evidence, which NERC practice calls an internal compliance program; a filed form or written policy is not enough.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:26:56",
+      "quote": "there's this concept of an internal compliance program in the NERC space",
+      "concepts": [
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "On July 1, 2026, Category 2 sites had to comply with eight NERC standards, and five more were due to apply by December 2026, for thirteen in total.",
+      "kind": "number",
+      "speaker": "Kellie Macpherson",
+      "at": "00:28:24",
+      "quote": "right now, there are eight standards you have to be compliant with",
+      "concepts": [
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "None of the eight NERC standards that first applied to Category 2 sites covers cybersecurity. Macpherson compares this with 2007, when FERC approved the original standards, said cybersecurity was missing, and a set followed in June 2008.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:31:19",
+      "quote": "We've got eight standards, none of them are cybersecurity",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Smaller owners, such as those holding a few sites built around 2010, and operators with no NERC-registered sites are the most likely to be surprised by Category 2; owners of large sites already work under the rules.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:24:09",
+      "quote": "I think it's definitely the smaller owners that like don't have bigger facilities",
+      "concepts": [
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Commissioning is a weak point for solar site security because large crews and many vendors want system access while missed milestones can cost millions, so the network stays open until someone locks it down.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:34:54",
+      "quote": "it's like it's very open network for the site, right? Like everything is kind of open because you have all these people",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Macpherson advises starting about 30 days before commercial operation to remove site network access from anyone without a continuing business case.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:37:09",
+      "quote": "Okay, we're thirty days from COD, like start locking down",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "New renewable plants can start life with outdated security equipment, because control system vendors buy in bulk and a firewall may have sat on a shelf for 12 months before installation.",
+      "kind": "mechanism",
+      "speaker": "Kellie Macpherson",
+      "at": "00:37:09",
+      "quote": "you could have a firewall that's been sitting on the shelf for 12 months",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Remote connectivity is close to universal at solar and battery sites, by Macpherson's estimate almost nine times out of ten for solar devices, and a battery site can run for days with no technician present, which widens the exposure.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:33:58",
+      "quote": "Every device at a solar facility has some sort of connectivity and remote connectivity more often, you know, almost nine out of ten times",
+      "concepts": [
+        "Critical Infrastructure Protection Standard",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Early warning signs of a future compliance problem at a renewable site are a control system password on a note in the substation and gates or access points placed without thought, such as a substation yard used as the main parking area.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:38:18",
+      "quote": "someone has like the password for the HMI like SCADA system like on a post-it note",
+      "concepts": [
+        "Critical Infrastructure Protection Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For an owner that is behind on Category 2, the first 90 days should go to checking that inverter settings meet the specific requirements in the standards, instead of assuming the as-left settings are compliant.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:44:09",
+      "quote": "So a big one is inverter settings, right? There's requirements for inverter settings and the standards are really specific",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Executives tend to underestimate two costs of NERC rules: civil penalties, for which Macpherson uses a fine above $500,000 as her example, and the time that engineering analysis and change management add to equipment swaps.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:40:27",
+      "quote": "when you get that fine that's, you know, north of five hundred thousand dollars, how does that affect you know",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Macpherson argues that reliable compliance is what persuades utilities to accept more solar and batteries, since they can then trust sites to follow voltage schedules, coordinate outages and patch equipment.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:12:46",
+      "quote": "compliance is the ultimate trump card that makes utilities feel comfortable with what we're doing",
+      "concepts": [
+        "Voltage Stability",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In Macpherson's view batteries and some solar are the fastest way to add supply, within a window like six months, because coal, nuclear or hydro would need at least five years for federal permitting alone.",
+      "kind": "opinion",
+      "speaker": "Kellie Macpherson",
+      "at": "00:17:57",
+      "quote": "it's not building a coal or nuclear plant or a hydro facility that's gonna take five years at minimum just to get through the federal permitting process",
+      "concepts": [
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "At Recurrent Energy around 2012, Macpherson dealt with relay upgrades expected to add 18 months to construction by asking what the utility needed and offering options, such as the developer installing equipment in four months and transferring ownership.",
+      "kind": "fact",
+      "speaker": "Kellie Macpherson",
+      "at": "00:06:58",
+      "quote": "could we go and install this equipment and then transfer ownership to you? Cause we can get this all done in four months",
+      "concepts": [
+        "Large Generator Interconnection Agreement",
+        "Voltage Stability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Macpherson can imagine NERC lowering the registration threshold below 20 megawatts at some point, from what she is hearing and seeing; she gives no date.",
+      "kind": "forecast",
+      "speaker": "Kellie Macpherson",
+      "at": "00:20:21",
+      "quote": "I'd honestly at some point imagine that they might even go down lower",
+      "concepts": [
+        "Category 2 Generator Owner"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Category 2 registration threshold, site size",
+      "value": "20",
+      "unit": "MW",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:23:31"
+    },
+    {
+      "metric": "Category 2 registration threshold, connection voltage",
+      "value": "60 or higher",
+      "unit": "kV",
+      "as_of": "2026-05",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:23:31"
+    },
+    {
+      "metric": "Earlier aggregate threshold for dispersed wind and solar sites",
+      "value": "75",
+      "unit": "MW",
+      "as_of": "2007-06",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:20:21"
+    },
+    {
+      "metric": "NERC standards applying to Category 2 sites",
+      "value": "8",
+      "unit": "standards",
+      "as_of": "2026-07-01",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:28:24"
+    },
+    {
+      "metric": "NERC standards due to apply to Category 2 sites by year end",
+      "value": "13",
+      "unit": "standards",
+      "as_of": "2026-12",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:28:24"
+    },
+    {
+      "metric": "Average length of one standard, rough estimate",
+      "value": "about 20",
+      "unit": "pages",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Kellie Macpherson",
+      "at": "00:28:24"
+    },
+    {
+      "metric": "Size of a borderline site that still had to register",
+      "value": "about 18.2",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:23:31"
+    },
+    {
+      "metric": "US transmission buildout shortfall, her characterization",
+      "value": "10",
+      "unit": "years behind",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:15:02"
+    },
+    {
+      "metric": "Example fine used to show executive relevance",
+      "value": "above 500,000",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Kellie Macpherson",
+      "at": "00:40:27"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Compliance as commercial permission",
+      "explanation": "Treat compliance as the thing that lets a counterparty trust you with more, not as paperwork after the fact. A record of following schedules and controls lowers friction in the next interconnection agreement.",
+      "speaker": "Kellie Macpherson",
+      "at": "00:12:46"
+    },
+    {
+      "name": "The scream test for access",
+      "explanation": "When too many people hold access and nobody knows who still needs it, remove it. Anyone with a real need will complain, and silence suggests the access was probably not needed.",
+      "speaker": "Kellie Macpherson",
+      "at": "00:34:54"
+    },
+    {
+      "name": "Implemented, demonstrated, continued",
+      "explanation": "Test any control program with three questions: is the policy in use, can you show evidence that it is, and do you keep doing it. A written policy alone does not pass.",
+      "speaker": "Kellie Macpherson",
+      "at": "00:26:56"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "By 2029, NERC Category 2 sites will have to comply with the same standards as Category 1 sites.",
+      "speaker": "Kellie Macpherson",
+      "at": "00:28:24",
+      "quote": "by 2029 that the category two sites will have to be compliant with the same standards as the category one sites",
+      "deadline": "2029-12-31"
+    },
+    {
+      "text": "NERC cybersecurity standards will apply to Category 2 sites within 12 to 18 months of July 2026.",
+      "speaker": "Kellie Macpherson",
+      "at": "00:31:19",
+      "quote": "I don't see a world where in the next 12 to 18 months, cybersecurity standards are not applicable to the sites",
+      "deadline": "2028-01"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How far Category 2 obligations will grow",
+      "position": "The eight standards are a first step, because FERC has pushed NERC hard before when it saw a reliability gap.",
+      "against": "People in the industry who say it is just these eight standards and no big deal",
+      "speaker": "Kellie Macpherson",
+      "at": "00:28:24"
+    },
+    {
+      "topic": "Whether renewables are a reliability threat",
+      "position": "Solar, wind and storage can be as compliant as a coal plant and are not outlaws on the grid.",
+      "against": "Utilities and critics who see renewables as rogue agents",
+      "speaker": "Kellie Macpherson",
+      "at": "00:17:57"
+    }
+  ],
+  "concepts": [
+    "Category 2 Generator Owner",
+    "Inverter-Based Resource",
+    "Bulk Electric System",
+    "Bulk Power System",
+    "Critical Infrastructure Protection Standard",
+    "Voltage Stability",
+    "Speed to Power",
+    "Large Generator Interconnection Agreement"
+  ],
+  "new_concepts": [
+    {
+      "name": "Internal Compliance Program",
+      "definition": "A company's working system for meeting NERC reliability standards, including policies, training, testing and records that prove the controls are carried out over time.",
+      "aliases": [
+        "NERC internal compliance program"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Radian Generation",
+      "kind": "company"
+    },
+    {
+      "name": "Solar Energy Industries Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Recurrent Energy",
+      "kind": "company"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southern California Edison",
+      "kind": "company"
+    },
+    {
+      "name": "California Electricity Crisis",
+      "kind": "event"
+    },
+    {
+      "name": "Kellie Macpherson",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Which cybersecurity standards would apply to Category 2 sites, and at what impact level, if NERC extends them?",
+    "How will NERC treat owners who should have registered by May 15, 2026 and did not?",
+    "What does compliance cost per site for a small owner with a few 20 to 75 megawatt plants? The episode gives penalties but no program cost.",
+    "Will NERC's effort to speed up how standards are edited shorten the path to parity with Category 1?"
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "episode_id": "rbn-blogcast-2025-09-04-won-t-get-fooled-again-forecasting",
+  "one_liner": "RBN estimates that Texas data centers could add 1.1 Bcf/d of gas demand by 2030 if every scored public project is built, or 2.2 Bcf/d using ERCOT's already halved forecast; the lower figure is less than one large LNG terminal uses.",
+  "summary": "This audio version of an RBN blog by Housley Carr asks whether data center demand is transformative or hype, and answers for a smaller question that RBN needs for its Texas and Louisiana gas flow model. The bottom-up method starts with about 50 publicly known projects in the two states. Each gets one point for a named customer, one for site control and one for construction underway; those with none are dropped. Power is then turned into gas through stated assumptions: 90% utilization, 55% of energy from gas on the ERCOT grid and a heat rate of 8,000 Btu/kWh, so 100 megawatts needs about 9.2 MMcf/d. For Texas this gives 12 gigawatts by 2030, of which 4 score three points and 5 score only one, and 1.1 Bcf/d if all are built on schedule. RBN calls that large but not earth-shattering beside LNG terminals that take 2 to 2.7 Bcf/d. The top-down check uses ERCOT's 2025 long-term forecast. ERCOT had to accept officer-attested utility letters, so it cut data center requests by about half, based on projects from 2022 to 2024 that peaked at 49.8% of what they asked for, and added a 180-day delay. The result, over 24 gigawatts by 2031, implies 2.2 Bcf/d. RBN thinks the gap includes projects that are not public. It adds that crypto and industrial load may exceed data centers as a group, and expects Senate Bill 6 to separate real projects from the rest. Louisiana is left for a later blog.",
+  "why_it_matters": "The method is worth copying: every assumption is stated, so anyone can change the utilization, gas share or heat rate and rerun the number. The two answers differ by a factor of two even after ERCOT's haircut, so neither should be quoted alone. RBN sells the Arrow model that this feeds, and its result comes from public announcements and assumptions, not metered demand.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "natural-gas",
+    "regional-markets",
+    "data-analytics"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Transformative or overhyped",
+      "summary": "RBN narrows the national question to gas demand in Texas and Louisiana for its Arrow model."
+    },
+    {
+      "at": "00:02:18",
+      "title": "Scoring projects",
+      "summary": "About 50 projects are scored on customer, site control and construction, and those with no point are excluded."
+    },
+    {
+      "at": "00:03:28",
+      "title": "From megawatts to gas",
+      "summary": "Utilization, gas share and heat rate turn 100 MW into about 9.2 MMcf/d."
+    },
+    {
+      "at": "00:05:44",
+      "title": "Texas bottom-up result",
+      "summary": "12 GW by 2030 and 1.1 Bcf/d, with 40% of the total in the weakest score and 40% in Northeast Texas."
+    },
+    {
+      "at": "00:07:47",
+      "title": "Top-down check with ERCOT",
+      "summary": "ERCOT's adjusted forecast, halved and delayed, still implies 2.2 Bcf/d."
+    },
+    {
+      "at": "00:10:02",
+      "title": "Comparing the two and what comes next",
+      "summary": "Unannounced projects, other large loads and Senate Bill 6 will shape the final number."
+    }
+  ],
+  "claims": [
+    {
+      "text": "RBN estimates that Texas data centers would add about 1.1 Bcf/d of gas demand by 2030 if every announced project with a customer, site control or construction underway were built on schedule.",
+      "kind": "forecast",
+      "speaker": "Housley Carr",
+      "at": "00:06:45",
+      "quote": "there would be about 1.1 BCF per day of incremental demand from Texas data centers by 2030",
+      "concepts": [
+        "Bottom-Up Load Forecast",
+        "Power Burn",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Applying RBN's gas assumptions to ERCOT's adjusted 2025 load forecast gives about 2.2 Bcf/d of gas demand from new Texas data centers, twice the bottom-up figure, even after ERCOT's 50% cut. ERCOT's series runs to 2031, a year beyond RBN's 2030 project count, and it starts lower and passes the bottom-up series in 2028.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:10:02",
+      "quote": "require about twice as much gas as the bottoms-up approach, 2.2 BCF per day versus 1.1 BCF per day",
+      "concepts": [
+        "Top-Down Load Forecast",
+        "Adjusted Load Forecast",
+        "Power Burn"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "RBN scores a data center project one point each for a named customer, site control and construction started, and drops projects with none, to separate real demand from press releases.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:02:18",
+      "quote": "we scored each data center project on a scale from one to three",
+      "concepts": [
+        "Bottom-Up Load Forecast",
+        "Speculative Load",
+        "Site Control"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center's gas demand can be calculated as megawatts times 24 hours times utilization times the gas share times heat rate, divided by 1.037; at 90%, 55% and 8,000 Btu/kWh, 100 MW on the ERCOT grid needs about 9.2 MMcf/d.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:04:29",
+      "quote": "This would translate our 2160 MWh demand into 9.2 million cubic feet per day of natural gas",
+      "concepts": [
+        "Heat Rate",
+        "Data Center Utilization",
+        "Power Burn"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN assumes that data centers on the ERCOT grid draw about 55% of their energy from gas, more than ERCOT load on average, because they run around the clock and benefit less from wind and solar.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:04:29",
+      "quote": "these units are running around the clock and don't see the full impact of wind and solar sourced power",
+      "concepts": [
+        "Data Center",
+        "Power Burn"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Of the 12 GW of new Texas data centers that RBN counts by 2030, about 4 GW have a customer, site control and construction underway, 3 GW have two of these and 5 GW, about 40%, have only one.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:05:44",
+      "quote": "another 3 GW with a score of 2 and 5 GW with a score of 1 for a total 12 GW",
+      "concepts": [
+        "Bottom-Up Load Forecast",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT data centers that started in 2022 to 2024 reached actual peaks averaging 49.8% of the megawatts they had requested, which ERCOT used to cut new data center requests, together with a 180-day delay.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:08:50",
+      "quote": "actual peak consumption averaged 49.8% of the megawatts originally requested",
+      "concepts": [
+        "Adjusted Load Forecast",
+        "Data Center Utilization",
+        "Speculative Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas House Bill 5066 and later ERCOT rules require the operator to treat load requests in officer-attested letters from transmission providers as reasonable planning inputs, which let in many data center requests without firm interconnection agreements.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:07:47",
+      "quote": "require the grid operator to treat officer-attested TSP letters as reasonable inputs for transmission planning",
+      "concepts": [
+        "Officer Letter",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Even if all scored projects are built, RBN calls Texas data center gas demand of 1.1 Bcf/d by 2030 big but not earth-shattering, because one LNG terminal takes more: 2 Bcf/d at Freeport and 2.7 Bcf/d at Corpus Christi.",
+      "kind": "opinion",
+      "speaker": "Housley Carr",
+      "at": "00:06:45",
+      "quote": "2.7 BCF per day at Shinya Corpus Christi, it is not earth shattering",
+      "concepts": [
+        "Feedgas",
+        "Power Burn"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 40% of the Texas data center growth in RBN's project list is in Northeast Texas, a region from Dallas-Fort Worth south to Waco and east to the Louisiana border.",
+      "kind": "number",
+      "speaker": "Housley Carr",
+      "at": "00:06:45",
+      "quote": "A whopping 40% of the data center growth in our bottoms-up analysis comes from Northeast Texas",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crypto mining, industrial projects and other large users in Texas may together add more power demand than data centers, so RBN says a gas forecast needs to include them.",
+      "kind": "forecast",
+      "speaker": "Housley Carr",
+      "at": "00:10:02",
+      "quote": "as a group they may well exceed the incremental demand from data centers",
+      "concepts": [
+        "Large Load",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Senate Bill 6, signed in June 2025, makes planned large loads give more detail, show site control and pay serious money for studies and connections, which RBN expects to help separate real projects from speculation.",
+      "kind": "mechanism",
+      "speaker": "Housley Carr",
+      "at": "00:11:09",
+      "quote": "demonstrate site control, and pony up serious money for studies and transmission connections",
+      "concepts": [
+        "Site Control",
+        "Speculative Load",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "RBN thinks it possible that added Texas gas demand from everything other than LNG exports, data centers included, will equal or exceed the demand of one or two good-sized LNG export terminals.",
+      "kind": "forecast",
+      "speaker": "Housley Carr",
+      "at": "00:11:09",
+      "quote": "will equal or even exceed the demand from a good-sized LNG export terminal or two",
+      "concepts": [
+        "Power Burn",
+        "Feedgas"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Texas data center gas demand by 2030, bottom-up",
+      "value": "about 1.1",
+      "unit": "Bcf/d",
+      "as_of": "2030",
+      "region": "Texas",
+      "speaker": "Housley Carr",
+      "at": "00:06:45"
+    },
+    {
+      "metric": "Texas data center gas demand implied by ERCOT's adjusted forecast",
+      "value": "2.2",
+      "unit": "Bcf/d",
+      "as_of": "2031",
+      "region": "ERCOT",
+      "speaker": "Housley Carr",
+      "at": "00:10:02"
+    },
+    {
+      "metric": "ERCOT adjusted data center load, first year of the series",
+      "value": "2,433",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Housley Carr",
+      "at": "00:08:50"
+    },
+    {
+      "metric": "ERCOT adjusted data center load, last year of the series",
+      "value": "24,195",
+      "unit": "MW",
+      "as_of": "2031",
+      "region": "ERCOT",
+      "speaker": "Housley Carr",
+      "at": "00:08:50"
+    },
+    {
+      "metric": "Scored Texas data center projects by 2030",
+      "value": "12",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "Texas",
+      "speaker": "Housley Carr",
+      "at": "00:05:44"
+    },
+    {
+      "metric": "Average ramp of scored Texas projects over the next three years",
+      "value": "about 4",
+      "unit": "GW/year",
+      "as_of": "2025-09",
+      "region": "Texas",
+      "speaker": "Housley Carr",
+      "at": "00:05:44"
+    },
+    {
+      "metric": "Data center projects in RBN's Texas and Louisiana list, with 70 phases",
+      "value": "approximately 50",
+      "unit": "projects",
+      "as_of": "2025-09",
+      "region": "Texas and Louisiana",
+      "speaker": "Housley Carr",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Peak use of new ERCOT data centers as a share of requested power",
+      "value": "49.8",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "ERCOT",
+      "speaker": "Housley Carr",
+      "at": "00:08:50"
+    },
+    {
+      "metric": "Gas needed per 100 MW of data center load on the ERCOT grid",
+      "value": "9.2",
+      "unit": "MMcf/d",
+      "as_of": "2025-09",
+      "region": "ERCOT",
+      "speaker": "Housley Carr",
+      "at": "00:04:29"
+    },
+    {
+      "metric": "Heat rate assumed for ERCOT gas power",
+      "value": "8,000",
+      "unit": "Btu/kWh",
+      "as_of": "2025-09",
+      "region": "ERCOT",
+      "speaker": "Housley Carr",
+      "at": "00:04:29"
+    },
+    {
+      "metric": "Feedgas demand at Freeport LNG",
+      "value": "2",
+      "unit": "Bcf/d",
+      "as_of": "2025-09",
+      "region": "Texas",
+      "speaker": "Housley Carr",
+      "at": "00:06:45"
+    },
+    {
+      "metric": "Feedgas demand at Cheniere's Corpus Christi LNG",
+      "value": "2.7",
+      "unit": "Bcf/d",
+      "as_of": "2025-09",
+      "region": "Texas",
+      "speaker": "Housley Carr",
+      "at": "00:06:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Count from both ends",
+      "explanation": "Build a forecast from individual projects and another from the system total, using the same conversion assumptions. The gap between them points to what the project list cannot see, such as projects that are not yet public.",
+      "speaker": "Housley Carr",
+      "at": "00:07:47"
+    },
+    {
+      "name": "Three proofs that a project is real",
+      "explanation": "Give one point each for a named customer, control of the site and construction started. Three reflects the highest certainty, a one is met with some skepticism, and a zero is left out.",
+      "speaker": "Housley Carr",
+      "at": "00:02:18"
+    },
+    {
+      "name": "Size new demand against a known unit",
+      "explanation": "Express a new source of gas demand in units the market already knows, such as one LNG terminal. It shows quickly whether a headline number changes the balance.",
+      "speaker": "Housley Carr",
+      "at": "00:06:45"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Gas-fired generation to power new data centers will ramp up significantly in Texas through the second half of the 2020s, including some plants not connected to the ERCOT grid.",
+      "speaker": "Housley Carr",
+      "at": "00:10:02",
+      "quote": "there is likely to be a significant ramp in gas fired generation to power new data centers through the second half of the 2020s",
+      "deadline": "2029-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Scale of data center gas demand in Texas",
+      "position": "Based on public projects, added gas demand by 2030 is big but not earth-shattering beside the feedgas of a single LNG terminal.",
+      "against": "Developers, tech companies, utilities and politicians who predict a revolutionary surge, and on the other side those who expect a bubble to pop",
+      "speaker": "Housley Carr",
+      "at": "00:06:45"
+    }
+  ],
+  "concepts": [
+    "Bottom-Up Load Forecast",
+    "Top-Down Load Forecast",
+    "Adjusted Load Forecast",
+    "Power Burn",
+    "Data Center",
+    "Speculative Load",
+    "Site Control",
+    "Heat Rate",
+    "Data Center Utilization",
+    "Officer Letter",
+    "Long-Term Load Forecast",
+    "Feedgas",
+    "Large Load",
+    "Load Growth",
+    "Large Load Interconnection"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Texas House Bill 5066",
+      "kind": "law"
+    },
+    {
+      "name": "Freeport LNG",
+      "kind": "company"
+    },
+    {
+      "name": "Corpus Christi LNG",
+      "kind": "company"
+    },
+    {
+      "name": "Greg Abbott",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "ERCOT long-term hourly peak demand and energy forecast, 2025 system planning report (April 8, 2025)",
+      "author": "ERCOT",
+      "at": "00:07:47"
+    },
+    {
+      "kind": "other",
+      "title": "Wall Street Journal article on utilities and data center demand (Labor Day 2025)",
+      "author": "The Wall Street Journal",
+      "at": "00:11:09"
+    }
+  ],
+  "open_questions": [
+    "How much of the gap between 1.1 and 2.2 Bcf/d is unannounced projects, and how much is requests that will not be built?",
+    "Will the 49.8% ratio from 2022 to 2024 hold for much larger campuses?",
+    "What does Louisiana add, which RBN leaves for a later blog?",
+    "How does the gas estimate change if more data centers build dedicated gas plants with a different heat rate?"
+  ]
+}

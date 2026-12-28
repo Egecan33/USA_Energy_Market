@@ -1,0 +1,406 @@
+{
+  "episode_id": "suncast-2026-06-25-943-the-data-center-deal-that",
+  "one_liner": "Accenture's Molly Bauch wants data centers to fund solar and batteries on low-income homes as grants for social license, because banks could not yet make the virtual power plant returns work.",
+  "summary": "Nico Johnson interviews Molly Bauch, who leads connected energy for North America at Accenture, about a program built with the nonprofit GRID Alternatives. The starting point is a cancelled federal grant. GRID Alternatives had won about $350 million under the $7 billion Solar for All program and spent a year planning with national low-income housing groups before the Trump administration pulled the money, a decision now in court. It asked Accenture for a private source of capital. Bauch's answer is data centers. They need power quickly and are unpopular, so she offers them community credit in return for paying for solar and storage on low-income homes. Accenture is writing the playbook without charge: find the homes, engage the data centers, hire local installers, and document the results from jobs to emissions. Every system is ready to join a virtual power plant, although that is not yet part of the program. She is open about the limits. Her team first asked large banks to invest, but virtual power plant payments do not give a full payback, the assets are hard to use as collateral and tenants may move. So the present version is a grant for social license, not an investment. The data center gets no capacity credit from the utility today, though she says those talks are in motion. She thinks the model can become more durable in a few years with market reform, and hopes that it becomes bankable. Her cost and speed comparisons with gas plants are stated without sources. Johnson closes with the potential of balcony solar in California. The episode is friendly and promotional, but the reason why banks declined is the useful part.",
+  "why_it_matters": "It shows where one effort to replace Solar for All money stands in mid-2026: a plan for grants from data centers that want local acceptance, not finance based on grid value. The missing piece Bauch names, payment and accreditation for home batteries as capacity, is the thing to track. She is promoting her own program, and the episode names no data center that has signed.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability",
+    "project-finance-development"
+  ],
+  "guests": [
+    {
+      "name": "Molly Bauch",
+      "role": "North American Connected Energy Lead",
+      "org": "Accenture"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:08",
+      "title": "From Solar for All to private capital",
+      "summary": "GRID Alternatives lost its federal award and asked Accenture to help find private money for the same homes."
+    },
+    {
+      "at": "00:03:12",
+      "title": "Why data centers would pay",
+      "summary": "Data centers need speed to power and public acceptance; funding home solar and storage offers community benefit."
+    },
+    {
+      "at": "00:05:21",
+      "title": "The Rewiring America argument",
+      "summary": "Bauch cites work showing that home upgrades could match data center needs and says storage is the key part."
+    },
+    {
+      "at": "00:07:24",
+      "title": "How the program works",
+      "summary": "GRID Alternatives acts as program manager, matching homes with data centers and hiring local installers."
+    },
+    {
+      "at": "00:11:44",
+      "title": "What flexible homes do for the grid",
+      "summary": "Bauch compares virtual power plants with new gas plants on cost and speed and names further grid uses."
+    },
+    {
+      "at": "00:14:55",
+      "title": "Why banks said no",
+      "summary": "Payback, collateral and tenant turnover made the model unbankable, so the team chose grants."
+    },
+    {
+      "at": "00:17:06",
+      "title": "No capacity credit yet",
+      "summary": "Utilities do not credit the data center; resource adequacy value is the goal."
+    },
+    {
+      "at": "00:18:08",
+      "title": "Scaling homes and politics",
+      "summary": "Homes are harder than commercial sites, but affordability has support in both parties."
+    }
+  ],
+  "claims": [
+    {
+      "text": "One in five US households is behind on utility bills in 2026, and low-income customers are about three times as likely to be behind as regular households, by Bauch's account.",
+      "kind": "number",
+      "speaker": "Molly Bauch",
+      "at": "00:02:12",
+      "quote": "One in five households are behind on their utility bills right now",
+      "concepts": [
+        "Utility Arrearage",
+        "Energy Burden",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GRID Alternatives was the largest non-state winner among 60 Solar for All awardees, with about $350 million of the $7 billion program, before the Trump administration withdrew the money; the withdrawal is in litigation.",
+      "kind": "fact",
+      "speaker": "Molly Bauch",
+      "at": "00:02:12",
+      "quote": "that got yanked back by the Trump administration is currently being litigated",
+      "concepts": [
+        "Energy Burden"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Accenture and GRID Alternatives program asks data centers to fund solar and storage on low-income homes in exchange for credit for local affordability, which Bauch calls a pure social license play for now.",
+      "kind": "fact",
+      "speaker": "Molly Bauch",
+      "at": "00:04:21",
+      "quote": "right now it's a pure social license play",
+      "concepts": [
+        "Data Center",
+        "Distributed Energy Resource",
+        "Community Benefit Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Homes in the program receive DC-coupled solar and batteries that could be dispatched in retail or wholesale markets, but market participation is not part of the program at present.",
+      "kind": "fact",
+      "speaker": "Molly Bauch",
+      "at": "00:04:21",
+      "quote": "it's DC coupled solar and storage",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large banks were asked to finance the low-income solar and storage portfolio, but virtual power plant payments do not yet give a full payback, so it was not bankable.",
+      "kind": "fact",
+      "speaker": "Molly Bauch",
+      "at": "00:15:58",
+      "quote": "the incentive structure with VPPs aren't quite there yet for full paybacks",
+      "concepts": [
+        "Virtual Power Plant",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Home solar and storage for low-income households is hard to finance because the assets are difficult to use as collateral and customers who rent may move, while large commercial sites are easier.",
+      "kind": "mechanism",
+      "speaker": "Molly Bauch",
+      "at": "00:15:58",
+      "quote": "It's super hard to collateralize",
+      "concepts": [
+        "Project Finance",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center that pays for neighborhood solar and storage gets no capacity credit from the utility today and cannot yet build less supply of its own; Bauch wants proof points that lead to resource adequacy value.",
+      "kind": "fact",
+      "speaker": "Molly Bauch",
+      "at": "00:17:06",
+      "quote": "the utility is not coordinating uh with the data center to give them any kind of, you know, uh resource credit",
+      "concepts": [
+        "Resource Adequacy",
+        "Capacity Accreditation",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bauch says a virtual power plant costs 20 to 40% less than a peaker plant and can bring 20 MW in six to twelve months, against five to seven years for a gas plant of the same size. She cites no source.",
+      "kind": "number",
+      "speaker": "Molly Bauch",
+      "at": "00:11:44",
+      "quote": "it's 20 to 40% cheaper than a peaker plant to go and get a VPP online",
+      "concepts": [
+        "Virtual Power Plant",
+        "Peaking Power Plant",
+        "Speed to Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Wholesale and retail markets already use virtual power plants for demand response, but they still have to be accredited as capacity.",
+      "kind": "fact",
+      "speaker": "Molly Bauch",
+      "at": "00:12:45",
+      "quote": "we still have got to accredit them as capacity",
+      "concepts": [
+        "Virtual Power Plant",
+        "Capacity Accreditation",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers are expected to drive 40% of US load growth over the next decade, and utilities cannot keep overbuilding the distribution grid to meet the peak, according to Bauch.",
+      "kind": "forecast",
+      "speaker": "Molly Bauch",
+      "at": "00:05:21",
+      "quote": "40% of load growth over the next decade, right now prediction is it is gonna be driven by data centers",
+      "concepts": [
+        "Load Growth",
+        "Data Center",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distribution costs are among the main drivers of rising and volatile electricity rates, which is Bauch's reason for preferring flexible local assets over more wires.",
+      "kind": "opinion",
+      "speaker": "Molly Bauch",
+      "at": "00:18:08",
+      "quote": "particularly distribution costs be like the primary drivers of your rate volatility",
+      "concepts": [
+        "Delivery Charge",
+        "Energy Affordability",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Residential virtual power plants are rare because they need tens of thousands of homes, while a couple of hundred commercial and industrial customers can give about the same result.",
+      "kind": "mechanism",
+      "speaker": "Molly Bauch",
+      "at": "00:18:08",
+      "quote": "no one's cracked this nut because resi is hard",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The model targets data centers that need community benefits agreements or have already signed one and must deliver, and it offers them documented results such as jobs and emission cuts.",
+      "kind": "mechanism",
+      "speaker": "Molly Bauch",
+      "at": "00:08:32",
+      "quote": "they signed community benefits agreement, now they're looking on a way to like achieve that",
+      "concepts": [
+        "Community Benefit Agreement",
+        "Data Center"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US households behind on utility bills",
+      "value": "one in five",
+      "unit": null,
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Molly Bauch",
+      "at": "00:02:12"
+    },
+    {
+      "metric": "GRID Alternatives' Solar for All award",
+      "value": "about 350",
+      "unit": "million $",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Molly Bauch",
+      "at": "00:02:12"
+    },
+    {
+      "metric": "Solar for All program size",
+      "value": "7",
+      "unit": "billion $",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Molly Bauch",
+      "at": "00:02:12"
+    },
+    {
+      "metric": "Data center share of load growth over the next decade (forecast)",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Molly Bauch",
+      "at": "00:05:21"
+    },
+    {
+      "metric": "Virtual power plant cost advantage over a peaker plant, as stated",
+      "value": "20 to 40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Molly Bauch",
+      "at": "00:11:44"
+    },
+    {
+      "metric": "Time to bring a 20 MW virtual power plant online, as stated",
+      "value": "6 to 12",
+      "unit": "months",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Molly Bauch",
+      "at": "00:11:44"
+    },
+    {
+      "metric": "Time to build the same capacity as a gas plant, as stated",
+      "value": "5 to 7",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Molly Bauch",
+      "at": "00:12:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Deploy first, monetize later",
+      "explanation": "When a new asset cannot be financed on its grid value, pay for it with money that has another reason, here social license, and make it ready for the market. Extra revenue can follow once the payment rules exist.",
+      "speaker": "Molly Bauch",
+      "at": "00:15:58"
+    },
+    {
+      "name": "Match.com for homes and data centers",
+      "explanation": "One side has concentrated groups of homes that need lower bills; the other must show local benefit. An orchestrator matches them by place and keeps the paperwork, installation and credit in one process.",
+      "speaker": "Molly Bauch",
+      "at": "00:08:32"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data centers will drive 40% of US load growth over the decade from 2026, a forecast Bauch cites without a source.",
+      "speaker": "Molly Bauch",
+      "at": "00:05:21",
+      "quote": "40% of load growth over the next decade, right now prediction is it is gonna be driven by data centers",
+      "deadline": "2036"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the US can scale this model",
+      "position": "Affordability has support in both parties, so there is reason for optimism in the US.",
+      "against": "Nico Johnson's view that it will scale abroad much faster because of US bureaucracy and a disconnected utility system",
+      "speaker": "Molly Bauch",
+      "at": "00:20:14"
+    }
+  ],
+  "concepts": [
+    "Virtual Power Plant",
+    "Distributed Energy Resource",
+    "Behind-the-Meter Storage",
+    "Data Center",
+    "Community Benefit Agreement",
+    "Resource Adequacy",
+    "Capacity Accreditation",
+    "Utility Arrearage",
+    "Energy Burden",
+    "Energy Affordability",
+    "Peaking Power Plant",
+    "Speed to Power",
+    "Project Finance",
+    "Plug-In Solar"
+  ],
+  "new_concepts": [
+    {
+      "name": "Community Benefit Agreement",
+      "definition": "A negotiated contract in which a developer commits investment or other benefits to a host community in return for local acceptance of a project.",
+      "aliases": [
+        "CBA",
+        "community benefits agreement"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Accenture",
+      "kind": "company"
+    },
+    {
+      "name": "GRID Alternatives",
+      "kind": "organization"
+    },
+    {
+      "name": "Molly Bauch",
+      "kind": "person"
+    },
+    {
+      "name": "Solar for All Termination",
+      "kind": "event"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Rewiring America",
+      "kind": "organization"
+    },
+    {
+      "name": "Ari Matusiak",
+      "kind": "person"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "NeighborWorks",
+      "kind": "organization"
+    },
+    {
+      "name": "Housing Partnership Network",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Rewiring America paper on meeting data center load with home upgrades",
+      "author": "Rewiring America",
+      "at": "00:05:21"
+    }
+  ],
+  "open_questions": [
+    "Has any data center signed a contract to fund homes under this program, and for how many?",
+    "What evidence supports the 20 to 40% cost advantage of virtual power plants over peaker plants?",
+    "Which market would first accredit home batteries as capacity in a way that a bank accepts?",
+    "Who owns, maintains and insures the systems after installation?",
+    "Johnson says 800 W on every California balcony would be like a $1,000 yearly check per family. Which power price and output does that assume? It looks high for two panels."
+  ]
+}
