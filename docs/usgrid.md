@@ -189,8 +189,9 @@ operator, with periods that switch on tariff dates the same way eptr2 switches
 `pre_2026`, `26_01` and `26_02`. `usgrid.rules` holds the first ones, for PJM, MISO, SPP and ISO New England:
 two-settlement energy and uplift. Each rule says whether a published example reproduces it
 (`verified`) or not (`unverified`). What is covered: [PJM](settlement-rules.md),
-[MISO](settlement-rules-miso.md), [SPP](settlement-rules-spp.md) and
-[ISO-NE](settlement-rules-isone.md).
+[MISO](settlement-rules-miso.md), [SPP](settlement-rules-spp.md),
+[ISO-NE](settlement-rules-isone.md), [ERCOT](settlement-rules-ercot.md),
+[NYISO](settlement-rules-nyiso.md) and [CAISO](settlement-rules-caiso.md).
 
 Two tools sit on top. `usgrid battery` back tests a battery on hourly day-ahead and real-time
 prices, with perfect foresight and with known prices only

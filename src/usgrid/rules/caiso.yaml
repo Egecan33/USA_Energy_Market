@@ -1,0 +1,258 @@
+# CAISO settlement rules, dated and cited. Read through `usgrid.rules.rule(id, on=date)`.
+#
+# pjm.yaml explains every field. What differs here:
+#   source     the Business Practice Manual for Settlements and Billing (v30, 2026-06-26) holds no
+#              formulas. They are in its configuration guides, one per charge code, so each rule
+#              below is one charge code
+#   revision   the guide's version label, such as "6.0.2"
+#   pages      page numbers printed on the guide, which is a Word file
+#   sign       CAISO's: a positive amount is a charge to the scheduling coordinator, a negative
+#              one a payment. Supply is positive MWh and demand negative
+#
+# Versions follow each guide's own table of effective dates (its section 4).
+
+market: caiso
+
+rules:
+
+  - id: caiso.energy.day-ahead
+    name: Day-ahead energy, charge code 6011, one resource and one hour
+    versions:
+
+      - effective_from: 2021-05-01
+        effective_to: 2026-04-30
+        from_basis: earliest-source
+        source:
+          document: CAISO Configuration Guide CC 6011, Day Ahead Energy, Congestion, Loss Settlement
+          revision: "5.6"
+          revision_date: 2021-02-08
+          section: "3.6.2"
+          pages: "13"
+          url: https://bpmcm.caiso.com/BPM%20Document%20Library/Settlements%20and%20Billing/Configuration%20Guides/DA%20Energy-Congestion-Losses/BPM%20-%20CG%20CC%206011%20Day%20Ahead%20Energy,%20Congestion,%20Loss%20Settlement_5.6.doc
+          opened: 2026-12-28
+        formula: "HourlyDAEnergyNetOfContractAmt = (-1) * (day-ahead schedule net of contract rights * day-ahead LMP)"
+        units: "schedule in MWh for the hour, supply positive and demand negative; LMP in $/MWh; amount in $"
+        sign: "Positive is a charge to the scheduling coordinator, negative a payment to it."
+        params: {}
+        status: verified
+        examples:
+          - &pdr_supply
+            document: "CAISO, PDR Settlement Examples (trade date 2009-05-01)"
+            date: 2009-05-01
+            pages: "1-2"
+            url: https://www.caiso.com/documents/pdr-defaultloadadjustmentshadowsettlementsexamplespreadsheet.pdf
+            reproduces: "3 MWh of day-ahead supply at $80: -$240 under CC 6011"
+            carried_over: "Guide version 5.1, in force from 2009-04-01 to 2013-01-31, prints the same formula in section 3.6.2 (p. 12)."
+        notes:
+          - "The rule is older than this start date. The guides in force between 2013 and 2021 were not opened."
+          - "Energy under transmission contract rights (ETC, TOR, CVR) and the MSS net election settle through other lines of the same guide. They are not covered."
+
+      - effective_from: 2026-05-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: CAISO Configuration Guide CC 6011, Day Ahead Energy, Congestion, Loss Settlement
+          revision: "6.0.2"
+          revision_date: 2026-08-11
+          section: "3.6.2"
+          pages: "14"
+          url: https://bpmcm.caiso.com/BPM%20Document%20Library/Settlements%20and%20Billing/Configuration%20Guides/DA%20Energy-Congestion-Losses/BPM%20-%20CG%20CC%206011%20Day%20Ahead%20Energy%20Congestion%20Loss%20Settlement_6.0.2.docx
+          opened: 2026-12-28
+        formula: "HourlyDAEnergyNetOfContractAmt = (-1) * (day-ahead schedule net of contract rights * day-ahead LMP)"
+        units: "schedule in MWh for the hour, supply positive and demand negative; LMP in $/MWh; amount in $"
+        sign: "Positive is a charge to the scheduling coordinator, negative a payment to it."
+        params: {}
+        status: verified
+        examples:
+          - *pdr_supply
+        notes:
+          - "The guide's configuration changed on 2026-05-01. The energy line did not: it reads as in version 5.6."
+          - "Energy under transmission contract rights (ETC, TOR, CVR) and the MSS net election settle through other lines of the same guide. They are not covered."
+
+  - id: caiso.energy.fmm-instructed
+    name: Fifteen-minute market instructed imbalance energy, charge code 6460, one five-minute interval
+    versions:
+
+      - effective_from: 2021-11-01
+        effective_to: 2026-04-30
+        from_basis: earliest-source
+        source:
+          document: CAISO Configuration Guide CC 6460, FMM Instructed Imbalance Energy Settlement
+          revision: "5.10"
+          revision_date: 2021-08-26
+          section: "3.6.3"
+          pages: "10"
+          url: https://bpmcm.caiso.com/BPM%20Document%20Library/Settlements%20and%20Billing/Configuration%20Guides/HASP-RT/BPM%20-%20CG%20CC%206460%20FMM%20Instructed%20Imbalance%20Energy%20Settlement_5.10.doc
+          opened: 2026-12-28
+        formula: "amount = (-1) * FMM LMP * FMM instructed imbalance energy, with energy = (FMM schedule - day-ahead schedule) / 12"
+        units: "schedules in MW; energy in MWh per five-minute interval; LMP in $/MWh; amount in $"
+        sign: "Positive is a charge to the scheduling coordinator, negative a payment to it."
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - &table11_fmm
+            document: "CAISO, Flexible Ramping Product: Draft Technical Appendix"
+            date: 2015-06-10
+            pages: "23-24"
+            url: https://www.caiso.com/documents/drafttechnicalappendix_flexiblerampingproduct.pdf
+            reproduces: "Table 11, FMM rows: 33.5 MWh and $1,005 in each of three intervals"
+            carried_over: "Guide version 5.5, in force from 2015-02-10 to 2015-11-03, prints the same formula in section 3.6.3 (p. 9)."
+        notes:
+          - "The rule is older than this start date. The guides in force between 2015 and 2021 were not opened."
+          - "Table 11 states payments as positive, the opposite of the guide. The tests compare it after a change of sign."
+          - "Covers FMM optimal, minimum load, pumping and rerate energy at the FMM LMP. Exceptional dispatch and HASP reversals have their own lines and prices."
+
+      - effective_from: 2026-05-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: CAISO Configuration Guide CC 6460, FMM Instructed Imbalance Energy Settlement
+          revision: "6.0.1"
+          revision_date: 2026-09-15
+          section: "3.6.3"
+          pages: "9"
+          url: https://bpmcm.caiso.com/BPM%20Document%20Library/Settlements%20and%20Billing/Configuration%20Guides/HASP-RT/BPM%20-%20CG%20CC%206460%20FMM%20Instructed%20Imbalance%20Energy%20Settlement_6.0.1.docx
+          opened: 2026-12-28
+        formula: >-
+          amount = (-1) * FMM LMP * FMM instructed imbalance energy, with energy = (FMM schedule - day-ahead schedule) / 12.
+          An energy transfer system resource (ETSR) adds a transfer settlement amount.
+        units: "schedules in MW; energy in MWh per five-minute interval; LMP in $/MWh; amount in $"
+        sign: "Positive is a charge to the scheduling coordinator, negative a payment to it."
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - *table11_fmm
+        notes:
+          - "New on 2026-05-01: the transfer settlement amount for energy transfer system resources. The code covers other resources only."
+          - "Table 11 states payments as positive, the opposite of the guide. The tests compare it after a change of sign."
+          - "Covers FMM optimal, minimum load, pumping and rerate energy at the FMM LMP. Exceptional dispatch and HASP reversals have their own lines and prices."
+
+  - id: caiso.energy.rtd-instructed
+    name: Real-time dispatch instructed imbalance energy, charge code 6470, one five-minute interval
+    versions:
+
+      - effective_from: 2021-11-01
+        effective_to: 2026-04-30
+        from_basis: earliest-source
+        source:
+          document: CAISO Configuration Guide CC 6470, Real Time Instructed Imbalance Energy Settlement
+          revision: "5.13"
+          revision_date: 2021-08-26
+          section: "3.6.1.1"
+          pages: "12"
+          url: https://bpmcm.caiso.com/BPM%20Document%20Library/Settlements%20and%20Billing/Configuration%20Guides/HASP-RT/BPM%20-%20CG%20CC%206470%20Real%20Time%20Instructed%20Imbalance%20Energy%20Settlement_5.13.doc
+          opened: 2026-12-28
+        formula: "amount = (-1) * real-time LMP * RTD instructed imbalance energy, with energy = (RTD dispatch - FMM schedule) / 12"
+        units: "dispatch and schedule in MW; energy in MWh per five-minute interval; LMP in $/MWh; amount in $"
+        sign: "Positive is a charge to the scheduling coordinator, negative a payment to it."
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - &table11_rtd
+            document: "CAISO, Flexible Ramping Product: Draft Technical Appendix"
+            date: 2015-06-10
+            pages: "23-24"
+            url: https://www.caiso.com/documents/drafttechnicalappendix_flexiblerampingproduct.pdf
+            reproduces: "Table 11, RTD rows: -$208.33, $39.00 and $0.00"
+            carried_over: "Guide version 5.8, in force from 2014-10-01 to 2016-09-30, prints the same formula in section 3.6.1.1 (p. 10)."
+        notes:
+          - "The rule is older than this start date. The guides in force between 2016 and 2021 were not opened."
+          - "Table 11 states payments as positive, the opposite of the guide. The tests compare it after a change of sign."
+          - "Covers part 1 energy (RTD optimal, minimum load, ramping deviation, rerate, pumping). Residual, exceptional dispatch and MSS energy have their own lines and prices."
+
+      - effective_from: 2026-05-01
+        effective_to: null
+        from_basis: rule-change
+        source:
+          document: CAISO Configuration Guide CC 6470, Real Time Instructed Imbalance Energy Settlement
+          revision: "6.0"
+          revision_date: 2026-01-28
+          section: "3.6.1.1"
+          pages: "12-13"
+          url: https://bpmcm.caiso.com/BPM%20Document%20Library/Settlements%20and%20Billing/Configuration%20Guides/HASP-RT/BPM%20-%20CG%20CC%206470%20Real%20Time%20Instructed%20Imbalance%20Energy%20Settlement_6.0.docx
+          opened: 2026-12-28
+        formula: >-
+          amount = (-1) * real-time LMP * RTD instructed imbalance energy, with energy = (RTD dispatch - FMM schedule) / 12.
+          An energy transfer system resource (ETSR) adds a transfer settlement amount.
+        units: "dispatch and schedule in MW; energy in MWh per five-minute interval; LMP in $/MWh; amount in $"
+        sign: "Positive is a charge to the scheduling coordinator, negative a payment to it."
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - *table11_rtd
+        notes:
+          - "New on 2026-05-01: the transfer settlement amount for energy transfer system resources. The code covers other resources only."
+          - "Table 11 states payments as positive, the opposite of the guide. The tests compare it after a change of sign."
+          - "Covers part 1 energy (RTD optimal, minimum load, ramping deviation, rerate, pumping). Residual, exceptional dispatch and MSS energy have their own lines and prices."
+
+  - id: caiso.energy.uninstructed-generation
+    name: Uninstructed imbalance energy of a generator, charge code 6475, one five-minute interval
+    versions:
+
+      - effective_from: 2023-07-01
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: CAISO Configuration Guide CC 6475, Real Time Uninstructed Imbalance Energy Settlement
+          revision: "5.7"
+          revision_date: 2024-03-19
+          section: "2.2, 3.6.8"
+          pages: "3-4, 8-9"
+          url: https://bpmcm.caiso.com/BPM%20Document%20Library/Settlements%20and%20Billing/Configuration%20Guides/HASP-RT/BPM%20-%20CG%20CC%206475%20Real%20Time%20Uninstructed%20Imbalance%20Energy%20Settlement_5.7.doc
+          opened: 2026-12-28
+        formula: >-
+          amount = (-1) * uninstructed imbalance energy * real-time LMP.
+          uninstructed imbalance energy = metered energy - day-ahead energy - instructed imbalance energy - regulation energy.
+        units: "energy in MWh per five-minute interval; LMP in $/MWh; amount in $"
+        sign: "Positive is a charge to the scheduling coordinator, negative a payment to it."
+        params:
+          intervals_per_hour: 12
+        status: verified
+        examples:
+          - document: "CAISO, Flexible Ramping Product: Draft Technical Appendix"
+            date: 2015-06-10
+            pages: "23-24"
+            url: https://www.caiso.com/documents/drafttechnicalappendix_flexiblerampingproduct.pdf
+            reproduces: "Table 11, meter rows: $245.83, $15.00 and $58.33"
+            carried_over: "Guide version 5.4, in force from 2014-10-01 to 2018-04-03, prints the same formula in section 3.6.9 (p. 10)."
+        notes:
+          - "The energy definition is in the Real Time Energy Quantity pre-calculation guide, version 6.0.2, rules 2.0 to 2.3 and section 3.6.3 (pp. 5, 17-18): https://bpmcm.caiso.com/BPM%20Document%20Library/Settlements%20and%20Billing/Configuration%20Guides/Pre-Calcs/BPM%20-%20CG%20PC%20Real%20Time%20Energy%20Quantity_6.0.2.docx"
+          - "That guide also subtracts standard ramping, residual, exceptional dispatch, manual dispatch and operational adjustment energy. The example has none of these, and the code takes them as zero."
+          - "Table 11 prints a meter price of $36 at 7:10. Its own UIE row and its dollars use $25, the RTD price, and so do the tests."
+          - "Table 11 states payments as positive, the opposite of the guide. The tests compare it after a change of sign."
+          - "Rule 7.0 (p. 5): the uninstructed charge is not applied to an eligible resource's interval with a negative meter value. The code does not test for that."
+
+  - id: caiso.energy.uninstructed-load
+    name: Uninstructed imbalance energy of load at a default LAP, charge code 6475
+    versions:
+
+      - effective_from: 2023-07-01
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: CAISO Configuration Guide CC 6475, Real Time Uninstructed Imbalance Energy Settlement
+          revision: "5.7"
+          revision_date: 2024-03-19
+          section: "3.6.10, 3.6.10.1"
+          pages: "9"
+          url: https://bpmcm.caiso.com/BPM%20Document%20Library/Settlements%20and%20Billing/Configuration%20Guides/HASP-RT/BPM%20-%20CG%20CC%206475%20Real%20Time%20Uninstructed%20Imbalance%20Energy%20Settlement_5.7.doc
+          opened: 2026-12-28
+        formula: "amount = (-1) * hourly real-time LAP price * (metered energy - day-ahead energy), with both energies negative for load"
+        units: "energy in MWh; price in $/MWh; amount in $"
+        sign: "Positive is a charge to the scheduling coordinator, negative a payment to it."
+        params: {}
+        status: verified
+        examples:
+          - document: "CAISO, PDR Settlement Examples (trade date 2009-05-01)"
+            date: 2009-05-01
+            pages: "1"
+            url: https://www.caiso.com/documents/pdr-defaultloadadjustmentshadowsettlementsexamplespreadsheet.pdf
+            reproduces: "load below its schedule (-$862.50) and above it ($2,557.50)"
+            carried_over: "Guide version 5.1, in force from 2009-04-01 to 2009-10-31, prices the same deviation at the hourly real-time LAP price in section 3.6.12 (p. 13). It settled ten-minute intervals; the example's hourly total does not depend on that."
+        notes:
+          - "The hourly price applies to every settlement interval of the hour, so the hour's amount needs only the hour's energy."
+          - "The neutrality amount in section 3.6.11, load following and custom LAPs are not covered."

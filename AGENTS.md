@@ -178,6 +178,12 @@ Last updated 2026-12-28.
 - PJM's 2029/30 auction (published 2026-12-22, $337.83/MW-day, 16,313.3 MW short) is in five lessons,
   the VRR lab, `Capacity Market` and its event note. About 20 other vault notes name 2029/30 and were not
   rechecked.
+- #33 phase 3 and #3, from ERCOT, NYISO and CAISO documents read directly: `usgrid.rules` gained
+  tables for the three markets (docs/settlement-rules-ercot.md, -nyiso.md, -caiso.md). One NYISO rule
+  is unverified; make-whole beyond ERCOT's day-ahead payment is open. Eleven lessons were checked in
+  data/research_notes/audits/closed-sources-2026-12-28.md and the lessons carry its corrections. It also gives ERCOT and CAISO day-ahead times, settlement calendars and price-correction
+  deadlines, and how California's Slice of Day test counts a battery. The CPUC's template caps a battery
+  at its NQC in every hour, so Example 4 and one quiz answer in `muzayedesiz-yeterlilik` need a fix or a note.
 - #7: five more episodes mined (219 extractions). #8: Day-Ahead Market and Spark Spread are full
   draft notes; ERCOT and CAISO gate times are unverified.
 - `kb` runs on Windows: file locks in `kb.locks`, Unix line endings everywhere. Tests that need

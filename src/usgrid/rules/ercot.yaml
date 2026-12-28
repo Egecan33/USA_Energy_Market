@@ -1,0 +1,196 @@
+# ERCOT settlement rules, dated and cited. Read through `usgrid.rules.rule(id, on=date)`.
+#
+# pjm.yaml explains every field. What differs here:
+#   revision   the Nodal Protocols carry no revision number, so this is the date printed on the
+#              section file
+#   pages      page labels of the section's own contents list, such as 4-97. The files are Word
+#              documents, so there is no PDF page number. Slide decks use PDF pages
+#   sign       ERCOT's: a positive amount is a charge to the QSE, a negative one a payment
+#
+# Every version starts on 2025-12-05, the day RTC+B went live. The section files dated that day
+# are the oldest text we opened, and their formulas match the December 1, 2026 files cited below.
+# Text in a grey box ("upon system implementation") is not in force and is left out.
+
+market: ercot
+
+rules:
+
+  - id: ercot.energy.day-ahead
+    name: Day-ahead energy at one settlement point, one QSE and one hour
+    versions:
+
+      - effective_from: 2025-12-05
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: ERCOT Nodal Protocols, Section 4, Day-Ahead Operations
+          revision: "December 1, 2026"
+          revision_date: 2026-12-01
+          section: "4.6.2.1, 4.6.2.2"
+          pages: "4-96 to 4-98"
+          url: https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx
+          opened: 2026-12-28
+        formula: >-
+          DAESAMT = (-1) * DASPP * DAES for cleared sales.
+          DAEPAMT = DASPP * DAEP for cleared purchases.
+        units: "DAES, DAEP in MW for one hour; DASPP in $/MWh; the amounts in $"
+        sign: "Positive is a charge to the QSE, negative a payment to it."
+        params: {}
+        status: verified
+        examples:
+          - document: "ERCOT, Day-Ahead Market Energy Settlement (2026_11 training deck)"
+            date: 2026-11-11
+            pages: "13, 15, 18, 20"
+            url: https://www.ercot.com/files/docs/2024/05/14/2026_11-Day-Ahead-Market-Energy-Settlement.pdf
+            reproduces: "two purchases ($2,720 and $2,625) and three hourly sales (-$3,000, -$4,725 and -$5,130)"
+        notes:
+          - "The rule is older than this start date. Sections 4.6.2.1 and 4.6.2.2 say the same in the December 5, 2025 file (04-120525_Nodal.docx in https://www.ercot.com/files/docs/2025/12/22/January-1-2026-Nodal-Protocols.zip)."
+          - "Sales include three-part supply offers, energy-only offers and the offer part of energy bid/offer curves. Purchases include energy bids and the bid part of those curves."
+          - "Point-to-point obligations and ancillary services settle under other sections and are not covered."
+          - "The deck prints only the month 2026_11. The example's date is the PDF's creation date."
+
+  - id: ercot.energy.real-time-hub
+    name: Real-time energy imbalance at a hub, one QSE and one 15-minute interval
+    versions:
+
+      - effective_from: 2025-12-05
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: ERCOT Nodal Protocols, Section 6, Adjustment Period and Real-Time Operations
+          revision: "December 1, 2026"
+          revision_date: 2026-12-01
+          section: "6.6.3.3"
+          pages: "6-186 to 6-187"
+          url: https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx
+          opened: 2026-12-28
+        formula: "RTEIAMT = (-1) * RTSPP * (SSSK + DAEP + RTQQEP - SSSR - DAES - RTQQES) * 1/4"
+        units: "schedules, purchases, sales and trades in MW for the hour; RTSPP in $/MWh; RTEIAMT in $"
+        sign: "Positive is a charge to the QSE, negative a payment to it."
+        params:
+          hours_per_interval: 0.25
+        status: verified
+        examples:
+          - document: "ERCOT, Real-Time Market Energy Settlement (2026_11 training deck)"
+            date: 2026-11-17
+            pages: "29, 31"
+            url: https://www.ercot.com/files/docs/2026/11/17/2026_11-Real-Time-Market-Energy-Settlement.pdf
+            reproduces: "a day-ahead purchase and sale (-$492), and a day-ahead purchase with a trade sale ($175)"
+        notes:
+          - "Same formula in the December 5, 2025 file (06-120525_Nodal.docx in the January 1, 2026 protocols zip)."
+          - "RTSPP is an input. Sections 6.6.1.1 to 6.6.1.4 build it from SCED prices."
+          - "The deck leaves out the two self-schedule terms, SSSK and SSSR, so no example checks them."
+          - "The deck prints only the month 2026_11. The example's date is the PDF's creation date."
+
+  - id: ercot.energy.real-time-load-zone
+    name: Real-time energy imbalance at a load zone, one QSE and one 15-minute interval
+    versions:
+
+      - effective_from: 2025-12-05
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: ERCOT Nodal Protocols, Section 6, Adjustment Period and Real-Time Operations
+          revision: "December 1, 2026"
+          revision_date: 2026-12-01
+          section: "6.6.3.2"
+          pages: "6-182 to 6-186"
+          url: https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx
+          opened: 2026-12-28
+        formula: >-
+          RTEIAMT = (-1) * (RTSPP * (SSSK + DAEP + RTQQEP - SSSR - DAES - RTQQES) * 1/4
+          + RTSPPEW * (RTMGSOGZ - (RTAML - RTAMLESRNW)))
+        units: "schedules, purchases, sales and trades in MW for the hour; metered terms in MWh for the interval; RTSPP, RTSPPEW in $/MWh; RTEIAMT in $"
+        sign: "Positive is a charge to the QSE, negative a payment to it."
+        params:
+          hours_per_interval: 0.25
+        status: verified
+        examples:
+          - document: "ERCOT, Real-Time Market Energy Settlement (2026_11 training deck)"
+            date: 2026-11-17
+            pages: "33, 35"
+            url: https://www.ercot.com/files/docs/2026/11/17/2026_11-Real-Time-Market-Energy-Settlement.pdf
+            reproduces: "metered load above the QSE's purchases ($1,900) and below them (-$110)"
+        notes:
+          - "RTSPPEW is the energy-weighted price. It applies to metered load and settlement-only generation; the plain price applies to schedules, trades and day-ahead positions."
+          - "RTAMLESRNW, storage charging that is not wholesale storage load, is in the protocol formula and not in the deck. Settlement-only generation and self-schedules are zero in the examples. None of the three is checked."
+          - "NPRR995 and NPRR1188 will add more terms. Both are still grey-boxed."
+          - "Same formula in the December 5, 2025 file (06-120525_Nodal.docx in the January 1, 2026 protocols zip)."
+          - "The deck prints only the month 2026_11. The example's date is the PDF's creation date."
+
+  - id: ercot.energy.real-time-resource-node
+    name: Real-time energy imbalance at a resource node, one QSE and one 15-minute interval
+    versions:
+
+      - effective_from: 2025-12-05
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: ERCOT Nodal Protocols, Section 6, Adjustment Period and Real-Time Operations
+          revision: "December 1, 2026"
+          revision_date: 2026-12-01
+          section: "6.6.3.1"
+          pages: "6-167 to 6-182"
+          url: https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx
+          opened: 2026-12-28
+        formula: >-
+          RTEIAMT = (-1) * (sum of RESREV + sum of WSLAMTTOT + sum of ESRNWSLAMTTOT
+          + RTSPP * (SSSK + DAEP + RTQQEP - SSSR - DAES - RTQQES) * 1/4),
+          with RESREV = GSPLITPER * NMSAMTTOT.
+        units: "schedules, purchases, sales and trades in MW for the hour; RESREV and the two storage amounts in $ for the interval; RTSPP in $/MWh; RTEIAMT in $"
+        sign: >-
+          Positive is a charge to the QSE, negative a payment to it. Inside the bracket, resource
+          revenue is positive and storage charging is negative.
+        params:
+          hours_per_interval: 0.25
+        status: verified
+        examples:
+          - document: "ERCOT, Real-Time Market Energy Settlement (2026_11 training deck)"
+            date: 2026-11-17
+            pages: "43-44, 48"
+            url: https://www.ercot.com/files/docs/2026/11/17/2026_11-Real-Time-Market-Energy-Settlement.pdf
+            reproduces: "a half-owned generator that sold more than it made ($2,325 revenue, $675 charge), and a generator with storage charging (-$135)"
+        notes:
+          - "NMSAMTTOT, the site's metered energy times its meter prices, is an input. The meter price weights each SCED LMP by base point times seconds, 6.6.3.1(4). It is the same in both files we compared and is not encoded."
+          - "The deck leaves out self-schedules and ESRNWSLAMTTOT, so no example checks them."
+          - "NPRR1188 will add controllable load. It is still grey-boxed."
+          - "The imbalance formula is the same in the December 5, 2025 file (06-120525_Nodal.docx in the January 1, 2026 protocols zip)."
+          - "The deck prints only the month 2026_11. The example's date is the PDF's creation date."
+
+  - id: ercot.uplift.day-ahead-make-whole-payment
+    name: Day-ahead make-whole payment, one generation resource and one commitment period
+    versions:
+
+      - effective_from: 2025-12-05
+        effective_to: null
+        from_basis: earliest-source
+        source:
+          document: ERCOT Nodal Protocols, Section 4, Day-Ahead Operations
+          revision: "December 1, 2026"
+          revision_date: 2026-12-01
+          section: "4.6.2.3, 4.6.2.3.1"
+          pages: "4-99 to 4-107"
+          url: https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx
+          opened: 2026-12-28
+        formula: >-
+          DAMWAMT[h] = (-1) * max(0, DAMGCOST + sum of DAEREV + sum of DAASREV) * DAESR[h] / sum of DAESR.
+          DAMGCOST = min(DASUO, DASUCAP) + sum over hours of min(DAMEO, DAMECAP) * DALSL
+          + sum over hours of DAAIEC * (DAESR - DALSL).
+          DAEREV = (-1) * DASPP * DAESR.
+        units: "DAESR, DALSL in MW for the hour; DAMEO, DAMECAP, DAAIEC, DASPP in $/MWh; start-up offer and cap in $ per start; the rest in $"
+        sign: "Negative is a payment to the QSE, zero when revenue covers the guaranteed amount. Never positive."
+        params: {}
+        status: verified
+        examples:
+          - document: "ERCOT, Day-Ahead Market Energy Settlement (2026_11 training deck)"
+            date: 2026-11-11
+            pages: "35-37, 40"
+            url: https://www.ercot.com/files/docs/2024/05/14/2026_11-Day-Ahead-Market-Energy-Settlement.pdf
+            reproduces: "guaranteed amount of $8,700 with two caps binding; hourly payments of $300, $0 and $500"
+        notes:
+          - "PDF p. 36 prints $300 where its own formula, with the leading -1, gives -$300. PDF p. 40 prints -$500 for the same formula. The code follows the formula."
+          - "Not for combined cycle trains, which add transition costs, or aggregate generation resources, which scale the start-up cost. Storage is not eligible (section 4.6.2.3(7))."
+          - "Eligibility is not tested. It depends on telemetered breaker status (section 4.6.2.3(1) to (3))."
+          - "DAAIEC, the average incremental energy cost, is an input and already limited by the energy offer curve cost cap."
+          - "NPRR1309 will add DRRS revenue. It is grey-boxed in the December 1, 2026 file and absent from the December 5, 2025 one; the formulas are otherwise the same."
+          - "The deck prints only the month 2026_11. The example's date is the PDF's creation date."
