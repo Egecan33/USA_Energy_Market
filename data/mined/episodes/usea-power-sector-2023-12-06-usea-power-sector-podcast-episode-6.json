@@ -1,0 +1,272 @@
+{
+  "episode_id": "usea-power-sector-2023-12-06-usea-power-sector-podcast-episode-6",
+  "one_liner": "Brattle's Ryan Hledik says flexible homes and efficient buildings can absorb the load from electrified heating, but utilities will not pursue them at scale until they can earn on them as they do on wires.",
+  "summary": "Herman Trabish interviews Ryan Hledik of The Brattle Group about a 2023 paper with the Department of Energy which found that building efficiency, flexible demand and electrification together could cut US power system costs by $107 billion a year by 2050. Hledik defines building electrification as replacing oil and gas use, mainly for heating, with electricity, which lowers emissions only if the power supply also gets cleaner. Growth is slow compared with electric vehicles. He sees no broad threat to the grid yet, but lists three concerns for later: whether distribution networks can be built fast enough, whether a summer-peaking country is ready for winter peaks, and what happens in an outage when a home depends on one energy source. His answer is to use devices behind the meter. Thermostats can pre-heat or pre-cool, water heaters can run at night and cars can charge after the evening peak, so customers provide what gas peakers provide from the supply side, with little inconvenience and with payment to households. Efficiency comes first in the order of work, because a tighter building needs a smaller heat pump, and the paper credits it with nearly half of possible emission cuts in buildings. The obstacle he stresses is financial. Utilities earn a return on capital and nothing similar when they pay customers to use less. He suggests performance incentives, or letting utilities own batteries on customer premises and earn on them as they do on distribution equipment.",
+  "why_it_matters": "The interview puts the main barrier to flexible demand in utility earnings and not in technology, which is a useful test for any virtual power plant proposal. It is short and introductory, gives almost no evidence for the headline saving, and Hledik is an author of the study he describes, so the paper itself is the source to use.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Ryan Hledik",
+      "role": "Principal",
+      "org": "The Brattle Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:09",
+      "title": "What building electrification is",
+      "summary": "Replacing gas and oil use in buildings with electricity, which cuts emissions if supply also gets cleaner."
+    },
+    {
+      "at": "00:04:26",
+      "title": "Reliability questions",
+      "summary": "No broad threat today, but concern over distribution build-out, winter peaks and outages."
+    },
+    {
+      "at": "00:06:29",
+      "title": "Demand flexibility explained",
+      "summary": "Thermostats, vehicles and water heaters move their use away from costly or congested hours."
+    },
+    {
+      "at": "00:10:45",
+      "title": "Efficiency of the building shell",
+      "summary": "Better insulation and windows come first because they allow a smaller heat pump."
+    },
+    {
+      "at": "00:13:08",
+      "title": "Fixing the utility's incentive",
+      "summary": "Performance payments or utility ownership of customer-sited batteries would let utilities earn on flexibility."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A 2023 paper by Brattle and the US Department of Energy found that building efficiency, demand flexibility and electrification together could cut US power system costs by $107 billion a year by 2050.",
+      "kind": "number",
+      "speaker": "Herman K. Trabish",
+      "at": "00:01:09",
+      "quote": "cut power system costs 107 billion dollars per year by 2050",
+      "concepts": [
+        "Load Flexibility",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electrifying heating and other building uses cuts emissions only if the power supply is decarbonized at the same time, by replacing coal and gas plants with clean sources.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:02:19",
+      "quote": "if you're also decarbonizing your power supply",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In late 2023 building electrification was growing more slowly than electric vehicle adoption and did not yet threaten major parts of the US grid.",
+      "kind": "fact",
+      "speaker": "Ryan Hledik",
+      "at": "00:04:26",
+      "quote": "I don't think we're seeing at least major portions of the grid being uh threatened today due to building electrification",
+      "concepts": [
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electric heating could move most of the US from summer to winter peaks, which raises the question of whether grids planned for summer are ready.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:05:27",
+      "quote": "Most of the US is summer peaking if we're electrifying all of our heating and we start to see winter peaks, are we ready for that?",
+      "concepts": [
+        "Winter Peaking",
+        "Electrification"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Demand flexibility pays customers to move or cut use when power is expensive or the grid is constrained, for example by pre-cooling a home, charging a car at night or heating water off peak.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:08:37",
+      "quote": "you could shift the the charging of that electric vehicle into the middle of the night",
+      "concepts": [
+        "Load Flexibility",
+        "Distributed Energy Resource",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hledik says demand flexibility programs can work with little or no inconvenience to customers, and that flexible demand is the only grid resource that pays households directly.",
+      "kind": "opinion",
+      "speaker": "Ryan Hledik",
+      "at": "00:09:43",
+      "quote": "this is the only resource that exists on the grid where we're actually paying customers directly",
+      "concepts": [
+        "Load Flexibility",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Improving a building's shell before replacing its heating lets the owner buy a smaller heat pump, so efficiency first lowers the total cost of electrification.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:11:55",
+      "quote": "you can actually downsize that heat pump, invest less, and realize some of the efficiency benefits",
+      "concepts": [
+        "Electrification",
+        "Building Envelope"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Upgrades to building shells, heating and cooling and water heating could supply nearly half of the possible cuts in US building emissions, according to the 2023 paper.",
+      "kind": "number",
+      "speaker": "Herman K. Trabish",
+      "at": "00:10:45",
+      "quote": "can provide nearly half of total building carbon emissions cuts",
+      "concepts": [
+        "Building Envelope"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most US utilities earn a return on capital they invest in the grid but none on payments to customers for using less, so their financial interest runs against demand flexibility and efficiency.",
+      "kind": "mechanism",
+      "speaker": "Ryan Hledik",
+      "at": "00:14:15",
+      "quote": "don't have that same opportunity if instead they're going out and paying customers to use less energy",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Rate Base",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hledik favors letting utilities own batteries on customer premises, which would serve both the customer and the grid and earn the utility a normal return, as distribution equipment does.",
+      "kind": "opinion",
+      "speaker": "Ryan Hledik",
+      "at": "00:14:15",
+      "quote": "owning the battery that's behind the customer's meter, providing the customer with some services from that battery",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Rate Base",
+        "Performance-Based Regulation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Yearly power system savings from efficient, flexible and electrified buildings",
+      "value": "107",
+      "unit": "billion $/year",
+      "as_of": "2050",
+      "region": "United States",
+      "speaker": "Herman K. Trabish",
+      "at": "00:01:09"
+    },
+    {
+      "metric": "Share of possible building emission cuts from efficiency upgrades",
+      "value": "nearly half",
+      "unit": "share",
+      "as_of": "2050",
+      "region": "United States",
+      "speaker": "Herman K. Trabish",
+      "at": "00:10:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Flexible demand as a peaker in reverse",
+      "explanation": "A gas peaker changes supply to meet a peak, and a managed thermostat or charger changes demand by the same amount. Judging both by the same service makes their costs comparable.",
+      "speaker": "Ryan Hledik",
+      "at": "00:09:43"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Severity of the reliability risk from electrification",
+      "position": "Brattle's work for clients generally finds the risk less severe than it sounds, though much still has to be done.",
+      "against": "Planners and commentators who fear the grid cannot keep up with electrified heating",
+      "speaker": "Ryan Hledik",
+      "at": "00:05:27"
+    }
+  ],
+  "concepts": [
+    "Electrification",
+    "Load Flexibility",
+    "Demand Response",
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Behind-the-Meter Storage",
+    "Winter Peaking",
+    "Averch-Johnson Effect",
+    "Rate Base",
+    "Performance-Based Regulation",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "Building Envelope",
+      "definition": "Everything that separates the inside of a building from the outside, such as walls, windows, roof and foundation, whose insulation and tightness set how much heating and cooling it needs.",
+      "aliases": [
+        "building shell",
+        "envelope efficiency",
+        "weatherization"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "The Brattle Group",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "United States Energy Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Ryan Hledik",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "August 2023 paper on building efficiency, demand flexibility and electrification",
+      "author": "Ryan Hledik and co-authors, with the US Department of Energy",
+      "at": "00:01:09"
+    },
+    {
+      "kind": "podcast",
+      "title": "USEA Power Sector Podcast with Amory Lovins",
+      "author": "Herman K. Trabish",
+      "at": "00:13:08"
+    }
+  ],
+  "open_questions": [
+    "What share of the $107 billion a year comes from flexibility, and what share from efficiency?",
+    "Which states let utilities own and earn on batteries at customer premises, and what did it cost ratepayers?",
+    "How would utility ownership of customer batteries affect competing aggregators?"
+  ]
+}

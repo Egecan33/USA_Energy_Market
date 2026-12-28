@@ -1,0 +1,577 @@
+{
+  "episode_id": "energy-markets-podcast-2023-08-20-s3e16-ferc-commissioner-mark-christie-calls",
+  "one_liner": "FERC's Mark Christie wants capacity markets, not nodal energy pricing, put on trial after 25 years, and prefers utilities that plan and own supply under state regulators; host Bryan Lee disputes his reading of rates and Uri.",
+  "summary": "Recorded in August 2023, this is an argument between FERC Commissioner Mark Christie and host Bryan Lee, who favors competitive markets. Christie first praises FERC's new interconnection rule for moving ready projects ahead of speculative ones, and defends state control of transmission siting. On markets he draws a line. Locational pricing in real-time and day-ahead energy markets saves money by dispatching the cheapest units, and the best thing RTOs did was to become balancing authorities over wide areas. Capacity markets are the weak point. They are administrative constructs with set demand curves, and they are losing plants: PJM met a 131 GW peak in Winter Storm Elliott and expects to lose 40 GW or more within a few years. Energy-only markets are no answer, since a $9,000 price during a storm cannot build a plant the next day or pay for winterizing. Lee replies that Uri was a gas supply failure, and that Elliott caused outages in the monopoly states to the south while PJM held. Christie prefers self-supply through state-regulated resource planning, where one utility has an obligation to serve and a regulator can call it to account. He also says multistate capacity markets cannot reconcile clashing state policies, and that FERC's old Standard Market Design was an invasion of state authority. The two then disagree over whether restructuring saved money: Christie compares rate levels, which are lower in states outside RTOs, while Lee compares how inflation-adjusted rates changed over time. Christie recounts Virginia's failed retail competition and its return to regulation in 2007. He ends by granting that regulated monopolies invite lobbying, but calls them probably the least-bad option.",
+  "why_it_matters": "It states clearly the view of a sitting commissioner who separated energy pricing, which he would keep, from capacity markets, which he would replace. The same questions about PJM returned with the later price spikes. The dispute over rates also shows how much depends on method: level comparisons favor traditional states and trend comparisons favor restructured ones. Christie speaks from 17 years as a Virginia regulator, and Lee is open about his support for markets.",
+  "signal": 4,
+  "pillars": [
+    "wholesale-design",
+    "capacity-adequacy",
+    "regulation-institutions",
+    "regional-markets",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Mark Christie",
+      "role": "Commissioner",
+      "org": "Federal Energy Regulatory Commission"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "Interconnection reform and transmission siting",
+      "summary": "Christie supports first-ready, clustered studies and wants siting and need reviews kept at the state level."
+    },
+    {
+      "at": "p0014",
+      "title": "What should be questioned after 25 years",
+      "summary": "Energy market pricing mostly works; capacity markets should be examined first."
+    },
+    {
+      "at": "p0018",
+      "title": "Reliability, Uri and the energy-only model",
+      "summary": "Christie blames market design for Texas shortages in 2021, while Lee blames the gas supply system."
+    },
+    {
+      "at": "p0023",
+      "title": "PJM retirements and balanced portfolios",
+      "summary": "Expected losses of 40 to 50 GW against a 131 GW winter peak drive the case for planned resource mixes."
+    },
+    {
+      "at": "p0035",
+      "title": "Alternatives to capacity markets",
+      "summary": "Self-supply with state resource planning, shorter commitment periods, or no capacity market at all."
+    },
+    {
+      "at": "p0039",
+      "title": "State policy inside multistate markets",
+      "summary": "Subsidies cause little trouble in single-state RTOs but distort capacity prices across many states."
+    },
+    {
+      "at": "p0044",
+      "title": "Did restructuring save consumers money?",
+      "summary": "A dispute between comparing rate levels across states and comparing inflation-adjusted trends."
+    },
+    {
+      "at": "p0072",
+      "title": "What RTOs do well",
+      "summary": "Wide-area balancing and real-time dispatch are lasting benefits, and states can adopt parts of the model."
+    },
+    {
+      "at": "p0081",
+      "title": "Virginia's retreat from retail competition",
+      "summary": "Rate caps, Maryland's price jump and a 2007 law returned the state to regulated utilities inside PJM."
+    }
+  ],
+  "claims": [
+    {
+      "text": "RTO interconnection queues hold many speculative projects that enter to use the grid operator's studies or to be resold, so FERC's 2023 interconnection rule sorts out the projects that are commercially ready and moves them first.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "p0005",
+      "quote": "a lot of projects that are frankly speculative, and are there to, first of all take advantage of the studies done by the RTOs",
+      "concepts": [
+        "Interconnection Queue",
+        "First-Ready First-Served Process",
+        "Cluster Study"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Approval of a transmission line should remain with states and cover more than the route: whether the line is needed, and whether generation or demand response would serve better.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0007",
+      "quote": "should involve a lot more than just where you're going to put it. It should also involve a review of the need and a look at alternatives",
+      "concepts": [
+        "Certificate of Public Convenience and Necessity",
+        "Backstop Siting Authority"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capacity markets, not the energy markets that use locational marginal pricing, are the part of US wholesale market design that most needs to be reconsidered.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0015",
+      "quote": "the real concern and we ought to focus on first is in the capacity markets",
+      "concepts": [
+        "Capacity Market",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Locational marginal pricing in real-time energy markets has saved consumers money because it dispatches the cheapest available unit.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0047",
+      "quote": "the use of LMP has saved consumers money by getting economic dispatch, by getting the least-cost unit dispatched",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Security-Constrained Economic Dispatch"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An energy-only market pays on marginal cost, so it does not fund capital spending such as winterizing plants, and a $9,000 per MWh price during a storm comes too late to bring new supply.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "p0021",
+      "quote": "in an energy-only market which is based on marginal cost alone, where is the money for the capital investment to winterize",
+      "concepts": [
+        "Energy-Only Market",
+        "Missing Money",
+        "Winter Storm Uri",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM met a 131 GW peak during Winter Storm Elliott in December 2022, close to rotating outages, and projected losing 40 GW of generation within a few years, a figure Christie had heard could reach 50 GW.",
+      "kind": "number",
+      "speaker": "Mark Christie",
+      "at": "p0023",
+      "quote": "PJM is projecting that in the next few years, they're going to lose 40 gigawatts of generating capacity",
+      "concepts": [
+        "Resource Adequacy",
+        "Winter Storm Elliott",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Capacity markets are regulatory constructs, not free markets, because regulators set the demand curve and the net cost of new entry that produce the price.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "p0029",
+      "quote": "Capacity markets are regulatory constructs. The demand curves are administratively set. The net CONE is administratively set",
+      "concepts": [
+        "Capacity Market",
+        "Net Cost of New Entry",
+        "Variable Resource Requirement Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The reliability risk in the US grid comes from dispatchable plants retiring while electrification lifts demand, not from adding wind and solar.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0033",
+      "quote": "the problem is not the addition of wind and solar. The problem is the subtraction of dispatchable resources",
+      "concepts": [
+        "Resource Adequacy",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One replacement for capacity markets is to let utilities supply themselves under a state-regulated resource plan, as some in PJM already do, so a regulator can weigh the whole portfolio.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0036",
+      "quote": "One alternative to capacity markets is to allow load-serving utilities to become self-supply",
+      "concepts": [
+        "Fixed Resource Requirement",
+        "Integrated Resource Plan",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "State subsidies fit easily in a single-state RTO such as New York or California, but in PJM or MISO one state's policies change capacity prices for all the others, which makes a multistate capacity market hard to run.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "p0040",
+      "quote": "Trying to run a market like a capacity market when you have all the different state laws that are affecting that market is the challenge",
+      "concepts": [
+        "Capacity Market",
+        "Regional Transmission Organization",
+        "Minimum Offer Price Rule"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC's Standard Market Design, proposed around 2002 and withdrawn in 2005, would have pushed every utility into a federally regulated RTO. State regulators, Christie among them, opposed it as an invasion of state retail authority.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "p0045",
+      "quote": "we felt it was a massive overreach and an invasion of basically state retail authority",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Electricity Restructuring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Retail electric rates in states outside RTOs are generally equal to or lower than in RTO states, and Christie says that was also true before restructuring.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "p0046",
+      "quote": "the rates in the non-RTO states are generally equal to or lower than the rates in the RTO states",
+      "concepts": [
+        "Average Retail Price",
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Adjusted for inflation, electric rates in restructured states have been stable or lower over time while rates in monopoly states rose, which Bryan Lee calls a fairer test than comparing levels, since restructured states started higher.",
+      "kind": "opinion",
+      "speaker": "Bryan Lee",
+      "at": "p0054",
+      "quote": "prices in the states that have restructured have either been stable or declined, whereas the prices in the monopoly-regulated states have increased over time",
+      "concepts": [
+        "Real Electricity Price",
+        "Electricity Restructuring"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Natural gas has driven power costs for about 20 years both inside and outside RTOs: in RTOs through the marginal unit that sets the price, elsewhere through the annual fuel charge on customer bills.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "p0047",
+      "quote": "in both the RTOs and the non-RTOs over the last 20 years, it's really been gas that’s been setting the price",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Fuel Adjustment Clause",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM kept the lights on in Winter Storm Elliott while utilities in the traditionally regulated Southeast had rolling blackouts, which Lee takes as evidence for the market model. Christie blames a shortage of gas in Duke's territory.",
+      "kind": "fact",
+      "speaker": "Bryan Lee",
+      "at": "p0025",
+      "quote": "PJM managed to maintain reliability during that extreme event, but the utilities to the south had extreme problems and had to do rolling blackouts",
+      "concepts": [
+        "Winter Storm Elliott",
+        "Firm Load Shed",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Traditional regulation gives a clear line of accountability: a utility with an obligation to serve can be ordered to fix a shortfall. In an energy-only market no single company can be told to buy more supply.",
+      "kind": "mechanism",
+      "speaker": "Mark Christie",
+      "at": "p0068",
+      "quote": "if you come up short on power supply, there's no one really that the Texas regulators, the Texas Public Utility Commission, can point to",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Energy-Only Market",
+        "Resource Adequacy Jurisdiction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The largest benefit of RTOs has been a balancing authority over a wide region, which improves reliability and lets cheaper plants serve a broader area.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0073",
+      "quote": "the biggest single benefit of RTOs has been that they've provided a regional system operator",
+      "concepts": [
+        "Balancing Authority",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Western states do not face an all-or-nothing choice on joining an RTO. They can start with a shared balancing authority or a real-time market such as the Western Energy Imbalance Market and add functions later.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0078",
+      "quote": "you can pick and choose that parts of the RTO construct that work for you. And it doesn't have to be an all-or-nothing approach",
+      "concepts": [
+        "Regional Transmission Organization",
+        "Balancing Authority"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Retail electric competition failed in Virginia by 2006 because almost no customers switched. After Maryland's expiring rate caps brought a 70 to 80 percent jump, Virginia passed a 2007 law restoring regulated utilities while staying in PJM.",
+      "kind": "fact",
+      "speaker": "Mark Christie",
+      "at": "p0086",
+      "quote": "by 2006 retail competition had utterly failed in Virginia. No one signed up for it",
+      "concepts": [
+        "Retail Choice",
+        "Default Service",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Every way of regulating electricity invites lobbying for private gain. In Virginia the legislature often limited the commission's power, for example over return on equity, largely at the request of Dominion.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0092",
+      "quote": "You're going to get rent-seeking in any regulatory construct that you pick",
+      "concepts": [
+        "Cost-of-Service Regulation",
+        "Authorized Return on Equity",
+        "Public Utility Commission"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "State-regulated, vertically integrated monopoly has real flaws and efficiency losses, but Christie judges it probably the least-bad model once reliability is weighed in.",
+      "kind": "opinion",
+      "speaker": "Mark Christie",
+      "at": "p0094",
+      "quote": "I think on balance, that is probably about the least-bad option, because they all have flaws",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM peak load during Winter Storm Elliott",
+      "value": "131",
+      "unit": "GW",
+      "as_of": "2022-12",
+      "region": "PJM",
+      "speaker": "Mark Christie",
+      "at": "p0023"
+    },
+    {
+      "metric": "Generating capacity PJM projects to lose in the next few years",
+      "value": "40, perhaps 50",
+      "unit": "GW",
+      "as_of": "2023-08",
+      "region": "PJM",
+      "speaker": "Mark Christie",
+      "at": "p0023"
+    },
+    {
+      "metric": "ERCOT price at the peak of Winter Storm Uri",
+      "value": "9,000",
+      "unit": "$/MWh",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Mark Christie",
+      "at": "p0022"
+    },
+    {
+      "metric": "Jump in Maryland electric rates when rate caps expired",
+      "value": "70 to 80",
+      "unit": "percent",
+      "as_of": "2006",
+      "region": "Maryland",
+      "speaker": "Mark Christie",
+      "at": "p0086"
+    },
+    {
+      "metric": "Transmission permitting cases Christie heard as a Virginia regulator",
+      "value": "over 100",
+      "unit": "cases",
+      "as_of": "2021",
+      "region": "Virginia",
+      "speaker": "Mark Christie",
+      "at": "p0007"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Unbundle the RTO",
+      "explanation": "An RTO is several products: balancing, real-time dispatch, day-ahead pricing, capacity procurement. Judge each on its own record, and let states adopt the parts that work without taking the rest.",
+      "speaker": "Mark Christie",
+      "at": "p0078"
+    },
+    {
+      "name": "The best bad option",
+      "explanation": "No regulatory model delivers both perfect reliability and lowest cost. State openly which tradeoffs each one makes, then choose the one whose failures are easiest to live with and correct.",
+      "speaker": "Mark Christie",
+      "at": "p0092"
+    },
+    {
+      "name": "Level against trend",
+      "explanation": "Comparing rates across states at one date answers a different question from comparing how rates changed. If the states that reformed started with high costs, a level comparison mostly measures that starting point.",
+      "speaker": "Bryan Lee",
+      "at": "p0054"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "PJM will lose about 40 GW of generating capacity within a few years of 2023.",
+      "speaker": "Mark Christie",
+      "at": "p0023",
+      "quote": "in the next few years, they're going to lose 40 gigawatts of generating capacity",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "An energy-only market without price caps will not serve consumers well in the long run on either price or reliability.",
+      "speaker": "Mark Christie",
+      "at": "p0069",
+      "quote": "I think that an energy-only market with no price caps is not going to serve consumers in the long run",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Cause of the Winter Storm Uri outages",
+      "position": "Market design was integral, because an energy-only market did not secure enough winterized supply.",
+      "against": "Bryan Lee's view that frozen gas supply caused the outages and market design did not",
+      "speaker": "Mark Christie",
+      "at": "p0021"
+    },
+    {
+      "topic": "Whether restructuring saved consumers money",
+      "position": "Rates in states that did not restructure were lower 20 years ago and still are.",
+      "against": "Bryan Lee and the late Phil O'Connor, who compare inflation-adjusted trends",
+      "speaker": "Mark Christie",
+      "at": "p0055"
+    },
+    {
+      "topic": "Federal role in market structure",
+      "position": "Joining an RTO is a state decision, and FERC should not force it.",
+      "against": "Former FERC chairman Pat Wood's Standard Market Design",
+      "speaker": "Mark Christie",
+      "at": "p0045"
+    },
+    {
+      "topic": "Texas as a model",
+      "position": "The Texas energy-only market is the right structure and has drawn wind, solar and batteries without mandates.",
+      "against": "Mark Christie, who says an energy-only market fails on reliability",
+      "speaker": "Bryan Lee",
+      "at": "p0061"
+    }
+  ],
+  "concepts": [
+    "Capacity Market",
+    "Locational Marginal Pricing",
+    "Security-Constrained Economic Dispatch",
+    "Energy-Only Market",
+    "Missing Money",
+    "Resource Adequacy",
+    "Integrated Resource Plan",
+    "Fixed Resource Requirement",
+    "Net Cost of New Entry",
+    "Variable Resource Requirement Curve",
+    "Regional Transmission Organization",
+    "Balancing Authority",
+    "Vertically Integrated Utility",
+    "Electricity Restructuring",
+    "Retail Choice",
+    "Cost-of-Service Regulation",
+    "Average Retail Price",
+    "Real Electricity Price",
+    "Interconnection Queue",
+    "First-Ready First-Served Process",
+    "Cluster Study",
+    "Backstop Siting Authority",
+    "Certificate of Public Convenience and Necessity",
+    "Winter Storm Uri",
+    "Winter Storm Elliott",
+    "Firm Load Shed",
+    "Electrification"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Mark Christie",
+      "kind": "person"
+    },
+    {
+      "name": "Bryan Lee",
+      "kind": "person"
+    },
+    {
+      "name": "William Hogan",
+      "kind": "person"
+    },
+    {
+      "name": "David Patton",
+      "kind": "person"
+    },
+    {
+      "name": "Pat Wood III",
+      "kind": "person"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Virginia State Corporation Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Imbalance Market",
+      "kind": "market"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    },
+    {
+      "name": "Standard Market Design",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "It's Time to Reconsider Single-Clearing Price Mechanisms in U.S. Energy Markets",
+      "author": "Mark C. Christie",
+      "at": "p0011"
+    },
+    {
+      "kind": "podcast",
+      "title": "The Energy Markets Podcast interview with William Hogan",
+      "author": "Bryan Lee",
+      "at": "p0014"
+    },
+    {
+      "kind": "other",
+      "title": "Inflation-adjusted comparison of prices in restructured and monopoly states",
+      "author": "Phil O'Connor",
+      "at": "p0054"
+    }
+  ],
+  "open_questions": [
+    "Would states with retail choice and no utility-owned generation be able to use self-supply without returning to regulation?",
+    "How do rate comparisons change when starting costs, fuel mix and state taxes are controlled for?",
+    "How much of the 40 GW that PJM expected to lose has retired, and how much stayed because prices rose?",
+    "Did frozen gas supply or missing winterization revenue matter more in the 2021 Texas outages?"
+  ]
+}

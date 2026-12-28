@@ -1,0 +1,477 @@
+{
+  "episode_id": "catalyst-2025-06-19-the-story-of-steam",
+  "one_liner": "Boiler maker Addison Stark argues that industrial steam will electrify through standard air-source heat pumps, because chasing waste heat turns every project into costly one-off engineering.",
+  "summary": "Shayle Kann talks with Addison Stark, who runs AtmosZero, a heat pump boiler startup backed by Kann's own fund. Stark starts with why steam matters. Condensing steam delivers a great deal of heat from compact equipment, nearly all of it below about 225 C, and boilers have kept the same form since 1867 because they were factory-built and easy to install. He puts steam at about half of industrial heat. Its cost is mostly fuel, 70% to 90% of operating cost, so cheap US gas is hard to beat, although in food and drink steam is a small part of product cost. The available electric choice is the resistance boiler, only 1% to 2% of the market but growing at about 26% a year, and it raises steam cost two to three times. Heat pumps deliver two to three units of heat per unit of power, yet have stayed a niche for 30 years. Stark blames waste heat. Capturing it raises efficiency a little but needs large custom heat exchangers, and temperature, timing and location differ at every plant, so nothing can be repeated. His company draws heat from air, accepts lower efficiency and a harder temperature lift, and aims for a standard product. He leaves room for thermal storage at very large sites with time-varying power prices or their own renewables, and sees heat pumps for smaller sites below 200 C that pay ordinary tariffs. In Europe, dear gas and supply security strengthen the case.",
+  "why_it_matters": "It gives a usable rule for when industrial heat becomes electric load: compare the electricity to gas price ratio with the heat pump's efficiency, then ask whether the site can shift load in time. The waste heat argument is a good check on many project pitches. Stark sells the air-source option and Kann's firm is an investor, so the case against waste heat needs an independent cost comparison.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "natural-gas",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Addison Stark",
+      "role": "Co-founder, CEO and chief boiler maker",
+      "org": "AtmosZero"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:16",
+      "title": "Why steam runs industry",
+      "summary": "The heat released when steam condenses, delivered by factory-built boilers since 1867, shaped industrial processes."
+    },
+    {
+      "at": "00:06:24",
+      "title": "Saturated and superheated steam",
+      "summary": "Heat delivery uses saturated steam at about 225 C or lower, while superheated steam mostly serves as a reactant."
+    },
+    {
+      "at": "00:08:24",
+      "title": "Fuels and the cost of steam",
+      "summary": "Fuel dominates cost over a boiler's life, and its weight in the final product varies by industry."
+    },
+    {
+      "at": "00:14:11",
+      "title": "Resistance boilers today",
+      "summary": "A small but fast-growing segment that works off the shelf at two to three times the cost of gas steam in the US."
+    },
+    {
+      "at": "00:16:11",
+      "title": "Why heat pumps stayed niche",
+      "summary": "Dependence on waste heat made each project bespoke, slow and expensive."
+    },
+    {
+      "at": "00:20:42",
+      "title": "The case against waste heat",
+      "summary": "Low temperature, poor location match and low usable energy raise capital cost and block repetition."
+    },
+    {
+      "at": "00:24:45",
+      "title": "Lift, efficiency and the spark spread",
+      "summary": "Air-source units accept lower efficiency for a standard design, and must still beat cheap US gas."
+    },
+    {
+      "at": "00:26:35",
+      "title": "Heat pumps, thermal storage and Europe",
+      "summary": "Storage suits large sites with variable prices, heat pumps suit smaller low-temperature sites, and Europe adds supply security."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Stark puts steam at about half of all industrial heat delivered, with heavy use in food and drink, chemicals, paper, pharmaceuticals and personal care products. The episode description gives a lower figure, roughly 30% for the US.",
+      "kind": "number",
+      "speaker": "Addison Stark",
+      "at": "00:03:16",
+      "quote": "today steam is accounts for about half of all industrial heat that's being delivered",
+      "concepts": [
+        "Industrial Steam"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Almost all heat delivered by steam in industry is at about 225 C or lower, as saturated steam from boilers; above that, steam often serves as a reactant.",
+      "kind": "fact",
+      "speaker": "Addison Stark",
+      "at": "00:06:24",
+      "quote": "almost all heat uh delivery through steam is done around 225 Celsius and below",
+      "concepts": [
+        "Industrial Steam"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fuel makes up 70% to 90% of the operating cost of an industrial boiler, and operating cost dominates a life of 20 years or more, so the cost of steam in North America follows the local gas price.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:10:05",
+      "quote": "fuel itself can be 70 to 90% of that opex itself",
+      "concepts": [
+        "Industrial Steam"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A quick estimate of the levelized cost of steam is the plant's delivered gas cost plus about 10% for boiler capital.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:11:16",
+      "quote": "10% from the capital and that really becomes kind of your levelized cost of steam",
+      "concepts": [
+        "Industrial Steam"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In food and beverage plants steam is often the largest on-site emission source but only a small part of product cost, which leaves room to pay more for cleaner steam.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:11:16",
+      "quote": "generally the cost of steam is a small fraction of the delivered product",
+      "concepts": [
+        "Industrial Steam"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electric resistance boilers hold only about 1% to 2% of the boiler market but grow about 26% a year, against 6% for a total market of about $17 billion a year.",
+      "kind": "number",
+      "speaker": "Addison Stark",
+      "at": "00:14:11",
+      "quote": "electric resistive boilers are growing at about 26% per year",
+      "concepts": [
+        "Electric Boiler",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Switching from gas steam to steam from an electric resistance boiler raises cost two to three times in the US, because the plant pays the full gap between electricity and gas prices.",
+      "kind": "number",
+      "speaker": "Addison Stark",
+      "at": "00:14:11",
+      "quote": "if you're moving from a natural gas steam to an electric steam, you're looking to a 2 to 3x increase",
+      "concepts": [
+        "Electric Boiler",
+        "Electricity-to-Gas Price Ratio"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An industrial heat pump delivers two to three times as much heat as the electricity it uses, and that efficiency is what can close the gap between electricity and gas prices.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:16:11",
+      "quote": "in a heat pump you can get anywhere from 2 to 3x of the heat out of the electricity put in",
+      "concepts": [
+        "Heat Pump",
+        "Coefficient of Performance",
+        "Electricity-to-Gas Price Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Industrial heat pumps stayed a niche for 30 years because developers fed them with waste heat, which is often mismatched with steam demand in time, temperature or location and makes each project bespoke.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:17:25",
+      "quote": "waste heat is often mismatched in time, temperature or location relative to steam demand",
+      "concepts": [
+        "Waste Heat Recovery",
+        "Heat Pump"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Stark argues that waste heat gives heat pumps a small efficiency gain at the price of a massive rise in capital cost.",
+      "kind": "opinion",
+      "speaker": "Addison Stark",
+      "at": "00:17:25",
+      "quote": "what they've inadvertently done is essentially driven a massive increase in capex by trying to capture waste heat",
+      "concepts": [
+        "Waste Heat Recovery",
+        "Coefficient of Performance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The cooler the waste heat, the larger the heat exchanger needed to capture it, and the smaller the usable share of its energy, so low-grade heat costs more and yields less.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:20:42",
+      "quote": "The lower the temperature it is, you need to have larger heat exchangers to be able to capture that",
+      "concepts": [
+        "Waste Heat Recovery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Waste heat projects cannot be copied between factories, even within one company, so they never gain the volume and repetition that let boilers and other energy technologies scale.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:22:44",
+      "quote": "what has successfully scaled in climate and energy technology is things that are manufacturable, modular, repeatable",
+      "concepts": [
+        "Waste Heat Recovery",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Drawing heat from air lowers a heat pump's efficiency because the temperature lift is larger, and it requires stacking two stages to reach steam temperature, in exchange for a standard factory product.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:24:45",
+      "quote": "the higher the lift that you're trying to go in a heat pump, the lower your overall cop",
+      "concepts": [
+        "Heat Pump",
+        "Coefficient of Performance",
+        "Cascading Heat Pumps"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Thermal storage suits very large steam users with time-varying power prices or on-site renewables and higher temperatures, while heat pumps suit users below 200 C that pay a standard industrial tariff.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:26:35",
+      "quote": "Very large facilities with access to time a day PPAs or behind the meter renewables is a really great place for thermal storage",
+      "concepts": [
+        "Thermal Energy Storage",
+        "Heat Pump",
+        "Time-of-Use Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 65% of US manufacturing facilities have a thermal load below 10 MW, so most of the market needs small units that install like a boiler.",
+      "kind": "number",
+      "speaker": "Addison Stark",
+      "at": "00:28:37",
+      "quote": "65% of manufacturing facilities have a thermal load below 10 megawatt",
+      "concepts": [
+        "Industrial Steam",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Europe's case for electric steam changed after the invasion of Ukraine: gas prices now follow global LNG, and manufacturers value security of steam supply as well as price.",
+      "kind": "mechanism",
+      "speaker": "Addison Stark",
+      "at": "00:28:37",
+      "quote": "natural gas prices are much more closely pegged to global LNG imports into Europe and that has changed the spark spread there",
+      "concepts": [
+        "Liquefied Natural Gas",
+        "Electricity-to-Gas Price Ratio"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Steam's share of industrial heat delivered, as stated on air",
+      "value": "about half",
+      "unit": "share",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Addison Stark",
+      "at": "00:03:16"
+    },
+    {
+      "metric": "Upper temperature for most steam heat delivery",
+      "value": "about 225",
+      "unit": "degrees Celsius",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Addison Stark",
+      "at": "00:06:24"
+    },
+    {
+      "metric": "Fuel share of boiler operating cost",
+      "value": "70 to 90",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "Addison Stark",
+      "at": "00:10:05"
+    },
+    {
+      "metric": "Size of the boiler market",
+      "value": "about 17",
+      "unit": "billion $/year",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Addison Stark",
+      "at": "00:14:11"
+    },
+    {
+      "metric": "Growth of the boiler market",
+      "value": "6",
+      "unit": "percent/year",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Addison Stark",
+      "at": "00:14:11"
+    },
+    {
+      "metric": "Growth of electric resistance boilers",
+      "value": "about 26",
+      "unit": "percent/year",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Addison Stark",
+      "at": "00:14:11"
+    },
+    {
+      "metric": "Electric resistance share of the boiler market",
+      "value": "about 1 to 2",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Addison Stark",
+      "at": "00:14:11"
+    },
+    {
+      "metric": "Cost of electric resistance steam relative to gas steam",
+      "value": "2 to 3",
+      "unit": "times",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Addison Stark",
+      "at": "00:14:11"
+    },
+    {
+      "metric": "Heat delivered per unit of electricity by a heat pump",
+      "value": "2 to 3",
+      "unit": "coefficient of performance",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Addison Stark",
+      "at": "00:16:11"
+    },
+    {
+      "metric": "US manufacturing facilities with thermal load below 10 MW",
+      "value": "65",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Addison Stark",
+      "at": "00:28:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Repeatability beats efficiency",
+      "explanation": "A design that gives up some efficiency but can be built the same way every time can win against a better one that needs custom engineering, because volume lowers capital cost and custom work never does.",
+      "speaker": "Addison Stark",
+      "at": "00:22:44"
+    },
+    {
+      "name": "Efficiency against the price ratio",
+      "explanation": "Electric heat competes with gas when its coefficient of performance is at least as large as the ratio of electricity price to gas price per unit of energy. Where it falls short, only time-shifting to cheap hours closes the gap.",
+      "speaker": "Addison Stark",
+      "at": "00:26:35"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Value of industrial waste heat",
+      "position": "Waste heat is a distraction, because capture costs and site differences outweigh the efficiency gain and prevent standard products.",
+      "against": "Entrepreneurs, academics and heat pump makers who design projects around recovered waste heat",
+      "speaker": "Addison Stark",
+      "at": "00:17:25"
+    }
+  ],
+  "concepts": [
+    "Electrification",
+    "Learning Rate",
+    "Time-of-Use Rate",
+    "Liquefied Natural Gas"
+  ],
+  "new_concepts": [
+    {
+      "name": "Industrial Steam",
+      "definition": "Steam raised on site to deliver process heat, mostly as saturated steam at about 225 C or lower, today largely from gas, coal, oil or biomass boilers.",
+      "aliases": [
+        "process steam",
+        "saturated steam"
+      ]
+    },
+    {
+      "name": "Electric Boiler",
+      "definition": "A boiler that heats water with electric resistance or electrodes, simple to install but with one unit of heat at most for each unit of electricity.",
+      "aliases": [
+        "resistive boiler",
+        "electrode boiler",
+        "e-boiler"
+      ]
+    },
+    {
+      "name": "Heat Pump",
+      "definition": "An electric device that moves heat instead of making it, used for space and water heating and, at higher temperatures, for industrial steam.",
+      "aliases": [
+        "electric heat pump",
+        "air source heat pump",
+        "industrial heat pump"
+      ]
+    },
+    {
+      "name": "Coefficient of Performance",
+      "definition": "Heat delivered by a heat pump divided by the electricity it uses. It falls as the temperature lift between source and output rises.",
+      "aliases": [
+        "COP"
+      ]
+    },
+    {
+      "name": "Waste Heat Recovery",
+      "definition": "Capture of heat that a process would reject, for direct use, upgrading in a heat pump or conversion to electricity.",
+      "aliases": [
+        "waste heat",
+        "industrial waste heat"
+      ]
+    },
+    {
+      "name": "Electricity-to-Gas Price Ratio",
+      "definition": "The price of electricity divided by the price of gas per unit of energy, which sets the efficiency an electric heating system needs to match gas on running cost.",
+      "aliases": [
+        "spark gap",
+        "electricity to gas ratio"
+      ]
+    },
+    {
+      "name": "Cascading Heat Pumps",
+      "definition": "Two or more heat pump stages in series, each lifting heat part of the way, used when a single stage cannot reach the needed temperature.",
+      "aliases": [
+        "multi-stage heat pump",
+        "stacked heat pumps"
+      ]
+    },
+    {
+      "name": "Thermal Energy Storage",
+      "definition": "Storage of energy as heat, for example in hot bricks charged by cheap electricity, for later use as steam or process heat.",
+      "aliases": [
+        "heat battery",
+        "thermal storage"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "AtmosZero",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Babcock & Wilcox",
+      "kind": "company"
+    },
+    {
+      "name": "Addison Stark",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "To decarbonize industry, we must decarbonize heat (Joule, listed in the episode notes)",
+      "author": "Addison Stark and co-authors",
+      "at": "00:05:12"
+    }
+  ],
+  "open_questions": [
+    "Is steam half of industrial heat, as said on air, or about 30% in the US, as the episode description says, and what does each figure count?",
+    "At what US ratio of electricity to gas prices does an air-source steam heat pump break even without subsidy?",
+    "How much capital does a standard air-source unit save compared with a waste heat design at the same site?",
+    "How much electric load would appear if US plants below 10 MW of heat demand switched to heat pumps, and at what hours?"
+  ]
+}

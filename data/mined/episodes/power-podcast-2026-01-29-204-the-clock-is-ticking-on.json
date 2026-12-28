@@ -1,0 +1,433 @@
+{
+  "episode_id": "power-podcast-2026-01-29-204-the-clock-is-ticking-on",
+  "one_liner": "Three MD&A specialists warn that 7FA gas turbine rotors from the 2000 boom are reaching their life limits together, and that owners must order wheels two to five years ahead because forgings are scarce.",
+  "summary": "Aaron Larson talks with Dave Fernandes, Jason Wheeler and Spencer Hamilton of the turbine service company MD&A. After deregulation, independent producers rushed to build gas plants, and GE's 7FA and 7EA were the common choice. Those machines are now 25 to 30 years old and many run as baseload units because AI demand is high and new turbines are slow to arrive. The manufacturer sets hour and start limits for key rotor parts. Fernandes explains the physics: the nickel alloy wheels handle heat well, but repeated starts cause tiny cracks through low cycle fatigue, and once these connect they grow faster than in the compressor's steel. Many cracks cannot be seen from outside or with a borescope; only taking the rotor apart for a life analysis finds them. The commercial problem is supply. Few forges make these wheels, and they also serve aerospace, the military and new turbine orders. Wheeler says an owner who is not planning two to three years ahead is already late, and suggests two to five years. Prices are rising and tariffs add uncertainty. Late planning also removes choices, since some owners need only part of the work. Fernandes warns that certain upgrades tie an owner to a single supplier through intellectual property, at a time when the manufacturer is focused on new units. The 7FA has not yet been extended a second time; that waits until the fleet leader gets there and parts are tested. Wheeler and Fernandes oppose running a rotor to failure, first of all for safety.",
+  "why_it_matters": "US adequacy forecasts tend to treat the existing gas fleet as given, yet a large group of units from one build-out reaches a costly decision at once, with parts from the same forges that limit new turbines. MD&A sells rotor work and competes with GE, so its urgency and its warnings about single sourcing serve its business.",
+  "signal": 3,
+  "pillars": [
+    "generation",
+    "reliability-resilience",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Dave Fernandes",
+      "role": "Gas Turbine Program Manager",
+      "org": "MD&A"
+    },
+    {
+      "name": "Jason Wheeler",
+      "role": "General Manager, Gas Turbine Rotor Repairs",
+      "org": "MD&A"
+    },
+    {
+      "name": "Spencer Hamilton",
+      "role": "Gas Turbine Services Sales Director",
+      "org": "MD&A"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:58",
+      "title": "The turbine bubble",
+      "summary": "Deregulation led to a rush of simple-cycle and combined-cycle plants built around the 7FA and 7EA."
+    },
+    {
+      "at": "00:04:09",
+      "title": "Life limits and the cost of not planning",
+      "summary": "Rotor parts have set limits, and a missing wheel can mean years of waiting."
+    },
+    {
+      "at": "00:07:35",
+      "title": "How rotors wear out",
+      "summary": "Starts, dirty air and small cracks in alloy wheels decide how much life is left."
+    },
+    {
+      "at": "00:10:06",
+      "title": "Design differences and upgrades",
+      "summary": "Units are mostly interchangeable, and later changes reduce known cracking."
+    },
+    {
+      "at": "00:13:17",
+      "title": "Supply chain and prices",
+      "summary": "A few forges serve power, aerospace and military orders, so lead times and prices rise."
+    },
+    {
+      "at": "00:17:41",
+      "title": "Extend, replace or fail",
+      "summary": "One extension is normal; a second one on the 7FA is still unproven."
+    },
+    {
+      "at": "00:21:25",
+      "title": "Finding cracks",
+      "summary": "Vibration shows some faults, but many appear only in a full life analysis."
+    },
+    {
+      "at": "00:25:55",
+      "title": "Keep your options",
+      "summary": "Some choices lock an owner to one supplier; the advice is to learn early and visit several shops."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Deregulation in the late 1990s set off a rush by independent power producers to build quick gas turbine plants, many with GE's 7FA and 7EA machines.",
+      "kind": "fact",
+      "speaker": "Dave Fernandes",
+      "at": "00:02:58",
+      "quote": "there was a rush to the quick build power plants which were simple cycle combined cycle gas turbines",
+      "concepts": [
+        "Independent Power Producer",
+        "Combined-Cycle Gas Turbine",
+        "Combustion Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "GE more than doubled its yearly gas turbine output during the boom around 2000, by Fernandes's recollection; the publisher's own summary of the episode says it more than tripled.",
+      "kind": "number",
+      "speaker": "Dave Fernandes",
+      "at": "00:04:09",
+      "quote": "they more than doubled their uh annual capacity for producing gas turbines during that period of the bubble",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "An owner without a replacement 7FA turbine wheel cannot find a quick substitute: steam turbine parts come from about 20 vendors within 12 to 14 weeks, but a missing 7FA wheel means waiting years.",
+      "kind": "mechanism",
+      "speaker": "Jason Wheeler",
+      "at": "00:05:20",
+      "quote": "if no one has one, you're going to be waiting years and and then what's your backup plan there",
+      "concepts": [
+        "Rotor Life Extension",
+        "Forced Outage Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Planning late removes cheaper choices: with time to inspect, an owner may find that the rotor needs only part of the work, while a late one can only buy a new rotor.",
+      "kind": "mechanism",
+      "speaker": "Spencer Hamilton",
+      "at": "00:06:25",
+      "quote": "I don't think every customer needs a full-blown new rotor",
+      "concepts": [
+        "Rotor Life Extension"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Older 7FA and 7EA units now run mostly as baseload plants because of AI demand and long waits for new turbines, and unused machines are being moved to where they are needed.",
+      "kind": "fact",
+      "speaker": "Unclear speaker",
+      "at": "00:06:25",
+      "quote": "any assets that are not being used, we're even seeing them move to areas where they can be utilized",
+      "concepts": [
+        "Gas Turbine Lead Time",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The number of starts, not only running hours, sets how much life is left in a gas turbine rotor, together with air quality, corrosion and past damage events.",
+      "kind": "mechanism",
+      "speaker": "Jason Wheeler",
+      "at": "00:07:35",
+      "quote": "if you've had a lot more starts versus base load run time",
+      "concepts": [
+        "Rotor Life Extension"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In 7FA turbine wheels made of nickel alloy the main threat is low cycle fatigue, not creep: small cracks form after many cycles, then join and grow faster than in the steel of the compressor section.",
+      "kind": "mechanism",
+      "speaker": "Dave Fernandes",
+      "at": "00:08:49",
+      "quote": "low cycle fatigue is uh is the concern in these",
+      "concepts": [
+        "Rotor Life Extension"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The manufacturer's life limits for gas turbine rotors are based on when small fatigue cracks are expected to begin, before they join and become dangerous.",
+      "kind": "mechanism",
+      "speaker": "Dave Fernandes",
+      "at": "00:08:49",
+      "quote": "The OEM limitations are based on when they they forecast that that those micro cracks to start taking place",
+      "concepts": [
+        "Rotor Life Extension"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The costlier Inconel 718 alloy used in GE's H-class machines guards against creep, which the 7FA does not reach, so paying for it in a 7FA rotor adds cost without benefit.",
+      "kind": "opinion",
+      "speaker": "Dave Fernandes",
+      "at": "00:12:07",
+      "quote": "You don't get into creep conditions on the 7FA",
+      "concepts": [
+        "Rotor Life Extension"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Replacement gas turbine wheels take two to three years to make, so owners should plan rotor work two to five years ahead, compared with six months to a year for steam turbines.",
+      "kind": "number",
+      "speaker": "Jason Wheeler",
+      "at": "00:13:17",
+      "quote": "if you're not thinking two to three years down the road on your rotor, then you're already behind",
+      "concepts": [
+        "Rotor Life Extension",
+        "Planned Outage",
+        "Gas Turbine Lead Time"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rotor wheels for old turbines compete for the same few forges as new turbines, aerospace and military orders, and may be given a lower priority.",
+      "kind": "mechanism",
+      "speaker": "Dave Fernandes",
+      "at": "00:15:03",
+      "quote": "competing with those new unit sales across various industries",
+      "concepts": [
+        "Gas Turbine Lead Time",
+        "Rotor Life Extension"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fernandes, who worked through the 2000 turbine boom, sees a stronger basis for the current one because several sources of demand are adding up at once.",
+      "kind": "opinion",
+      "speaker": "Dave Fernandes",
+      "at": "00:16:30",
+      "quote": "There seems to be a lot more concrete reasons and a much stronger foundation for this current bubble",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some older 7EA-family rotors have been extended twice, but no 7FA has reached that point; a second extension needs the fleet's most used unit to get there and some parts to be tested to destruction.",
+      "kind": "fact",
+      "speaker": "Dave Fernandes",
+      "at": "00:18:58",
+      "quote": "We're not there yet on the 7FA",
+      "concepts": [
+        "Rotor Life Extension"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Vibration data reveals a failed bolt, but small cracks in cooling holes or wheel tabs show only when the rotor is taken apart and tested, so normal operation can hide a serious fault.",
+      "kind": "mechanism",
+      "speaker": "Dave Fernandes",
+      "at": "00:21:25",
+      "quote": "there's cracking you're going to only find through a rotor life analysis",
+      "concepts": [
+        "Rotor Life Extension",
+        "Forced Outage Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Some rotor upgrades raise a gas turbine's output but tie the owner to one supplier through intellectual property, which means longer waits when that supplier is busy with new units.",
+      "kind": "mechanism",
+      "speaker": "Dave Fernandes",
+      "at": "00:25:55",
+      "quote": "you may pigeon hole yourself to a single source provider",
+      "concepts": [
+        "Rotor Life Extension",
+        "Long-Term Service Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Prices for gas turbine rotor parts have risen clearly and should keep rising because demand is high, supply is tight and tariffs are unpredictable.",
+      "kind": "forecast",
+      "speaker": "Unclear speaker",
+      "at": "00:16:30",
+      "quote": "we should all expect the price tag to increase",
+      "concepts": [
+        "Gas Turbine Lead Time"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Age of gas turbines from the 2000 boom",
+      "value": "25 to 30",
+      "unit": "years",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Aaron Larson",
+      "at": "00:04:09"
+    },
+    {
+      "metric": "Time to make replacement 7FA turbine wheels",
+      "value": "2 to 3",
+      "unit": "years",
+      "as_of": "2026-01",
+      "region": "Global",
+      "speaker": "Jason Wheeler",
+      "at": "00:13:17"
+    },
+    {
+      "metric": "Recommended planning time for gas turbine rotor work",
+      "value": "2 to 5",
+      "unit": "years",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jason Wheeler",
+      "at": "00:13:17"
+    },
+    {
+      "metric": "Usual planning time for steam turbine work",
+      "value": "6 to 12",
+      "unit": "months",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jason Wheeler",
+      "at": "00:13:17"
+    },
+    {
+      "metric": "Typical wait for steam turbine parts",
+      "value": "12 to 14",
+      "unit": "weeks",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jason Wheeler",
+      "at": "00:05:20"
+    },
+    {
+      "metric": "Vendors able to supply steam turbine parts",
+      "value": "20",
+      "unit": "vendors",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jason Wheeler",
+      "at": "00:05:20"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A build boom returns as a repair boom",
+      "explanation": "Machines built together wear out together. A wave of construction sets the date of a later wave of major maintenance, when all owners look for the same parts from the same suppliers.",
+      "speaker": "Dave Fernandes",
+      "at": "00:16:30"
+    },
+    {
+      "name": "Time buys options",
+      "explanation": "The value of early inspection is the choices it keeps open: repair, partial replacement, a second supplier. At the deadline only the most expensive option remains.",
+      "speaker": "Spencer Hamilton",
+      "at": "00:06:25"
+    },
+    {
+      "name": "Check what a choice closes off",
+      "explanation": "Before accepting an upgrade, ask who else could service the machine afterward. A performance gain that leaves one supplier can cost more in waiting time than it earns.",
+      "speaker": "Dave Fernandes",
+      "at": "00:28:24"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Prices for gas turbine rotor components will continue to increase.",
+      "speaker": "Unclear speaker",
+      "at": "00:16:30",
+      "quote": "we should expect them to continue to go up",
+      "deadline": null
+    },
+    {
+      "text": "The 7FA rotor will probably be approved for a second life extension, with more parts to be replaced than in the first.",
+      "speaker": "Dave Fernandes",
+      "at": "00:20:13",
+      "quote": "The most likely scenario is they will also be able to be extended",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Running a rotor to failure",
+      "position": "It should never be considered, first of all for the safety of people; following the life limits and a detailed rotor life analysis shows in time whether a machine is at risk.",
+      "against": "Owners who run beyond the life limits to avoid the cost",
+      "speaker": "Dave Fernandes",
+      "at": "00:20:13"
+    },
+    {
+      "topic": "Whether the current demand boom is a bubble",
+      "position": "This one rests on a stronger foundation than the boom of 25 years ago.",
+      "against": "The view that it will end like the 2000 boom",
+      "speaker": "Dave Fernandes",
+      "at": "00:16:30"
+    }
+  ],
+  "concepts": [
+    "Rotor Life Extension",
+    "Gas Turbine Lead Time",
+    "Independent Power Producer",
+    "Combined-Cycle Gas Turbine",
+    "Combustion Turbine",
+    "Forced Outage Rate",
+    "Planned Outage",
+    "Long-Term Service Agreement",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "Rotor Life Extension",
+      "definition": "Taking apart, inspecting and partly replacing a gas turbine rotor when it reaches the manufacturer's limit of hours or starts, so that it can run safely for another period.",
+      "aliases": [
+        "rotor end-of-life inspection",
+        "gas turbine rotor life extension"
+      ]
+    },
+    {
+      "name": "Gas Turbine Lead Time",
+      "definition": "The wait from order to delivery for a gas turbine, which lengthened sharply in the mid-2020s as data center generation, utility plants and pipeline compressor stations competed for limited manufacturing capacity.",
+      "aliases": [
+        "turbine lead time",
+        "gas turbine backlog",
+        "turbine shortage"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "MD&A",
+      "kind": "company"
+    },
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "Enron",
+      "kind": "company"
+    },
+    {
+      "name": "Dave Fernandes",
+      "kind": "person"
+    },
+    {
+      "name": "Jason Wheeler",
+      "kind": "person"
+    },
+    {
+      "name": "Spencer Hamilton",
+      "kind": "person"
+    },
+    {
+      "name": "Aaron Larson",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How many megawatts of US 7FA capacity will reach the rotor life limit in each year from 2026 to 2032?",
+    "Do capacity market and reliability forecasts account for long rotor outages or for retirements caused by them?",
+    "What does a rotor life extension cost per kilowatt compared with a new turbine?",
+    "How does heavier cycling to follow solar output change the number of years until the start limit is reached?"
+  ]
+}

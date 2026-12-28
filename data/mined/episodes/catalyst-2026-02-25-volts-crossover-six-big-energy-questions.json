@@ -1,0 +1,611 @@
+{
+  "episode_id": "catalyst-2026-02-25-volts-crossover-six-big-energy-questions",
+  "one_liner": "Shayle Kann and David Roberts trade six questions for the next decade, and the thread is price: scarce, costly electricity could push data centers off the grid and stall the electrification of industry.",
+  "summary": "Shayle Kann and David Roberts of Volts each bring three questions they expect to see answered in five to ten years. Roberts starts with self-driving cars: they are electric and may cut deaths and pollution, but easy travel could raise miles driven and reward sprawl. Kann thinks faster vehicle electrification may outweigh that. Kann then asks how much large load will leave the grid for good. Developers already bring generation or use bridge power, but he means sites with no plan to connect at all. If demand for computing outruns what the grid can serve, some will accept lower reliability in exchange for freedom to build anywhere. Roberts doubts it, because grids are so useful, and wants companies to buy distributed capacity first. Roberts next predicts that everything with a plug will become a grid resource run by software, and fears that homes will inherit the lock-in, ads and subscriptions of today's platforms unless rules require interoperability. Kann's second question is whether electrification is dead for heavy industry. The case for it rested on cheap power, but data centers now take the large sites and push up prices, which shrinks the gap with gas. Both agree that cheaper electricity is the hinge for everything else. Roberts argues that battery and solar recycling will become a strategic mineral source; Kann agrees on value but notes that recycling can only return what was sold about ten years earlier while demand is still climbing. They end on solar geoengineering, which is cheap enough for one rich actor to try, and then on plug-in solar laws and the unplanned solar boom in Pakistan.",
+  "why_it_matters": "The most useful idea for this market is the link between two debates that are usually kept apart. Data centers and heavy industry compete for the same few sites that can take 100 MW or more, so a data center boom can slow industrial electrification even if every forecast for computing turns out wrong. The conversation is opinion between two informed hosts, not research, and most figures are from memory.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "retail-affordability",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "David Roberts",
+      "role": "Host and writer",
+      "org": "Volts"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:22",
+      "title": "Self-driving cars and sprawl",
+      "summary": "Roberts worries that autonomous vehicles raise miles driven and weaken density; Kann sees faster vehicle electrification."
+    },
+    {
+      "at": "00:13:38",
+      "title": "How much load goes off grid",
+      "summary": "Kann asks whether large data centers will be built with no intention of ever connecting to the grid."
+    },
+    {
+      "at": "00:20:10",
+      "title": "Distributed capacity versus a ceiling",
+      "summary": "Roberts wants companies to buy distributed capacity first; Kann expects every option to be used and still fall short on time."
+    },
+    {
+      "at": "00:25:51",
+      "title": "When every device is software",
+      "summary": "Roberts fears platform lock-in in homes and cars and asks for interoperability and privacy rules."
+    },
+    {
+      "at": "00:37:30",
+      "title": "Is industrial electrification dead?",
+      "summary": "Data centers take the sites and raise the price that industrial electrification depends on."
+    },
+    {
+      "at": "00:43:13",
+      "title": "Making electricity cheaper",
+      "summary": "Both expect prices to rise in the near term and see affordability as the shared political goal."
+    },
+    {
+      "at": "00:45:24",
+      "title": "Recycling as a mineral source",
+      "summary": "Recycled batteries, magnets and panels could become a strategic supply, though growth limits their share."
+    },
+    {
+      "at": "00:53:31",
+      "title": "Solar geoengineering",
+      "summary": "Solar radiation management may be cheap enough for a single actor, with no way to police it."
+    },
+    {
+      "at": "01:00:37",
+      "title": "Spare questions",
+      "summary": "Plug-in solar laws spread across US states, and Pakistan imports solar at a scale nobody planned."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Self-driving cars favor electric drivetrains because fleet vehicles run many hours a day, so savings on fuel repay the higher upfront cost of an electric vehicle sooner.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:09:12",
+      "quote": "you pay back the added capex of the EV much faster",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Self-driving cars could work against urban density, because an hour of commuting stops being a burden when the passenger can read or watch a show.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:06:38",
+      "quote": "they're going to make it easier to live far out",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many data center projects in early 2026 already bring their own generation, and others run on bridge power for one to five years until a grid connection arrives; what remains unproven is large load with no plan to connect at all.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:15:08",
+      "quote": "we are going to be off grid until we get the grid connection and that's going to be a year 3 years 5 years",
+      "concepts": [
+        "Bridge Power",
+        "Off-Grid Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center that leaves the grid gives up some reliability unless it overbuilds on-site power, and gains freedom to locate wherever it wants because transmission no longer constrains the site.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:17:57",
+      "quote": "what you get in exchange is you get unleashed from a sighting perspective",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Roberts expects few large loads to leave the grid for good, because grids are very useful and off-grid plans exist mainly as a workaround for the failure to build more grid.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:16:28",
+      "quote": "it's trying to work around the fact that we can't do the obvious thing which is just build more grid",
+      "concepts": [
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A study by Paces and Scale Microgrids tested whether an off-grid data center can run at high utilization mostly on solar and storage; Kann says such a design still generally needs a little dispatchable generation, usually gas.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:19:01",
+      "quote": "you generally do need a little bit of dispatchal generation",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Microgrid"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center developers who cannot get large plants quickly should pay for distributed capacity in homes and businesses, which Roberts thinks is faster and cheaper than on-site generation if finance and institutions are arranged well.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:20:10",
+      "quote": "I think that's faster and cheaper than on-site generation",
+      "concepts": [
+        "Virtual Power Plant",
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid-enhancing technologies and distributed capacity will all be used to serve data centers, but without a large new transmission buildout the US grid reaches a ceiling, at least on how fast it can serve new load.",
+      "kind": "forecast",
+      "speaker": "Shayle Kann",
+      "at": "00:22:11",
+      "quote": "we're going to hit a ceiling from a time perspective",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Inference may move to smaller data centers at the grid edge, but training ever larger AI models requires very large centralized sites, and those are already hard to power on the timeline developers want.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:22:11",
+      "quote": "we are already starting to have a harder time to find sites on the grid to power those",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The United States needs far more electricity and a stronger grid even if data center forecasts prove badly overstated, because transport, heating, cooling and industry are being electrified.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:24:13",
+      "quote": "we're just going to need lots lots lots more electricity and a much stronger better grid in the future regardless of what happens with data centers",
+      "concepts": [
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed energy resources will stop being a separate category, because nearly everything that plugs in will be managed by software that communicates with the grid.",
+      "kind": "forecast",
+      "speaker": "David Roberts",
+      "at": "00:25:51",
+      "quote": "everything that plugs in is going to be managed by software that is in communication with larger grids",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Home energy platforms risk the same decline as other software platforms if customers get locked in; Roberts wants interoperability, privacy and transparency rules so a water heater or thermostat can switch providers without penalty.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:33:17",
+      "quote": "I want interoperability and I want the ability to move from one platform to the other without penalty",
+      "concepts": [
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A new aluminum smelter or other electric heavy industry needs hundreds of megawatts, and data centers now take the few sites that can supply it while pushing up the power price that industry is sensitive to.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:38:21",
+      "quote": "You can't find a site because every site is being taken up by a data center and your prices are higher",
+      "concepts": [
+        "Electrification",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Industrial electrification trades higher capital cost for lower operating cost, so its value depends on the gap between electricity and natural gas prices, which rising power prices erode.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:39:23",
+      "quote": "It's the difference between the price of electricity and the price of natural gas",
+      "concepts": [
+        "Electrification",
+        "Spark Spread"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Steel and concrete can be made electrochemically with zero emissions, but at much higher cost, and the approach depends on plentiful cheap electricity that does not exist in 2026.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:40:35",
+      "quote": "right now you can make steel with zero emissions electrochemically. It's just wildly expensive",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electricity supplies about 25% of US final energy consumption, so 75% still comes from direct use of other fuels.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:42:10",
+      "quote": "25% of final energy consumption is electricity 75% is worth remembering that",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Recycled material can cover only part of critical mineral needs while demand is still growing fast, because the scrap available today reflects what was sold about ten years earlier.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:49:59",
+      "quote": "the amount of supply that you have to recycle is the amount of of demand that there was 10 years ago",
+      "concepts": [
+        "Critical Mineral Recycling"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Recycling rare earth elements can be cheaper than mining them because the scrap holds only the four elements industry uses, while a mine yields the whole group and needs costly separation. Kann counts 16 elements in the group; the usual count is 17.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:51:37",
+      "quote": "you've already cut out a bunch of expensive separation steps in the value chain there",
+      "concepts": [
+        "Critical Mineral Recycling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Imported solar panels should be seen as a mineral purchase as well as an energy purchase, since their materials stay in the country and can be recovered at end of life.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:46:35",
+      "quote": "you are both buying a solar panel and mining a certain quantity of materials that will be available after the solar panel is dead",
+      "concepts": [
+        "Critical Mineral Recycling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rough estimates put solar radiation management at a couple of billion dollars for about half a degree Celsius of global cooling, which is within reach of one wealthy individual, though its effects are highly uncertain.",
+      "kind": "number",
+      "speaker": "Shayle Kann",
+      "at": "00:56:38",
+      "quote": "it might cost a couple billion dollars to to deliver something like a half a degree of cooling",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "By early 2026 about 25 US states had laws proposed, or announced to be proposed, to legalize plug-in balcony solar that needs no utility permission.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "01:00:37",
+      "quote": "25 states had laws either proposed or announced to be proposed to legalize balcony solar",
+      "concepts": [
+        "Plug-In Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pakistan imported solar panels equal to about 40% of its total load in two or three years, an unplanned change that will test how a weak grid copes with very high solar output.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "01:03:12",
+      "quote": "now it has imported solar panels equivalent to 40% of its total load",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Inertia"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Electricity share of US final energy consumption",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:42:10"
+    },
+    {
+      "metric": "Time that projects expect to run on bridge power before a grid connection",
+      "value": "1 to 5",
+      "unit": "years",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:15:08"
+    },
+    {
+      "metric": "States with plug-in solar laws proposed or announced",
+      "value": "25",
+      "unit": "states",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "01:00:37"
+    },
+    {
+      "metric": "Installed balcony solar capacity in Germany",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Germany",
+      "speaker": "David Roberts",
+      "at": "01:02:11"
+    },
+    {
+      "metric": "Balcony solar systems installed in Germany",
+      "value": "about 4 million",
+      "unit": "systems",
+      "as_of": "2026",
+      "region": "Germany",
+      "speaker": "David Roberts",
+      "at": "01:02:11"
+    },
+    {
+      "metric": "Imported solar panels relative to total load in Pakistan",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Pakistan",
+      "speaker": "David Roberts",
+      "at": "01:03:12"
+    },
+    {
+      "metric": "Estimated cost of about 0.5 degrees Celsius of cooling by solar radiation management",
+      "value": "a couple billion",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Shayle Kann",
+      "at": "00:56:38"
+    },
+    {
+      "metric": "Orbital data center capacity Elon Musk wants to add",
+      "value": "100",
+      "unit": "GW/year",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Shayle Kann",
+      "at": "00:22:11"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Off-grid buys siting with reliability",
+      "explanation": "Leaving the grid is a trade: a load gives up reliability, or pays to overbuild, and gets the freedom to locate anywhere. The trade looks good only when time or sites are scarcer than money.",
+      "speaker": "Shayle Kann",
+      "at": "00:17:57"
+    },
+    {
+      "name": "The recycling lag",
+      "explanation": "Recycled supply equals sales from about one product lifetime ago. On the steep part of a growth curve it is always a small share of demand, and it becomes a main source only once growth flattens.",
+      "speaker": "Shayle Kann",
+      "at": "00:49:59"
+    },
+    {
+      "name": "Platform decay reaches the home",
+      "explanation": "Platforms first serve users well, then make leaving hard, then exploit them. For home energy devices, the defense is to prevent lock-in at the start through interoperability, not to fix behavior later.",
+      "speaker": "David Roberts",
+      "at": "00:30:23"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US electricity prices will probably rise, not fall, over the three years from early 2026.",
+      "speaker": "Shayle Kann",
+      "at": "00:43:13",
+      "quote": "electricity prices are probably going up, not down",
+      "deadline": "2029-02-28"
+    },
+    {
+      "text": "Some amount of new large data center load will be built fully off the grid if computing demand keeps exceeding what the grid can serve.",
+      "speaker": "Shayle Kann",
+      "at": "00:17:57",
+      "quote": "it is kind of inevitable to me that some amount of it",
+      "deadline": "2036-02-28"
+    },
+    {
+      "text": "Within 10 to 20 years, a unit of critical minerals from recycling will be cheaper than a unit from mining.",
+      "speaker": "David Roberts",
+      "at": "00:49:59",
+      "quote": "a unit of critical minerals drawn from recycling will be cheaper than a unit minded",
+      "deadline": "2046-02-28"
+    },
+    {
+      "text": "Orbital data centers will not be the cheapest source of new computing within three to five years, contrary to Elon Musk's claim.",
+      "speaker": "Shayle Kann",
+      "at": "00:24:13",
+      "quote": "I do not think that is possible. Not that time",
+      "deadline": "2031-02-28"
+    },
+    {
+      "text": "Whether geothermal power beyond traditional hydrothermal pays off on its promise will be known by about 2036.",
+      "speaker": "David Roberts",
+      "at": "00:53:31",
+      "quote": "in 10 years we'll know whether geothermal is is big going to pay off the promise",
+      "deadline": "2036-02-28"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether large data centers will leave the grid",
+      "position": "Some will, because demand with money behind it will accept lower reliability to escape siting limits.",
+      "against": "David Roberts, whose instinct is that grids are too useful to abandon",
+      "speaker": "Shayle Kann",
+      "at": "00:17:57"
+    },
+    {
+      "topic": "Whether software-run homes will exploit customers",
+      "position": "Connected thermostats, chargers and heat pumps have improved the customer's experience so far, and there is no evidence yet of decline.",
+      "against": "David Roberts, who expects energy platforms to follow other platforms into lock-in and exploitation",
+      "speaker": "Shayle Kann",
+      "at": "00:34:18"
+    },
+    {
+      "topic": "Recycling as an answer to mineral dependence",
+      "position": "Recycling matters but cannot solve sovereign supply while demand is still on a steep growth curve.",
+      "against": "David Roberts, who expects recycling to become the primary and cheapest source",
+      "speaker": "Shayle Kann",
+      "at": "00:49:59"
+    },
+    {
+      "topic": "Climate effect of self-driving cars",
+      "position": "Electrification of fleets may outweigh any rise in miles driven, so the shift is not clearly bad for the climate.",
+      "against": "David Roberts and urbanists who fear sprawl and higher vehicle use",
+      "speaker": "Shayle Kann",
+      "at": "00:10:14"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Off-Grid Data Center",
+    "Hyperscale Data Center",
+    "Behind-the-Meter Generation",
+    "Speed to Power",
+    "Load Growth",
+    "Grid-Enhancing Technology",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Electrification",
+    "Spark Spread",
+    "Energy Affordability",
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "Load Flexibility",
+    "Plug-In Solar",
+    "Behind-the-Meter Solar",
+    "Inertia",
+    "Bridge Power",
+    "Microgrid",
+    "Critical Mineral Recycling"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bridge Power",
+      "definition": "Temporary on-site generation that serves a large load for the months or years until its grid connection is ready.",
+      "aliases": [
+        "bridging power",
+        "bridge-to-grid power"
+      ]
+    },
+    {
+      "name": "Microgrid",
+      "definition": "A local group of loads and energy resources that can run connected to the main grid or separately from it.",
+      "aliases": [
+        "microgrids"
+      ]
+    },
+    {
+      "name": "Critical Mineral Recycling",
+      "definition": "Recovering lithium, nickel, cobalt, rare earths and similar materials from used batteries, magnets and panels as a substitute for mined supply.",
+      "aliases": [
+        "battery recycling",
+        "rare earth recycling"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Redwood Materials",
+      "kind": "company"
+    },
+    {
+      "name": "Cyclic Materials",
+      "kind": "company"
+    },
+    {
+      "name": "Waymo",
+      "kind": "company"
+    },
+    {
+      "name": "Scale Microgrids",
+      "kind": "company"
+    },
+    {
+      "name": "Paces",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "JB Straubel",
+      "kind": "person"
+    },
+    {
+      "name": "Elon Musk",
+      "kind": "person"
+    },
+    {
+      "name": "Josh Hawley",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Study of off-grid data centers powered mostly by solar and storage",
+      "author": "Paces and Scale Microgrids",
+      "at": "00:19:01"
+    },
+    {
+      "kind": "other",
+      "title": "Senate bill to require data centers to go off grid",
+      "author": "Josh Hawley and a cosponsor",
+      "at": "00:15:08"
+    },
+    {
+      "kind": "other",
+      "title": "Cory Doctorow's work on enshittification",
+      "author": "Cory Doctorow",
+      "at": "00:30:23"
+    },
+    {
+      "kind": "podcast",
+      "title": "Volts episode on balcony solar",
+      "author": "David Roberts",
+      "at": "01:00:37"
+    }
+  ],
+  "open_questions": [
+    "How many large loads will be built fully off grid with no plan to connect, as opposed to using bridge power?",
+    "At what electricity price does electrifying heavy industry stop making sense against natural gas in the United States?",
+    "Will total vehicle miles rise in cities where self-driving cars become common?",
+    "Can US policy lower electricity prices in a lasting way while load is growing this fast?",
+    "What happens to a weak grid when imported solar exceeds total load without anyone having planned it?"
+  ]
+}

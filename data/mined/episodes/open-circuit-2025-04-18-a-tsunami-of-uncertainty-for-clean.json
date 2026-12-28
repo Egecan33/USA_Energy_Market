@@ -1,0 +1,100 @@
+{
+  "episode_id": "open-circuit-2025-04-18-a-tsunami-of-uncertainty-for-clean",
+  "one_liner": "In April 2025 the hosts argue that tariff and tax credit chaos pushes clean energy toward rooftop solar, home batteries and virtual power plants, which compete with rising retail rates instead of federal policy.",
+  "summary": "Recorded live before an audience, this episode has Stephen Lacey, Jigar Shah and Katherine Hamilton take stock of clean energy about 90 days into the second Trump administration. Lacey sets out the tension: federal forecasts still have wind, solar and batteries as over 90% of new US capacity in 2025, yet analysts are cutting outlooks and projects are pausing. Hamilton says her clients are determined, not panicked, but names two exposed groups: capital-intensive developers counting on tax credits, and early start-ups that relied on federal grants. Shah adds that tariffs reach deep into a project's parts list, transformers included. His main argument is that distributed energy gains. A commercial rooftop project competes with the utility tariff, which owners expect to keep rising, and tariffs on imports do not change that price to beat. Virtual power plants are the one tool utilities feel they control, and new home batteries at about $400/kWh installed undercut older ones even if cell costs double. He expects gas turbines held by hedge funds to lift gas additions in 2026 but only cut the clean share from about 91% to 81%. In a news quiz the hosts say an order to keep unprofitable coal plants open would raise bills, and disagree on whether data center demand is a bubble. Lacey sees assumptions being revised; Shah says the largest forecasts were always wrong and holds to 25 GW of new load by 2030. Listener questions close on permitting: Shah and Hamilton say the limit is staff and agency culture, not missing laws.",
+  "why_it_matters": "It records dated positions from the peak of the April 2025 tariff shock that can now be scored, including the clean share of 2025 and 2026 additions and a 25 GW data center figure for 2030. The reasoning about distributed energy, that it competes with the retail rate rather than the wholesale price, holds beyond the moment. The hosts work in and invest in this sector, and much of the talk is political commentary.",
+  "signal": 2,
+  "pillars": ["federal-policy-tax", "storage-flexibility", "generation", "demand-load-growth"],
+  "guests": [
+    {"name": "Katherine Hamilton", "role": "Co-host; co-founder and chair", "org": "38 North Solutions"}
+  ],
+  "sections": [
+    {"at": "00:04:06", "title": "How uncertainty hits clean energy", "summary": "Forecasts remain strong for 2025, but analysts are revising outlooks and companies are pausing projects."},
+    {"at": "00:06:58", "title": "The shift toward distributed generation", "summary": "Shah sees investors move to rooftop solar and batteries, whose benchmark is the utility tariff."},
+    {"at": "00:10:07", "title": "Tariffs, tax credits and lost federal support", "summary": "Hamilton and Shah list the most acute risks, from financing to transformers."},
+    {"at": "00:14:08", "title": "Which technologies could win", "summary": "The administration favors geothermal, nuclear and hydropower in words; virtual power plants win in practice."},
+    {"at": "00:20:48", "title": "Will 2025 and 2026 additions stay clean", "summary": "Shah expects a gas spike in 2026 from turbines already in private hands."},
+    {"at": "00:22:50", "title": "Congress and the courts", "summary": "Support for the 45X and 48E credits, and a ruling that funds must be released."},
+    {"at": "00:33:56", "title": "Keeping coal plants open", "summary": "The hosts say an order to retain unprofitable coal plants raises costs and may not survive market law."},
+    {"at": "00:37:47", "title": "Is data center demand deflating", "summary": "Microsoft's pullback prompts a dispute over whether forecasts are falling or were always inflated."},
+    {"at": "00:46:16", "title": "Abundance and permitting", "summary": "The hosts blame implementation capacity and caution more than missing statutes."}
+  ],
+  "claims": [
+    {"text": "EIA projected in March 2025 that wind, solar and batteries would make up 93% of new US generating capacity in 2025, up from 81% in 2024.", "kind": "number", "speaker": "Stephen Lacey", "at": "00:04:06", "quote": "EIA projected that 93% of all new capacity on the grid will come from wind, solar and batteries", "concepts": ["Battery Energy Storage System", "Onshore Wind Power"], "confidence": "high"},
+    {"text": "Wood Mackenzie cut its five-year US wind forecast by 40% in early 2025.", "kind": "number", "speaker": "Stephen Lacey", "at": "00:04:06", "quote": "downgraded its 5-year win forecast by 40%", "concepts": ["Onshore Wind Power", "Offshore Wind Power"], "confidence": "medium"},
+    {"text": "Between January and April 2025, investor interest moved from utility-scale solar and storage toward distributed generation, which was seen as more certain under changing federal policy.", "kind": "fact", "speaker": "Jigar Shah", "at": "00:06:58", "quote": "there's just going to be a lot more certainty around doing distributed generation than there will be utility scale projects", "concepts": ["Behind-the-Meter Solar", "Distributed Energy Resource"], "confidence": "medium"},
+    {"text": "Commercial rooftop solar competes with the utility's retail tariff, not the wholesale price, so with daytime use and batteries that cut demand charges it can work even without net metering.", "kind": "mechanism", "speaker": "Jigar Shah", "at": "00:08:58", "quote": "the price to beat is the tariff from the utility", "concepts": ["Behind-the-Meter Solar", "Net Energy Metering", "Retail Demand Charge"], "confidence": "high"},
+    {"text": "Commercial electricity customers in 2025 treated onsite generation as a hedge, with many assuming that their rates would rise about 10% a year for the next four years.", "kind": "opinion", "speaker": "Jigar Shah", "at": "00:08:58", "quote": "people are just assuming that their rates are going to go up by 10% every single year for the next four years", "concepts": ["Behind-the-Meter Generation", "Energy Affordability"], "confidence": "low"},
+    {"text": "The two groups most exposed to 2025 US policy risk are capital-intensive project developers that count on tax credits and pre-revenue start-ups that depended on federal grants to prove their technology.", "kind": "opinion", "speaker": "Katherine Hamilton", "at": "00:10:07", "quote": "the folks that depended on grants and programs coming out of the federal government", "concepts": ["Investment Tax Credit", "First-of-a-Kind Plant"], "confidence": "medium"},
+    {"text": "A part that is only 1% of project cost can still upset a clean energy budget when it carries a 145% tariff, because the uncertainty covers the whole bill of materials and not only panels and cells.", "kind": "mechanism", "speaker": "Jigar Shah", "at": "00:12:08", "quote": "maybe it's only 1% of my cost, but if it's got 145% tariff on it, then that is another piece of it", "concepts": ["Tariff Stacking"], "confidence": "medium"},
+    {"text": "Shah warned in April 2025 that tariffs on China could exhaust US transformer stocks by June or July, leaving few spares for hurricane repairs. He gave no source for China being the main supplier.", "kind": "forecast", "speaker": "Jigar Shah", "at": "00:12:08", "quote": "Maybe we'll be out of transformers in this country by June or July", "concepts": ["Transformer Lead Time"], "confidence": "low"},
+    {"text": "Utilities turned to virtual power plants in 2025 with some reluctance, because these programs rely on software and devices already in the country and are the one capacity option within their own control.", "kind": "opinion", "speaker": "Jigar Shah", "at": "00:16:09", "quote": "we really don't want to do this but I feel like it's the only thing that we can do right now", "concepts": ["Virtual Power Plant", "Grid-Enhancing Technology"], "confidence": "medium"},
+    {"text": "Some US utilities still lack the software to manage distributed resources: Shah says Pepco ran its virtual power plant program by email and phone in 2025.", "kind": "fact", "speaker": "Jigar Shah", "at": "00:17:47", "quote": "when they deploy uh VPPs they do it by email or by phone call", "concepts": ["Virtual Power Plant", "DER Aggregation"], "confidence": "medium"},
+    {"text": "New home batteries were being installed for about $400/kWh in April 2025 against about $1,000/kWh for a Tesla Powerwall, so doubling the roughly $75/kWh cell cost through tariffs would not erase the advantage.", "kind": "number", "speaker": "Jigar Shah", "at": "00:19:47", "quote": "are at like $400 a kilowatt hour deployed", "concepts": ["Behind-the-Meter Storage"], "confidence": "medium"},
+    {"text": "Hedge funds and similar owners held 7 to 10 GW of unused gas generators in 2025, enough to lift US gas additions in 2026 but only to cut the clean share of new capacity from about 91% to 81%.", "kind": "forecast", "speaker": "Jigar Shah", "at": "00:20:48", "quote": "seven or 10 gigawatts worth of natural gas generators that are in these hedge funds", "concepts": ["Combustion Turbine", "Combined-Cycle Gas Turbine"], "confidence": "medium"},
+    {"text": "In April 2025 the technology-neutral credit (48E) and the manufacturing credit (45X) had the broadest support in Congress, with 21 House Republicans and four Republican senators on letters against wholesale repeal.", "kind": "fact", "speaker": "Katherine Hamilton", "at": "00:22:50", "quote": "48E, so the techneutral credit, and then um 45X, which is the, you know, advanced manufacturing credit", "concepts": ["Technology-Neutral Clean Electricity Credit"], "confidence": "high"},
+    {"text": "An April 2025 executive order told the Energy Department to set one method for judging reserve margins in every US region and to use it to keep power plants open, which would override existing regional reliability processes.", "kind": "fact", "speaker": "Stephen Lacey", "at": "00:33:56", "quote": "it tasks DOE with creating a uniform methodology for analyzing current and anticipated reserve margins", "concepts": ["Planning Reserve Margin", "Stay-Open Order", "Retirement Deferral"], "confidence": "high"},
+    {"text": "Some regulated utilities already make customers pay above-market prices to keep coal plants running, so federal orders to retain more coal plants would raise bills and draw attention to that cost.", "kind": "opinion", "speaker": "Jigar Shah", "at": "00:37:47", "quote": "Southern Company and others are basically forcing their customers to pay above market prices to keep these things going", "concepts": ["Planned Coal Retirement", "Energy Affordability"], "confidence": "medium"},
+    {"text": "Forecasts of 60 to 80 GW of new US data center load were always too high, and about 25 GW by 2030 is the realistic figure.", "kind": "forecast", "speaker": "Jigar Shah", "at": "00:41:09", "quote": "all of the craziness around 60,000 80,000 megawatts of new load was all always wrong and we were talking about 25,000 megawatts by 2030", "concepts": ["Data Center", "Long-Term Load Forecast", "Speculative Load"], "confidence": "medium"},
+    {"text": "Developers were testing networks of 100 kW edge data centers, each paired with a 100 kW battery, at about 10% more cost than central campuses but with easier permitting and grid connection.", "kind": "fact", "speaker": "Jigar Shah", "at": "00:41:09", "quote": "it's only about you know 10% more expensive than the central data centers but so much easier to permit", "concepts": ["Flexible Data Center", "Load Flexibility"], "confidence": "medium"},
+    {"text": "Microsoft's early 2025 cancellations reflected normal selection among many candidate data center sites, not a retreat from demand; it kept its $80 billion spending plan for the year.", "kind": "opinion", "speaker": "Jigar Shah", "at": "00:43:09", "quote": "they were always planning on picking winners and losers", "concepts": ["Speculative Load", "Data Center"], "confidence": "medium"},
+    {"text": "US energy policy is limited less by missing statutes than by implementation: agencies lost the staff who would run programs, and officials tend to study a new case for a year instead of approving it.", "kind": "opinion", "speaker": "Jigar Shah", "at": "00:48:34", "quote": "I actually don't think we need a lot of new laws", "concepts": [], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Wind, solar and battery share of new US capacity projected for 2025", "value": "93", "unit": "percent", "as_of": "2025", "region": "United States", "speaker": "Stephen Lacey", "at": "00:04:06"},
+    {"metric": "Wind, solar and battery share of new US capacity in 2024", "value": "81", "unit": "percent", "as_of": "2024", "region": "United States", "speaker": "Stephen Lacey", "at": "00:04:06"},
+    {"metric": "Distributed generation platforms for sale", "value": "9", "unit": "platforms", "as_of": "2025-04", "region": "United States", "speaker": "Jigar Shah", "at": "00:06:58"},
+    {"metric": "Battery cell cost, before tariffs", "value": "75", "unit": "$/kWh", "as_of": "2025-04", "region": "United States", "speaker": "Jigar Shah", "at": "00:17:47"},
+    {"metric": "Installed cost of a Tesla Powerwall", "value": "1,000", "unit": "$/kWh", "as_of": "2025-04", "region": "United States", "speaker": "Jigar Shah", "at": "00:19:47"},
+    {"metric": "Installed cost of newer home batteries", "value": "400", "unit": "$/kWh", "as_of": "2025-04", "region": "United States", "speaker": "Jigar Shah", "at": "00:19:47"},
+    {"metric": "Share of Americans with backup power at home", "value": "15", "unit": "percent", "as_of": "2025", "region": "United States", "speaker": "Jigar Shah", "at": "00:19:47"},
+    {"metric": "Unused gas generators held by hedge funds", "value": "7 to 10", "unit": "GW", "as_of": "2025-04", "region": "United States", "speaker": "Jigar Shah", "at": "00:20:48"},
+    {"metric": "Data center capacity Microsoft abandoned, per TD Cowen", "value": "about 2", "unit": "GW", "as_of": "2025", "region": "Global", "speaker": "Stephen Lacey", "at": "00:38:47"},
+    {"metric": "Microsoft infrastructure spending plan for the year", "value": "80", "unit": "$ billion", "as_of": "2025", "region": "Global", "speaker": "Stephen Lacey", "at": "00:43:09"}
+  ],
+  "mental_models": [
+    {"name": "Ask which price the project has to beat", "explanation": "A utility-scale project competes with wholesale prices and depends on tax credits, trade rules and interconnection. An onsite project competes with the customer's retail tariff. When federal policy is volatile and retail rates rise, the second benchmark is the steadier one.", "speaker": "Jigar Shah", "at": "00:08:58"},
+    {"name": "Statements are not signals without staff", "explanation": "To judge whether a policy will happen, look past the order or bill to who has the checklist, who is in charge of it and whether the agency still employs the people to carry it out.", "speaker": "Jigar Shah", "at": "00:52:36"}
+  ],
+  "predictions": [
+    {"text": "The clean share of new US capacity will be about 91% in 2025 and about 81% in 2026, when a batch of gas plants comes online.", "speaker": "Jigar Shah", "at": "00:20:48", "quote": "reduce clean energy deployment from 91% to like 81%", "deadline": "2026-12-31"},
+    {"text": "New US data center load will total about 25 GW by 2030.", "speaker": "Jigar Shah", "at": "00:41:09", "quote": "we were talking about 25,000 megawatts by 2030 and I'm sticking to that number", "deadline": "2030-12-31"},
+    {"text": "Columbus, Ohio will have more electric load than New York City by the end of the 2020s.", "speaker": "Jigar Shah", "at": "00:41:09", "quote": "it looks like Columbus Ohio by the end of the decade will have a greater load than all of New York City", "deadline": "2030-12-31"},
+    {"text": "Distributed batteries will be a clear winner under the second Trump administration.", "speaker": "Jigar Shah", "at": "00:17:47", "quote": "I think distributed batteries are going to be a clear winner", "deadline": "2029-01"}
+  ],
+  "disagreements": [
+    {"topic": "Whether data center demand was deflating in April 2025", "position": "Nothing is deflating: the largest forecasts were never realistic, and cancellations are ordinary site selection.", "against": "Stephen Lacey, who argues that tariffs, efficient models and Microsoft's pullback call the boom into question", "speaker": "Jigar Shah", "at": "00:41:09"},
+    {"topic": "The mood of the clean energy industry", "position": "Companies are pragmatic and determined to defend their investments, not panicking.", "against": "Stephen Lacey, who reports that people in the industry are totally freaked out", "speaker": "Katherine Hamilton", "at": "00:05:46"},
+    {"topic": "Whether keeping coal plants open makes energy affordable", "position": "Coal plants are among the most expensive and least efficient plants, so keeping them open raises rates.", "against": "The Trump administration's April 2025 order to retain coal plants for reliability and affordability", "speaker": "Katherine Hamilton", "at": "00:20:48"}
+  ],
+  "concepts": ["Distributed Energy Resource", "Behind-the-Meter Solar", "Behind-the-Meter Storage", "Behind-the-Meter Generation", "Virtual Power Plant", "DER Aggregation", "Grid-Enhancing Technology", "Net Energy Metering", "Retail Demand Charge", "Tariff Stacking", "Transformer Lead Time", "Investment Tax Credit", "Technology-Neutral Clean Electricity Credit", "Stay-Open Order", "Retirement Deferral", "Planned Coal Retirement", "Planning Reserve Margin", "Data Center", "Long-Term Load Forecast", "Speculative Load", "Flexible Data Center", "Energy Affordability"],
+  "new_concepts": [
+    {"name": "Transformer Lead Time", "definition": "The time between ordering a power transformer and receiving it, used as a measure of how tight grid equipment supply is and as a constraint on energizing new load, generation and substations.", "aliases": ["transformer shortage", "transformer backlog", "transformer supply constraint"]}
+  ],
+  "entities": [
+    {"name": "Jigar Shah", "kind": "person"},
+    {"name": "Katherine Hamilton", "kind": "person"},
+    {"name": "Stephen Lacey", "kind": "person"},
+    {"name": "Inflation Reduction Act", "kind": "law"},
+    {"name": "Advanced Manufacturing Production Credit", "kind": "law"},
+    {"name": "Executive Order 14262", "kind": "law"},
+    {"name": "National Energy Dominance Council", "kind": "agency"},
+    {"name": "Energy Information Administration", "kind": "agency"},
+    {"name": "Base Power", "kind": "company"},
+    {"name": "Tesla", "kind": "company"},
+    {"name": "Microsoft", "kind": "company"},
+    {"name": "Southern Company", "kind": "company"},
+    {"name": "National Environmental Policy Act", "kind": "law"}
+  ],
+  "references": [
+    {"kind": "book", "title": "Abundance", "author": "Ezra Klein and Derek Thompson", "at": "00:46:16"},
+    {"kind": "report", "title": "Report on utilities running uneconomic coal plants", "author": "Joe Daniel, Union of Concerned Scientists", "at": "00:35:57"},
+    {"kind": "paper", "title": "Paper on flexible data center load and grid headroom", "author": "Tyler Norris", "at": "00:41:09"}
+  ],
+  "open_questions": [
+    "What was the actual clean share of new US capacity in 2025, and is 2026 tracking to the 81% that Shah expected?",
+    "Did distributed solar and storage grow faster than utility-scale projects after April 2025?",
+    "Did tariffs reduce US transformer stocks in mid 2025, and which countries supply most units?",
+    "Is new data center load on course for about 25 GW by 2030 or for the higher forecasts Shah rejected?"
+  ]
+}

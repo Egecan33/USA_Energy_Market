@@ -1,0 +1,432 @@
+{
+  "episode_id": "energy-capital-2026-04-22-transmission-takes-a-decade-load-doesn",
+  "one_liner": "Small Texas developer Raina Hornaday explains why she moved to batteries under 10 MW: they skip ERCOT's full interconnection studies while transmission and an overloaded queue hold larger projects back.",
+  "summary": "Micalah Spenrath interviews Raina Hornaday, founder of Caprock Renewables and Fortress Microgrid, who has developed wind and solar in Texas and New Mexico for more than 20 years. Hornaday began with utility-scale solar of 150, 200 and 300 MW, choosing sites from nodal price data and available land, and one 300 MW project needed a new substation that took two years to build. She now concentrates on projects under 10 MW because they avoid ERCOT's full interconnection study process. The queue, she says, held 432 GW of generation requests at the end of 2025 and has outgrown the process. Small projects have their own delays. Many municipal utilities and co-ops have never hosted a battery, have no standard procedure, and wait for state rulemaking, while experienced utility engineers are being hired away by private companies. On policy, she expects bills like SB 819, which would have added siting rules for renewables and failed in 2025, to return, and she names tariffs as a direct shock to equipment prices. The end of Chapter 313 school tax agreements removed a large part of project economics. She sees the December 2025 launch of real-time co-optimization plus batteries as a tailwind for storage, and says batteries added since Winter Storm Uri have calmed price volatility while transmission catches up. Battery projects are still canceled over local permits, fire safety concerns, financing and supply chains. Her outlook is for more localized generation, solar paired with storage, and microgrids in the Permian Basin and at data centers. Much of the conversation is about landowner relations, sheep grazing under panels and education.",
+  "why_it_matters": "It is a developer's account of why distributed storage under 10 MW is growing in Texas: the size threshold is a way around the queue, not a technology preference. It also flags two soft constraints that rarely show up in queue data, missing local procedures and the loss of utility engineers. The evidence is anecdotal and comes from someone who sells these projects.",
+  "signal": 2,
+  "pillars": [
+    "transmission-interconnection",
+    "storage-flexibility",
+    "project-finance-development",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Raina Hornaday",
+      "role": "Founder and co-owner",
+      "org": "Caprock Renewables and Fortress Microgrid"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0002",
+      "title": "From family farm to developer",
+      "summary": "Hornaday traces Caprock from a met tower on a New Mexico farm to utility-scale solar in Texas."
+    },
+    {
+      "at": "p0006",
+      "title": "Site selection and landowners",
+      "summary": "Nodal prices, substations and land set the sites; landowners value steady income that keeps land in the family."
+    },
+    {
+      "at": "p0013",
+      "title": "A small developer under changing policy",
+      "summary": "Small firms carry fewer commitments and can switch to custom projects as tax credits end."
+    },
+    {
+      "at": "p0021",
+      "title": "Agrivoltaics as an industry",
+      "summary": "Grazing sheep under solar has become a business with local jobs."
+    },
+    {
+      "at": "p0023",
+      "title": "Interconnection bottlenecks",
+      "summary": "The ERCOT queue has outgrown its process, and small projects face untested local utilities and lost expertise."
+    },
+    {
+      "at": "p0028",
+      "title": "Bills, tariffs and storage tailwinds",
+      "summary": "Failed siting bills may return and tariffs disrupt orders, while co-optimization helps batteries."
+    },
+    {
+      "at": "p0034",
+      "title": "Schools and the end of Chapter 313",
+      "summary": "School tax agreements once carried project economics; their end weakened a local link."
+    },
+    {
+      "at": "p0041",
+      "title": "Battery economics and cancellations",
+      "summary": "Batteries fill the gap before transmission arrives but fall to permits, financing and late technical findings."
+    },
+    {
+      "at": "p0048",
+      "title": "What Texas needs next",
+      "summary": "More distributed generation, co-located solar and storage, and microgrids near load."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Hornaday picks Texas solar sites from nodal price data and substation locations first, then from where land is available and landowners are willing.",
+      "kind": "mechanism",
+      "speaker": "Raina Hornaday",
+      "at": "p0006",
+      "quote": "our site selection for our projects is fully based on nodal data of where the best prices are for projects and substations",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Site Control",
+        "Pricing Node"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A 300 MW solar project in Texas that Hornaday developed needed a new substation, and construction took two full years.",
+      "kind": "fact",
+      "speaker": "Raina Hornaday",
+      "at": "p0006",
+      "quote": "The 300 megawatt project, we had to build a new substation. So it took two full years of construction on that.",
+      "concepts": [
+        "Network Upgrade",
+        "Generator Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "About 97% of Texas land is privately held, which lets landowners host solar at their own choice and is one driver of utility-scale solar in the state.",
+      "kind": "fact",
+      "speaker": "Raina Hornaday",
+      "at": "p0011",
+      "quote": "97 % of the land is privately held so landowners can do what they want to do with their land",
+      "concepts": [
+        "Site Control"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's queue held 432 GW of generation requests at the end of 2025, a volume that, as Hornaday recalls it, someone at ERCOT said has outgrown the interconnection process.",
+      "kind": "number",
+      "speaker": "Raina Hornaday",
+      "at": "p0023",
+      "quote": "at end of 2025, there was 432 gigawatts of generation request",
+      "concepts": [
+        "Interconnection Queue",
+        "Generator Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Projects under 10 MW in ERCOT avoid the full interconnection studies, which is why Hornaday moved to small batteries and solar.",
+      "kind": "mechanism",
+      "speaker": "Raina Hornaday",
+      "at": "p0023",
+      "quote": "we do sub 10 megawatt projects for battery storage and a couple solar, but the reason we did that is just because you don’t have to do all the interconnection, the full studies",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Generator Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Small battery projects in Texas still move slowly because many municipal utilities and co-ops have never hosted one and hold decisions until state rulemaking is clear.",
+      "kind": "mechanism",
+      "speaker": "Raina Hornaday",
+      "at": "p0023",
+      "quote": "a lot of places that we go to do projects, it’ll be the first project for this municipality or co-ops",
+      "concepts": [
+        "Electric Cooperative",
+        "Public Power Utility",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas municipal utilities and co-ops are losing experienced engineers and managers to private companies, which removes system knowledge and slows distributed project approvals.",
+      "kind": "mechanism",
+      "speaker": "Raina Hornaday",
+      "at": "p0024",
+      "quote": "a lot of the leaders of the utilities and munis and co-ops are the talents getting picked off and hired off",
+      "concepts": [
+        "Public Power Utility",
+        "Electric Cooperative"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "There is no standard operating procedure for siting battery storage across Texas co-ops and small communities, so each project starts the approval discussion from zero.",
+      "kind": "fact",
+      "speaker": "Raina Hornaday",
+      "at": "p0018",
+      "quote": "I go to these co-ops and small communities and there’s not a standard operating procedure for these",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Tariffs hit Texas renewable developers as a direct price shock on equipment already ordered or in transit, alongside the fear that failed siting bills such as SB 819 will come back.",
+      "kind": "mechanism",
+      "speaker": "Raina Hornaday",
+      "at": "p0028",
+      "quote": "When you have orders coming and then all of a sudden the price is completely different",
+      "concepts": [
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT's real-time co-optimization plus batteries, launched in December 2025, is a tailwind for storage projects in Hornaday's view.",
+      "kind": "opinion",
+      "speaker": "Raina Hornaday",
+      "at": "p0028",
+      "quote": "the real time co-optimization plus batteries that launched in December 2025, that really has given storage a lot of, you know, it’s a tailwind for storage",
+      "concepts": [
+        "Real-Time Co-Optimization",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Chapter 313 agreements, which gave Texas renewable projects school tax advantages, were a large part of project economics until the program was voted out, which Hornaday recalls as about three years before this 2026 interview.",
+      "kind": "fact",
+      "speaker": "Raina Hornaday",
+      "at": "p0036",
+      "quote": "that’s 313, which was such a big part of the economics of our projects",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries are acting as a stopgap for slow transmission in ERCOT because they can be installed quickly and let the grid use more of the energy already connected.",
+      "kind": "mechanism",
+      "speaker": "Raina Hornaday",
+      "at": "p0043",
+      "quote": "batteries have really become the stop gap that is needed",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Transmission Congestion",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery storage in ERCOT doubled again in 2025, while population growth and Permian Basin electrification keep raising demand faster than transmission can be built.",
+      "kind": "number",
+      "speaker": "Raina Hornaday",
+      "at": "p0043",
+      "quote": "battery storage doubled in ERCOT last year again",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries added in ERCOT since Winter Storm Uri have reduced price volatility, and that volatility was itself a large part of getting storage projects financed.",
+      "kind": "mechanism",
+      "speaker": "Raina Hornaday",
+      "at": "p0043",
+      "quote": "we just haven’t had the volatility in pricing, which is a big part of getting these projects financed",
+      "concepts": [
+        "Battery Cannibalization",
+        "Energy Arbitrage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas battery projects are canceled for failed local permits, fire safety and noise concerns, changed financing, supply chain problems and technical faults found late in development.",
+      "kind": "mechanism",
+      "speaker": "Raina Hornaday",
+      "at": "p0046",
+      "quote": "some projects have been canceled due to inability to secure permitting",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Project Realization",
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Generation requests in the ERCOT interconnection queue",
+      "value": "432",
+      "unit": "GW",
+      "as_of": "2025-12",
+      "region": "ERCOT",
+      "speaker": "Raina Hornaday",
+      "at": "p0023"
+    },
+    {
+      "metric": "New large load requests to ERCOT in 2025, stated without a unit; the show notes say gigawatts",
+      "value": "225",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Raina Hornaday",
+      "at": "p0023"
+    },
+    {
+      "metric": "Share of Texas land that is privately held",
+      "value": "97",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Texas",
+      "speaker": "Raina Hornaday",
+      "at": "p0011"
+    },
+    {
+      "metric": "Size below which Hornaday avoids full ERCOT interconnection studies",
+      "value": "10",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Raina Hornaday",
+      "at": "p0023"
+    },
+    {
+      "metric": "Construction time for a 300 MW solar project with a new substation",
+      "value": "2",
+      "unit": "years",
+      "as_of": null,
+      "region": "Texas",
+      "speaker": "Raina Hornaday",
+      "at": "p0006"
+    },
+    {
+      "metric": "Growth of battery storage in ERCOT during 2025",
+      "value": "doubled",
+      "unit": null,
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Raina Hornaday",
+      "at": "p0043"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Size a project to the study threshold",
+      "explanation": "When the queue is the bottleneck, the regulatory size cutoff becomes a design input. A developer gives up scale to stay under the threshold that triggers full studies, and gains time that is worth more than the lost scale.",
+      "speaker": "Raina Hornaday",
+      "at": "p0023"
+    },
+    {
+      "name": "Energization of land",
+      "explanation": "Landowners and buyers now start from a parcel and ask how much energy value it can carry, whether solar, batteries or a data center, instead of starting from a project and looking for a parcel.",
+      "speaker": "Raina Hornaday",
+      "at": "p0013"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Bills like SB 819, which would add siting restrictions on Texas renewables, will probably be filed again in the 2027 legislative session.",
+      "speaker": "Raina Hornaday",
+      "at": "p0028",
+      "quote": "we kind of know that they’re not buried. They’re probably coming back",
+      "deadline": "2027-06-30"
+    },
+    {
+      "text": "Texas will adopt some standardized policy for battery storage siting, with movement in the 2027 legislative session.",
+      "speaker": "Raina Hornaday",
+      "at": "p0019",
+      "quote": "I think we’ll see it a lot in the next session is just we’ll have some standardized policy for projects",
+      "deadline": "2027-06-30"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Community opposition to battery storage in Texas",
+      "position": "Opposition mostly comes from a misunderstanding of how batteries earn money and serve the local grid, and it eases when developers explain it.",
+      "against": "Local residents who believe a battery takes their energy without paying for it",
+      "speaker": "Raina Hornaday",
+      "at": "p0028"
+    }
+  ],
+  "concepts": [
+    "Locational Marginal Pricing",
+    "Pricing Node",
+    "Site Control",
+    "Network Upgrade",
+    "Generator Interconnection",
+    "Interconnection Queue",
+    "Distributed Energy Resource",
+    "Speed to Power",
+    "Electric Cooperative",
+    "Public Power Utility",
+    "Battery Energy Storage System",
+    "Real-Time Co-Optimization",
+    "Battery Cannibalization",
+    "Behind-the-Meter Generation",
+    "Co-Located Storage",
+    "Energy-Only Market",
+    "Large Load",
+    "Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Agrivoltaics",
+      "definition": "Using the same land for solar generation and farming, for example grazing sheep or growing crops between and under the panels.",
+      "aliases": [
+        "dual-use solar",
+        "solar grazing"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Permian Basin",
+      "kind": "market"
+    },
+    {
+      "name": "Caprock Renewables",
+      "kind": "company"
+    },
+    {
+      "name": "Fortress Microgrid",
+      "kind": "company"
+    },
+    {
+      "name": "American Farmland Trust",
+      "kind": "organization"
+    },
+    {
+      "name": "Raina Hornaday",
+      "kind": "person"
+    },
+    {
+      "name": "Micalah Spenrath",
+      "kind": "person"
+    },
+    {
+      "name": "Texas Senate Bill 819",
+      "kind": "law"
+    },
+    {
+      "name": "Texas Tax Code Chapter 313",
+      "kind": "law"
+    },
+    {
+      "name": "ERCOT RTC+B Go-Live",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Joshua Rhodes's papers on the economic value of renewable energy to rural Texas",
+      "author": "Joshua Rhodes",
+      "at": "p0031"
+    }
+  ],
+  "open_questions": [
+    "How much of ERCOT's new storage is under 10 MW because of the study threshold, and would it be larger without it?",
+    "Do lower price spreads after the battery build-out make sub-10 MW projects unfinanceable without contracts?",
+    "Will the 2027 Texas legislature set a statewide standard for battery siting or leave it to cities and co-ops?"
+  ]
+}

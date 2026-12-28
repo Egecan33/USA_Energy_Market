@@ -1,0 +1,633 @@
+{
+  "episode_id": "open-circuit-2026-02-06-is-this-geothermals-breakout-moment",
+  "one_liner": "Fervo's coming IPO tests whether careful engineering is enough: Jigar Shah says geothermal needs 5 GW by 2030 and faster capital recycling, while Caroline Golin warns that Google's early money was no market signal.",
+  "summary": "The hosts use Fervo Energy's planned IPO to ask whether next generation geothermal has become ordinary, financeable infrastructure. Jigar Shah admires the company but says its habit of finishing one project and then learning from it may miss the moment. The DOE liftoff work he oversaw found the sector needs about 5 GW by 2030, at $30 billion or more, to move from triple digit to double digit prices per MWh, while Fervo's IPO mainly funds its first 400 MW. Infrastructure buyers such as Brookfield will take a project only after about a year of operation, he thinks, and every earlier milestone they accept frees equity for the next one. That is why he wants a louder story. Caroline Golin, who worked on Google's investment, explains why it should not be read as market proof: Google paid internal premiums to decarbonize its load grid by grid, and the deal became a capacity purchase only later, through the Clean Transition Tariff with NV Energy. The hosts then compare Sage, which stores pressure underground and has handed execution to Ormat, with Fervo's baseload approach. Shah claims DOE created the enthusiasm on purpose and could have done the same for hydropower. The last part covers a Science paper by Emily Grubert and Joshua Lappin on shrinking fossil fuel systems. Shah argues for destroying demand instead of blocking supply, Golin says US gas producers would export instead of disappearing, and both end by favoring weatherization and other plain demand side measures.",
+  "why_it_matters": "It describes the financing step that decides how fast geothermal grows: the milestone at which cheap infrastructure capital agrees to buy a project. It also gives an insider's reading of hyperscaler deals, which paid for decarbonization and learning, so their prices should not be taken as a market signal. The fossil decline segment is a useful warning that gas networks and refineries have minimum viable volumes.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "project-finance-development",
+    "natural-gas",
+    "demand-load-growth",
+    "federal-policy-tax"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:05:14",
+      "title": "Fervo's IPO and the scale target",
+      "summary": "Shah sets the first 400 MW against the 5 GW and $30 billion the sector needs by 2030."
+    },
+    {
+      "at": "00:11:41",
+      "title": "Discipline against narrative",
+      "summary": "Shah says nuclear and gas equipment companies are rewarded for bold stories while geothermal is held to a stricter standard."
+    },
+    {
+      "at": "00:17:18",
+      "title": "When infrastructure money will buy",
+      "summary": "The milestone at which a buyer takes over a project sets how fast a developer can recycle capital."
+    },
+    {
+      "at": "00:21:36",
+      "title": "What Google's investment meant",
+      "summary": "Golin explains the 24/7 carbon accounting behind the deal and the later Clean Transition Tariff."
+    },
+    {
+      "at": "00:36:52",
+      "title": "Sage, Ormat and Meta",
+      "summary": "Pressure storage in Texas, licensing technology to an operator, and capacity on stressed grids."
+    },
+    {
+      "at": "00:42:15",
+      "title": "Who made the hype",
+      "summary": "Shah credits DOE's liftoff report and says hydropower had equal potential but no story."
+    },
+    {
+      "at": "00:49:52",
+      "title": "The administration and the risk of fizzling",
+      "summary": "Political support helps, but unpredictable decisions and warrant demands chill investment."
+    },
+    {
+      "at": "00:55:04",
+      "title": "How fossil systems shrink",
+      "summary": "A Science paper argues that fossil networks hit thresholds and break when demand falls."
+    },
+    {
+      "at": "01:08:27",
+      "title": "Demand side policy",
+      "summary": "Weatherization, appliances and on-meter finance as the cheaper way to manage decline."
+    }
+  ],
+  "claims": [
+    {
+      "text": "DOE's liftoff analysis found that US geothermal needs about 5,000 MW built by 2030, costing at least $30 billion, to bring costs down; the Fervo IPO as described in early 2026 is on track to complete the first 400 MW.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:06:19",
+      "quote": "you had to build 5,000 megawatts of geothermal by 2030, which would cost at least 30 billion dollars worth of CapEx",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power purchase agreement prices for next generation geothermal were above $100/MWh in early 2026, and Shah doubts that hyperscalers will still pay that much in 2030 or 2031.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:07:25",
+      "quote": "right now, the prices are above 100 a megawatt-hour",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Power Purchase Agreement",
+        "Clean Firm Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Infrastructure buyers such as Brookfield will not buy a next generation geothermal project at PPA signing. In Shah's view they wait until it has produced power for about a year, which ties up the developer's equity.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:18:21",
+      "quote": "right now, my sense is that it's gonna be at a year after the project is completed and producing power",
+      "concepts": [
+        "Asset Recycling",
+        "Project Finance",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A geothermal developer's growth depends on how early buyers take over its projects. If the sale moves from a year after operation to commercial operation, then to completed drilling, the same equity funds more projects.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:19:33",
+      "quote": "The faster that money that they've raised gets spun into the next project, the more projects they can build",
+      "concepts": [
+        "Asset Recycling",
+        "Commercial Operation Date"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "For a drilled geothermal project most of the risk ends once the well is proven, because the surface power plant is routine work that an established contractor can build.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:18:21",
+      "quote": "before the plant on top gets built, because that's actually really easy stuff, and you can just hire Bechtel or somebody to do that",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "Engineering Procurement and Construction Contract"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah puts US conventional geothermal potential at about 40 GW, reachable with better exploration, and enhanced geothermal at hundreds of gigawatts in the long run.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:11:41",
+      "quote": "there's like 40 gigawatts of traditional geothermal that we think we can build",
+      "concepts": [
+        "Hydrothermal Geothermal Power",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google chose Fervo from its 24/7 carbon accounting, which asked what each grid needed for full decarbonization: nuclear in the Southeast and geothermal in the West. The money came from an internal budget allowed to pay above market rates.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:23:01",
+      "quote": "we had a budget where we could pay a premium amount against what would be, you know, a market rate",
+      "concepts": [
+        "Hourly Matching",
+        "Clean Firm Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Google's first investments in 24/7 technologies such as Fervo and Kairos were not tested the way private equity or public investors would test them, so other buyers should not treat them as proof of a replicable market.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:25:11",
+      "quote": "Google's in initial investments in 24-7 technologies are not held to the same scrutiny as private equity investments",
+      "concepts": [
+        "Hyperscale Data Center",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Google's Fervo deal began as a decarbonization purchase. It became a capacity purchase only with the Clean Transition Tariff in Nevada, which passed the new capacity through the utility with a contract for differences on the existing tariff.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:29:46",
+      "quote": "it was the first time we were able to sleeve capacity and sort of a contract for differences on your existing tariff",
+      "concepts": [
+        "Large Load Tariff",
+        "Contract for Differences"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Sage Geosystems' original business was closer to long-duration storage than to power generation: push pressure underground when Texas prices are negative, then release it as power when prices are high, with geothermal heat adding energy.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:36:52",
+      "quote": "when the Texas market has negatively priced power, we can put pressure down into the ground, and then we can bring that pressure back out as power",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Negative Pricing",
+        "Energy Arbitrage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A clean energy company with proven technology can grow faster by handing deployment to an experienced operator, as Sage did with Ormat, because the operator brings low cost capital the startup cannot reach.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:37:55",
+      "quote": "you find an extraordinary operator like Ormat and say, you take it to the next level and you have access to very low cost capital",
+      "concepts": [
+        "Enhanced Geothermal System",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fervo and Sage serve different needs in a portfolio: Fervo offers new round-the-clock supply that could sit beside a load or off the grid, while Sage's flexible output creates capacity on a grid that is already stressed.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:39:02",
+      "quote": "I can arbitrage, I can create capacity on the system, I can integrate into a grid that's already stressed",
+      "concepts": [
+        "Clean Firm Power",
+        "Co-Location",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah, who ran DOE's loan office, says the department deliberately created the geothermal enthusiasm through its liftoff report and could have done the same for hydropower, where he thinks upgraded turbines could double US output.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:42:15",
+      "quote": "we manufactured out of whole cloth this entire hype cycle around geothermal at the Department of Energy",
+      "concepts": [
+        "Conventional Hydropower",
+        "Hydropower Relicensing"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Hype has a practical job in large organizations: the people who want bold energy projects sit several levels below the decision maker, whose default answer is no unless the idea is already being discussed in public.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:49:52",
+      "quote": "that hype cycle is essential to getting it there, you don't get the yeses",
+      "concepts": [
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Zanskar has used machine learning to find about 10,000 MW of promising hydrothermal resources that an operator such as Ormat could drill, on research first funded by the National Science Foundation and DOE.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:51:56",
+      "quote": "They've already found 10,000 megawatts of extraordinary deposits of hydrology",
+      "concepts": [
+        "Hydrothermal Geothermal Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "After buying Calpine, Constellation said new geothermal techniques could add more than 600 MW at the geothermal plants it acquired.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:53:02",
+      "quote": "there's like over 600 megawatts of enhancements that they could make to their existing geothermal facilities",
+      "concepts": [
+        "Hydrothermal Geothermal Power",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The threat to geothermal is speed, not technical failure: there are about five years to build significant capacity, and once gas pipelines are built for new load they lock in that solution.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:55:04",
+      "quote": "once you build the pipelines for some of this capacity, that sort of locks you into some solution sets",
+      "concepts": [
+        "Speed to Power",
+        "Load Growth",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fossil fuel systems do not shrink smoothly: refineries cannot run below certain utilization levels, gas pipelines keep their fixed costs as customers leave, and coal plants and mines fall together.",
+      "kind": "mechanism",
+      "speaker": "Stephen Lacey",
+      "at": "00:56:07",
+      "quote": "refineries, for example, can't operate below certain utilization levels. Gas pipelines have fixed costs, even as customers potentially leave",
+      "concepts": [
+        "Refinery Utilization",
+        "Stranded Cost",
+        "Demand Destruction"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Managed decline of oil works through lower demand and lower prices. Blocking pipelines and drilling raises prices, which makes the remaining producers more profitable and turns consumers against the transition.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:57:09",
+      "quote": "the way to shut them down in a managed decline fashion is to reduce the cost of oil, not increase the cost of oil",
+      "concepts": [
+        "Demand Destruction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Restricting gas use in the United States would move the industry's growth abroad through LNG exports to Europe, Africa and Asia; it would not end production.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "01:01:55",
+      "quote": "it is false to say that the gas industry doesn't have other options",
+      "concepts": [
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Proven household measures such as insulation, weatherization and efficient appliances could cut about 10% of US natural gas use while saving people money, by Shah's rough guess.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "01:09:30",
+      "quote": "could probably destroy, I don't know, 10% of US natural gas consumption, um, just through things that save people money",
+      "concepts": [
+        "Energy Affordability",
+        "Electrification"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Capital Fervo Energy has raised",
+      "value": "about 1.5",
+      "unit": "$ billion",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:05:14"
+    },
+    {
+      "metric": "Geothermal capacity needed by 2030 to bring costs down",
+      "value": "5,000",
+      "unit": "MW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:06:19"
+    },
+    {
+      "metric": "Capital needed for that geothermal build",
+      "value": "at least 30",
+      "unit": "$ billion",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:06:19"
+    },
+    {
+      "metric": "First phase of Fervo's Utah project covered by the IPO",
+      "value": "400",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "Utah",
+      "speaker": "Jigar Shah",
+      "at": "00:06:19"
+    },
+    {
+      "metric": "Contract price for next generation geothermal",
+      "value": "above 100",
+      "unit": "$/MWh",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:07:25"
+    },
+    {
+      "metric": "Conventional geothermal potential",
+      "value": "about 40",
+      "unit": "GW",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:11:41"
+    },
+    {
+      "metric": "Meta's power purchase agreement with Sage Geosystems",
+      "value": "150",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:41:06"
+    },
+    {
+      "metric": "Hydrothermal resources identified by Zanskar",
+      "value": "10,000",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:51:56"
+    },
+    {
+      "metric": "Possible additions at Calpine's geothermal plants",
+      "value": "over 600",
+      "unit": "MW",
+      "as_of": "2026-02",
+      "region": "California",
+      "speaker": "Jigar Shah",
+      "at": "00:53:02"
+    },
+    {
+      "metric": "Household penetration of low cost efficiency measures",
+      "value": "5 to 8",
+      "unit": "percent",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "01:08:27"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The buyout milestone sets the growth rate",
+      "explanation": "List the project stages from contract to a year of operation and ask at which one cheap infrastructure capital agrees to buy. Each stage earlier frees development equity sooner, so the same money builds more projects.",
+      "speaker": "Jigar Shah",
+      "at": "00:18:21"
+    },
+    {
+      "name": "Read a corporate deal by the budget that paid for it",
+      "explanation": "A purchase made from a decarbonization or learning budget says little about market price. Before treating a big buyer as proof of demand, ask what return it had to earn and whether an ordinary customer could sign the same deal.",
+      "speaker": "Caroline Golin",
+      "at": "00:25:11"
+    },
+    {
+      "name": "Destroy demand, not supply",
+      "explanation": "Blocking supply raises prices and rewards the remaining producers. Cutting demand lowers prices, so owners themselves close the weakest assets, and consumers do not pay for the transition through shortages.",
+      "speaker": "Jigar Shah",
+      "at": "00:58:18"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Fervo will deliver everything it has publicly promised, because it set its ambitions at a realistic level.",
+      "speaker": "Caroline Golin",
+      "at": "00:30:59",
+      "quote": "I think that they will meet everything that they've publicly acknowledged that they will meet",
+      "deadline": null
+    },
+    {
+      "text": "A few more utility tariffs modeled on the Clean Transition Tariff will appear in 2026.",
+      "speaker": "Caroline Golin",
+      "at": "00:29:46",
+      "quote": "that's going to be replicated across the country. And I think we'll see a few more of those this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "The current group of geothermal companies will bring more capacity online even if some of them fail financially and their technology is sold.",
+      "speaker": "Jigar Shah",
+      "at": "00:53:02",
+      "quote": "I don't think that there's any chance that this particular iteration of group uh of companies fail from the perspective of bringing more geothermal capacity online",
+      "deadline": null
+    },
+    {
+      "text": "The western United States will become a major growth market for data centers as PJM runs short of capacity.",
+      "speaker": "Caroline Golin",
+      "at": "00:40:05",
+      "quote": "the West is going to be a huge growth market uh for data centers moving forward",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether Fervo should promise more",
+      "position": "Discipline alone will not raise the share price or the capital; the company should sell a 10 GW vision while the politics and buyers are favorable.",
+      "against": "Caroline Golin, who values Fervo's restraint and expects it to meet the goals it has set",
+      "speaker": "Jigar Shah",
+      "at": "00:20:34"
+    },
+    {
+      "topic": "Whether Google's Fervo deal proves the market",
+      "position": "The deal answered an internal decarbonization goal and cannot be read as evidence that others can copy it.",
+      "against": "Jigar Shah, who counts it as a valid data point and a source of momentum",
+      "speaker": "Caroline Golin",
+      "at": "00:26:22"
+    },
+    {
+      "topic": "Banning gas as climate policy",
+      "position": "Blocking supply without a replacement raises bills and turns voters and politicians against the energy transition for a generation.",
+      "against": "Environmental groups and states that follow what the hosts call a just say no policy",
+      "speaker": "Jigar Shah",
+      "at": "01:04:03"
+    }
+  ],
+  "concepts": [
+    "Enhanced Geothermal System",
+    "Hydrothermal Geothermal Power",
+    "Learning Rate",
+    "Clean Firm Power",
+    "Power Purchase Agreement",
+    "Asset Recycling",
+    "Project Finance",
+    "First-of-a-Kind Plant",
+    "Commercial Operation Date",
+    "Engineering Procurement and Construction Contract",
+    "Hourly Matching",
+    "Hyperscale Data Center",
+    "Large Load Tariff",
+    "Contract for Differences",
+    "Long-Duration Energy Storage",
+    "Negative Pricing",
+    "Energy Arbitrage",
+    "Co-Location",
+    "Conventional Hydropower",
+    "Hydropower Relicensing",
+    "Speed to Power",
+    "Load Growth",
+    "Refinery Utilization",
+    "Stranded Cost",
+    "Demand Destruction",
+    "Liquefied Natural Gas",
+    "Energy Affordability",
+    "Electrification",
+    "Energy Dominance Financing Program"
+  ],
+  "new_concepts": [
+    {
+      "name": "Clean Transition Tariff",
+      "definition": "A utility rate, first approved in Nevada for Google and Fervo, under which a large customer pays the cost of a specific clean firm resource through its utility instead of signing directly with the generator.",
+      "aliases": [
+        "CTT"
+      ]
+    },
+    {
+      "name": "Managed Decline",
+      "definition": "Planned shrinking of a fossil fuel system so that refineries, pipelines and plants close in an order that keeps service reliable and affordable until replacements are ready.",
+      "aliases": [
+        "managed phase-out"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Fervo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Sage Geosystems",
+      "kind": "company"
+    },
+    {
+      "name": "Ormat Technologies",
+      "kind": "company"
+    },
+    {
+      "name": "Zanskar",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Kairos Power",
+      "kind": "company"
+    },
+    {
+      "name": "NV Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Berkshire Hathaway Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Calpine",
+      "kind": "company"
+    },
+    {
+      "name": "Brookfield",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Caroline Golin",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Emily Grubert",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Pathways to Commercial Liftoff: Next-Generation Geothermal Power",
+      "author": "US Department of Energy",
+      "at": "00:06:19"
+    },
+    {
+      "kind": "report",
+      "title": "Pathways to Commercial Liftoff: Virtual Power Plants",
+      "author": "US Department of Energy",
+      "at": "00:47:43"
+    },
+    {
+      "kind": "paper",
+      "title": "Science article on fossil fuel systems forced to shrink",
+      "author": "Emily Grubert and Joshua Lappin",
+      "at": "00:55:04"
+    },
+    {
+      "kind": "podcast",
+      "title": "Odd Lots",
+      "author": "Bloomberg",
+      "at": "00:57:09"
+    }
+  ],
+  "open_questions": [
+    "At which milestone will infrastructure buyers take over Fervo's second project, and at what yield?",
+    "Can enhanced geothermal reach prices below $100/MWh without 5 GW of construction by 2030?",
+    "Will utilities outside Nevada approve tariffs that let one large customer carry the premium for clean firm power?",
+    "Golin says oil at $40 would open US reserves, which runs against Shah's view that low prices stop drilling. What did she mean?",
+    "Who pays to keep a gas distribution system safe once most customers have left it?"
+  ]
+}

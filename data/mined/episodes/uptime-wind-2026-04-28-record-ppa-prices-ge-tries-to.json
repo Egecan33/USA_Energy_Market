@@ -1,0 +1,515 @@
+{
+  "episode_id": "uptime-wind-2026-04-28-record-ppa-prices-ge-tries-to",
+  "one_liner": "Wind service veterans read a record $79.40/MWh US wind PPA price as the cost of expiring tax credits, and see GE Vernova's court-ordered stay at Vineyard Wind as a sign it wants out of offshore wind.",
+  "summary": "Allen Hall, Yolanda Padron and Nikki Briggs discuss wind news in the week of WindEurope 2026. They start with Wood Mackenzie's figure that the average US wind power purchase agreement reached $79.40/MWh, up 24% in a year and the highest since tracking began. Hall ties the rise to the end of federal tax credits, which he values at about $26 to $27/MWh of price, and says developers now need that money from buyers. Older projects locked in at $16 to $19 look badly priced, so owners must choose between repowering and life extension. Installations are set to nearly double in 2026 as developers race to qualify for credits. Hall then reports from GE Vernova's first-quarter call: capacity for about 20 GW of gas turbines a year, but a gap of about 10 GW in firm orders for 2029 and 2030, because data center builders find that construction takes longer than expected. The hosts doubt many data center proposals and expect power prices to overshoot before they settle. On Vineyard Wind, a court ordered GE Vernova to stay on site for about 60 days after the owner sued to stop it leaving at the end of April. Padron explains why a sudden loss of the manufacturer's support is dangerous for a turbine model used at only one other site. Hall also uses the 2025 Iberian blackout to argue that wind, solar and batteries should form the grid, not just follow it.",
+  "why_it_matters": "It joins two price signals: what US buyers must now pay for wind without tax credits, and how firm the gas turbine order book really is behind the data center story. The Vineyard Wind dispute shows a risk that many models leave out, the loss of manufacturer support right after construction. Much of the talk is opinion from a wind services company's hosts, and several side claims, such as 30 states banning data centers, are not reliable.",
+  "signal": 2,
+  "pillars": [
+    "generation",
+    "project-finance-development",
+    "demand-load-growth",
+    "federal-policy-tax",
+    "reliability-resilience"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "Record wind PPA prices",
+      "summary": "Average US wind PPAs reach $79.40/MWh as tax credits expire, leaving old contracts far below market."
+    },
+    {
+      "at": "p0006",
+      "title": "Repower or extend",
+      "summary": "Owners rush to install before credits lapse and weigh fewer, larger turbines against life extension."
+    },
+    {
+      "at": "p0008",
+      "title": "GE Vernova's gas turbine order gap",
+      "summary": "Firm orders for 2029 and 2030 lag as data center construction takes longer than planned."
+    },
+    {
+      "at": "p0018",
+      "title": "State limits on data centers",
+      "summary": "Hall says states resist data centers because rates rise while few permanent jobs arrive."
+    },
+    {
+      "at": "p0022",
+      "title": "GE Vernova's wind losses",
+      "summary": "Wind losses widened in the first quarter of 2026, although management expects a better second half."
+    },
+    {
+      "at": "p0035",
+      "title": "Will PPA prices overshoot",
+      "summary": "The hosts expect prices to pass their sustainable level before they reach a plateau."
+    },
+    {
+      "at": "p0048",
+      "title": "Iberian blackout and grid-forming inverters",
+      "summary": "Hall argues that renewables that follow the grid disconnected when they could have supported it."
+    },
+    {
+      "at": "p0063",
+      "title": "Court order at Vineyard Wind",
+      "summary": "An injunction keeps GE Vernova on site for about 60 days while the parties fight over arbitration and money."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The average US wind PPA price reached $79.40/MWh in the Wood Mackenzie data cited in April 2026, up 24% in one year and the highest since the firm began tracking it.",
+      "kind": "number",
+      "speaker": "Allen Hall",
+      "at": "p0004",
+      "quote": "The average wind PPA now stands at $79 and 40 cents per megawatt-hour up 24% from just one year ago",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US wind PPA prices rise as federal tax credits end because the credits had covered about $26 to $27/MWh that developers must now recover from the power buyer.",
+      "kind": "mechanism",
+      "speaker": "Allen Hall",
+      "at": "p0004",
+      "quote": "in PPA prices that were compensated by the tax credits",
+      "concepts": [
+        "Production Tax Credit",
+        "Power Purchase Agreement",
+        "Wind and Solar Credit Termination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some US wind projects signed PPAs at $16 to $19/MWh, which owners already thought low about two years before. Padron calls the April 2026 average almost four times as much ($79.40 over $19 is 4.2 times), which leaves older projects badly placed.",
+      "kind": "number",
+      "speaker": "Yolanda Padron",
+      "at": "p0005",
+      "quote": "16, $19 EPA prices and then a couple years ago we were looking at those",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Wood Mackenzie expected US wind installations to nearly double in 2026 and new capacity to total about 48 GW through 2030, as developers rush to place projects in time to qualify for tax credits.",
+      "kind": "forecast",
+      "speaker": "Allen Hall",
+      "at": "p0006",
+      "quote": "on track to nearly double in 2026, uh, building towards 48 gigawatts of new capacity through 2030",
+      "concepts": [
+        "Wind and Solar Credit Termination",
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Repowering a US wind site usually replaces turbines of 1.5 to 2 MW with machines of 5 to 6 MW, which cuts the number of turbines while site output stays about the same or rises slightly.",
+      "kind": "mechanism",
+      "speaker": "Allen Hall",
+      "at": "p0008",
+      "quote": "They’re going to move up to five or six megawatt machines, generally speaking",
+      "concepts": [
+        "Wind Repowering"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On its first-quarter 2026 call GE Vernova described capacity for about 20 GW of gas turbines a year but, in Hall's account, a gap of about 10 GW in firm orders for 2029 and 2030.",
+      "kind": "number",
+      "speaker": "Allen Hall",
+      "at": "p0008",
+      "quote": "They could do about 20 gigawatts a year, but they had like a 10 gigawatt hole",
+      "concepts": [
+        "Slot Reservation Agreement",
+        "Combustion Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center customers are slow to turn gas turbine deposits into firm orders because they are finding that contractors and site construction take longer than they planned.",
+      "kind": "mechanism",
+      "speaker": "Allen Hall",
+      "at": "p0008",
+      "quote": "is taking more time than they thought",
+      "concepts": [
+        "Slot Reservation Agreement",
+        "Data Center",
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hall says one of GE Vernova's competitors will not take gas turbine orders for delivery after 2030 because it does not believe the customers are real.",
+      "kind": "fact",
+      "speaker": "Allen Hall",
+      "at": "p0029",
+      "quote": "is not even taking orders past 2030 ’cause they don’t think they’re real",
+      "concepts": [
+        "Slot Reservation Agreement",
+        "Speculative Load"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Hall says about 30 states have prohibited data centers, with Maine the most recent. He quotes the number from memory, and it appears to mix proposed bills and local limits with actual bans.",
+      "kind": "number",
+      "speaker": "Allen Hall",
+      "at": "p0018",
+      "quote": "I think the number I saw last was like 30 states have prohibited",
+      "concepts": [
+        "Data Center Moratorium"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "States have little reason to welcome AI data centers because the sites employ hardly anyone once running, apart from jobs in power generation, while residents worry that their electricity rates will rise.",
+      "kind": "opinion",
+      "speaker": "Allen Hall",
+      "at": "p0020",
+      "quote": "because data centers don’t bring jobs, except in the power generation side, there’s not a big incentive for states to allow them",
+      "concepts": [
+        "Data Center Moratorium",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GE Vernova's wind business lost more than $300 million of EBITDA in the first quarter of 2026, against roughly $100 million a year earlier, while management expected improvement in the second half.",
+      "kind": "number",
+      "speaker": "Allen Hall",
+      "at": "p0022",
+      "quote": "They lost about 300 plus million dollars in the first quarter, EBITDA wise",
+      "concepts": [
+        "Offshore Wind Power",
+        "Onshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PPA buyers and sellers are unlikely to know when US wind prices will level off, so prices will probably overshoot before they settle.",
+      "kind": "opinion",
+      "speaker": "Yolanda Padron",
+      "at": "p0036",
+      "quote": "I highly doubt everyone’s gonna be able to forecast exactly when that is without overshooting it",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Offshore wind PPAs for a couple of projects off New York were around $150/MWh, almost twice the onshore level of about $80/MWh in April 2026.",
+      "kind": "number",
+      "speaker": "Allen Hall",
+      "at": "p0035",
+      "quote": "the offshore wind PPA prices, were in the $150",
+      "concepts": [
+        "Offshore Wind Power",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hall's reading of the 2025 Iberian blackout is that an already unstable grid lost a transformer, the fault cascaded, and the peninsula was cut off from the rest of Europe.",
+      "kind": "fact",
+      "speaker": "Allen Hall",
+      "at": "p0048",
+      "quote": "it, the grid was just generally unstable and they had a transformer fail and that just cascaded",
+      "concepts": [
+        "Cascading Outage"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Solar plants in Spain ran in grid-following mode and disconnected to protect themselves; Hall argues that inverters set to form and support the grid might have limited the blackout, and at lower cost than other resources.",
+      "kind": "mechanism",
+      "speaker": "Allen Hall",
+      "at": "p0049",
+      "quote": "all those solar panels that disconnected and because you’re in a following mode, protect mode",
+      "concepts": [
+        "Grid-Following Inverter",
+        "Grid-Forming Inverter",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hall claims that only inverter-based wind, solar and batteries can respond within seconds to the sudden loss of a gigawatt data center. This ignores the inertia of synchronous machines that are already spinning.",
+      "kind": "opinion",
+      "speaker": "Allen Hall",
+      "at": "p0051",
+      "quote": "the only thing they can respond in seconds. Is renewables, inverter based resources",
+      "concepts": [
+        "Inverter-Based Resource",
+        "Large Load Loss Event"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In April 2026 a court granted Vineyard Wind an injunction that keeps GE Vernova at the offshore site for about 60 more days, after GE Vernova planned to leave at the end of the month.",
+      "kind": "fact",
+      "speaker": "Allen Hall",
+      "at": "p0063",
+      "quote": "they have that injunction now, and GE has to stay on at least for about the next 60 days",
+      "concepts": [
+        "Offshore Wind Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "GE Vernova wants the Vineyard Wind dispute moved back to arbitration, and Hall expects it to seek more money if it can break and renegotiate the contract.",
+      "kind": "opinion",
+      "speaker": "Allen Hall",
+      "at": "p0075",
+      "quote": "gonna ask for more money if they can break the contract legally and renegotiate",
+      "concepts": [
+        "Long-Term Service Agreement",
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Padron recalls an earlier project whose owner knew two years ahead that the turbine manufacturer would leave and still had mishaps; about a week of notice, as at Vineyard Wind, is far too short to find and train people to run the site.",
+      "kind": "mechanism",
+      "speaker": "Yolanda Padron",
+      "at": "p0074",
+      "quote": "the owner knew it two years in advance, and so they tried to get as many people as possible",
+      "concepts": [
+        "Long-Term Service Agreement",
+        "Offshore Wind Power"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Average US wind PPA price",
+      "value": "79.40",
+      "unit": "$/MWh",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Allen Hall",
+      "at": "p0004"
+    },
+    {
+      "metric": "One-year rise in the average US wind PPA price",
+      "value": "24",
+      "unit": "percent",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Allen Hall",
+      "at": "p0004"
+    },
+    {
+      "metric": "PPA value covered by the wind tax credit",
+      "value": "26 to 27",
+      "unit": "$/MWh",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Allen Hall",
+      "at": "p0004"
+    },
+    {
+      "metric": "Older wind PPA prices recalled",
+      "value": "16 to 19",
+      "unit": "$/MWh",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Yolanda Padron",
+      "at": "p0005"
+    },
+    {
+      "metric": "New US wind capacity expected through 2030",
+      "value": "48",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Allen Hall",
+      "at": "p0006"
+    },
+    {
+      "metric": "GE Vernova gas turbine output capacity",
+      "value": "about 20",
+      "unit": "GW/year",
+      "as_of": "2026-04",
+      "region": "World",
+      "speaker": "Allen Hall",
+      "at": "p0008"
+    },
+    {
+      "metric": "GE Vernova gap in firm gas turbine orders for 2029 and 2030",
+      "value": "about 10",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "World",
+      "speaker": "Allen Hall",
+      "at": "p0008"
+    },
+    {
+      "metric": "GE Vernova wind EBITDA loss, first quarter",
+      "value": "more than 300",
+      "unit": "million $",
+      "as_of": "2026-03",
+      "region": "World",
+      "speaker": "Allen Hall",
+      "at": "p0022"
+    },
+    {
+      "metric": "Offshore wind PPA prices for New York projects",
+      "value": "about 150",
+      "unit": "$/MWh",
+      "as_of": null,
+      "region": "New York",
+      "speaker": "Allen Hall",
+      "at": "p0035"
+    },
+    {
+      "metric": "Minimum time GE Vernova must stay at Vineyard Wind under the injunction",
+      "value": "about 60",
+      "unit": "days",
+      "as_of": "2026-04",
+      "region": "Massachusetts",
+      "speaker": "Allen Hall",
+      "at": "p0063"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Subsidy removed, price revealed",
+      "explanation": "When a per-MWh credit ends, the buyer's price rises by about the size of the credit even if the cost of building does not change. Part of a price jump is therefore a transfer from taxpayer to offtaker.",
+      "speaker": "Allen Hall",
+      "at": "p0004"
+    },
+    {
+      "name": "Deposits are not orders",
+      "explanation": "A manufacturer's backlog of deposits shows interest, while the share that converts to firm orders shows real projects. A gap in firm orders years out is an early sign that announced demand is slipping.",
+      "speaker": "Allen Hall",
+      "at": "p0008"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US wind installations will nearly double in 2026 from 2025, on Wood Mackenzie's forecast.",
+      "speaker": "Allen Hall",
+      "at": "p0006",
+      "quote": "on track to nearly double in 2026",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "US data center and construction demand will slow markedly as PPA prices rise and projects meet construction limits.",
+      "speaker": "Allen Hall",
+      "at": "p0033",
+      "quote": "as PPA prices increase and the realities of construction projects hits everybody, this is gonna slow down",
+      "deadline": null
+    },
+    {
+      "text": "GE Vernova will finish its Dogger Bank offshore wind work in the UK sometime in 2027.",
+      "speaker": "Allen Hall",
+      "at": "p0063",
+      "quote": "which I think are gonna wrap up sometime in 2027",
+      "deadline": "2027-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers need power around the clock",
+      "position": "Internet use falls to almost nothing overnight, so constant 24/7 demand is not real.",
+      "against": "Nikki Briggs and the usual assumption that data centers need firm power at all hours, including for cooling",
+      "speaker": "Allen Hall",
+      "at": "p0044"
+    },
+    {
+      "topic": "Misinformation as the barrier to wind projects",
+      "position": "Local opposition is normal, and trade groups should do the groundwork instead of blaming misinformation.",
+      "against": "WindEurope and similar trade groups that present misinformation as a main obstacle",
+      "speaker": "Allen Hall",
+      "at": "p0014"
+    }
+  ],
+  "concepts": [
+    "Power Purchase Agreement",
+    "Onshore Wind Power",
+    "Offshore Wind Power",
+    "Production Tax Credit",
+    "Wind and Solar Credit Termination",
+    "Wind Repowering",
+    "Slot Reservation Agreement",
+    "Combustion Turbine",
+    "Data Center",
+    "Speculative Load",
+    "Data Center Moratorium",
+    "Large Load Rate Impact",
+    "Cascading Outage",
+    "Grid-Following Inverter",
+    "Grid-Forming Inverter",
+    "Inverter-Based Resource",
+    "Large Load Loss Event",
+    "Long-Term Service Agreement"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "GE Vernova",
+      "kind": "company"
+    },
+    {
+      "name": "Vineyard Wind",
+      "kind": "company"
+    },
+    {
+      "name": "Vestas",
+      "kind": "company"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "WindEurope",
+      "kind": "organization"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    },
+    {
+      "name": "Allen Hall",
+      "kind": "person"
+    },
+    {
+      "name": "Yolanda Padron",
+      "kind": "person"
+    },
+    {
+      "name": "Nikki Briggs",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "podcast",
+      "title": "Chaos and Caffeine",
+      "author": "Howard Penrose, MotorDoc",
+      "at": "p0048"
+    }
+  ],
+  "open_questions": [
+    "How did the court and the arbitrator settle GE Vernova's duty to stay at Vineyard Wind, and at what price?",
+    "How much of the rise in US wind PPA prices comes from lost tax credits, and how much from higher demand, tariffs and interest rates?",
+    "Did the 10 GW gap in GE Vernova's gas turbine orders for 2029 and 2030 fill, or did data center projects drop out?",
+    "Will owners of wind farms with PPAs below $20/MWh repower, extend turbine life or close when the contracts end?",
+    "Will US grid rules require or pay for grid-forming behavior from new wind and solar plants?"
+  ]
+}

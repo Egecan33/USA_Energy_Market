@@ -1,0 +1,661 @@
+{
+  "episode_id": "energy-capital-2024-03-12-the-name-of-the-game-is",
+  "one_liner": "ERCOT's chief says the grid now pays for flexibility: the tight hour is the net peak after sunset, Texas's transmission charge still rewards cutting the wrong hour, and gaps are cheaper to fill system-wide than plant by plant.",
+  "summary": "Pablo Vegas, chief executive of ERCOT, talks with Doug Lewin in March 2024 about what the Texas grid needs over the next five to ten years. He expects a more granular grid in which cars, thermostats, rooftop solar and small generators take part in operations, and thinks competitive firms, not ERCOT, will probably build the layer that coordinates them. Efficiency comes first: replacing resistance heat with heat pumps and insulating homes, then \"active\" efficiency, where homes use more power when solar is plentiful and less when it is scarce. He wants residential customers paid for this instead of being asked for favors through conservation calls. He then questions the four coincident peak charge. It rewards industrial customers for cutting load at four or five in the afternoon, when solar is strong, while the system is tightest at the net peak after sunset and on winter mornings. Transmission is the second theme. Data centers of 500 to 700 MW can appear in a year, so planning must run on forecasts, and he raises the idea of paying generation to locate where it helps. He explains the September 6, 2023 emergency as a choice to curtail South Texas generation and use demand-side reserves, because losing an overloaded line could have caused cascading outages. On market design he defends the performance credit mechanism as a way to help dispatchable plants, but says its value under a $1 billion cap is unproven. He rejects firming requirements on individual plants as inefficient, and wants links to other grids studied on cost, warning that federal jurisdiction could cost Texas its speed. His hardest open question is how to finance gas assets needed for fewer hours but higher peaks.",
+  "why_it_matters": "Few interviews show a grid operator's chief stating trade-offs this openly. The points on net peak, transmission charges and system-wide balancing explain later Texas debates on transmission cost allocation and reserve products. It is a March 2024 snapshot: the fate of the performance credit mechanism and the South Texas constraint must be checked in later sources.",
+  "signal": 4,
+  "pillars": [
+    "regional-markets",
+    "storage-flexibility",
+    "wholesale-design",
+    "transmission-interconnection",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Pablo Vegas",
+      "role": "President and CEO",
+      "org": "ERCOT"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0004",
+      "title": "A more granular grid",
+      "summary": "Distributed resources take part in operations and change the choice between large plants and many small ones."
+    },
+    {
+      "at": "p0007",
+      "title": "Who coordinates small resources",
+      "summary": "Vegas expects a market answer, with ERCOT seeing distribution-level data but not controlling devices."
+    },
+    {
+      "at": "p0012",
+      "title": "Efficiency, passive and active",
+      "summary": "Heat pumps and insulation come first, then load that moves with supply."
+    },
+    {
+      "at": "p0018",
+      "title": "From conservation calls to paid response",
+      "summary": "Residential customers should earn what large industrial customers already earn."
+    },
+    {
+      "at": "p0022",
+      "title": "Rethinking the four coincident peak charge",
+      "summary": "The charge targets the summer gross peak while stress has moved to the net peak and to winter."
+    },
+    {
+      "at": "p0028",
+      "title": "Balance, subsidies and three legs of the stool",
+      "summary": "Supply reflects economics; demand and transmission must stay in the conversation."
+    },
+    {
+      "at": "p0034",
+      "title": "Transmission and September 6",
+      "summary": "Faster load needs a new planning cycle, and an overloaded South Texas line forced an emergency."
+    },
+    {
+      "at": "p0047",
+      "title": "The performance credit mechanism",
+      "summary": "Vegas defends the aim but says the capped design must prove its value."
+    },
+    {
+      "at": "p0058",
+      "title": "Flexibility and the future of gas",
+      "summary": "Batteries and peakers fit the system; gas will be needed less often but in larger amounts."
+    },
+    {
+      "at": "p0061",
+      "title": "Firming requirements",
+      "summary": "Putting the burden on each plant raises cost and could drive out older ones."
+    },
+    {
+      "at": "p0066",
+      "title": "Connecting ERCOT to other grids",
+      "summary": "Benefits are likely, but cost and jurisdiction must be weighed."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Vegas expects distributed resources in Texas to be coordinated by competitive companies that plug into the ERCOT market, because ERCOT is not built to manage individual devices.",
+      "kind": "forecast",
+      "speaker": "Pablo Vegas",
+      "at": "p0007",
+      "quote": "I would be surprised if a market competitive player didn't come up with a better widget on how to do this",
+      "concepts": [
+        "Distributed Energy Resource",
+        "DER Aggregation",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT needs to see load changes at the distribution level, below what it can observe in 2024, because vehicles and rooftop solar will create stress there before it shows on the bulk system.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0009",
+      "quote": "I do see it being important for ERCOT to get to a capability where they can see distribution level electric information",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Replacing electric resistance heating with air-source heat pumps is a massive efficiency opportunity across the southern United States, but it pays off fully only when homes are also insulated.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0012",
+      "quote": "there's a massive energy efficiency opportunity around replacing resistance heat with more efficient air sourced type heat pumps",
+      "concepts": [
+        "Electrification",
+        "Winter Peaking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas started early with energy efficiency programs but has fallen behind, according to ERCOT's own chief executive.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0013",
+      "quote": "they started out strong early on with energy efficiency programs and have recently lagged",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Active energy efficiency uses real-time information to raise a home's demand in the hours before a tight evening, when solar is abundant and cheap, and to cut it sharply during the peak without loss of comfort.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "p0015",
+      "quote": "it's going from passive energy efficiency to active energy efficiency",
+      "concepts": [
+        "Load Flexibility",
+        "Demand Response",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT already pays large industrial customers for demand response, and Vegas sees no reason the same economic incentive cannot reach residential customers, who are only asked for voluntary help during conservation calls.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0019",
+      "quote": "There is no reason we couldn't do that on a more granular level with residential consumers",
+      "concepts": [
+        "Demand Response",
+        "Load Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas's four coincident peak charge gives large customers every reason to cut use at the gross peak around four or five in the afternoon and none at the net peak, when the grid is tightest. ERCOT has seen customers behave this way.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "p0025",
+      "quote": "they have every economic incentive to curtail at the gross peak, which is at four or five in the afternoon",
+      "concepts": [
+        "Four Coincident Peak",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Texas transmission charge might need seven or eight measurement periods across the year instead of four in summer, because winter and summer now compete as the most difficult seasons.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0023",
+      "quote": "maybe we need seven or eight periods throughout the year",
+      "concepts": [
+        "Four Coincident Peak",
+        "Winter Peaking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In winter ERCOT's gross peak and net peak are almost the same, because demand is highest early in the morning before solar output begins. Solar that eases summer afternoons does not help then.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "p0026",
+      "quote": "when we hit our highest demand in the winter, it's typically when we don't have solar",
+      "concepts": [
+        "Winter Peaking",
+        "Net Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The dominance of solar, wind and batteries among new ERCOT resources reflects their economics, including subsidies, and not a failure of planning, since Texas does not choose what gets built.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0029",
+      "quote": "It's really just the result of an economic construct is all it is",
+      "concepts": [
+        "Energy-Only Market",
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers of 500 to 700 MW can be built within a year, which breaks a planning model that assumed years of notice and calls for transmission to be planned on prudent load forecasts.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "p0034",
+      "quote": "We're seeing data centers that can be built that are 500, 700 megawatt data centers in a year",
+      "concepts": [
+        "Data Center",
+        "Long-Term Load Forecast",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On September 6, 2023 an overloaded line between South Texas and San Antonio forced ERCOT to curtail available generation. Frequency fell and the operator went straight to Energy Emergency Alert level 2 to release load-side reserves.",
+      "kind": "fact",
+      "speaker": "Pablo Vegas",
+      "at": "p0035",
+      "quote": "We had to jump to EEA2 immediately to leverage some of the load side ancillary services we have available",
+      "concepts": [
+        "Energy Emergency Alert",
+        "Transmission Congestion",
+        "Load Resource",
+        "Responsive Reserve Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT chose an emergency over running the South Texas line harder on September 6, 2023, because losing that line could have separated the grid and set off cascading outages.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "p0036",
+      "quote": "if that line fails, it could cause a cascading effect of outages",
+      "concepts": [
+        "Cascading Outage",
+        "Interconnection Reliability Operating Limit",
+        "Generic Transmission Constraint"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A generic transmission constraint limits flow across part of the ERCOT grid to protect stability, for example when West Texas wind exceeds local demand and presses on the lines toward the cities.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "p0040",
+      "quote": "you have to limit the flow that can go in order to not create a stability risk on the transmission system",
+      "concepts": [
+        "Generic Transmission Constraint",
+        "Voltage Stability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Texas could pay generation to locate in areas where it eases congestion. ERCOT does not plan where generation or load goes, and Vegas thinks that approach is close to its limits without much more investment.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0043",
+      "quote": "economically incentivized supply to go into certain areas of the grid differently than in other areas",
+      "concepts": [
+        "Transmission Congestion",
+        "Regional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Vegas supports leaving renewables out of ERCOT's performance credit mechanism, because its purpose is to send revenue at lowest cost to dispatchable plants that lack the subsidies wind and solar receive.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0047",
+      "quote": "funnel revenue into creating a little bit more balance on the supply side",
+      "concepts": [
+        "Performance Credit Mechanism"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The $1 billion cap set by the Texas legislature changes the value of the performance credit mechanism, and ERCOT may drop it if the design does not deliver reliability at a sensible cost.",
+      "kind": "fact",
+      "speaker": "Pablo Vegas",
+      "at": "p0048",
+      "quote": "it may not be the mechanism, the right mechanism to continue to pursue",
+      "concepts": [
+        "Performance Credit Mechanism"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT prices are splitting into feast and famine: solar brings zero or negative prices to the middle of the day more often than before, while scarcity prices also come more often. The signal is strong but hard to predict.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "p0050",
+      "quote": "we have zero or negative pricing in the wholesale power market than we've ever seen before",
+      "concepts": [
+        "Negative Pricing",
+        "Scarcity Pricing",
+        "Energy-Only Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lower-carbon power systems will burn gas in fewer hours but need more of it at the peak, so investors must fund 30 to 40 year assets, from wellhead to turbine, that run much less often.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "p0059",
+      "quote": "how do you invest in 30, 40 year assets that are critical for peaks when you expect to use them much less frequently",
+      "concepts": [
+        "Peaking Power Plant",
+        "Gas-Electric Coordination",
+        "Missing Money"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Requiring each plant to firm its own output is an inefficient cure for intermittency. Paying whoever fills the gap at lowest cost, including flexible demand, solves the same problem system-wide and avoids retiring older plants that cannot meet the rule.",
+      "kind": "mechanism",
+      "speaker": "Pablo Vegas",
+      "at": "p0062",
+      "quote": "I think it's an inefficient way to solve what they're trying to solve, which is an intermittency problem",
+      "concepts": [
+        "Firming Requirement",
+        "Effective Load Carrying Capability",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Links between ERCOT and other US grids would probably improve reliability, but Vegas says they should be judged on cost against alternatives, and that full models for the question did not exist in early 2024. Lewin replies that some academics are already running them.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0066",
+      "quote": "it might do it at a cost that's unreasonable compared to other alternatives",
+      "concepts": [
+        "Direct Current Tie",
+        "High-Voltage Direct Current Transmission",
+        "Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Full FERC jurisdiction would put at risk ERCOT's main institutional advantage, which is the speed at which Texas can change market rules and approve transmission.",
+      "kind": "opinion",
+      "speaker": "Pablo Vegas",
+      "at": "p0070",
+      "quote": "it's vastly faster than what other grids experience in the US",
+      "concepts": [
+        "Interconnection"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "ERCOT wholesale price range possible within one day",
+      "value": "0 to 5,000",
+      "unit": "$/MWh",
+      "as_of": "2024-03",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "p0022"
+    },
+    {
+      "metric": "Data center size that can be built in about a year",
+      "value": "500 to 700",
+      "unit": "MW",
+      "as_of": "2024-03",
+      "region": "ERCOT",
+      "speaker": "Pablo Vegas",
+      "at": "p0034"
+    },
+    {
+      "metric": "Transmission congestion cost over two years",
+      "value": "5 to 6",
+      "unit": "billion $",
+      "as_of": "2024-03",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0031"
+    },
+    {
+      "metric": "Lowest grid frequency on September 6, 2023",
+      "value": "about 59.77",
+      "unit": "Hz",
+      "as_of": "2023-09-06",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0033"
+    },
+    {
+      "metric": "Time to build new transmission in Texas",
+      "value": "6 to 7",
+      "unit": "years",
+      "as_of": "2024-03",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0046"
+    },
+    {
+      "metric": "Legislative cap on the performance credit mechanism",
+      "value": "1",
+      "unit": "billion $",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0046"
+    },
+    {
+      "metric": "Texas public funding for new power plants",
+      "value": "5",
+      "unit": "billion $",
+      "as_of": "2024-03",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "p0049"
+    },
+    {
+      "metric": "Natural gas capacity in ERCOT's interconnection queue",
+      "value": "16,000",
+      "unit": "MW",
+      "as_of": "2024-03",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0057"
+    },
+    {
+      "metric": "Share of queued gas capacity that is peaker plants",
+      "value": "over 85",
+      "unit": "percent",
+      "as_of": "2024-03",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0057"
+    },
+    {
+      "metric": "Battery storage in ERCOT's interconnection queue",
+      "value": "about 130",
+      "unit": "GW",
+      "as_of": "2024-03",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "p0057"
+    },
+    {
+      "metric": "Houston power imported at peak",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2024-03",
+      "region": "ERCOT Houston",
+      "speaker": "Doug Lewin",
+      "at": "p0044"
+    },
+    {
+      "metric": "Proposed Southern Spirit transmission capacity",
+      "value": "3",
+      "unit": "GW",
+      "as_of": "2024-03",
+      "region": "Texas to the Southeast",
+      "speaker": "Doug Lewin",
+      "at": "p0069"
+    },
+    {
+      "metric": "Proposed Grid United transmission capacity",
+      "value": "1.5",
+      "unit": "GW",
+      "as_of": "2024-03",
+      "region": "Texas",
+      "speaker": "Doug Lewin",
+      "at": "p0069"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three legs of the stool",
+      "explanation": "Supply, demand and transmission are three routes to the same reliability. Debates drift toward supply alone, so check each problem against all three before choosing a remedy.",
+      "speaker": "Pablo Vegas",
+      "at": "p0030"
+    },
+    {
+      "name": "Pay for the gap, not at the plant",
+      "explanation": "Intermittency is a system problem. Asking every generator to cover its own shortfall creates hundreds of small, separately hedged grids. Buying the missing service once lets the cheapest provider win, including demand.",
+      "speaker": "Pablo Vegas",
+      "at": "p0062"
+    },
+    {
+      "name": "A business built on a few days",
+      "explanation": "The NFL makes its money on a limited number of game days. Peakers and batteries can do the same if scarcity prices are high enough, so low running hours alone do not show that a plant is uneconomic.",
+      "speaker": "Doug Lewin",
+      "at": "p0057"
+    },
+    {
+      "name": "Measure the hour that drives investment",
+      "explanation": "A charge based on peak use shifts behavior toward the hour it measures. When solar moves the stress to another hour, the old measure rewards the wrong action and must move too.",
+      "speaker": "Pablo Vegas",
+      "at": "p0025"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ERCOT will complete a strawman design of the performance credit mechanism by the middle of 2024 and then test whether it is worth its cost.",
+      "speaker": "Pablo Vegas",
+      "at": "p0048",
+      "quote": "which we believe we should be able to do by the middle of this year",
+      "deadline": "2024-07-31"
+    },
+    {
+      "text": "Household appliances will come with software that shifts their use automatically with grid conditions within five to ten years.",
+      "speaker": "Pablo Vegas",
+      "at": "p0016",
+      "quote": "these appliances and components will come with software embedded in them that will do it automatically",
+      "deadline": "2034-03-31"
+    },
+    {
+      "text": "With enough batteries, ERCOT's evening net peak in summer will become less of a concern, as the afternoon gross peak already has.",
+      "speaker": "Pablo Vegas",
+      "at": "p0025",
+      "quote": "eventually with enough batteries, also the net peaks",
+      "deadline": null
+    },
+    {
+      "text": "Transmission weaknesses in ERCOT will appear more often as the system runs close to scarcity in several seasons.",
+      "speaker": "Pablo Vegas",
+      "at": "p0042",
+      "quote": "I think we're going to see more of this happen over time",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Firming requirements for individual generators",
+      "position": "Placing the cost on each plant is inefficient and may push older plants out; paying system-wide for flexible resources is cheaper.",
+      "against": "Texas lawmakers and others who propose that intermittent plants must firm their own output",
+      "speaker": "Pablo Vegas",
+      "at": "p0062"
+    },
+    {
+      "topic": "Connecting ERCOT to other grids",
+      "position": "Reliability benefits are real but not free, so the choice needs full analysis and is not an obvious yes.",
+      "against": "The argument that interconnection would have solved the problems of Winter Storm Uri",
+      "speaker": "Pablo Vegas",
+      "at": "p0066"
+    },
+    {
+      "topic": "Need for the performance credit mechanism",
+      "position": "The energy-only market and the operating reserve demand curve may already send strong enough scarcity signals.",
+      "against": "Pablo Vegas's view that a separate mechanism for dispatchable supply is still relevant",
+      "speaker": "Doug Lewin",
+      "at": "p0049"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "DER Aggregation",
+    "Virtual Power Plant",
+    "Load Flexibility",
+    "Demand Response",
+    "Electrification",
+    "Net Load",
+    "Four Coincident Peak",
+    "Winter Peaking",
+    "Energy-Only Market",
+    "Transmission Congestion",
+    "Generic Transmission Constraint",
+    "Interconnection Reliability Operating Limit",
+    "Energy Emergency Alert",
+    "Load Resource",
+    "Performance Credit Mechanism",
+    "Operating Reserve Demand Curve",
+    "Negative Pricing",
+    "Scarcity Pricing",
+    "Peaking Power Plant",
+    "Firming Requirement",
+    "Effective Load Carrying Capability",
+    "Direct Current Tie",
+    "Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Generic Transmission Constraint",
+      "definition": "In ERCOT, a limit on total flow across a group of lines, set to protect voltage or dynamic stability and not the thermal rating of a single line.",
+      "aliases": [
+        "GTC",
+        "generic transmission limit"
+      ]
+    },
+    {
+      "name": "Firming Requirement",
+      "definition": "A rule that makes each generator deliver a set level of output or pay for backup when it falls short, usually aimed at wind and solar plants.",
+      "aliases": [
+        "firming obligation",
+        "generator firming requirement"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "ERCOT September 6, 2023 Emergency",
+      "kind": "event"
+    },
+    {
+      "name": "Southern Spirit Transmission",
+      "kind": "company"
+    },
+    {
+      "name": "Grid United",
+      "kind": "company"
+    },
+    {
+      "name": "Pablo Vegas",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    },
+    {
+      "name": "Travis Kavulla",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Why is the Smart Grid So Dumb?",
+      "author": "Travis Kavulla",
+      "at": "p0020"
+    },
+    {
+      "kind": "other",
+      "title": "The Future is Distributed",
+      "author": "Doug Lewin",
+      "at": "p0006"
+    },
+    {
+      "kind": "dataset",
+      "title": "ERCOT generator interconnection status report, March 2024",
+      "author": "ERCOT",
+      "at": "p0057"
+    },
+    {
+      "kind": "other",
+      "title": "ERCOT market notice on the South Texas to San Antonio constraint",
+      "author": "ERCOT",
+      "at": "p0036"
+    }
+  ],
+  "open_questions": [
+    "Would a transmission charge based on net peak, or on seven or eight periods a year, change when large customers cut load?",
+    "Can the performance credit mechanism deliver reliability under a $1 billion cap that excludes renewables?",
+    "Who pays for gas supply, pipelines and plants that are vital at the peak but idle most of the year?",
+    "What would ERCOT gain from links to other grids once cost, regional weather and jurisdiction are counted?",
+    "What entity will coordinate many small devices in Texas so that they do not all charge or discharge at once?"
+  ]
+}

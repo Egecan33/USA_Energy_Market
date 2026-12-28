@@ -1,0 +1,599 @@
+{
+  "episode_id": "energy-capital-2025-04-17-how-load-flexibility-could-unlock-energy",
+  "one_liner": "Duke's Tyler Norris explains how curtailing new data centers for 0.25% to 1% of their possible use could fit 6.5 to 15 GW into ERCOT without new capacity, with faster interconnection as the reward.",
+  "summary": "Doug Lewin interviews Tyler Norris about Rethinking Load Growth, the Duke study that asked how much new load existing systems could carry if that load gave way at peak. The study took nine years of hourly load for 22 balancing authorities, about 95% of US demand, and found room for about 76 GW if new load is curtailed for 0.25% of its maximum annual use, and 98 GW at 0.5%. For ERCOT the figures are 6.5 GW, 10 GW at 0.5% and 15 GW at 1%. Curtailment is mostly partial: about 85 hours a year at the lowest level, three to five hours at a time, with at least half the load kept in about 90% of those hours. Norris stresses that this is a first-order technical estimate that leaves out transmission limits, and says even half would matter. The room exists because grids are built for peaks. ERCOT's load factor is 53%, and more than 10% of a typical system serves about 35 hours. He argues that AI training can be shifted more easily than older computing, though data are poor. Risk is moving to short, sharp winter mornings, where batteries, day-ahead notice and replacing resistance heat help most. Price alone will not persuade data centers; faster connection will, as in ERCOT's Controllable Load Resource route. To protect other customers he wants security deposits and direct cost assignment. He closes by crediting ERCOT's interconnection record to its energy-only design, which keeps connection separate from capacity eligibility.",
+  "why_it_matters": "The Duke numbers became the standard argument for flexible interconnection of large loads, so it helps to have the author state their limits: no transmission constraints, no reserve margin, and an average that extreme weather can break. The trade he describes, speed in return for measurable curtailment, is the logic behind later Texas and PJM large load rules.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "transmission-interconnection",
+    "capacity-adequacy",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Tyler Norris",
+      "role": "Fellow and PhD student",
+      "org": "Duke University, Nicholas Institute and Nicholas School"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:38",
+      "title": "What the study asked and found",
+      "summary": "Regulators were told data centers are inflexible, so the team measured how much curtailable load each system could add."
+    },
+    {
+      "at": "00:03:40",
+      "title": "What curtailment looks like",
+      "summary": "Events are short and partial, so storage sized below full load could cover many of them."
+    },
+    {
+      "at": "00:03:42",
+      "title": "Are data centers really flat loads?",
+      "summary": "Cooling varies by season, training can jump or be shifted, and public data are thin."
+    },
+    {
+      "at": "00:03:46",
+      "title": "Load factor and unused capacity",
+      "summary": "ERCOT runs at a 53% load factor, with spare room outside a few extreme hours."
+    },
+    {
+      "at": "00:03:50",
+      "title": "Flexibility from households",
+      "summary": "A data center that cannot curtail could pay for thermostats, water heaters or weatherization elsewhere."
+    },
+    {
+      "at": "00:03:52",
+      "title": "Risk moves to winter mornings",
+      "summary": "Solar and storage cut summer risk, leaving short heating spikes that resistance heat makes worse."
+    },
+    {
+      "at": "00:03:54",
+      "title": "Demand response and speed to power",
+      "summary": "Low capacity prices stalled demand response, and faster interconnection now revives interest."
+    },
+    {
+      "at": "00:04:00",
+      "title": "Protecting other customers",
+      "summary": "Security deposits and direct assignment of upgrade costs keep the bill off existing ratepayers."
+    },
+    {
+      "at": "00:04:06",
+      "title": "Why ERCOT connects generators faster",
+      "summary": "An energy-only market does not tie interconnection to capacity eligibility."
+    },
+    {
+      "at": "00:04:10",
+      "title": "DeepSeek and forecast uncertainty",
+      "summary": "Efficiency gains briefly lowered expectations and added doubt about inference load."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Across 22 US balancing authorities covering about 95% of national load, Duke's study found that 76 GW of new load could be added if it were curtailed for 0.25% of its maximum annual use, and 98 GW at 0.5%.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:03:38",
+      "quote": "It aggregated to about 98 gigawatts of new load you could add. At the 0.25% level, it aggregated to 76 gigawatts",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Duke study is a first-order technical estimate that ignores transmission constraints, so real headroom is smaller; it also leaves out the reserve margin, which would work the other way.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:03:38",
+      "quote": "this is a first-order technical potential assessment",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Planning Reserve Margin"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In ERCOT the Duke study found room for about 6.5 GW of new data centers at 0.25% curtailment, 10 GW at 0.5% and 15 GW at 1%, without adding capacity.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:03:39",
+      "quote": "at that 0.25% level, 6.5 gigawatts of data centers could come online without any new capacity needed",
+      "concepts": [
+        "Curtailment-Enabled Headroom",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Flexible load rarely has to shut down. At 0.25% curtailment some reduction occurs in about 85 hours a year, events average three to five hours, and at least half the new load keeps running in about 90% of those hours.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:03:40",
+      "quote": "in about 90% of those hours, at least half of the new load is retained",
+      "concepts": [
+        "Load Flexibility",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Because most curtailment events are partial and short, a data center battery sized at 20% to 25% of maximum load could provide much of the flexibility needed.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:03:40",
+      "quote": "instead of sizing it at 100% of the max draw of the load, even 20 to 25% could give you a lot of flexibility",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load factor sets how much flexible load a grid can add. ERCOT's was 53% over nine years of hourly data, which means average demand was just over half of peak, and about 65% in summer.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:03:46",
+      "quote": "the average demand over the maximum peak demand, based on nine years of hourly load data",
+      "concepts": [
+        "Load Factor",
+        "System Headroom"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "More than 10% of the power system is built to serve about 35 hours a year of extreme peak load.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:03:46",
+      "quote": "more than 10% of the system is built to serve about 35 hours a year of extreme peak load",
+      "concepts": [
+        "Peak Demand",
+        "Load Factor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Older computing such as cloud services is close to a flat load, but AI data centers are not: training power can fall from maximum to zero within a minute, and training jobs can be delayed or brought forward by a few hours.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:03:42",
+      "quote": "there are a lot of limitations because we just don’t have good hour-by-hour, season-by-season usage data for data centers",
+      "concepts": [
+        "AI Training Workload",
+        "AI Inference Workload",
+        "Temporal Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center cooling load changes with the season: Google's North Carolina site reports a power usage effectiveness of about 1.06 in winter and 1.25 in summer.",
+      "kind": "number",
+      "speaker": "Tyler Norris",
+      "at": "00:03:42",
+      "quote": "PUE is around 1.06 in winter versus 1.25 in summer",
+      "concepts": [
+        "Power Usage Effectiveness",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Winter peaks are shorter and sharper than summer peaks: heating jumps between 6 and 9 a.m. and fades quickly, while summer load stays high from mid-afternoon to evening, so a little flexibility goes further in winter.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:03:48",
+      "quote": "the average duration is substantially lower in the winter than in the summer",
+      "concepts": [
+        "Winter Peaking",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar and storage have moved loss of load risk from summer afternoons to winter mornings in a growing number of regions, including Texas and the Southeast, because they cut the summer peak and leave rare cold spikes.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:03:52",
+      "quote": "this shift in loss of load expectation from summer afternoons to winter mornings is now happening in a growing number of jurisdictions",
+      "concepts": [
+        "Loss of Load Expectation",
+        "Winter Peaking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers unwilling to curtail could buy flexibility from others by paying for smart thermostats, preheated water heaters or home weatherization, which lowers system peaks and frees room for their own load.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:03:50",
+      "quote": "one option is for them to procure flexibility from others",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand response participation stalled in the mid-2010s because many markets had surplus capacity and little load growth, which kept capacity prices low, and some markets added limits on aggregated resources.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:03:54",
+      "quote": "First, we became long on capacity in a lot of markets. That drove capacity prices down",
+      "concepts": [
+        "Demand Response",
+        "Capacity Market",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Price alone is unlikely to make AI data centers join demand response. The incentive that works is faster interconnection, together with emergency programs that prevent blackouts.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:03:56",
+      "quote": "expect AI-specialized data centers to participate in demand response just based on economic incentives alone",
+      "concepts": [
+        "Speed to Power",
+        "Demand Response",
+        "Large Load Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT revised its Controllable Load Resource service to state the trade between flexibility and connection speed, with the aim of letting new large loads connect within two years.",
+      "kind": "fact",
+      "speaker": "Tyler Norris",
+      "at": "00:03:54",
+      "quote": "they were trying to design a product that could allow new large loads to get online within two years",
+      "concepts": [
+        "Controllable Load Resource",
+        "Large Load Interconnection",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas had about 1 GW of emergency response service in April 2025, with 10 and 30 minute notice. A 24-hour notice product, as in Senate Bill 6, could attract loads that cannot respond in real time but can prepare for a forecast storm.",
+      "kind": "mechanism",
+      "speaker": "Doug Lewin",
+      "at": "00:03:55",
+      "quote": "A 24-hour notice product could open up participation from loads",
+      "concepts": [
+        "Emergency Response Service",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Existing customers can benefit from data center growth only with firm rules: security deposits against projects that withdraw, and, as proposed in Indiana, full assignment of triggered generation and transmission costs to the new load.",
+      "kind": "opinion",
+      "speaker": "Tyler Norris",
+      "at": "00:04:02",
+      "quote": "assign 100% of any triggered system upgrades (whether for generation or transmission) to the new load, not existing ratepayers",
+      "concepts": [
+        "Direct Assignment of Costs",
+        "Cost Causation",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT connects generators faster because it is an energy-only market. Other organized markets tie connection to capacity eligibility, so deliverability studies charge each new generator for every upgrade and block the queue.",
+      "kind": "mechanism",
+      "speaker": "Tyler Norris",
+      "at": "00:04:08",
+      "quote": "the most fundamental one is this rigid linkage between interconnection and capacity eligibility",
+      "concepts": [
+        "Connect and Manage",
+        "Energy-Only Market",
+        "Network Resource Interconnection Service",
+        "Network Upgrade"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "From 2021 to 2023 ERCOT connected at least 70% more generation capacity than any other organized US market, although its load is about half of PJM's.",
+      "kind": "number",
+      "speaker": "Doug Lewin",
+      "at": "00:04:05",
+      "quote": "ERCOT interconnected at least 70% more generation capacity than any other organized market",
+      "concepts": [
+        "Connect and Manage",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New load addable at 0.25% curtailment, 22 balancing authorities",
+      "value": "76",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:03:38"
+    },
+    {
+      "metric": "New load addable at 0.5% curtailment, 22 balancing authorities",
+      "value": "about 98",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:03:38"
+    },
+    {
+      "metric": "New load addable at 0.25% curtailment",
+      "value": "6.5",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:03:39"
+    },
+    {
+      "metric": "New load addable at 0.5% curtailment",
+      "value": "10",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:03:39"
+    },
+    {
+      "metric": "New load addable at 1% curtailment",
+      "value": "15",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:03:39"
+    },
+    {
+      "metric": "Hours a year with some curtailment at the 0.25% level",
+      "value": "about 85",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:03:40"
+    },
+    {
+      "metric": "Average length of a curtailment event",
+      "value": "3 to 5",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:03:40"
+    },
+    {
+      "metric": "ERCOT load factor over nine years of hourly data",
+      "value": "53",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Tyler Norris",
+      "at": "00:03:46"
+    },
+    {
+      "metric": "ERCOT average summer load factor",
+      "value": "around 65",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Tyler Norris",
+      "at": "00:03:46"
+    },
+    {
+      "metric": "Hours a year served by more than 10% of the system",
+      "value": "about 35",
+      "unit": "hours",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:03:46"
+    },
+    {
+      "metric": "Possible share of US load growth from AI data centers over five to seven years, in some forecasts",
+      "value": "up to 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tyler Norris",
+      "at": "00:03:50"
+    },
+    {
+      "metric": "ERCOT emergency response service",
+      "value": "about 1",
+      "unit": "GW",
+      "as_of": "2025-04",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:03:55"
+    },
+    {
+      "metric": "Generation connected in ERCOT compared with the next organized market, 2021 to 2023",
+      "value": "at least 70",
+      "unit": "percent more",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Doug Lewin",
+      "at": "00:04:05"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Load factor as a map of spare capacity",
+      "explanation": "Divide average demand by peak demand. The lower the result, the more new load a system can carry if that load steps aside in the few hours near the peak. The scarce thing is a small number of hours, not energy in general.",
+      "speaker": "Tyler Norris",
+      "at": "00:03:46"
+    },
+    {
+      "name": "Pay for flexibility with speed",
+      "explanation": "When a customer values time more than money, a bill credit will not change its behavior but an earlier connection date will. Write the curtailment duty into the interconnection offer, where the customer already wants something.",
+      "speaker": "Tyler Norris",
+      "at": "00:03:56"
+    },
+    {
+      "name": "Separate connection from capacity rights",
+      "explanation": "If every generator must prove full deliverability before it connects, each study carries the whole system's upgrade cost. Letting it connect for energy and managing congestion later removes that barrier, at the price of more curtailment risk for the owner.",
+      "speaker": "Tyler Norris",
+      "at": "00:04:08"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "More US jurisdictions will adopt upfront security requirements for large loads.",
+      "speaker": "Tyler Norris",
+      "at": "00:04:02",
+      "quote": "see more jurisdictions follow suit",
+      "deadline": null
+    },
+    {
+      "text": "AI data centers could account for up to half of US electricity load growth over the five to seven years after 2025, according to some forecasts Norris cites.",
+      "speaker": "Tyler Norris",
+      "at": "00:03:50",
+      "quote": "electricity load growth over the next five to seven years could come from AI-specialized data centers, according to some forecasts",
+      "deadline": "2032"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers must be planned as firm load",
+      "position": "AI data centers can accept short, partial curtailment, so planners should not treat them all as constant load.",
+      "against": "The industry message to state regulators that new data centers are 100% inflexible",
+      "speaker": "Tyler Norris",
+      "at": "00:03:38"
+    },
+    {
+      "topic": "Whether large loads will lower other customers' bills",
+      "position": "They can, but only if regulators set security and cost assignment rules now.",
+      "against": "Doug Lewin's worry that sophisticated customers will work the system and leave the cost to households",
+      "speaker": "Tyler Norris",
+      "at": "00:04:00"
+    }
+  ],
+  "concepts": [
+    "Curtailment-Enabled Headroom",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Data Center",
+    "Planning Reserve Margin",
+    "Behind-the-Meter Storage",
+    "Load Factor",
+    "System Headroom",
+    "Peak Demand",
+    "AI Training Workload",
+    "AI Inference Workload",
+    "Temporal Flexibility",
+    "Power Usage Effectiveness",
+    "Winter Peaking",
+    "Loss of Load Expectation",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Capacity Market",
+    "DER Aggregation",
+    "Speed to Power",
+    "Large Load Interconnection",
+    "Controllable Load Resource",
+    "Emergency Response Service",
+    "Direct Assignment of Costs",
+    "Cost Causation",
+    "Large Load Tariff",
+    "Connect and Manage",
+    "Energy-Only Market",
+    "Network Resource Interconnection Service",
+    "Network Upgrade",
+    "Interconnection Queue"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "Duke University",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Tyler Norris",
+      "kind": "person"
+    },
+    {
+      "name": "Doug Lewin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Rethinking Load Growth: Assessing the Potential for Integration of Large Flexible Loads in US Power Systems",
+      "author": "Tyler Norris and coauthors, Duke University",
+      "at": "00:02:01"
+    },
+    {
+      "kind": "report",
+      "title": "United States Data Center Energy Usage Report",
+      "author": "Lawrence Berkeley National Laboratory",
+      "at": "00:03:42"
+    },
+    {
+      "kind": "book",
+      "title": "Abundance",
+      "author": "Ezra Klein and Derek Thompson",
+      "at": "00:03:45"
+    },
+    {
+      "kind": "other",
+      "title": "Congressional testimony on interconnection, 2025",
+      "author": "Tyler Norris",
+      "at": "00:04:05"
+    }
+  ],
+  "open_questions": [
+    "How much of the 6.5 to 15 GW in ERCOT survives once transmission constraints are modeled?",
+    "What would the headroom be if the load arrived in one congested zone instead of being spread across the system?",
+    "Should a new large load pay a fee based on how much it raises loss of load expectation for everyone else?",
+    "Would paying to replace resistance heating create more winter headroom per dollar than on-site batteries?",
+    "How can other markets separate interconnection from capacity eligibility without weakening resource adequacy?"
+  ]
+}

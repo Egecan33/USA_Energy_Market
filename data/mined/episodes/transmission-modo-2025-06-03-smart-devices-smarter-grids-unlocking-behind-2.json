@@ -1,0 +1,89 @@
+{
+  "episode_id": "transmission-modo-2025-06-03-smart-devices-smarter-grids-unlocking-behind-2",
+  "one_liner": "Axle Energy's Karl Bach argues that car chargers, home batteries and heat pumps, reached through manufacturers and not through a new consumer app, will eventually undercut grid batteries because the hardware is already paid for.",
+  "summary": "Karl Bach, chief executive of the British aggregator Axle Energy, explains to Modo Energy's Quentin Scrimshire how a two-year-old firm of about 20 people reached hundreds of thousands of devices and over a gigawatt of rated capacity. Axle is a back-end layer. It sells to device makers and energy suppliers, who already have the customer, because a household does not need another app. The customer states a need, such as a full car by 7 a.m., and Axle chooses the hours. Trust rests on an order of promises: the device does its main job first, the customer can override, participation costs nothing, and only then does it earn money. Market access took two years. Axle now trades wholesale power, the capacity market, grid operator services and local network markets, and says it was first to bring home devices into several of them. The rules were written for a few large plants. The technical work lies in uncertainty, since firmware differs, home Wi-Fi drops out and cars drive away, so software must estimate how much each device can give at each moment. Bach's larger argument is that the grid is reversing, from fixed demand and flexible supply to the opposite. His contrarian view is that distributed flexibility will beat grid-scale storage, since the equipment is bought for another purpose and sits where power is used. Scrimshire disagrees: the added cost is not zero, large batteries gain from scale, and the value of location depends on the grid's constraints.",
+  "why_it_matters": "The British case shows what US virtual power plant companies would need: direct market access without the retailer's consent, partnerships with device makers, and proof of delivery from meters. It also states both sides of the question whether home devices will erode battery revenue. Bach sells the product he praises, and the gigawatt is rated capacity, not what can be dispatched at one time.",
+  "signal": 3,
+  "pillars": ["storage-flexibility", "demand-load-growth", "wholesale-design"],
+  "guests": [
+    {"name": "Karl Bach", "role": "Co-founder and chief executive", "org": "Axle Energy"}
+  ],
+  "sections": [
+    {"at": "00:01:13", "title": "What Axle does", "summary": "A software layer connects household devices to markets on behalf of the companies that own the customer relationship."},
+    {"at": "00:03:15", "title": "Why suppliers and manufacturers buy it", "summary": "Shifting use lowers customer cost and protects a retailer from peak price exposure; device makers can act without the supplier."},
+    {"at": "00:07:41", "title": "How charging is controlled", "summary": "The customer sets a finish time and the platform picks the hours, then registers and optimizes the device."},
+    {"at": "00:09:44", "title": "Four promises to the consumer", "summary": "Main use, control and no cost all rank above earning money."},
+    {"at": "00:12:54", "title": "Getting into the markets", "summary": "Two years of work opened wholesale, capacity, ancillary and local flexibility markets to home devices."},
+    {"at": "00:16:10", "title": "Dispatching unreliable devices", "summary": "An orchestration layer estimates the flexibility each device can give, and makers adapt protocols for fast response."},
+    {"at": "00:22:28", "title": "How large it could become", "summary": "Bach expects more than a terawatt of flexible consumer capacity within ten years."},
+    {"at": "00:28:01", "title": "A grid turned upside down", "summary": "Supply becomes fixed and demand flexible, which shifts control rooms from phone calls to price signals."},
+    {"at": "00:29:21", "title": "Home devices against grid batteries", "summary": "Bach says distributed flexibility will win on cost; the host disputes that it is free."}
+  ],
+  "claims": [
+    {"text": "Axle Energy reached hundreds of thousands of connected devices with over 1 GW of rated capacity in Great Britain within about two years, mostly electric vehicles, then batteries, then heating.", "kind": "number", "speaker": "Karl Bach", "at": "00:01:13", "quote": "that's over a gigawatt of of rated capacity", "concepts": ["Virtual Power Plant", "DER Aggregation"], "confidence": "medium"},
+    {"text": "An aggregator can work for a device manufacturer and sell the flexibility of its products without involving the customer's energy supplier.", "kind": "mechanism", "speaker": "Karl Bach", "at": "00:03:15", "quote": "we can do that independently of the energy provider or the utility", "concepts": ["DER Aggregation", "Virtual Power Plant"], "confidence": "high"},
+    {"text": "For a competitive retailer, load shifting has two values: it lowers cost for customers, and it reduces the retailer's exposure when everyone uses power at the winter evening peak.", "kind": "mechanism", "speaker": "Karl Bach", "at": "00:03:15", "quote": "you're also protecting against your own risk and exposure", "concepts": ["Competitive Retail Supplier", "Load Flexibility"], "confidence": "high"},
+    {"text": "Partnering with manufacturers and suppliers scales consumer flexibility better than a new consumer brand, because those firms already have trust and customers do not want another app.", "kind": "opinion", "speaker": "Karl Bach", "at": "00:06:34", "quote": "what the customer doesn't need is another app", "concepts": ["Virtual Power Plant", "DER Aggregation"], "confidence": "medium"},
+    {"text": "Managed charging works by asking for a finish time instead of a schedule: the driver says the car must be full by 7 a.m., and the platform picks the charging hours that create the most value.", "kind": "mechanism", "speaker": "Karl Bach", "at": "00:07:41", "quote": "I want my car to be fully charged by 7 a.m. I don't care when it charges", "concepts": ["Electric Vehicle Charging Load", "Load Flexibility"], "confidence": "high"},
+    {"text": "Consumer trust in device control depends on ranking: main use first, then customer override, then no cost, and earnings last. Moving earnings up the list is what destroys trust.", "kind": "opinion", "speaker": "Karl Bach", "at": "00:10:54", "quote": "the way that you ruin trust is by moving number four up in the up in the list", "concepts": ["Virtual Power Plant"], "confidence": "medium"},
+    {"text": "In Great Britain home devices can earn from day-ahead and intraday trading, balancing, the capacity market, grid operator ancillary services and local flexibility markets run by distribution networks.", "kind": "fact", "speaker": "Karl Bach", "at": "00:12:54", "quote": "We participate in the wholesale power market. So we're trading directly in day ahead intraday and balance. We participate in the UK's capacity market", "concepts": ["Ancillary Service", "Capacity Market", "DER Aggregation", "Local Flexibility Market"], "confidence": "high"},
+    {"text": "Britain's P415 rule change lets an independent aggregator trade distributed assets in the wholesale market directly, without the energy supplier. Axle says it was the first to use it that way.", "kind": "fact", "speaker": "Karl Bach", "at": "00:12:54", "quote": "doing so directly with distributed assets without the involvement of of the energy supplier", "concepts": ["DER Aggregation", "Virtual Power Plant"], "confidence": "medium"},
+    {"text": "Electricity markets shut out home devices mainly by design: rules assume a small number of large assets, and it took Axle about two years with operators and regulators to enter each market.", "kind": "mechanism", "speaker": "Karl Bach", "at": "00:12:54", "quote": "they were designed for a small number of large-scale assets. They were not designed for a large number of small-cale assets", "concepts": ["DER Aggregation"], "confidence": "high"},
+    {"text": "Dispatching thousands of home devices is a forecasting problem: firmware varies, Wi-Fi drops and cars drive away, so software must estimate what each device can give at each moment. Too much caution leaves revenue unearned.", "kind": "mechanism", "speaker": "Karl Bach", "at": "00:16:10", "quote": "it figures out at any given period of time how much flexibility can we get out of this asset", "concepts": ["DER Aggregation", "Virtual Power Plant"], "confidence": "high"},
+    {"text": "Fast grid services need device makers to change their communication protocols, because standard device software batches instructions and delays them when thousands are sent at once.", "kind": "mechanism", "speaker": "Karl Bach", "at": "00:16:10", "quote": "The default setting there is that those instructions are batched", "concepts": ["Fast Frequency Response", "DER Aggregation"], "confidence": "high"},
+    {"text": "An aggregator avoids retail billing but not settlement: it must prove delivery to the grid from meter readings, collect payment and pass the right share to each household.", "kind": "mechanism", "speaker": "Karl Bach", "at": "00:18:11", "quote": "we need to prove to the grid that we did what we said we're going to do and that's often through meter readings", "concepts": ["DER Aggregation", "Advanced Metering Infrastructure"], "confidence": "high"},
+    {"text": "Some British households with a battery earned about 1,000 pounds in six months from flexibility, though Bach says this is not the median result.", "kind": "number", "speaker": "Karl Bach", "at": "00:19:36", "quote": "they've made a,000 pounds in the past six months", "concepts": ["Behind-the-Meter Storage"], "confidence": "low"},
+    {"text": "The UK is introducing a license for companies that control consumer load, with data security duties, which Axle supports.", "kind": "fact", "speaker": "Karl Bach", "at": "00:20:50", "quote": "introducing a new licensing regime that will have a specific effective load controller restriction and license", "concepts": ["Load Flexibility"], "confidence": "high"},
+    {"text": "Power systems are reversing: for a century demand was fixed and generation followed it, while wind and solar make supply fixed and require demand to move.", "kind": "mechanism", "speaker": "Karl Bach", "at": "00:28:01", "quote": "you'll have much more fixed generation. You can't choose when the sun shines or the wind blows. And you'll have flexible consumption", "concepts": ["Load Flexibility"], "confidence": "medium"},
+    {"text": "Distributed flexibility needs almost no capital of its own, since cars, heating and home batteries are bought for other uses, and it sits closest to consumption, so Bach expects it to outcompete grid-scale storage.", "kind": "opinion", "speaker": "Karl Bach", "at": "00:29:21", "quote": "distributed flexibility is effectively capex free", "concepts": ["Behind-the-Meter Storage", "Battery Energy Storage System", "Virtual Power Plant"], "confidence": "low"},
+    {"text": "Flexibility is not always worth most next to demand: that depends on the constraints of the particular grid. Home systems also carry some capital cost and lack the scale savings of large batteries.", "kind": "opinion", "speaker": "Quentin Scrimshire", "at": "00:32:22", "quote": "it's very specific to the type of grid that you are connecting to and the kind of constraints you have on that grid", "concepts": ["Battery Energy Storage System", "Behind-the-Meter Storage"], "confidence": "medium"},
+    {"text": "As flexible resources grow, batteries will compete away each other's margins, and so will demand flexibility, until the two compete directly for the same value.", "kind": "forecast", "speaker": "Quentin Scrimshire", "at": "00:32:22", "quote": "batteries will cannibalize batteries and demand side response or flexibility will cannibalize demand side flexibility", "concepts": ["Battery Cannibalization", "Load Flexibility"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Rated capacity connected to Axle Energy", "value": "over 1", "unit": "GW", "as_of": "2025-06", "region": "Great Britain", "speaker": "Karl Bach", "at": "00:01:13"},
+    {"metric": "Time Axle needed to enter all British markets", "value": "about 2", "unit": "years", "as_of": "2025-06", "region": "Great Britain", "speaker": "Karl Bach", "at": "00:12:54"},
+    {"metric": "Six-month earnings of a high-earning home battery owner", "value": "1,000", "unit": "GBP", "as_of": "2025", "region": "Great Britain", "speaker": "Karl Bach", "at": "00:19:36"},
+    {"metric": "Forecast electric vehicles on the road in ten years", "value": "500 million", "unit": "vehicles", "as_of": "2035", "region": "Global", "speaker": "Karl Bach", "at": "00:20:50"},
+    {"metric": "Forecast heat pumps installed in ten years", "value": "600 million", "unit": "heat pumps", "as_of": "2035", "region": "Global", "speaker": "Karl Bach", "at": "00:22:28"},
+    {"metric": "Forecast flexible consumer capacity in ten years", "value": "over 1", "unit": "TW", "as_of": "2035", "region": "Global", "speaker": "Karl Bach", "at": "00:22:28"},
+    {"metric": "Installed generation capacity worldwide", "value": "about 9", "unit": "TW", "as_of": "2025", "region": "Global", "speaker": "Karl Bach", "at": "00:22:28"}
+  ],
+  "mental_models": [
+    {"name": "Four promises in order", "explanation": "Any program that controls a customer's device should rank its duties: do the main job, allow override, never cost money, and only then earn. A program that optimizes for revenue first will lose the customer.", "speaker": "Karl Bach", "at": "00:09:44"},
+    {"name": "Opportunity cost, not capital cost", "explanation": "Compare flexible resources by what it costs to make one more unit available. A car already bought for driving has a low cost of helping the grid, while a grid battery must recover its whole investment from that service.", "speaker": "Karl Bach", "at": "00:31:21"},
+    {"name": "Landline to mobile", "explanation": "The firm that owns today's customer relationship is not the automatic winner of the next service. Billing for energy and controlling a car charger are different skills, as fixed and mobile telephony were.", "speaker": "Karl Bach", "at": "00:25:47"}
+  ],
+  "predictions": [
+    {"text": "Within ten years the world will have more than 1 TW of flexible capacity in consumer devices, on par with grid-scale batteries.", "speaker": "Karl Bach", "at": "00:22:28", "quote": "I think it's highly likely that that's over a terowatt of flexible capacity", "deadline": "2035"},
+    {"text": "Distributed flexibility will eventually outcompete grid-scale storage.", "speaker": "Karl Bach", "at": "00:29:21", "quote": "distributed flexibility will eventually out compete grids scale storage", "deadline": null},
+    {"text": "Consumers will shop around between competing flexibility providers as the market matures.", "speaker": "Karl Bach", "at": "00:24:28", "quote": "consumers will shop around and pick what's best for them", "deadline": null}
+  ],
+  "disagreements": [
+    {"topic": "Whether home devices will beat grid-scale batteries", "position": "They need little dedicated capital and sit closest to consumption, while good battery sites and connections are running out.", "against": "Quentin Scrimshire, who says the capital cost is not zero, large batteries have scale savings and location value depends on the grid", "speaker": "Karl Bach", "at": "00:29:21"},
+    {"topic": "Whether energy suppliers are the natural owners of home flexibility", "position": "Suppliers can do it, but their relationship is about billing, and customers may trust another firm to control their devices.", "against": "The view that large suppliers such as Octopus Energy will do this themselves", "speaker": "Karl Bach", "at": "00:25:47"}
+  ],
+  "concepts": ["Virtual Power Plant", "DER Aggregation", "Distributed Energy Resource", "Load Flexibility", "Electric Vehicle Charging Load", "Behind-the-Meter Storage", "Battery Energy Storage System", "Battery Cannibalization", "Demand Response", "Capacity Market", "Ancillary Service", "Fast Frequency Response", "Competitive Retail Supplier"],
+  "new_concepts": [
+    {"name": "Local Flexibility Market", "definition": "A market in which a distribution network operator pays nearby customers or devices to change their load or output, usually to avoid or delay a network upgrade.", "aliases": ["DSO flexibility market", "distribution flexibility market"]}
+  ],
+  "entities": [
+    {"name": "Axle Energy", "kind": "company"},
+    {"name": "Modo Energy", "kind": "company"},
+    {"name": "Octopus Energy", "kind": "company"},
+    {"name": "Accel", "kind": "company"},
+    {"name": "National Energy System Operator", "kind": "organization"},
+    {"name": "SolarEdge", "kind": "company"},
+    {"name": "BSC Modification P415", "kind": "law"},
+    {"name": "Karl Bach", "kind": "person"},
+    {"name": "Quentin Scrimshire", "kind": "person"}
+  ],
+  "references": [
+    {"kind": "podcast", "title": "Transmission episode on the P415 wholesale market access rule", "author": "Modo Energy", "at": "00:12:54"}
+  ],
+  "open_questions": [
+    "How much of the gigawatt of rated capacity can be dispatched at the same time on a winter evening?",
+    "What does the median household earn, and what share of revenue does the aggregator keep?",
+    "Which US markets would let an aggregator sell without the retail supplier or utility, as P415 does in Britain?",
+    "What is the real added cost of making a home battery or charger ready for the grid, given the host's doubt that it is zero?"
+  ]
+}

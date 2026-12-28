@@ -1,0 +1,68 @@
+{
+  "episode_id": "td-world-live-2026-10-26-scaling-global-manufacturing-to-meet-ai",
+  "one_liner": "In a sponsored interview, GameChange Energy's CEO argues that 36 to 48 month transformer lead times show a seller's market that new entrants, like his India plant, can break into.",
+  "summary": "Nikki Chandler interviews Phil Vyhanek, chief executive of GameChange Energy, in an episode the company sponsors. Vyhanek describes a solar tracker maker, founded in 2012, that has moved into wiring, combiner boxes and now transformers because its developer, contractor and utility customers asked for more transformer supply. He says data center builders face two sets of constraints at once: equipment, with domestic steel tight and transformer lead times of 30 to 40 months, and policy, with an FCC ban on some inverters and new bulk power restrictions on inverters, transformers and power conversion systems. His answer is a wide supply base with many levers. For trackers the company can offer a fully domestic product or the cheapest global mix from India, Thailand, Vietnam or China. For transformers the flexibility covers only steel and aluminum, because manufacturing is in India alone. He adds that solar projects may plan for years but then compress final design and supply into a short window, and late module changes cascade into structure, steel and wiring. On why a tracker company would enter transformers, he argues that every electron passes through them, that aging grids and new generation both need them, and that long lead times show incumbents who have not adapted. The first plant took about 16 months from groundbreaking to pad-mount units and reaches 138 kV; a second plant for up to 500 kV is due in about 12 to 14 months, with high-voltage shipments possible within 24. His advice to utilities is to consider new entrants, which is also his sales pitch.",
+  "why_it_matters": "It gives dated, supplier-side figures for transformer lead times and for how fast a new factory can be built, which bear on whether the shortage is structural or can be competed away. Everything comes from a sponsor selling into that shortage, so the capacity and quality statements need independent support.",
+  "signal": 2,
+  "pillars": ["transmission-interconnection", "demand-load-growth", "federal-policy-tax"],
+  "guests": [
+    {"name": "Phil Vyhanek", "role": "Chief executive officer", "org": "GameChange Energy"}
+  ],
+  "sections": [
+    {"at": "00:02:28", "title": "From trackers to transformers", "summary": "GameChange explains its tracker business and why customers pulled it into wiring products and transformers."},
+    {"at": "00:04:38", "title": "Equipment and policy constraints", "summary": "Domestic steel, transformer lead times and shifting trade rules all limit data center and grid projects."},
+    {"at": "00:09:06", "title": "Compressed construction schedules", "summary": "Projects wait years for interconnection, then condense final design and supply, with late module changes rippling through the design."},
+    {"at": "00:11:16", "title": "How much sourcing can really shift", "summary": "Tracker supply can move between countries; transformer manufacturing is fixed in India with flexible materials."},
+    {"at": "00:13:26", "title": "Systems behind a distributed network", "summary": "A single global ERP and portal keep parts arriving in the right sequence."},
+    {"at": "00:17:01", "title": "Building transformer capacity", "summary": "Why the company saw room for a new entrant and how long its two plants take to bring online."},
+    {"at": "00:20:18", "title": "Advice to utilities", "summary": "Vyhanek urges utilities to consider new suppliers and to visit the factory."}
+  ],
+  "claims": [
+    {"text": "Buyers of transformers for data centers and grid projects were facing lead times of about 30 to 40 months in October 2026, according to GameChange Energy's CEO.", "kind": "number", "speaker": "Phil Vyhanek", "at": "00:05:41", "quote": "people are dealing with anywhere between 30 to 40 month lead times on um on transformers", "concepts": ["Transformer Lead Time", "Data Center"], "confidence": "medium"},
+    {"text": "A transformer market with 36 to 48 month lead times is a seller's market in which incumbents have not adapted to demand, which leaves room for new entrants.", "kind": "opinion", "speaker": "Phil Vyhanek", "at": "00:18:02", "quote": "a 36 to 48 month lead time for transformers does not scream a market that has been adapting to the demand and customer requirements", "concepts": ["Transformer Lead Time"], "confidence": "medium"},
+    {"text": "Domestic steel supply had become a constraint for data center construction by late 2026 for developers that specify US steel.", "kind": "fact", "speaker": "Phil Vyhanek", "at": "00:05:41", "quote": "if you're using domestic steel, that becomes a constraint that you're having to deal with today", "concepts": ["Data Center"], "confidence": "medium"},
+    {"text": "An FCC ban affecting inverters and bulk power restrictions on inverters, transformers and power conversion systems made US equipment sourcing tighter in 2026 than it had been a few months earlier.", "kind": "fact", "speaker": "Phil Vyhanek", "at": "00:07:47", "quote": "that creates even more constraints than what you were dealing with just a couple months ago", "concepts": ["Covered List", "Transformer Lead Time"], "confidence": "medium"},
+    {"text": "Solar and interconnection projects often spend years in planning while waiting for interconnection, then compress the time from final design to equipment supply, so suppliers must respond on short notice.", "kind": "mechanism", "speaker": "Phil Vyhanek", "at": "00:09:06", "quote": "you're seeing people from final design to supply be incredibly condensed", "concepts": ["Generator Interconnection"], "confidence": "medium"},
+    {"text": "Late changes in solar module supply cascade into a project's structural design, steel requirements and electrical balance of system.", "kind": "mechanism", "speaker": "Phil Vyhanek", "at": "00:10:09", "quote": "they have a cascading effect of of impacting the structural design, the steel requirements that you have", "concepts": ["Single-Axis Tracking"], "confidence": "high"},
+    {"text": "GameChange can shift tracker sourcing between countries as trade policy changes, but its transformers can only be made in India, so for that product only materials such as steel and aluminum can be re-sourced.", "kind": "fact", "speaker": "Phil Vyhanek", "at": "00:12:18", "quote": "from a manufacturing location, we are we are focused on India", "concepts": [], "confidence": "high"},
+    {"text": "The United States had more variability in trade policy in 2026 than any other market that tracker maker GameChange serves, while its other global markets were more stable to plan for.", "kind": "opinion", "speaker": "Phil Vyhanek", "at": "00:14:46", "quote": "we probably have more variability in the US today than we do in any of the other global markets", "concepts": [], "confidence": "medium"},
+    {"text": "GameChange's first transformer plant took about 16 months from groundbreaking to production of medium-voltage pad-mount units, and it can build units up to 138 kV.", "kind": "number", "speaker": "Phil Vyhanek", "at": "00:19:05", "quote": "it probably took us around um 16 months in total to from breaking ground to having our medium voltage um pad mount transformers rolling off the line", "concepts": ["Transformer Lead Time"], "confidence": "medium"},
+    {"text": "Utilities told GameChange that they were open to buying transformers from a new and more flexible supplier.", "kind": "fact", "speaker": "Phil Vyhanek", "at": "00:18:02", "quote": "an openness to work with somebody who was new and potentially somebody who is a little bit more flexible", "concepts": ["Transformer Lead Time"], "confidence": "low"}
+  ],
+  "numbers": [
+    {"metric": "Transformer lead times faced by buyers", "value": "30 to 40", "unit": "months", "as_of": "2026-10", "region": "United States", "speaker": "Phil Vyhanek", "at": "00:05:41"},
+    {"metric": "Transformer lead times, as restated later in the interview", "value": "36 to 48", "unit": "months", "as_of": "2026-10", "region": "United States", "speaker": "Phil Vyhanek", "at": "00:18:02"},
+    {"metric": "GameChange annual equipment supply", "value": "well over 20", "unit": "GW per year", "as_of": "2026", "region": "Global", "speaker": "Phil Vyhanek", "at": "00:10:09"},
+    {"metric": "GameChange supply chain capacity", "value": "well over 60", "unit": "GW", "as_of": "2026", "region": "Global", "speaker": "Phil Vyhanek", "at": "00:10:09"},
+    {"metric": "Time from groundbreaking to first pad-mount transformers at the first plant", "value": "around 16", "unit": "months", "as_of": "2026", "region": "India", "speaker": "Phil Vyhanek", "at": "00:19:05"},
+    {"metric": "Highest voltage of the first plant's transformers", "value": "138", "unit": "kV", "as_of": "2026-10", "region": "India", "speaker": "Phil Vyhanek", "at": "00:19:05"},
+    {"metric": "Highest voltage planned at the second plant", "value": "500", "unit": "kV", "as_of": "2026-10", "region": "India", "speaker": "Phil Vyhanek", "at": "00:19:05"}
+  ],
+  "mental_models": [
+    {"name": "Lead time as a sign of market power", "explanation": "A long, persistent equipment lead time says that sellers do not need to compete for orders. That is a cost for buyers and an invitation for a new entrant that can build a factory faster than the incumbents' backlog clears.", "speaker": "Phil Vyhanek", "at": "00:18:02"}
+  ],
+  "predictions": [
+    {"text": "GameChange's second transformer plant, for units up to 500 kV, will be running about 12 to 14 months after October 2026.", "speaker": "Phil Vyhanek", "at": "00:19:05", "quote": "that'll come online in in probably about 12 to 14 months, the facility be up and running", "deadline": "2027-12"},
+    {"text": "GameChange will be able to start shipping high-voltage transformers within 24 months of October 2026.", "speaker": "Phil Vyhanek", "at": "00:20:18", "quote": "within 24 months, we can have the ability to start shipping high voltage transformers", "deadline": "2028-10"},
+    {"text": "Mexico will be a robust solar tracker market over the next couple of years.", "speaker": "Phil Vyhanek", "at": "00:15:55", "quote": "we think Mexico is going to have a really robust market um over the next couple of years", "deadline": "2028"}
+  ],
+  "disagreements": [
+    {"topic": "Whether utilities should stay with established transformer makers", "position": "A new entrant with a new factory and an experienced team can offer better lead times than incumbents with aging facilities.", "against": "Utility buyers' preference for established transformer suppliers", "speaker": "Phil Vyhanek", "at": "00:21:27"}
+  ],
+  "concepts": ["Transformer Lead Time", "Data Center", "Load Growth", "Covered List", "Single-Axis Tracking", "Generator Interconnection"],
+  "new_concepts": [
+    {"name": "Transformer Lead Time", "definition": "The time between ordering a power transformer and receiving it, used as a measure of how tight grid equipment supply is and as a constraint on energizing new load, generation and substations.", "aliases": ["transformer shortage", "transformer backlog", "transformer supply constraint"]}
+  ],
+  "entities": [
+    {"name": "GameChange Energy", "kind": "company"},
+    {"name": "Phil Vyhanek", "kind": "person"},
+    {"name": "Nikki Chandler", "kind": "person"},
+    {"name": "Federal Communications Commission", "kind": "agency"}
+  ],
+  "references": [],
+  "open_questions": [
+    "Which transformer classes do the 30 to 40 and 36 to 48 month lead times describe, and do they differ for pad-mount and extra-high-voltage units?",
+    "Do the bulk power restrictions mentioned in the interview reach transformers made in India?",
+    "How long does US utility qualification of a new transformer supplier take beyond the time needed to build the factory?"
+  ]
+}

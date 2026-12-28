@@ -1,0 +1,684 @@
+{
+  "episode_id": "open-circuit-2025-10-03-is-this-moment-for-distributed-energy",
+  "one_liner": "Distributed energy is now cheap and reliable enough to count as capacity, so the open question is whether utilities plan it into the grid or customers install it around them; the panel says state law will decide.",
+  "summary": "Stephen Lacey sets two pictures side by side. Andy Lubershane of Energy Impact Partners argues that distributed resources have become dispatchable capacity, while the Edison Electric Institute's report on over $1 trillion of utility spending barely mentions them. Katherine Hamilton recalls that her utility used storage rates and demand response in the 1980s and 1990s because it needed them, so the deciding factor is what the utility wants and can earn on. Jigar Shah frames the cost problem as utilization: utility assets run at about 40%, down from about 60%, so each kilowatt-hour carries more fixed cost. Load growth could reverse that, but only if about half of planned spending is replaced by cheaper local options. Tim Hade says distributed resources are inevitable, either to prevent grid failure or after it. The group criticizes governors who threaten to leave PJM without technical demands, such as Order 2222 or connect and manage, and says utility executives privately want laws that force cheaper options, which they cannot offer Wall Street on their own. Weak utility software is another brake, and Hade expects technology companies that need capacity to help fix it. California is the warning case. Its battery program, DSGS, brought almost 550 MW and may lose funding, while Shah calls it a patch over state rules that undercount batteries, and Hade says nobody can forecast resource adequacy revenue. The industry's own fault is soft cost, about half of project cost, which Hade thinks AI tools can cut by 30% to 50%. Shah expects more states to pass laws like California's in 2026.",
+  "why_it_matters": "The episode names the levers that decide whether distributed capacity scales: utilization of existing wires, state statute, market access under Order 2222, utility software and soft costs. Three of the four speakers build, finance or advise distributed energy companies, and several figures are given from memory, so use it for the argument and check the numbers elsewhere.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "retail-affordability",
+    "regulation-institutions",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Tim Hade",
+      "role": "Co-founder",
+      "org": "Brightfield Infrastructure"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:06:37",
+      "title": "Two pictures of distributed energy",
+      "summary": "One essay calls these resources real capacity while the utility trade group's trillion-dollar plan leaves them out."
+    },
+    {
+      "at": "00:09:36",
+      "title": "Utilities decide, and customers can leave",
+      "summary": "Hamilton says utilities used these tools when they wanted them, and Shah says the death spiral risk is real."
+    },
+    {
+      "at": "00:14:03",
+      "title": "Inevitable either way",
+      "summary": "Hade argues that distributed resources will be deployed before the grid fails or after it."
+    },
+    {
+      "at": "00:18:30",
+      "title": "Asset utilization",
+      "summary": "Falling utilization of utility assets raises unit cost, and load growth offers a way to reverse it."
+    },
+    {
+      "at": "00:20:57",
+      "title": "Governors, PJM and the regulators",
+      "summary": "States threaten to leave PJM but bring few technical demands, while utilities want a law they can point to."
+    },
+    {
+      "at": "00:32:27",
+      "title": "Batteries work, utility software does not",
+      "summary": "Cost declines make batteries obvious, but few utilities can dispatch them, and technology firms may help."
+    },
+    {
+      "at": "00:41:56",
+      "title": "California's battery program",
+      "summary": "DSGS delivered almost 550 MW, yet its budget is running out and it covers for deeper market faults."
+    },
+    {
+      "at": "00:50:19",
+      "title": "Subsidies, complexity and open markets",
+      "summary": "Rebates are hard to retire, and California's capacity rules are too complex to finance against."
+    },
+    {
+      "at": "00:57:02",
+      "title": "Soft costs",
+      "summary": "About half of project cost is neither hardware nor installation, and AI tools are starting to cut it."
+    },
+    {
+      "at": "01:05:06",
+      "title": "The next ten years",
+      "summary": "The speakers expect state laws, a more local grid and customers who act with or without permission."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US investor-owned utilities planned to spend more than $1 trillion as of 2025, almost all of it on transmission, substations, plants and utility-owned storage, with no mention of virtual power plants or customer batteries in the Edison Electric Institute's review.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:07:45",
+      "quote": "Utilities plan to spend more than a trillion dollars this decade",
+      "concepts": [
+        "Rate Base Growth",
+        "Virtual Power Plant",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Whether distributed resources get used depends mostly on whether the utility wants them and will pay for them: in the late 1980s and early 1990s utilities ran storage rates and demand response to gain time to build substations.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:09:36",
+      "quote": "whether the utility wants it and needs it and is willing to monetize it or not",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "SoCalGas filed a proposal with California's utility regulator to take industrial clusters off the electric grid with solar, batteries and simple-cycle gas, at a claimed rate of 11 cents per kWh.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:11:18",
+      "quote": "doing this denovo would give you 11 cent per kilowatt hour rates for for industrial clusters",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Utility Death Spiral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities avoided a death spiral after 2015 by blocking distributed resources: slow interconnection, no compensation, and rules that made third-party aggregation illegal in 16 states.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:13:00",
+      "quote": "we're going to make aggregation of resources illegal",
+      "concepts": [
+        "DER Aggregation",
+        "Utility Death Spiral",
+        "Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hade argues utilities can only choose the timing of distributed resources: they either use them to prevent grid failure, or the grid fails and customers install them anyway.",
+      "kind": "opinion",
+      "speaker": "Tim Hade",
+      "at": "00:14:03",
+      "quote": "utilities are either going to use deers to prevent the electric grid from failing or the electric grid is going to fail",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Grid Resilience"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Shah says utilization of US utility assets has fallen from roughly 60% to about 40% in 2025, so each kilowatt-hour has to pay for more fixed plant, which pushes rates up.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:17:43",
+      "quote": "every kilowatt hour that goes through it has to pay more to pay for it",
+      "concepts": [
+        "Grid Utilization Metric",
+        "Energy Affordability",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah claims about half of planned utility spending is optional and could be replaced by distributed resources at a 90% discount.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:19:31",
+      "quote": "the optional stuff can be better served at 90% discount to what you were going to do with deers",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Avoided Cost"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Most US utility chief executives and finance heads accept the case for cheaper distributed options, but middle management and policy staff resist it, according to Shah's 2024 talks as head of the federal Loan Programs Office.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:19:31",
+      "quote": "almost all of them get it, but their middle management is fighting it tooth and nail",
+      "concepts": [
+        "Investor-Owned Utility",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Governors who threatened in September 2025 to leave PJM brought no list of technical changes, such as Order 2222, grid-enhancing technology or connect and manage, and leaving would harm states that share power.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:22:10",
+      "quote": "Make no mistake that it's the dumbest idea ever to leave the PJM",
+      "concepts": [
+        "Connect and Manage",
+        "Grid-Enhancing Technology",
+        "Regional Transmission Organization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas connects new power plants faster because connect and manage guarantees only that a plant is safe to add, not that transmission capacity exists; the plant accepts curtailment instead.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:23:18",
+      "quote": "You're just guaranteeing that the new asset is safe to add to the grid",
+      "concepts": [
+        "Connect and Manage",
+        "Generator Interconnection",
+        "Renewable Curtailment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utility executives say they cannot tell Wall Street on their own that they will choose far cheaper options, so they ask for state laws that force them to.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:28:01",
+      "quote": "What we need you to do is to pass a law that forces us to do stuff that's 90% cheaper",
+      "concepts": [
+        "Averch-Johnson Effect",
+        "Investor-Owned Utility",
+        "Rate Base Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery cell costs were down 40% in a year and delivered commercial and industrial battery systems down 20% as of October 2025.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:32:27",
+      "quote": "battery costs at the cellular level are down 40% year-over-year this year",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If batteries spread without utility planning, wealthy homes and large companies protect themselves while customers with weak credit keep paying the grid's fixed costs.",
+      "kind": "mechanism",
+      "speaker": "Tim Hade",
+      "at": "00:35:12",
+      "quote": "are still paying the fixed cost of the grid",
+      "concepts": [
+        "Cost Shifting",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most US utilities have no software platform to dispatch distributed resources, so aggregators such as Voltus and CPower install their own revenue-grade meters, which works for commercial sites but is too expensive for homes.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:35:12",
+      "quote": "The vast majority of utilities don't have a DRMS platform by which to dispatch deers",
+      "concepts": [
+        "DER Aggregation",
+        "Curtailment Service Provider",
+        "Advanced Metering Infrastructure"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "FERC Order 2222 is slow to take effect because grid operators must change bidding parameters, locational rules, metering and telemetry, and then coordinate all of it with each utility.",
+      "kind": "mechanism",
+      "speaker": "Katherine Hamilton",
+      "at": "00:40:29",
+      "quote": "it's taking forever because of all these software updates",
+      "concepts": [
+        "DER Aggregation",
+        "Organized Wholesale Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California's Demand Side Grid Support program brought almost 550 MW from existing home and business batteries, but had about $15 million left in fall 2025 against a need of about $75 million.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:41:56",
+      "quote": "they only have about 15 million left for this program and they need about 75 million to make it work",
+      "concepts": [
+        "Virtual Power Plant",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah calls California's battery program a patch: community choice aggregators could pay the same batteries for resource adequacy, but the state regulator sets their accredited value too low for anyone to earn a return.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:43:41",
+      "quote": "impossibly low so that nobody can make money in that program",
+      "concepts": [
+        "Resource Adequacy",
+        "Effective Load Carrying Capability",
+        "Community Choice Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California's resource adequacy market is so complex that a battery developer cannot forecast ten years of revenue; Hade spent about $150,000 on consultants and still found the answer turned on assumptions such as Diablo Canyon's relicensing.",
+      "kind": "fact",
+      "speaker": "Tim Hade",
+      "at": "00:54:20",
+      "quote": "in consulting fees to feel like I had a good understanding of the resource adequacy market",
+      "concepts": [
+        "Resource Adequacy",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Unsubsidized residential solar costs about $1.90 per watt in Texas and about $4 in New York, a gap Shah blames on permitting and other business costs that New York has not reformed.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:51:46",
+      "quote": "residential solar in in Texas now is $1.90 a watt unsubsidized and in New York it's $4",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Soft Costs"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About half the cost of a typical distributed energy project is neither hardware nor installation but legal work, modeling, engineering drawings, permitting and customer acquisition.",
+      "kind": "number",
+      "speaker": "Tim Hade",
+      "at": "00:57:02",
+      "quote": "50% of the costs are not hardware or installation",
+      "concepts": [
+        "Soft Costs",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building a battery into an appliance, such as an air conditioner or an induction stove, adds flexible load without an interconnection or permitting process, which Shah thinks gives manufacturers a large demand response fleet.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "01:03:04",
+      "quote": "by having a battery in your HVAC system, there are no interconnection rules whatsoever or permitting requirements",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Demand Response",
+        "Interconnection"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US utility asset utilization, 2025",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:17:43"
+    },
+    {
+      "metric": "US utility asset utilization in an earlier, unclear year",
+      "value": "roughly 60",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:17:43"
+    },
+    {
+      "metric": "States where distributed resource aggregation was made illegal",
+      "value": "16",
+      "unit": "states",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Katherine Hamilton",
+      "at": "00:13:00"
+    },
+    {
+      "metric": "Year-over-year fall in battery cell cost",
+      "value": "40",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:32:27"
+    },
+    {
+      "metric": "Fall in delivered commercial and industrial battery system cost",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:32:27"
+    },
+    {
+      "metric": "Capacity in California's Demand Side Grid Support program",
+      "value": "almost 550",
+      "unit": "MW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Katherine Hamilton",
+      "at": "00:41:56"
+    },
+    {
+      "metric": "Funds left for Demand Side Grid Support",
+      "value": "about 15",
+      "unit": "$ million",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Katherine Hamilton",
+      "at": "00:41:56"
+    },
+    {
+      "metric": "Capacity utilization of some California distribution grids",
+      "value": "15",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Jigar Shah",
+      "at": "00:44:54"
+    },
+    {
+      "metric": "Average residential retail rate in Santa Barbara",
+      "value": "about 35",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "Santa Barbara, California",
+      "speaker": "Tim Hade",
+      "at": "00:47:15"
+    },
+    {
+      "metric": "Unsubsidized residential solar cost, Texas",
+      "value": "1.90",
+      "unit": "$/W",
+      "as_of": "2025",
+      "region": "Texas",
+      "speaker": "Jigar Shah",
+      "at": "00:51:46"
+    },
+    {
+      "metric": "Residential solar cost, New York",
+      "value": "4",
+      "unit": "$/W",
+      "as_of": "2025",
+      "region": "New York",
+      "speaker": "Jigar Shah",
+      "at": "00:51:46"
+    },
+    {
+      "metric": "Share of distributed project cost that is not hardware or installation",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:57:02"
+    },
+    {
+      "metric": "Reasonable soft cost cut from AI tools",
+      "value": "30 to 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Tim Hade",
+      "at": "00:59:03"
+    },
+    {
+      "metric": "US electricity rate increase over the previous four years",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "01:01:04"
+    },
+    {
+      "metric": "Air conditioning load Carrier is said to control",
+      "value": "100",
+      "unit": "GW",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "01:03:04"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Rates are a utilization problem",
+      "explanation": "A grid is mostly fixed cost, so the rate depends on how many kilowatt-hours pass through it. Before approving new plant, ask what would raise the use of what exists, because load that fits in spare hours lowers rates and load that needs new plant raises them.",
+      "speaker": "Jigar Shah",
+      "at": "00:18:30"
+    },
+    {
+      "name": "A law as cover",
+      "explanation": "When an executive cannot tell investors that a cheaper option is better, a mandate lets the company act without taking the blame. The reform to look for is the one that insiders privately ask to be forced on them.",
+      "speaker": "Jigar Shah",
+      "at": "00:28:01"
+    },
+    {
+      "name": "Before or after failure",
+      "explanation": "If a technology will be adopted in either case, the policy choice is about order. Planned adoption spreads the benefit to all customers, and unplanned adoption gives it to those who can pay.",
+      "speaker": "Tim Hade",
+      "at": "00:34:06"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Six more US states will pass laws in 2026 that promote virtual power plants and distributed resources, like the California bills of 2025.",
+      "speaker": "Jigar Shah",
+      "at": "01:08:45",
+      "quote": "we're going to pass legislation like this in another six states next year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Electricity will be a major issue in California's 2026 election for governor.",
+      "speaker": "Tim Hade",
+      "at": "00:47:15",
+      "quote": "this is going to be a massive issue in the 2026 gubernatorial election",
+      "deadline": "2026-11-03"
+    },
+    {
+      "text": "Utility software for managing distributed resources will improve greatly by about 2028.",
+      "speaker": "Tim Hade",
+      "at": "00:40:29",
+      "quote": "software platforms are going to get a lot better over the next uh you know 2 three years",
+      "deadline": "2028-10"
+    },
+    {
+      "text": "US electricity rates will rise by another 25% over the four years to late 2029.",
+      "speaker": "Jigar Shah",
+      "at": "01:03:04",
+      "quote": "another 25% rate increases that are coming over the next four years",
+      "deadline": "2029-10"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the utility plan is the right response to load growth",
+      "position": "Half of the planned spending is optional, and distributed resources can meet that part far more cheaply.",
+      "against": "The Edison Electric Institute, whose plan centers on more than $1 trillion of utility-owned investment",
+      "speaker": "Jigar Shah",
+      "at": "00:19:31"
+    },
+    {
+      "topic": "Leaving PJM",
+      "position": "States gain from sharing power, and Pennsylvania in particular exports it, so exit would hurt everyone.",
+      "against": "Governors who threatened to withdraw, led by Pennsylvania's Josh Shapiro",
+      "speaker": "Jigar Shah",
+      "at": "00:22:10"
+    },
+    {
+      "topic": "Dynamic pricing as the main tool for flexible demand",
+      "position": "Customers do not want to follow a price that changes every five minutes; aggregators should stack the revenue and handle it for them.",
+      "against": "California Public Utilities Commission staff",
+      "speaker": "Jigar Shah",
+      "at": "00:44:54"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Behind-the-Meter Storage",
+    "Grid Utilization Metric",
+    "Connect and Manage",
+    "Grid-Enhancing Technology",
+    "Resource Adequacy",
+    "Effective Load Carrying Capability",
+    "Community Choice Aggregation",
+    "Averch-Johnson Effect",
+    "Energy Affordability",
+    "Rate Base Growth",
+    "Dynamic Pricing",
+    "Cost Shifting",
+    "Demand Response",
+    "Load Growth"
+  ],
+  "new_concepts": [
+    {
+      "name": "Soft Costs",
+      "definition": "Project costs other than hardware and installation labor, such as customer acquisition, permitting, legal work, design and financing. They make up about half the cost of many distributed energy projects.",
+      "aliases": [
+        "soft cost"
+      ]
+    },
+    {
+      "name": "Utility Death Spiral",
+      "definition": "A feedback loop in which customers leave or cut grid purchases, fixed costs are spread over fewer sales, rates rise, and still more customers leave.",
+      "aliases": [
+        "death spiral"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Edison Electric Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "California Public Utilities Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "Demand Side Grid Support",
+      "kind": "law"
+    },
+    {
+      "name": "California Senate Bill 254",
+      "kind": "law"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Katherine Hamilton",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Tim Hade",
+      "kind": "person"
+    },
+    {
+      "name": "Brightfield Infrastructure",
+      "kind": "company"
+    },
+    {
+      "name": "Scale Microgrids",
+      "kind": "company"
+    },
+    {
+      "name": "Voltus",
+      "kind": "company"
+    },
+    {
+      "name": "CPower Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Carrier",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Steel for Fuel essay on the history of distributed energy resources",
+      "author": "Andy Lubershane",
+      "at": "00:06:37"
+    },
+    {
+      "kind": "podcast",
+      "title": "Catalyst interview with Andy Lubershane, September 18, 2025",
+      "author": "Shayle Kann",
+      "at": "00:07:45"
+    },
+    {
+      "kind": "report",
+      "title": "Edison Electric Institute financial review",
+      "author": "Edison Electric Institute",
+      "at": "00:07:45"
+    },
+    {
+      "kind": "paper",
+      "title": "Solar microgrids paper by Duncan Campbell",
+      "author": "Duncan Campbell",
+      "at": "00:11:18"
+    },
+    {
+      "kind": "report",
+      "title": "Quarterly EnergySage report on residential solar prices",
+      "author": "EnergySage",
+      "at": "01:01:04"
+    }
+  ],
+  "open_questions": [
+    "How is the 60% to 40% fall in utility asset utilization measured, and over which years?",
+    "What portion of the $1 trillion-plus utility plan could distributed resources really replace once reliability studies are done?",
+    "Did California restore money for Demand Side Grid Support, and what happened to the 550 MW if not?",
+    "Do appliances with built-in batteries stay free of interconnection rules once their numbers are large?"
+  ]
+}

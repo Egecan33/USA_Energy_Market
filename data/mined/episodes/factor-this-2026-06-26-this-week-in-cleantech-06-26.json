@@ -1,0 +1,538 @@
+{
+  "episode_id": "factor-this-2026-06-26-this-week-in-cleantech-06-26",
+  "one_liner": "A weekly news roundup whose best point is that the 16 GW virtual power plant offer from Sunrun, Tesla and Renew Home is a sales pitch for existing devices, not new capacity, and still needs willing utilities.",
+  "summary": "Paul Gerke and Mike Casey run through five stories from late June 2026. The Department of Energy announced $17.5 billion in conditional loans to help utilities buy long-lead parts for up to ten Westinghouse reactors of 1.1 GW, with each partner putting in $500 million first; Gerke objects to the energy secretary's claim that this is not risky, given Vogtle's seven-year delay. A report from Ember finds that Spanish homes save about 10 euros a month because gas now sets the power price 9% of the time, down from 52% in 2021, while Italy stands at 75%. Germany added as much wind and solar but gained less, since it replaced coal and nuclear and not gas. California draws few data centers: industrial power costs more than twice the national average, connections are slow, and backup generation above 100 MW is certified as a power plant. Local resistance is rising across the country. A Works in Progress essay says the US is short of connections, not electricity; 72% of requests since 2000 were withdrawn, and Gerke says newer data shows over 75% and a wait of 60 months. Guest Emily Pontecorvo of Heatmap then explains that Sunrun, Tesla and Renew Home say they can offer 16 GW from home batteries, solar and thermostats. She calls it a strategic announcement. Virtual power plants have been used only in rare events, one customer she knows was paid $50 to $100 for an event, and rules and data sharing must change before data centers can rely on them.",
+  "why_it_matters": "The Spain and Germany comparison is a compact lesson for US states: renewables lower bills when they push gas off the margin, not simply when they grow. The 16 GW figure should be read as enrolled or reachable devices, not accredited capacity.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "transmission-interconnection",
+    "coal-nuclear-fuel",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Emily Pontecorvo",
+      "role": "Reporter",
+      "org": "Heatmap News"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:39",
+      "title": "Federal loans for ten reactors",
+      "summary": "DOE offers $17.5 billion in conditional loans for long-lead nuclear parts."
+    },
+    {
+      "at": "00:04:15",
+      "title": "Spain's lower bills",
+      "summary": "Wind and solar reduced the hours in which gas sets the price."
+    },
+    {
+      "at": "00:07:40",
+      "title": "Why California has few data centers",
+      "summary": "High prices, slow connections and a 100 MW rule keep projects small."
+    },
+    {
+      "at": "00:09:59",
+      "title": "Community resistance and load forecasts",
+      "summary": "Opposition grows while PJM and California expect very different load."
+    },
+    {
+      "at": "00:11:10",
+      "title": "Queues, not electricity",
+      "summary": "Withdrawals and restudies in a first-come line hold back plants and data centers."
+    },
+    {
+      "at": "00:12:35",
+      "title": "The 16 GW virtual power plant offer",
+      "summary": "Pontecorvo explains what the three companies announced and what must change first."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In June 2026 the US Department of Energy announced $17.5 billion in conditional loans for nuclear long-lead parts, covering up to five deals of two 1.1 GW Westinghouse reactors each, ten in total.",
+      "kind": "fact",
+      "speaker": "Paul Gerke",
+      "at": "00:01:39",
+      "quote": "backing as many as five loans, each supporting two 1.1 gawatt Westinghouse reactors per site",
+      "concepts": [
+        "Conditional Commitment",
+        "AP1000"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Westinghouse and each utility partner must each commit $500 million before drawing on the 2026 federal nuclear supply chain loans.",
+      "kind": "fact",
+      "speaker": "Paul Gerke",
+      "at": "00:03:01",
+      "quote": "each required to commit $500 million before they can dip into the DOE funds",
+      "concepts": [
+        "Conditional Commitment"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New large reactors remain a risky investment despite the energy secretary's statement to the contrary, since the last ones built, at Vogtle in Georgia, came in seven years late and billions over budget.",
+      "kind": "opinion",
+      "speaker": "Paul Gerke",
+      "at": "00:04:15",
+      "quote": "don't call this not risky because it's a really complicated thing",
+      "concepts": [
+        "AP1000",
+        "First-of-a-Kind Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Spanish households save about 10 euros a month because of wind and solar built over five years; Ember estimates that bills would be 19% higher if power were still tied to gas as it was in 2021.",
+      "kind": "number",
+      "speaker": "Mike Casey",
+      "at": "00:04:15",
+      "quote": "typical bills would be 19% higher",
+      "concepts": [
+        "Energy Affordability",
+        "Merit Order"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas set Spain's power price about 9% of the time in 2026, down from 52% in 2021, while in Italy it still set the price 75% of the time.",
+      "kind": "number",
+      "speaker": "Mike Casey",
+      "at": "00:05:35",
+      "quote": "That's down from 52% in 2021",
+      "concepts": [
+        "Merit Order"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Germany raised wind and solar from 28% to 45% of its power between 2021 and 2025 but saw less bill relief than Spain, because the new supply mostly replaced coal and nuclear, not gas.",
+      "kind": "mechanism",
+      "speaker": "Paul Gerke",
+      "at": "00:05:35",
+      "quote": "the benefit in Germany was more muted because it mostly displaced coal and nuclear rather than gas",
+      "concepts": [
+        "Merit Order",
+        "Energy Affordability"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "California attracts few large data centers because industrial power costs more than double the national average, grid connections are slow and the state certifies backup generation above 100 MW as a power plant.",
+      "kind": "fact",
+      "speaker": "Paul Gerke",
+      "at": "00:07:40",
+      "quote": "certifying any backup generator over 100 megawatts as a power plant",
+      "concepts": [
+        "Data Center",
+        "Load Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Monterey Park, California, in June 2026 became the first US city to ban data centers permanently by popular vote.",
+      "kind": "fact",
+      "speaker": "Paul Gerke",
+      "at": "00:07:40",
+      "quote": "Monterey Park, California became the first US city to permanently ban data centers by popular vote",
+      "concepts": [
+        "Data Center Moratorium",
+        "Data Center Community Opposition"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM expects data centers to add about 40% to its total demand by 2035, while California regulators expect only 2 GW by 2030, about 4% of peak load.",
+      "kind": "number",
+      "speaker": "Mike Casey",
+      "at": "00:09:59",
+      "quote": "PJM expects data centers to add roughly 40% to total demand by 2035",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US data centers are held back more by the grid connection process than by lack of generation: in a first-come line, projects that later withdraw force costly restudies of all those behind them.",
+      "kind": "mechanism",
+      "speaker": "Mike Casey",
+      "at": "00:11:10",
+      "quote": "which clogs the queue and forces costly restudies of everyone behind them",
+      "concepts": [
+        "Interconnection Queue",
+        "Serial Interconnection Study",
+        "Cluster Restudy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US power plants spent about 60 months in the interconnection queue as of 2025, up from 55 months in 2023, and more than 75% of requests are withdrawn.",
+      "kind": "number",
+      "speaker": "Paul Gerke",
+      "at": "00:11:10",
+      "quote": "that's up to 60 months in 2025 and the number of interconnection request withdrawals is up even higher north of 75% now",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The June 2026 announcement by Sunrun, Tesla and Renew Home of 16 GW of virtual power plant capacity offers devices already in homes for sale to the grid; it does not add new equipment.",
+      "kind": "fact",
+      "speaker": "Emily Pontecorvo",
+      "at": "00:12:35",
+      "quote": "is more of a strategic announcement than like a new thing that's happening",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Virtual power plants have so far played a small role, called on during heat waves, and their owners now want them used every day and sold to serve data center demand.",
+      "kind": "fact",
+      "speaker": "Emily Pontecorvo",
+      "at": "00:14:38",
+      "quote": "these devices can be called on every day, not just during a heat wave",
+      "concepts": [
+        "Virtual Power Plant",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A San Diego homeowner with Sunrun solar and a Tesla battery expected $50 to $100 for one virtual power plant event and would have liked to be called more often.",
+      "kind": "number",
+      "speaker": "Emily Pontecorvo",
+      "at": "00:14:38",
+      "quote": "between $50 and $100 for this event",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large use of virtual power plants by utilities and data centers still needs rule changes and data sharing between devices and utilities, so the 2026 offer will take time to find buyers.",
+      "kind": "opinion",
+      "speaker": "Emily Pontecorvo",
+      "at": "00:16:58",
+      "quote": "There's probably some regulatory changes that need to happen",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Conditional federal loans for nuclear long-lead parts",
+      "value": "17.5",
+      "unit": "$ billion",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Paul Gerke",
+      "at": "00:01:39"
+    },
+    {
+      "metric": "Virtual power plant capacity offered by Sunrun, Tesla and Renew Home",
+      "value": "16",
+      "unit": "GW",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Emily Pontecorvo",
+      "at": "00:12:35"
+    },
+    {
+      "metric": "Time gas sets the power price in Spain",
+      "value": "9",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Spain",
+      "speaker": "Mike Casey",
+      "at": "00:04:15"
+    },
+    {
+      "metric": "Time gas set the power price in Spain, earlier",
+      "value": "52",
+      "unit": "percent",
+      "as_of": "2021",
+      "region": "Spain",
+      "speaker": "Mike Casey",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Time gas sets the power price in Italy",
+      "value": "75",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Italy",
+      "speaker": "Mike Casey",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Wind and solar share of electricity in Spain",
+      "value": "42",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Spain",
+      "speaker": "Paul Gerke",
+      "at": "00:05:35"
+    },
+    {
+      "metric": "Data center addition to PJM demand",
+      "value": "roughly 40",
+      "unit": "percent",
+      "as_of": "2035",
+      "region": "PJM",
+      "speaker": "Mike Casey",
+      "at": "00:09:59"
+    },
+    {
+      "metric": "Expected data center load in California",
+      "value": "2",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "California",
+      "speaker": "Mike Casey",
+      "at": "00:09:59"
+    },
+    {
+      "metric": "Expected demand of an average US data center",
+      "value": "about 600",
+      "unit": "MW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Paul Gerke",
+      "at": "00:08:44"
+    },
+    {
+      "metric": "Connection requests since 2000 that were withdrawn",
+      "value": "72",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Mike Casey",
+      "at": "00:11:10"
+    },
+    {
+      "metric": "Average time in the interconnection queue",
+      "value": "60",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Paul Gerke",
+      "at": "00:11:10"
+    },
+    {
+      "metric": "Americans who do not want a data center built near them",
+      "value": "70",
+      "unit": "percent",
+      "as_of": "2026-06",
+      "region": "United States",
+      "speaker": "Mike Casey",
+      "at": "00:08:44"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Ask what the new supply displaces",
+      "explanation": "Renewables cut bills when they reduce the hours in which gas sets the price. The same growth in wind and solar brings little relief where it replaces coal or nuclear and gas stays on the margin.",
+      "speaker": "Paul Gerke",
+      "at": "00:05:35"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The first deals that use the 16 GW virtual power plant offer will take some time to appear.",
+      "speaker": "Emily Pontecorvo",
+      "at": "00:16:58",
+      "quote": "I think there will be a little bit of time before",
+      "deadline": null
+    },
+    {
+      "text": "The federal loans could help put ten large US reactors under construction by 2030 and possibly three years earlier.",
+      "speaker": "Mike Casey",
+      "at": "00:03:01",
+      "quote": "10 new large scale reactors under construction by 2030, potentially three years ahead of schedule",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "California's share of US data center power demand will fall from 5% to 1% as building speeds up elsewhere.",
+      "speaker": "Mike Casey",
+      "at": "00:09:59",
+      "quote": "the share is projected to fall to 1% as building accelerates",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Risk of new large reactors",
+      "position": "Vogtle's delay and overrun show that such projects are complicated and risky.",
+      "against": "Energy Secretary Chris Wright, who called the projects not a risky endeavor",
+      "speaker": "Paul Gerke",
+      "at": "00:04:15"
+    },
+    {
+      "topic": "Winning local consent for data centers",
+      "position": "Developers must change how they engage communities, because money alone will not buy approval.",
+      "against": "Developers who rely on payments to host communities",
+      "speaker": "Mike Casey",
+      "at": "00:09:59"
+    }
+  ],
+  "concepts": [
+    "Conditional Commitment",
+    "AP1000",
+    "First-of-a-Kind Plant",
+    "Energy Affordability",
+    "Merit Order",
+    "Data Center",
+    "Load Interconnection Queue",
+    "Data Center Moratorium",
+    "Data Center Community Opposition",
+    "Load Growth",
+    "Interconnection Queue",
+    "Serial Interconnection Study",
+    "Cluster Restudy",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Behind-the-Meter Storage"
+  ],
+  "new_concepts": [
+    {
+      "name": "AP1000",
+      "definition": "Westinghouse's roughly 1,100 MW pressurized water reactor design, built at Vogtle units 3 and 4 and proposed as the standard for new US large nuclear.",
+      "aliases": [
+        "AP-1000",
+        "Westinghouse AP1000"
+      ]
+    },
+    {
+      "name": "Data Center Community Opposition",
+      "definition": "Local resistance to proposed data centers through protests, permit fights and public hearings, which can cancel projects.",
+      "aliases": [
+        "data center backlash",
+        "local opposition to data centers"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Office of Energy Dominance Financing",
+      "kind": "agency"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Westinghouse Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Brookfield Asset Management",
+      "kind": "company"
+    },
+    {
+      "name": "Cameco",
+      "kind": "company"
+    },
+    {
+      "name": "Sunrun",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Renew Home",
+      "kind": "company"
+    },
+    {
+      "name": "rPlus Energies",
+      "kind": "company"
+    },
+    {
+      "name": "Ember",
+      "kind": "organization"
+    },
+    {
+      "name": "Heatmap",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "Vogtle Units 3 and 4 Completion",
+      "kind": "event"
+    },
+    {
+      "name": "Chris Wright",
+      "kind": "person"
+    },
+    {
+      "name": "Emily Pontecorvo",
+      "kind": "person"
+    },
+    {
+      "name": "Paul Gerke",
+      "kind": "person"
+    },
+    {
+      "name": "Mike Casey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "US announces $17.5 billion in loans for nuclear power supply chain",
+      "author": "Reuters",
+      "at": "00:01:39"
+    },
+    {
+      "kind": "other",
+      "title": "Spanish households save 10 euros a month thanks to renewables expansion, report finds",
+      "author": "Ajit Niranjan, The Guardian",
+      "at": "00:04:15"
+    },
+    {
+      "kind": "other",
+      "title": "If AI data centers are exploding nationwide, why are so few being built in California?",
+      "author": "Los Angeles Times",
+      "at": "00:07:40"
+    },
+    {
+      "kind": "other",
+      "title": "Why American data centers can't plug in",
+      "author": "Works in Progress",
+      "at": "00:09:59"
+    },
+    {
+      "kind": "other",
+      "title": "Sunrun, Tesla, and Renew Home Have 16 Gigawatts Up for Grabs",
+      "author": "Emily Pontecorvo, Heatmap News",
+      "at": "00:12:35"
+    }
+  ],
+  "open_questions": [
+    "How much of the 16 GW would count as accredited capacity in PJM, ERCOT or CAISO?",
+    "How often will homeowners accept being called before participation falls?",
+    "Which utilities will sign for the ten reactors, and who carries the cost overrun risk?",
+    "In which US regions would more wind and solar reduce the hours when gas sets the price, as in Spain?"
+  ]
+}

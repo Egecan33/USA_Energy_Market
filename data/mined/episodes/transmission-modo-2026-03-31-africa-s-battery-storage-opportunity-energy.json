@@ -1,0 +1,587 @@
+{
+  "episode_id": "transmission-modo-2026-03-31-africa-s-battery-storage-opportunity-energy",
+  "one_liner": "Developer Michael Cupit says African batteries earn mid to high teen returns on 15 to 20 year capacity contracts, and that years of early development, not project finance, is what holds them back.",
+  "summary": "Ed Porter asks Michael Cupit, who develops battery projects in Malawi and Kenya through Energy Storage Africa, what outsiders get wrong. Cupit names two things: business is no harder than in the UK once you know the rules, and returns are only a little better, at mid to high teens. His projects do not trade. A state utility acting as single buyer signs a contract of up to 20 years and pays for capacity and availability, sometimes with an activation charge, and keeps the operating value. In Malawi that value is large: the battery stores overnight run-of-river hydro at 3 to 5 cents a kilowatt-hour and displaces diesel at 52 cents. Uses differ by grid. South Africa has a coal-era network that cannot carry enough Northern Cape solar to the Johannesburg and Pretoria area, so its first tender put five four-hour batteries along one congested line. Malawi has about 550 MW, mostly hydro on one river, and cannot add much solar without batteries to hold frequency and voltage. Kenya has about 3 GW with geothermal, hydro and wind and must add some 10 GW in ten years. Financing is conventional project finance wrapped in guarantees, reserve accounts and pre-funded currency conversion, with development banks at the core. The scarce item is early development money, since reaching construction in Malawi took nearly eight years. Chinese firms supply equipment and construction but have pulled back from financing. Skills are thin, so his team expects to build its own maintenance capability and hold more spares. He ends by saying renewables must win on cost against local fossil fuel, not on climate alone.",
+  "why_it_matters": "It gives a developer's first-hand numbers for contracted storage outside the merchant markets most battery analysts follow, and shows how the same arbitrage value reaches the owner as a fixed payment while the utility keeps the spread. For US readers the useful comparison is structural: a single buyer with a long contract supports project finance where merchant revenue does not. Cupit sells these projects, so his cost claims against fossil fuel need outside checks.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "transmission-interconnection",
+    "regional-markets"
+  ],
+  "guests": [
+    {
+      "name": "Michael Cupit",
+      "role": "Battery storage developer in Malawi and Kenya",
+      "org": "Energy Storage Africa"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:08",
+      "title": "Two misconceptions about Africa",
+      "summary": "Doing business is not unusually hard, and returns are only slightly above those in Europe."
+    },
+    {
+      "at": "00:03:14",
+      "title": "Contracted returns and guarantees",
+      "summary": "Projects rest on 20-year capacity contracts, with a World Bank agency insuring the main risks for a fee."
+    },
+    {
+      "at": "00:04:19",
+      "title": "Why storage, why now",
+      "summary": "Untapped renewables, weak grids and unserved demand meet countries that also hold large fossil reserves."
+    },
+    {
+      "at": "00:07:44",
+      "title": "South Africa's congested coal-era grid",
+      "summary": "Load shedding pushed homes to solar and batteries, and the first tender placed storage along one overloaded line."
+    },
+    {
+      "at": "00:11:52",
+      "title": "Selling to a single buyer",
+      "summary": "State utilities pay a capacity and availability charge and take the dispatch value for themselves."
+    },
+    {
+      "at": "00:16:20",
+      "title": "Hydro to diesel spread in Malawi",
+      "summary": "Cheap overnight hydro displaces very costly diesel, and the saving appears in system cost."
+    },
+    {
+      "at": "00:19:40",
+      "title": "The grids of Malawi and Kenya",
+      "summary": "Malawi is small and tied to one river; Kenya is larger, varied and growing fast, with mines and data centers adding load."
+    },
+    {
+      "at": "00:26:15",
+      "title": "Financing and the eight-year road to construction",
+      "summary": "Development capital is scarce, while contracted projects can reach conventional project finance with extra reserves."
+    },
+    {
+      "at": "00:31:47",
+      "title": "China's changing role",
+      "summary": "Chinese firms build and supply, but infrastructure investment peaked years ago and is now narrower."
+    },
+    {
+      "at": "00:32:50",
+      "title": "Skills, maintenance and what success looks like",
+      "summary": "Local talent needs coaching, support hubs are far away and the target is about 1.5 GWh in operation."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Contracted battery projects in sub-Saharan Africa typically return in the mid to high teens; a return starting with a two would require taking far more risk and would be hard to finance.",
+      "kind": "number",
+      "speaker": "Michael Cupit",
+      "at": "00:02:11",
+      "quote": "mid to high teen returns is all that we can get. Certainly, nothing starting with a two unless we're willing to take an awful lot of risk",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "African battery projects of this kind run on 20-year capacity payments from utilities that usually have no credit rating, so the main exposure is the counterparty and not the market price.",
+      "kind": "mechanism",
+      "speaker": "Michael Cupit",
+      "at": "00:03:14",
+      "quote": "we're on 20 year capacity payment type structures. So there's still risk because you've got a counterparty risk and they've generally not got a credit rating",
+      "concepts": [
+        "Availability Payment",
+        "Counterparty Credit Risk"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The World Bank's guarantee agency MIGA can insure contract, price and currency convertibility risk on an African power project for about 1.5% of annual revenue.",
+      "kind": "number",
+      "speaker": "Michael Cupit",
+      "at": "00:04:19",
+      "quote": "that generally costs you about one and a half percent of annual revenue to kind of ensure against",
+      "concepts": [
+        "Political Risk Insurance",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Only about 8% of Africa's hydropower has been tapped, and in Malawi only 14% of the population is connected to the grid.",
+      "kind": "number",
+      "speaker": "Michael Cupit",
+      "at": "00:04:19",
+      "quote": "in Malawi, where we work, there's only 14% of the population are actually connected to the network",
+      "concepts": [
+        "Conventional Hydropower",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In much of sub-Saharan Africa the grid is being built outward from remote renewable plants, as with Kenya's 320 MW Lake Turkana wind farm and its 254 km line, while South Africa's grid was built around coal stations.",
+      "kind": "fact",
+      "speaker": "Michael Cupit",
+      "at": "00:07:44",
+      "quote": "the grid is being built more around sources of generation, which are by their nature renewable rather than rather than fossil fuels",
+      "concepts": [
+        "Onshore Wind Power",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "South Africa's first battery tender placed 100 MW, four-hour batteries at five substations along one congested line of about 1,000 km, to absorb Northern Cape solar by day and serve the Gauteng demand center in the evening.",
+      "kind": "fact",
+      "speaker": "Michael Cupit",
+      "at": "00:10:49",
+      "quote": "at five substations along what is about a thousand kilometre transmission line, they put you know 100 megawatt four-hour batteries",
+      "concepts": [
+        "Storage as a Transmission Resource",
+        "Transmission Congestion",
+        "Storage Duration"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Scheduled outages of about four hours at a time pushed South African households to install rooftop solar with batteries, and that is bending the country's load into a duck curve.",
+      "kind": "mechanism",
+      "speaker": "Michael Cupit",
+      "at": "00:08:47",
+      "quote": "started to put rooftop solar in with batteries to kind of help carry them through that that that four-hour period",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Behind-the-Meter Storage",
+        "Duck Curve",
+        "Firm Load Shed"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most African power markets use a single buyer: one state entity purchases from its own plants and independent producers, and battery contracts with it run up to 20 years on a capacity and availability charge, sometimes with an activation charge.",
+      "kind": "mechanism",
+      "speaker": "Michael Cupit",
+      "at": "00:14:03",
+      "quote": "they're just on a straight capacity and available an availability charge, and then sometimes we have to add in an activation charge",
+      "concepts": [
+        "Single Buyer Model",
+        "Availability Payment",
+        "Independent Power Producer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In Malawi a battery can store run-of-river hydro overnight at 3 to 5 US cents a kilowatt-hour and discharge at morning and evening peaks, displacing diesel generation that costs 52 cents a kilowatt-hour.",
+      "kind": "number",
+      "speaker": "Michael Cupit",
+      "at": "00:16:20",
+      "quote": "not to dispatch high speed diesels, which are costing 52 cents a kilowatt-hour, including the fuel in the case of Malawi",
+      "concepts": [
+        "Energy Arbitrage",
+        "Run-of-River Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Under a single-buyer contract the battery's revenue stack still exists, but it reaches the utility as lower system cost and the owner receives only a fixed payment, so dispatch risk and upside both sit with the utility.",
+      "kind": "mechanism",
+      "speaker": "Michael Cupit",
+      "at": "00:17:30",
+      "quote": "the way that it materializes is actually through cost savings to the utility, not through a direct payment to you",
+      "concepts": [
+        "Revenue Stacking",
+        "Energy Arbitrage",
+        "Single Buyer Model"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Southern African Power Pool, covering about nine countries, has emerging day-ahead and month-ahead markets where the peak price appears to be set by diesel generators, but financing a merchant battery there is still hard.",
+      "kind": "fact",
+      "speaker": "Michael Cupit",
+      "at": "00:18:38",
+      "quote": "kind of the peak price clearing at the moment, as far as we can see, is basically a diesel gen set",
+      "concepts": [
+        "Merchant Storage",
+        "Day-Ahead Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Malawi's grid has about 550 MW of capacity, of which about 420 MW is hydro on one river, and it can take little more solar without batteries because of frequency and voltage problems.",
+      "kind": "fact",
+      "speaker": "Michael Cupit",
+      "at": "00:20:49",
+      "quote": "I don't think they can add much more solar onto the system because of the frequency and voltage issues that they suffer from without having more batteries",
+      "concepts": [
+        "Voltage Stability",
+        "Frequency Regulation",
+        "Run-of-River Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Kenya has about 3 GW of generating capacity and needs to add roughly 10 GW in ten years, driven by economic growth, industry and interest from data center companies.",
+      "kind": "number",
+      "speaker": "Michael Cupit",
+      "at": "00:21:53",
+      "quote": "current capacity is about three gigawatts, so they've got to kind of add a very substantial amount in",
+      "concepts": [
+        "Load Growth",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bottlenecks between southern African countries are mostly in transformer capacity, not line capacity, so swapping a 100 MVA unit for a 400 MVA one costs less than a new 400 kV line.",
+      "kind": "mechanism",
+      "speaker": "Michael Cupit",
+      "at": "00:26:15",
+      "quote": "it's switching out, you know, 100 MVA for a 400 MVA transformer",
+      "concepts": [
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Early development capital for African power projects is tiny and shrinking, while a much larger pool of infrastructure equity appears once the key agreements are signed.",
+      "kind": "fact",
+      "speaker": "Michael Cupit",
+      "at": "00:27:25",
+      "quote": "There's a very small pool of development capital, and it's tiny and it's shrinking",
+      "concepts": [
+        "Development Capital"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Taking Cupit's Malawi battery project from the start to the point of construction took nearly eight years, mostly to secure the utility contract, connection agreement and government support.",
+      "kind": "number",
+      "speaker": "Michael Cupit",
+      "at": "00:27:25",
+      "quote": "up to the point of construction in Malawi has taken us nearly eight years",
+      "concepts": [
+        "Development Pipeline",
+        "Development Capital"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Lenders to African battery projects ask for pre-funded debt service and maintenance reserves and, where hard currency is short as in Malawi, pre-funded conversion of local revenue into dollars.",
+      "kind": "mechanism",
+      "speaker": "Michael Cupit",
+      "at": "00:28:30",
+      "quote": "we also have to pre-fund kind of dollar convertibility from local currency into hard currency",
+      "concepts": [
+        "Debt Service Reserve Account",
+        "Project Finance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Chinese investment in African infrastructure peaked five or six years before 2026 and has narrowed to projects that serve Chinese supply chains, though Chinese firms remain important as contractors and battery suppliers.",
+      "kind": "fact",
+      "speaker": "Michael Cupit",
+      "at": "00:31:47",
+      "quote": "Chinese investment into infrastructure probably peaked about five or six years ago and has really declined over the last four or five years",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Far from supplier service hubs, battery owners in Malawi must build part of their own maintenance capability and hold spares even for the utility's substation, because a utility breakdown would also stop the battery.",
+      "kind": "mechanism",
+      "speaker": "Michael Cupit",
+      "at": "00:36:19",
+      "quote": "we've actually got circuit breakers and other things on our spares list for the substation as well as for our plant",
+      "concepts": [
+        "Long-Term Service Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Asked what he would change first in Africa's power systems, Cupit names investment in people, because in many places only three to six staff can handle such projects, and then transmission funding, for example through public-private partnerships.",
+      "kind": "opinion",
+      "speaker": "Michael Cupit",
+      "at": "00:39:24",
+      "quote": "it's kind of three, four, five, six people that you have to work with, and there's not much behind it",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Typical return on contracted African battery projects",
+      "value": "mid to high teens",
+      "unit": "percent IRR",
+      "as_of": "2026",
+      "region": "Sub-Saharan Africa",
+      "speaker": "Michael Cupit",
+      "at": "00:02:11"
+    },
+    {
+      "metric": "Cost of a multilateral risk guarantee",
+      "value": "about 1.5",
+      "unit": "percent of annual revenue",
+      "as_of": "2026",
+      "region": "Sub-Saharan Africa",
+      "speaker": "Michael Cupit",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Share of African hydropower potential tapped",
+      "value": "about 8",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Africa",
+      "speaker": "Michael Cupit",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Population connected to the grid in Malawi",
+      "value": "14",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "Malawi",
+      "speaker": "Michael Cupit",
+      "at": "00:04:19"
+    },
+    {
+      "metric": "Cost of overnight run-of-river hydro in Malawi",
+      "value": "3 to 5",
+      "unit": "US cents/kWh",
+      "as_of": "2026",
+      "region": "Malawi",
+      "speaker": "Michael Cupit",
+      "at": "00:16:20"
+    },
+    {
+      "metric": "Cost of high-speed diesel generation in Malawi, fuel included",
+      "value": "52",
+      "unit": "US cents/kWh",
+      "as_of": "2026",
+      "region": "Malawi",
+      "speaker": "Michael Cupit",
+      "at": "00:16:20"
+    },
+    {
+      "metric": "Generating capacity on Malawi's grid",
+      "value": "550, of which about 420 is hydro",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Malawi",
+      "speaker": "Michael Cupit",
+      "at": "00:19:40"
+    },
+    {
+      "metric": "Kenya's generating capacity",
+      "value": "about 3",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Kenya",
+      "speaker": "Michael Cupit",
+      "at": "00:21:53"
+    },
+    {
+      "metric": "Kenya's geothermal capacity, from memory",
+      "value": "about 500",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Kenya",
+      "speaker": "Michael Cupit",
+      "at": "00:20:49"
+    },
+    {
+      "metric": "Time from project start to construction in Malawi",
+      "value": "nearly 8",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "Malawi",
+      "speaker": "Michael Cupit",
+      "at": "00:27:25"
+    },
+    {
+      "metric": "Expected South African battery build",
+      "value": "about 2, holding 4 to 5 GWh",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "South Africa",
+      "speaker": "Michael Cupit",
+      "at": "00:33:53"
+    },
+    {
+      "metric": "Capacity Africa needs to add in the next ten years",
+      "value": "about 100",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "Africa",
+      "speaker": "Michael Cupit",
+      "at": "00:37:20"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Who holds the spread",
+      "explanation": "A battery creates the same time-shifting value anywhere. The contract decides who carries it: in a merchant market the owner takes price risk and upside, and under a single buyer the utility takes both and pays the owner a fixed charge that banks can lend against.",
+      "speaker": "Michael Cupit",
+      "at": "00:16:20"
+    },
+    {
+      "name": "Pick the two extremes first",
+      "explanation": "To prove a model across a varied region, start with one of the hardest markets and one of the most developed. If it works in both, the cases in between become easier to finance and explain.",
+      "speaker": "Michael Cupit",
+      "at": "00:11:52"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Batteries will start to replace Africa's ageing heavy fuel oil and diesel peaking plants in the five years to 2031.",
+      "speaker": "Michael Cupit",
+      "at": "00:38:23",
+      "quote": "we've got a really interesting kind of five-year period when you can start to possibly see some of those things being replaced with you know with batteries",
+      "deadline": "2031"
+    },
+    {
+      "text": "South Africa will reach about 2 GW of batteries with 4 to 5 GWh of energy and become a service hub for the region.",
+      "speaker": "Michael Cupit",
+      "at": "00:33:53",
+      "quote": "they're going to be up to about probably two gigawatts, probably about four or five gigawatt-hours of capacity",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "How Africa should industrialize",
+      "position": "Renewables with batteries offer a cheaper and faster route than burning domestic coal, oil and gas, and the case has to be made commercially.",
+      "against": "African governments that ask why they should not develop with fossil fuel as Europe and North America did",
+      "speaker": "Michael Cupit",
+      "at": "00:05:19"
+    },
+    {
+      "topic": "China as financier of African infrastructure",
+      "position": "Chinese infrastructure investment has fallen for years and Chinese firms now appear mainly as contractors and equipment suppliers.",
+      "against": "The common view, raised by Ed Porter, that China finances much of Africa's infrastructure",
+      "speaker": "Michael Cupit",
+      "at": "00:31:47"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Project Finance",
+    "Availability Payment",
+    "Counterparty Credit Risk",
+    "Conventional Hydropower",
+    "Electrification",
+    "Onshore Wind Power",
+    "Transmission Congestion",
+    "Storage Duration",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Duck Curve",
+    "Firm Load Shed",
+    "Independent Power Producer",
+    "Energy Arbitrage",
+    "Revenue Stacking",
+    "Merchant Storage",
+    "Day-Ahead Market",
+    "Voltage Stability",
+    "Frequency Regulation",
+    "Load Growth",
+    "Data Center",
+    "Development Capital",
+    "Development Pipeline",
+    "Debt Service Reserve Account",
+    "Long-Term Service Agreement",
+    "Hydrothermal Geothermal Power"
+  ],
+  "new_concepts": [
+    {
+      "name": "Single Buyer Model",
+      "definition": "A power market structure in which one state entity buys all output from its own plants and independent producers, usually under long contracts, and resells it to distributors or customers.",
+      "aliases": [
+        "single buyer",
+        "single-buyer market"
+      ]
+    },
+    {
+      "name": "Political Risk Insurance",
+      "definition": "Cover, often from a multilateral body such as MIGA, that pays investors for losses from contract breach by a government, currency inconvertibility, expropriation or conflict.",
+      "aliases": [
+        "multilateral guarantee",
+        "MIGA guarantee",
+        "risk wrap"
+      ]
+    },
+    {
+      "name": "Storage as a Transmission Resource",
+      "definition": "Use of storage placed along a constrained line or substation to raise the amount of energy the existing network can deliver, in place of or ahead of new wires.",
+      "aliases": [
+        "storage as transmission",
+        "storage as transmission asset"
+      ]
+    },
+    {
+      "name": "Run-of-River Hydropower",
+      "definition": "Hydroelectric generation that follows river flow with little or no storage of its own, so output cannot be held for peak hours without another form of storage.",
+      "aliases": [
+        "run-of-river hydro",
+        "run of river"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Energy Storage Africa",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Eskom",
+      "kind": "company"
+    },
+    {
+      "name": "Multilateral Investment Guarantee Agency",
+      "kind": "agency"
+    },
+    {
+      "name": "World Bank",
+      "kind": "organization"
+    },
+    {
+      "name": "British International Investment",
+      "kind": "organization"
+    },
+    {
+      "name": "African Development Bank",
+      "kind": "organization"
+    },
+    {
+      "name": "Private Infrastructure Development Group",
+      "kind": "organization"
+    },
+    {
+      "name": "Southern African Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "Michael Cupit",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Porter",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How often do single buyers in Africa pay independent producers late, and how do guarantees perform when they do?",
+    "How is Malawi's saving from displacing diesel divided between the utility, customers and the battery owner?",
+    "Will the Southern African Power Pool's day-ahead market become deep enough for a lender to accept merchant battery revenue?",
+    "What would shorten the eight-year development path: standard contracts, public development money or faster connection agreements?",
+    "How do four-hour batteries in Malawi perform when a drought cuts the river that supplies most of the grid?"
+  ]
+}

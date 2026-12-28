@@ -1,0 +1,590 @@
+{
+  "episode_id": "energy-gang-2026-09-23-power-under-pressure-can-energy-security",
+  "one_liner": "At Climate Week NYC, a UN energy envoy, Britain's grid operator and Daikin argue that the Hormuz energy crisis strengthens the case for efficiency, flexible demand and planned clean power over quick fossil fixes.",
+  "summary": "Ed Crooks moderates a live Climate Week NYC panel on whether the energy crisis that followed the Strait of Hormuz disruption will slow or speed the energy transition. Damilola Ogunbiyi of Sustainable Energy for All opens with the global cost: higher energy bills, food insecurity through fertilizer, and less attention to the nearly 600 million people without electricity. Her first answer to a crisis is to use less, which she thinks could save a quarter or more of consumption. Kayte O'Neill explains the National Energy System Operator, which was split from National Grid so that an impartial public body runs Britain's power system and plans it to 2050. She says Britain has closed its coal plants and has run at 98.8% clean generation for a period, and she rejects the idea that a renewables-heavy grid must cost more: in her analysis a clean power path costs about the same over the long term. David Calabrese of Daikin turns to demand. Heating and cooling is 30% to 50% of a building's energy load, and inverter compressors can both save energy and ease down on a grid signal instead of switching off. O'Neill agrees that flexibility has to be settled before planners size generation and networks, with 125 GW of new demand queued against a 45 GW peak. Ogunbiyi then moves the debate to emerging economies, where the lock-in risk is millions of small diesel and petrol generators that nobody can close down. She wants integrated national energy plans and subsidies like those richer countries already use. The panel closes on policy: gas stays on the British system through the 2040s at falling hours, and US heat pump support is moving from federal credits to states and utilities, with installer training as a second bottleneck.",
+  "why_it_matters": "The panel is mostly international, but two points carry over to US markets: a demand queue nearly three times system peak is the same planning problem that US operators face with data centers, and variable-speed air conditioning turns a peak driver into a controllable load. Most figures are given from the stage without sources, and one of them, the share of energy that passes through Hormuz, is clearly misstated.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "storage-flexibility",
+    "reliability-resilience",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Damilola Ogunbiyi",
+      "role": "CEO and Special Representative of the UN Secretary-General",
+      "org": "Sustainable Energy for All"
+    },
+    {
+      "name": "Kayte O'Neill",
+      "role": "Chief executive per the show notes; introduced on air as COO",
+      "org": "National Energy System Operator"
+    },
+    {
+      "name": "David Calabrese",
+      "role": "Executive Vice President",
+      "org": "Daikin US Corporation"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:05",
+      "title": "What the Hormuz crisis is doing",
+      "summary": "Ogunbiyi lists higher energy costs, food insecurity and a slowdown in connecting people without power."
+    },
+    {
+      "at": "00:06:27",
+      "title": "Britain's independent system operator",
+      "summary": "O'Neill explains why system operation was split from National Grid and how close the system has come to zero-carbon operation."
+    },
+    {
+      "at": "00:08:36",
+      "title": "Do renewables make power expensive?",
+      "summary": "Crooks asks whether a renewables-heavy grid is why British power is costly; O'Neill says the clean path lowers costs over time."
+    },
+    {
+      "at": "00:10:52",
+      "title": "Heating and cooling as the big load",
+      "summary": "Calabrese sets out heat pumps, inverter compressors and refrigerants as Daikin's efficiency levers."
+    },
+    {
+      "at": "00:15:16",
+      "title": "Air conditioning as flexible load",
+      "summary": "Variable-speed units can power down on a utility signal; O'Neill says flexibility comes before sizing the grid."
+    },
+    {
+      "at": "00:18:31",
+      "title": "Lock-in and energy access",
+      "summary": "Ogunbiyi argues that the larger lock-in risk is small fossil generators across emerging economies."
+    },
+    {
+      "at": "00:25:10",
+      "title": "Net zero, cost and the role of gas",
+      "summary": "O'Neill says a clean system costs about the same long term and still needs rarely used gas into the 2040s."
+    },
+    {
+      "at": "00:28:22",
+      "title": "US heat pump policy",
+      "summary": "Incentives are shifting from federal to state, local and utility programs, and installers need training."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Ogunbiyi says 80% of the world's energy needs flow through the Strait of Hormuz. The figure is far above any usual estimate of the strait's share and looks like a slip on stage.",
+      "kind": "number",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:02:05",
+      "quote": "80% of basically our energy needs just flow through this",
+      "concepts": [
+        "Energy Security"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Just under 600 million people worldwide have no access to electricity and 2.4 billion have no access to clean cooking, and the 2026 energy crisis is slowing new connections as governments focus on domestic problems.",
+      "kind": "number",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:03:10",
+      "quote": "we still have just under 600 million people who have no access to electricity at all, and 2.4 billion people that don't have access to clean cooking",
+      "concepts": [
+        "Energy Access"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ogunbiyi says energy consumption could fall by 25% to 30% through more efficient use and more efficient grid systems, which makes efficiency the first response to a supply crisis.",
+      "kind": "opinion",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:04:18",
+      "quote": "We could reduce our energy consumption by 25, 30% if we're more efficient with the way we use energy",
+      "concepts": [
+        "Energy Efficiency",
+        "Energy Security"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Britain split its system operator out of National Grid to create NESO, a government-owned but independent body that runs the power system in real time and plans the whole energy system out to 2050.",
+      "kind": "fact",
+      "speaker": "Kayte O'Neill",
+      "at": "00:06:27",
+      "quote": "we spun the system operator business out of national grid, so out of the big grid infrastructure business, to be an independent, impartial entity",
+      "concepts": [
+        "Independent System Operator"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The UK has no coal plants connected to its power system, and O'Neill says 60% of its power came from renewables in the previous year.",
+      "kind": "fact",
+      "speaker": "Kayte O'Neill",
+      "at": "00:07:33",
+      "quote": "We have no coal connected to the system in the UK now, and last year 60% of our power was uh from renewables",
+      "concepts": [
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For a period in 2026 Britain's power system ran on 98.8% clean generation, about one gas-fired station away from zero-carbon operation, after five or six years of technical preparation.",
+      "kind": "number",
+      "speaker": "Kayte O'Neill",
+      "at": "00:07:33",
+      "quote": "There was a period this year where we've had the system at 98.8% clean renewable technologies on the system",
+      "concepts": [
+        "Inertia"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Heating, ventilation and air conditioning accounts for about 30% to 40%, and sometimes 50%, of the energy load in a building or home.",
+      "kind": "number",
+      "speaker": "David Calabrese",
+      "at": "00:10:52",
+      "quote": "HVAC products are about 30 to 40, sometimes 50 percent of the energy load in a building or in a home",
+      "concepts": [
+        "Heat Pump",
+        "Energy Efficiency"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Crooks reports that Fatih Birol of the International Energy Agency sees air conditioning as the largest single contributor to global power demand growth, ahead of the other source under discussion, which appears to be AI.",
+      "kind": "fact",
+      "speaker": "Ed Crooks",
+      "at": "00:13:01",
+      "quote": "That is the single biggest contributor to power demand growth",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A single-speed air conditioner cycles fully on and off and strains the grid as it ramps up, while an inverter compressor runs at variable speed, for example 60% or 40%, which saves energy.",
+      "kind": "mechanism",
+      "speaker": "David Calabrese",
+      "at": "00:15:16",
+      "quote": "It can run at 60% or 40%, provides better comfort to you, but also provides a much higher level of efficiency",
+      "concepts": [
+        "Energy Efficiency",
+        "Heat Pump"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Inverter-based air conditioners can act as demand response without cutting service: a utility signal makes the unit power down partway, where a single-speed system could only shut off.",
+      "kind": "mechanism",
+      "speaker": "David Calabrese",
+      "at": "00:15:16",
+      "quote": "They can send a signal to one of these inverter-based units, and the unit can power down",
+      "concepts": [
+        "Demand Response",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Britain has about 125 GW of new demand waiting for a grid connection, much of it data centers, against a maximum peak demand of about 45 GW.",
+      "kind": "number",
+      "speaker": "Kayte O'Neill",
+      "at": "00:16:24",
+      "quote": "There's currently 125 gigawatts of new demand in the queue waiting to be connected",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Grid planners should settle how much demand there will be and how far it can flex before they decide how much generation and network to build.",
+      "kind": "opinion",
+      "speaker": "Kayte O'Neill",
+      "at": "00:16:24",
+      "quote": "the big question is how much demand and and how and to what extent can you flex that",
+      "concepts": [
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A multi-week heat wave in summer 2026 pushed British customers to install air conditioning and changed demand patterns, so NESO is rethinking its summer demand curves.",
+      "kind": "fact",
+      "speaker": "Kayte O'Neill",
+      "at": "00:17:25",
+      "quote": "customers have been going out and getting uh air conditioning installed",
+      "concepts": [
+        "Load Growth",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Fossil lock-in in countries with little grid takes the form of small diesel and petrol generators, which are harder to undo than a coal or gas plant because hundreds of millions of units cannot be regulated or closed centrally.",
+      "kind": "mechanism",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:20:41",
+      "quote": "You're just going to have hundreds of millions of these smaller systems that you're not going to be able to get rid of",
+      "concepts": [
+        "Energy Access",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Nigeria's energy transition plan to 2050 is estimated at about $1.9 trillion, of which at least $800 billion is above business-as-usual spending.",
+      "kind": "number",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:21:52",
+      "quote": "at least 800 billion of that is above business as usual spending",
+      "concepts": [
+        "Energy Access"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ogunbiyi puts China's solar panel trade with African countries, including Nigeria, Ghana and Senegal, at $15 billion in the previous year, as buyers choose solar with storage or inverters over diesel and petrol generators.",
+      "kind": "number",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:22:55",
+      "quote": "solar panels alone last year was $15 billion of trade",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Energy Access"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "NESO's analysis finds that a clean British power system costs broadly the same over the long term as one that leaves the clean power trajectory.",
+      "kind": "opinion",
+      "speaker": "Kayte O'Neill",
+      "at": "00:26:16",
+      "quote": "A clean power system over the long term is about the same cost as not being on that clean power trajectory",
+      "concepts": [
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas plants will stay on Britain's clean power system but run fewer hours each year, which raises the question of how to pay for capacity that may operate only a few hours a year.",
+      "kind": "mechanism",
+      "speaker": "Kayte O'Neill",
+      "at": "00:26:16",
+      "quote": "how do you incentivize that when it might only run for a few hours a year",
+      "concepts": [
+        "Missing Money",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Incentives for heat pumps in the United States are shifting from the federal level to states, localities and utilities after strong federal credits were scrapped.",
+      "kind": "fact",
+      "speaker": "David Calabrese",
+      "at": "00:29:23",
+      "quote": "they're really shifting, though, to the state level now and even the local level, and a lot of utilities are doing it too",
+      "concepts": [
+        "Heat Pump",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Installer training limits heat pump adoption alongside money, because workers used to selling fossil fuel equipment that is easy to install face more electronics and unfamiliar work.",
+      "kind": "opinion",
+      "speaker": "David Calabrese",
+      "at": "00:29:23",
+      "quote": "Heat pumps take a little bit more and have more electronics in them",
+      "concepts": [
+        "Heat Pump"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "People without access to electricity",
+      "value": "just under 600 million",
+      "unit": "people",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:03:10"
+    },
+    {
+      "metric": "People without access to clean cooking",
+      "value": "2.4 billion",
+      "unit": "people",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:03:10"
+    },
+    {
+      "metric": "Projected increase in energy costs from the crisis",
+      "value": "1 to 2 trillion",
+      "unit": null,
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:02:05"
+    },
+    {
+      "metric": "Potential cut in energy consumption from efficiency",
+      "value": "25 to 30",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:04:18"
+    },
+    {
+      "metric": "Renewable share of UK power",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United Kingdom",
+      "speaker": "Kayte O'Neill",
+      "at": "00:07:33"
+    },
+    {
+      "metric": "Highest clean share of generation reached on the British system",
+      "value": "98.8",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United Kingdom",
+      "speaker": "Kayte O'Neill",
+      "at": "00:07:33"
+    },
+    {
+      "metric": "UK maximum peak demand",
+      "value": "about 45",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United Kingdom",
+      "speaker": "Kayte O'Neill",
+      "at": "00:16:24"
+    },
+    {
+      "metric": "New demand waiting for a grid connection",
+      "value": "125",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United Kingdom",
+      "speaker": "Kayte O'Neill",
+      "at": "00:16:24"
+    },
+    {
+      "metric": "HVAC share of building or home energy load",
+      "value": "30 to 50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "David Calabrese",
+      "at": "00:10:52"
+    },
+    {
+      "metric": "Growth in energy use needed by people without adequate access",
+      "value": "20",
+      "unit": "times current use",
+      "as_of": "2026",
+      "region": "Emerging economies",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:19:35"
+    },
+    {
+      "metric": "Cost of Nigeria's energy transition to 2050",
+      "value": "about 1.9 trillion",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "Nigeria",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:21:52"
+    },
+    {
+      "metric": "Nigeria transition spending above business as usual",
+      "value": "at least 800 billion",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "Nigeria",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:21:52"
+    },
+    {
+      "metric": "China to Africa solar panel trade",
+      "value": "15 billion",
+      "unit": "$/year",
+      "as_of": "2025",
+      "region": "Africa",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:22:55"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Flex before you size",
+      "explanation": "Treat demand and its flexibility as the first planning variable. The amount of generation and network needed is an output of how much load can move, not a separate decision.",
+      "speaker": "Kayte O'Neill",
+      "at": "00:16:24"
+    },
+    {
+      "name": "Lock-in depends on unit count, not only on emissions",
+      "explanation": "One large fossil plant can be closed by a single decision. Millions of small generators cannot, so scattered fossil equipment can be the more permanent commitment even though each unit is tiny.",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:20:41"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Gas-fired generation will keep a role on the British power system through the 2040s, with running hours that decline over time.",
+      "speaker": "Kayte O'Neill",
+      "at": "00:26:16",
+      "quote": "there will be a role for gas in our system all the way out through the 2040s",
+      "deadline": "2049-12-31"
+    },
+    {
+      "text": "AI will become the largest consumer of energy.",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:05:22",
+      "quote": "AI is going to be the largest consumer of energy",
+      "deadline": null
+    },
+    {
+      "text": "Nigeria will be the third largest country in the world by 2050, apparently by population.",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:21:52",
+      "quote": "Nigeria is also going to be the third largest country by 2050",
+      "deadline": "2050-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether a renewables-heavy grid makes British power expensive",
+      "position": "A clean power system costs about the same over the long term and brings costs down by reducing exposure to gas prices.",
+      "against": "The argument, put by Ed Crooks, that keeping coal plants open would have given Britain a cheaper grid",
+      "speaker": "Kayte O'Neill",
+      "at": "00:08:36"
+    },
+    {
+      "topic": "Subsidies for energy access",
+      "position": "Emerging economies need subsidies like those that still support energy systems in richer countries, not just clever financing models.",
+      "against": "Donors and lenders who tell poorer countries to rely on innovative finance",
+      "speaker": "Damilola Ogunbiyi",
+      "at": "00:24:00"
+    }
+  ],
+  "concepts": [
+    "Load Flexibility",
+    "Demand Response",
+    "Load Interconnection Queue",
+    "Data Center",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Independent System Operator",
+    "Planned Coal Retirement",
+    "Inertia",
+    "Missing Money",
+    "Resource Adequacy",
+    "Electrification",
+    "Energy Affordability",
+    "Behind-the-Meter Solar",
+    "Distributed Energy Resource",
+    "Heat Pump",
+    "Energy Efficiency",
+    "Energy Security",
+    "Energy Access"
+  ],
+  "new_concepts": [
+    {
+      "name": "Heat Pump",
+      "definition": "An electric appliance that moves heat instead of making it, cooling a building in summer and heating it in winter by running in reverse.",
+      "aliases": [
+        "heat pumps",
+        "air-source heat pump"
+      ]
+    },
+    {
+      "name": "Energy Efficiency",
+      "definition": "Delivering the same service with less energy, through better equipment, buildings or operation.",
+      "aliases": [
+        "efficiency savings"
+      ]
+    },
+    {
+      "name": "Energy Security",
+      "definition": "The ability of a country or system to keep energy available at tolerable cost when fuel supply, trade routes or infrastructure are disrupted.",
+      "aliases": [
+        "security of supply"
+      ]
+    },
+    {
+      "name": "Energy Access",
+      "definition": "Whether households and businesses have a basic, affordable supply of electricity and clean cooking fuel at all, as distinct from how clean or reliable an existing supply is.",
+      "aliases": [
+        "electricity access",
+        "access to electricity"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "National Energy System Operator",
+      "kind": "agency"
+    },
+    {
+      "name": "National Grid",
+      "kind": "company"
+    },
+    {
+      "name": "Sustainable Energy for All",
+      "kind": "organization"
+    },
+    {
+      "name": "Daikin",
+      "kind": "company"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "Strait of Hormuz Closure",
+      "kind": "event"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    },
+    {
+      "name": "Climate Week NYC",
+      "kind": "event"
+    },
+    {
+      "name": "Damilola Ogunbiyi",
+      "kind": "person"
+    },
+    {
+      "name": "Kayte O'Neill",
+      "kind": "person"
+    },
+    {
+      "name": "David Calabrese",
+      "kind": "person"
+    },
+    {
+      "name": "Fatih Birol",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How should Britain pay gas plants that must stay available through the 2040s but may run only a few hours a year?",
+    "How much of the 125 GW of queued British demand is real, and how much is speculative or duplicate requests?",
+    "What share of new air conditioners sold in the United States can already respond to a utility signal?",
+    "What assumptions sit behind NESO's finding that the clean power path costs about the same over the long term?"
+  ]
+}

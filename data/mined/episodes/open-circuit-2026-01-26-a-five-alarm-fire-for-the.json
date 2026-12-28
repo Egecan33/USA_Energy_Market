@@ -1,0 +1,608 @@
+{
+  "episode_id": "open-circuit-2026-01-26-a-five-alarm-fire-for-the",
+  "one_liner": "The tools for a stronger grid already exist; what is missing is coordination, and Wilson Rickerson shows that military bases now depend on the same strained grid and queue behind the same data centers.",
+  "summary": "Recorded live at the Power Resilience Forum in Houston days before Winter Storm Fern, this Open Circuit episode asks how close the US grid is to the \"five alarm fire\" described by NERC's Jim Robb. Caroline Golin sees local emergencies, with California the clearest, and puts the root cause in a grid without the software and interoperability to use the technology already for sale. Jigar Shah blames the lack of a shared plan. He credits solar and batteries for Texas's progress, says PJM's plan to speed up gas plants runs into gas that is not firm, and describes Winter Storm Elliott as a scheduling failure between two industries that keep different hours. He argues batteries serve load growth, resilience and decarbonization at once; Golin says the conflict is real, because most utilities have no legal duty to solve it. Wilson Rickerson of Converge Strategies then brings in national security. His firm's study of the world wars and Korea found the grid buckled under defense production each time, and that federal orders and new interconnections followed. The difference now is that missions abroad run from domestic bases that depend on the civilian grid. The Pentagon used to be the customer utilities served first, but critical defense loads now go through the same large load process as data centers, without the data centers' skill in dealing with the power sector. The panel agrees that flexibility, transmission, larger markets and coordination serve the economy, climate and defense together. Shah suggests treating virtual power plants as a strategic reserve and notes that utilities have already pledged $1.1 trillion through 2029, most of it for familiar work. Golin says investors are focused on affordability more than resilience, and that distributed capacity will not attract long-term money until market structures support it.",
+  "why_it_matters": "It adds a customer that is usually missing from the large load debate. If defense installations wait in the same queue as data centers, then allocation rules become a security question, and the federal case for overriding local process gets stronger. Much of the episode is conversation among advocates for distributed resources, and several figures are said from memory, so treat the numbers as pointers.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "demand-load-growth",
+    "storage-flexibility",
+    "regulation-institutions",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Wilson Rickerson",
+      "role": "President and co-founder",
+      "org": "Converge Strategies"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:15",
+      "title": "A year of strain in clips",
+      "summary": "Paused offshore wind leases, PJM bills, extreme weather and NERC's five alarm warning set the scene."
+    },
+    {
+      "at": "00:05:48",
+      "title": "How bad is it, and where",
+      "summary": "Golin sees local emergencies; Shah compares crude hardening after Sandy with today's tools."
+    },
+    {
+      "at": "00:10:22",
+      "title": "Software as the root cause",
+      "summary": "The grid lacks the IT and interoperability to use distributed technology."
+    },
+    {
+      "at": "00:12:15",
+      "title": "No unified plan",
+      "summary": "Texas built solar and batteries, PJM is speeding up gas, and gas and power still keep different schedules."
+    },
+    {
+      "at": "00:15:18",
+      "title": "Load growth, resilience and decarbonization",
+      "summary": "Shah says batteries serve all three; Golin says market rules and utility duties put them in conflict."
+    },
+    {
+      "at": "00:24:44",
+      "title": "Lessons from the grid at war",
+      "summary": "The grid buckled in each major conflict of the 20th century, and federal intervention followed."
+    },
+    {
+      "at": "00:34:10",
+      "title": "Defense loads against data centers",
+      "summary": "The military no longer gets power first and lacks the data center sector's fluency with utilities."
+    },
+    {
+      "at": "00:37:12",
+      "title": "Coordination and the strategic reserve",
+      "summary": "Reconductoring, grid-enhancing technology and virtual power plants wait on utility culture and incentives."
+    },
+    {
+      "at": "00:46:36",
+      "title": "Households buy their own resilience",
+      "summary": "Backup power is spreading, but only some of it can legally help the grid."
+    },
+    {
+      "at": "00:50:56",
+      "title": "Where the money will go",
+      "summary": "Utilities have the capital; market structures for distributed capacity are missing."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Golin sees no single national grid emergency in early 2026 but several local ones, with California the clearest because its utilities repeatedly face bankruptcy through the same mechanisms.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:05:48",
+      "quote": "I think it is not a five alarm everywhere, but I think we're at a five alarm in certain parts of the country",
+      "concepts": [
+        "Grid Resilience",
+        "Inverse Condemnation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The root cause behind the NERC risk list is that the US grid was built without the IT structure, software and interoperability needed to use flexible customers and distributed resources.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:10:22",
+      "quote": "we don't have a grid that was built with the IT structure or the software or the interoperability to do any of that",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Load Flexibility",
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lacey reads NERC's five alarm warning as a list of linked risks: load growth, thinner reserve margins, slow interconnection and transmission, more extreme weather, and growing dependence between power, gas supply and communications.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:09:13",
+      "quote": "the growing interdependencies in uh gas and fuel supply and communication systems",
+      "concepts": [
+        "Planning Reserve Margin",
+        "Gas-Electric Coordination",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah attributes Texas's improved position to a very large build of solar and battery storage in 2024 and 2025, and PJM's trouble to its lack of battery storage.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:12:15",
+      "quote": "the reason why the PJM is in so much trouble is that they don't have battery storage",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's plan to move natural gas projects ahead in its queue does not deliver firm capacity by itself, because pipelines say they can offer only non-firm service to those sites until new pipelines are built.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:14:16",
+      "quote": "we can't provide you firm gas to any of those sites",
+      "concepts": [
+        "Firm Transportation",
+        "Interruptible Transportation",
+        "Expedited Interconnection Track",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "An after-action report by former Illinois regulator Carrie Zalewski found that the failures in Winter Storm Elliott were largely a scheduling problem between the gas and electric industries, as Shah summarizes it.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:14:16",
+      "quote": "it really was a scheduling problem between the natural gas industry and the electric industry",
+      "concepts": [
+        "Winter Storm Elliott",
+        "Gas-Electric Coordination",
+        "Gas Nomination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The power market runs every hour of the week, while weekend gas usually has to be scheduled on Friday, so generators that need extra gas on a Saturday can find nobody to sell or schedule it.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:15:18",
+      "quote": "you're supposed to schedule that gas on Friday",
+      "concepts": [
+        "Gas Nomination",
+        "Nomination Cycle",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries are the easiest first resource for a virtual power plant because they carry telemetry that connects to utility operations. Thermostats and water heaters can be added as utility software catches up.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:15:18",
+      "quote": "batteries have telemetry built into them",
+      "concepts": [
+        "Virtual Power Plant",
+        "Behind-the-Meter Storage",
+        "Aggregate Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Fixing resilience for all customers is not the legal responsibility of most US utilities, which sets load growth against the resilience of everyone else unless market rules, products and contracts change.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:19:20",
+      "quote": "it is not legally the responsibility of most utilities",
+      "concepts": [
+        "Grid Resilience",
+        "Load Growth",
+        "Cost Shifting"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Converge Strategies' study of World War I, World War II and Korea found that the US grid buckled under the surge in defense production each time, even after planners tried to prepare.",
+      "kind": "fact",
+      "speaker": "Wilson Rickerson",
+      "at": "00:24:44",
+      "quote": "in each of those major conflicts the grid has buckled under the surge of defense production",
+      "concepts": [
+        "Grid Resilience",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Wartime shortages shaped the institutions of the US grid: disconnected systems were linked in World War I, and the industrial surge of World War II led to SPP and the Northwest Power Pool, along with about 20 federal emergency orders under laws still in force.",
+      "kind": "fact",
+      "speaker": "Wilson Rickerson",
+      "at": "00:28:46",
+      "quote": "those emergency order laws are still on the books",
+      "concepts": [
+        "Section 202(c) Emergency",
+        "Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In the 20th century the energy for a war was needed where the fighting was. Today US missions abroad run through domestic installations that depend largely on the civilian grid, so grid resilience limits the ability to project force.",
+      "kind": "mechanism",
+      "speaker": "Wilson Rickerson",
+      "at": "00:26:44",
+      "quote": "these days our global missions tie back to uh our domestic installations",
+      "concepts": [
+        "Grid Resilience"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New defense loads now go through the same large load interconnection process as data centers and may finish it to find no capacity, a risk Rickerson thinks the defense establishment is not tracking.",
+      "kind": "opinion",
+      "speaker": "Wilson Rickerson",
+      "at": "00:34:10",
+      "quote": "we are walking our critical defense loads new missions new major pieces of infrastructure through the large load interconnection process",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Interconnection Queue",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center companies are far better than the US defense establishment at engaging and shaping the electricity industry, which weakens the military's position when both compete for the same capacity.",
+      "kind": "opinion",
+      "speaker": "Wilson Rickerson",
+      "at": "00:34:10",
+      "quote": "that capability and capacity I don't think exists in the DoD",
+      "concepts": [
+        "Data Center",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A military base's resilience depends on the water, wastewater, gas, communications and fuel systems around it, most of them community-owned, which turns base planning into planning for tens of megawatts to a gigawatt or more.",
+      "kind": "mechanism",
+      "speaker": "Wilson Rickerson",
+      "at": "00:41:20",
+      "quote": "military installations also rely on the water, wastewater, natural gas, communications, fuel delivery",
+      "concepts": [
+        "Grid Resilience"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says Google has offered to pay for reconductoring lines with CTC conductors to free capacity for its data centers, and that utilities resist because they would rather put the investment in their own rate base.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:37:12",
+      "quote": "Google will pay for the reconductoring of transmission lines so that they can get more capacity for their data centers",
+      "concepts": [
+        "Reconductoring",
+        "Advanced Conductor",
+        "Rate Base"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A virtual power plant can be treated as a strategic reserve for defense, AI or emergency needs in place of blacking out communities. Unlocking it requires utilities to deploy DERMS platforms and set technical and cybersecurity standards.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:38:18",
+      "quote": "a VPP is basically a strategic reserve",
+      "concepts": [
+        "Virtual Power Plant",
+        "DER Aggregation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 15% of US homes now have backup power, by Shah's estimate, but its value to the grid differs: diesel units may not be used as a grid resource, gas units only if EPA compliant, and batteries can earn regular payments.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:46:36",
+      "quote": "we're now up to 15% of all US homes with backup power",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Behind-the-Meter Generation",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US electric utilities have pledged to spend $1.1 trillion between 2025 and 2029, so the obstacle to resilience technology is where that money goes and not how much there is.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:50:56",
+      "quote": "the electric utility industry has pledged to spend $1.1 trillion dollars between 2025 and 2029",
+      "concepts": [
+        "Rate Base Growth",
+        "Grid-Enhancing Technology"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Funds and technology companies are now thinking about affordability more than resilience, because they fear the political cost of data centers raising other customers' rates.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:52:56",
+      "quote": "resilience is not at the top of the conversation",
+      "concepts": [
+        "Energy Affordability",
+        "Large Load Rate Impact",
+        "Co-Location"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capital will not treat aggregated distributed resources as a long-term asset class until markets give them durable structures. FERC Order 2222 opened the door, but many regional operators lack the technology to carry it out.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:54:58",
+      "quote": "we actually don't have the market structures that allow for capital to treat that transition as a long-term asset class",
+      "concepts": [
+        "FERC Order 2222",
+        "DER Aggregation",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Billion-dollar climate disasters in 2024, about triple the long-term annual average",
+      "value": "27",
+      "unit": "events",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:44:23"
+    },
+    {
+      "metric": "Average hours without power per US customer in 2024, nearly double the decade average",
+      "value": "11",
+      "unit": "hours",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:44:23"
+    },
+    {
+      "metric": "Growth in residential sales of home standby and portable generators, 2023 to 2024",
+      "value": "18",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:45:25"
+    },
+    {
+      "metric": "US homes with backup power",
+      "value": "15",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:46:36"
+    },
+    {
+      "metric": "Planned US electric utility spending, 2025 to 2029",
+      "value": "1.1",
+      "unit": "trillion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:50:56"
+    },
+    {
+      "metric": "Natural gas share of US electricity generation",
+      "value": "43",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:15:18"
+    },
+    {
+      "metric": "Solar and wind share of the PJM grid, as guessed by Shah",
+      "value": "probably 8",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "PJM",
+      "speaker": "Jigar Shah",
+      "at": "00:12:15"
+    },
+    {
+      "metric": "Federal emergency orders for the grid in World War II",
+      "value": "20",
+      "unit": "orders",
+      "as_of": "1945",
+      "region": "United States",
+      "speaker": "Wilson Rickerson",
+      "at": "00:28:46"
+    },
+    {
+      "metric": "Share of climate resilience investment historically funded by the public and philanthropic sector",
+      "value": "more than 85",
+      "unit": "percent",
+      "as_of": null,
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:49:37"
+    },
+    {
+      "metric": "Load of a military installation plus the community systems it depends on",
+      "value": "tens of megawatts to a gigawatt plus",
+      "unit": null,
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Wilson Rickerson",
+      "at": "00:41:20"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Look at the grid through a wartime lens",
+      "explanation": "Ask which investments would make an adversary less likely to start a fight. The exercise turns a narrow resilience debate into a question of deterrence, and it leads to the same list as economic and climate planning: flexibility, transmission, larger markets, coordination.",
+      "speaker": "Wilson Rickerson",
+      "at": "00:32:08"
+    },
+    {
+      "name": "Virtual power plants as a strategic reserve",
+      "explanation": "Distributed batteries and flexible devices can be held back and released in an emergency, like an oil reserve. The question then shifts from the average value of the resource to who may call on it and under what standard.",
+      "speaker": "Jigar Shah",
+      "at": "00:38:18"
+    },
+    {
+      "name": "Resilience beyond the fence line",
+      "explanation": "A critical site is only as resilient as the outside systems it needs. Planning for the site alone misses water, gas, communications and fuel, so the planning unit has to be the community.",
+      "speaker": "Wilson Rickerson",
+      "at": "00:41:20"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Most of the $1.1 trillion US utilities plan to spend from 2025 to 2029 will follow the investment types they have favored for the past ten years unless regulation changes.",
+      "speaker": "Jigar Shah",
+      "at": "00:50:56",
+      "quote": "those investments are largely going to follow investments that are in the comfort zone of utilities over the last 10 years",
+      "deadline": "2029-12-31"
+    },
+    {
+      "text": "A major war fought now would put the US grid under immediate strain from defense production.",
+      "speaker": "Wilson Rickerson",
+      "at": "00:24:44",
+      "quote": "if we were called upon to fight a major war again today I think the grid would face immediate strain",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether load growth, resilience and decarbonization conflict",
+      "position": "The conflict is real, because utilities and markets are limited in what they offer and are not legally responsible for resilience.",
+      "against": "Jigar Shah's view that batteries solve all three",
+      "speaker": "Caroline Golin",
+      "at": "00:17:19"
+    },
+    {
+      "topic": "Accelerating gas plants in PJM",
+      "position": "Speeding gas projects through the queue does not help when the pipelines cannot offer firm service to the sites.",
+      "against": "PJM's plan to approve gas projects ahead of the queue, and those who want gas at 60% of supply",
+      "speaker": "Jigar Shah",
+      "at": "00:14:16"
+    },
+    {
+      "topic": "Who gets served first",
+      "position": "The military can no longer assume it will get the power it asks for.",
+      "against": "The long-held view that the Department of Defense, as the largest energy user, gets what it wants",
+      "speaker": "Wilson Rickerson",
+      "at": "00:34:10"
+    }
+  ],
+  "concepts": [
+    "Grid Resilience",
+    "Load Growth",
+    "Gas-Electric Coordination",
+    "Gas Nomination",
+    "Firm Transportation",
+    "Battery Energy Storage System",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Distributed Energy Resource",
+    "Large Load Interconnection",
+    "Load Interconnection Queue",
+    "Data Center",
+    "Section 202(c) Emergency",
+    "Reconductoring",
+    "Grid-Enhancing Technology",
+    "Energy Affordability",
+    "Behind-the-Meter Generation",
+    "Rate Base"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Utility software that monitors, forecasts and dispatches many small resources such as batteries, solar and flexible loads, so that they can operate together like a power plant.",
+      "aliases": [
+        "DERMS",
+        "DERMS platform"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Converge Strategies",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Defense",
+      "kind": "agency"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "CTC Global",
+      "kind": "company"
+    },
+    {
+      "name": "FERC Order 2222",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Fern",
+      "kind": "event"
+    },
+    {
+      "name": "Jim Robb",
+      "kind": "person"
+    },
+    {
+      "name": "Wilson Rickerson",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Caroline Golin",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Powering the Fight: Lessons from the Grid at War",
+      "author": "Converge Strategies",
+      "at": "00:24:44"
+    },
+    {
+      "kind": "report",
+      "title": "After-action report on Winter Storm Elliott and gas scheduling",
+      "author": "Carrie Zalewski",
+      "at": "00:14:16"
+    },
+    {
+      "kind": "report",
+      "title": "NERC reliability assessment on load growth, reserve margins and interdependence",
+      "author": "North American Electric Reliability Corporation",
+      "at": "00:09:13"
+    }
+  ],
+  "open_questions": [
+    "How do utilities and regional operators rank critical defense loads against data centers when capacity is short?",
+    "Who at a utility or regional operator is responsible for asking military bases what they need?",
+    "Would the federal emergency powers used in World War II apply to AI load growth?",
+    "How much capacity could a virtual power plant reserve offer in PJM or MISO, and who would pay to hold it?",
+    "How much more are US residential customers paying in rates for each hour of outage avoided?"
+  ]
+}

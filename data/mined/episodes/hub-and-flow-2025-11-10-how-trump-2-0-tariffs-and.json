@@ -1,0 +1,98 @@
+{
+"episode_id": "hub-and-flow-2025-11-10-how-trump-2-0-tariffs-and",
+"one_liner": "Rapidan's Alex Munton says the US must add about 20 Bcf/d of gas for LNG and power by the early 2030s, and that the growth has to come from costlier rock, which points to higher Henry Hub prices.",
+"summary": "NGI's Christopher Lenton interviews Alex Munton, who leads global gas and LNG research at Rapidan Energy Group. Munton says producers welcome the Trump administration's stance, but tariffs on steel and other inputs raise costs while crude sits close to breakeven across much of the Permian. This matters for gas because so much US supply is associated gas: when oil drilling slows, gas growth slows too, just as LNG demand climbs. He then describes an LNG build-out at two extremes. US projects past a final investment decision total 230 million tonnes a year against about 120 produced today, in a global market of just over 400. Construction capacity is also stretched, with Bechtel busy on four mega projects and labor shared with industrial plants and data centers, so further projects will struggle. On prices, Munton's research says US output must rise by about 20 Bcf/d, roughly 17 for LNG and 3 for power, a deliberately cautious view of AI load. He goes through where that gas could come from. The Marcellus lacks pipelines, Permian growth depends on oil, and the Haynesville is deeper, hotter and more expensive. That leaves rising supply costs and higher prices. He is doubtful about large LNG projects on Mexico's west coast because of security, legal and financing risk, and about Alaska LNG, which he expects to cost well above the old estimate of $40 to 45 billion and to need public money. He ends on affordability: household energy costs come second only to gasoline in US elections, and a sustained rise would become a major political issue.",
+"why_it_matters": "It gives a compact supply-and-demand sum for US gas into the early 2030s and explains why forward curves that show no spike may be too calm. The link between weak oil prices and slower gas growth is useful for anyone modelling Henry Hub, since the cheapest gas depends on a different commodity.",
+"signal": 3,
+"pillars": ["natural-gas", "oil-refined-products", "federal-policy-tax", "retail-affordability"],
+"guests": [
+{"name": "Alex Munton", "role": "Global gas and LNG research lead", "org": "Rapidan Energy Group"}
+],
+"sections": [
+{"at": "00:00:07", "title": "Tariffs, oil prices and drilling", "summary": "Producers like the policy stance, but tariffs add cost and crude is near breakeven in much of the Permian."},
+{"at": "00:03:25", "title": "Weak oil slows gas", "summary": "Because associated gas is a large share of supply, a crude slowdown limits gas growth as LNG demand rises."},
+{"at": "00:05:19", "title": "The closing window for LNG projects", "summary": "Post-decision US capacity reaches 230 million tonnes a year, and contractors and labor are stretched."},
+{"at": "00:09:39", "title": "The 20 Bcf/d problem", "summary": "LNG and power need about 20 Bcf/d more gas, and each major play has a limit that points to higher prices."},
+{"at": "00:14:10", "title": "Mexico's LNG projects", "summary": "Large west coast projects face security, legal and financing risks, and Sempra's sale to KKR blurs who would lead."},
+{"at": "00:18:17", "title": "Alaska LNG", "summary": "The project would cost far more than old estimates and needs public funding from the US or Asia."},
+{"at": "00:20:41", "title": "Affordability and politics", "summary": "Rising household energy costs could become a large political issue and affect the data center build-out."}
+],
+"claims": [
+{"text": "US crude prices in late 2025 were close to breakeven across large parts of the Permian, which slowed drilling even though producers approved of the administration's policy.", "kind": "fact", "speaker": "Alex Munton", "at": "00:02:19", "quote": "at a level that is pretty close to break-even across large parts of the Permian", "concepts": ["New-Well Breakeven"], "confidence": "high"},
+{"text": "Low oil prices slow US natural gas supply growth because a large share of US gas is associated gas from Permian oil wells, so weak crude tightens gas even when gas demand is strong.", "kind": "mechanism", "speaker": "Alex Munton", "at": "00:03:25", "quote": "there is an inverse relationship to an extent between US oil and US gas", "concepts": ["Associated Natural Gas"], "confidence": "high"},
+{"text": "US LNG capacity past a final investment decision reached 230 million tonnes a year in November 2025, against about 120 million tonnes, or 17 Bcf/d, being produced, with the full amount due around 2030 to 2031.", "kind": "number", "speaker": "Alex Munton", "at": "00:06:27", "quote": "is now at 230 million tons per annum of of post-FID", "concepts": ["Final Investment Decision", "Liquefied Natural Gas"], "confidence": "high"},
+{"text": "The LNG supply already under construction is very large next to a global market of just over 400 million tonnes a year, and buyers will have to absorb it.", "kind": "fact", "speaker": "Alex Munton", "at": "00:07:36", "quote": "there's an enormous amount of supply that will need to be absorbed within the global market", "concepts": ["Liquefied Natural Gas"], "confidence": "high"},
+{"text": "Construction capacity limits further US LNG projects: Bechtel is nearly booked out on four mega projects at Rio Grande, Louisiana, Port Arthur and Corpus Christi.", "kind": "fact", "speaker": "Alex Munton", "at": "00:07:36", "quote": "booked out across the four the four mega projects that they have", "concepts": ["Engineering Procurement and Construction Contract", "Final Investment Decision"], "confidence": "medium"},
+{"text": "Labor is the main cost driver for Gulf Coast LNG construction, and the same limited workforce is wanted by industrial plants and very large data centers in Louisiana and Texas.", "kind": "mechanism", "speaker": "Alex Munton", "at": "00:08:36", "quote": "labor is the big cost driver, and uh it's not infinite", "concepts": ["Engineering Procurement and Construction Contract", "Data Center"], "confidence": "high"},
+{"text": "US gas production must rise by about 20 Bcf/d by the early 2030s: LNG feedgas grows by about 17 Bcf/d to around 35 Bcf/d, and power demand adds about 3 Bcf/d.", "kind": "number", "speaker": "Alex Munton", "at": "00:10:41", "quote": "LNG feed gas will get to you know circa 35 billion cubic feet per day", "concepts": ["Feedgas", "Liquefied Natural Gas"], "confidence": "medium"},
+{"text": "Rapidan assumes only about 3 Bcf/d of extra US gas demand from the power sector, near the low end of published forecasts, because it is cautious about the AI electricity story.", "kind": "forecast", "speaker": "Alex Munton", "at": "00:10:41", "quote": "we're probably towards the lower end of the range in in terms of the forecasts that are out there", "concepts": ["Load Growth", "Data Center"], "confidence": "medium"},
+{"text": "No low-cost US basin can supply the needed growth alone: the Marcellus is short of pipelines, Permian gas depends on oil economics, and that leaves the Haynesville as the swing source.", "kind": "mechanism", "speaker": "Alex Munton", "at": "00:11:49", "quote": "the Marcellus is constrained from an infrastructure standpoint", "concepts": ["Takeaway Capacity", "Associated Natural Gas"], "confidence": "high"},
+{"text": "Rising gas-to-oil ratios will keep Permian associated gas growing even with less oil drilling, but how much it grows is unclear.", "kind": "forecast", "speaker": "Alex Munton", "at": "00:11:49", "quote": "rising gas oil ratios will see Permian associated gas grow", "concepts": ["Gas-to-Oil Ratio", "Associated Natural Gas"], "confidence": "medium"},
+{"text": "Haynesville output swings because the rock is deeper, hotter, more complex and more expensive, so it loses out whenever cheaper gas grows elsewhere.", "kind": "mechanism", "speaker": "Alex Munton", "at": "00:12:56", "quote": "it's been displaced when other sources of lower cost gas have grown", "concepts": ["New-Well Breakeven"], "confidence": "high"},
+{"text": "US natural gas prices will rise because meeting LNG and power demand means producing from more expensive areas, a cost-of-supply argument rather than one about short-term scarcity.", "kind": "forecast", "speaker": "Alex Munton", "at": "00:11:49", "quote": "it's very hard not to see how this will drive um higher natural gas prices", "concepts": ["New-Well Breakeven", "Forward Curve"], "confidence": "medium"},
+{"text": "A large west coast Mexico LNG project would cost about $20 billion and is hard to finance because of security, rule of law and commercial risks along the supply route.", "kind": "opinion", "speaker": "Alex Munton", "at": "00:15:18", "quote": "whether it's actual security, uh rule of law, um commercial risks", "concepts": ["Liquefied Natural Gas", "Final Investment Decision"], "confidence": "medium"},
+{"text": "Sempra's sale of most of its infrastructure portfolio, including Costa Azul, to KKR leaves it unclear who has the incentive to push a second phase or another large project on Mexico's west coast.", "kind": "opinion", "speaker": "Alex Munton", "at": "00:16:49", "quote": "has divested most of its portfolio to KKR", "concepts": ["Liquefied Natural Gas"], "confidence": "medium"},
+{"text": "Alaska LNG would cost well above the $40 to 45 billion estimated around 2015 and can only move forward with significant government funding, since ordinary commercial project finance will not cover it.", "kind": "opinion", "speaker": "Alex Munton", "at": "00:19:28", "quote": "the only likelihood for it to move forward is with uh you know significant injection of government funding", "concepts": ["Final Investment Decision", "Liquefied Natural Gas"], "confidence": "medium"}
+],
+"numbers": [
+{"metric": "US LNG capacity past final investment decision", "value": "230", "unit": "million tonnes per year", "as_of": "2025-11", "region": "United States", "speaker": "Alex Munton", "at": "00:06:27"},
+{"metric": "US LNG production", "value": "120", "unit": "million tonnes per year", "as_of": "2025-11", "region": "United States", "speaker": "Alex Munton", "at": "00:06:27"},
+{"metric": "US LNG production in gas terms", "value": "about 17", "unit": "Bcf/d", "as_of": "2025-11", "region": "United States", "speaker": "Alex Munton", "at": "00:06:27"},
+{"metric": "Global LNG market size", "value": "just over 400", "unit": "million tonnes per year", "as_of": "2025-11", "region": "Global", "speaker": "Alex Munton", "at": "00:07:36"},
+{"metric": "Increase in US gas production needed", "value": "20", "unit": "Bcf/d", "as_of": "2031", "region": "United States", "speaker": "Alex Munton", "at": "00:09:39"},
+{"metric": "US LNG feedgas demand at full build-out", "value": "circa 35", "unit": "Bcf/d", "as_of": "2031", "region": "United States", "speaker": "Alex Munton", "at": "00:10:41"},
+{"metric": "Growth in US gas demand for power", "value": "around 3", "unit": "Bcf/d", "as_of": "2031", "region": "United States", "speaker": "Alex Munton", "at": "00:10:41"},
+{"metric": "Cost of a large west coast Mexico LNG project", "value": "20 billion", "unit": "$", "as_of": "2025", "region": "Mexico", "speaker": "Alex Munton", "at": "00:15:18"},
+{"metric": "Alaska LNG cost estimate from about ten years earlier", "value": "40 to 45 billion", "unit": "$", "as_of": "2015", "region": "Alaska", "speaker": "Alex Munton", "at": "00:19:28"},
+{"metric": "Households unable to pay energy bills in full", "value": "24", "unit": "percent", "as_of": "2024", "region": "United States", "speaker": "Christopher Lenton", "at": "00:20:41"}
+],
+"mental_models": [
+{"name": "Go basin by basin before trusting a flat curve", "explanation": "Add up the demand growth that is already committed, then ask what limits each supply basin. If every cheap source has a constraint, the marginal cost, and so the price, is set by the expensive one.", "speaker": "Alex Munton", "at": "00:11:49"},
+{"name": "Gas supply hostage to oil", "explanation": "When a large share of a commodity is a by-product of another, its supply follows the other product's price. Low oil prices can tighten gas without any change in the gas market itself.", "speaker": "Alex Munton", "at": "00:03:25"}
+],
+"predictions": [
+{"text": "US LNG production will reach about 230 million tonnes a year around 2030 to 2031, up from about 120 in November 2025.", "speaker": "Alex Munton", "at": "00:06:27", "quote": "that grows to 230 by the end of this decade, early next decade", "deadline": "2031-12-31"},
+{"text": "Sempra's Energia Costa Azul LNG plant in Mexico will start up in 2026.", "speaker": "Alex Munton", "at": "00:14:10", "quote": "construction is reported to be very close to complete um startup expected uh sometime next year", "deadline": "2026-12-31"},
+{"text": "Alaska LNG's total cost will come in well above the earlier estimate of $40 to 45 billion.", "speaker": "Alex Munton", "at": "00:19:28", "quote": "I think the overall cost of Alaska LNG will be well north of that", "deadline": null},
+{"text": "Household energy costs will become a major US political issue if they keep rising.", "speaker": "Alex Munton", "at": "00:23:01", "quote": "it's gonna be a huge political issue", "deadline": null}
+],
+"disagreements": [
+{"topic": "Whether large Mexican west coast LNG projects will be built", "position": "The Saguaro project and similar plans were never likely to close financing, given infrastructure and country risk.", "against": "The market expectation that Mexico Pacific's Saguaro project had the momentum to proceed", "speaker": "Alex Munton", "at": "00:15:18"},
+{"topic": "Size of AI-driven gas demand", "position": "Power sector growth is about 3 Bcf/d, much smaller than LNG growth.", "against": "Forecasts that put AI electricity demand for gas far higher", "speaker": "Alex Munton", "at": "00:10:41"}
+],
+"concepts": ["Liquefied Natural Gas", "Final Investment Decision", "Feedgas", "Associated Natural Gas", "Gas-to-Oil Ratio", "New-Well Breakeven", "Takeaway Capacity", "Engineering Procurement and Construction Contract", "Forward Curve", "Load Growth", "Data Center", "Energy Affordability"],
+"new_concepts": [],
+"entities": [
+{"name": "Rapidan Energy Group", "kind": "company"},
+{"name": "Natural Gas Intelligence", "kind": "company"},
+{"name": "Permian Basin", "kind": "market"},
+{"name": "Haynesville Shale", "kind": "market"},
+{"name": "Appalachian Basin", "kind": "market"},
+{"name": "Henry Hub", "kind": "market"},
+{"name": "Bechtel", "kind": "company"},
+{"name": "Sempra", "kind": "company"},
+{"name": "KKR", "kind": "company"},
+{"name": "Rio Grande LNG", "kind": "company"},
+{"name": "Port Arthur LNG", "kind": "company"},
+{"name": "Corpus Christi LNG", "kind": "company"},
+{"name": "Woodside Louisiana LNG", "kind": "company"},
+{"name": "Commonwealth LNG", "kind": "company"},
+{"name": "Energia Costa Azul", "kind": "company"},
+{"name": "Mexico Pacific", "kind": "company"},
+{"name": "New Fortress Energy", "kind": "company"},
+{"name": "Alaska LNG", "kind": "company"},
+{"name": "Alex Munton", "kind": "person"},
+{"name": "Christopher Lenton", "kind": "person"}
+],
+"references": [
+{"kind": "other", "title": "Reuters coverage of rising LNG construction costs (November 2025, title not given)", "author": "Reuters", "at": "00:07:36"},
+{"kind": "dataset", "title": "Census Bureau data on households unable to pay energy bills in full, 2024", "author": "US Census Bureau", "at": "00:20:41"}
+],
+"open_questions": [
+"Why do Henry Hub forward curves not show the price rise that Rapidan's supply-cost view implies?",
+"Will new pipeline capacity out of the Marcellus arrive in time to ease the need for Haynesville growth?",
+"How much Permian associated gas growth survives if crude stays near breakeven?",
+"Who would lead another large LNG project on Mexico's west coast after Sempra's sale to KKR?",
+"Can the global market absorb the added US LNG without prices falling enough to shut in some capacity?"
+]
+}

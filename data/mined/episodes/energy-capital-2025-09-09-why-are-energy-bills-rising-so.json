@@ -1,0 +1,111 @@
+{
+"episode_id": "energy-capital-2025-09-09-why-are-energy-bills-rising-so",
+"one_liner": "PowerLines director Charles Hua says US bills are rising because utilities earn profit on poles and wires, not because of generation, and that regulators should reward outcomes instead of capital spending.",
+"summary": "Doug Lewin and Charles Hua, director of the consumer group PowerLines, work through why household bills keep rising. Utilities asked for $29 billion in rate increases in the first half of 2025, already more than any full year on record and about 2.5 times the same period of 2024. Hua puts the cause in transmission and above all distribution, which took 44% of utility capital spending in 2023. Aging equipment, new load and extreme weather all call for investment. Lewin adds two checks on the claim that renewables are to blame: wholesale prices are about flat over 15 years while household rates went from 12 to 16 or 17 cents, and gas utility bills rose faster than electric ones. They then turn to incentives. Utilities earn a return, generally 9 to 12% on equity, on capital, while operating costs are only reimbursed. Lewin's Houston examples show the effect: tree trimming and cloud hosting earn nothing, and both were weak points during Hurricane Beryl. Sempra's plan for Oncor would raise yearly spending about fivefold by the 2030s. Hua warns that four in five Americans feel powerless over bills and that lost trust could turn voters against any grid investment. Near-term steps include grid-enhancing technology, distributed resources, efficiency, open distribution planning and time-varying delivery rates. Longer term, they discuss performance-based regulation and a lower return paid on total spending. Hua notes one hopeful route: if new load spreads fixed costs over more sales, rates can fall. Both say they are not against utilities, and that grid investment is needed.",
+"why_it_matters": "It gives a clear account of why retail and wholesale prices have come apart, which matters to anyone who expects cheap generation to lower bills. It also shows which regulatory changes could redirect utility spending, and why Texas, with large wires-only utilities, is a test case. PowerLines is an advocacy group, so its framing favors regulatory reform.",
+"signal": 4,
+"pillars": ["retail-affordability", "utilities-finance", "regulation-institutions", "regional-markets"],
+"guests": [
+{"name": "Charles Hua", "role": "Director", "org": "PowerLines"}
+],
+"sections": [
+{"at": "00:02:35", "title": "A record half year of rate requests", "summary": "PowerLines counted $29 billion of utility rate increase requests in the first half of 2025."},
+{"at": "00:05:18", "title": "Wires, not generation", "summary": "Hua traces rising bills to distribution and transmission spending, driven by aging assets, new load and extreme weather."},
+{"at": "00:09:35", "title": "Evidence against blaming renewables", "summary": "Lewin points to faster growth in gas utility bills and to flat wholesale prices beside rising retail rates."},
+{"at": "00:16:51", "title": "Rates and bills are different", "summary": "Texas has rates below the national average but bills above it because of heat and weak energy efficiency."},
+{"at": "00:20:10", "title": "Consumers feel powerless", "summary": "Survey results show frustration across parties, which Hua sees as a risk to necessary grid investment."},
+{"at": "00:23:36", "title": "Rate making 101", "summary": "Capital earns a return on equity, while operating costs are recovered without profit, and fuel costs often pass straight through."},
+{"at": "00:27:21", "title": "Capital bias in Houston", "summary": "Tree trimming and a cloud outage map show how useful operating spending loses out to capital."},
+{"at": "00:34:31", "title": "The Oncor capital plan", "summary": "Sempra's investor plan implies about a fivefold rise in yearly spending by the 2030s."},
+{"at": "00:38:44", "title": "Public participation", "summary": "Rate cases are hard to follow, hearings are far from customers, and public anger is growing."},
+{"at": "00:44:53", "title": "Crawl, walk, run reforms", "summary": "Near-term tools stretch the existing grid; longer-term ideas pay utilities for outcomes or total spending."}
+],
+"claims": [
+{"text": "US utilities requested $29 billion in rate increases in the first half of 2025, more than in any full year on record and about two and a half times the first half of 2024.", "kind": "number", "speaker": "Charles Hua", "at": "00:02:35", "quote": "utility rate increase requests during the first half of 2025 totaled $29 billion", "concepts": ["Rate Request", "Energy Affordability"], "confidence": "high"},
+{"text": "Transmission and distribution spending, not generation, is the main driver of rising US utility bills, with distribution costs rising faster than transmission costs.", "kind": "fact", "speaker": "Charles Hua", "at": "00:09:09", "quote": "generation is not what's driving up bills. It's really the transmission and distribution piece", "concepts": ["Delivery Charge", "Residential Electric Bill"], "confidence": "medium"},
+{"text": "Distribution made up 44% of all US utility capital spending in 2023, according to a Lawrence Berkeley National Laboratory figure that Hua cites.", "kind": "number", "speaker": "Charles Hua", "at": "00:05:18", "quote": "that made up 44% of all utility capex in 2023", "concepts": ["Capital Plan", "Delivery Charge"], "confidence": "medium"},
+{"text": "US wholesale electricity prices in 2025 were about the same as or below 2010, apart from a 2022 spike tied to gas, while average residential rates rose from 12 cents to 16 or 17 cents per kWh.", "kind": "fact", "speaker": "Doug Lewin", "at": "00:14:17", "quote": "retail residential electricity prices are up significantly", "concepts": ["Average Retail Price", "Delivery Charge"], "confidence": "high"},
+{"text": "Gas utility prices rose about 40% over five years against about 30% for electricity, which Lewin uses as evidence that renewables are not what drives utility bills.", "kind": "number", "speaker": "Doug Lewin", "at": "00:09:35", "quote": "roughly 40% over the last five years compared to like 30% on the electric side", "concepts": ["Residential Electric Bill", "Energy Affordability"], "confidence": "medium"},
+{"text": "Texas has electric rates below the US average but bills in the top quartile, because homes use more air conditioning and the state does less energy efficiency than others.", "kind": "fact", "speaker": "Doug Lewin", "at": "00:16:51", "quote": "Texas rates are actually below the national average. Our bills are actually above the national average", "concepts": ["Residential Electric Bill", "Average Retail Price"], "confidence": "high"},
+{"text": "US utility profit comes from a return on equity on capital spending added to the rate base, while operating costs are only reimbursed if shown to be prudent.", "kind": "mechanism", "speaker": "Charles Hua", "at": "00:23:36", "quote": "utilities are really focused on the capital piece because that is where they earn a return", "concepts": ["Rate Base", "Authorized Return on Equity", "Cost-of-Service Regulation"], "confidence": "high"},
+{"text": "Fuel adjustment clauses create a moral hazard: utilities pass volatile fuel costs to customers one for one, so they neither gain nor lose from price swings that customers must pay.", "kind": "mechanism", "speaker": "Charles Hua", "at": "00:23:36", "quote": "there's a moral hazard there in terms of how those oftentimes just get passed on directly to consumers", "concepts": ["Fuel Adjustment Clause"], "confidence": "high"},
+{"text": "Returns on equity in US utility rate cases have hovered around 9 to 12%, with some recent requests near the top of that range.", "kind": "number", "speaker": "Charles Hua", "at": "00:27:21", "quote": "it's been hovering around nine to 12 percent", "concepts": ["Authorized Return on Equity", "General Rate Case"], "confidence": "medium"},
+{"text": "Because tree trimming is an operating expense that earns no return, utilities have a bias against it. Poor vegetation management was cited repeatedly at a Houston hearing after Category 1 Hurricane Beryl caused widespread outages in 2024.", "kind": "mechanism", "speaker": "Doug Lewin", "at": "00:27:21", "quote": "A utility does not earn a return on equity for trimming trees", "concepts": ["Averch-Johnson Effect", "Distribution Reliability"], "confidence": "high"},
+{"text": "CenterPoint's outage map failed during Hurricane Beryl partly because the utility hosted it on its own servers, a capital expense, rather than in the cloud, which counts as an operating expense. Lewin accepts that some may dispute this account.", "kind": "opinion", "speaker": "Doug Lewin", "at": "00:27:21", "quote": "they were trying to house the servers themselves because that's a capital expense", "concepts": ["Averch-Johnson Effect", "Cost-of-Service Regulation"], "confidence": "low"},
+{"text": "All utility regulation creates incentives, including the traditional return on capital, so the choice is not whether to use incentives but whether they point at outcomes such as affordability and reliability.", "kind": "opinion", "speaker": "Charles Hua", "at": "00:31:08", "quote": "whether or not we are creating a performance based regulation regime or not, there are incentives at play", "concepts": ["Performance-Based Regulation", "Cost-of-Service Regulation"], "confidence": "medium"},
+{"text": "Sempra told investors in early 2025 that it plans about $36 billion of capital spending over five years, with a possible $12 billion more, and $55 to 75 billion in 2030 to 2034, which Lewin calculates as about five times past yearly spending.", "kind": "number", "speaker": "Doug Lewin", "at": "00:34:31", "quote": "what you're looking at by the 2030s is a 5X increase over what was in the 2020s", "concepts": ["Capital Plan", "Rate Base", "Transmission and Distribution Utility"], "confidence": "medium"},
+{"text": "Load growth can lower rates if grid costs are spread over more customers and sales, but Hua says the United States is far from that outcome today.", "kind": "mechanism", "speaker": "Charles Hua", "at": "00:36:54", "quote": "if we can spread out those costs over more consumers", "concepts": ["Large Load Rate Impact", "Load Growth"], "confidence": "medium"},
+{"text": "Four in five Americans feel powerless over rising utility bills, with the same share among Democrats, Republicans and independents, in a PowerLines survey.", "kind": "number", "speaker": "Charles Hua", "at": "00:20:10", "quote": "four in five Americans, which was a consistent number across Democrats, Republicans, and independents feel powerless", "concepts": ["Energy Affordability"], "confidence": "medium"},
+{"text": "If customers feel excluded from rate decisions, the backlash could block rate increases of any size, including those needed to keep the grid reliable.", "kind": "opinion", "speaker": "Charles Hua", "at": "00:20:10", "quote": "consumer backlash where folks will simply not want rate increases of any level", "concepts": ["Energy Affordability", "Public Utility Commission"], "confidence": "medium"},
+{"text": "Grid-enhancing technologies get more capacity from existing lines but are mostly operating spending, so utilities that earn on capital have little reason to adopt them.", "kind": "mechanism", "speaker": "Charles Hua", "at": "00:49:57", "quote": "it's an OPEX oriented solution", "concepts": ["Grid-Enhancing Technology", "Averch-Johnson Effect"], "confidence": "medium"},
+{"text": "ERCOT's load factor is about 53%, so roughly half of the system's capacity goes unused on average, which leaves room to serve new load without building at the same pace.", "kind": "number", "speaker": "Charles Hua", "at": "00:49:57", "quote": "ERCOT's load factor is around 53%", "concepts": ["Load Factor", "Load Flexibility"], "confidence": "medium"},
+{"text": "Distribution planning in Texas is done inside the utility with little transparency, so a competitor cannot tell when distributed resources would be cheaper than a planned substation.", "kind": "mechanism", "speaker": "Doug Lewin", "at": "00:44:53", "quote": "It gets planned internally at a utility with very, very little transparency", "concepts": ["Distribution System Planning", "Distributed Energy Resource"], "confidence": "high"},
+{"text": "Paying a lower return on total spending, rather than a higher one on capital only, would remove the bias against operating solutions such as cloud software, grid-enhancing technology and tree trimming.", "kind": "opinion", "speaker": "Doug Lewin", "at": "00:53:28", "quote": "you would earn on capital and operational expenses, which would remove that bias towards capex", "concepts": ["Totex Regulation", "Authorized Return on Equity"], "confidence": "medium"},
+{"text": "Texas Senate Bill 1664 requires utilities to explain in plain language how a rate case will change customers' bills, but it took effect only on September 1, 2025, after Oncor had filed its case.", "kind": "fact", "speaker": "Doug Lewin", "at": "00:44:53", "quote": "requires going forward any utility to describe to their customers in plain language what is happening to their bill in a rate case", "concepts": ["General Rate Case"], "confidence": "high"}
+],
+"numbers": [
+{"metric": "Utility rate increase requests, first half of 2025", "value": "29 billion", "unit": "$", "as_of": "2025-06", "region": "United States", "speaker": "Charles Hua", "at": "00:02:35"},
+{"metric": "First-half 2025 rate requests relative to first half of 2024", "value": "about 2.5", "unit": "times", "as_of": "2025-06", "region": "United States", "speaker": "Charles Hua", "at": "00:02:35"},
+{"metric": "Distribution share of utility capital spending", "value": "44", "unit": "percent", "as_of": "2023", "region": "United States", "speaker": "Charles Hua", "at": "00:05:18"},
+{"metric": "Average residential electricity rate, 2010", "value": "12", "unit": "cents/kWh", "as_of": "2010", "region": "United States", "speaker": "Doug Lewin", "at": "00:14:17"},
+{"metric": "Average residential electricity rate, 2025", "value": "16 or 17", "unit": "cents/kWh", "as_of": "2025", "region": "United States", "speaker": "Doug Lewin", "at": "00:14:17"},
+{"metric": "Rise in gas utility prices over five years", "value": "roughly 40", "unit": "percent", "as_of": "2025", "region": "United States", "speaker": "Doug Lewin", "at": "00:09:35"},
+{"metric": "Rise in electric utility prices over five years", "value": "about 30", "unit": "percent", "as_of": "2025", "region": "United States", "speaker": "Doug Lewin", "at": "00:09:35"},
+{"metric": "Retail offers available in competitive Texas areas", "value": "13 to 14", "unit": "cents/kWh", "as_of": "2025", "region": "ERCOT", "speaker": "Doug Lewin", "at": "00:18:40"},
+{"metric": "Typical utility return on equity", "value": "9 to 12", "unit": "percent", "as_of": "2025", "region": "United States", "speaker": "Charles Hua", "at": "00:27:21"},
+{"metric": "Return on equity requested by Oncor", "value": "10.5 to 10.6", "unit": "percent", "as_of": "2025", "region": "ERCOT", "speaker": "Doug Lewin", "at": "00:53:28"},
+{"metric": "Sempra five-year capital plan", "value": "36 billion", "unit": "$", "as_of": "2025-02", "region": "Texas", "speaker": "Doug Lewin", "at": "00:34:31"},
+{"metric": "Sempra potential capital spending, 2030 to 2034", "value": "55 to 75 billion", "unit": "$", "as_of": "2025-02", "region": "Texas", "speaker": "Doug Lewin", "at": "00:34:31"},
+{"metric": "Americans who feel powerless over utility bills", "value": "4 in 5", "unit": null, "as_of": "2025", "region": "United States", "speaker": "Charles Hua", "at": "00:20:10"},
+{"metric": "Survey respondents who say their state government does too little to protect consumers", "value": "60", "unit": "percent", "as_of": "2025", "region": "United States", "speaker": "Charles Hua", "at": "00:36:54"},
+{"metric": "Bonuses to Texas utilities on efficiency programs", "value": "100 million on 150 million of spending", "unit": "$", "as_of": "2024", "region": "Texas", "speaker": "Doug Lewin", "at": "00:38:44"},
+{"metric": "ERCOT load factor", "value": "around 53", "unit": "percent", "as_of": "2025", "region": "ERCOT", "speaker": "Charles Hua", "at": "00:49:57"}
+],
+"mental_models": [
+{"name": "All regulation is incentive regulation", "explanation": "There is no neutral way to pay a utility. Ask what the current rules reward, then compare that with the outcome customers want. Performance rules replace one set of incentives with another; they do not add incentives where none existed.", "speaker": "Charles Hua", "at": "00:31:08"},
+{"name": "Numerator and denominator of rates", "explanation": "A rate is grid spending divided by the sales or customers that share it. New load helps only if it adds to the bottom faster than it adds to the top, which turns every large load decision into a cost allocation question.", "speaker": "Charles Hua", "at": "00:36:54"},
+{"name": "Test the blame with a control case", "explanation": "To check whether renewables raise electric bills, look at a utility bill that has none. If gas utility bills rose even faster, the shared cause, pipes and wires, is the better explanation.", "speaker": "Doug Lewin", "at": "00:09:35"},
+{"name": "Shared savings", "explanation": "If a utility avoids a project by using a cheaper option, let it keep a small part of the saving as cash. It gains without spending capital, and customers keep most of the benefit.", "speaker": "Doug Lewin", "at": "00:53:28"}
+],
+"predictions": [
+{"text": "US utility bill increases will continue and get worse over time on current trends.", "speaker": "Charles Hua", "at": "00:02:35", "quote": "the trend lines suggest that this issue is only going to get worse over time", "deadline": null},
+{"text": "Yearly capital spending at Sempra's Texas utility will reach $11 to 15 billion in 2030 to 2034, about five times the level of the early 2020s, if the plan shown to investors goes ahead.", "speaker": "Doug Lewin", "at": "00:34:31", "quote": "somewhere between 11 and $15 billion a year", "deadline": "2034-12-31"}
+],
+"disagreements": [
+{"topic": "Whether renewables are raising electric bills", "position": "Bills are rising because of distribution and transmission spending; wholesale prices are flat and gas utility bills rose faster.", "against": "Commenters on social media who say renewables are behind higher bills", "speaker": "Doug Lewin", "at": "00:08:28"},
+{"topic": "Whether high bills are only a problem in New England and California", "position": "Many regions have high bills once usage is counted, and residential customers feel bills rather than rates.", "against": "The general perception that only a couple of regions have an affordability problem", "speaker": "Charles Hua", "at": "00:17:42"}
+],
+"concepts": ["Energy Affordability", "Rate Request", "General Rate Case", "Residential Electric Bill", "Average Retail Price", "Delivery Charge", "Capital Plan", "Rate Base", "Authorized Return on Equity", "Cost-of-Service Regulation", "Averch-Johnson Effect", "Fuel Adjustment Clause", "Performance-Based Regulation", "Totex Regulation", "Distribution System Planning", "Distribution Reliability", "Grid-Enhancing Technology", "Distributed Energy Resource", "Virtual Power Plant", "Load Factor", "Load Flexibility", "Load Growth", "Large Load Rate Impact", "Public Utility Commission", "Transmission and Distribution Utility", "Rate Design"],
+"new_concepts": [
+{"name": "Totex Regulation", "definition": "A rate-making approach that sets utility returns on total expenditure, so capital and operating spending earn on equal terms and the incentive to favor capital falls.", "aliases": ["totex", "total expenditure regulation"]},
+{"name": "Distribution System Planning", "definition": "A public process in which a utility discloses expected distribution needs and spending so that regulators and competitors can propose cheaper options, such as distributed resources in place of a new substation.", "aliases": ["integrated distribution planning", "distribution planning"]}
+],
+"entities": [
+{"name": "PowerLines", "kind": "organization"},
+{"name": "Oncor Electric Delivery", "kind": "company"},
+{"name": "Sempra", "kind": "company"},
+{"name": "CenterPoint Energy", "kind": "company"},
+{"name": "Public Utility Commission of Texas", "kind": "agency"},
+{"name": "Railroad Commission of Texas", "kind": "agency"},
+{"name": "Lawrence Berkeley National Laboratory", "kind": "organization"},
+{"name": "ERCOT", "kind": "market"},
+{"name": "Texas Senate Bill 1664", "kind": "law"},
+{"name": "Hurricane Beryl", "kind": "event"},
+{"name": "Charles Hua", "kind": "person"},
+{"name": "Doug Lewin", "kind": "person"},
+{"name": "Tyler Norris", "kind": "person"}
+],
+"references": [
+{"kind": "report", "title": "Utility Bills Are Rising", "author": "PowerLines", "at": "00:02:35"},
+{"kind": "paper", "title": "Rethinking Load Growth", "author": "Tyler Norris et al., Duke University", "at": "00:49:57"},
+{"kind": "podcast", "title": "Volts, interview with Charles Hua", "author": "David Roberts", "at": "00:27:21"},
+{"kind": "other", "title": "Sempra investor presentation, February 2025", "author": "Sempra", "at": "00:34:31"}
+],
+"open_questions": [
+"How much of recent distribution spending replaces worn-out assets, and how much could cheaper options have avoided?",
+"What return on total spending would keep a utility financially sound without raising customer costs?",
+"Will the Texas commission's review of transmission cost allocation let new large loads lower rates for existing customers?",
+"How much of the $29 billion requested in the first half of 2025 will regulators approve?",
+"Would time-varying delivery charges change enough household use to defer distribution projects?"
+]
+}

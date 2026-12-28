@@ -1,0 +1,443 @@
+{
+  "episode_id": "volts-2021-11-19-is-24-7-carbon-free-energy",
+  "one_liner": "David Roberts weighs hourly clean energy matching against buying where it cuts most carbon, and finds that matching saves less now but may do more to build clean firm power and local political pressure.",
+  "summary": "David Roberts reads the second of a series of essays on 24/7 carbon-free energy, the practice of matching consumption with clean generation in every hour. He starts from the market it would replace. Annual renewable energy certificates let a buyer claim 100% renewable power without regard to time; hourly certificates would carry a time stamp and in the end an estimate of avoided carbon. He then sets out the main objection. Carbon has the same effect wherever it is emitted, so a buyer who wants the largest cut should pay for clean energy on the dirtiest grid. This goal is called emissionality, and it differs from covering one's own hours. Two companies can trade spare solar and wind certificates and both improve their scores with nothing built. A battery run to match hours can even raise emissions if it charges when a fossil plant is on the margin. The rest is the defense. Following Jesse Jenkins of Princeton, Roberts compares the debate to a carbon tax against industrial policy: chasing the cheapest tons leaves untouched the gaps that wind and solar cannot fill, which Melissa Lott puts at eight to fourteen days. Buyers of hourly power pay for clean firm and long-duration technology early and make it cheaper for others. Google and Microsoft add a political reason, since a company tied to its local grid has cause to lobby utilities and regulators there. He ends with a middle path that Microsoft describes, which uses emissionality within each grid where it operates, and with other values, such as environmental justice, that buyers now weigh as well.",
+  "why_it_matters": "This is an early and clear statement of the argument that still divides Scope 2 accounting and corporate procurement: hourly matching against avoided emissions. The industrial policy analogy explains why large buyers accepted a costlier target. It is from 2021 and predates the federal hydrogen rules and later modeling, and the corporate views come from companies that had already chosen their strategy.",
+  "signal": 4,
+  "pillars": [
+    "environmental-markets",
+    "generation",
+    "storage-flexibility",
+    "demand-load-growth"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:09",
+      "title": "What 24/7 carbon-free energy means",
+      "summary": "Hourly, time-stamped certificates would replace annual renewable certificates and admit any carbon-free source."
+    },
+    {
+      "at": "00:02:22",
+      "title": "Measuring avoided carbon",
+      "summary": "Methods differ on the marginal generator and on boundaries, and some utilities do not publish data."
+    },
+    {
+      "at": "00:04:23",
+      "title": "The emissionality critique",
+      "summary": "Since every ton is equal, clean energy should be bought where it displaces the most carbon."
+    },
+    {
+      "at": "00:07:45",
+      "title": "Where the two goals diverge",
+      "summary": "Certificate swaps and battery use show how a better hourly score can leave emissions flat or higher."
+    },
+    {
+      "at": "00:09:48",
+      "title": "Two kinds of carbon accounting",
+      "summary": "Attributional and consequential methods, and average and marginal rates, restate the same dispute."
+    },
+    {
+      "at": "00:11:01",
+      "title": "Industrial policy versus carbon policy",
+      "summary": "Hourly matching steers money to clean firm and long-duration technology that all grids will need."
+    },
+    {
+      "at": "00:15:26",
+      "title": "Local influence",
+      "summary": "Google and Microsoft say matching gives companies a stake in every grid where they operate."
+    },
+    {
+      "at": "00:19:39",
+      "title": "Hybrid approaches and other values",
+      "summary": "Microsoft applies emissionality within each grid, and Salesforce weighs equity, land use and wildlife."
+    }
+  ],
+  "claims": [
+    {
+      "text": "A renewable energy certificate is issued for each megawatt-hour, and a company can call itself 100% renewable by buying enough of them to cover a year's consumption, whatever hour the power was produced.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:01:20",
+      "quote": "a company or city that wants to go 100% renewable can simply buy enough REX to cover its yearly electricity consumption",
+      "concepts": [
+        "Renewable Energy Certificate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hourly matching needs two changes to certificates: any carbon-free source must qualify, including nuclear and gas with carbon capture, and certificates must be time-stamped by the hour.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:01:20",
+      "quote": "issued in time stamped increments of an hour so that buyers could target procurement at the particular hours of the day when they need CFE",
+      "concepts": [
+        "Hourly Matching",
+        "Granular Certificate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Estimates of avoided carbon differ between methods because they choose the marginal generator and the geographic boundary differently, though in 2021 the results were not radically apart.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:03:23",
+      "quote": "They vary in how they calculate the marginal, i.e. most expensive, energy source on a grid at a given moment",
+      "concepts": [
+        "Marginal Emissions Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A company whose only aim is to cut carbon should buy clean energy on the dirtiest grid it can reach, because a ton of carbon has the same effect wherever it is emitted.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:05:31",
+      "quote": "the thing to do is buy clean energy on the dirtiest grid possible, wherever it will displace the most carbon-intensive energy",
+      "concepts": [
+        "Emissionality"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Certificates bought together with power under long-term contracts are the most likely to get new clean projects built, but most organizations cannot sign such contracts and are left with unbundled certificates.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:05:31",
+      "quote": "that's the approach most likely to actually lead to new clean energy projects being built",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Unbundled Renewable Energy Certificate",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Two companies with opposite solar and wind surpluses can trade hourly certificates and both raise their carbon-free scores, although no plant is built and no emissions fall.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:07:45",
+      "quote": "Each has increased its CFE score, but no new clean energy was built and no carbon emissions were reduced",
+      "concepts": [
+        "Hourly Matching",
+        "Granular Certificate",
+        "Additionality"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Mark Dyson of RMI explained that a battery run for hourly matching charges when its owner has spare renewable power, but a fossil plant is usually the marginal unit on the grid at that time, so charging raises emissions.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:07:45",
+      "quote": "a fossil generator will usually be the marginal unit at the system level. So charging storage increases carbon emissions in that hour",
+      "concepts": [
+        "Hourly Matching",
+        "Marginal Emissions Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A battery cuts emissions only if the plant it displaces when discharging is dirtier than the plant that charged it by more than the round-trip loss, so total emissions can rise.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:08:46",
+      "quote": "there's no guarantee the difference in efficiency of those power plants is greater than the round trip efficiency penalty of using the battery",
+      "concepts": [
+        "Round-Trip Efficiency",
+        "Marginal Emissions Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Average hourly emission rates are easier to calculate and help a company's own score, while marginal rates at each grid node show which purchases cut the most carbon in the short term.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:09:48",
+      "quote": "measuring nodal marginal emissions, will tell you which energy purchases will maximize short-term emission reductions",
+      "concepts": [
+        "Marginal Emissions Rate",
+        "Consequential Carbon Accounting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The choice between emissionality and hourly matching mirrors a carbon tax against industrial policy: the first finds the cheapest cuts now, the second invests in sectors that must change later. Roberts credits the analogy to Jesse Jenkins.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:12:05",
+      "quote": "An emissionality approach would reduce emissions at a lower per ton cost",
+      "concepts": [
+        "Emissionality",
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The gaps left by wind and solar last eight to fourteen days, not eight or even 100 hours, according to Melissa Lott, so batteries alone cannot fill them and clean firm generation is needed.",
+      "kind": "number",
+      "speaker": "David Roberts",
+      "at": "00:13:09",
+      "quote": "They're eight to fourteen days. To cover those gaps will require clean firm generation",
+      "concepts": [
+        "Clean Firm Power",
+        "Long-Duration Energy Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For a company, even one as large as Google, the climate effect of making clean firm or long-duration storage technology mature sooner is likely far larger than the direct cuts from its own power purchases, Jesse Jenkins argues.",
+      "kind": "opinion",
+      "speaker": "David Roberts",
+      "at": "00:14:17",
+      "quote": "this impact is likely to far outpace any direct emissions reductions they achieve via procurement",
+      "concepts": [
+        "Clean Firm Power",
+        "Long-Duration Energy Storage",
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hourly matching ties a company to its local grid, since a cleaner grid lowers what it must buy itself, so it has reason to press utilities, commissions and legislatures for clean energy.",
+      "kind": "mechanism",
+      "speaker": "David Roberts",
+      "at": "00:16:28",
+      "quote": "The more CFE is on the grid, the higher the baseline from which it begins transacting for its own CFE",
+      "concepts": [
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Microsoft chose local matching over pure emissionality because it valued its influence on utilities and commissions across dozens of markets more than the largest carbon cut in any one market.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:17:28",
+      "quote": "was more important than taking a pure play emissionality approach in any one market",
+      "concepts": [
+        "Emissionality",
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Microsoft described a hybrid strategy in 2021: it sets the goal grid by grid where it has load, and within each of those grids buys the carbon-free energy that cuts the most emissions.",
+      "kind": "fact",
+      "speaker": "David Roberts",
+      "at": "00:21:00",
+      "quote": "within the grids containing Microsoft's local loads, Microsoft will purchase the CFE that reduces the maximum emissions",
+      "concepts": [
+        "Emissionality",
+        "Hourly Matching"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Length of the supply gaps left by wind and solar, per Melissa Lott",
+      "value": "8 to 14",
+      "unit": "days",
+      "as_of": "2021",
+      "region": null,
+      "speaker": "David Roberts",
+      "at": "00:13:09"
+    },
+    {
+      "metric": "Energy represented by one renewable energy certificate",
+      "value": "1",
+      "unit": "MWh",
+      "as_of": "2021",
+      "region": "United States",
+      "speaker": "David Roberts",
+      "at": "00:00:09"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Carbon tax versus industrial policy, applied to procurement",
+      "explanation": "One strategy buys the cheapest reductions first; the other pays more today to mature the technology needed for the last part. Ask which problem a buyer is trying to solve before judging the price per ton.",
+      "speaker": "David Roberts",
+      "at": "00:12:05"
+    },
+    {
+      "name": "Score versus system effect",
+      "explanation": "A company's clean energy score and the emissions of the whole grid can move in different directions. Test any accounting rule by asking whether trades that change nothing physical can improve the score.",
+      "speaker": "David Roberts",
+      "at": "00:07:45"
+    },
+    {
+      "name": "Procurement as a political stake",
+      "explanation": "A rule that ties a buyer to its local grid turns that buyer into a lobbyist for a cleaner grid. Distant certificates carry no such interest, so the rule's political effect can matter more than its direct tons.",
+      "speaker": "David Roberts",
+      "at": "00:18:30"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Companies that pursue hourly matching will face decisions around 2025 and 2026 on whether to keep data centers in places with no clear path to it, according to Melissa Lott.",
+      "speaker": "David Roberts",
+      "at": "00:17:28",
+      "quote": "This is going to be an interesting tension that will play out around 2025 and 26",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "If hourly matching becomes the standard for climate-conscious buyers, dozens or hundreds of companies and cities will adopt it across US grids.",
+      "speaker": "David Roberts",
+      "at": "00:18:30",
+      "quote": "there will be dozens, maybe hundreds of them doing it, spread out across all of America's many balkanized grids",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "The right goal for corporate clean energy buying",
+      "position": "Hourly matching can be worth more than its direct carbon savings because it builds missing technology and local political pressure.",
+      "against": "The view of Henry Richardson of WattTime and others that buyers should measure emissions, not megawatt-hours",
+      "speaker": "David Roberts",
+      "at": "00:11:01"
+    },
+    {
+      "topic": "Whether short-term carbon cuts should come first",
+      "position": "Going only after the cheapest cuts leaves sectors untouched and makes the later turn painful and expensive, as Melissa Lott argues.",
+      "against": "Supporters of a pure emissionality approach",
+      "speaker": "David Roberts",
+      "at": "00:12:05"
+    }
+  ],
+  "concepts": [
+    "Hourly Matching",
+    "Granular Certificate",
+    "Renewable Energy Certificate",
+    "Unbundled Renewable Energy Certificate",
+    "Energy Attribute Certificate",
+    "Additionality",
+    "Power Purchase Agreement",
+    "Clean Firm Power",
+    "Long-Duration Energy Storage",
+    "Round-Trip Efficiency",
+    "Emissionality",
+    "Marginal Emissions Rate",
+    "Consequential Carbon Accounting"
+  ],
+  "new_concepts": [
+    {
+      "name": "Emissionality",
+      "definition": "A procurement principle that ranks clean energy purchases by the emissions they avoid, not by the megawatt-hours they cover or when the buyer consumes power.",
+      "aliases": [
+        "emissions-first procurement"
+      ]
+    },
+    {
+      "name": "Marginal Emissions Rate",
+      "definition": "The emissions of the generator that would change its output if demand or clean supply changed slightly at a given time and place.",
+      "aliases": [
+        "marginal emissions",
+        "locational marginal emissions"
+      ]
+    },
+    {
+      "name": "Consequential Carbon Accounting",
+      "definition": "Measuring how an action changes total emissions, in contrast to attributional accounting, which assigns existing emissions to buyers through certificates.",
+      "aliases": [
+        "consequential accounting",
+        "avoided emissions accounting"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Salesforce",
+      "kind": "company"
+    },
+    {
+      "name": "WattTime",
+      "kind": "organization"
+    },
+    {
+      "name": "EnergyTag",
+      "kind": "organization"
+    },
+    {
+      "name": "RMI",
+      "kind": "organization"
+    },
+    {
+      "name": "Corporate Energy Buyers Association",
+      "kind": "organization"
+    },
+    {
+      "name": "LevelTen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Princeton ZERO Lab",
+      "kind": "organization"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Melissa Lott",
+      "kind": "person"
+    },
+    {
+      "name": "Brian Janous",
+      "kind": "person"
+    },
+    {
+      "name": "Michael Terrell",
+      "kind": "person"
+    },
+    {
+      "name": "Mark Dyson",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "More Than a Megawatt",
+      "author": "Salesforce",
+      "at": "00:22:00"
+    },
+    {
+      "kind": "report",
+      "title": "White paper on weighing several values in clean energy procurement",
+      "author": "LevelTen Energy",
+      "at": "00:23:08"
+    },
+    {
+      "kind": "report",
+      "title": "Modeling of 24/7 carbon-free procurement",
+      "author": "Princeton ZERO Lab",
+      "at": "00:23:08"
+    },
+    {
+      "kind": "dataset",
+      "title": "electricityMap, hourly carbon intensity of grids",
+      "author": null,
+      "at": "00:04:23"
+    }
+  ],
+  "open_questions": [
+    "How far do hourly matching and emissionality really diverge in practice, and how often does matching raise emissions?",
+    "Did companies move or stop data centers around 2025 and 2026 because a local grid had no path to hourly matching?",
+    "Did corporate hourly buyers change what utilities and commissions decided in their markets?",
+    "How should a buyer weigh environmental justice or land use against tons of carbon avoided?"
+  ]
+}

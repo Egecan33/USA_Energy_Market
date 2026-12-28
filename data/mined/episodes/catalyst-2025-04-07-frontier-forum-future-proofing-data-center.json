@@ -1,0 +1,417 @@
+{
+  "episode_id": "catalyst-2025-04-07-frontier-forum-future-proofing-data-center",
+  "one_liner": "In a sponsored talk, microgrid software firm Xendee claims that data centers can cut power costs by 60% to 80% with staged on-site heat and power plants instead of waiting years for the utility.",
+  "summary": "Stephen Lacey interviews Adib Nasle and Michael Stadler, co-founders of the microgrid design software company Xendee, in a partner episode that the company paid for. Their starting point is timing: data centers need power now, while grid upgrades and interconnection can take more than seven years. They propose a microgrid built in steps. A gas turbine or engine gives firm power, its waste heat meets the site's thermal load, batteries and solar are added where they pay, and small modular reactors might join later. Stadler warns against a quick fix such as small diesel or gas units, which become stranded once the utility arrives. Their white paper modeled sites in California and Virginia over 20 years. It found cost cuts of up to 80% and 60% against utility supply, with on-site power at about 3 to 4 cents per kWh including capital. The model assumes that utility rates rise 10% a year and gas prices 5%, which weighs heavily on the result and gets only a brief mention. They say a microgrid can run fully off-grid, with redundancy as the remaining problem, but that a design based only on renewables is costly because batteries must cover outages. AI loads can swing from 100% to 25% quickly, which batteries and generators can follow and reactors may not. Stadler ends with a warning that large customers leaving the grid would raise costs for those who stay, a social question that better technology will not settle.",
+  "why_it_matters": "It shows the sales case for on-site power at data centers, along with the assumption that carries it: utility rates growing twice as fast as gas prices for 20 years. The staged design logic and the stranded asset argument are useful beyond the pitch. As a sponsored episode by a software vendor, its savings figures should not be cited without the white paper's inputs.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "reliability-resilience",
+    "storage-flexibility",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Adib Nasle",
+      "role": "Co-founder and CEO",
+      "org": "Xendee"
+    },
+    {
+      "name": "Michael Stadler",
+      "role": "Co-founder and CTO",
+      "org": "Xendee"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:21",
+      "title": "The timing gap",
+      "summary": "Data centers need power now, while grid upgrades can take more than seven years."
+    },
+    {
+      "at": "00:03:21",
+      "title": "What the microgrid contains",
+      "summary": "Gas-fired prime power with heat recovery, plus batteries, solar and thermal storage, designed to accept later technologies."
+    },
+    {
+      "at": "00:05:22",
+      "title": "California and Virginia results",
+      "summary": "Modeled savings of up to 80% and 60% against utility supply over 20 years."
+    },
+    {
+      "at": "00:10:54",
+      "title": "What the cost figure includes",
+      "summary": "The 3 to 4 cent result includes capital and rests on strong escalation of utility rates."
+    },
+    {
+      "at": "00:12:56",
+      "title": "Bridge or permanent island",
+      "summary": "Sites can stay off-grid or connect later, and either side can end up with stranded assets."
+    },
+    {
+      "at": "00:18:37",
+      "title": "Limits of all-renewable designs and AI load swings",
+      "summary": "Batteries sized for outages are costly, and AI loads need fast-responding equipment."
+    },
+    {
+      "at": "00:21:22",
+      "title": "Planning software",
+      "summary": "Automated design cuts a study from a year of engineering work to days."
+    },
+    {
+      "at": "00:27:24",
+      "title": "Effect on other customers",
+      "summary": "Stadler says large departures from the utility system would raise costs for those who remain."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Data centers can wait more than seven years for grid upgrades and interconnection, while AI growth needs power at once, which is the gap that on-site microgrids are meant to fill.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:01:21",
+      "quote": "it can take more than seven years to upgrade infrastructure and clear interconnection cues",
+      "concepts": [
+        "Speed to Power",
+        "Data Center",
+        "Microgrid"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Combined heat and power suits data centers because the thermal load is about as large as the electrical load, so exhaust heat from gas turbines or engines can be put to use.",
+      "kind": "mechanism",
+      "speaker": "Adib Nasle",
+      "at": "00:03:21",
+      "quote": "the thermal load is just as large as the electrical load within data centers",
+      "concepts": [
+        "Combined Heat and Power",
+        "Data Center",
+        "Microgrid"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A small gas or diesel generator bought only to bridge the wait for the utility becomes a stranded investment once grid power arrives after three or four years, so on-site plants should be chosen for a role 5 to 10 years out.",
+      "kind": "mechanism",
+      "speaker": "Michael Stadler",
+      "at": "00:05:22",
+      "quote": "it's actually a kind of stranded investment",
+      "concepts": [
+        "Stranded Cost",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Xendee puts data center power in California at 15 to 16 cents per kWh and demand charges near $40 per kW, with Virginia's rate at almost half of California's.",
+      "kind": "number",
+      "speaker": "Michael Stadler",
+      "at": "00:05:22",
+      "quote": "we saw numbers around $40 per kilowatt electricity",
+      "concepts": [
+        "Reservation Charge",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Xendee's modeling shows data center microgrids cutting power cost against utility supply by up to 80% in California and 60% in Virginia. The company sells microgrid design software and paid for the episode.",
+      "kind": "number",
+      "speaker": "Michael Stadler",
+      "at": "00:07:24",
+      "quote": "cost reductions up to 80% um in in California and 60% in Virginia",
+      "concepts": [
+        "Microgrid",
+        "Combined Heat and Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "In Xendee's 20-year model, waiting for the utility is the most expensive option in both California and Virginia, although utility rates in the two states differ by almost a factor of two.",
+      "kind": "number",
+      "speaker": "Michael Stadler",
+      "at": "00:07:24",
+      "quote": "if you really go with the utility it's always the most expensive case",
+      "concepts": [
+        "Microgrid"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Xendee estimates that a staged data center microgrid delivers power at about 3 to 4 cents per kWh including capital, based on gas or renewables first and small modular reactors later.",
+      "kind": "number",
+      "speaker": "Michael Stadler",
+      "at": "00:07:24",
+      "quote": "we saw electricity prices for data centers going down to three and a half to 4 cents in a micro grid",
+      "concepts": [
+        "Microgrid",
+        "Small Modular Reactor"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Xendee's savings rest on utility electricity rates rising 10% a year and natural gas rising 5% a year for 20 years. Compounded, that makes electricity almost seven times as expensive at the end and gas less than three times, a result the speakers do not state.",
+      "kind": "mechanism",
+      "speaker": "Michael Stadler",
+      "at": "00:10:54",
+      "quote": "we model actually escalation on the electricity side by um 10% every year and natural gas also going up by 5% every year",
+      "concepts": [
+        "Microgrid",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Stadler says a data center microgrid can run entirely off the grid in the modeled cases, which turns the problem into one of redundancy among generators.",
+      "kind": "opinion",
+      "speaker": "Michael Stadler",
+      "at": "00:12:56",
+      "quote": "then it just becomes a redundancy uh challenge uh for the generators",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Microgrid"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid upgrades built for a data center can be stranded too, if the site has already built its own microgrid and uses little utility power by the time they are finished.",
+      "kind": "mechanism",
+      "speaker": "Adib Nasle",
+      "at": "00:12:56",
+      "quote": "those grid upgrades are now going to be underutilized",
+      "concepts": [
+        "Stranded Cost",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A microgrid that uses only renewables is a poor economic choice for a data center, because the batteries and solar needed to ride through an outage cost far more than a mix with some gas generation.",
+      "kind": "mechanism",
+      "speaker": "Michael Stadler",
+      "at": "00:18:37",
+      "quote": "it's pretty bad idea from an economic perspective to have a very large uh battery, PV system, renewables to carry you through an outage event",
+      "concepts": [
+        "Microgrid",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI data center load can run at 100% and then drop to about 25% while it waits for the next job, so on-site systems need batteries or generators that respond quickly.",
+      "kind": "fact",
+      "speaker": "Michael Stadler",
+      "at": "00:18:37",
+      "quote": "we can go to 100% very quickly and then drop down to 25%",
+      "concepts": [
+        "Computational Load",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors may follow load better than older reactors, which ran as baseload, but it is not known whether they can track the rapid swings of AI computing.",
+      "kind": "opinion",
+      "speaker": "Michael Stadler",
+      "at": "00:20:19",
+      "quote": "if they will be able to really follow this crazy spikes that that you're mentioning we will see",
+      "concepts": [
+        "Small Modular Reactor",
+        "Computational Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Sizing a microgrid used to take five engineers a year and about $500,000; Xendee says its automated data and optimization software does the first analysis in a couple of days.",
+      "kind": "number",
+      "speaker": "Michael Stadler",
+      "at": "00:21:22",
+      "quote": "it was half a million dollar five engineers working a full year to figure out how big a battery a PV system should be",
+      "concepts": [
+        "Microgrid"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large customers that leave for microgrids shift the cost of the utility system onto those who stay, which Stadler calls an unsolved political and social problem.",
+      "kind": "opinion",
+      "speaker": "Michael Stadler",
+      "at": "00:27:24",
+      "quote": "we cannot just kill the utility system because we're taking everything away because making it too expensive for the people on the utility system",
+      "concepts": [
+        "Cost Shifting",
+        "Microgrid"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data center electricity rate, upper range",
+      "value": "15 to 16",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Michael Stadler",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Data center demand charge",
+      "value": "around 40",
+      "unit": "$/kW",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Michael Stadler",
+      "at": "00:05:22"
+    },
+    {
+      "metric": "Modeled cost reduction against utility supply",
+      "value": "up to 80",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "California",
+      "speaker": "Michael Stadler",
+      "at": "00:07:24"
+    },
+    {
+      "metric": "Modeled cost reduction against utility supply",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Virginia",
+      "speaker": "Michael Stadler",
+      "at": "00:07:24"
+    },
+    {
+      "metric": "Modeled microgrid power cost including capital",
+      "value": "3 to 4",
+      "unit": "cents/kWh",
+      "as_of": "2025",
+      "region": "California and Virginia",
+      "speaker": "Michael Stadler",
+      "at": "00:10:54"
+    },
+    {
+      "metric": "Assumed yearly escalation of utility electricity rates",
+      "value": "10",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "California and Virginia",
+      "speaker": "Michael Stadler",
+      "at": "00:10:54"
+    },
+    {
+      "metric": "Assumed yearly escalation of natural gas prices",
+      "value": "5",
+      "unit": "percent per year",
+      "as_of": "2025",
+      "region": "California and Virginia",
+      "speaker": "Michael Stadler",
+      "at": "00:10:54"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Plan the asset past the bridge",
+      "explanation": "Judge bridge power by what it will do after the grid connection arrives. If it has no later role, its full cost must be recovered in the bridge years, which can make the cheap option the costly one.",
+      "speaker": "Michael Stadler",
+      "at": "00:05:22"
+    },
+    {
+      "name": "Stranding runs both ways",
+      "explanation": "A long wait makes customers build on-site plants, and those plants can leave the later grid upgrade underused. Whoever builds second carries the risk, and that may be other ratepayers.",
+      "speaker": "Adib Nasle",
+      "at": "00:12:56"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Data center microgrids that start with gas or renewables will add small modular reactors in five to ten years.",
+      "speaker": "Michael Stadler",
+      "at": "00:07:24",
+      "quote": "preparing yourself maybe in five or 10 years down the road to augment the whole system with small module reactors",
+      "deadline": "2035"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Waiting for the utility",
+      "position": "Waiting is the worst choice: on-site power that starts now and expands in steps is cheaper over 20 years.",
+      "against": "Data center owners who plan to wait for a utility connection, or bridge with a temporary generator",
+      "speaker": "Michael Stadler",
+      "at": "00:07:24"
+    }
+  ],
+  "concepts": [
+    "Microgrid",
+    "Combined Heat and Power",
+    "Data Center",
+    "Speed to Power",
+    "Behind-the-Meter Gas Generation",
+    "Off-Grid Data Center",
+    "Stranded Cost",
+    "Small Modular Reactor",
+    "Battery Energy Storage System",
+    "Computational Load",
+    "Reservation Charge",
+    "Cost Shifting"
+  ],
+  "new_concepts": [
+    {
+      "name": "Microgrid",
+      "definition": "A local group of generators, storage and loads that is controlled as one system and can run connected to the main grid or as an island.",
+      "aliases": [
+        "microgrids",
+        "micro grid",
+        "on-site microgrid"
+      ]
+    },
+    {
+      "name": "Combined Heat and Power",
+      "definition": "On-site generation that uses the heat left from making electricity to serve heating or cooling needs, which raises total fuel efficiency.",
+      "aliases": [
+        "CHP",
+        "cogeneration",
+        "trigeneration"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Xendee",
+      "kind": "company"
+    },
+    {
+      "name": "Lawrence Berkeley National Laboratory",
+      "kind": "organization"
+    },
+    {
+      "name": "Adib Nasle",
+      "kind": "person"
+    },
+    {
+      "name": "Michael Stadler",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Xendee white paper on stepped data center microgrids in California and Virginia",
+      "author": "Xendee",
+      "at": "00:05:22"
+    }
+  ],
+  "open_questions": [
+    "How large are the savings if utility rates grow at the same pace as gas prices, instead of twice as fast?",
+    "How much extra capacity does a fully islanded data center need to reach the reliability of a grid connection, and is that in the 3 to 4 cent figure?",
+    "Can small modular reactors follow AI load swings from 100% to 25%, or will batteries have to absorb them?",
+    "How should regulators recover the cost of grid upgrades that a data center asked for and then barely uses?"
+  ]
+}

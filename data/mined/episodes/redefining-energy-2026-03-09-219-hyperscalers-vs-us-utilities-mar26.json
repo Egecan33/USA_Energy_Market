@@ -1,0 +1,599 @@
+{
+  "episode_id": "redefining-energy-2026-03-09-219-hyperscalers-vs-us-utilities-mar26",
+  "one_liner": "Chris Seiple of Wood Mackenzie says US utilities have signed for about 180 GW of data center load and that some vertically integrated utilities serve it better than deregulated markets, which plan wires and generation apart.",
+  "summary": "Laurent Segalen interviews Chris Seiple, vice chairman of Wood Mackenzie's power and renewables group, about data centers and US utilities. Seiple has not seen a change like it in thirty years. He accepts that an earlier forecast of internet power use failed because efficiency improved, but notes that the needs of large technology companies were already doubling every four years from cloud growth alone. The number he trusts is the load that utilities have committed to after a study, a signed agreement and usually a down payment: about 180 GW, or 30% more US demand. He then compares two systems. In regulated states, one utility that used to choose projects around a table now assigns the full cost of service to each large customer, asks for credit support and minimum payments, and can offer connection four years earlier in return for 300 interruptible hours on winter nights. It is also selling subscriptions to a 2,000 MW gas plant. In deregulated markets, wires-only utilities hold about half of the commitments but study only the grid, and nobody is responsible for matching supply. Data centers are built faster than plants, and Seiple puts power prices at about half of what a new plant needs. Letting prices rise would hit every customer, which politics will not allow. He therefore expects either some return of utility-owned generation or, more likely, one price for new capacity paid by new load and another for existing plants. That would hurt owners who bought existing assets in hope of higher prices. Pressure on rates also pushes utilities toward grid-enhancing technology and distributed resources.",
+  "why_it_matters": "Seiple gives a sharp account of why the two US market models diverge under load growth: one planner sees generation, wires and flexibility together, the other sees only wires. The two-price outcome he expects is a direct risk to the value of independent power producers. Segalen's figures on spending and plant cost are quoted loosely, and Wood Mackenzie sells advice to companies on both sides.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "utilities-finance",
+    "wholesale-design",
+    "retail-affordability",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Chris Seiple",
+      "role": "Vice chairman, Power and Renewables",
+      "org": "Wood Mackenzie"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:34",
+      "title": "The case for a demand shock",
+      "summary": "AI models that improve themselves could drive computing and power demand, though past forecasts of this kind failed."
+    },
+    {
+      "at": "00:07:11",
+      "title": "What 180 GW means",
+      "summary": "Seiple counts only load backed by utility studies, signed agreements and usually down payments."
+    },
+    {
+      "at": "00:10:17",
+      "title": "Growth in a deregulated market",
+      "summary": "The US is the first deregulated market to face large growth, and its buyers value speed over price."
+    },
+    {
+      "at": "00:12:52",
+      "title": "How a regulated utility adapted",
+      "summary": "Customer-specific tariffs, interruptible service for faster connection, and subscriptions to a new gas plant."
+    },
+    {
+      "at": "00:17:55",
+      "title": "Why deregulated markets struggle",
+      "summary": "Wires-only utilities approve load with no plan for supply, and prices are too low for new plants."
+    },
+    {
+      "at": "00:21:04",
+      "title": "Integrated planning wins for now",
+      "summary": "Seiple concedes that some vertically integrated utilities respond better."
+    },
+    {
+      "at": "00:23:15",
+      "title": "Where the rules may go",
+      "summary": "Partial return to regulated generation or separate prices for new and existing capacity."
+    },
+    {
+      "at": "00:27:14",
+      "title": "Hosts' reflections",
+      "summary": "Segalen cites Google's budget and argues that the data centers will find a use even if AI disappoints."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US utilities have committed to about 180 GW of data center load, a figure that counts only requests that were studied and signed, typically with a down payment for long lead time equipment. It would raise US demand by about 30%.",
+      "kind": "number",
+      "speaker": "Chris Seiple",
+      "at": "00:08:20",
+      "quote": "an agreement has been signed, and typically the data center company is making down payments to the electric utility for long lead time equipment",
+      "concepts": [
+        "Data Center",
+        "Large Load Interconnection",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Even before large AI models, the move to cloud computing was doubling the data center needs of large technology companies about every four years, and the industry is now so big that another doubling is very large.",
+      "kind": "number",
+      "speaker": "Chris Seiple",
+      "at": "00:05:12",
+      "quote": "their need for data centers was doubling about every four years",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The forecast around 2000 that the internet would consume half of all power failed mainly because it missed how much more efficient computing would become, and similar gains could cut data center demand in the 2030s.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:05:12",
+      "quote": "the industry that was managing all of that information became so much more efficient than what it was in two thousand",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After fifteen years without growth, US utilities and their regulators had neither the staff nor the habits to handle a wave of large load requests.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:08:20",
+      "quote": "for fifteen years, US utilities have had no growth, so they didn't have teams of people to respond to all of these requests",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Segalen says that large technology companies plan to spend about $700 billion in 2026, up from about $300 billion in 2025, with roughly 20% of a data center's cost going to power and 80% to chips.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:07:11",
+      "quote": "about twenty percent is power and eighty percent is chips",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Data centers can pay far more for electricity than steel or refining, because computing margins are high, so they buy speed where older industrial customers counted every cent per kilowatt-hour.",
+      "kind": "mechanism",
+      "speaker": "Laurent Segalen",
+      "at": "00:11:15",
+      "quote": "those people are willing to pay a lot in order to get their power fast",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One regulated US utility had no single load above 5 MW in 2020 and expects a few large customers to make up 30% of its demand by about 2030 or 2031.",
+      "kind": "number",
+      "speaker": "Chris Seiple",
+      "at": "00:12:52",
+      "quote": "I don't think they had a single load over five megawatts in two thousand and twenty",
+      "concepts": [
+        "Large Load Interconnection",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Instead of averaging costs across customer classes, one regulated utility that Seiple describes is developing tariffs that assign the full cost of serving a data center to that customer, with credit requirements and minimum payments that protect other customers if the project fails.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:14:32",
+      "quote": "they allocate all the costs of serving that customer directly to that individual customer",
+      "concepts": [
+        "Large Load Tariff",
+        "Minimum Billing Demand",
+        "Cost Shifting"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A regulated utility told a data center that 300 hours of interruptible service on winter nights, between 11 pm and 7 am, would bring it online four years earlier, because existing plants could then meet its demand.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:14:32",
+      "quote": "if you give us three hundred hours of interruptible power during the wintertime between the hours of eleven o'clock at night and seven in the morning, we can get you online four years earlier",
+      "concepts": [
+        "Load Flexibility",
+        "Speed to Power",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A regulated utility has bought a site for 2,000 MW of gas generation and lets data centers bid to subscribe to that capacity and pay for building it.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:15:39",
+      "quote": "data centers are basically bidding to subscribe to that capacity and to pay for the cost of building all of that capacity",
+      "concepts": [
+        "Large Load Tariff",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center companies want a power supplier that can also win local zoning and permits, which favors regulated monopoly utilities with strong political ties in their territory.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:16:33",
+      "quote": "help us with the permitting of our data center and help change the zoning requirements that we need at a local level",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In US deregulated markets, wires-only utilities hold about half of data center commitments but study only the grid investment, with no duty to find the generation. Utilities in Texas alone have committed to 50 GW of new load without a coordinated supply plan.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:17:55",
+      "quote": "there's no coordinated plan for how supply will be brought on to match it",
+      "concepts": [
+        "Electricity Restructuring",
+        "Transmission and Distribution Utility",
+        "Resource Adequacy"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center can be built much faster than a power plant, so a market that approves load without securing supply will fall out of balance.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:17:55",
+      "quote": "you can build a data center a lot faster than you can build a new power plant",
+      "concepts": [
+        "Resource Adequacy",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US power prices in deregulated markets in early 2026 were at about half the level needed to justify a new power plant, and raising them would raise bills for every customer, not only data centers.",
+      "kind": "number",
+      "speaker": "Chris Seiple",
+      "at": "00:19:56",
+      "quote": "our prices are at about half the level of what's required to provide a price incentive to build a new power plant",
+      "concepts": [
+        "Cost of New Entry",
+        "Missing Money",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some vertically integrated utilities are meeting load growth better than deregulated markets because they plan generation, transmission, distribution and customer flexibility together.",
+      "kind": "opinion",
+      "speaker": "Chris Seiple",
+      "at": "00:21:04",
+      "quote": "there's not co ordination in the planning right now between how generation gets added to the grid and how load gets added to the grid",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Electricity Restructuring",
+        "Integrated Resource Plan"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Segalen says the capital cost of a new combined-cycle gas plant has roughly tripled, from about $1 to $3 per watt. The transcript of this passage is badly garbled, so the figures need checking.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:22:16",
+      "quote": "the price of equipment has gone Ballistick",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Cost of New Entry"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Seiple's likeliest outcome for deregulated US markets is two prices: new load must sign long-term contracts with newly built plants, while policymakers keep existing capacity oversupplied and cheap. That would limit the value of existing plants.",
+      "kind": "forecast",
+      "speaker": "Chris Seiple",
+      "at": "00:23:15",
+      "quote": "a market that has one price for new capacity and one price for existing capacity",
+      "concepts": [
+        "Bifurcated Capacity Market",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some wires-only utilities in deregulated states are pushing to own regulated generation again, a partial return to regulation that Seiple considers plausible.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:23:15",
+      "quote": "allow some of the regulated utilities to get back into the regulated generation business, and some of them are pushing for that",
+      "concepts": [
+        "Utility-Owned Generation in Restructured States",
+        "Electricity Restructuring"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pressure on rates is leading US regulators to push utilities toward grid-enhancing technologies and distributed resources that get more capacity from the existing grid.",
+      "kind": "fact",
+      "speaker": "Chris Seiple",
+      "at": "00:24:54",
+      "quote": "utilities pushed by the regulators to embrace more things like grid enhancing technology that get more capacity out of the existing grid",
+      "concepts": [
+        "Grid-Enhancing Technology",
+        "Distributed Energy Resource",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Load growth removes a conflict of interest at utilities: when growth was scarce, efficiency threatened their only investment case, but now they can be efficient and still have more to build than they can manage.",
+      "kind": "mechanism",
+      "speaker": "Chris Seiple",
+      "at": "00:25:56",
+      "quote": "things that would make them more efficient might take away any growth opportunity they had",
+      "concepts": [
+        "Rate Base Growth",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data center load committed to by US utilities",
+      "value": "about 180",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:08:05"
+    },
+    {
+      "metric": "Increase in US electricity demand from those commitments",
+      "value": "about 30",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:08:05"
+    },
+    {
+      "metric": "New load committed to by utilities in Texas",
+      "value": "50",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "Texas",
+      "speaker": "Chris Seiple",
+      "at": "00:17:55"
+    },
+    {
+      "metric": "Share of data center commitments held by wires-only utilities",
+      "value": "about half",
+      "unit": null,
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:17:55"
+    },
+    {
+      "metric": "Interruptible service asked of a data center",
+      "value": "300",
+      "unit": "hours",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:14:32"
+    },
+    {
+      "metric": "Earlier connection offered for that flexibility",
+      "value": "4",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:14:32"
+    },
+    {
+      "metric": "Gas plant offered to data centers by subscription",
+      "value": "2,000",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:15:39"
+    },
+    {
+      "metric": "Power prices relative to the level needed for a new plant",
+      "value": "about half",
+      "unit": null,
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Chris Seiple",
+      "at": "00:19:56"
+    },
+    {
+      "metric": "Capital spending announced by large technology companies",
+      "value": "700 billion",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Laurent Segalen",
+      "at": "00:07:11"
+    },
+    {
+      "metric": "Google's data center budget, as told to Segalen",
+      "value": "184 billion",
+      "unit": "$",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Laurent Segalen",
+      "at": "00:27:14"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Count commitments, not requests",
+      "explanation": "Rank load forecasts by how much the customer has at stake. Load that has been studied, contracted and backed by a down payment tells more than a queue or a press release.",
+      "speaker": "Chris Seiple",
+      "at": "00:08:20"
+    },
+    {
+      "name": "Markets for surplus, planning for scarcity",
+      "explanation": "Competitive markets find good prices when supply is ample. When supply is tight and must be built quickly, a planner who sees the whole system can respond faster, so support for the two models swings with the cycle.",
+      "speaker": "Laurent Segalen",
+      "at": "00:20:29"
+    },
+    {
+      "name": "Unmet demand from a rich buyer breeds innovation",
+      "explanation": "When a buyer values something highly and cannot get enough of it, new solutions appear from places nobody can predict. Watch what frustrated buyers fund, not only what suppliers plan.",
+      "speaker": "Chris Seiple",
+      "at": "00:11:43"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US deregulated markets will move toward one price for new capacity, paid by new load through long-term contracts, and a lower price for existing capacity.",
+      "speaker": "Chris Seiple",
+      "at": "00:23:15",
+      "quote": "a second more likely possibility is what we will see emerge is a market that has one price for new capacity and one price for existing capacity",
+      "deadline": null
+    },
+    {
+      "text": "US data center capacity will grow very strongly from 2026 to 2031, while efficiency makes demand in the 2030s much less certain.",
+      "speaker": "Chris Seiple",
+      "at": "00:06:35",
+      "quote": "over the next five years there's going to be a very large growth in data center capacity",
+      "deadline": "2031-03-09"
+    },
+    {
+      "text": "Politics will block market designs that rely on large price increases for all customers.",
+      "speaker": "Chris Seiple",
+      "at": "00:23:15",
+      "quote": "it's likely that politics will interfere with a plan that does that",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether today's power demand forecasts repeat the internet-era mistake",
+      "position": "The current growth is different, because cloud demand was already doubling every four years before AI and utilities hold signed commitments.",
+      "against": "The comparison with Mark Mills's forecast from around 2000, raised by Laurent Segalen",
+      "speaker": "Chris Seiple",
+      "at": "00:05:12"
+    },
+    {
+      "topic": "Whether deregulated markets handle growth best",
+      "position": "Some vertically integrated utilities are doing better, because they plan the whole system together.",
+      "against": "The promise of electricity deregulation that drew Seiple himself into the industry",
+      "speaker": "Chris Seiple",
+      "at": "00:21:04"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Hyperscale Data Center",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Large Load Interconnection",
+    "Large Load Tariff",
+    "Minimum Billing Demand",
+    "Cost Shifting",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Speed to Power",
+    "Vertically Integrated Utility",
+    "Electricity Restructuring",
+    "Transmission and Distribution Utility",
+    "Integrated Resource Plan",
+    "Resource Adequacy",
+    "Cost of New Entry",
+    "Missing Money",
+    "Combined-Cycle Gas Turbine",
+    "Power Purchase Agreement",
+    "Grid-Enhancing Technology",
+    "Distributed Energy Resource",
+    "Energy Affordability",
+    "Rate Base Growth",
+    "Cost-of-Service Regulation",
+    "Bifurcated Capacity Market",
+    "Utility-Owned Generation in Restructured States"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bifurcated Capacity Market",
+      "definition": "A market design with one price or contract route for new capacity and a separate, usually lower price for existing plants.",
+      "aliases": [
+        "two-price capacity market",
+        "two-tier capacity market"
+      ]
+    },
+    {
+      "name": "Utility-Owned Generation in Restructured States",
+      "definition": "Proposals to let wires-only utilities in deregulated states build and own power plants again with regulated cost recovery.",
+      "aliases": [
+        "reregulation",
+        "re-regulation of generation"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Entergy",
+      "kind": "company"
+    },
+    {
+      "name": "Southern Company",
+      "kind": "company"
+    },
+    {
+      "name": "CenterPoint Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Vistra",
+      "kind": "company"
+    },
+    {
+      "name": "NRG Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Energy Policy Act of 1992",
+      "kind": "law"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "Chris Seiple",
+      "kind": "person"
+    },
+    {
+      "name": "Laurent Segalen",
+      "kind": "person"
+    },
+    {
+      "name": "Gerard Reid",
+      "kind": "person"
+    },
+    {
+      "name": "Mark Mills",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "AI 2027",
+      "author": null,
+      "at": "00:03:01"
+    },
+    {
+      "kind": "report",
+      "title": "Study of internet electricity use around 2000",
+      "author": "Mark Mills",
+      "at": "00:05:12"
+    }
+  ],
+  "open_questions": [
+    "How much of the 180 GW of commitments will be built, and on what schedule?",
+    "How would a two-price capacity design keep existing plants from retiring?",
+    "Can wires-only utilities offer earlier connection for interruptible load when they do not control generation?",
+    "Which deregulated state will be first to let utilities own new generation again?"
+  ]
+}

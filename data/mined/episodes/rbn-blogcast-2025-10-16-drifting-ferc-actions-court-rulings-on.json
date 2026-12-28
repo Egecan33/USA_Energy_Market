@@ -1,0 +1,315 @@
+{
+  "episode_id": "rbn-blogcast-2025-10-16-drifting-ferc-actions-court-rulings-on",
+  "one_liner": "As of October 2025 FERC had not settled whether pipelines may recover revenue lost when it cut the oil pipeline rate index without proper notice, just as the review for the 2026 to 2031 index was due.",
+  "summary": "This RBN blog post by Andy Black explains the index that caps most interstate rates for crude oil, refined products and NGL pipelines, and why it became contested. Oversight of oil pipelines passed from the Interstate Commerce Commission to FERC in 1977. The Energy Policy Act of 1992 asked for simpler regulation, and FERC answered with Opinion 561 and a formula: the yearly change in the producer price index for finished goods, plus an adjustment that FERC resets every five years. New ceilings run from July 1 to June 30. In December 2020 FERC set the adjustment at plus 0.78% for the five years from July 2021, down from plus 1.23%. High inflation then lifted the index in 2022 and 2023. In 2022, with a Democratic majority, FERC changed its own order in mid cycle and cut the adjustment to minus 0.21%. The Liquid Energy Pipeline Association sued, and in 2024 the D.C. Circuit vacated the cut because FERC had not followed notice and comment rules. Pipelines went back to the 2020 index, but nobody decided whether they can recover the revenue lost over about two and a half years. FERC then proposed to restore the lower index through a supplemental rulemaking, which the post thinks may be dropped. Meanwhile the next five-year review must start. Pipelines want costs fully counted, including the effect of a changed return on equity policy, and warn that a low index discourages investment. Shippers want lower rates. A new 3 to 2 Republican majority was about to take its seats, and the review usually takes about six months.",
+  "why_it_matters": "The index sets the yearly rate ceiling for most US liquids pipelines, so a swing of one percentage point compounds through pipeline earnings and shipper costs for five years. The dispute also shows that FERC cannot change a rate method in mid cycle without proper notice. The post leans toward the pipelines' position, and it predates the next index. From this knowledge base, not from the post: FERC has since decided it in docket RM26-6.",
+  "signal": 3,
+  "pillars": [
+    "oil-refined-products",
+    "regulation-institutions"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:01:10",
+      "title": "How the oil pipeline index works",
+      "summary": "A 1992 law led to a formula based on producer prices plus an adjustment reset every five years."
+    },
+    {
+      "at": "00:02:18",
+      "title": "From the 2020 order to the 2022 reversal",
+      "summary": "FERC set plus 0.78%, then cut it to minus 0.21% in the middle of the cycle after its majority changed."
+    },
+    {
+      "at": "00:03:32",
+      "title": "The D.C. Circuit ruling and the open refund question",
+      "summary": "The court vacated the cut in 2024 but left the lost revenue unresolved, and FERC proposed the cut again."
+    },
+    {
+      "at": "00:04:34",
+      "title": "The next five-year review",
+      "summary": "Pipelines and shippers prepare for the 2026 to 2031 index before a commission with new members."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The oil pipeline index equals the annual change in the producer price index for finished goods plus an adjustment, positive or negative, that FERC recalculates every five years.",
+      "kind": "mechanism",
+      "speaker": "Andy Black",
+      "at": "00:01:10",
+      "quote": "plus an adjustment factor or adder, which can be positive or negative, that is calculated by FERC every five years",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The index caps the vast majority of US liquids pipeline rates, and where competition does not push the rate lower, pipelines charge the cap.",
+      "kind": "mechanism",
+      "speaker": "Andy Black",
+      "at": "00:01:10",
+      "quote": "in markets where competition doesn't push the rates lower than the cap, the indexed rate is what's charged",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC publishes the index each year after the final producer price figure comes out in May, and it applies from July 1 to June 30.",
+      "kind": "fact",
+      "speaker": "Andy Black",
+      "at": "00:01:10",
+      "quote": "which is effective for the period of July 1 to June 30",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Indexing came from the Energy Policy Act of 1992, in which Congress asked FERC for a simpler approach to oil pipeline rates, and FERC adopted it in Opinion 561.",
+      "kind": "fact",
+      "speaker": "Andy Black",
+      "at": "00:01:10",
+      "quote": "FERC was directed to develop a simpler, more streamlined approach to rate regulation",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In December 2020 FERC set the index adjustment at plus 0.78% for the five years from July 1, 2021, below the plus 1.23% of the previous period, and pipelines did not contest it.",
+      "kind": "number",
+      "speaker": "Andy Black",
+      "at": "00:02:18",
+      "quote": "The December 2020 order established an adjustment factor of plus 0.78%",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In 2022, after Democratic commissioners gained a majority, FERC reversed its 2020 order in mid cycle and cut the adjustment from plus 0.78% to minus 0.21%.",
+      "kind": "number",
+      "speaker": "Andy Black",
+      "at": "00:02:18",
+      "quote": "lowered the adjustment factor portion of the index level dramatically, from plus 0.78% to minus 0.21%",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In 2024 the D.C. Circuit vacated FERC's 2022 index cut because the agency had not followed notice and comment requirements, and pipelines could again charge forward-looking rates under the 2020 order.",
+      "kind": "fact",
+      "speaker": "Andy Black",
+      "at": "00:03:32",
+      "quote": "the DC Circuit vacated the 2022 order, asserting that FERC did not comply with proper notice and comment rulemaking requirements",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Vacatur"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of October 2025 it was undecided whether pipelines may recover revenue lost in the roughly two and a half years when their maximum rates were cut.",
+      "kind": "fact",
+      "speaker": "Andy Black",
+      "at": "00:03:32",
+      "quote": "Left unresolved was what should happen about the two and a half years when the maximum indexed rates were slashed",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Rule Against Retroactive Ratemaking"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Soon after the court ordered the 2020 index restored, FERC opened a supplemental rulemaking that proposed to bring back the lower 2022 index.",
+      "kind": "fact",
+      "speaker": "Andy Black",
+      "at": "00:03:32",
+      "quote": "the agency initiated an unprecedented supplemental rulemaking that proposed to put the index from the 2022 order back in place",
+      "concepts": [
+        "Oil Pipeline Index"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Pipelines want the 2025 review to count industry costs in full, including a change in reported costs caused by FERC's change in return on equity policy during the review period.",
+      "kind": "fact",
+      "speaker": "Andy Black",
+      "at": "00:04:34",
+      "quote": "factoring in a change in reported costs that resulted from FERC altering its return on equity policy during the review period",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Authorized Return on Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pipelines argue that an index set too low discourages investment and pushes them into long, costly rate cases, which the 1992 law was meant to avoid.",
+      "kind": "opinion",
+      "speaker": "Andy Black",
+      "at": "00:05:38",
+      "quote": "if the oil pipeline rate index is set too low, it will disincentivize investment and efficient operations",
+      "concepts": [
+        "Oil Pipeline Index",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Oil pipeline index adjustment set in December 2020",
+      "value": "+0.78",
+      "unit": "percent",
+      "as_of": "2021-07-01",
+      "region": "United States",
+      "speaker": "Andy Black",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Oil pipeline index adjustment for the previous five-year period",
+      "value": "+1.23",
+      "unit": "percent",
+      "as_of": "2016-07",
+      "region": "United States",
+      "speaker": "Andy Black",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Oil pipeline index adjustment after FERC's 2022 reversal",
+      "value": "-0.21",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Andy Black",
+      "at": "00:02:18"
+    },
+    {
+      "metric": "Time under the reduced index before the court vacated it",
+      "value": "2.5",
+      "unit": "years",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Andy Black",
+      "at": "00:03:32"
+    },
+    {
+      "metric": "Usual length of the five-year index review",
+      "value": "about 6",
+      "unit": "months",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Andy Black",
+      "at": "00:05:38"
+    }
+  ],
+  "mental_models": [],
+  "predictions": [
+    {
+      "text": "FERC's supplemental rulemaking to restore the lower 2022 index may be dropped.",
+      "speaker": "Andy Black",
+      "at": "00:04:34",
+      "quote": "the supplemental rulemaking may be destined for the chopping block",
+      "deadline": "2026-06-30"
+    },
+    {
+      "text": "FERC could then allow pipelines to recover revenue lost between 2022 and 2024.",
+      "speaker": "Andy Black",
+      "at": "00:04:34",
+      "quote": "FERC could indicate that pipelines can recover lost revenue for the 2022-24 period",
+      "deadline": null
+    },
+    {
+      "text": "FERC has enough time to finish the five-year review before rates adjust on their normal cycle in summer 2026.",
+      "speaker": "Andy Black",
+      "at": "00:05:38",
+      "quote": "enough time for FERC to conclude the review for rates to be adjusted on their normal cycle before next summer",
+      "deadline": "2026-07-01"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Level of the 2026 to 2031 oil pipeline index",
+      "position": "Pipelines want an index that counts all industry costs, including the effect of the new return on equity policy.",
+      "against": "Shippers, who will lobby FERC for lower rates",
+      "speaker": "Andy Black",
+      "at": "00:05:38"
+    }
+  ],
+  "concepts": [
+    "Oil Pipeline Index",
+    "Rule Against Retroactive Ratemaking",
+    "Authorized Return on Equity",
+    "Cost-of-Service Regulation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Vacatur",
+      "definition": "A court's cancellation of an agency order or rule, which restores the earlier legal state unless the court leaves the order in place while the agency corrects it.",
+      "aliases": [
+        "vacated order",
+        "vacate"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Liquid Energy Pipeline Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Liquid Energy Pipeline Association v. FERC",
+      "kind": "law"
+    },
+    {
+      "name": "US Court of Appeals for the D.C. Circuit",
+      "kind": "organization"
+    },
+    {
+      "name": "Energy Policy Act of 1992",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order No. 561",
+      "kind": "law"
+    },
+    {
+      "name": "Five-Year Review of the Oil Pipeline Index",
+      "kind": "law"
+    },
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Andy Black",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "Now Here You Go Again (RBN blog on the oil pipeline index)",
+      "author": "RBN Energy",
+      "at": "00:01:10"
+    },
+    {
+      "kind": "other",
+      "title": "You Really Got Me (RBN blog on the 2022 and 2023 index increases)",
+      "author": "RBN Energy",
+      "at": "00:02:18"
+    }
+  ],
+  "open_questions": [
+    "Did FERC let pipelines recover the revenue lost while the reduced index was in force, and by what method?",
+    "How large is the lost revenue across the industry? The post says only that the matter is a very big deal.",
+    "How did FERC treat the change in return on equity policy when it set the index for the period from July 2026?",
+    "The post does not state the author's affiliation: is Andy Black connected with the pipeline association that led the court challenge?"
+  ]
+}

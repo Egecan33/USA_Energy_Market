@@ -1,0 +1,531 @@
+{
+  "episode_id": "catalyst-2026-02-19-the-rise-of-grid-power-electronics",
+  "one_liner": "Heron Power's Drew Baglino argues that silicon carbide, scaled up by electric cars, now makes solid-state transformers practical at grid voltage, replacing passive equipment at solar plants, data centers and substations.",
+  "summary": "Shayle Kann, an investor in the company, interviews Drew Baglino, a 17-year Tesla veteran who founded Heron Power to build solid-state transformers. Baglino starts with physics. Everything on one circuit affects everything else unless a device in the middle decouples the flow, and power electronics are that device. They improved for five decades in voltage, current and switching speed, first in motor drives and DC links, then in consumer electronics, solar inverters and cars. Silicon carbide was a tiny business in 2010; electric vehicles scaled it because a slightly costlier inverter saved much more in battery. The grid missed this. It still runs on slow mechanical switches and fixed-ratio transformers, many from the 1970s. The two then explain why transformers remain scarce: demand has more than doubled since 2019, a possible efficiency rule and tariffs made factory investment risky, and incumbents remember past busts. Heron's product moves the transformer from 60 Hz to about 100 kHz, which shrinks it 50 to 100 times and puts control on both sides. At solar and battery sites that removes the step-up transformer and much of the protection gear, and splits the plant into blocks of 100 to 200 kW, so a fault costs little. Baglino claims a 5 to 6 percent gain in project value. In data centers the device would go from 34 kV straight to 800 volts DC at the rack and remove about 70 percent of the electrical equipment, which matters most because electricians and time are scarce. On the utility grid he expects it to bundle functions now bought separately, such as voltage correction and fault isolation, and to raise the use of existing wires, which he calls the route to lower rates.",
+  "why_it_matters": "It explains why a transformer shortage has lasted six years and what would have to be true for a different device to end it. The useful part for an analyst is the split between markets: reliability and simpler maintenance sell the device to solar and storage owners, labor and floor space sell it to data centers, and utilization is the longer-term utility case. Baglino sells the product and Kann has invested in it, so cost, efficiency and value figures are vendor claims without field data yet.",
+  "signal": 4,
+  "pillars": [
+    "grid-fundamentals",
+    "generation",
+    "storage-flexibility",
+    "demand-load-growth",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Drew Baglino",
+      "role": "Founder and CEO",
+      "org": "Heron Power"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:43",
+      "title": "What power electronics do",
+      "summary": "Power transistors improved in voltage, current, heat handling and switching speed, and they allow the flow of electricity to be controlled instead of merely connected."
+    },
+    {
+      "at": "00:07:36",
+      "title": "From motor drives to silicon carbide",
+      "summary": "Variable frequency drives, DC links, consumer power supplies, solar inverters and electric cars each pushed the technology forward."
+    },
+    {
+      "at": "00:15:27",
+      "title": "What the grid still uses",
+      "summary": "Mechanical switches and fixed-ratio transformers give little real-time control, and many units date from the 1970s."
+    },
+    {
+      "at": "00:21:25",
+      "title": "Why the transformer shortage persists",
+      "summary": "Load growth, replacement needs, policy uncertainty over materials and tariffs, and cautious incumbents."
+    },
+    {
+      "at": "00:29:18",
+      "title": "Solar and storage plants",
+      "summary": "A walk through the single-line diagram and what a high-frequency transformer removes from it."
+    },
+    {
+      "at": "00:36:11",
+      "title": "What customers pay for",
+      "summary": "Inverter and transformer failures, efficiency, simpler maintenance and a claimed gain in project value."
+    },
+    {
+      "at": "00:40:33",
+      "title": "Data centers",
+      "summary": "Medium voltage direct to 800 volts DC removes rooms of equipment, copper and electrical labor."
+    },
+    {
+      "at": "00:43:48",
+      "title": "The utility grid and affordability",
+      "summary": "One device replaces several substation components and raises the use of existing wires."
+    }
+  ],
+  "claims": [
+    {
+      "text": "On an electric grid everything connected to one circuit affects everything else on it almost instantly, unless a device in the middle decouples the flow. Power electronics are that device: they start and stop current many thousands of times per second.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:05:36",
+      "quote": "If you don't have any devices to decouple the flow of electricity, the anything that is connected to the circuit affects anything else that is connected to the circuit",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "DC links between separate US grids, such as those connecting ERCOT to its neighbors, allow limited power to flow while each side keeps its own frequency.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:10:18",
+      "quote": "there are DC links between them and they allow the frequency to be different in those different places",
+      "concepts": [
+        "Direct Current Tie"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Tesla moved to silicon carbide drive inverters because the efficiency gain cut battery cost by more than the devices added: roughly $100 more in transistors saved $400 to $500 in battery.",
+      "kind": "number",
+      "speaker": "Drew Baglino",
+      "at": "00:12:19",
+      "quote": "while you might spend $100 more on silicon carbide devices in the car, you'd save $400 or $500 in the battery",
+      "concepts": [
+        "Silicon Carbide Power Semiconductor"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Silicon carbide had a tiny supply chain in 2010, used mainly for LEDs. Electric vehicle demand for 600-volt devices scaled it, and higher-voltage versions for the grid followed.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:13:59",
+      "quote": "In 2010 this the supply chain for silicon carbide was like tiny",
+      "concepts": [
+        "Silicon Carbide Power Semiconductor",
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Raising the switching frequency is the best way to make isolated power conversion cheaper, because a transformer's size falls roughly in line with the frequency it runs at.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:13:59",
+      "quote": "The best way to make uh power electronics systems that involve isolation more affordable is go up in frequency",
+      "concepts": [
+        "Solid-State Transformer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most switching on the grid is mechanical: a switch takes hundreds of milliseconds to act and is built for only a couple thousand operations in its life, so operators reroute power on a scale of seconds to hours.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:17:20",
+      "quote": "it's really not meant to actuate more than like a couple thousand times in its total uh lifetime",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Conventional grid transformers are passive, fixed-ratio devices that cannot control how power flows through them, and many in service in the US were installed in the 1970s.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:18:40",
+      "quote": "think of them as like fixed ratio passive voltage dividers or voltage multipliers. And there's no control over how power flows through there",
+      "concepts": [
+        "Solid-State Transformer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Silicon carbide devices now block 2.3 kV or more, up from 600 to 1,200 volts a decade ago, so only a few in series are needed to work directly at US distribution voltages of 7 to 35 kV.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:19:55",
+      "quote": "you don't need too many of those devices in series to interact with the grid at those voltages",
+      "concepts": [
+        "Silicon Carbide Power Semiconductor",
+        "Solid-State Transformer"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US transformer demand has grown sharply since 2019: more than double for power transformers, up more than 250 percent for generation step-up units and more than 100 percent for distribution units.",
+      "kind": "number",
+      "speaker": "Drew Baglino",
+      "at": "00:22:32",
+      "quote": "for generation stepup transformers um it's up over 250%",
+      "concepts": [
+        "Transformer Lead Time",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Uncertainty over a possible Department of Energy transformer efficiency rule may have held back investment in grain-oriented electrical steel, the largest material by mass in a conventional transformer, and so prolonged the shortage.",
+      "kind": "opinion",
+      "speaker": "Drew Baglino",
+      "at": "00:24:48",
+      "quote": "maybe some people didn't make investments in expanding grain oriented electric steel supply",
+      "concepts": [
+        "Transformer Lead Time"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Established transformer makers are expanding cautiously, by about two times instead of five, because past boom and bust cycles taught them that an undersupplied market pays better than an oversupplied one.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:26:21",
+      "quote": "They're not expanding by 5x. they're like building a new factory and expanding by 2x and that takes a couple years",
+      "concepts": [
+        "Transformer Lead Time"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heron replaces the 60 Hz transformer at a solar or battery plant with one running at about 100 kHz, 50 to 100 times more power dense, with power electronics controlling both sides.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:33:28",
+      "quote": "we basically move the 60 Hz transformer to a 100 kHz transformer and that makes it much smaller like 50 to 100 times more power dense",
+      "concepts": [
+        "Solid-State Transformer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Building a plant from 100 to 200 kW conversion blocks limits what a fault takes out: about 100 kW, against 4 MW and a crane when a conventional skid transformer fails, plus weeks or months for a replacement.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:34:36",
+      "quote": "if you have a fault, you only lose like 100 kilowatts",
+      "concepts": [
+        "Solid-State Transformer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Inverters, not modules, are the largest source of underperformance at utility-scale solar plants. Central inverters are available only about 97.5 to 98 percent of the time.",
+      "kind": "fact",
+      "speaker": "Drew Baglino",
+      "at": "00:36:11",
+      "quote": "solar inverters are the largest source of underperformance on utility scale solar plants",
+      "concepts": [
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Medium-voltage transformers at desert solar plants fail at about 1 to 1.4 percent a year because they run hot at full rating for eight or nine hours a day, so a plant with 100 of them replaces one or more each year.",
+      "kind": "number",
+      "speaker": "Drew Baglino",
+      "at": "00:38:03",
+      "quote": "they are failing about 1% 1.4% per year on average",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Heron claims its converter is about one percentage point more efficient than an inverter plus transformer and raises a solar or storage project's net present value by 5 to 6 percent. For batteries the efficiency gain counts on both charge and discharge.",
+      "kind": "number",
+      "speaker": "Drew Baglino",
+      "at": "00:39:22",
+      "quote": "we we see a 5 to 6% NPV uplift for our customers building with this type of inverter versus an alternative type of inverter",
+      "concepts": [
+        "Solid-State Transformer",
+        "Round-Trip Efficiency"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "As data center racks move from 10 kW toward 100 kW or 1 MW, low-voltage AC distribution stops making sense and power can go from 34 kV straight to 800 volts DC, which Baglino says removes about 70 percent of the electrical equipment.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:42:35",
+      "quote": "you can remove 70% of the stuff in the uh in the electrical diagram",
+      "concepts": [
+        "High-Voltage DC Data Center Architecture",
+        "Solid-State Transformer",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The main gain for data center builders from simpler power distribution is time and scarce electrical labor, not equipment cost, because most of the capital goes to the chips.",
+      "kind": "opinion",
+      "speaker": "Drew Baglino",
+      "at": "00:42:35",
+      "quote": "where a lot of the time is and the labor shortage is in, you know, the certified electricians that are doing a ton of electrical work",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A solid-state transformer in a utility substation could cost about the same as an oil-filled unit while also doing the work of overcurrent protection, tap changers, phase balancers, synchronous condensers and capacitor banks.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:43:48",
+      "quote": "an SST can have a cost similar to a traditional oil fil transformer",
+      "concepts": [
+        "Solid-State Transformer",
+        "Reactive Power",
+        "Virtual Inertia"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Utility rates are total capital and maintenance cost divided by kilowatt hours served, so the best route to affordability is to push more kilowatt hours through existing poles and wires.",
+      "kind": "mechanism",
+      "speaker": "Drew Baglino",
+      "at": "00:45:48",
+      "quote": "the best way to serve more kilowatt hours is to increase the utilization of the existing poles and wires",
+      "concepts": [
+        "Grid Utilization Metric",
+        "Energy Affordability",
+        "Revenue Requirement"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Heron Power Series B round",
+      "value": "140",
+      "unit": "million $",
+      "as_of": "2026-02",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:02:19"
+    },
+    {
+      "metric": "Growth in demand for generation step-up transformers since 2019",
+      "value": "over 250",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Baglino",
+      "at": "00:22:32"
+    },
+    {
+      "metric": "Growth in demand for distribution transformers since 2019",
+      "value": "over 100",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Baglino",
+      "at": "00:23:47"
+    },
+    {
+      "metric": "Efficiency of a conventional transformer",
+      "value": "99 to 99.3",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Baglino",
+      "at": "00:23:47"
+    },
+    {
+      "metric": "Total conversion efficiency of inverter plus transformer at a solar plant",
+      "value": "about 97 to 97.5",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Baglino",
+      "at": "00:33:28"
+    },
+    {
+      "metric": "Average central inverter availability",
+      "value": "97.5 to 98",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Baglino",
+      "at": "00:36:11"
+    },
+    {
+      "metric": "Annual failure rate of medium-voltage transformers at solar plants",
+      "value": "1 to 1.4",
+      "unit": "percent per year",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Drew Baglino",
+      "at": "00:38:03"
+    },
+    {
+      "metric": "Claimed project value gain from Heron's converter",
+      "value": "5 to 6",
+      "unit": "percent of NPV",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Drew Baglino",
+      "at": "00:39:22"
+    },
+    {
+      "metric": "Share of data center electrical equipment removed with medium voltage to 800 V DC",
+      "value": "70",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Drew Baglino",
+      "at": "00:42:35"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "A consumer market scales the part, the grid inherits it",
+      "explanation": "Utilities rarely pay for early versions of a component. A bigger, faster market such as electric cars carries it down the cost curve, and the grid case opens once voltage and price cross a threshold.",
+      "speaker": "Drew Baglino",
+      "at": "00:13:59"
+    },
+    {
+      "name": "Count what the new device deletes",
+      "explanation": "Compare a new component with the whole single-line diagram, not with the one part it replaces. Value often sits in the breakers, capacitors, rooms and labor that disappear.",
+      "speaker": "Drew Baglino",
+      "at": "00:34:36"
+    },
+    {
+      "name": "Undersupply suits incumbents",
+      "explanation": "Producers scarred by past busts expand to what they are certain to sell. Each is better off in a tight market, so shortages in mature equipment last longer than demand forecasts suggest.",
+      "speaker": "Shayle Kann",
+      "at": "00:26:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Solid-state transformers will replace passive transformers on the grid.",
+      "speaker": "Drew Baglino",
+      "at": "00:24:48",
+      "quote": "I believe that solid state transformers are going to replace passive ones",
+      "deadline": null
+    },
+    {
+      "text": "Solid-state transformers will cost less per unit of voltage conversion than conventional transformers.",
+      "speaker": "Drew Baglino",
+      "at": "00:45:48",
+      "quote": "not only will SSTs ultimately cost less per unit of voltage conversion",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What limits solar plant output",
+      "position": "Inverters cause more lost production than modules, and transformers fail often in desert conditions.",
+      "against": "The common assumption that modules exposed to hail and weather are the weak point",
+      "speaker": "Drew Baglino",
+      "at": "00:36:11"
+    },
+    {
+      "topic": "Cause of rising transformer demand",
+      "position": "Replacement of units from the 1970s explains part of it along with load growth.",
+      "against": "The view that the shortage is only a load growth story",
+      "speaker": "Drew Baglino",
+      "at": "00:23:47"
+    }
+  ],
+  "concepts": [
+    "Solid-State Transformer",
+    "Silicon Carbide Power Semiconductor",
+    "Transformer Lead Time",
+    "High-Voltage DC Data Center Architecture",
+    "Inverter-Based Resource",
+    "Direct Current Tie",
+    "Round-Trip Efficiency",
+    "Reactive Power",
+    "Virtual Inertia",
+    "Grid Utilization Metric",
+    "Energy Affordability",
+    "Revenue Requirement",
+    "Data Center",
+    "Speed to Power",
+    "Load Growth",
+    "Learning Rate"
+  ],
+  "new_concepts": [
+    {
+      "name": "Solid-State Transformer",
+      "definition": "A power converter that changes voltage with semiconductor switches and a small high-frequency transformer, so it can control power flow, isolate faults and supply DC, unlike a passive 60 Hz transformer.",
+      "aliases": [
+        "SST",
+        "solid state transformer"
+      ]
+    },
+    {
+      "name": "Silicon Carbide Power Semiconductor",
+      "definition": "A wide band gap switch that blocks higher voltage and switches faster with less loss than silicon, used in electric vehicle inverters and increasingly in grid equipment.",
+      "aliases": [
+        "silicon carbide",
+        "SiC MOSFET"
+      ]
+    },
+    {
+      "name": "Transformer Lead Time",
+      "definition": "The wait between ordering and receiving a transformer, stretched to years since 2020 by load growth, replacement demand and limited factory and steel capacity.",
+      "aliases": [
+        "transformer shortage"
+      ]
+    },
+    {
+      "name": "High-Voltage DC Data Center Architecture",
+      "definition": "Power distribution inside a data center at about 800 volts DC to the rack instead of low-voltage AC, which removes conversion steps, copper and equipment rooms as rack power rises.",
+      "aliases": [
+        "800-volt DC",
+        "800 VDC"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Heron Power",
+      "kind": "company"
+    },
+    {
+      "name": "Drew Baglino",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Energy Impact Partners",
+      "kind": "company"
+    },
+    {
+      "name": "Andreessen Horowitz",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Wolfspeed",
+      "kind": "company"
+    },
+    {
+      "name": "Infineon",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What failure rate will solid-state transformers show after several years at full load in desert heat?",
+    "Do utilities let one device earn a return for functions they now buy as separate assets?",
+    "How do fault currents limited to about 1.2 times rating change protection design on distribution feeders?",
+    "Is the price of a solid-state transformer at distribution voltage really near that of an oil-filled unit, and at what volume?"
+  ]
+}

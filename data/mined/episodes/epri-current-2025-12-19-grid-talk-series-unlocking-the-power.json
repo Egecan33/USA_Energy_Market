@@ -1,0 +1,392 @@
+{
+  "episode_id": "epri-current-2025-12-19-grid-talk-series-unlocking-the-power",
+  "one_liner": "Audrey Zibelman argues that regulation built for capital spending, not technology, keeps distributed resources from scaling, and previews a Pew playbook for state regulators due in early 2026.",
+  "summary": "Marty Rosenberg interviews Audrey Zibelman, who led New York's Reforming the Energy Vision as chair of its Public Service Commission and later ran the Australian Energy Market Operator. She says REV, launched after Hurricane Sandy, started from the view that market and regulatory design, not engineering, blocked innovation. It pushed utilities toward non-wires alternatives when those cost less than new equipment, let them try things without a full rate case, and priced the value of distributed resources. She credits it with New York's rank of eighth in community solar. Utilities prefer capital because they earn on it and not on operating expense, so she favors outcome-based regulation as in the UK. Australia is her second example: between one in three and one in two homes has rooftop solar, South Australia at times runs fully on it, and an integrated system plan tests many scenarios before policy is set. She wants the same order in the US, with engineering analysis first. With Pat Wood and an advisory council she is writing a playbook for the Pew Charitable Trusts on incentives, market value, interoperability and planning. Pressed for a figure on the cost of not using distributed resources, she gives none and argues that scale lowers costs for everyone. In a short closing segment EPRI's Haresh Kamath adds operational gaps: no common technical approach, customer-owned assets that need firm contracts, and no standard way for a utility to know that a device is connected. EPRI's FLEXIT initiative is meant to bring utilities and aggregators together on this.",
+  "why_it_matters": "It links the familiar argument about utility capital bias to a concrete product, a playbook aimed at state regulators, and pairs it with an operator's list of what still fails in practice. The weak spot is evidence: when asked for the cost to consumers of leaving distributed resources out, Zibelman offers none, so the savings claim needs outside support.",
+  "signal": 3,
+  "pillars": [
+    "regulation-institutions",
+    "storage-flexibility",
+    "demand-load-growth",
+    "retail-affordability",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Audrey Zibelman",
+      "role": "Former chair of the New York Public Service Commission and former CEO of the Australian Energy Market Operator; adviser on Pew's DER playbook",
+      "org": "Pew Charitable Trusts"
+    },
+    {
+      "name": "Haresh Kamath",
+      "role": "Director of Cross-Cutting Technologies and Solutions",
+      "org": "Electric Power Research Institute"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:06",
+      "title": "What REV tried to change",
+      "summary": "After Sandy, New York rewrote utility regulation to open room for distributed resources and non-wires alternatives."
+    },
+    {
+      "at": "00:03:35",
+      "title": "Results and capital bias",
+      "summary": "Community solar grew, other states copied parts of the approach, and the bias toward capital spending remains."
+    },
+    {
+      "at": "00:06:41",
+      "title": "Lessons from Australia",
+      "summary": "High rooftop solar, grid-forming inverters and midday load shifting show a two-way system in operation."
+    },
+    {
+      "at": "00:11:04",
+      "title": "Scenario planning before policy",
+      "summary": "Australia's integrated system plan tests scenarios openly, so policy follows engineering analysis."
+    },
+    {
+      "at": "00:13:07",
+      "title": "The Pew playbook",
+      "summary": "A bipartisan project for regulators and policymakers covers incentives, markets, interoperability and access."
+    },
+    {
+      "at": "00:23:15",
+      "title": "The utility business model",
+      "summary": "Pilots do not build companies, and regulators need a way to approve investments that enable distributed resources."
+    },
+    {
+      "at": "00:25:28",
+      "title": "The cost of not using DER",
+      "summary": "Asked for a number, Zibelman argues from scale and flexibility instead."
+    },
+    {
+      "at": "00:33:08",
+      "title": "EPRI's take on operations",
+      "summary": "Haresh Kamath lists missing standards, contracts and visibility as the practical barriers."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Zibelman says the obstacle to distributed resources in New York was never mainly technical: market design and regulatory design stood in the way of innovation.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:02:26",
+      "quote": "It was market design and regulatory design that functioned as an impediment to innovation",
+      "concepts": ["Distributed Energy Resource", "Cost-of-Service Regulation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "New York's REV sought to let utilities pursue non-wires alternatives whenever these were cheaper than building up the system, which existing regulation had discouraged.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:02:26",
+      "quote": "if they could find non-wires alternatives that were cheaper than building up the system, we should be pursuing those",
+      "concepts": ["Non-Wires Alternative", "Performance-Based Regulation"],
+      "confidence": "high"
+    },
+    {
+      "text": "New York ranks eighth among US states in community solar, which Zibelman credits to state policy that serves renters and residents of tall buildings.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:03:35",
+      "quote": "New York is eighth in the country in terms of community solar",
+      "concepts": ["Community Solar"],
+      "confidence": "low"
+    },
+    {
+      "text": "Utilities lean toward capital projects because operating expense earns no return, so a non-capital fix looks more expensive to them than a capital dollar unless regulation changes.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:04:39",
+      "quote": "if you have regulation that biases towards capital, that's what they're going to do",
+      "concepts": ["Averch-Johnson Effect", "Rate Base", "Performance-Based Regulation"],
+      "confidence": "high"
+    },
+    {
+      "text": "Power systems can technically run on mainly renewables and storage, and what is missing is experience and scale, according to the former head of Australia's market operator.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:06:41",
+      "quote": "it'd be very difficult for a serious person uh to say anymore that we can't operate power systems with uh primary renewables and storage",
+      "concepts": ["Grid-Forming Inverter", "Inertia", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Depending on the community, one in three or one in two Australian homes has rooftop solar, and in South Australia there are many hours a year when rooftops supply all of the energy.",
+      "kind": "number",
+      "speaker": "Audrey Zibelman",
+      "at": "00:07:43",
+      "quote": "one in three or one in two, depending on the community of people have solar on the roof",
+      "concepts": ["Behind-the-Meter Solar", "Duck Curve"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Australia's energy minister announced programs for free afternoon power so that households move water heating and other flexible load from night to the hours when solar is in surplus.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:07:43",
+      "quote": "we're gonna have programs here that allow for free energy in the afternoon",
+      "concepts": ["Time-of-Use Rate", "Load Flexibility"],
+      "confidence": "high"
+    },
+    {
+      "text": "Australia's integrated system plan tests many open scenarios before an expansion plan is chosen; US grid planning processes do not compare alternatives in one integrated process.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:11:04",
+      "quote": "we have these grid uh planning processes, but it's not an integrated process where we look at alternatives",
+      "concepts": ["Regional Transmission Planning", "Integrated Resource Plan", "Capacity Expansion Model"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Energy policy should follow from open engineering analysis, for example of a system with 30% consumer-owned resources, and should not dictate the result of that analysis.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:12:05",
+      "quote": "The policy should be the outcome of really good engineering analysis",
+      "concepts": ["Integrated Resource Plan", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Pew Charitable Trusts project, led with former FERC chair Pat Wood and an advisory council, aims to give state regulators, policymakers and advocates a DER playbook in early 2026 that works in both market and fully regulated states.",
+      "kind": "fact",
+      "speaker": "Audrey Zibelman",
+      "at": "00:16:26",
+      "quote": "I'm working with uh Pat Wood, who chaired FERC",
+      "concepts": ["Distributed Energy Resource", "Energy Affordability"],
+      "confidence": "high"
+    },
+    {
+      "text": "In the 1990s US utilities regarded 2% to 3% annual load growth as a good year, so the build now expected from data centers and electrification has no precedent, even after World War II.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:15:23",
+      "quote": "two to three percent growth a year was like it's considered a good year",
+      "concepts": ["Load Growth", "Data Center"],
+      "confidence": "low"
+    },
+    {
+      "text": "Flexible grid connections can avoid new substations: the utility sends a signal that slows vehicle charging automatically, so no customer has to be cut off.",
+      "kind": "mechanism",
+      "speaker": "Audrey Zibelman",
+      "at": "00:22:10",
+      "quote": "can avoid having to build substations, and all it requires is utilities can send a signal",
+      "concepts": ["Load Flexibility", "Flexible Interconnection", "Electric Vehicle Charging Load"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utility pilots do not scale distributed resources, because a company cannot be built on demonstrations.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:23:15",
+      "quote": "The problem with pilots, it's really hard to develop a company based on demonstrations",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulators should judge utility spending that enables distributed resources, such as support for smart panels behind the meter, by its effect on bills and not only by the used and useful test.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:24:21",
+      "quote": "regulatory reform that focuses on the impact of investments on customers' bills",
+      "concepts": ["Used and Useful", "Distributed Energy Resource"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Asked whether consumers would pay 50% more if distributed resources are not fully used, Zibelman gives no figure and says only that consumers pay a lot less wherever these resources are in use.",
+      "kind": "opinion",
+      "speaker": "Audrey Zibelman",
+      "at": "00:26:30",
+      "quote": "I can say that everywhere where DER is being used, consumers are paying a lot",
+      "concepts": ["Energy Affordability", "Distributed Energy Resource"],
+      "confidence": "low"
+    },
+    {
+      "text": "Because many distributed assets belong to customers, a utility needs a firm contract, not only a technical link, before it can count on them for grid services.",
+      "kind": "mechanism",
+      "speaker": "Haresh Kamath",
+      "at": "00:34:15",
+      "quote": "we have to have uh a very firm contract in place uh to be able to use that asset uh to provide grid services",
+      "concepts": ["DER Aggregation", "Virtual Power Plant"],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities have no standard way to know whether a distributed energy resource is even connected, so they cannot use it as an asset and it may work against the grid.",
+      "kind": "fact",
+      "speaker": "Haresh Kamath",
+      "at": "00:36:19",
+      "quote": "there's really not a standard way for us to know if a DER is even connected",
+      "concepts": ["Distributed Energy Resource", "Distributed Energy Resource Management System"],
+      "confidence": "high"
+    },
+    {
+      "text": "EPRI's Kamath warns that proprietary approaches to distributed resources may be quick to deploy but are unlikely to work reliably across a very large system, so the industry needs common approaches.",
+      "kind": "opinion",
+      "speaker": "Haresh Kamath",
+      "at": "00:37:19",
+      "quote": "it's very difficult to say that uh we're going to be able to do that uh you know reliably uh across a very large system",
+      "concepts": ["Distributed Energy Resource"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "New York's national rank in community solar",
+      "value": "8th",
+      "unit": "rank",
+      "as_of": "2025",
+      "region": "New York",
+      "speaker": "Audrey Zibelman",
+      "at": "00:03:35"
+    },
+    {
+      "metric": "Share of Australian homes with rooftop solar, depending on the community",
+      "value": "one in three to one in two",
+      "unit": "homes",
+      "as_of": "2025",
+      "region": "Australia",
+      "speaker": "Audrey Zibelman",
+      "at": "00:07:43"
+    },
+    {
+      "metric": "US electricity demand growth by 2030, as put by the host",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Marty Rosenberg",
+      "at": "00:25:28"
+    },
+    {
+      "metric": "US electricity demand growth by 2050, as put by the host",
+      "value": "78 to 80",
+      "unit": "percent",
+      "as_of": "2050",
+      "region": "United States",
+      "speaker": "Marty Rosenberg",
+      "at": "00:25:28"
+    },
+    {
+      "metric": "Annual load growth that counted as a good year for utilities in the 1990s",
+      "value": "2 to 3",
+      "unit": "percent",
+      "as_of": "1995",
+      "region": "United States",
+      "speaker": "Audrey Zibelman",
+      "at": "00:15:23"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Analysis first, policy second",
+      "explanation": "Run open scenarios on cost and engineering, including unlikely ones, before setting policy. A plan built this way survives political change better because its assumptions were tested in public.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:12:05"
+    },
+    {
+      "name": "Investment is not the same as use",
+      "explanation": "A distributed resource lowers system cost only when the grid can see it and call on it. Policy that counts installations but ignores contracts, signals and standards misses most of the value.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:14:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Prices for solar, wind and storage will continue to decline, because their energy source is unlimited and has no fuel cost.",
+      "speaker": "Audrey Zibelman",
+      "at": "00:10:04",
+      "quote": "you're gonna continue to see the deck decline in prices",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether renewables can run a power system",
+      "position": "Operating mainly on renewables and storage is technically proven, and the remaining gap is experience and scale.",
+      "against": "Those who still argue that such a system cannot be operated reliably",
+      "speaker": "Audrey Zibelman",
+      "at": "00:06:41"
+    }
+  ],
+  "concepts": [
+    "Distributed Energy Resource",
+    "Cost-of-Service Regulation",
+    "Performance-Based Regulation",
+    "Averch-Johnson Effect",
+    "Rate Base",
+    "Grid-Forming Inverter",
+    "Inertia",
+    "Battery Energy Storage System",
+    "Behind-the-Meter Solar",
+    "Duck Curve",
+    "Time-of-Use Rate",
+    "Load Flexibility",
+    "Regional Transmission Planning",
+    "Integrated Resource Plan",
+    "Capacity Expansion Model",
+    "Energy Affordability",
+    "Load Growth",
+    "Data Center",
+    "Electric Vehicle Charging Load",
+    "Used and Useful",
+    "DER Aggregation",
+    "Virtual Power Plant",
+    "Grid Resilience"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "A set of demand-side, storage or generation measures that defers or replaces a planned transmission or distribution investment at lower cost.",
+      "aliases": ["non-wires alternatives", "non-wires solution", "NWA"]
+    },
+    {
+      "name": "Community Solar",
+      "definition": "A shared solar project whose output is credited to the bills of several subscribers, used by renters and others who cannot install panels.",
+      "aliases": ["shared solar", "community solar garden"]
+    },
+    {
+      "name": "Flexible Interconnection",
+      "definition": "A connection agreement that lets a load or generator connect without full network upgrades if it accepts reduced use at constrained times.",
+      "aliases": ["flexible connection", "non-firm interconnection"]
+    },
+    {
+      "name": "Distributed Energy Resource Management System",
+      "definition": "Utility software that registers, monitors and dispatches distributed energy resources on the local grid.",
+      "aliases": ["DERMS"]
+    }
+  ],
+  "entities": [
+    { "name": "Electric Power Research Institute", "kind": "organization" },
+    { "name": "Pew Charitable Trusts", "kind": "organization" },
+    { "name": "New York State Public Service Commission", "kind": "agency" },
+    { "name": "Australian Energy Market Operator", "kind": "organization" },
+    { "name": "Reforming the Energy Vision", "kind": "event" },
+    { "name": "EPRI FLEXIT", "kind": "event" },
+    { "name": "Hurricane Sandy", "kind": "event" },
+    { "name": "Audrey Zibelman", "kind": "person" },
+    { "name": "Haresh Kamath", "kind": "person" },
+    { "name": "Pat Wood", "kind": "person" },
+    { "name": "Marty Rosenberg", "kind": "person" },
+    { "name": "Samantha Gilman", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Pew Charitable Trusts playbook on distributed energy resources (due early 2026)",
+      "author": "Pew Charitable Trusts",
+      "at": "00:13:07"
+    },
+    {
+      "kind": "report",
+      "title": "Australian Energy Market Operator Integrated System Plan",
+      "author": "Australian Energy Market Operator",
+      "at": "00:11:04"
+    }
+  ],
+  "open_questions": [
+    "What does it cost US consumers when distributed resources are left out of planning, and who has measured it?",
+    "Which states adopt the Pew playbook, and which parts first: incentives, valuation or interoperability?",
+    "Should utilities be allowed to invest behind the meter, for example in smart panels, and earn a return on it?",
+    "What common data standard would let a utility see every connected distributed resource?"
+  ]
+}

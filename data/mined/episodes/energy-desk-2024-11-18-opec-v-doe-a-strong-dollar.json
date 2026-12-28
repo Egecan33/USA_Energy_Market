@@ -1,0 +1,544 @@
+{
+  "episode_id": "energy-desk-2024-11-18-opec-v-doe-a-strong-dollar",
+  "one_liner": "Mobius Risk Group reads November 2024 as oversupplied for oil and coiled for gas: OPEC compliance numbers do not reconcile, Europe is paying more than Asia for LNG, and record US power burn is being ignored.",
+  "summary": "Alex Melvin and Zane Curry of Mobius Risk Group review oil, currency and gas markets as of November 15, 2024. They start with OPEC data they do not trust. OPEC cut its demand estimate for a fifth month, and past production figures keep changing. Headlines said Kazakhstan was 90,000 barrels a day over quota at 1.29 million, yet the target table OPEC published on September 5 allowed 1.468 million. If overproducers really repaid 2024 volumes by September 2025, most would have to pump near 2020 lows, which contradicts their stated targets, so Curry expects compliance only at low prices. The US Energy Department outlook shows 2025 supply growing by about 2 million barrels a day against 1.22 million for demand, and it assumes only half of the growth OPEC itself plans. The one caveat to a bearish view is positioning: speculators hold so few longs that a headline could start a rally, which producers should use to hedge. The dollar is up 6 percent since October, but its link to crude is unstable. In gas, a windless, cold spell in Europe drained storage quickly and lifted TTF above JKM, which should not last because shipping to Asia costs at least a dollar more. ERCOT saw the same weather risk when wind fell 97 percent in three days and real-time prices passed $1,300. In the US, weak spot prices hide record November power burn and LNG demand near 15 Bcf a day, with Plaquemines and Corpus Christi expansions about to start. Curry advises gas consumers to cover the winter below $3 and producers to expect pressure to sell later years if it stays warm.",
+  "why_it_matters": "It is a dated snapshot, useful for checking how a hedging adviser read the market just before Plaquemines started and winter arrived. Two methods travel well: test quota headlines against the published target table, and compare TTF with JKM net of freight to see which basin is short. Mobius sells hedging advice, and several figures are read out quickly, so confirm them before citing.",
+  "signal": 3,
+  "pillars": [
+    "oil-refined-products",
+    "natural-gas",
+    "trading-risk",
+    "data-analytics",
+    "regional-markets"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "OPEC's moving numbers",
+      "summary": "A fifth straight cut to demand estimates and production history that keeps being revised."
+    },
+    {
+      "at": "00:04:15",
+      "title": "Kazakhstan, Iraq and compensation cuts",
+      "summary": "Quota headlines conflict with OPEC's own target table, and repaying past overproduction looks unrealistic."
+    },
+    {
+      "at": "00:12:48",
+      "title": "The Energy Department's 2025 surplus",
+      "summary": "Supply growth outruns demand growth even with a low assumption for OPEC output."
+    },
+    {
+      "at": "00:16:14",
+      "title": "Speculative positioning",
+      "summary": "Few longs and many shorts leave crude open to a short, news-driven rally."
+    },
+    {
+      "at": "00:18:52",
+      "title": "Dollar, yields and the basis trade",
+      "summary": "The dollar rallied with US equities and yields, and its link to crude changes sign over time."
+    },
+    {
+      "at": "00:27:35",
+      "title": "Europe's windless spell and TTF above JKM",
+      "summary": "Wind output collapsed, storage fell quickly and Europe began paying more than Asia for LNG."
+    },
+    {
+      "at": "00:36:31",
+      "title": "ERCOT wind swings and weak spot gas",
+      "summary": "Wind fell 97 percent in three days, and Houston gas traded near $1.20 when it came back."
+    },
+    {
+      "at": "00:40:39",
+      "title": "Power burn, LNG and hedging",
+      "summary": "Record burn and new export capacity point to a tighter balance than spot prices show."
+    }
+  ],
+  "claims": [
+    {
+      "text": "OPEC lowered its 2024 oil demand estimate in November 2024 for the fifth monthly report in a row, and cut 2025 by a similar couple hundred thousand barrels a day, which leaves the growth rate unchanged but the level lower.",
+      "kind": "fact",
+      "speaker": "Zane Curry",
+      "at": "00:01:05",
+      "quote": "That has been the consistent theme over the past four reporting periods, and this being the fifth, dating back to July",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Curry says the UAE, not Iraq or Kazakhstan, was the largest overproducer against OPEC+ targets in 2024, yet it was left out of most headlines.",
+      "kind": "opinion",
+      "speaker": "Zane Curry",
+      "at": "00:03:12",
+      "quote": "They're the biggest overproducer. And somehow they get managed to slide under the radar",
+      "concepts": [
+        "Required Production"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Kazakhstan produced about 1.29 million barrels a day in October 2024 and was reported as 90,000 over quota, but OPEC's September 5 table set its October and November target at 1.468 million, which would put it under.",
+      "kind": "number",
+      "speaker": "Zane Curry",
+      "at": "00:05:17",
+      "quote": "The stated number for Kazakhstan's target in October and November was 1.468 million barrels per day",
+      "concepts": [
+        "Required Production"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Making up for 2024 overproduction by September 2025, as OPEC promised, would require nearly every overproducing member to cut output close to 2020 lows for most of 2025, which is far below their published targets.",
+      "kind": "mechanism",
+      "speaker": "Zane Curry",
+      "at": "00:07:25",
+      "quote": "that would require virtually all of the overproducers to drop output to very near 2020 lows for the majority of 2025",
+      "concepts": [
+        "Required Production"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "OPEC+ members promise to repay overproduction when Brent is below about $65, but at $80 they will read the price as demand for more barrels, so quota compliance depends on price.",
+      "kind": "opinion",
+      "speaker": "Zane Curry",
+      "at": "00:10:45",
+      "quote": "I will make up for the overproduction if we are sub-65 dollars a barrel Brent",
+      "concepts": [
+        "Required Production"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The November 2024 Short-Term Energy Outlook projected world oil supply growing about 2 million barrels a day in 2025, to 104.66 million, against demand growth of 1.22 million, to 104.36 million.",
+      "kind": "forecast",
+      "speaker": "Zane Curry",
+      "at": "00:12:48",
+      "quote": "The DOE expectation for supply in 2025 is for two million barrels per day of year-over-year growth",
+      "concepts": [
+        "Short-Term Energy Outlook"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US government's 2025 oil surplus was conservative on supply: it assumed OPEC output would grow by half a million barrels a day, while OPEC's own plans implied about a million.",
+      "kind": "fact",
+      "speaker": "Zane Curry",
+      "at": "00:13:49",
+      "quote": "they've only got half a million barrels a day of projected OPEC year-over-year growth",
+      "concepts": [
+        "Short-Term Energy Outlook",
+        "Required Production"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Combined ICE and NYMEX crude positioning in mid-November 2024 was at the sixth percentile of the past ten years, with speculative longs at the third percentile and shorts at the 71st.",
+      "kind": "number",
+      "speaker": "Alex Melvin",
+      "at": "00:17:17",
+      "quote": "driven by longs that are at the third percentile and shorts that are at the 71st percentile",
+      "concepts": [
+        "Managed Money Position",
+        "Open Interest"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "With speculators holding so few crude longs, a small piece of bullish news could cause a sharp short-term rally, and producers should use such a rally to hedge because the fundamentals have not changed.",
+      "kind": "opinion",
+      "speaker": "Zane Curry",
+      "at": "00:17:17",
+      "quote": "it wouldn't take much positive news to get a material short-term rally",
+      "concepts": [
+        "Managed Money Position",
+        "Hedge Ratio"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The dollar has no fixed link to oil. In theory a strong dollar weakens crude, but in 2022 both rose together, with the dollar index reaching 114 during the global energy crisis.",
+      "kind": "mechanism",
+      "speaker": "Zane Curry",
+      "at": "00:22:03",
+      "quote": "in this case, the dollar was a one correlation, not a negative one correlation",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "Leveraged funds held a record short of more than $1.15 trillion notional in two-, five- and ten-year Treasury futures against long cash bonds, a trade that repo costs could force to unwind and that affects yields and the dollar.",
+      "kind": "number",
+      "speaker": "Alex Melvin",
+      "at": "00:25:16",
+      "quote": "those combined reached a record short position of over 1.15 trillion dollars",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "German wind output fell by about 99 percent in two days in early November 2024. Gas, coal and lignite plants filled the gap, and Europe posted its largest early-season storage draw since 2016.",
+      "kind": "fact",
+      "speaker": "Alex Melvin",
+      "at": "00:29:45",
+      "quote": "Germany's wind fleet was basically cut by 99% in just two days",
+      "concepts": [
+        "Dunkelflaute"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Europe's TTF gas price should normally sit $0.50 to $1 per MMBtu below Asia's JKM, because US LNG costs at least a dollar more to ship to Asia. In mid-November 2024 January TTF traded above JKM, $14.50 against $14.25.",
+      "kind": "mechanism",
+      "speaker": "Zane Curry",
+      "at": "00:34:17",
+      "quote": "Europe's supposed to be at a slight discount, meaning a dollar or so, maybe make some arguments for 50 cents",
+      "concepts": [
+        "LNG Netback",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT wind output dropped from more than 19,000 MWh on November 8, 2024 to 530 MWh on November 11, about 97 percent, and real-time prices peaked above $1,300 per MWh that week.",
+      "kind": "number",
+      "speaker": "Alex Melvin",
+      "at": "00:37:31",
+      "quote": "We had wind output fall from over 19,000 megawatt-hours on November 8th to just 530 megawatt-hours on November 11th",
+      "concepts": [
+        "Onshore Wind Power",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Strong wind and mild weather pushed Houston Ship Channel gas to about $1.20 per MMBtu on November 15, 2024, well below Henry Hub, before it recovered to about $1.50.",
+      "kind": "number",
+      "speaker": "Zane Curry",
+      "at": "00:38:32",
+      "quote": "early trades at Houston Ship Channel were a buck 20",
+      "concepts": [
+        "Natural Gas Basis"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US gas use for power has stopped responding much to price: demand rose year after year whether gas traded near $6.50 or $2.50, so higher winter prices should not reduce it by much.",
+      "kind": "mechanism",
+      "speaker": "Zane Curry",
+      "at": "00:41:42",
+      "quote": "it didn't matter if we were trading 650 or we're trading 250. We burned more",
+      "concepts": [
+        "Power Burn"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas flows to US LNG plants were just over 14 Bcf a day in mid-November 2024, below the 15 Bcf reached a year earlier, because Sabine Pass and Calcasieu Pass ran under their earlier levels while Freeport set a record.",
+      "kind": "fact",
+      "speaker": "Zane Curry",
+      "at": "00:42:44",
+      "quote": "We've climbed above 14 BCF a day after limping along all summer",
+      "concepts": [
+        "Feedgas",
+        "Liquefied Natural Gas"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Record power burn combined with a return to 15 Bcf a day of LNG demand would set up a sharp rise in US gas prices, although weak spot prices were hiding both trends in November 2024.",
+      "kind": "forecast",
+      "speaker": "Zane Curry",
+      "at": "00:43:48",
+      "quote": "sets the market up for a jarring move higher",
+      "concepts": [
+        "Power Burn",
+        "Feedgas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Another warm winter would force US gas producers to sell later-year futures to protect cash flow, which would give consumers a chance to lock in several years of supply below the $3.60 three-year strip.",
+      "kind": "mechanism",
+      "speaker": "Zane Curry",
+      "at": "00:44:53",
+      "quote": "The producing community will not be able to survive another warm winter without going and selling the back of the curve",
+      "concepts": [
+        "Futures Strip",
+        "Forward Curve",
+        "Hedge Ratio"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Kazakhstan crude production, OPEC monthly report",
+      "value": "about 1.29",
+      "unit": "million barrels/day",
+      "as_of": "2024-10",
+      "region": "Kazakhstan",
+      "speaker": "Alex Melvin",
+      "at": "00:04:15"
+    },
+    {
+      "metric": "Kazakhstan target for October and November 2024, OPEC table of September 5",
+      "value": "1.468",
+      "unit": "million barrels/day",
+      "as_of": "2024-10",
+      "region": "Kazakhstan",
+      "speaker": "Zane Curry",
+      "at": "00:05:17"
+    },
+    {
+      "metric": "Projected world oil supply in 2025",
+      "value": "104.66",
+      "unit": "million barrels/day",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Zane Curry",
+      "at": "00:13:49"
+    },
+    {
+      "metric": "Projected world oil demand in 2025",
+      "value": "104.36",
+      "unit": "million barrels/day",
+      "as_of": "2025",
+      "region": "World",
+      "speaker": "Zane Curry",
+      "at": "00:13:49"
+    },
+    {
+      "metric": "January WTI futures price",
+      "value": "67",
+      "unit": "$/barrel",
+      "as_of": "2024-11-15",
+      "region": "United States",
+      "speaker": "Zane Curry",
+      "at": "00:10:45"
+    },
+    {
+      "metric": "January Brent futures price",
+      "value": "71.14",
+      "unit": "$/barrel",
+      "as_of": "2024-11-15",
+      "region": "World",
+      "speaker": "Zane Curry",
+      "at": "00:10:45"
+    },
+    {
+      "metric": "Rise in the dollar index since October 1, 2024",
+      "value": "6",
+      "unit": "percent",
+      "as_of": "2024-11-15",
+      "region": "United States",
+      "speaker": "Alex Melvin",
+      "at": "00:21:02"
+    },
+    {
+      "metric": "January TTF gas price",
+      "value": "14.50",
+      "unit": "$/MMBtu",
+      "as_of": "2024-11-15",
+      "region": "Europe",
+      "speaker": "Zane Curry",
+      "at": "00:33:06"
+    },
+    {
+      "metric": "January JKM gas price",
+      "value": "14.25",
+      "unit": "$/MMBtu",
+      "as_of": "2024-11-15",
+      "region": "Asia",
+      "speaker": "Zane Curry",
+      "at": "00:34:17"
+    },
+    {
+      "metric": "ERCOT real-time price peak",
+      "value": "over 1,300",
+      "unit": "$/MWh",
+      "as_of": "2024-11",
+      "region": "ERCOT",
+      "speaker": "Alex Melvin",
+      "at": "00:36:31"
+    },
+    {
+      "metric": "Gas flows to US LNG export plants",
+      "value": "just over 14",
+      "unit": "Bcf/day",
+      "as_of": "2024-11",
+      "region": "United States",
+      "speaker": "Zane Curry",
+      "at": "00:42:44"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Check the headline against the published table",
+      "explanation": "When a headline says a producer is over quota, find the dated target table and compare. If they conflict, the headline is using another measure, such as an expected monthly decline or a compensation cut.",
+      "speaker": "Zane Curry",
+      "at": "00:06:17"
+    },
+    {
+      "name": "TTF against JKM as a gauge of who is short",
+      "explanation": "Both basins bid for US LNG, and Asia costs more to reach. When Europe's price rises to Asia's or above it, Europe is the region paying to pull cargoes, so its balance is the tighter one.",
+      "speaker": "Zane Curry",
+      "at": "00:34:17"
+    },
+    {
+      "name": "Weak spot prices can hide a tightening balance",
+      "explanation": "Mild weather sets the daily gas price, while power burn and export demand set the trend. If both trends rise while spot is soft, the first cold spell moves prices more than the calm market suggests.",
+      "speaker": "Zane Curry",
+      "at": "00:43:48"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Plaquemines LNG in Louisiana will enter service within weeks of mid-November 2024, not months.",
+      "speaker": "Zane Curry",
+      "at": "00:43:48",
+      "quote": "that is a matter of weeks away, not months anymore",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "November 2024 will set a new November record for US gas consumption by the power sector.",
+      "speaker": "Zane Curry",
+      "at": "00:41:42",
+      "quote": "November is the decidedly setting a new November record for consumption of MMBTUs from the power sector",
+      "deadline": "2024-11-30"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether Kazakhstan overproduced in October 2024",
+      "position": "At 1.29 million barrels a day it was clearly below the target in OPEC's September 5 table.",
+      "against": "Headlines that put Kazakhstan about 90,000 barrels a day over quota",
+      "speaker": "Zane Curry",
+      "at": "00:06:17"
+    },
+    {
+      "topic": "Whether higher gas prices would cut power burn",
+      "position": "Power burn has grown at any price in recent years, so $2.81 gas will not cut it by much.",
+      "against": "The view that a move from below $2 to near $3 would materially reduce power demand for gas",
+      "speaker": "Zane Curry",
+      "at": "00:41:42"
+    }
+  ],
+  "concepts": [
+    "Required Production",
+    "Short-Term Energy Outlook",
+    "Managed Money Position",
+    "Open Interest",
+    "Hedge Ratio",
+    "Forward Curve",
+    "Futures Strip",
+    "Crude Oil Differential",
+    "Liquefied Natural Gas",
+    "LNG Netback",
+    "Feedgas",
+    "Power Burn",
+    "Natural Gas Basis",
+    "Dunkelflaute",
+    "Onshore Wind Power",
+    "Scarcity Pricing"
+  ],
+  "new_concepts": [
+    {
+      "name": "Dunkelflaute",
+      "definition": "A spell of calm, cloudy weather that cuts wind and solar output together for days, so thermal plants must cover the load; the German word is used across European power markets.",
+      "aliases": [
+        "dark doldrums",
+        "wind drought"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Mobius Risk Group",
+      "kind": "company"
+    },
+    {
+      "name": "Alex Melvin",
+      "kind": "person"
+    },
+    {
+      "name": "Zane Curry",
+      "kind": "person"
+    },
+    {
+      "name": "Organization of the Petroleum Exporting Countries",
+      "kind": "organization"
+    },
+    {
+      "name": "OPEC+",
+      "kind": "organization"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "West Texas Intermediate",
+      "kind": "market"
+    },
+    {
+      "name": "Brent Crude Oil",
+      "kind": "market"
+    },
+    {
+      "name": "Title Transfer Facility",
+      "kind": "market"
+    },
+    {
+      "name": "Japan Korea Marker",
+      "kind": "market"
+    },
+    {
+      "name": "Houston Ship Channel",
+      "kind": "market"
+    },
+    {
+      "name": "Henry Hub",
+      "kind": "market"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Plaquemines LNG",
+      "kind": "company"
+    },
+    {
+      "name": "Corpus Christi LNG",
+      "kind": "company"
+    },
+    {
+      "name": "Freeport LNG",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "OPEC Monthly Oil Market Report, November 2024",
+      "author": "Organization of the Petroleum Exporting Countries",
+      "at": "00:03:12"
+    },
+    {
+      "kind": "report",
+      "title": "Short-Term Energy Outlook, November 2024",
+      "author": "US Department of Energy",
+      "at": "00:12:48"
+    },
+    {
+      "kind": "other",
+      "title": "OPEC press release of September 5, 2024 with voluntary cut targets",
+      "author": "Organization of the Petroleum Exporting Countries",
+      "at": "00:05:17"
+    }
+  ],
+  "open_questions": [
+    "Which measure did the November 2024 headlines use when they put Kazakhstan 90,000 barrels a day over quota?",
+    "Did OPEC+ overproducers repay any of the 2024 excess by September 2025, and at what oil price?",
+    "How long did TTF stay at or above JKM, and how many US cargoes changed destination?",
+    "At what gas price does US power burn start to fall now that much coal capacity has retired?"
+  ]
+}

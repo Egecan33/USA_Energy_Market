@@ -1,0 +1,496 @@
+{
+  "episode_id": "energy-policy-now-2026-10-06-paying-more-for-less-the-rising",
+  "one_liner": "Former Massachusetts DPU chair James Van Nostrand argues that gas bills rise while use falls because cost trackers paid utilities to replace $250 billion of pipe with no visible safety gain.",
+  "summary": "Andy Stone asks why US homes burn less gas yet pay more for it. James Van Nostrand, who chaired the Massachusetts DPU from 2023 to 2025 and now works at the Future of Heat Initiative, says throughput is falling because winters are warmer, houses are more efficient and heat pumps have outsold gas furnaces for four years. Meanwhile utilities keep replacing leak-prone pipe, so a bill that was two-thirds commodity around 2010 is now two-thirds delivery. He traces the spending to PHMSA's distribution integrity rule and its 2011 call to action, after which 43 states adopted infrastructure trackers. These give near-immediate recovery and remove the regulatory lag that disciplines costs. His group's July 2026 report counts $250 billion spent over 15 years and finds no change in the trend of safety incidents, which he blames on utilities chasing rate base instead of risk. In Massachusetts the DPU cut the annual cap from 3% to 2.5% of revenue, later 2%, demanded better risk ranking, and required proof that repair, relining and non-pipe options were considered. The harder problem is shrinking the network. One holdout customer can block decommissioning under the obligation to serve, so California's SB 1221 lets two-thirds of a neighborhood decide. He wants integrated gas and electric planning, sees decoupling-style protection as workable for combination utilities, and thermal networks as a possible path for gas-only ones. He dislikes hybrid heating because it keeps the pipes for a few cold days. He ends by calling the claim that fossil fuel is the cheaper path a false narrative, and warns that an unmanaged transition leaves low-income customers paying for the network.",
+  "why_it_matters": "It gives a regulator's account of how a rate mechanism, not commodity cost, drives gas bills, and names the levers that change it: tracker caps, risk ranking, non-pipe alternatives and the obligation to serve. Anyone modelling gas utility rate base growth or electric winter load should watch how many states follow Massachusetts and California. Van Nostrand now advocates for this outcome, so the safety finding rests on his own group's report.",
+  "signal": 4,
+  "pillars": [
+    "natural-gas",
+    "utilities-finance",
+    "regulation-institutions",
+    "retail-affordability",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "James Van Nostrand",
+      "role": "Policy director; senior fellow at the Kleinman Center; former chairman of the Massachusetts Department of Public Utilities",
+      "org": "Future of Heat Initiative"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:41",
+      "title": "The Massachusetts future of gas order",
+      "summary": "The December 2023 order protected past investment but put the burden on gas companies to justify new pipe and consider alternatives."
+    },
+    {
+      "at": "00:07:01",
+      "title": "Why bills rise as use falls",
+      "summary": "Warmer winters, efficiency and heat pumps cut throughput while pipe replacement lifts the delivery share to two-thirds of the bill."
+    },
+    {
+      "at": "00:10:51",
+      "title": "The call to action and infrastructure trackers",
+      "summary": "After pipeline explosions, PHMSA urged states to grant accelerated cost recovery for replacing leak-prone pipe."
+    },
+    {
+      "at": "00:13:09",
+      "title": "$250 billion and no safety step change",
+      "summary": "A 15-year look back finds no visible change in incident trends, and blames spending aimed at rate base growth."
+    },
+    {
+      "at": "00:18:27",
+      "title": "Cutting back the Massachusetts program",
+      "summary": "The state lowered the spending cap and required stronger risk ranking and proof that cheaper options were considered."
+    },
+    {
+      "at": "00:20:44",
+      "title": "Decommissioning and the obligation to serve",
+      "summary": "Paying customers to electrify may cost less than new pipe, but a single holdout can stop it."
+    },
+    {
+      "at": "00:24:11",
+      "title": "The blind spot between gas and electric regulation",
+      "summary": "Century-old laws treat gas and electricity as separate monopolies, which blocks integrated energy planning."
+    },
+    {
+      "at": "00:28:45",
+      "title": "Thermal networks and gas-only utilities",
+      "summary": "Networked geothermal could reuse the gas workforce and cut peaks, but first projects are expensive."
+    },
+    {
+      "at": "00:32:30",
+      "title": "Cold climates and hybrid heating",
+      "summary": "Keeping a furnace for a few cold days keeps the whole distribution network in service."
+    },
+    {
+      "at": "00:35:45",
+      "title": "Affordability politics and a managed transition",
+      "summary": "He disputes the claim that fossil fuel is cheaper and warns that an unmanaged exit burdens low-income customers."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Residential gas bills have inverted: around 2010 roughly two-thirds of the bill was commodity and one-third delivery, and by 2026 the split had flipped because throughput fell while utilities kept spending on pipe.",
+      "kind": "mechanism",
+      "speaker": "James Van Nostrand",
+      "at": "00:08:06",
+      "quote": "two-thirds of your bill was the commodity and one third was the delivery 15 years ago and now that's flipped",
+      "concepts": ["Delivery Charge", "Local Distribution Company", "Energy Affordability"],
+      "confidence": "high"
+    },
+    {
+      "text": "Electric heat pumps have outsold natural gas furnaces in the United States for the last four years, which adds to warmer winters and better efficiency in cutting gas use per customer.",
+      "kind": "fact",
+      "speaker": "James Van Nostrand",
+      "at": "00:08:06",
+      "quote": "the last four years, electric heat pumps have outsold natural gas furnaces",
+      "concepts": ["Heat Pump", "Electrification"],
+      "confidence": "high"
+    },
+    {
+      "text": "US gas utilities spent about $33 billion on capital in 2025, mostly on pipe replacement.",
+      "kind": "number",
+      "speaker": "James Van Nostrand",
+      "at": "00:09:45",
+      "quote": "last year spent 33 billion dollars nationwide on capital spending mostly pipe replacement",
+      "concepts": ["Local Distribution Company", "Rate Base Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In 2011, after high-profile gas explosions, PHMSA issued a call to action that asked states to help utilities replace leak-prone pipe through accelerated cost recovery or infrastructure trackers.",
+      "kind": "fact",
+      "speaker": "James Van Nostrand",
+      "at": "00:10:51",
+      "quote": "you really should help the utilities address this leak-prone pipe by putting in accelerated cost recovery mechanisms in place or infrastructure trackers",
+      "concepts": ["Rate Rider"],
+      "confidence": "high"
+    },
+    {
+      "text": "Forty-three states adopted infrastructure trackers for gas pipe replacement after PHMSA's call to action.",
+      "kind": "number",
+      "speaker": "James Van Nostrand",
+      "at": "00:15:16",
+      "quote": "43 states did what FIMSA wanted in the call to action. They adopted these infrastructure trackers",
+      "concepts": ["Rate Rider"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Massachusetts' gas system enhancement program worked as a fast tracker: utilities filed replacement plans on October 31, the DPU ruled by the end of April, and costs entered rates on May 1, compared with 10 to 12 months of review in a general rate case.",
+      "kind": "mechanism",
+      "speaker": "James Van Nostrand",
+      "at": "00:12:04",
+      "quote": "We'd have six months to look at that. End of April, we'd issue an order. And May 1, they'd begin immediately to recover those costs in rates",
+      "concepts": ["Rate Rider", "General Rate Case"],
+      "confidence": "high"
+    },
+    {
+      "text": "A July 2026 Future of Heat Initiative report found that US gas utilities spent $250 billion over 15 years, mainly on pipe replacement, with no discernible change in the trend of safety incidents reported to PHMSA before and after 2011.",
+      "kind": "number",
+      "speaker": "James Van Nostrand",
+      "at": "00:13:09",
+      "quote": "there was literally no discernible change in the slope of the line before and after 2011",
+      "concepts": ["Rate Base Growth", "Rate Rider"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Van Nostrand argues that gas utilities chose pipe replacement projects to grow rate base and profit, since they earn a return on rate base, and did not direct the money to the riskiest pipe first.",
+      "kind": "opinion",
+      "speaker": "James Van Nostrand",
+      "at": "00:13:09",
+      "quote": "you utilities did a horrible job of basically aligning their spending on the basis of risk prioritization",
+      "concepts": ["Rate Base", "Averch-Johnson Effect"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulatory lag, the gap between spending money and recovering it in rates, gives a utility a reason to control costs, and infrastructure trackers remove that incentive.",
+      "kind": "mechanism",
+      "speaker": "James Van Nostrand",
+      "at": "00:16:25",
+      "quote": "you take away that that regulatory lag, you take away that incentive control cost",
+      "concepts": ["Regulatory Lag", "Rate Rider"],
+      "confidence": "high"
+    },
+    {
+      "text": "Under the Massachusetts tracker, spending per mile of replaced gas pipe rose at double-digit rates each year while the number of miles replaced fell.",
+      "kind": "fact",
+      "speaker": "James Van Nostrand",
+      "at": "00:16:25",
+      "quote": "the spending per mile was going up double-digit inflation every year, and the number of miles addressed was going down",
+      "concepts": ["Rate Rider", "Regulatory Lag"],
+      "confidence": "high"
+    },
+    {
+      "text": "Massachusetts cut the annual cap on gas pipe replacement spending from 3% to 2.5% of revenue in an April 30, 2025 order, and later to 2%, on the view that pipeline safety does not need that level of spending.",
+      "kind": "fact",
+      "speaker": "James Van Nostrand",
+      "at": "00:19:39",
+      "quote": "we cranked that from 3% down to 2.5%. And the subsequent commission has cranked it down another half percent to two percent",
+      "concepts": ["Rate Rider", "Public Utility Commission"],
+      "confidence": "high"
+    },
+    {
+      "text": "National Grid would spend about $4.5 million a mile to replace gas pipe in Boston, money that could instead pay customers on that street to electrify and end the cost of maintaining the pipe.",
+      "kind": "number",
+      "speaker": "James Van Nostrand",
+      "at": "00:22:05",
+      "quote": "National Grid would spend four and a half million dollars a mile to replace the pipe",
+      "concepts": ["Non-Pipe Alternative", "Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The obligation to serve lets one holdout customer block the retirement of a gas line, which removes the savings from electrifying the rest of the neighborhood.",
+      "kind": "mechanism",
+      "speaker": "James Van Nostrand",
+      "at": "00:23:09",
+      "quote": "You have that one holdout, then you can't decommission the line and then the savings all go away",
+      "concepts": ["Electric Service Obligation", "Non-Pipe Alternative"],
+      "confidence": "high"
+    },
+    {
+      "text": "California's SB 1221 allows neighborhood gas decommissioning demonstration projects to proceed when two-thirds of customers agree to give up gas, which removes the single-holdout problem.",
+      "kind": "fact",
+      "speaker": "James Van Nostrand",
+      "at": "00:24:11",
+      "quote": "If two-thirds of the customers agree to give up their gas, that's sufficient",
+      "concepts": ["Non-Pipe Alternative", "Electrification"],
+      "confidence": "high"
+    },
+    {
+      "text": "Integrated energy planning overlays leak-prone gas pipe with electric capacity, because a street may be ready to leave gas while the local electric system cannot yet carry the added heat pump load.",
+      "kind": "mechanism",
+      "speaker": "James Van Nostrand",
+      "at": "00:26:29",
+      "quote": "you may have an opportunity to decommission, but there may not be sufficient capacity on the electric company side to take on that load",
+      "concepts": ["Integrated Gas-Electric Distribution Planning", "Heat Pump"],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulators can protect a combined gas and electric utility's profit during electrification with a mechanism similar to decoupling, but a gas-only utility faces a threat to its whole business model.",
+      "kind": "mechanism",
+      "speaker": "James Van Nostrand",
+      "at": "00:27:33",
+      "quote": "it's very similar to decoupling, which is what we did on energy efficiency",
+      "concepts": ["Revenue Decoupling", "Local Distribution Company"],
+      "confidence": "high"
+    },
+    {
+      "text": "Networked geothermal with ground source heat pumps lowers winter electric peaks compared with air source heat pumps and so avoids wires investment, but the first projects, such as Eversource's Framingham loop of about 145 customers, are costly.",
+      "kind": "mechanism",
+      "speaker": "James Van Nostrand",
+      "at": "00:29:56",
+      "quote": "the efficiencies are so great that the peaks are so much lower",
+      "concepts": ["Thermal Energy Network", "Heat Pump", "Winter Peaking"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hybrid heating, a heat pump with a gas furnace kept as backup, worsens gas system economics because the furnace runs a few days a year while the whole distribution network must still be maintained.",
+      "kind": "mechanism",
+      "speaker": "James Van Nostrand",
+      "at": "00:33:31",
+      "quote": "you're using that natural gas furnace three or four days of the year, maybe a week of the year",
+      "concepts": ["Heat Pump", "Local Distribution Company", "Fixed Customer Charge"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Van Nostrand says New York agreed to reconsider gas pipeline applications rejected under Governor Cuomo as a condition for the federal government to let the Empire Wind project resume.",
+      "kind": "fact",
+      "speaker": "James Van Nostrand",
+      "at": "00:36:46",
+      "quote": "the wind project went forward just because it was a quid pro quo",
+      "concepts": ["Offshore Wind Power", "Interstate Natural Gas Pipeline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "In an unmanaged transition, households that can afford heat pumps leave the gas system and those who remain, often lower-income, carry rising delivery costs; a managed transition shrinks the network in step with throughput.",
+      "kind": "mechanism",
+      "speaker": "James Van Nostrand",
+      "at": "00:40:56",
+      "quote": "those who are left on the system are going to be bearing these higher and higher delivery costs as the throughput keeps going down",
+      "concepts": ["Cost Shifting", "Energy Burden", "Stranded Cost"],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Delivery share of the residential gas bill",
+      "value": "about two-thirds",
+      "unit": "share of bill",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Andy Stone",
+      "at": "00:09:45"
+    },
+    {
+      "metric": "Commodity share of the residential gas bill around 2010",
+      "value": "about two-thirds",
+      "unit": "share of bill",
+      "as_of": "2010",
+      "region": "United States",
+      "speaker": "Andy Stone",
+      "at": "00:09:45"
+    },
+    {
+      "metric": "Annual capital spending by gas utilities, mostly pipe replacement",
+      "value": "33",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "James Van Nostrand",
+      "at": "00:09:45"
+    },
+    {
+      "metric": "Gas utility spending since the 2011 call to action, primarily on pipe replacement",
+      "value": "250",
+      "unit": "billion $ over 15 years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "James Van Nostrand",
+      "at": "00:13:09"
+    },
+    {
+      "metric": "States that adopted gas infrastructure trackers",
+      "value": "43",
+      "unit": "states",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "James Van Nostrand",
+      "at": "00:15:16"
+    },
+    {
+      "metric": "States that have opened future of gas proceedings",
+      "value": "probably 14",
+      "unit": "states",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "James Van Nostrand",
+      "at": "00:04:41"
+    },
+    {
+      "metric": "Proposed leak-prone pipe replacement spending in Massachusetts",
+      "value": "900",
+      "unit": "million $",
+      "as_of": "2025",
+      "region": "Massachusetts",
+      "speaker": "James Van Nostrand",
+      "at": "00:19:39"
+    },
+    {
+      "metric": "Cap on annual pipe replacement spending after the April 2025 order",
+      "value": "2.5, down from 3",
+      "unit": "percent of annual revenue",
+      "as_of": "2025-04-30",
+      "region": "Massachusetts",
+      "speaker": "James Van Nostrand",
+      "at": "00:19:39"
+    },
+    {
+      "metric": "Cost to replace gas pipe in Boston",
+      "value": "4.5",
+      "unit": "million $/mile",
+      "as_of": "2025",
+      "region": "Boston",
+      "speaker": "James Van Nostrand",
+      "at": "00:22:05"
+    },
+    {
+      "metric": "Customers on the Framingham networked geothermal loop",
+      "value": "maybe 145",
+      "unit": "customers",
+      "as_of": "2026",
+      "region": "Massachusetts",
+      "speaker": "James Van Nostrand",
+      "at": "00:28:45"
+    },
+    {
+      "metric": "Offshore wind Massachusetts planned over the next decade",
+      "value": "5,000",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "Massachusetts",
+      "speaker": "James Van Nostrand",
+      "at": "00:35:45"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Tracker as blank check",
+      "explanation": "When a regulator grants immediate recovery for one category of spending, it removes the lag that disciplines cost and the time needed to test alternatives. Expect unit costs to rise, output to fall and the category to grow, whatever its stated purpose.",
+      "speaker": "James Van Nostrand",
+      "at": "00:15:16"
+    },
+    {
+      "name": "Managed versus unmanaged transition",
+      "explanation": "A network with fixed costs and falling use either shrinks on purpose, street by street, or shrinks by exit, with the customers least able to leave paying for all of it.",
+      "speaker": "James Van Nostrand",
+      "at": "00:40:56"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The delivery portion of US residential gas bills will keep rising unless pipe replacement spending is cut.",
+      "speaker": "James Van Nostrand",
+      "at": "00:09:45",
+      "quote": "the delivery portion of your bill is going to keep going up unless you take a serious look at the possibility of reducing this infrastructure spending",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether accelerated pipe replacement made gas systems safer",
+      "position": "Fifteen years and $250 billion of spending produced no material safety improvement, so trackers should end and costs should return to general rate cases.",
+      "against": "The PHMSA call to action and gas utilities that justify trackers on safety grounds",
+      "speaker": "James Van Nostrand",
+      "at": "00:13:09"
+    },
+    {
+      "topic": "Customer choice and the obligation to serve",
+      "position": "Retiring gas lines needs a rule that a supermajority can bind holdouts, or rates will climb as the system empties.",
+      "against": "Gas utilities in Massachusetts, which hold that no line can be retired if one customer wants to keep gas",
+      "speaker": "James Van Nostrand",
+      "at": "00:23:09"
+    },
+    {
+      "topic": "Hybrid electrification in cold climates",
+      "position": "Modern cold-climate heat pumps rarely need a gas backup, and keeping one preserves the cost of the network for a few days of use.",
+      "against": "HVAC contractors and cold-state policymakers who advise keeping a gas furnace as backup",
+      "speaker": "James Van Nostrand",
+      "at": "00:33:31"
+    },
+    {
+      "topic": "Cause of high energy bills",
+      "position": "The claim that clean energy goals raise bills and fossil fuel is the cheaper path is a false narrative; wind and solar with storage avoid fuel price volatility.",
+      "against": "The fossil fuel industry and governors who he says are accepting its argument",
+      "speaker": "James Van Nostrand",
+      "at": "00:38:48"
+    }
+  ],
+  "concepts": [
+    "Delivery Charge",
+    "Local Distribution Company",
+    "Energy Affordability",
+    "Electrification",
+    "Rate Base",
+    "Rate Base Growth",
+    "Rate Rider",
+    "General Rate Case",
+    "Averch-Johnson Effect",
+    "Regulatory Lag",
+    "Public Utility Commission",
+    "Electric Service Obligation",
+    "Revenue Decoupling",
+    "Winter Peaking",
+    "Fixed Customer Charge",
+    "Offshore Wind Power",
+    "Interstate Natural Gas Pipeline",
+    "Cost Shifting",
+    "Energy Burden",
+    "Stranded Cost",
+    "Natural Monopoly"
+  ],
+  "new_concepts": [
+    {
+      "name": "Non-Pipe Alternative",
+      "definition": "A measure such as targeted electrification, repair or relining that avoids replacing or expanding a gas distribution main, and can end with the line being retired.",
+      "aliases": ["non-gas pipeline alternative", "non-pipeline alternative", "NPA"]
+    },
+    {
+      "name": "Heat Pump",
+      "definition": "An electric device that moves heat instead of making it, used for space and water heating and for cooling, and the main competitor to the gas furnace.",
+      "aliases": ["electric heat pump", "air source heat pump", "ground source heat pump", "cold climate heat pump"]
+    },
+    {
+      "name": "Integrated Gas-Electric Distribution Planning",
+      "definition": "Joint planning of local gas and electric networks so that regulators can compare replacing gas pipe with electrifying the same customers, given available electric capacity.",
+      "aliases": ["integrated energy planning", "integrated energy plan"]
+    },
+    {
+      "name": "Thermal Energy Network",
+      "definition": "Shared underground pipes that carry water or another fluid between buildings and ground source heat pumps, sometimes proposed as a new business for gas utilities.",
+      "aliases": ["networked geothermal", "network geothermal", "geothermal network"]
+    }
+  ],
+  "entities": [
+    { "name": "Future of Heat Initiative", "kind": "organization" },
+    { "name": "Kleinman Center for Energy Policy", "kind": "organization" },
+    { "name": "Massachusetts Department of Public Utilities", "kind": "agency" },
+    { "name": "Pipeline and Hazardous Materials Safety Administration", "kind": "agency" },
+    { "name": "National Grid", "kind": "company" },
+    { "name": "Eversource Energy", "kind": "company" },
+    { "name": "Philadelphia Gas Works", "kind": "company" },
+    { "name": "PECO Energy", "kind": "company" },
+    { "name": "California Senate Bill 1221", "kind": "law" },
+    { "name": "Global Warming Solutions Act", "kind": "law" },
+    { "name": "James Van Nostrand", "kind": "person" },
+    { "name": "Andy Stone", "kind": "person" },
+    { "name": "Maura Healey", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "The Coal Trap: How West Virginia Was Left Behind in the Clean Energy Revolution",
+      "author": "James Van Nostrand",
+      "at": "00:02:20"
+    },
+    {
+      "kind": "report",
+      "title": "Future of Heat Initiative report on 15 years of gas pipe replacement since the PHMSA call to action (July 2026)",
+      "author": "Future of Heat Initiative",
+      "at": "00:12:04"
+    },
+    {
+      "kind": "report",
+      "title": "Massachusetts DPU future of gas order, December 2023",
+      "author": "Massachusetts Department of Public Utilities",
+      "at": "00:04:41"
+    }
+  ],
+  "open_questions": [
+    "Would incident rates have worsened without the $250 billion of replacement, given that older pipe keeps ageing?",
+    "How many states will cap or end gas infrastructure trackers, and what does that do to gas utility rate base growth?",
+    "What compensation, if any, should a gas-only utility receive when regulators retire its lines?",
+    "Can local electric networks in cold states absorb the winter load from whole streets leaving gas?",
+    "How far can the cost of networked geothermal fall after the first demonstration projects?"
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "episode_id": "power-podcast-2026-04-09-209-renewables-reenvisioned-how-linea-energy",
+  "one_liner": "Linea Energy's Cassidy DeLine says that with volatile tariffs and costs, signing a power contract before capital cost is fixed adds risk, and that site data should come before land deals.",
+  "summary": "Aaron Larson interviews Cassidy DeLine, founder and CEO of Linea Energy, an independent producer of wind, solar and storage with a pipeline above 7 GW after about two years. She describes development as a chain of risky choices made with poor information. Linea therefore built simulations of wetlands, terrain, transmission and finance before it had projects, so that it can judge a site before it approaches a landowner. About 2 GW came from purchases of half-developed projects, and five of seven of those are in or near construction. Her main point concerns contracts. Five years ago a signed PPA showed that a project had lower risk. With tariffs and cost swings, a fixed price without a fixed cost can ruin a project, so Linea signs as close as possible to locking its costs and underwrites on its own view of market value until then. On data centers, she sees the push for supply fully behind the meter reversing toward grid connection, and praises faster connection rules in SPP. AI load can swing within microseconds, which the grid was not built for, and Linea has developed battery and inverter designs to smooth it. Queues remain a bottleneck, which she answers with better screening before filing. She calls storage a strong capacity and balancing resource, says private capital is deep but public markets have not accepted the sector, and expects consolidation. Linea is also studying small modular reactors, not because they pay today, but because projects started in 2026 will come online in the 2030s.",
+  "why_it_matters": "The change in PPA timing is a real signal for anyone who reads contract announcements as proof of a safe project: under cost volatility an early contract can be the risk. The episode is mostly a founder describing her own company, with few figures that can be checked, so her claims on speed and on the data center solution are company statements.",
+  "signal": 3,
+  "pillars": [
+    "project-finance-development",
+    "transmission-interconnection",
+    "storage-flexibility",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Cassidy DeLine",
+      "role": "Founder and CEO",
+      "org": "Linea Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:03",
+      "title": "Development as decisions under poor information",
+      "summary": "Linea moves site, grid and financial analysis ahead of leases and field studies."
+    },
+    {
+      "at": "00:06:03",
+      "title": "Data centers and speed",
+      "summary": "Urgent load is driving faster building, and interest is moving back from isolated supply to grid connection."
+    },
+    {
+      "at": "00:07:21",
+      "title": "How the pipeline grew",
+      "summary": "Early spending on process and tools, plus acquisitions, produced more than 7 GW."
+    },
+    {
+      "at": "00:08:59",
+      "title": "Building without a PPA",
+      "summary": "Contracts are signed when costs are known, because an early fixed price can sink a project."
+    },
+    {
+      "at": "00:12:49",
+      "title": "Capital markets",
+      "summary": "Private capital is deep and standardized, while public markets remain closed to much of the sector."
+    },
+    {
+      "at": "00:14:07",
+      "title": "AI load on the grid",
+      "summary": "Load that swings within microseconds needs batteries and inverters to protect system stability."
+    },
+    {
+      "at": "00:16:21",
+      "title": "Queues, regions and storage",
+      "summary": "Better screening before filing, spread across markets, and a growing role for batteries as capacity."
+    },
+    {
+      "at": "00:21:50",
+      "title": "Looking at small reactors",
+      "summary": "Long queues mean today's choice of technology must fit the market of the 2030s."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Developers usually learn a site's exact wetlands and terrain only after they sign a lease and send a field team, so early project decisions rest on imperfect information.",
+      "kind": "mechanism",
+      "speaker": "Cassidy DeLine",
+      "at": "00:02:06",
+      "quote": "those decisions are made with imperfect information",
+      "concepts": ["Site Control", "Development Capital"],
+      "confidence": "high"
+    },
+    {
+      "text": "Linea runs simulations of site, transmission and financial data before it signs land or sends agents to landowners, to improve the first go or stop decision.",
+      "kind": "fact",
+      "speaker": "Cassidy DeLine",
+      "at": "00:03:31",
+      "quote": "How can we get that information before we even sign the land",
+      "concepts": ["Site Control", "Development Pipeline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A power contract signed before capital costs are fixed can raise a project's risk, because tariffs and cost swings change the expense while the revenue stays locked.",
+      "kind": "mechanism",
+      "speaker": "Cassidy DeLine",
+      "at": "00:08:59",
+      "quote": "folks have gotten in trouble where they've signed PPAs and and costs spiked drastically",
+      "concepts": ["Power Purchase Agreement", "Engineering Procurement and Construction Contract"],
+      "confidence": "high"
+    },
+    {
+      "text": "Around 2021 a signed PPA was taken as proof that a project was low risk; by 2026 more US developers wait to sign until they can lock costs.",
+      "kind": "fact",
+      "speaker": "Cassidy DeLine",
+      "at": "00:08:59",
+      "quote": "5 years ago, folks wanted to sign PPAs for projects because that showed that a project was derisked",
+      "concepts": ["Power Purchase Agreement"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Linea advances projects without a contract by underwriting to its own fundamental estimate of what the power is worth in each market.",
+      "kind": "mechanism",
+      "speaker": "Cassidy DeLine",
+      "at": "00:10:34",
+      "quote": "rigorous bottoms-up fundamental analysis on the markets that we're in that really gives us a view of what that electron is worth",
+      "concepts": ["Merchant Generation", "Forward Curve"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Momentum behind data centers supplied fully behind the meter has partly reversed, since both load and generation benefit from a grid connection.",
+      "kind": "opinion",
+      "speaker": "Cassidy DeLine",
+      "at": "00:06:03",
+      "quote": "There was a lot of momentum behind truly behind the meter structures for data centers, and I I think that has to some extent reversed",
+      "concepts": ["Off-Grid Data Center", "Co-Location"],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 2 GW of Linea's pipeline of more than 7 GW came from buying seven mid-stage projects, five of which are in or near construction.",
+      "kind": "number",
+      "speaker": "Cassidy DeLine",
+      "at": "00:07:21",
+      "quote": "the seven projects we acquired, five are are in construction or or or near construction",
+      "concepts": ["Development Pipeline"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A large AI campus can switch load on and off within microseconds, and that swing could destabilize the grid even where there is enough energy.",
+      "kind": "mechanism",
+      "speaker": "Cassidy DeLine",
+      "at": "00:14:07",
+      "quote": "that load can be turning on and off effectively on a on a microsecond basis",
+      "concepts": ["AI Inference Workload", "Data Center", "Large Load Loss Event"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Linea says it has worked out battery and inverter designs that smooth rapid data center load swings.",
+      "kind": "fact",
+      "speaker": "Cassidy DeLine",
+      "at": "00:15:08",
+      "quote": "Linea has worked on some very specific solutions with batteries and and inverters that help solve those problems",
+      "concepts": ["Battery Energy Storage System", "Grid-Forming Inverter"],
+      "confidence": "low"
+    },
+    {
+      "text": "Developers make interconnection queues worse when they file weak projects that will not advance, and careful filers get no priority because queue rules treat everyone much the same.",
+      "kind": "mechanism",
+      "speaker": "Cassidy DeLine",
+      "at": "00:17:24",
+      "quote": "we're not contributing to the problem by flooding the queue with low-quality positions that are not going to advance",
+      "concepts": ["Interconnection Queue", "First-Ready First-Served Process"],
+      "confidence": "high"
+    },
+    {
+      "text": "New study software in MISO and PJM, together with work on backlogs, should speed up generator interconnection.",
+      "kind": "forecast",
+      "speaker": "Cassidy DeLine",
+      "at": "00:16:21",
+      "quote": "Sugar in the case of of MISO and I think PJM has has their own modeling software that that should speed things up",
+      "concepts": ["Interconnection Queue", "Cluster Study"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Private capital for US renewables is deep and standardized, but the sector still struggles to reach and hold scale in public markets.",
+      "kind": "opinion",
+      "speaker": "Cassidy DeLine",
+      "at": "00:12:49",
+      "quote": "Where we have not matured is is public markets and the the industry has kind of continued to struggle in public markets",
+      "concepts": ["Yieldco", "Private Credit"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries act both as a capacity resource and as a balancing resource, and in Texas they have saved customers money by flattening peaks.",
+      "kind": "fact",
+      "speaker": "Cassidy DeLine",
+      "at": "00:19:37",
+      "quote": "the savings that that batteries have brought to ratepayers by basically smoothing out the the peak",
+      "concepts": ["Battery Energy Storage System", "Capacity Market", "Peak Demand"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A new power project started in 2026 is unlikely to be online before the early to mid 2030s because of queue times, so developers must choose technology for that market.",
+      "kind": "forecast",
+      "speaker": "Cassidy DeLine",
+      "at": "00:21:50",
+      "quote": "that is probably not built and online until, you know, early early 2030s, mid-2030s",
+      "concepts": ["Interconnection Queue", "Commercial Operation Date"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Small modular reactors have rare support from both parties but need large cost cuts before private capital will come in, since power is a commodity.",
+      "kind": "opinion",
+      "speaker": "Cassidy DeLine",
+      "at": "00:22:51",
+      "quote": "right now the technology is very expensive and energy is a commodity, so competitiveness is important",
+      "concepts": ["Small Modular Reactor", "Learning Rate"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Linea Energy's development pipeline",
+      "value": "well above 7",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Cassidy DeLine",
+      "at": "00:07:21"
+    },
+    {
+      "metric": "Part of the pipeline acquired in mid-stage development",
+      "value": "about 2",
+      "unit": "GW",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Cassidy DeLine",
+      "at": "00:07:21"
+    },
+    {
+      "metric": "Size range of Linea's projects",
+      "value": "80 up to 1,000",
+      "unit": "MW AC",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Cassidy DeLine",
+      "at": "00:03:31"
+    },
+    {
+      "metric": "Expected ownership period for a project",
+      "value": "40",
+      "unit": "years",
+      "as_of": "2026-04",
+      "region": "United States",
+      "speaker": "Cassidy DeLine",
+      "at": "00:04:39"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Lock both sides together",
+      "explanation": "A project's margin is safe only when revenue and cost are fixed at about the same time. Fixing one early while the other floats turns the contract into a bet on the open side.",
+      "speaker": "Cassidy DeLine",
+      "at": "00:08:59"
+    },
+    {
+      "name": "Move information ahead of commitment",
+      "explanation": "List each decision that costs money, then find what can be learned before it. Data that arrives before the lease saves more than the same data after it.",
+      "speaker": "Cassidy DeLine",
+      "at": "00:03:31"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The renewable development industry will consolidate over the next few years, and that may bring more companies to public markets.",
+      "speaker": "Cassidy DeLine",
+      "at": "00:12:49",
+      "quote": "what we're likely to see over the next coming years is more consolidation in the space",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "When to sign a PPA",
+      "position": "Sign close to the date when capital costs can be locked, and carry market exposure until then.",
+      "against": "The older industry habit of signing early to show lenders and buyers that a project is safe",
+      "speaker": "Cassidy DeLine",
+      "at": "00:08:59"
+    }
+  ],
+  "concepts": [
+    "Site Control",
+    "Development Capital",
+    "Development Pipeline",
+    "Power Purchase Agreement",
+    "Engineering Procurement and Construction Contract",
+    "Merchant Generation",
+    "Forward Curve",
+    "Off-Grid Data Center",
+    "Co-Location",
+    "AI Inference Workload",
+    "Data Center",
+    "Large Load Loss Event",
+    "Battery Energy Storage System",
+    "Grid-Forming Inverter",
+    "Interconnection Queue",
+    "First-Ready First-Served Process",
+    "Cluster Study",
+    "Yieldco",
+    "Private Credit",
+    "Capacity Market",
+    "Peak Demand",
+    "Commercial Operation Date",
+    "Small Modular Reactor",
+    "Learning Rate",
+    "Independent Power Producer"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Linea Energy", "kind": "company" },
+    { "name": "Consumers Energy", "kind": "company" },
+    { "name": "Southwest Power Pool", "kind": "market" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Cassidy DeLine", "kind": "person" },
+    { "name": "Aaron Larson", "kind": "person" }
+  ],
+  "references": [],
+  "open_questions": [
+    "How do lenders price a project that reaches construction without a contract, compared with one that signed early?",
+    "What share of Linea's pipeline above 7 GW holds a signed interconnection agreement?",
+    "Do battery and inverter systems smooth AI load swings at campus scale in measured operation, and who pays for them?",
+    "What evidence shows that data center buyers are returning from isolated supply to grid connection?"
+  ]
+}

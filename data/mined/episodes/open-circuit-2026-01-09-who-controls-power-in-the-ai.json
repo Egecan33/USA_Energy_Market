@@ -1,0 +1,640 @@
+{
+  "episode_id": "open-circuit-2026-01-09-who-controls-power-in-the-ai",
+  "one_liner": "New co-host Caroline Golin, seven years at Google energy, and Jigar Shah argue that the scarce thing in the AI era is capacity and the option on power, which is why Alphabet bought Intersect rather than another PPA.",
+  "summary": "Caroline Golin joins Open Circuit after leading energy market development at Google, where she says energy went from a side project for a sustainability goal to the main limit on the company's plans. She names three storylines. First, Talen's Susquehanna deal with Amazon made co-location thinkable and forced a question the industry had avoided: what do hyperscalers owe capacity markets? Shah says data centers had lived for a decade on spare capacity left by efficiency and overbuilding and never noticed; Golin answers that they filled plants nobody else would use. Second, large load flexibility. Google began with carbon-aware computing and manual demand response, but she doubts that gigawatt campuses should swing with grid signals, because no price pays an operator to idle chips that lose value in two years. She would rather pay others to be flexible. Third, storage: one battery can smooth training load, ride through faults, firm renewables and defer lines, yet no contract pays for all of it. Shah adds that in Duke's territory solar owners could add batteries but need the utility's permission. The second half covers Alphabet's $4.75 billion purchase of Intersect Power. Golin says it buys control and speed, since an option on power cannot be bought any other way. Shah, an early backer, says Sheldon Kimber refused to sell cheap long contracts and kept projects uncontracted, so there was option value left to buy. He adds that no US gas project is being built merchant. Both note that the co-located model works today only in Texas. They close on AI tools to cut construction cost and on a shortage of electricians.",
+  "why_it_matters": "Golin gives a first-hand account of how a large buyer thought about capacity, flexibility and ownership before the 2025 to 2026 rush, including why chip economics limit demand response at training sites. Her case for paying others to flex, and Shah's for uncontracted projects, both favor businesses they work with, so read them as informed positions rather than neutral findings.",
+  "signal": 4,
+  "pillars": [
+    "demand-load-growth",
+    "capacity-adequacy",
+    "storage-flexibility",
+    "project-finance-development",
+    "regional-markets"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:06:16",
+      "title": "Energy inside Google, 2018 to 2025",
+      "summary": "Golin describes a small team built for a sustainability goal that became responsible for the company's main growth limit."
+    },
+    {
+      "at": "00:10:32",
+      "title": "The Talen deal and co-location",
+      "summary": "Susquehanna broke the assumption that large loads must be grid connected and exposed the capacity question."
+    },
+    {
+      "at": "00:16:03",
+      "title": "Did data centers steal capacity?",
+      "summary": "Shah and Golin argue over a decade of cheap surplus capacity and what buyers understood."
+    },
+    {
+      "at": "00:19:28",
+      "title": "Large load flexibility",
+      "summary": "From carbon-aware computing to voluntary demand response, and why chip depreciation limits it."
+    },
+    {
+      "at": "00:25:55",
+      "title": "Permission and bring your own capacity",
+      "summary": "Shah uses Duke's tariff to show that technology and money are ready but permission is missing."
+    },
+    {
+      "at": "00:28:03",
+      "title": "Storage needs a stacked contract",
+      "summary": "Storage serves many needs at once, but contracts pay for one at a time."
+    },
+    {
+      "at": "00:36:41",
+      "title": "Alphabet buys Intersect",
+      "summary": "Vertical integration, speed and an option on power explain the $4.75 billion purchase."
+    },
+    {
+      "at": "00:41:08",
+      "title": "Naked projects and option value",
+      "summary": "Shah explains Kimber's uncontracted development model and why other developers had nothing similar to sell."
+    },
+    {
+      "at": "00:46:22",
+      "title": "Energy parks beyond Texas",
+      "summary": "Co-location netting is settled in ERCOT but unclear in SPP, MISO and PJM."
+    },
+    {
+      "at": "00:52:54",
+      "title": "Forecasts",
+      "summary": "AI to cut project cost, a shortage of electricians, and automakers turning battery lines to grid storage."
+    }
+  ],
+  "claims": [
+    {
+      "text": "At Google, energy moved from a team of six or seven working on a renewable goal in 2018 to the number one question in whether the company could meet its corporate plans by 2025.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:09:22",
+      "quote": "it was the number one issue with whether or not we were going to meet our entire, you know, corporate agenda",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Every hyperscaler bid on the Susquehanna nuclear co-location deal that Talen signed with Amazon.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:14:56",
+      "quote": "every hyperscaler bid on that. Every hyperscaler. Of course, they're interested in that",
+      "concepts": [
+        "Co-Location",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Golin says the Talen deal failed on how it was filed: a bilateral contract through the PJM market, with a premium price and a sleeved PPA back to the buyer, would largely have been approved.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:14:56",
+      "quote": "it would have largely sailed through and had approval",
+      "concepts": [
+        "Co-Location",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Co-locating a data center with a nuclear plant takes the plant's capacity out of the PJM capacity market, about 1,000 MW in the Talen case, because capacity that serves an isolated load cannot be bid in for everyone else.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:13:50",
+      "quote": "you were by definition taking a thousand megawatts of capacity out of the PJM market",
+      "concepts": [
+        "Co-Location",
+        "Capacity Market",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers grew for about a decade on surplus capacity: the US overbuilt before 2012 and efficient lighting cut demand, so utilities offered discount rates and hyperscaler energy teams never had to plan for a lack of capacity.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:16:03",
+      "quote": "We built too much. Um, and we had excess capacity on the system. And so data centers came in and took that capacity",
+      "concepts": [
+        "Capacity Market",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah says hyperscalers could have required two hours of battery storage with their renewable purchases, but chose not to because it would have raised the PPA price.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:17:09",
+      "quote": "how about you mandate that they put two hours of battery storage there? No, because that would increase the PPA price",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Co-Located Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Google's data center demand response began as manual work: during the European energy crisis staff turned servers down by hand and voluntarily, and later did the same on request in Texas, Oklahoma and the Southeast without any payment structure.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:20:34",
+      "quote": "we had people on our team working, you know, Christmas Eve to try to figure out how to turn down servers to reduce our load voluntarily",
+      "concepts": [
+        "Demand Response",
+        "Flexible Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "No grid price could lead a data center operator to stop AI training, because the chips lose value too quickly, while many prices could lead it to pay someone else to reduce demand.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:23:47",
+      "quote": "There's not a market signal in the world that would logically make any actor choose to stop training in order to bring down compute to service a grid, a grid need",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility",
+        "Temporal Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Golin is not convinced that campuses of one to three gigawatts should move up and down with grid signals, and sees better places on the system to create flexibility, such as distribution networks and commercial customers.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:22:44",
+      "quote": "one, two, in some case three gigawatt campuses should be flexing up or down with signals that are maybe or maybe not consistent, is the jury's still out for me",
+      "concepts": [
+        "Flexible Data Center",
+        "Distributed Energy Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Under Duke Energy's North Carolina large load tariff, batteries added at existing solar sites do not clearly count as a data center's own capacity; Duke has to approve it, even though the sites already have interconnection and spare land.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:25:55",
+      "quote": "it is still not clear that you can just add batteries at the existing solar installations across North Carolina and count that in a bring your own capacity structure",
+      "concepts": [
+        "Large Load Tariff",
+        "Co-Located Storage",
+        "Bring Your Own Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A data center could use one battery to smooth training load and voltage swings, ride through faults, firm renewables and avoid a line that takes seven to ten years, but no contract lets it do all of these together.",
+      "kind": "mechanism",
+      "speaker": "Caroline Golin",
+      "at": "00:29:04",
+      "quote": "there isn't a single contract out there where you can do all of that at once and sleep it to a utility or put it in a market seamlessly",
+      "concepts": [
+        "Revenue Stacking",
+        "Battery Energy Storage System",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery investors underwrite one or two revenue streams to recover their capital, then keep the right to the other uses as an option for later years.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:34:37",
+      "quote": "They want to figure out how to get a return of their capital off of one or two revenue streams",
+      "concepts": [
+        "Revenue Stacking",
+        "Extrinsic Value",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Alphabet agreed in December 2025 to buy Intersect Power for about $4.75 billion in cash plus debt, to act as its own developer of power and data center capacity.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:36:41",
+      "quote": "agreed to acquire the energy and data center developer Intersect Power for roughly $4.75 billion in cash, plus the assumption of debt",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Co-Location"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Alphabet's purchase of Intersect makes sense because an option on US power cannot be bought without owning the developer; the gain is lower operating cost and faster growth, not the returns of a power business.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:40:08",
+      "quote": "there is no way to procure the option on power in this country, unless you own it",
+      "concepts": [
+        "Speed to Power",
+        "Extrinsic Value"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Intersect founder Sheldon Kimber developed projects with no PPA because he thought 3 cent contracts gave away power worth 7 cents per kWh, and put his full development margin at risk to do it.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:42:13",
+      "quote": "I am gonna create naked projects with no PPAs, because I am not giving this power away for free",
+      "concepts": [
+        "Merchant Generation",
+        "Power Purchase Agreement",
+        "Developer Fee"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most large US developers hold ready-to-build projects with contracts already signed, so a technology company buying them would gain no freedom over where the power goes, unlike with Intersect.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:43:15",
+      "quote": "Most of their assets that are at notice to proceed have like signed contracts",
+      "concepts": [
+        "Notice to Proceed",
+        "Extrinsic Value",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shah says no US natural gas plant is being developed as a merchant project; each needs either a utility rate base or an above-market hyperscaler contract.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:44:18",
+      "quote": "There is not a single natural gas project happening in the entire United States of America right now that's merchant",
+      "concepts": [
+        "Merchant Generation",
+        "Rate Base"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Netting behind-the-meter supply with grid-connected investment, the core of Intersect's energy park model, works only in Texas today; how a utility or other market rules would fit in SPP or PJM is unsettled.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:46:22",
+      "quote": "it's a model that actually, only works in Texas right now",
+      "concepts": [
+        "Co-Location",
+        "Behind-the-Meter Generation",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Three large investors told Shah they would now finance fully merchant batteries, after years of insisting on a return of capital from contracts.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:49:44",
+      "quote": "The option value is so high from all the different value streams that you're right that we should actually agree to fully merchant battery contracts",
+      "concepts": [
+        "Merchant Storage",
+        "Revenue Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power supply has become a competitive advantage among technology companies, which weakens the coalitions in which hyperscalers used to push for common grid policy.",
+      "kind": "opinion",
+      "speaker": "Caroline Golin",
+      "at": "00:51:49",
+      "quote": "This is a competitive advantage in a way that it never has been before",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Shah estimates that a third of clean energy project cost comes from project finance requirements that are not needed, such as a main contractor that adds 23 cents per watt.",
+      "kind": "number",
+      "speaker": "Jigar Shah",
+      "at": "00:52:54",
+      "quote": "a third of all of the costs of clean energy is actually project finance requirements that are unnecessary",
+      "concepts": [
+        "Project Finance",
+        "Engineering Procurement and Construction Contract"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Startups selling equipment to data centers tell Golin they have a prototype at about 30 MW but no workforce to scale to 3 GW.",
+      "kind": "fact",
+      "speaker": "Caroline Golin",
+      "at": "00:56:07",
+      "quote": "Do you have the workforce to scale to the three gigawatt level? And all of them say no",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Alphabet's cash price for Intersect Power, before debt",
+      "value": "about 4.75",
+      "unit": "$ billion",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Stephen Lacey",
+      "at": "00:36:41"
+    },
+    {
+      "metric": "Capacity the Talen co-location deal would remove from the PJM market",
+      "value": "1,000",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "PJM",
+      "speaker": "Jigar Shah",
+      "at": "00:13:50"
+    },
+    {
+      "metric": "Wholesale power cost data centers paid in the surplus years",
+      "value": "4 to 6",
+      "unit": "cents/kWh",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Caroline Golin",
+      "at": "00:16:03"
+    },
+    {
+      "metric": "Hyperscalers' share of the data center market",
+      "value": "60",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Caroline Golin",
+      "at": "00:27:00"
+    },
+    {
+      "metric": "Useful life of a training GPU",
+      "value": "2",
+      "unit": "years",
+      "as_of": "2026-01",
+      "region": null,
+      "speaker": "Stephen Lacey",
+      "at": "00:23:47"
+    },
+    {
+      "metric": "Time to build a transmission line that storage could avoid",
+      "value": "7 to 10",
+      "unit": "years",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Caroline Golin",
+      "at": "00:29:04"
+    },
+    {
+      "metric": "Value of uncontracted power against contract price when Generate Capital backed Intersect",
+      "value": "7 against 3",
+      "unit": "cents/kWh",
+      "as_of": "2019",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:42:13"
+    },
+    {
+      "metric": "Capital needed for merchant batteries",
+      "value": "50 to 100",
+      "unit": "$ billion",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:49:44"
+    },
+    {
+      "metric": "Cost of the EPC contractor in a solar or wind project",
+      "value": "23",
+      "unit": "cents/W",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:52:54"
+    },
+    {
+      "metric": "Clean energy deployment cost premium over Australia and Europe",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2026-01",
+      "region": "United States",
+      "speaker": "Jigar Shah",
+      "at": "00:54:04"
+    },
+    {
+      "metric": "EV share of new car sales: United States, Europe, China",
+      "value": "about 10, 30 and 50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Global",
+      "speaker": "Stephen Lacey",
+      "at": "00:59:27"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Energy is not capacity",
+      "explanation": "Buying enough megawatt-hours to match yearly use says nothing about whether a plant is available to others at peak. Test any large load deal by asking what capacity it removes from the shared market.",
+      "speaker": "Jigar Shah",
+      "at": "00:14:56"
+    },
+    {
+      "name": "Pay the cheapest party to flex",
+      "explanation": "Compare the value of an hour of use across customers. If a chip hour is worth far more than any grid price, the operator should pay homes, shops or batteries to move instead of turning itself down.",
+      "speaker": "Caroline Golin",
+      "at": "00:23:47"
+    },
+    {
+      "name": "A contract destroys option value",
+      "explanation": "A signed long-term PPA lowers finance risk but gives away the right to choose a buyer, place and price later. When demand jumps, the owner of uncontracted projects holds what others have already sold.",
+      "speaker": "Jigar Shah",
+      "at": "00:43:15"
+    },
+    {
+      "name": "One technology, one contract",
+      "explanation": "When a device can serve four needs but each contract pays for one, the device looks uneconomic in every silo. The missing piece is contract design, not technology.",
+      "speaker": "Caroline Golin",
+      "at": "00:31:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Every major clean energy developer will use AI tools and self-performed construction to cut cost by about 23 cents per watt in 2026 and 2027.",
+      "speaker": "Jigar Shah",
+      "at": "01:01:31",
+      "quote": "every single major developer of clean energy are gonna use these advanced AI tools to reduce the cost of construction by 23 cents a watt",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "At least five or six US states will pass laws in 2026 that force utilities or grid operators to use AI tools to optimize their systems.",
+      "speaker": "Caroline Golin",
+      "at": "01:01:31",
+      "quote": "at least five or six states pass legislation that force utilities or grid operators to use AI tools",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Alphabet's acquisition of Intersect Power is expected to close in the first half of 2026.",
+      "speaker": "Stephen Lacey",
+      "at": "00:36:41",
+      "quote": "the deal is expected to close in the first half of 2026",
+      "deadline": "2026-06-30"
+    },
+    {
+      "text": "Technology companies will keep raising investment in anything that gives them operational flexibility in power supply.",
+      "speaker": "Caroline Golin",
+      "at": "00:46:22",
+      "quote": "anything that does, I think you will see an increasing investment in",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether data centers took capacity from the public",
+      "position": "They used surplus that nobody else would have used and spread its cost, on the same kind of economic development rates industry has had since the 1950s.",
+      "against": "Jigar Shah, who says data centers took capacity from other customers without understanding it",
+      "speaker": "Caroline Golin",
+      "at": "00:16:03"
+    },
+    {
+      "topic": "Making gigawatt campuses flexible",
+      "position": "Long-term value is higher if flexibility is built on the distribution system and data centers pay for it.",
+      "against": "Vendors and programs that promote swinging large data center load",
+      "speaker": "Caroline Golin",
+      "at": "00:22:44"
+    },
+    {
+      "topic": "Building data centers off-grid",
+      "position": "Capacity used off-grid is not available to the market, a point most data center promoters still miss.",
+      "against": "Data center developers who ask why they cannot just build off-grid",
+      "speaker": "Jigar Shah",
+      "at": "00:13:50"
+    }
+  ],
+  "concepts": [
+    "Hyperscale Data Center",
+    "Load Growth",
+    "Co-Location",
+    "Power Purchase Agreement",
+    "Capacity Market",
+    "Behind-the-Meter Generation",
+    "Data Center",
+    "Co-Located Storage",
+    "Demand Response",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Temporal Flexibility",
+    "Distributed Energy Resource",
+    "Large Load Tariff",
+    "Bring Your Own Capacity",
+    "Revenue Stacking",
+    "Battery Energy Storage System",
+    "Extrinsic Value",
+    "Merchant Storage",
+    "Merchant Generation",
+    "Speed to Power",
+    "Notice to Proceed",
+    "Developer Fee",
+    "Rate Base",
+    "Hybrid Power Plant",
+    "Project Finance",
+    "Engineering Procurement and Construction Contract",
+    "Powered Land"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bring Your Own Capacity",
+      "definition": "An arrangement in which a large new load supplies or pays for the capacity needed to serve it, often in return for faster interconnection.",
+      "aliases": [
+        "BYOC",
+        "bring your own generation"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Google-Intersect Acquisition",
+      "kind": "event"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Intersect Power",
+      "kind": "company"
+    },
+    {
+      "name": "Talen Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Amazon",
+      "kind": "company"
+    },
+    {
+      "name": "Duke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Generate Capital",
+      "kind": "company"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "SPP",
+      "kind": "market"
+    },
+    {
+      "name": "Caroline Golin",
+      "kind": "person"
+    },
+    {
+      "name": "Jigar Shah",
+      "kind": "person"
+    },
+    {
+      "name": "Stephen Lacey",
+      "kind": "person"
+    },
+    {
+      "name": "Sheldon Kimber",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "DCFlex data center flexibility program",
+      "author": "EPRI",
+      "at": "00:22:44"
+    }
+  ],
+  "open_questions": [
+    "What contract would let one battery serve load smoothing, ride-through, renewable firming and transmission deferral at the same time?",
+    "Which regulators outside Texas will let co-located generation be netted against data center load, and on what terms?",
+    "Will Duke Energy accept third-party batteries at existing solar sites as a data center's own capacity?",
+    "What obligation do large buyers have to keep capacity markets healthy when they contract directly with existing plants?",
+    "How long do merchant battery revenues last once $50 to $100 billion of capital follows the same option value?"
+  ]
+}

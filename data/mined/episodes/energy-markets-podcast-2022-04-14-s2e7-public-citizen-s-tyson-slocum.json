@@ -1,0 +1,653 @@
+{
+  "episode_id": "energy-markets-podcast-2022-04-14-s2e7-public-citizen-s-tyson-slocum",
+  "one_liner": "Public Citizen's Tyson Slocum argues that markets and monopolies both fail consumers without oversight, and he points to thin gas price indices, unverified outages under scarcity pricing and closed RTO rooms as proof.",
+  "summary": "Bryan Lee interviews Tyson Slocum, energy director at Public Citizen, in April 2022, soon after Russia invaded Ukraine. Slocum's theme is oversight. State renewable mandates and federal tax credits opened the door for wind and solar, then scale cut costs, while cheap fracked gas and flat demand pushed coal aside. Markets alone will not finish the job, he says, and FERC slowed it by accepting price floor rules in PJM and New England that raised costs for consumers. He supports some new transmission, but expects siting to stay hard even with stronger federal powers, and wants developers to win over communities rather than bypass them. He then turns to commodity markets. High margin requirements are a safeguard, so energy traders who asked the European Union for help should get none, and the CFTC should tighten position limits and study automated trading. Winter Storm Uri supplies his strongest evidence. A gas benchmark jumped from about $3 to $1,000 on two reported trades, and FERC has had the authority since 2005 to replace such voluntary indices with a transparent system but has not used it. In ERCOT, he argues, scarcity prices of $9,000/MWh gave owners of several plants a reason to keep some units offline, and NERC accepted their outage reports without checking them. The host objects that many earlier guests reject this view. Slocum would make weatherization a duty, not a paid service. Asked to choose, he prefers markets to monopolies, but says both need better governance, including open RTO meetings and funding for public interest groups at FERC.",
+  "why_it_matters": "The specific complaints outlast the 2022 setting: benchmarks set by a couple of voluntary trades, outage causes that nobody verifies, and stakeholder bodies closed to the public. Each one is a checkable weakness in how US power and gas prices form. Slocum is an advocate for household consumers, and his claim that generators had a motive to withhold power during Uri is an argument about incentives, not a finding that anyone did so.",
+  "signal": 4,
+  "pillars": [
+    "regulation-institutions",
+    "wholesale-design",
+    "trading-risk",
+    "natural-gas",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Tyson Slocum",
+      "role": "Director, energy program",
+      "org": "Public Citizen"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0005",
+      "title": "What Public Citizen does",
+      "summary": "A consumer group founded by Ralph Nader in 1971 that takes no corporate or government money."
+    },
+    {
+      "at": "p0017",
+      "title": "Policy and the clean energy transition",
+      "summary": "Without Congress, progress depends on agencies, and price floor rules had set FERC back."
+    },
+    {
+      "at": "p0020",
+      "title": "What drove renewables",
+      "summary": "State mandates and tax credits opened the market, then falling costs, cheap gas and flat demand did the rest."
+    },
+    {
+      "at": "p0025",
+      "title": "Monopoly states and restructured markets",
+      "summary": "Neither model is perfect; mandates and rules decide whether renewables get in."
+    },
+    {
+      "at": "p0027",
+      "title": "Transmission and local consent",
+      "summary": "Siting will stay difficult, and Slocum backs Senator Markey's CHANGE Act as a balance."
+    },
+    {
+      "at": "p0036",
+      "title": "Commodity market stress",
+      "summary": "Margin calls, position limits and automated trading after the invasion of Ukraine."
+    },
+    {
+      "at": "p0042",
+      "title": "Gas price indices after Uri",
+      "summary": "Benchmarks moved on a few voluntary trades, and FERC has unused authority to replace them."
+    },
+    {
+      "at": "p0046",
+      "title": "Scarcity pricing and withheld plants",
+      "summary": "Slocum says ERCOT's design rewards long shortages and that NERC did not verify outage reports."
+    },
+    {
+      "at": "p0050",
+      "title": "Reliability as a public duty",
+      "summary": "He reads the Federal Power Act as grounds to require weatherization rather than pay for it."
+    },
+    {
+      "at": "p0056",
+      "title": "Governance and public access",
+      "summary": "Markets beat monopolies in his view, but RTOs need open meetings and FERC should fund public participation."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Price floor rules accepted by FERC, PJM's minimum offer price rule and New England's CASPR, made state-backed renewables bid artificially high, so costlier fossil plants cleared and consumers paid billions of dollars more.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0017",
+      "quote": "forced large renewable energy resources to bid in at artificially high prices",
+      "concepts": [
+        "Minimum Offer Price Rule",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Renewables supplied over 20% of US electricity by early 2022, more than nuclear, and the Energy Information Administration projected a 44% share by 2050.",
+      "kind": "number",
+      "speaker": "Tyson Slocum",
+      "at": "p0018",
+      "quote": "renewables are going to rise to 44% by 2050",
+      "concepts": [
+        "Annual Energy Outlook",
+        "Net Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "State renewable portfolio standards gave wind and solar a foothold when they were not the cheapest option; larger markets then expanded manufacturing and drove costs down.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0020",
+      "quote": "once you got those renewables in with a foothold, you were able to increase more investment and more production capacity",
+      "concepts": [
+        "Renewable Portfolio Standard",
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Three forces reshaped the US power mix by 2022: falling renewable costs, cheap gas from fracking that pushed coal to the margins, and about a decade of flat electricity demand helped by efficiency programs.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0021",
+      "quote": "that's what really helped push coal to the margins",
+      "concepts": [
+        "Coal-Gas Switching",
+        "Hydraulic Fracturing",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Both monopoly states and FERC-regulated markets can add clean energy as long as policy mandates or incentives drive it; neither structure opens the door to renewables by itself.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0026",
+      "quote": "absent those mandates, the market by itself is not opening the door wide enough for renewables",
+      "concepts": [
+        "Vertically Integrated Utility",
+        "Electricity Restructuring",
+        "Renewable Portfolio Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Limiting local communities' right to challenge renewable projects, as New York did by law, is the wrong path; developers should offer more benefits and do more to persuade local people.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0029",
+      "quote": "maybe project developers need to work a little harder at convincing local communities of the merits of their project",
+      "concepts": [
+        "Local Siting Opposition"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In March 2022 a group of large energy and financial firms, including Citi, Morgan Stanley, Vitol, Shell and BP, asked European officials for financial help because margin requirements had risen with prices.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0037",
+      "quote": "sent a letter in early March to EU officials saying that they need financial assistance",
+      "concepts": [
+        "Initial Margin",
+        "Liquidity Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Higher margin requirements in a volatile commodity market are a safeguard, because they force traders to post their own cash, limit leverage and protect clearing houses, so public guarantees would encourage more speculation.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0038",
+      "quote": "It should be more expensive to make these bets as commodity markets are going haywire",
+      "concepts": [
+        "Initial Margin",
+        "Variation Margin",
+        "Central Counterparty"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Shell reported spending $7 billion to cover margin calls in a single recent quarter, according to Slocum in April 2022.",
+      "kind": "number",
+      "speaker": "Tyson Slocum",
+      "at": "p0038",
+      "quote": "they had to spend $7 billion in their most recent reporting quarter just to cover margin calls",
+      "concepts": [
+        "Variation Margin",
+        "Liquidity Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Position limits work like an antitrust rule, because they cap how much of a commodity market one trader can hold; Slocum calls the limits the CFTC adopted after a decade of debate very weak.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0039",
+      "quote": "the CFTC finally imposed some very weak position limits that gives very great deference to the for-profit exchanges",
+      "concepts": [
+        "Speculative Position Limit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The CFTC's last formal review found that about 80% of oil trades were made by automated systems, which Slocum says deepen price swings and then withdraw when margin becomes too costly.",
+      "kind": "number",
+      "speaker": "Tyson Slocum",
+      "at": "p0039",
+      "quote": "80% of all of the trades were being done through automated systems",
+      "concepts": [
+        "Algorithmic Trading",
+        "Liquidity Risk"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "During Winter Storm Uri the Southern Star gas benchmark rose from about $3 to $1,000 within days, and the underlying Platts data showed only two reported trades behind the price.",
+      "kind": "number",
+      "speaker": "Tyson Slocum",
+      "at": "p0042",
+      "quote": "it showed two reported trades that resulted in this $1,000 benchmark",
+      "concepts": [
+        "Daily Gas Index",
+        "Price Index Developer",
+        "Winter Storm Uri"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US gas price indices rest on a small set of voluntarily reported trades, yet they set the legal price for many contracts of utilities and gas suppliers, which makes them open to manipulation.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0044",
+      "quote": "a relatively small subset of voluntarily reported trades determining prices for everyone",
+      "concepts": [
+        "Price Index Developer",
+        "Price Reporting Agency",
+        "Price Formation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Energy Policy Act of 2005 gave FERC authority to run its own electronic gas price system based on actual trades, and as of April 2022 FERC had never used it.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0044",
+      "quote": "explicit authority to set up its own electronic pricing format based upon actual trades",
+      "concepts": [
+        "Price Index Developer",
+        "Price Formation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's scarcity pricing of $9,000/MWh gives an owner of several plants a reason to keep some units offline during a shortage, because bringing enough capacity back would end the high price.",
+      "kind": "mechanism",
+      "speaker": "Tyson Slocum",
+      "at": "p0046",
+      "quote": "if you own more than one generation unit, you had massive financial incentive to keep those units offline",
+      "concepts": [
+        "Scarcity Pricing",
+        "Physical Withholding",
+        "System-Wide Offer Cap"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "NERC did not independently verify the reasons that generators gave for unplanned outages in Winter Storm Uri, so its data cannot show whether repairs were slowed on purpose.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0047",
+      "quote": "NERC is not independently verifying the reasons that generators are giving it for unplanned outages",
+      "concepts": [
+        "Generating Availability Data System",
+        "Physical Withholding",
+        "Winter Storm Uri"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Weatherizing a power plant should be a condition of operating it, not a paid service, because the Federal Power Act treats the power business as affected with the public interest.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0051",
+      "quote": "weatherization of power facilities isn’t optional",
+      "concepts": [
+        "Generator Weatherization",
+        "Regulatory Compact"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "RTO rules change so often, partly because power companies in the stakeholder process rewrite them to protect promised returns, that the complexity now hurts efficiency, affordability and reliability.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0053",
+      "quote": "they want to keep changing the rules based upon the changing market conditions",
+      "concepts": [
+        "RTO Governance"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Asked to choose, Slocum rates markets above monopoly regulation for consumers, citing cost overruns at Georgia Power's nuclear project and the Kemper plant in Mississippi, but says both need better governance.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0056",
+      "quote": "There are massive boondoggles that are saddling ratepayers with just enormous debts for nonperforming assets",
+      "concepts": [
+        "Electricity Restructuring",
+        "Vertically Integrated Utility",
+        "Regulatory Capture"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "NEPOOL, the stakeholder body for the New England power market, does not let the general public even observe the meetings where market rules are debated.",
+      "kind": "fact",
+      "speaker": "Tyson Slocum",
+      "at": "p0060",
+      "quote": "NEPOOL does not allow the general public to even witness, let alone participate in a proceeding",
+      "concepts": [
+        "RTO Governance"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "FERC's Office of Public Participation needs more resources and a rulemaking on intervenor funding before it can help the public take real part in FERC cases.",
+      "kind": "opinion",
+      "speaker": "Tyson Slocum",
+      "at": "p0060",
+      "quote": "they're going to need a rulemaking to flesh out the mechanics of how they can coordinate assistance to the public",
+      "concepts": [
+        "Office of Public Participation",
+        "Intervenor Compensation"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Renewable share of US electricity",
+      "value": "over 20",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0018"
+    },
+    {
+      "metric": "Projected renewable share of US electricity, Energy Information Administration",
+      "value": "44",
+      "unit": "percent",
+      "as_of": "2050",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0018"
+    },
+    {
+      "metric": "Shell's cash for margin calls in one quarter",
+      "value": "7 billion",
+      "unit": "$",
+      "as_of": "2022",
+      "region": null,
+      "speaker": "Tyson Slocum",
+      "at": "p0038"
+    },
+    {
+      "metric": "Share of oil trades made by automated systems in the last CFTC review",
+      "value": "80",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0039"
+    },
+    {
+      "metric": "Southern Star gas benchmark before Winter Storm Uri",
+      "value": "about 3",
+      "unit": "$",
+      "as_of": "2021-02",
+      "region": "Southern Star pipeline",
+      "speaker": "Tyson Slocum",
+      "at": "p0042"
+    },
+    {
+      "metric": "Southern Star gas benchmark at the peak of Winter Storm Uri",
+      "value": "1,000",
+      "unit": "$",
+      "as_of": "2021-02",
+      "region": "Southern Star pipeline",
+      "speaker": "Tyson Slocum",
+      "at": "p0042"
+    },
+    {
+      "metric": "Trades behind the Southern Star peak benchmark",
+      "value": "2",
+      "unit": "reported trades",
+      "as_of": "2021-02",
+      "region": "Southern Star pipeline",
+      "speaker": "Tyson Slocum",
+      "at": "p0042"
+    },
+    {
+      "metric": "ERCOT scarcity price during Winter Storm Uri",
+      "value": "9,000",
+      "unit": "$/MWh",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Tyson Slocum",
+      "at": "p0046"
+    },
+    {
+      "metric": "Dues-paying members of Public Citizen",
+      "value": "over 500,000",
+      "unit": "members",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Tyson Slocum",
+      "at": "p0011"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Fleet owners see scarcity differently",
+      "explanation": "A single-plant owner always wants to run in a shortage. An owner of ten plants may earn more by leaving two offline if that keeps the price at its cap. When you judge scarcity pricing, look at who owns more than one unit.",
+      "speaker": "Tyson Slocum",
+      "at": "p0046"
+    },
+    {
+      "name": "Policy opens the door, markets scale",
+      "explanation": "A mandate or credit gives a costly technology its first customers, and competition then lowers cost. Credit both, and do not expect the second step to occur without the first.",
+      "speaker": "Tyson Slocum",
+      "at": "p0023"
+    },
+    {
+      "name": "Ask how many trades are behind the price",
+      "explanation": "An index is only as sound as the trades reported to it. When liquidity vanishes, a benchmark that binds thousands of contracts may rest on one or two deals.",
+      "speaker": "Tyson Slocum",
+      "at": "p0042"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Building all the transmission that planners call for will remain very difficult even with the expanded federal siting authority of the 2021 infrastructure law.",
+      "speaker": "Tyson Slocum",
+      "at": "p0027",
+      "quote": "it's actually going to continue to be very challenging, even with expanded federal siting authority",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether ERCOT scarcity pricing encourages reliability",
+      "position": "The design rewards long shortages, because owners of several plants gain if some stay offline.",
+      "against": "Bryan Lee and earlier guests on the show, who hold that high prices bring plants online and guide investment",
+      "speaker": "Tyson Slocum",
+      "at": "p0046"
+    },
+    {
+      "topic": "Whether state-backed renewables distort capacity markets",
+      "position": "Slocum rejects the case for price floors on state-supported resources and says the floors only protect fossil plants.",
+      "against": "RTOs and incumbent fossil generators who told FERC that subsidized bids were unfairly low",
+      "speaker": "Tyson Slocum",
+      "at": "p0026"
+    },
+    {
+      "topic": "Aid for commodity traders facing margin calls",
+      "position": "No public guarantees should be given, because margin costs are what keep speculation in check.",
+      "against": "Large trading and energy companies that asked the European Union for support in March 2022",
+      "speaker": "Tyson Slocum",
+      "at": "p0038"
+    }
+  ],
+  "concepts": [
+    "Minimum Offer Price Rule",
+    "Capacity Market",
+    "Annual Energy Outlook",
+    "Net Generation",
+    "Renewable Portfolio Standard",
+    "Learning Rate",
+    "Coal-Gas Switching",
+    "Hydraulic Fracturing",
+    "Load Growth",
+    "Vertically Integrated Utility",
+    "Electricity Restructuring",
+    "Local Siting Opposition",
+    "Backstop Siting Authority",
+    "Initial Margin",
+    "Variation Margin",
+    "Liquidity Risk",
+    "Central Counterparty",
+    "Speculative Position Limit",
+    "Algorithmic Trading",
+    "Daily Gas Index",
+    "Price Index Developer",
+    "Price Reporting Agency",
+    "Price Formation",
+    "Winter Storm Uri",
+    "Scarcity Pricing",
+    "Physical Withholding",
+    "System-Wide Offer Cap",
+    "Generating Availability Data System",
+    "Generator Weatherization",
+    "Regulatory Compact",
+    "RTO Governance",
+    "Regulatory Capture",
+    "Office of Public Participation",
+    "Intervenor Compensation"
+  ],
+  "new_concepts": [
+    {
+      "name": "Algorithmic Trading",
+      "definition": "Trading by automated systems that place orders from programmed rules, often reacting to news and price moves faster than people can.",
+      "aliases": [
+        "automated trading",
+        "algo trading"
+      ]
+    },
+    {
+      "name": "Local Siting Opposition",
+      "definition": "Resistance by residents or local governments to energy projects because of views, noise, land use or other local effects.",
+      "aliases": [
+        "siting opposition"
+      ]
+    },
+    {
+      "name": "Generator Weatherization",
+      "definition": "Physical and staffing measures, such as insulation, windbreaks and heat tracing, that keep a power plant running in extreme cold or heat, often required and inspected under a regulatory standard.",
+      "aliases": [
+        "power plant weatherization",
+        "winterization"
+      ]
+    },
+    {
+      "name": "RTO Governance",
+      "definition": "The rules that set how an RTO's board, stakeholder committees, sector votes and state bodies make decisions and file them at FERC.",
+      "aliases": [
+        "RTO stakeholder governance",
+        "stakeholder process"
+      ]
+    },
+    {
+      "name": "Regulatory Capture",
+      "definition": "The tendency of regulators to favor the companies they oversee over the public.",
+      "aliases": [
+        "captured regulator"
+      ]
+    },
+    {
+      "name": "Office of Public Participation",
+      "definition": "A FERC office authorized in 1978 and set up decades later that does outreach to communities and helps the public take part in FERC proceedings.",
+      "aliases": [
+        "OPP"
+      ]
+    },
+    {
+      "name": "Intervenor Compensation",
+      "definition": "Payment of public interest parties' costs of taking part in regulatory proceedings.",
+      "aliases": [
+        "intervenor funding"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Tyson Slocum",
+      "kind": "person"
+    },
+    {
+      "name": "Bryan Lee",
+      "kind": "person"
+    },
+    {
+      "name": "Public Citizen",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Commodity Futures Trading Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "North American Electric Reliability Corporation",
+      "kind": "organization"
+    },
+    {
+      "name": "New England Power Pool",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Policy Act of 2005",
+      "kind": "law"
+    },
+    {
+      "name": "Natural Gas Act",
+      "kind": "law"
+    },
+    {
+      "name": "Federal Power Act",
+      "kind": "law"
+    },
+    {
+      "name": "Dodd-Frank Act",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "S&P Global Commodity Insights",
+      "kind": "company"
+    },
+    {
+      "name": "Shell plc",
+      "kind": "company"
+    },
+    {
+      "name": "Richard Glick",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "CHANGE Act transmission siting bill",
+      "author": "Senator Ed Markey",
+      "at": "p0032"
+    },
+    {
+      "kind": "other",
+      "title": "Public Citizen letter to the CFTC on margin, position limits and automated trading",
+      "author": "Public Citizen",
+      "at": "p0037"
+    },
+    {
+      "kind": "other",
+      "title": "Public Citizen comments to FERC on natural gas price indices after Winter Storm Uri",
+      "author": "Public Citizen",
+      "at": "p0042"
+    }
+  ],
+  "open_questions": [
+    "Has FERC ever used its 2005 authority to run a gas price system based on actual trades?",
+    "Did anyone later verify the outage causes that generators reported to NERC after Winter Storm Uri?",
+    "Do outage durations during Uri differ between owners of one plant and owners of many?",
+    "Did FERC adopt intervenor funding rules for the Office of Public Participation?",
+    "Has NEPOOL opened its stakeholder meetings to the public or the press since 2022?"
+  ]
+}

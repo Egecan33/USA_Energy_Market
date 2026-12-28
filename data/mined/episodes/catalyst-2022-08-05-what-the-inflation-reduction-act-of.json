@@ -1,0 +1,550 @@
+{
+  "episode_id": "catalyst-2022-08-05-what-the-inflation-reduction-act-of",
+  "one_liner": "Days before the Senate vote, Jesse Jenkins explains why the Inflation Reduction Act would cut about 1 billion tons a year by 2030: it makes clean energy cheap, and leaves permitting and grid buildout as the limits.",
+  "summary": "Recorded on August 4, 2022, before the bill passed, this interview walks through the first REPEAT Project model of the Inflation Reduction Act. Jesse Jenkins of Princeton expects it to cut annual US emissions in 2030 by about 1 billion tons below existing policy, about two-thirds of the gap to the national target. It works by lowering prices, not by mandates. Power brings just over a third of the cuts. The wind and solar credits return to full value for a decade, any zero carbon source can choose a $26/MWh production credit or a 30% investment credit from 2025, and bonuses reward domestic content and energy communities. Projects that miss wage rules receive one-fifth. The model then builds about 129 GW of solar and 31 GW of wind a year in 2031 and 2032, a pace Jenkins calls economically sensible but not guaranteed, because it cannot capture permitting, transmission siting and local consent. On vehicles, sourcing rules will limit who qualifies at first, yet he expects them to pull battery and mineral investment to North America. The $85 carbon capture credit makes many industrial and power retrofits viable, with storage basins as the bottleneck. He finds the $3/kg hydrogen credit too generous late in its life. Buildings bring the smallest cuts. Electrification lifts power demand by nearly 30% in ten years, so the sector has to cut emissions and grow at once.",
+  "why_it_matters": "This is the original forecast against which later results can be scored, made before the 2025 tax law ended much of the wind, solar and vehicle support it assumed. Its lasting lesson is Jenkins's own caveat: subsidies can make projects profitable, but siting, transmission and permitting decide how many are built.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "generation",
+    "demand-load-growth",
+    "transmission-interconnection",
+    "environmental-markets"
+  ],
+  "guests": [
+    {
+      "name": "Jesse Jenkins",
+      "role": "Assistant professor and leader of the REPEAT Project",
+      "org": "Princeton University"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:04",
+      "title": "Where the bill stood",
+      "summary": "Reconciliation rules, the parliamentarian's review and Senator Sinema's revenue concerns before the vote."
+    },
+    {
+      "at": "00:09:45",
+      "title": "The headline emissions result",
+      "summary": "About 1 billion tons a year by 2030, achieved mainly by making clean technology cheaper."
+    },
+    {
+      "at": "00:14:22",
+      "title": "Power sector credits",
+      "summary": "Long, full value credits, technology neutrality from 2025, wage rules and bonuses."
+    },
+    {
+      "at": "00:19:52",
+      "title": "Can the build rate be reached?",
+      "summary": "The model shows record solar and wind additions but cannot see permitting and social limits."
+    },
+    {
+      "at": "00:28:37",
+      "title": "Electric vehicles and supply chains",
+      "summary": "Sourcing rules restrict early eligibility and redirect investment to North America."
+    },
+    {
+      "at": "00:38:11",
+      "title": "Carbon capture",
+      "summary": "An $85 credit brings heavy industry and power plants into range, limited by storage capacity."
+    },
+    {
+      "at": "00:43:33",
+      "title": "Hydrogen and industrial electricity",
+      "summary": "A $3/kg credit that may be too large, with demand arriving mostly after 2030."
+    },
+    {
+      "at": "00:47:45",
+      "title": "Buildings",
+      "summary": "Tax credits, rebates and a green bank with small direct cuts but wider access."
+    },
+    {
+      "at": "00:51:49",
+      "title": "Load growth",
+      "summary": "Vehicles and buildings raise electricity demand by nearly 30% in a decade."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The REPEAT Project estimated in August 2022 that the Inflation Reduction Act would cut annual US greenhouse gas emissions in 2030 by about 1 billion tons below existing policy, closing about two-thirds of the gap to the 50% target.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:09:45",
+      "quote": "cut annual US greenhouse gas emissions in 2030 by an additional one roughly 1 billion metric tons below the current policy baseline",
+      "concepts": [
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Inflation Reduction Act works by lowering the price of clean technology through tax credits, grants and loans, not by mandates, so its effect depends on buyers finding the clean option cheaper.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:11:04",
+      "quote": "it does that work primarily by making clean energy cheap",
+      "concepts": [
+        "Production Tax Credit",
+        "Investment Tax Credit",
+        "Federal Loan Guarantee"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Electricity generation was expected to deliver just over a third of the bill's emissions cuts, about 360 million tons a year with an uncertainty of roughly 100 million tons either way.",
+      "kind": "forecast",
+      "speaker": "Jesse Jenkins",
+      "at": "00:14:22",
+      "quote": "about 360 million tons, um, you know, plus or minus 100 million tons",
+      "concepts": [
+        "Onshore Wind Power",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "From 2025 the bill replaces the wind and solar credits with technology-neutral ones: any zero carbon generator can choose either 30% of its investment cost or $26/MWh, adjusted for inflation, for its first ten years.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:15:33",
+      "quote": "those credits give way to a simpler new technology neutral set of credits for all carbon free electricity generation technologies",
+      "concepts": [
+        "Technology-Neutral Clean Electricity Credit",
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A project that does not meet prevailing wage rules receives only one-fifth of the value of the Inflation Reduction Act tax credits, which makes compliance almost essential.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:44",
+      "quote": "you only get uh one-fifth of the value of all of these credits",
+      "concepts": [
+        "Prevailing Wage and Apprenticeship Requirement",
+        "Five-Times Credit Multiplier"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Two stacking bonuses, for domestic content and for siting in an energy community, each add 10 percentage points to the investment credit or about $2.60/MWh to the production credit, so an investment credit can reach 50%.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:17:44",
+      "quote": "increase the value of the production tax credit by 10% each, so $2.60 of additional subsidy per megawatt-hour",
+      "concepts": [
+        "Domestic Content Bonus",
+        "Energy Community Bonus"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Ten years of stable credits may matter as much as their size, because earlier wind and solar credits expired and returned year by year, which kept businesses from planning investment.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:28:37",
+      "quote": "never had 10 years of stability in recent memory for any of these tax credits",
+      "concepts": [
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The REPEAT model covers cost, land availability, hourly variability and transmission cost, but not permitting time or local opposition, so its build rates show what would be profitable, not what will happen.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:07",
+      "quote": "a bunch of other non-cost-related barriers will also have to be addressed",
+      "concepts": [
+        "Capacity Expansion Model",
+        "Interregional Transmission Planning"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Before the Inflation Reduction Act a battery could claim the investment tax credit only if it was attached to solar or wind; the bill makes standalone storage eligible.",
+      "kind": "fact",
+      "speaker": "Shayle Kann",
+      "at": "00:26:17",
+      "quote": "the only way to get the investment tax credit was to attach it to solar or wind. Now you can build it on its own",
+      "concepts": [
+        "Standalone Storage",
+        "Investment Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The consumer vehicle credit required that 40% of battery mineral value come from trade partners, rising to 80% by 2027, and barred material from China and other countries of concern from 2025, so many models would not qualify at first.",
+      "kind": "fact",
+      "speaker": "Jesse Jenkins",
+      "at": "00:32:44",
+      "quote": "the requirement starts at 40% and ramps up to 80% by 2027",
+      "concepts": [
+        "Covered Nation",
+        "Applicable Critical Mineral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery factories would receive about $35/kWh for cells and $10/kWh for modules, about $45/kWh for a pack, or roughly 30% of the cost of an assembled pack in 2022.",
+      "kind": "number",
+      "speaker": "Jesse Jenkins",
+      "at": "00:36:02",
+      "quote": "about 30% of the cost of an assembled battery pack",
+      "concepts": [
+        "Applicable Critical Mineral"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Raising the carbon capture credit from $50 to $85 a ton moves capture from a few very pure CO2 streams, such as ethanol and ammonia plants, to many cement, steel, refining and power sites near good storage.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:39:24",
+      "quote": "none of those really pencil out at $50 a ton. They do in many locations at $85 a ton",
+      "concepts": [
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "CO2 injection capacity, not the credit, would limit US carbon capture by 2030: the REPEAT model hit its own cap of 200 million tons a year and wanted to build more.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:41:25",
+      "quote": "the development of CO2 injection and storage basins will be a rate limiting factor here",
+      "concepts": [
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The $3/kg clean hydrogen credit was more generous than needed in later years, because production costs should fall sharply over the decade while the credit stays flat through 2032.",
+      "kind": "opinion",
+      "speaker": "Jesse Jenkins",
+      "at": "00:44:39",
+      "quote": "if it still takes three dollars a kilogram to subsidize green hydrogen in 2032, we've done something very wrong",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Because the bill subsidizes every clean option for heavy industry at once, it does not settle the contest between carbon capture, hydrogen and electrification; the choice still depends on pipelines, storage and power prices at each site.",
+      "kind": "mechanism",
+      "speaker": "Shayle Kann",
+      "at": "00:42:31",
+      "quote": "it just makes all of it look more attractive",
+      "concepts": [
+        "Carbon Capture and Storage",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power has to do two jobs in decarbonization: cut its own emissions faster than any other sector and grow quickly enough to supply electric vehicles and buildings.",
+      "kind": "mechanism",
+      "speaker": "Jesse Jenkins",
+      "at": "00:52:49",
+      "quote": "It has to not only cut emissions faster and deeper than any other sector, but it also has to rapidly scale up",
+      "concepts": [
+        "Electrification",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Additional annual US emissions cut in 2030 from the Inflation Reduction Act",
+      "value": "roughly 1",
+      "unit": "billion metric tons",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:09:45"
+    },
+    {
+      "metric": "Production tax credit at full value",
+      "value": "26",
+      "unit": "$/MWh",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:36"
+    },
+    {
+      "metric": "Investment tax credit at full value",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:16:36"
+    },
+    {
+      "metric": "Modeled annual solar additions, average of 2031 and 2032",
+      "value": "129",
+      "unit": "GW per year",
+      "as_of": "2032",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:21:01"
+    },
+    {
+      "metric": "Modeled annual wind additions, average of 2031 and 2032",
+      "value": "31",
+      "unit": "GW per year",
+      "as_of": "2032",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:21:01"
+    },
+    {
+      "metric": "Total generating capacity added in one year, for comparison",
+      "value": "a little under 30",
+      "unit": "GW",
+      "as_of": "2020",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:19:52"
+    },
+    {
+      "metric": "Investment in energy communities supported by the bill",
+      "value": "at least 200",
+      "unit": "$ billion",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:19:52"
+    },
+    {
+      "metric": "Carbon capture credit for point sources",
+      "value": "85",
+      "unit": "$/ton",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:38:11"
+    },
+    {
+      "metric": "Direct air capture credit",
+      "value": "180",
+      "unit": "$/ton",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Shayle Kann",
+      "at": "00:38:11"
+    },
+    {
+      "metric": "Industrial carbon capture expected by 2030, Rhodium Group estimate",
+      "value": "on the order of 110",
+      "unit": "million tons per year",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:39:24"
+    },
+    {
+      "metric": "Clean hydrogen credit",
+      "value": "3",
+      "unit": "$/kg",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:43:33"
+    },
+    {
+      "metric": "Greenhouse Gas Reduction Fund",
+      "value": "27",
+      "unit": "$ billion",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:49:48"
+    },
+    {
+      "metric": "Growth in electricity demand over the next decade in the model",
+      "value": "about 29",
+      "unit": "percent",
+      "as_of": "2032",
+      "region": "United States",
+      "speaker": "Jesse Jenkins",
+      "at": "00:51:49"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Necessary but not sufficient subsidies",
+      "explanation": "A cost model shows what investors would want to build. Treat its output as demand for permits, lines and labor, then ask which of those is scarcest, because that sets the actual build rate.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:24:07"
+    },
+    {
+      "name": "Clean options compete with each other",
+      "explanation": "When policy cheapens every clean route at once, the question for a site stops being clean or dirty and becomes which clean route fits its pipelines, storage, power price and hours of operation.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:43:33"
+    },
+    {
+      "name": "Early subsidy buys the learning curve",
+      "explanation": "Support in the first decade is judged by how far it lowers unit cost for the decades when demand arrives, not by the tons delivered now. By the same test, the support should shrink as costs fall.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:46:40"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US solar additions would average about 129 GW a year and wind about 31 GW a year in 2031 and 2032 if the Inflation Reduction Act passed, according to the REPEAT model.",
+      "speaker": "Shayle Kann",
+      "at": "00:21:01",
+      "quote": "129 gigawatts of solar, 31 gigawatts of wind, 13 gigawatts of new natural gas combustion with carbon capture",
+      "deadline": "2032-12-31"
+    },
+    {
+      "text": "US electricity demand would grow by about 28% to 30% over the decade after 2022, mainly from vehicles and then buildings.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:51:49",
+      "quote": "electricity demand grows by about 29%",
+      "deadline": "2032-12-31"
+    },
+    {
+      "text": "The bill would not materially change US electric vehicle sales in the three years after 2022, because supply was the limit.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:35:02",
+      "quote": "no material impact of this bill on near-term sales volumes",
+      "deadline": "2025-12-31"
+    },
+    {
+      "text": "Most new investment in the electric vehicle supply chain would move to North America and countries with US trade agreements.",
+      "speaker": "Jesse Jenkins",
+      "at": "00:35:02",
+      "quote": "a vast majority of that investment is going to go into the United States, North America, and other free trade agreement countries",
+      "deadline": "2032"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Vehicle sourcing rules",
+      "position": "The rules are hard to meet at first, but supply is the limit on sales anyway, and over time they will redirect investment to North America.",
+      "against": "Automakers and Senator Stabenow, who argued that the requirements would leave few vehicles eligible",
+      "speaker": "Jesse Jenkins",
+      "at": "00:34:01"
+    },
+    {
+      "topic": "Size of the hydrogen credit",
+      "position": "A flat $3/kg through 2032 is too generous once costs fall and may need to be reduced.",
+      "against": "The Senate bill's design of the clean hydrogen production credit",
+      "speaker": "Jesse Jenkins",
+      "at": "00:44:39"
+    }
+  ],
+  "concepts": [
+    "Production Tax Credit",
+    "Investment Tax Credit",
+    "Technology-Neutral Clean Electricity Credit",
+    "Prevailing Wage and Apprenticeship Requirement",
+    "Five-Times Credit Multiplier",
+    "Domestic Content Bonus",
+    "Energy Community Bonus",
+    "Federal Loan Guarantee",
+    "Onshore Wind Power",
+    "Load Growth",
+    "Capacity Expansion Model",
+    "Interregional Transmission Planning",
+    "Standalone Storage",
+    "Covered Nation",
+    "Applicable Critical Mineral",
+    "Carbon Capture and Storage",
+    "Learning Rate",
+    "Electrification"
+  ],
+  "new_concepts": [
+    {
+      "name": "Permitting Reform",
+      "definition": "Changes to federal and state review rules meant to shorten approval times for energy infrastructure such as transmission lines, pipelines and power plants.",
+      "aliases": [
+        "permitting overhaul"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Clean Hydrogen Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Carbon Oxide Sequestration Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Advanced Manufacturing Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Clean Electricity Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Princeton ZERO Lab",
+      "kind": "organization"
+    },
+    {
+      "name": "REPEAT Project",
+      "kind": "organization"
+    },
+    {
+      "name": "Rhodium Group",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Jesse Jenkins",
+      "kind": "person"
+    },
+    {
+      "name": "Shayle Kann",
+      "kind": "person"
+    },
+    {
+      "name": "Joe Manchin",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "REPEAT Project preliminary report on the Inflation Reduction Act of 2022",
+      "author": "Jesse Jenkins and coauthors, REPEAT Project",
+      "at": "00:04:04"
+    },
+    {
+      "kind": "report",
+      "title": "Net-Zero America",
+      "author": "Princeton University",
+      "at": "00:40:24"
+    },
+    {
+      "kind": "report",
+      "title": "Rhodium Group analysis of the 45Q credit for industrial carbon capture",
+      "author": "Rhodium Group",
+      "at": "00:39:24"
+    }
+  ],
+  "open_questions": [
+    "How far did actual solar and wind additions fall short of the modeled path, and how much was due to permitting instead of cost?",
+    "How much of the forecast emissions cut remains after the 2025 changes to wind, solar and vehicle credits?",
+    "Who gained first access to CO2 storage capacity, power plants or heavy industry?",
+    "Load growth did arrive, but from data centers. How does that change the emissions result compared with electrified cars and buildings?"
+  ]
+}

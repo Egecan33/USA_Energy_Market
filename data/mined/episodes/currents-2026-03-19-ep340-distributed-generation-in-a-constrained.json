@@ -1,0 +1,550 @@
+{
+  "episode_id": "currents-2026-03-19-ep340-distributed-generation-in-a-constrained",
+  "one_liner": "Dispatch Energy CEO Rich Dovere says distributed generation is worth more as transmission tightens, but its returns depend on management skill and owners' money at risk, not on scale, tax credits or optimistic models.",
+  "summary": "Rich Dovere, who built C2 Energy Capital and sold it to EDPR in 2021, now runs Dispatch Energy, which invests in power projects under $100 million each. He says power at the point of consumption is a better answer than new transmission in many places, and that the sector's fundamentals do not depend on tax credits. He calls the Inflation Reduction Act badly written and the 2025 reconciliation bill an overreaction, and doubts that the credits are gone for good. Interconnection that once took 45 to 60 days now takes two to four years, partly because small projects wait in the same line as gigawatt requests. Tariffs and foreign-entity rules cannot be squared with cheap power. For capital, the easiest target is buying platforms with operating assets and good people, because the sector overheated and many owners are leaving. He warns that financial investors who write a preferred equity check and leave the same managers in place will fail again. Distributed projects looked better than utility-scale ones at project level, yet the premium was lost at platform level. Storage is a huge technical fit, but at his earlier firm it took about 90% of customer talks for 10% to 20% of the value, so he stopped selling it. Fuel cells interest him more: Dispatch has just switched on a 4 MW unit in Bridgeport, Connecticut, and he points to a 30% credit for them in the reconciliation bill. He closes by calling the IRA a transfer from taxpayers to a small group of developers, himself included, and by arguing that property tax is the community benefit the sector fails to explain.",
+  "why_it_matters": "It is a rare admission from a beneficiary that IRA value went into development fees on projects that would have been built anyway, and it gives a clear reason why distributed platforms failed while small shops made money. Dovere is buying those platforms, so his view of the sector's faults also supports his own strategy.",
+  "signal": 3,
+  "pillars": [
+    "project-finance-development",
+    "generation",
+    "federal-policy-tax",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Rich Dovere",
+      "role": "CEO",
+      "org": "Dispatch Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:04",
+      "title": "From C2 to Dispatch",
+      "summary": "Dovere built the C2 distributed platform, sold it to EDPR in 2021 and later started Dispatch."
+    },
+    {
+      "at": "00:03:29",
+      "title": "Where to invest",
+      "summary": "Commercial solar under 20 MW, fuel cells and combined heat and power, in projects below $100 million."
+    },
+    {
+      "at": "00:06:35",
+      "title": "Life after the tax credits",
+      "summary": "The firm kept its strategy through the reconciliation bill because demand for power, not credits, drives the thesis."
+    },
+    {
+      "at": "00:08:38",
+      "title": "Data centers and power at the load",
+      "summary": "Dispatch does not chase data centers, which it finds crowded, but sees policy moving toward generation at the point of use."
+    },
+    {
+      "at": "00:12:11",
+      "title": "Interconnection delays",
+      "summary": "Timelines went from weeks to years; Dovere blames complexity more than bad faith and expects slow progress."
+    },
+    {
+      "at": "00:15:27",
+      "title": "Tariffs, foreign-entity rules and cost",
+      "summary": "Trade limits and low-cost power are incompatible goals."
+    },
+    {
+      "at": "00:16:28",
+      "title": "Buying platforms",
+      "summary": "The best use of capital is platforms with operating assets and good people, run by managers with their own money in."
+    },
+    {
+      "at": "00:22:17",
+      "title": "Technology and storage",
+      "summary": "Automation helps staff productivity; storage is technically strong but commercially distracting."
+    },
+    {
+      "at": "00:26:38",
+      "title": "Fuel cells and the end of credits",
+      "summary": "A first fuel cell project is running, and removing solar and wind credits will push power prices up."
+    },
+    {
+      "at": "00:28:52",
+      "title": "Two misconceptions",
+      "summary": "Investors think anyone can do distributed generation, and communities do not see the property tax benefit."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Dispatch Energy targets what it calls middle-market power infrastructure: transactions with individual project sizes below $100 million.",
+      "kind": "fact",
+      "speaker": "Rich Dovere",
+      "at": "00:03:29",
+      "quote": "we're focused on transactions that are sub 100 million individual project sizes",
+      "concepts": [
+        "Distributed Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas-powered distributed equipment such as fuel cells and combined heat and power was disregarded in the ESG era and is now a growth area for distributed generation investors.",
+      "kind": "opinion",
+      "speaker": "Rich Dovere",
+      "at": "00:03:29",
+      "quote": "sort of disregarded in the the I'll call it the ESG era is our work at fuel cells",
+      "concepts": [
+        "Distributed Generation",
+        "Behind-the-Meter Gas Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dovere thinks the Inflation Reduction Act was not well written, that the 2025 reconciliation bill overreacted to it, and that the end of solar and wind tax credits may not be permanent.",
+      "kind": "opinion",
+      "speaker": "Rich Dovere",
+      "at": "00:06:35",
+      "quote": "I think that the IRA was not particularly well written. And I think that the reconciliation bill is an overreaction",
+      "concepts": [
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Where building transmission is hard, a distributed resource can serve the same need at much lower cost, so utilities, state commissions and the federal government will design more incentives around that substitution.",
+      "kind": "forecast",
+      "speaker": "Rich Dovere",
+      "at": "00:11:10",
+      "quote": "if you could put a distributed solution in place, it's probably going to be a lot less expensive",
+      "concepts": [
+        "Non-Wires Alternative",
+        "Distributed Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long fixed-price power contracts of $25 to $35/MWh with hyperscalers and large companies proved poor bargains for sellers because revenue was fixed for 10 to 20 years while operating costs rose after Covid faster than the escalators in their models.",
+      "kind": "mechanism",
+      "speaker": "Rich Dovere",
+      "at": "00:09:46",
+      "quote": "what good is a $30 PPA fixing your cost fixing your revenue for 10, 15 years, 20 years when you've got inflationary escalators built into your model",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnection for Dovere's distributed projects once took 45 to 60 days; it now takes two to four years in markets where large projects also want to connect.",
+      "kind": "number",
+      "speaker": "Rich Dovere",
+      "at": "00:13:17",
+      "quote": "we're we're seeing two, three, four-year timelines in markets and areas where people want to put gigawatts online",
+      "concepts": [
+        "Interconnection Queue",
+        "Generator Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Small projects of 5 to 15 MW are delayed by the queue as a whole, since each connects alongside hundreds of others and utilities need real study to do it safely; Dovere does not see bad faith.",
+      "kind": "mechanism",
+      "speaker": "Rich Dovere",
+      "at": "00:13:17",
+      "quote": "our five, ten, fifteen megawatt projects that we want to be putting on there going online with 500 others",
+      "concepts": [
+        "Interconnection Queue",
+        "Distributed Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A policy that asks for low-cost power while adding tariffs and foreign-entity rules contradicts itself, because those rules make equipment both costlier and less certain.",
+      "kind": "opinion",
+      "speaker": "Rich Dovere",
+      "at": "00:15:27",
+      "quote": "You can't say that you want low-cost power and impose tariffs and fiak",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Tariff Stacking"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In early 2026 the easiest way to put capital to work in US distributed generation was to buy platforms with operating assets and good people, since many were for sale after the sector overheated.",
+      "kind": "opinion",
+      "speaker": "Rich Dovere",
+      "at": "00:16:28",
+      "quote": "the easiest place for us to look at deploying capital is in acquiring platforms that have operating assets and good people and development",
+      "concepts": [
+        "Distributed Generation",
+        "Development Pipeline"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Preferred equity investors who keep the same distributed generation management team after it failed to deliver on the tens or hundreds of millions already invested are walking into a trap, because the right management team decides the outcome.",
+      "kind": "opinion",
+      "speaker": "Rich Dovere",
+      "at": "00:17:34",
+      "quote": "write a check for a pref investment and then sit back and say, okay, well, this management team can do it",
+      "concepts": [
+        "Preferred Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The model of paying $5,000 to $10,000 for a land option covering hundreds of megawatts and reselling it for a penny or two a watt has failed and is part of why platforms are leaving the market.",
+      "kind": "opinion",
+      "speaker": "Rich Dovere",
+      "at": "00:18:38",
+      "quote": "five, ten thousand dollars to secure a land option and then turning, you know, for hundreds of megawatts and then turning it around",
+      "concepts": [
+        "Development Pipeline",
+        "Developer Fee"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some buyers still value distributed projects on published price curves that show power at $500/MWh in year 15; Dovere's advice is to sell to them rather than bid against them.",
+      "kind": "opinion",
+      "speaker": "Rich Dovere",
+      "at": "00:19:43",
+      "quote": "power prices are gonna be $500 a megawatt-hour. So let's let's value it against that",
+      "concepts": [
+        "Forward Curve",
+        "Merchant Tail"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bids for distributed platforms differ by who carries the risk: teams with their own money in lose auctions to teams paid for growth or short-term profit.",
+      "kind": "mechanism",
+      "speaker": "Rich Dovere",
+      "at": "00:21:04",
+      "quote": "management that has incentives around growth or short-term profitability, those are the bids that we lose to",
+      "concepts": [
+        "Sponsor Equity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dovere stopped selling storage to commercial customers at an earlier firm because it took about 90% of the conversation and made up 10% to 20% of the value.",
+      "kind": "number",
+      "speaker": "Rich Dovere",
+      "at": "00:25:37",
+      "quote": "it was you know 10 to 20% of the value",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Dispatch Energy switched on its first fuel cell project, a 4 MW unit in Bridgeport, Connecticut, and Dovere says the reconciliation bill includes a new lasting 30% tax credit for fuel cells.",
+      "kind": "fact",
+      "speaker": "Rich Dovere",
+      "at": "00:26:38",
+      "quote": "there's also a new perpetual tax credit for fuel cells at 30%",
+      "concepts": [
+        "Investment Tax Credit",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Removing 30% to 40% investment tax credits will raise power prices, because the missing money must come either from lower construction cost or from higher contract prices.",
+      "kind": "mechanism",
+      "speaker": "Rich Dovere",
+      "at": "00:27:43",
+      "quote": "getting rid of those ITCs will definitely have an impact on power prices going up",
+      "concepts": [
+        "Investment Tax Credit",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Dovere, who says he benefited, calls the Inflation Reduction Act in many ways a transfer of wealth from taxpayers to a small group of developers, whose fees rose on generation that was already planned.",
+      "kind": "opinion",
+      "speaker": "Rich Dovere",
+      "at": "00:27:43",
+      "quote": "direct transfer of taxpayer farms from the taxpayer to a small group of developers",
+      "concepts": [
+        "Developer Fee",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Distributed generation showed higher project-level returns than utility-scale, but the premium was quickly eaten up at platform level, while some small shops building 20 to 40 MW created lasting wealth.",
+      "kind": "mechanism",
+      "speaker": "Rich Dovere",
+      "at": "00:29:58",
+      "quote": "Distributed generation was a premium return over utility scale",
+      "concepts": [
+        "Distributed Generation",
+        "Unlevered Internal Rate of Return"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Customers of distributed projects built at C2 now save 40% to 50% against what they would otherwise pay, not just 10%, because they locked in low power prices when interest rates were low.",
+      "kind": "number",
+      "speaker": "Rich Dovere",
+      "at": "00:33:12",
+      "quote": "It's a 40% savings, a 50% savings versus what those customers would otherwise be paid",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Upper limit of Dispatch Energy's individual project size",
+      "value": "under 100",
+      "unit": "$ million",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:03:29"
+    },
+    {
+      "metric": "Commercial and industrial solar project size of interest",
+      "value": "under 20",
+      "unit": "MW",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:03:29"
+    },
+    {
+      "metric": "Earlier hyperscaler and corporate PPA bids",
+      "value": "25 or 35",
+      "unit": "$/MWh",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:09:46"
+    },
+    {
+      "metric": "Past interconnection time for a distributed project",
+      "value": "45 to 60",
+      "unit": "days",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:13:17"
+    },
+    {
+      "metric": "Current interconnection time for a distributed project",
+      "value": "2 to 4",
+      "unit": "years",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:13:17"
+    },
+    {
+      "metric": "Cost of a land option on a speculative project of hundreds of megawatts",
+      "value": "5,000 to 10,000",
+      "unit": "$",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:18:38"
+    },
+    {
+      "metric": "Share of commercial customer talks taken up by storage",
+      "value": "about 90",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:25:37"
+    },
+    {
+      "metric": "Storage share of deal value in those talks",
+      "value": "10 to 20",
+      "unit": "percent",
+      "as_of": null,
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:25:37"
+    },
+    {
+      "metric": "Size of Dispatch Energy's first fuel cell project",
+      "value": "4",
+      "unit": "MW",
+      "as_of": "2026-03",
+      "region": "Bridgeport, Connecticut",
+      "speaker": "Rich Dovere",
+      "at": "00:26:38"
+    },
+    {
+      "metric": "Tax credit for fuel cells in the reconciliation bill",
+      "value": "30",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:26:38"
+    },
+    {
+      "metric": "Customer savings on older distributed solar contracts",
+      "value": "40 to 50",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "United States",
+      "speaker": "Rich Dovere",
+      "at": "00:33:12"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Project returns are not platform returns",
+      "explanation": "A set of small projects can each beat utility-scale returns while the company that builds them loses money. Judge a platform after overhead, staff and failed development, not by its project models.",
+      "speaker": "Rich Dovere",
+      "at": "00:29:58"
+    },
+    {
+      "name": "Follow the skin in the game",
+      "explanation": "Compare bids by asking who loses money if the forecast is wrong. Dovere's team, with its own money in, loses to bidders whose managers are paid for growth or short-term profit, so a lost auction does not by itself show a bad valuation.",
+      "speaker": "Rich Dovere",
+      "at": "00:21:04"
+    },
+    {
+      "name": "Share of talk against share of value",
+      "explanation": "Drop a product when it takes most of the sales conversation and gives a small part of the value, even if it is technically strong.",
+      "speaker": "Rich Dovere",
+      "at": "00:25:37"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Policy makers will create stronger incentives for distributed generation as a substitute for new transmission.",
+      "speaker": "Rich Dovere",
+      "at": "00:11:10",
+      "quote": "you're gonna see a lot more thought and sophistication going into that type of policy design",
+      "deadline": null
+    },
+    {
+      "text": "Ending the investment tax credits for solar and wind will push power prices up.",
+      "speaker": "Rich Dovere",
+      "at": "00:27:43",
+      "quote": "getting rid of those ITCs will definitely have an impact on power prices going up",
+      "deadline": null
+    },
+    {
+      "text": "Building the grid's technical ability to absorb distributed projects will take several decades.",
+      "speaker": "Rich Dovere",
+      "at": "00:14:23",
+      "quote": "I think that this is a multi-decade endeavor",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Who can run distributed generation",
+      "position": "Running a distributed platform takes a different set of skills, and more scale does not bring larger returns by itself.",
+      "against": "Financial investors who believe anybody can do it with enough capital",
+      "speaker": "Rich Dovere",
+      "at": "00:29:58"
+    },
+    {
+      "topic": "What the IRA achieved",
+      "position": "The credits often made planned projects more profitable for a small group rather than adding essential generation.",
+      "against": "The clean energy industry's usual defense of the IRA",
+      "speaker": "Rich Dovere",
+      "at": "00:27:43"
+    },
+    {
+      "topic": "Community impact of solar",
+      "position": "Solar does not lower property values or harm watersheds, and its property tax pays for teachers, classrooms and roads.",
+      "against": "Local opponents of solar projects",
+      "speaker": "Rich Dovere",
+      "at": "00:32:03"
+    }
+  ],
+  "concepts": [
+    "Distributed Generation",
+    "Behind-the-Meter Gas Generation",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Solar",
+    "Behind-the-Meter Storage",
+    "Investment Tax Credit",
+    "Non-Wires Alternative",
+    "Power Purchase Agreement",
+    "Interconnection Queue",
+    "Generator Interconnection",
+    "Prohibited Foreign Entity",
+    "Tariff Stacking",
+    "Development Pipeline",
+    "Preferred Equity",
+    "Developer Fee",
+    "Forward Curve",
+    "Merchant Tail",
+    "Sponsor Equity",
+    "Unlevered Internal Rate of Return"
+  ],
+  "new_concepts": [
+    {
+      "name": "Distributed Generation",
+      "definition": "Power generation built at or near the point of use, usually in projects of a few kilowatts to about 20 MW, such as commercial solar, fuel cells and combined heat and power.",
+      "aliases": [
+        "DG",
+        "distributed gen"
+      ]
+    },
+    {
+      "name": "Non-Wires Alternative",
+      "definition": "A distributed resource or demand-side program used in place of, or to delay, a transmission or distribution line upgrade.",
+      "aliases": [
+        "non-wire alternative",
+        "NWA"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Dispatch Energy",
+      "kind": "company"
+    },
+    {
+      "name": "C2 Energy Capital",
+      "kind": "company"
+    },
+    {
+      "name": "EDP Renewables",
+      "kind": "company"
+    },
+    {
+      "name": "Norton Rose Fulbright",
+      "kind": "company"
+    },
+    {
+      "name": "Rich Dovere",
+      "kind": "person"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Google-Intersect Acquisition",
+      "kind": "event"
+    }
+  ],
+  "references": [
+    {
+      "kind": "book",
+      "title": "Breakneck",
+      "author": "Dan Wang",
+      "at": "00:15:27"
+    }
+  ],
+  "open_questions": [
+    "How much of the gap between project returns and platform returns in distributed generation came from overhead, and how much from failed development?",
+    "Which utilities or commissions already pay distributed projects for avoided transmission, and at what rate?",
+    "Do small projects get a separate and faster interconnection path in any market that also has gigawatt requests?",
+    "How would power prices split the loss of a 30% to 40% credit between construction cost and contract price?"
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "episode_id": "open-circuit-2025-07-07-no-solar-didnt-collapse-spain-s",
+  "one_liner": "The April 2025 Iberian blackout was a system management failure: solar oscillations started it, but gas plants missed their voltage duty and Spain had 30 GW of solar with almost no batteries or interconnection.",
+  "summary": "The Open Circuit hosts and Laurent Segalen and Gerard Reid of Redefining Energy discuss the April 28, 2025 blackout, using the report from grid operator Red Electrica. By that account a solar plant sent oscillations through the grid, which should have been manageable, and conventional plants paid to control voltage added to it instead. The collapse took 27 seconds and cut power to 47 million people. Segalen points to structure: Spain added 30 GW of solar in ten years with hardly any batteries or links to the continent, and its 30 GW of gas plants run at about 25% load factor on imported gas, so owners do the minimum and press for more money. Iberdrola blamed the operator in a counter report, and he expects more such reports because insurers will seek someone to charge. Jigar Shah compares the operator to a conductor who failed the orchestra. He adds that operators are trained for a grid built on inertia, that inverters were long barred from giving voltage support, and that operators lack real-time solar data. Reid's contrast is Britain, where the loss of a 1.4 GW interconnector caused no blackout because batteries responded. Everyone expects the scientific finding to take until about 2026. The second half turns to security. Drawing on Carlyle's work and the petrostate and electrostate framing, the guests say Europe is electrifying for independence rather than climate. Shah wants Europe to pay more for solar panels from outside China, Reid would concede solar and cooperate on batteries, and Segalen says most of the value in European projects is already local.",
+  "why_it_matters": "US readers get an early, structured account of a blackout that was used at once as an argument against renewables. The transferable lesson concerns voltage duties and incentives: a generator paid to provide a service, running few hours at thin margins, may not deliver it. The discussion rests on a preliminary operator report that its own participants call political, and most speakers invest in or advocate for clean energy, so treat the causes as provisional.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "grid-fundamentals",
+    "storage-flexibility",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Laurent Segalen",
+      "role": "Founder; co-host of Redefining Energy",
+      "org": "Megawatt-X"
+    },
+    {
+      "name": "Gerard Reid",
+      "role": "Founding partner; co-host of Redefining Energy",
+      "org": "Alexa Capital"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:33",
+      "title": "The blackout and the first blame",
+      "summary": "Commentators and the US energy secretary blamed solar before any official report existed."
+    },
+    {
+      "at": "00:07:01",
+      "title": "A fragile system on a normal day",
+      "summary": "No weather event was involved; Spain had much solar, few batteries and weak links to the continent."
+    },
+    {
+      "at": "00:09:02",
+      "title": "What the operator's report says",
+      "summary": "Solar oscillations came first, then conventional plants failed to absorb excess voltage."
+    },
+    {
+      "at": "00:11:59",
+      "title": "Inverters, data and batteries",
+      "summary": "Old standards barred inverters from giving grid support, and operators lack real-time solar data."
+    },
+    {
+      "at": "00:13:21",
+      "title": "Who pays and who blames",
+      "summary": "Utilities and the operator publish competing reports because liability follows blame."
+    },
+    {
+      "at": "00:18:24",
+      "title": "The conductor and the gas fleet",
+      "summary": "Shah blames the system operator; Segalen explains the poor economics of rarely used gas plants."
+    },
+    {
+      "at": "00:21:24",
+      "title": "Lessons from North America",
+      "summary": "Hamilton reviews 2003, the 2017 eclipse and ERCOT's lower blackout risk."
+    },
+    {
+      "at": "00:26:43",
+      "title": "What should change",
+      "summary": "Better data, batteries, software, planning and enforcement of voltage duties."
+    },
+    {
+      "at": "00:32:33",
+      "title": "Security replaces climate as Europe's motive",
+      "summary": "Carlyle's report and the petrostate and electrostate split frame European energy independence."
+    },
+    {
+      "at": "00:51:34",
+      "title": "How much to rely on China",
+      "summary": "The speakers split over paying more for diversified solar supply and over how to compete in batteries."
+    }
+  ],
+  "claims": [
+    {
+      "text": "According to the grid operator's report, the April 2025 Iberian blackout began with oscillations from a solar plant, after which conventional plants paid to stabilize the grid added voltage instead of absorbing it, and the system fell in 27 seconds.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:09:02",
+      "quote": "instead of absorbing excess voltage they pumped more in",
+      "concepts": ["Overvoltage Collapse", "Reactive Power", "Cascading Outage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spain installed about 30 GW of solar in ten years with hardly any batteries and hardly any interconnection to the rest of Europe, which left the system more fragile.",
+      "kind": "mechanism",
+      "speaker": "Laurent Segalen",
+      "at": "00:07:01",
+      "quote": "Spain has installed 30 gig of solar in the past 10 years and there's hardly any batteries",
+      "concepts": ["Battery Energy Storage System", "Grid Resilience", "Inverter-Based Resource"],
+      "confidence": "high"
+    },
+    {
+      "text": "The Iberian blackout differed from South Australia in 2016 and Texas in 2021 because no extreme weather was involved, which points to structure and management as causes.",
+      "kind": "fact",
+      "speaker": "Laurent Segalen",
+      "at": "00:07:01",
+      "quote": "there was no weather event",
+      "concepts": ["Operating Reliability", "Cascading Outage"],
+      "confidence": "high"
+    },
+    {
+      "text": "Red Electrica's report on the April 2025 blackout describes a series of disturbances it calls manageable one by one and accepts no responsibility, so Hamilton finds the real cause hard to extract from it.",
+      "kind": "opinion",
+      "speaker": "Katherine Hamilton",
+      "at": "00:10:15",
+      "quote": "according to Red Electric's report, they were completely not responsible",
+      "concepts": ["Cascading Outage", "Operating Reliability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Inverter-based plants can supply voltage and frequency support, but older interconnection standards barred them from doing so, and many inverters installed before the recent IEEE 1547 update still lack the function.",
+      "kind": "mechanism",
+      "speaker": "Jigar Shah",
+      "at": "00:11:59",
+      "quote": "It's not that inverterbased systems can't provide um some of this VAR support or frequency support or other things. is that they're banned from doing that.",
+      "concepts": ["Inverter-Based Resource", "Reactive Power", "Grid-Forming Inverter"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Most independent system operators do not receive the same real-time data from solar plants that they get from thermal plants, which limits their ability to curtail or redispatch during a disturbance.",
+      "kind": "fact",
+      "speaker": "Jigar Shah",
+      "at": "00:11:59",
+      "quote": "most of the independent system operators don't get the real-time data on solar projects that they have from thermal projects",
+      "concepts": ["Inverter-Based Resource", "Independent System Operator"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Reports on the Iberian blackout from the grid operator and from Iberdrola blame each other because insurers with large losses will seek payment from whoever is found responsible.",
+      "kind": "mechanism",
+      "speaker": "Laurent Segalen",
+      "at": "00:13:21",
+      "quote": "nobody wants to be named responsible for financial reasons",
+      "concepts": ["Operating Reliability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Britain lost a 1.4 GW interconnector without a blackout because batteries responded at once, a far larger loss than the roughly 300 MW solar plant linked to the start of the Spanish event.",
+      "kind": "fact",
+      "speaker": "Gerard Reid",
+      "at": "00:16:24",
+      "quote": "we've had in the UK an interconnector going down 1.4 GW. Well, guess what? There was no blackout.",
+      "concepts": ["Battery Energy Storage System", "Fast Frequency Response", "Contingency Reserve"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spanish combined-cycle plants run at about 25% load factor against 45% to 50% in Britain or Texas and burn imported gas, so owners do the minimum and press for higher payments for balancing.",
+      "kind": "mechanism",
+      "speaker": "Laurent Segalen",
+      "at": "00:18:24",
+      "quote": "if you take a, you know, British or Texan, you're you're in the 45 to 50% load factor",
+      "concepts": ["Combined-Cycle Gas Turbine", "Capacity Factor", "Missing Money"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Spanish conventional generators were legally required to provide voltage control during the April 2025 event and did not, which makes enforcement as important as technology.",
+      "kind": "fact",
+      "speaker": "Stephen Lacey",
+      "at": "00:30:10",
+      "quote": "They were legally obligated to provide voltage control and they did not",
+      "concepts": ["Reactive Power", "Voltage Stability", "Ancillary Service"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The system operator carries the blame for the Iberian blackout in the way a conductor does for an orchestra, although each technology still needs to improve its own performance.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:18:24",
+      "quote": "when the conductor fails to do their job, it's not the fault of any one section of the orchestra",
+      "concepts": ["Operating Reliability", "Reliability Coordinator"],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT reported that its blackout risk fell from 16% to below 1% after adding almost 10 GW of capacity, over half of it solar and about 4 GW batteries.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:21:24",
+      "quote": "our blackout risk has reduced s from 16% below 1%",
+      "concepts": ["Battery Energy Storage System", "Probabilistic Assessment", "Resource Adequacy"],
+      "confidence": "medium"
+    },
+    {
+      "text": "During the 2017 solar eclipse in California, 750,000 smart thermostats precooled homes and then cut air conditioning, covering over 5% of the solar output that was lost.",
+      "kind": "number",
+      "speaker": "Katherine Hamilton",
+      "at": "00:21:24",
+      "quote": "750,000 Nest thermostats were able to precool homes",
+      "concepts": ["Virtual Power Plant", "Demand Response"],
+      "confidence": "medium"
+    },
+    {
+      "text": "California has about 3,000 MW of behind-the-meter batteries that its grid operator has not integrated into system operations, which Shah calls a choice rather than a technical limit.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:23:18",
+      "quote": "They have 3,000 megawatts of pine meter batteries and they haven't integrated the system",
+      "concepts": ["Behind-the-Meter Storage", "Virtual Power Plant", "DER Aggregation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid operators have one incentive, to keep the system up, and none to innovate, which slows adoption of proven software and controls.",
+      "kind": "mechanism",
+      "speaker": "Gerard Reid",
+      "at": "00:25:04",
+      "quote": "if you were a grid operator you're not paid to innovate",
+      "concepts": ["Independent System Operator", "Grid-Enhancing Technology"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Transmission will always be the bottleneck in a high-renewables grid, so the ratio of batteries to renewables should be managed on each circuit, whether or not they share a site.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:28:12",
+      "quote": "the ratio of batteries to the renewables on each individual circuit needs to be managed",
+      "concepts": ["Transmission Congestion", "Co-Located Storage", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Carlyle's follow-up report on Europe argues the region must spend about 9 trillion euros over ten years on an economy built on electricity and local supply chains, mainly for security.",
+      "kind": "number",
+      "speaker": "Stephen Lacey",
+      "at": "00:32:33",
+      "quote": "Europe needs to spend uh 9 trillion euros over the next decade",
+      "concepts": ["Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "European solar buyers pay about 9 cents a watt for Chinese panels while plants in Turkey, Jordan, Ethiopia and India could supply at about 13 cents, and Shah says paying the difference would be worth the diversification.",
+      "kind": "opinion",
+      "speaker": "Jigar Shah",
+      "at": "00:51:34",
+      "quote": "The Europeans love getting solar panels for 9 cents a watt right now from China",
+      "concepts": ["Non-PFE Premium"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Chinese cells make up less than 10% of the value of a $300,000 battery system Segalen buys in Europe, so most of the value of a clean energy project stays local even with Chinese components.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:57:28",
+      "quote": "the value of Chinese equipment is less than 10%",
+      "concepts": ["Lithium Iron Phosphate Battery", "Battery Energy Storage System"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "People who lost power in the April 2025 Iberian blackout", "value": "47 million", "unit": "people", "as_of": "2025-04-28", "region": "Spain and Portugal", "speaker": "Stephen Lacey", "at": "00:09:02" },
+    { "metric": "Duration of the voltage cascade", "value": "27", "unit": "seconds", "as_of": "2025-04-28", "region": "Spain and Portugal", "speaker": "Stephen Lacey", "at": "00:09:02" },
+    { "metric": "Solar installed in Spain over ten years", "value": "30", "unit": "GW", "as_of": "2025", "region": "Spain", "speaker": "Laurent Segalen", "at": "00:07:01" },
+    { "metric": "Combined-cycle gas capacity in Spain", "value": "30", "unit": "GW", "as_of": "2025", "region": "Spain", "speaker": "Laurent Segalen", "at": "00:07:01" },
+    { "metric": "Load factor of Spanish combined-cycle plants", "value": "25", "unit": "percent", "as_of": "2025", "region": "Spain", "speaker": "Laurent Segalen", "at": "00:18:24" },
+    { "metric": "Load factor of British or Texan combined-cycle plants", "value": "45 to 50", "unit": "percent", "as_of": "2025", "region": "Great Britain and Texas", "speaker": "Laurent Segalen", "at": "00:18:24" },
+    { "metric": "British interconnector loss covered without a blackout", "value": "1.4", "unit": "GW", "as_of": null, "region": "Great Britain", "speaker": "Gerard Reid", "at": "00:16:24" },
+    { "metric": "ERCOT blackout risk before and after recent additions", "value": "16 to below 1", "unit": "percent", "as_of": "2025", "region": "ERCOT", "speaker": "Katherine Hamilton", "at": "00:21:24" },
+    { "metric": "Thermostats used in the 2017 eclipse response", "value": "750,000", "unit": "thermostats", "as_of": "2017-08", "region": "California", "speaker": "Katherine Hamilton", "at": "00:21:24" },
+    { "metric": "Behind-the-meter batteries in California", "value": "3,000", "unit": "MW", "as_of": "2025", "region": "California", "speaker": "Jigar Shah", "at": "00:23:18" },
+    { "metric": "Price of Chinese solar panels in Europe", "value": "9", "unit": "cents per watt", "as_of": "2025-07", "region": "Europe", "speaker": "Jigar Shah", "at": "00:51:34" },
+    { "metric": "Price of solar panels from Turkey, Jordan, Ethiopia or India", "value": "13", "unit": "cents per watt", "as_of": "2025-07", "region": "Europe", "speaker": "Jigar Shah", "at": "00:51:34" }
+  ],
+  "mental_models": [
+    {
+      "name": "The conductor and the orchestra",
+      "explanation": "When many technologies share one grid, a collapse is first a coordination failure. Ask who was scheduling, monitoring and enforcing before asking which technology tripped.",
+      "speaker": "Jigar Shah",
+      "at": "00:18:24"
+    },
+    {
+      "name": "Thin margins make unreliable backup",
+      "explanation": "A plant kept for system services but run a quarter of the time on expensive fuel has little reason to do more than the minimum. If the system depends on it, the payment and penalty for that service must be explicit.",
+      "speaker": "Laurent Segalen",
+      "at": "00:18:24"
+    },
+    {
+      "name": "Petrostates and electrostates",
+      "explanation": "Some countries gain energy power through scarcity and control of fuels, others through manufacturing and technology that make energy abundant. The split helps explain trade and security choices better than climate goals do, though exporters like Norway and Canada fit both.",
+      "speaker": "Stephen Lacey",
+      "at": "00:34:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The full scientific report on the Iberian blackout will probably not be published until 2026.",
+      "speaker": "Jigar Shah",
+      "at": "00:26:43",
+      "quote": "the actual scientific report that we are waiting on will take a lot longer probably in 2026",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Grid disturbances like the Iberian blackout will become more common as renewable shares rise, unless operators change how they run the system.",
+      "speaker": "Jigar Shah",
+      "at": "00:14:42",
+      "quote": "I do think that this is going to increasingly happen as there is a uh shift really to higher and higher penetrations of renewables",
+      "deadline": null
+    },
+    {
+      "text": "US power prices will rise after the loss of clean energy tax credits in the 2025 reconciliation bill.",
+      "speaker": "Laurent Segalen",
+      "at": "00:47:50",
+      "quote": "the price of power is going to go up in the US",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether solar caused the Iberian blackout",
+      "position": "Solar started a manageable disturbance; the blackout came from poor voltage control, few batteries, weak interconnection and poor operation.",
+      "against": "US energy secretary Chris Wright and commentators such as Michael Shellenberger and Robert Bryce",
+      "speaker": "Stephen Lacey",
+      "at": "00:05:33"
+    },
+    {
+      "topic": "Whether Europe should pay more for solar panels made outside China",
+      "position": "Europe should not compete in solar at all, since China leads on technology and scale and the capital would be wasted.",
+      "against": "Jigar Shah, who wants Europe to buy from Turkey, India and others at a higher price",
+      "speaker": "Gerard Reid",
+      "at": "00:54:58"
+    },
+    {
+      "topic": "How dependent European clean energy is on China",
+      "position": "Panels and cells are a small share of project value, and the inverters, software, labor and systems are European.",
+      "against": "Jigar Shah's warning about an 80% supply share from one country",
+      "speaker": "Laurent Segalen",
+      "at": "00:57:28"
+    }
+  ],
+  "concepts": [
+    "Overvoltage Collapse",
+    "Cascading Outage",
+    "Reactive Power",
+    "Voltage Stability",
+    "Inverter-Based Resource",
+    "Grid-Forming Inverter",
+    "Inertia",
+    "Battery Energy Storage System",
+    "Fast Frequency Response",
+    "Combined-Cycle Gas Turbine",
+    "Capacity Factor",
+    "Ancillary Service",
+    "Operating Reliability",
+    "Independent System Operator",
+    "Virtual Power Plant",
+    "Demand Response",
+    "Behind-the-Meter Storage",
+    "Co-Located Storage",
+    "Grid Resilience",
+    "Resource Adequacy",
+    "Electrification"
+  ],
+  "new_concepts": [
+    {
+      "name": "Electrostate",
+      "definition": "A country whose energy position rests on electrification, manufacturing and technology rather than on producing and controlling fossil fuels; the counterpart of a petrostate.",
+      "aliases": ["electro state", "petrostate versus electrostate"]
+    }
+  ],
+  "entities": [
+    { "name": "Iberian Blackout", "kind": "event" },
+    { "name": "Northeast Blackout of 2003", "kind": "event" },
+    { "name": "Winter Storm Uri", "kind": "event" },
+    { "name": "Red Electrica", "kind": "company" },
+    { "name": "Iberdrola", "kind": "company" },
+    { "name": "Octopus Energy", "kind": "company" },
+    { "name": "Carlyle", "kind": "company" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "California Independent System Operator", "kind": "market" },
+    { "name": "Laurent Segalen", "kind": "person" },
+    { "name": "Gerard Reid", "kind": "person" },
+    { "name": "Jigar Shah", "kind": "person" },
+    { "name": "Katherine Hamilton", "kind": "person" },
+    { "name": "Stephen Lacey", "kind": "person" },
+    { "name": "Chris Wright", "kind": "person" },
+    { "name": "Defense Production Act", "kind": "law" }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Red Electrica report on the April 28, 2025 blackout",
+      "author": "Red Electrica",
+      "at": "00:09:02"
+    },
+    {
+      "kind": "report",
+      "title": "The New Joule Order, and its sequel on Europe",
+      "author": "Jeff Currie, Carlyle",
+      "at": "00:32:33"
+    },
+    {
+      "kind": "book",
+      "title": "The Prize",
+      "author": "Daniel Yergin",
+      "at": "00:56:23"
+    }
+  ],
+  "open_questions": [
+    "Why did Spanish conventional plants that were paid for voltage control fail to absorb it: enforcement, communication or plant settings?",
+    "Would grid-forming batteries alone have stopped the April 2025 cascade, given that it was a voltage problem and not a loss of supply?",
+    "How should rarely used gas plants be paid so that they reliably deliver voltage support?",
+    "Which US regions combine high solar output, few batteries and weak interconnection in the way Spain did?"
+  ]
+}

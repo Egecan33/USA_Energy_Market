@@ -1,0 +1,416 @@
+{
+  "episode_id": "td-world-live-2026-10-23-georgia-commissioner-peter-hubbard-on-data",
+  "one_liner": "Georgia commissioner Peter Hubbard argues the state froze rates on a pre-data-center cost study while approving a 3.2 GW OpenAI contract and a gas-heavy build-out, leaving households exposed if the load does not last.",
+  "summary": "Two weeks before the 2026 Georgia Public Service Commission election, T&D World's Jeff Postelwait interviews Peter Hubbard, a Democratic commissioner. Hubbard says Georgia's build-out, including more than 1,000 miles of new transmission, is largely a function of data centers, and that six rate increases raised the average bill by about $52 a month by his own calculation. He describes himself as a consumer advocate in a state that defunded its independent utility counsel in 2008. His central complaint is about process. The commission froze rates after the six increases instead of holding a rate case, so the last cost of service study predates the data center boom and nobody can say whether large customers pay their share of embedded costs. The 2025 large load rules added termination fees, parent guarantees and minimum charges, but left Georgia Power to decide the terms. The OpenAI contract, 3,200 MW over 25 years, then reached him with a 30-day clock. He says it did not meet his threshold and raised systemic risk: costs are incurred now against revenue that may not arrive. He also argues Georgia is building the wrong resources, about 60% gas and the rest batteries, partly because procurement credits gas at 100% and batteries at about 20%. He would raise the export value of rooftop solar, use existing lines harder through reconductoring and batteries at both ends of a circuit, and bring in more solar plus storage. On nuclear he is reluctantly in favor, but only with firm federal and vendor guarantees after Vogtle rose from $14 billion to about $37 billion. He points to Texas as proof that renewables can lower cost.",
+  "why_it_matters": "Georgia is one of the clearest US tests of whether an elected commission can protect households from data center costs without a current cost of service study. The accreditation gap Hubbard describes, 100% for gas and about 20% for batteries, is a specific lever that decides which developers win Georgia procurements. He is a sitting commissioner in a live campaign for control of the commission, so read the figures as informed advocacy and check them against the dockets.",
+  "signal": 3,
+  "pillars": [
+    "regulation-institutions",
+    "demand-load-growth",
+    "retail-affordability",
+    "utilities-finance",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Peter Hubbard",
+      "role": "Commissioner",
+      "org": "Georgia Public Service Commission"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:05",
+      "title": "Bills and build-out in Georgia",
+      "summary": "Data centers drive new generation and transmission while six rate increases have already lifted bills."
+    },
+    {
+      "at": "00:04:58",
+      "title": "What a consumer advocate commissioner does",
+      "summary": "Georgia defunded its independent consumer counsel in 2008; Hubbard wants existing lines used harder before new ones are built."
+    },
+    {
+      "at": "00:07:19",
+      "title": "What a change of control would mean",
+      "summary": "More rate cases, a higher export value for rooftop solar and commission-led alternatives to utility plans."
+    },
+    {
+      "at": "00:09:58",
+      "title": "Data centers and the wrong resources",
+      "summary": "New supply is mostly gas and batteries, and embedded cost allocation to large loads is unsettled."
+    },
+    {
+      "at": "00:13:15",
+      "title": "Working with Georgia Power",
+      "summary": "A joint but unsuccessful federal grant bid for reconductoring, and a tougher watchdog stance."
+    },
+    {
+      "at": "00:15:34",
+      "title": "The OpenAI contract",
+      "summary": "A 3,200 MW, 25-year contract reached the commission on a 30-day clock with utility-set terms."
+    },
+    {
+      "at": "00:19:03",
+      "title": "Rate freeze without a cost study",
+      "summary": "Freezing rates skipped the cost of service study, so allocation still rests on pre-boom data."
+    },
+    {
+      "at": "00:21:16",
+      "title": "Solar, storage and accreditation",
+      "summary": "Rooftop solar lags, and procurement rules credit gas fully while discounting batteries."
+    },
+    {
+      "at": "00:26:58",
+      "title": "Gas, nuclear and the cost of clean power",
+      "summary": "Georgia is overweight gas, Vogtle was costly to build but cheap to run, and Texas is offered as the counterexample."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Georgia is building more than 1,000 miles of new transmission and rebuilding more than 1,100 miles, along with new generation, and commissioner Peter Hubbard attributes most of it to data centers.",
+      "kind": "fact",
+      "speaker": "Peter Hubbard",
+      "at": "00:01:05",
+      "quote": "it's largely uh a function of the data centers that are coming to the state",
+      "concepts": ["Data Center", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "Six Georgia Power rate increases over a few years, two for Vogtle, one for fuel and three to maintain return on equity, raised the average monthly bill by about $52 by Hubbard's calculation, against the nearly $30 since 2021 the host cites from PowerLines.",
+      "kind": "number",
+      "speaker": "Peter Hubbard",
+      "at": "00:01:05",
+      "quote": "those six rate increases increased the average bill by my calculation more like $52 um per month",
+      "concepts": ["Residential Electric Bill", "Energy Affordability", "Authorized Return on Equity"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Georgia defunded its independent consumer utility counsel in 2008 and is one of only four states without a body that argues for residential customers in contested commission dockets.",
+      "kind": "fact",
+      "speaker": "Peter Hubbard",
+      "at": "00:04:58",
+      "quote": "Georgia, we defunded that back in 2008",
+      "concepts": ["Consumer Advocate", "Public Utility Commission"],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries at both ends of a transmission circuit can act as a virtual transmission line, moving energy when the line has spare capacity and deferring new lines or new plants.",
+      "kind": "mechanism",
+      "speaker": "Peter Hubbard",
+      "at": "00:06:02",
+      "quote": "perhaps with a virtual transmission line, batteries on either end of a circuit",
+      "concepts": ["Battery Energy Storage System", "Grid Utilization Metric"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Georgia rooftop solar owners receive only about 30% of the retail price for power they export, which makes payback periods hard to justify; Hubbard says the commission could raise that value, calibrated to solar penetration.",
+      "kind": "number",
+      "speaker": "Peter Hubbard",
+      "at": "00:07:19",
+      "quote": "you only get about 30 or so percent of that value back",
+      "concepts": ["Export Compensation Rate", "Net Billing", "Behind-the-Meter Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Georgia held no electric rate case in 2025 and has gone more than a decade without a gas rate case, so utilities have not had to justify current rates in full.",
+      "kind": "fact",
+      "speaker": "Peter Hubbard",
+      "at": "00:07:19",
+      "quote": "we haven't had a gas rate case in over a decade",
+      "concepts": ["General Rate Case", "Regulatory Lag"],
+      "confidence": "high"
+    },
+    {
+      "text": "About 60% of what Georgia Power is building is gas-fired generation and the rest is batteries, while roughly 90% of new plants elsewhere are solar, wind and storage; Hubbard says this locks customers into buying fuel.",
+      "kind": "opinion",
+      "speaker": "Peter Hubbard",
+      "at": "00:11:00",
+      "quote": "in Georgia, 60% of what is being built now from Georgia Power's gas-fired generation, and the rest is batteries",
+      "concepts": ["Integrated Resource Plan", "Data Center", "Battery Energy Storage System"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large loads create two separate cost questions: the incremental cost of plant built for them, which should be billed to them, and the embedded cost of the grid they share, which needs a cost allocation study.",
+      "kind": "mechanism",
+      "speaker": "Peter Hubbard",
+      "at": "00:12:10",
+      "quote": "So, what are the embedded costs, and how are we allocating those costs to them as well?",
+      "concepts": ["Embedded Cost Pricing", "Incremental Cost Pricing", "Cost Causation", "Large Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "Georgia Power and the Public Service Commission jointly applied for a DOE SPARK grant to reconductor a 230 kV circuit and did not win it.",
+      "kind": "fact",
+      "speaker": "Peter Hubbard",
+      "at": "00:13:15",
+      "quote": "we applied for a DOE Spark Grant funding",
+      "concepts": ["Reconductoring", "Advanced Conductor", "Right-of-Way"],
+      "confidence": "high"
+    },
+    {
+      "text": "Georgia's April 2025 large load rules apply to customers of 100 MW or more and allow early termination fees, parent guarantees, minimum monthly charges and longer terms, but leave Georgia Power to set those terms and judge whether benefits exceed costs.",
+      "kind": "mechanism",
+      "speaker": "Peter Hubbard",
+      "at": "00:16:44",
+      "quote": "the catch was that Georgia Power had the discretion to decide all of those terms",
+      "concepts": ["Large Load Tariff", "Exit Fee", "Parent Guarantee", "Minimum Bill"],
+      "confidence": "high"
+    },
+    {
+      "text": "Georgia Power's contract with OpenAI covers 3,200 MW, about three times Atlanta's electrical requirement, for 25 years and needs a minimum $20 billion investment to serve.",
+      "kind": "number",
+      "speaker": "Peter Hubbard",
+      "at": "00:16:44",
+      "quote": "It is 3,200 MW. Um, backed a little larger. That's three times the size of Atlanta's uh, electrical requirements.",
+      "concepts": ["Electric Service Agreement", "Large Load", "Data Center"],
+      "confidence": "high"
+    },
+    {
+      "text": "Commissioners got about 30 days to review the OpenAI contract after it was filed in mid-July 2026, although negotiation began much earlier in the year.",
+      "kind": "fact",
+      "speaker": "Peter Hubbard",
+      "at": "00:15:34",
+      "quote": "I only learned about it when it was filed mid-July, and then there was a shot clock of 30 days",
+      "concepts": ["Electric Service Agreement", "Public Utility Commission"],
+      "confidence": "high"
+    },
+    {
+      "text": "An early termination fee does not remove large load risk: the utility incurs costs today for revenue that may not come, so the regulator also needs a mitigation plan, such as retiring coal plants early if the 3.2 GW customer leaves.",
+      "kind": "mechanism",
+      "speaker": "Peter Hubbard",
+      "at": "00:18:03",
+      "quote": "the very fact that you could terminate early means that you also have to have like a plan in place for when that happens",
+      "concepts": ["Exit Fee", "Stranded Cost", "Large Load", "Planned Coal Retirement"],
+      "confidence": "high"
+    },
+    {
+      "text": "Georgia's rate freeze skipped the cost of service study that a rate case requires, so costs are still allocated with work from 2021 and 2022, before data centers arrived in volume, and no one can show whether they cover embedded costs.",
+      "kind": "mechanism",
+      "speaker": "Peter Hubbard",
+      "at": "00:20:11",
+      "quote": "So we're leaning on a study that's pre-data center boom",
+      "concepts": ["Rate Freeze", "Cost-of-Service Study", "Cost Shifting"],
+      "confidence": "high"
+    },
+    {
+      "text": "Georgia ranks 10th among states in utility-scale solar megawatts, heading for about 14th by 2030, and 47th in residential rooftop solar per capita.",
+      "kind": "number",
+      "speaker": "Peter Hubbard",
+      "at": "00:21:16",
+      "quote": "We're 47th in the nation in terms of, uh, residential rooftop solar per capita",
+      "concepts": ["Behind-the-Meter Solar", "Plug-In Solar"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Georgia procurement credits gas at 100% and batteries at about 20%, so a battery must be about five times as cost-competitive as gas to clear a bid, which Hubbard calls a thumb on the scale.",
+      "kind": "mechanism",
+      "speaker": "Peter Hubbard",
+      "at": "00:25:52",
+      "quote": "we're saying batteries only get a 20% accreditation or effective load carrying capability",
+      "concepts": ["Effective Load Carrying Capability", "Capacity Accreditation"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gas supplies almost 50% of Georgia's energy and solar 7% to 8%, so Hubbard sees the state as overweight gas even though he values the firm capacity of combustion turbines and combined cycles.",
+      "kind": "opinion",
+      "speaker": "Peter Hubbard",
+      "at": "00:27:58",
+      "quote": "I see the value of firm generation that comes from CTs and CCs, but we have too much of it right now",
+      "concepts": ["Combined-Cycle Gas Turbine", "Combustion Turbine", "Clean Firm Power"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Georgia Power asked for $912 million in storm cost recovery in 2026, mostly for Hurricane Helene, which Hubbard treats as a carbon cost already on customer bills.",
+      "kind": "number",
+      "speaker": "Peter Hubbard",
+      "at": "00:27:58",
+      "quote": "asked for $912 million in storm cost recovery earlier this year, mostly from Hurricane Helene",
+      "concepts": ["Storm Cost Recovery", "Social Cost of Carbon"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Vogtle Units 3 and 4 were promised at $14 billion and cost about $37 billion all in, seven years late, with customers paying about $1,000 per household in construction work in progress before the first power flowed.",
+      "kind": "number",
+      "speaker": "Peter Hubbard",
+      "at": "00:29:19",
+      "quote": "promised at 14 billion and it came in around 37 billion all in",
+      "concepts": ["Construction Work in Progress Recovery", "Overnight Capital Cost"],
+      "confidence": "high"
+    },
+    {
+      "text": "Vogtle Units 3 and 4 run at the front of the dispatch stack because nuclear is costly to build but cheap to operate, so they displaced dirtier and more expensive coal and gas in Georgia.",
+      "kind": "mechanism",
+      "speaker": "Peter Hubbard",
+      "at": "00:29:19",
+      "quote": "push a lot of the dirtier, more expensive coal and gas off the dispatch stack",
+      "concepts": ["Merit Order", "Short-Run Marginal Cost"],
+      "confidence": "high"
+    },
+    {
+      "text": "Any further nuclear build in Georgia should carry firm guarantees from the federal government and the builder that they bear every cost overrun, and should come as a portfolio rather than a one-off project.",
+      "kind": "opinion",
+      "speaker": "Peter Hubbard",
+      "at": "00:31:05",
+      "quote": "it would have to have firm guarantees from the federal government, from the company building it",
+      "concepts": ["Federal Loan Guarantee", "First-of-a-Kind Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hubbard credits more than 40 GW of solar for low cost and reliability in Texas since Winter Storm Uri, which he dates to February 2022; the storm was in February 2021.",
+      "kind": "opinion",
+      "speaker": "Peter Hubbard",
+      "at": "00:32:06",
+      "quote": "the grid has been uh very low cost and very reliable with the 40 GW plus of solar now in Texas",
+      "concepts": ["Energy Affordability"],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    { "metric": "Expected utility spending in Georgia by 2030, from PowerLines data", "value": "about 54 billion", "unit": "$", "as_of": "2030", "region": "Georgia", "speaker": "Jeff Postelwait", "at": "00:01:05" },
+    { "metric": "Rise in Georgia monthly bills since 2021, as cited by the host", "value": "nearly 30", "unit": "$/month", "as_of": "2026", "region": "Georgia", "speaker": "Jeff Postelwait", "at": "00:01:05" },
+    { "metric": "Rise in average monthly bill from six rate increases", "value": "about 52", "unit": "$/month", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:01:05" },
+    { "metric": "New transmission being built", "value": "over 1,000", "unit": "miles", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:01:05" },
+    { "metric": "Transmission being rebuilt", "value": "over 1,100", "unit": "miles", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:01:05" },
+    { "metric": "Share of retail price paid for exported rooftop solar", "value": "about 30", "unit": "percent", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:07:19" },
+    { "metric": "Gas share of new Georgia Power build", "value": "60", "unit": "percent", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:11:00" },
+    { "metric": "Size threshold for Georgia large load contract terms", "value": "100", "unit": "MW", "as_of": "2025-04", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:15:34" },
+    { "metric": "OpenAI contract size with Georgia Power", "value": "3,200", "unit": "MW", "as_of": "2026-07", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:16:44" },
+    { "metric": "Minimum investment to serve the OpenAI contract", "value": "20 billion", "unit": "$", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:16:44" },
+    { "metric": "OpenAI contract term", "value": "25", "unit": "years", "as_of": "2026-07", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:18:03" },
+    { "metric": "Georgia rank in utility-scale solar megawatts", "value": "10th", "unit": "rank among states", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:21:16" },
+    { "metric": "Georgia rank in residential rooftop solar per capita", "value": "47th", "unit": "rank among states", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:21:16" },
+    { "metric": "Qcells planned Georgia output of 600 W modules", "value": "5 million", "unit": "modules per year", "as_of": "2026-12", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:21:16" },
+    { "metric": "Battery accreditation used in Georgia procurement", "value": "20", "unit": "percent", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:25:52" },
+    { "metric": "Gas share of Georgia energy", "value": "approaching 50", "unit": "percent", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:26:58" },
+    { "metric": "Solar share of Georgia energy", "value": "7 to 8", "unit": "percent", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:27:58" },
+    { "metric": "Georgia Power storm cost recovery request", "value": "912 million", "unit": "$", "as_of": "2026", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:27:58" },
+    { "metric": "Vogtle Units 3 and 4 capital cost per kilowatt", "value": "about 17,000", "unit": "$/kW", "as_of": "2024", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:29:19" },
+    { "metric": "Vogtle Units 3 and 4 total cost", "value": "around 37 billion", "unit": "$", "as_of": "2024", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:29:19" },
+    { "metric": "Construction work in progress paid per household before Vogtle ran", "value": "about 1,000", "unit": "$/household", "as_of": "2023", "region": "Georgia", "speaker": "Peter Hubbard", "at": "00:31:05" }
+  ],
+  "mental_models": [
+    {
+      "name": "Incremental and embedded cost are two different tests",
+      "explanation": "A large customer can pay for every new plant built for it and still be subsidized if it underpays for the existing grid it uses. Checking only the first test misses the second, and the second needs a current cost of service study.",
+      "speaker": "Peter Hubbard",
+      "at": "00:12:10"
+    },
+    {
+      "name": "A termination fee implies a termination plan",
+      "explanation": "If a contract prices an early exit, the exit is a real scenario. The regulator should ask what assets would be redeployed, retired or resold in that case, not only how large the fee is.",
+      "speaker": "Peter Hubbard",
+      "at": "00:18:03"
+    },
+    {
+      "name": "Accreditation as a price multiplier",
+      "explanation": "In a capacity procurement the credited share of nameplate works like a multiplier on cost. A resource credited at 20% must offer nameplate at a fifth of the price of one credited at 100% to tie, so the accreditation rule can decide the winner before bids arrive.",
+      "speaker": "Peter Hubbard",
+      "at": "00:25:52"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Georgia will slip from 10th to about 14th among states in utility-scale solar megawatts by 2030.",
+      "speaker": "Peter Hubbard",
+      "at": "00:21:16",
+      "quote": "That's trending towards, uh, I think 14th by 2030",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Qcells will be producing 5 million 600-watt modules a year in Cartersville and Dalton, Georgia by the end of 2026.",
+      "speaker": "Peter Hubbard",
+      "at": "00:21:16",
+      "quote": "At the end of this year they will be producing 5 million 600 watt modules per year",
+      "deadline": "2026-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether the rate freeze protected Georgia customers",
+      "position": "The freeze locked in high rates for three years and avoided the cost study that would show whether data centers pay enough.",
+      "against": "The previous all-Republican commission majority that voted for the freeze",
+      "speaker": "Peter Hubbard",
+      "at": "00:19:03"
+    },
+    {
+      "topic": "Whether clean power must cost customers more",
+      "position": "Renewables have no fuel cost after construction and are lowering prices in Texas and Australia, so the trade-off is false.",
+      "against": "The conventional wisdom, put to him by the host, that electricity cannot be both sustainable and cheap",
+      "speaker": "Peter Hubbard",
+      "at": "00:32:06"
+    },
+    {
+      "topic": "How far a commission should trust a utility's plan",
+      "position": "Commissioners should ask tougher questions and put forward their own alternatives rather than accept utility plans at face value.",
+      "against": "Earlier Georgia commissions, which he says believed utilities would largely regulate themselves",
+      "speaker": "Peter Hubbard",
+      "at": "00:14:17"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Load Growth",
+    "Residential Electric Bill",
+    "Energy Affordability",
+    "Authorized Return on Equity",
+    "Consumer Advocate",
+    "Public Utility Commission",
+    "Elected Utility Commission",
+    "Battery Energy Storage System",
+    "Export Compensation Rate",
+    "Net Billing",
+    "Behind-the-Meter Solar",
+    "Plug-In Solar",
+    "General Rate Case",
+    "Rate Freeze",
+    "Cost-of-Service Study",
+    "Cost Shifting",
+    "Cost Causation",
+    "Embedded Cost Pricing",
+    "Incremental Cost Pricing",
+    "Integrated Resource Plan",
+    "Large Load",
+    "Large Load Tariff",
+    "Electric Service Agreement",
+    "Exit Fee",
+    "Parent Guarantee",
+    "Minimum Bill",
+    "Stranded Cost",
+    "Reconductoring",
+    "Effective Load Carrying Capability",
+    "Capacity Accreditation",
+    "Storm Cost Recovery",
+    "Construction Work in Progress Recovery",
+    "Merit Order"
+  ],
+  "new_concepts": [
+    {
+      "name": "Virtual Transmission Line",
+      "definition": "Batteries placed at both ends of a transmission circuit and operated together so that energy moves when the line has spare capacity, raising its use and deferring a new line.",
+      "aliases": ["storage as transmission", "virtual power line"]
+    }
+  ],
+  "entities": [
+    { "name": "Georgia Public Service Commission", "kind": "agency" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "OpenAI", "kind": "company" },
+    { "name": "Hanwha Qcells", "kind": "company" },
+    { "name": "PowerLines", "kind": "organization" },
+    { "name": "Peter Hubbard", "kind": "person" },
+    { "name": "Jeff Postelwait", "kind": "person" },
+    { "name": "Bipartisan American Affordability and Jobs Act", "kind": "law" },
+    { "name": "Inflation Reduction Act", "kind": "law" },
+    { "name": "2026 Georgia Public Service Commission Election", "kind": "event" },
+    { "name": "DOE SPARK Selections", "kind": "event" },
+    { "name": "Vogtle Units 3 and 4 Completion", "kind": "event" },
+    { "name": "Winter Storm Uri", "kind": "event" }
+  ],
+  "references": [],
+  "open_questions": [
+    "What would a current cost of service study show about data centers' share of Georgia Power's embedded costs?",
+    "What early termination fee did the OpenAI contract set, and would it cover the assets built for the load?",
+    "How did Georgia Power derive a 20% battery accreditation, and does it apply to every duration?",
+    "Does Georgia Power's 100% credit for gas include any derate for winter fuel or outage risk?",
+    "What will the real-time pricing docket decide about how large loads pay for the existing grid?"
+  ]
+}

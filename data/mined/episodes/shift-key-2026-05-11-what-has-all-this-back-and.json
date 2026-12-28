@@ -1,0 +1,559 @@
+{
+  "episode_id": "shift-key-2026-05-11-what-has-all-this-back-and",
+  "one_liner": "Two modelers find that the 2025 tax law gives up about half of the emissions cuts expected from the Inflation Reduction Act, while solar, storage and load growth keep clean investment near its historical high.",
+  "summary": "Robinson Meyer talks with John Bistline of Watershed, formerly of EPRI, and Ryna Cui of the University of Maryland about their Nature Reviews Clean Technology paper on the combined effect of the Inflation Reduction Act and the One Big Beautiful Bill Act. The first law amplified trends that already existed: clean investment reached about $729 billion in the three years after passage, roughly double the three years before. Models expected emissions 40 to 50 percent below 2005 by 2035 with the law intact. After the partial repeal the range is 25 to 35 percent, against about 20 percent today, so emissions still fall but about half of the expected cuts are gone. Bistline sees the larger loss in emerging technologies, where credits for clean hydrogen now end too soon for long scale-up times. Losses are regional too: battery manufacturing in the Southeast keeps its incentives but may exceed domestic EV demand, while places with weaker wind and sun lose investment. The biggest unknown is data centers, which could lift emissions if served by gas and existing coal, or finance advanced nuclear, geothermal and long-duration storage. Meyer suggests future policy should spend scarce money on immature technologies, since solar and storage will grow anyway. Bistline points to industry-only carbon fees that spare household energy, and Cui to grid infrastructure and energy methane. The last part grades the models. They were too bullish on wind, which lost to solar on cost and met supply chain, interest rate and permitting trouble, and too bearish on batteries. They were right on total additions, which rose from about 32 GW in 2022 toward a possible 80 GW in 2026.",
+  "why_it_matters": "It gives a compact set of ranges for what the 2025 repeal changed, and a rare look back at which forecasts of the 2022 law held up. The errors share a source: models assumed that permitting and transmission frictions would ease, and nobody foresaw the data center boom. Anyone using current long-term outlooks should ask what the same two assumptions look like now. Several figures are quoted from memory by the authors, so take exact values from the paper.",
+  "signal": 3,
+  "pillars": [
+    "federal-policy-tax",
+    "generation",
+    "storage-flexibility",
+    "demand-load-growth",
+    "data-analytics"
+  ],
+  "guests": [
+    {
+      "name": "John Bistline",
+      "role": "Head of science",
+      "org": "Watershed"
+    },
+    {
+      "name": "Ryna Cui",
+      "role": "Associate research professor and research director, Center for Global Sustainability",
+      "org": "University of Maryland"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:03:09",
+      "title": "What the Inflation Reduction Act bought",
+      "summary": "Clean investment doubled in three years, led by batteries, EVs, solar and storage, mostly by amplifying existing trends."
+    },
+    {
+      "at": "00:05:29",
+      "title": "Emissions with and without repeal",
+      "summary": "The expected 2035 cut shrinks from 40 to 50 percent below 2005 to 25 to 35 percent."
+    },
+    {
+      "at": "00:08:37",
+      "title": "What was lost",
+      "summary": "Half the added reductions remain, and the gap is largest in emerging technologies and in the wider federal regulatory package."
+    },
+    {
+      "at": "00:11:47",
+      "title": "Regional winners and losers",
+      "summary": "The battery belt keeps its credits but risks oversupply; regions with weaker wind and solar lose investment; Texas builds on cost, California on policy."
+    },
+    {
+      "at": "00:15:04",
+      "title": "Unknowns: data centers and geopolitics",
+      "summary": "Data center load could be 9 to 17 percent of US demand by 2030 and could push emissions either way."
+    },
+    {
+      "at": "00:18:30",
+      "title": "What policy should do next",
+      "summary": "Debate over reinstating the old credits or funding frontier technologies, carbon fees limited to industry, and methane."
+    },
+    {
+      "at": "00:24:09",
+      "title": "Household energy costs",
+      "summary": "National bill effects of repeal are modest and slow, with larger increases possible in some southern states."
+    },
+    {
+      "at": "00:26:16",
+      "title": "Grading the models",
+      "summary": "Too much wind, too few batteries, right on total additions; permitting reform and data centers were the two blind spots."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US clean energy investment was about $729 billion in the three years after the Inflation Reduction Act passed, roughly double the three years before, led by battery manufacturing, electric vehicle sales, solar and storage.",
+      "kind": "number",
+      "speaker": "John Bistline",
+      "at": "00:04:13",
+      "quote": "uh $729 billion in the three years after IRA passed. And that's roughly double uh what it was in the three years prior",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Inflation Reduction Act tended to speed up clean energy trends that already existed instead of creating a new direction by itself.",
+      "kind": "opinion",
+      "speaker": "John Bistline",
+      "at": "00:04:13",
+      "quote": "This tended to amplify pre-existing trends rather than being a complete paradigm shift by itself",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Even with many Inflation Reduction Act credits cut back by the 2025 tax law, US clean energy investment is projected to stay near the top of its historical range, because solar and batteries are competitive and electricity demand is rising.",
+      "kind": "forecast",
+      "speaker": "John Bistline",
+      "at": "00:04:13",
+      "quote": "investment is still projected to be near the upper end of the historical range",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Modeling teams expected US greenhouse gas emissions 40 to 50 percent below 2005 by 2035 with the Inflation Reduction Act intact, and 25 to 35 percent below after the One Big Beautiful Bill Act, compared with about 20 percent below in 2026.",
+      "kind": "number",
+      "speaker": "John Bistline",
+      "at": "00:06:29",
+      "quote": "something like 40 to 50% below 2005 by 2035 with IRA in place",
+      "concepts": [],
+      "confidence": "high"
+    },
+    {
+      "text": "About half of the emissions reductions expected under the Inflation Reduction Act are still expected after its partial repeal, even with higher demand forecasts for data centers and manufacturing.",
+      "kind": "number",
+      "speaker": "John Bistline",
+      "at": "00:08:37",
+      "quote": "roughly half of the reductions you would expect under IRA. We still expect um under OBA",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "One of the main losses from the 2025 repeal is support for immature technologies: credits such as the one for clean hydrogen now end sooner, which leaves less backing for demonstrations that need long lead times to scale.",
+      "kind": "mechanism",
+      "speaker": "John Bistline",
+      "at": "00:09:39",
+      "quote": "many of those credits have shorter lifetimes now, especially with clean hydrogen",
+      "concepts": [
+        "Technology-Neutral Clean Electricity Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery manufacturing in the US Southeast and Midwest grew under the Inflation Reduction Act and keeps being built after its partial repeal, but planned capacity may exceed domestic electric vehicle demand and need another use.",
+      "kind": "fact",
+      "speaker": "John Bistline",
+      "at": "00:12:47",
+      "quote": "there's potentially a story of oversupply relative to domestic electric vehicle demand",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2025 tax law left battery manufacturing and storage incentives largely untouched except for foreign entity of concern restrictions.",
+      "kind": "fact",
+      "speaker": "John Bistline",
+      "at": "00:13:51",
+      "quote": "OBA has sort of kept the incentives largely untouched, with the exception of foreign entity of concern restrictions",
+      "concepts": [
+        "Prohibited Foreign Entity",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regions with weaker wind and solar resources, such as parts of the Midwest, are likely to be hit hardest by the loss of wind and solar credits, because strong regions such as Texas still attract investment without them.",
+      "kind": "mechanism",
+      "speaker": "John Bistline",
+      "at": "00:13:51",
+      "quote": "ones where maybe the solar and wind resources aren't as strong and aren't attracting the type of investment",
+      "concepts": [
+        "Production Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas added solar and storage because they were the cheapest and easiest way to meet growing demand under favorable permitting, with little connection to climate policy, while California's buildout was driven by policy.",
+      "kind": "mechanism",
+      "speaker": "Ryna Cui",
+      "at": "00:15:04",
+      "quote": "It's been proved to be solar plus storage in Texas",
+      "concepts": [
+        "Co-Located Storage",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "EPRI's Powering Intelligence report projects that data centers could use 9 to 17 percent of US electricity by 2030, up from about 4 to 5 percent.",
+      "kind": "forecast",
+      "speaker": "John Bistline",
+      "at": "00:16:08",
+      "quote": "something like 9 to 17% of total electricity demand in the US by 2030 compared to about four or five percent today",
+      "concepts": [
+        "Data Center",
+        "Long-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center growth could raise US emissions materially if new gas plants and existing coal plants serve it, or speed up advanced nuclear, geothermal and long-duration storage if technology companies pay a premium for quick power.",
+      "kind": "mechanism",
+      "speaker": "John Bistline",
+      "at": "00:17:19",
+      "quote": "if AI companies are willing to pay a premium for that speed to power that potentially could help to accelerate advanced nuclear, geothermal, long-duration storage",
+      "concepts": [
+        "Speed to Power",
+        "Data Center",
+        "Long-Duration Energy Storage",
+        "Enhanced Geothermal System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Future US climate spending may do more by funding industrial decarbonization and other early technologies than by restoring wind and solar credits, because solar and storage will keep growing without them.",
+      "kind": "opinion",
+      "speaker": "Robinson Meyer",
+      "at": "00:19:33",
+      "quote": "solar and wind and storage are just gonna romp kind of no matter what",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A carbon fee could be limited to industry or energy so that it exempts residential electricity and heating gas, with the revenue used to cut household bills. A domestic fee could also shield cleaner US plants from the EU border charge.",
+      "kind": "mechanism",
+      "speaker": "John Bistline",
+      "at": "00:21:53",
+      "quote": "you can design a carbon price that maybe doesn't touch household energy bills by partially exempting residential electricity",
+      "concepts": [
+        "Carbon Price",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Studies put the national effect of the repeal on household energy costs between about $50 and several hundred dollars by 2035 (the period is not stated on air), with larger increases possible in some southern states.",
+      "kind": "forecast",
+      "speaker": "John Bistline",
+      "at": "00:25:09",
+      "quote": "something like $50 to several hundred dollars, and that's by 2035, right? So that's not a change right away",
+      "concepts": [
+        "Energy Affordability",
+        "Residential Electric Bill"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Models of the Inflation Reduction Act, EPRI's included, projected too much wind: solar beat wind on cost, and supply chain problems, higher interest rates and permitting delays slowed projects.",
+      "kind": "fact",
+      "speaker": "John Bistline",
+      "at": "00:28:21",
+      "quote": "we definitely overestimated the ability of wind to scale quickly based on the incentives",
+      "concepts": [
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Models of the Inflation Reduction Act projected too little battery storage. The US built more storage in 2025 than it had installed in total through 2023.",
+      "kind": "number",
+      "speaker": "John Bistline",
+      "at": "00:28:21",
+      "quote": "the US built more energy storage in 2025 than it had cumulatively through 2023",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Annual US clean power additions rose from about 32 GW in 2022 to a possible 80 GW in 2026 on EIA data, inside the 60 to 100 GW range that models gave for the new credits and that critics had called unrealistic.",
+      "kind": "number",
+      "speaker": "John Bistline",
+      "at": "00:29:25",
+      "quote": "there were something like 32 gigawatts of clean energy deployed",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Cutting methane from the energy sector is the most effective near-term lever for limiting how far and how long warming overshoots 1.5 degrees, and it is cost effective, so it deserves policy focus next to industry and grid infrastructure.",
+      "kind": "opinion",
+      "speaker": "Ryna Cui",
+      "at": "00:24:09",
+      "quote": "that's the most effective and the only lever probably to limit the overshoot of 1.5",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "The wind and battery errors trace to two assumptions made in 2022: that permitting reform would open transmission to windy areas, which did not happen, and that no data center surge was coming, which did.",
+      "kind": "mechanism",
+      "speaker": "Robinson Meyer",
+      "at": "00:32:51",
+      "quote": "The first was that we thought we were going to get permitting reform with the IRA",
+      "concepts": [
+        "Data Center",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many 2022 energy models assumed that real frictions such as local ordinances, transmission siting and interconnection queues would ease, because permitting reform is hard to represent directly in a model.",
+      "kind": "fact",
+      "speaker": "John Bistline",
+      "at": "00:33:56",
+      "quote": "Permitting reform is something that is really challenging to model explicitly",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Clean energy investment in the three years after the Inflation Reduction Act",
+      "value": "729",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:04:13"
+    },
+    {
+      "metric": "Projected 2035 emissions below 2005, Inflation Reduction Act intact",
+      "value": "40 to 50",
+      "unit": "percent",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:06:29"
+    },
+    {
+      "metric": "Projected 2035 emissions below 2005 after the One Big Beautiful Bill Act",
+      "value": "25 to 35",
+      "unit": "percent",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:06:29"
+    },
+    {
+      "metric": "Current emissions below 2005",
+      "value": "about 20",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:06:29"
+    },
+    {
+      "metric": "Data center share of electricity demand in 2030",
+      "value": "9 to 17",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:16:08"
+    },
+    {
+      "metric": "Data center share of electricity demand today",
+      "value": "about 4 to 5",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:16:08"
+    },
+    {
+      "metric": "Household energy cost increase from the repeal by 2035, national range",
+      "value": "50 to several hundred",
+      "unit": "$",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:25:09"
+    },
+    {
+      "metric": "Household energy cost increase from the repeal, worst-hit regions",
+      "value": "as much as 500",
+      "unit": "$",
+      "as_of": "2035",
+      "region": "United States",
+      "speaker": "Robinson Meyer",
+      "at": "00:25:09"
+    },
+    {
+      "metric": "Clean energy capacity deployed in 2022",
+      "value": "about 32",
+      "unit": "GW",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:29:25"
+    },
+    {
+      "metric": "Clean energy capacity expected in 2026, EIA data",
+      "value": "close to 80",
+      "unit": "GW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:29:25"
+    },
+    {
+      "metric": "Annual additions projected by early Inflation Reduction Act models",
+      "value": "60 to 100",
+      "unit": "GW",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "John Bistline",
+      "at": "00:29:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The Kokomo effect",
+      "explanation": "A model describes a place that does not exist yet, and a vivid enough description gives investors and policymakers something to build toward. A forecast can help cause what it forecasts, so its accuracy is not independent of its audience.",
+      "speaker": "John Bistline",
+      "at": "00:27:16"
+    },
+    {
+      "name": "Fund the far end of the cost curve",
+      "explanation": "With a fixed budget, public money changes more when it goes to technologies that would not scale alone.",
+      "speaker": "Robinson Meyer",
+      "at": "00:19:33"
+    },
+    {
+      "name": "Multi-model comparison as a check",
+      "explanation": "Run the same policy through models with different structures. Outliers show where one model's assumptions drive the answer, and results that survive every structure are the ones policy can lean on.",
+      "speaker": "Ryna Cui",
+      "at": "00:30:29"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US greenhouse gas emissions will be about 25 to 35 percent below 2005 by 2035 under the One Big Beautiful Bill Act.",
+      "speaker": "John Bistline",
+      "at": "00:06:29",
+      "quote": "given the changes in OBA, something closer to 25 to 35% lower than 2005",
+      "deadline": "2035-12-31"
+    },
+    {
+      "text": "The US may add close to 80 GW of clean energy capacity in 2026.",
+      "speaker": "John Bistline",
+      "at": "00:29:25",
+      "quote": "looks like in 2026, we may have close to 80 gigawatts this year",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Data centers may use 9 to 17 percent of US electricity by 2030.",
+      "speaker": "John Bistline",
+      "at": "00:16:08",
+      "quote": "data centers may become something like 9 to 17% of total electricity demand in the US by 2030",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether other forces can replace the Inflation Reduction Act",
+      "position": "The gap left by the repeal cannot easily be filled by other sources, and the loss includes regulation and state budgets as well as tax credits.",
+      "against": "The suggestion, raised by the host, that emissions fall anyway and little was lost",
+      "speaker": "Ryna Cui",
+      "at": "00:10:44"
+    },
+    {
+      "topic": "Realism of early model results",
+      "position": "Deployment near 80 GW a year shows that the 60 to 100 GW range was sound.",
+      "against": "Critics who called those projections wildly unrealistic in 2022",
+      "speaker": "John Bistline",
+      "at": "00:29:25"
+    }
+  ],
+  "concepts": [
+    "Investment Tax Credit",
+    "Production Tax Credit",
+    "Technology-Neutral Clean Electricity Credit",
+    "Beginning of Construction",
+    "Prohibited Foreign Entity",
+    "Battery Energy Storage System",
+    "Co-Located Storage",
+    "Long-Duration Energy Storage",
+    "Enhanced Geothermal System",
+    "Data Center",
+    "Load Growth",
+    "Long-Term Load Forecast",
+    "Speed to Power",
+    "Learning Rate",
+    "Carbon Price",
+    "Waste Emissions Charge",
+    "Energy Affordability",
+    "Residential Electric Bill",
+    "Interconnection Queue"
+  ],
+  "new_concepts": [
+    {
+      "name": "Carbon Border Adjustment",
+      "definition": "A charge on imports based on the emissions from making them, set to match what domestic producers pay for carbon so that production does not move to places without a carbon price.",
+      "aliases": [
+        "CBAM",
+        "Carbon Border Adjustment Mechanism",
+        "border carbon adjustment"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "John Bistline",
+      "kind": "person"
+    },
+    {
+      "name": "Ryna Cui",
+      "kind": "person"
+    },
+    {
+      "name": "Robinson Meyer",
+      "kind": "person"
+    },
+    {
+      "name": "Watershed",
+      "kind": "company"
+    },
+    {
+      "name": "Electric Power Research Institute",
+      "kind": "organization"
+    },
+    {
+      "name": "University of Maryland Center for Global Sustainability",
+      "kind": "organization"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Environmental Protection Agency",
+      "kind": "agency"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Impacts of the Inflation Reduction Act and One Big Beautiful Bill Act on the US energy system",
+      "author": "John Bistline, Ryna Cui and co-authors",
+      "at": "00:01:07"
+    },
+    {
+      "kind": "report",
+      "title": "Powering Intelligence",
+      "author": "Electric Power Research Institute",
+      "at": "00:16:08"
+    }
+  ],
+  "open_questions": [
+    "Will data center load be met mainly by new gas and existing coal, or will buyers pay enough to bring advanced nuclear, geothermal and long-duration storage?",
+    "What happens to southeastern battery plants if domestic electric vehicle demand stays below their capacity?",
+    "Which states see the household cost increases of up to $500, and how much of that is separable from grid spending and fuel prices?",
+    "Would an industry-only carbon fee raise enough revenue to offset residential bills?"
+  ]
+}

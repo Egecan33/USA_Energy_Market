@@ -1,0 +1,317 @@
+{
+  "episode_id": "rbn-blogcast-2025-10-08-poker-face-pipelines-bet-they-can",
+  "one_liner": "Power is the largest operating cost for pipelines, so midstream companies cut pump and compressor load at peak hours, either to lower next year's transmission charge or to be paid as a demand response resource.",
+  "summary": "RBN's Lisa Scheidler explains why pipeline companies join demand response programs. Pumps and compressors make electricity their largest operating expense, and average US power prices rose 5% in the year to July 2025, though only 2% in Texas. Storms add the risk of extreme spikes, as in Winter Storm Uri, when Texas prices hit $9,000/MWh. The programs fall into two types. In the first, a customer lowers its bill by using less at the system peak. The main example is ERCOT's four coincident peak method, in use since 1996. A utility averages an industrial customer's use in the highest 15-minute interval of June, July, August and September, and that average sets its transmission charge for the following year. Nobody knows the intervals in advance, so companies must guess from the weather, and recent peaks have fallen on Sundays, which was once rare. PJM, ISO New England and NYISO have similar capacity tag methods. In the second type, a customer registers, bids a reduction and is paid. ERCOT calls this a load resource, and other operators have day-ahead, emergency and capacity programs, usually with binding commitments and penalties. Payments range from tens of thousands to hundreds of thousands of dollars. Pipelines suit these programs because storage and flexible flows cover a short stop and they restart faster than refineries or fractionators. The blog ends with a wider effect: power now shapes where pipelines are built, since interconnection costs have doubled or tripled in some regions and new high-voltage line can cost about $1 million a mile.",
+  "why_it_matters": "It is a clear primer on how a large industrial load earns or saves money by cutting use at the peak, and on the arithmetic of the four coincident peak charge. It also shows that power cost and access to high-voltage lines now influence where pipelines are built. The post names likely participants but gives no savings data for any pipeline company.",
+  "signal": 3,
+  "pillars": [
+    "natural-gas",
+    "storage-flexibility",
+    "demand-load-growth",
+    "regional-markets"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Power as the main pipeline cost",
+      "summary": "Pumps and compressors make electricity the largest operating expense, and prices are rising."
+    },
+    {
+      "at": "00:02:04",
+      "title": "Grid stress and price spikes",
+      "summary": "Data center growth and storms such as Uri raise the cost of being exposed at the peak."
+    },
+    {
+      "at": "00:03:13",
+      "title": "ERCOT's four coincident peak method",
+      "summary": "Four 15-minute intervals in summer set the next year's transmission charge, and customers must guess when they fall."
+    },
+    {
+      "at": "00:06:20",
+      "title": "Capacity tags and paid load resources",
+      "summary": "Other operators use capacity tags, and separate programs pay customers for binding reductions."
+    },
+    {
+      "at": "00:07:34",
+      "title": "Why pipelines fit, and the programs by region",
+      "summary": "Fast restarts and storage make short cuts practical; PJM, CAISO, ISO-NE and NYISO programs are compared."
+    },
+    {
+      "at": "00:09:48",
+      "title": "Power supply decides pipeline routes",
+      "summary": "Interconnection cost pushes developers to place compressor stations near substations and transmission lines."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Electricity for pumps and compressors is the largest operating expense of energy pipelines, so power price increases and weather spikes hit midstream margins directly.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:00:02",
+      "quote": "The most significant operating expense for energy pipelines is the power needed for pumps for liquids and compressors for natural gas",
+      "concepts": [
+        "Average Retail Price",
+        "Interstate Natural Gas Pipeline"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Average US power prices rose 5% from July 2024 to July 2025, with 6.2% for industrial customers and 8.5% for transportation, while Texas prices rose only 2%.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:03",
+      "quote": "rose 5% between July 2024 and July 2025, according to the Energy Information Administration",
+      "concepts": [
+        "Average Retail Price"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's four coincident peak method sets an industrial customer's transmission charge for the next year from the average of its use in the highest 15-minute demand interval of June, July, August and September.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:17",
+      "quote": "It then averages the demand intervals and that becomes the basis for each company's transmission charges for the following year",
+      "concepts": [
+        "Four Coincident Peak",
+        "Coincident Peak"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's four coincident peak intervals are known only afterwards, so customers must forecast them from weather and load and cut use on each likely day to be sure of the saving.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:17",
+      "quote": "No one knows in advance when those 15-minute peaks will hit",
+      "concepts": [
+        "Four Coincident Peak",
+        "Short-Term Load Forecast"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's monthly peaks have started to fall on Sundays, on June 30 and September 8, 2024 and again on June 8, 2025, which breaks the old rule that peaks come on weekdays.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:17",
+      "quote": "Two of the four days fell on Sundays, June 30 and September 8, when demand is usually lower",
+      "concepts": [
+        "Four Coincident Peak",
+        "Peak Demand"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM, ISO New England and NYISO assign large customers a capacity tag from their use at system peaks, which sets the capacity reserved for them and the cost they pay in the next year.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:20",
+      "quote": "this tag determines how much grid capacity the operator will reserve for that customer and the cost they'll pay over the next year",
+      "concepts": [
+        "Peak Load Contribution",
+        "Coincident Peak"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Load resource programs pay customers directly for binding cuts in demand, from tens of thousands of dollars for small firms to hundreds of thousands for the largest.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:20",
+      "quote": "range from tens of thousands of dollars for small firms to hundreds of thousands of dollars for giant firms",
+      "concepts": [
+        "Load Resource",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Pipelines suit demand response better than refineries or fractionators because storage and other flow options cover a short stop and pumps and compressors restart quickly.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:34",
+      "quote": "can be restarted relatively quickly after power is reduced, unlike fractionators or refineries",
+      "concepts": [
+        "Demand Response",
+        "Line Pack",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM demand response participants bid a quantity and price a day ahead and must deliver if selected; failure brings penalties and removal from the program.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:08:47",
+      "quote": "Failing to respond brings penalties and removal from the program",
+      "concepts": [
+        "Economic Demand Response",
+        "Emergency Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Access to power now shapes pipeline routes: interconnection costs have doubled or tripled in some regions, and extending high-voltage lines costs about $1 million per mile, so developers look for sites near substations first.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:09:48",
+      "quote": "it can cost around $1 million per mile to extend high voltage lines to power pipeline facilities",
+      "concepts": [
+        "Interconnection",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Increase in average US power price, July 2024 to July 2025",
+      "value": "5",
+      "unit": "percent",
+      "as_of": "2025-07",
+      "region": "United States",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:03"
+    },
+    {
+      "metric": "Increase in average industrial power price, July 2024 to July 2025",
+      "value": "6.2",
+      "unit": "percent",
+      "as_of": "2025-07",
+      "region": "United States",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:03"
+    },
+    {
+      "metric": "Increase in average power price in Texas, July 2024 to July 2025",
+      "value": "2",
+      "unit": "percent",
+      "as_of": "2025-07",
+      "region": "Texas",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:03"
+    },
+    {
+      "metric": "Wholesale price cap reached in Texas during Winter Storm Uri",
+      "value": "9,000",
+      "unit": "$/MWh",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:04"
+    },
+    {
+      "metric": "Fall in lower 48 gas production during Winter Storm Uri, week on week",
+      "value": "25",
+      "unit": "percent",
+      "as_of": "2021-02",
+      "region": "United States",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:04"
+    },
+    {
+      "metric": "Peak load above which a customer with interval metering can take part in the four coincident peak program",
+      "value": "100",
+      "unit": "kW",
+      "as_of": "2025",
+      "region": "ERCOT",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:17"
+    },
+    {
+      "metric": "Cost to extend high-voltage lines to pipeline facilities",
+      "value": "around 1",
+      "unit": "$ million per mile",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Lisa Scheidler",
+      "at": "00:09:48"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Avoid the charge or sell the cut",
+      "explanation": "A flexible load earns money in two ways. It can lower a cost that is set by its use at the peak, which needs good forecasting but no commitment, or it can sell a binding reduction, which pays a known amount but carries penalties.",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:13"
+    },
+    {
+      "name": "Restart time decides flexibility",
+      "explanation": "To judge whether an industrial load can offer demand response, ask how long it takes to return to normal after a stop and whether storage can cover the gap. The size of the load matters less than these two answers.",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "More midstream companies will join demand response programs as electricity costs rise.",
+      "speaker": "Lisa Scheidler",
+      "at": "00:10:50",
+      "quote": "we expect that more midstream firms will look to play their cards right in an effort to slash their costs",
+      "deadline": null
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Demand Response",
+    "Four Coincident Peak",
+    "Coincident Peak",
+    "Peak Load Contribution",
+    "Load Resource",
+    "Load Flexibility",
+    "Economic Demand Response",
+    "Emergency Demand Response",
+    "Average Retail Price",
+    "Gas-Electric Coordination",
+    "Line Pack",
+    "Winter Storm Uri",
+    "Interconnection"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Lisa Scheidler",
+      "kind": "person"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "ISO New England",
+      "kind": "market"
+    },
+    {
+      "name": "New York Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much does a large Texas pipeline operator save per year by avoiding the four coincident peaks?",
+    "Will Texas replace or change the four coincident peak method as large loads avoid it at scale?",
+    "How much of US pipeline compression is electric, and what happens to gas supply if that load is curtailed in a winter emergency?"
+  ]
+}

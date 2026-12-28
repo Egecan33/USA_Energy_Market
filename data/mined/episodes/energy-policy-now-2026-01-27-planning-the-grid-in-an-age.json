@@ -1,0 +1,402 @@
+{
+  "episode_id": "energy-policy-now-2026-01-27-planning-the-grid-in-an-age",
+  "one_liner": "E3's Shana Ramirez and Arne Olson argue large load planning is a risk management problem, not a forecasting one: count loads when money is committed and scale their collateral to the utility's exposure.",
+  "summary": "Andy Stone talks with Shana Ramirez and Arne Olson of E3 about their December 2025 paper on forecasting large loads. The starting point is that PJM cut its demand outlook in January 2026, weeks after an auction priced on booming demand. Olson explains why large loads break normal forecasting. A utility with a million customers can lean on the law of large numbers, but one 250 MW customer is a yes or no event worth about two years of organic growth. The uncertainty has several layers: speculative developers, unknown future compute efficiency, and duplicate requests, because the only way to learn whether a site works is to ask for a study. E3 suggests counting load only once money is down or a service agreement is signed. Olson says the old bias toward building early made sense when the cost of being wrong was small and growth caught up, but the sums are now large enough to reverse it. The pair prefer a range of scenarios to a point forecast, while accepting that a capacity auction needs a single number to clear. Demand response is a hedge against forecast error, though data centers are less flexible than the hype suggests and usually switch to on-site fossil generation. Because these customers barely respond to price, faster connection in exchange for non-firm service works better than rate design. Financial symmetry is their main governance idea: a load's commitment should rise in step with the utility's exposure, from almost nothing at the inquiry stage to collateral and construction payments later. Both expect a messy five years with some stranded spending.",
+  "why_it_matters": "It gives a usable rule for judging large load tariffs and load forecasts: ask what each party would lose at every stage if the project disappeared. It also explains why RTO queues and forecasts overstate demand without anyone acting in bad faith, since repeated requests are the only way to find a site. E3 advises utilities, developers and regulators, so the framing suits its clients, but the mechanisms are stated clearly enough to test.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "capacity-adequacy",
+    "transmission-interconnection",
+    "regulation-institutions",
+    "utilities-finance"
+  ],
+  "guests": [
+    {
+      "name": "Shana Ramirez",
+      "role": "Director, asset valuation and markets",
+      "org": "Energy and Environmental Economics"
+    },
+    {
+      "name": "Arne Olson",
+      "role": "Senior partner",
+      "org": "Energy and Environmental Economics"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:07",
+      "title": "A forecast cut after a record auction",
+      "summary": "PJM lowered its January 2026 load outlook just after an auction built on booming demand."
+    },
+    {
+      "at": "00:04:31",
+      "title": "What makes a load large",
+      "summary": "Size relative to the system and irreversible investment matter more than a megawatt threshold."
+    },
+    {
+      "at": "00:06:38",
+      "title": "Why statistics stop working",
+      "summary": "One 250 MW customer is a binary event, not a draw from a large population."
+    },
+    {
+      "at": "00:08:53",
+      "title": "Sources of uncertainty",
+      "summary": "Speculative developers, changing compute needs and duplicate site requests inflate the queue."
+    },
+    {
+      "at": "00:14:09",
+      "title": "Over-forecast and under-forecast",
+      "summary": "The traditional preference for building early weakens when the investment at stake is this large."
+    },
+    {
+      "at": "00:17:24",
+      "title": "From prediction to risk management",
+      "summary": "Treat the forecast as an input and manage exposure on both sides."
+    },
+    {
+      "at": "00:19:29",
+      "title": "Two industries, two clocks",
+      "summary": "Lines and plants take years while data centers are built in months, and neither side can fully adapt."
+    },
+    {
+      "at": "00:23:01",
+      "title": "Scenarios and capacity auctions",
+      "summary": "Planners can use ranges, but an auction needs a quantity to clear."
+    },
+    {
+      "at": "00:27:29",
+      "title": "Flexibility as a hedge",
+      "summary": "Demand response offsets forecast error, but data center flexibility is limited and often means on-site fossil power."
+    },
+    {
+      "at": "00:33:08",
+      "title": "Financial symmetry",
+      "summary": "Commitments from large loads should grow with the utility's exposure."
+    }
+  ],
+  "claims": [
+    {
+      "text": "PJM lowered its demand growth outlook on January 14, 2026, just after a capacity auction in which expectations of booming demand had produced record prices.",
+      "kind": "fact",
+      "speaker": "Andy Stone",
+      "at": "00:00:07",
+      "quote": "actually lowered its demand growth expectations in its January 14 forecast",
+      "concepts": ["Long-Term Load Forecast", "Base Residual Auction", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "There is no industry definition of a large load: thresholds run from 1 MW in some tariffs to 100 MW, and what matters is how much one customer can change the particular system it joins.",
+      "kind": "fact",
+      "speaker": "Shana Ramirez",
+      "at": "00:04:31",
+      "quote": "We see thresholds anywhere from one megawatt in some large load tariffs to a hundred megawatts",
+      "concepts": ["Large Load", "Large Load Tariff"],
+      "confidence": "high"
+    },
+    {
+      "text": "A data center can be built in under a year while the transmission and generation to serve it take 3 to 10 years, so a fast arrival or sudden exit leaves a mismatch that is costly to unwind.",
+      "kind": "mechanism",
+      "speaker": "Shana Ramirez",
+      "at": "00:05:32",
+      "quote": "a data center can be built in less than a year. Some transmission and generation can take three to 10 years to build",
+      "concepts": ["Speed to Power", "Data Center", "Stranded Cost"],
+      "confidence": "high"
+    },
+    {
+      "text": "Organic load growth can be forecast with the law of large numbers, but a single large load either connects or does not, so its uncertainty is binary and far bigger than utility planners normally face.",
+      "kind": "mechanism",
+      "speaker": "Arne Olson",
+      "at": "00:07:39",
+      "quote": "that's not a law of large numbers, you know, normal distribution, that's a binary distribution",
+      "concepts": ["Long-Term Load Forecast", "Large Load", "Load Realization"],
+      "confidence": "high"
+    },
+    {
+      "text": "For a utility with a million customers and 5,000 MW of peak load, organic growth of 1% to 2% adds 100 to 200 MW a year at most, so one 250 MW customer equals about two years of growth.",
+      "kind": "number",
+      "speaker": "Arne Olson",
+      "at": "00:06:38",
+      "quote": "If I'm looking at a single customer that has 250 megawatts of load, that might be two years worth of organic growth",
+      "concepts": ["Load Growth", "Peak Demand", "Large Load"],
+      "confidence": "high"
+    },
+    {
+      "text": "Companies that have never built a data center are filing requests with several utilities to hedge timing and location, which inflates apparent demand with no matching rise in real projects.",
+      "kind": "mechanism",
+      "speaker": "Shana Ramirez",
+      "at": "00:08:53",
+      "quote": "that inflates the apparent demand, but without a corresponding increase in actual projects",
+      "concepts": ["Speculative Load", "Duplicate Load Request", "Load Interconnection Queue"],
+      "confidence": "high"
+    },
+    {
+      "text": "Developers file about 10 requests for every one or two data centers they intend to build because utilities publish no guide to cheap locations and the only way to learn a site's cost is to ask for a study.",
+      "kind": "mechanism",
+      "speaker": "Arne Olson",
+      "at": "00:11:00",
+      "quote": "they might have 10 requests in to different utilities for every one or two data centers that they actually intend to build",
+      "concepts": ["Duplicate Load Request", "Large Load Interconnection", "Load Interconnection Queue"],
+      "confidence": "medium"
+    },
+    {
+      "text": "E3 recommends that forecasters count a data center only when it is more certain, for example when financial capital has been posted or an energy service agreement has been signed.",
+      "kind": "opinion",
+      "speaker": "Shana Ramirez",
+      "at": "00:12:01",
+      "quote": "when there has been some financial capital put down, uh, or when energy service agreements have been executed",
+      "concepts": ["Electric Service Agreement", "Load Realization", "Long-Term Load Forecast"],
+      "confidence": "high"
+    },
+    {
+      "text": "No complete database exists of the data centers already on the US grid, so forecasts of future load start from an unknown base and lean on announcements and news.",
+      "kind": "fact",
+      "speaker": "Shana Ramirez",
+      "at": "00:12:01",
+      "quote": "any type of database or anything that does have some of that information is very much incomplete",
+      "concepts": ["Data Center", "Large Load Registry"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Utilities traditionally preferred to over-forecast because building early costs a little while a shortage risks rotating blackouts, but the scale of investment for large loads weakens that preference.",
+      "kind": "mechanism",
+      "speaker": "Arne Olson",
+      "at": "00:15:10",
+      "quote": "It's much better to build a little bit too early and spend a little bit extra money than it is to put the grid reliability at risk",
+      "concepts": ["Forecast Bias", "Resource Adequacy", "Stranded Cost"],
+      "confidence": "high"
+    },
+    {
+      "text": "The planning mistake is to treat a load forecast as a prediction instead of an input: utilities should measure how much risk they carry if load grows faster than expected and if it falls short.",
+      "kind": "opinion",
+      "speaker": "Shana Ramirez",
+      "at": "00:17:24",
+      "quote": "the mistake is treating the forecast as a prediction rather than just an input to making your decisions",
+      "concepts": ["Long-Term Load Forecast", "Integrated Resource Plan"],
+      "confidence": "high"
+    },
+    {
+      "text": "A new high-voltage line in the US often takes 10 years or more from first plan to service, and the line between Idaho and Oregon has taken 19 years to reach construction; power plants typically take four to six years.",
+      "kind": "number",
+      "speaker": "Arne Olson",
+      "at": "00:19:29",
+      "quote": "a new high voltage transmission line can often take 10 years or even longer",
+      "concepts": ["Regional Transmission Planning", "Speed to Power"],
+      "confidence": "high"
+    },
+    {
+      "text": "RTOs use scenarios for long-term transmission planning, but a capacity auction needs a quantity to clear against, so the sloped demand curve is the only place where load uncertainty enters.",
+      "kind": "mechanism",
+      "speaker": "Arne Olson",
+      "at": "00:25:18",
+      "quote": "maybe they're embedding scenarios a little bit in their sloped demand curve",
+      "concepts": ["Variable Resource Requirement Curve", "Capacity Market", "Long Range Transmission Planning"],
+      "confidence": "high"
+    },
+    {
+      "text": "An RTO capacity auction works as a backstop or spot market for capacity, so each buyer should run its own scenarios and hedge against that spot price.",
+      "kind": "opinion",
+      "speaker": "Arne Olson",
+      "at": "00:26:28",
+      "quote": "The RTO is really almost the backstop or like the spot market for a capacity",
+      "concepts": ["Capacity Market", "Bilateral Capacity Contract"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Demand response from large loads hedges forecast error: it adds a resource if load grows faster than expected and lowers stranded asset risk if load does not appear.",
+      "kind": "mechanism",
+      "speaker": "Shana Ramirez",
+      "at": "00:27:29",
+      "quote": "if load grows faster than expected, and it reduces stranded asset risk if it does not",
+      "concepts": ["Demand Response", "Load Flexibility", "Stranded Cost"],
+      "confidence": "medium"
+    },
+    {
+      "text": "AI data centers have less flexibility than the public discussion suggests because they have customer contracts and downtime is expensive; when they do reduce grid use, on-site and mostly fossil generation usually takes over.",
+      "kind": "fact",
+      "speaker": "Shana Ramirez",
+      "at": "00:28:40",
+      "quote": "they do have contracts with their customers that they have to fulfill, and you know, being down is very expensive for them",
+      "concepts": ["Flexible Data Center", "Behind-the-Meter Generation", "Load Flexibility"],
+      "confidence": "medium"
+    },
+    {
+      "text": "On-site resources and an agreed operating limit let a data center connect while full grid studies continue; that is not the cheapest design, but it is faster, and the site can join the wholesale market later.",
+      "kind": "mechanism",
+      "speaker": "Arne Olson",
+      "at": "00:29:51",
+      "quote": "it's a way for them to get online quicker while all the studies are being done",
+      "concepts": ["Speed to Power", "Non-Firm Load Service", "Behind-the-Meter Generation", "Co-Location"],
+      "confidence": "high"
+    },
+    {
+      "text": "During the current data center rush, faster interconnection and non-firm service options change large customers' behavior more than price signals in rate design do.",
+      "kind": "mechanism",
+      "speaker": "Shana Ramirez",
+      "at": "00:32:01",
+      "quote": "So what we've seen is faster interconnection, um, non-firm service options, and those can be more motivating to a data center than price signals",
+      "concepts": ["Rate Design", "Non-Firm Load Service", "Large Load Interconnection"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Financial symmetry means a large load's commitment tracks the utility's exposure: little at the exploration stage, then construction contributions, pass-through of upgrade costs and rising collateral once capital is being spent.",
+      "kind": "mechanism",
+      "speaker": "Shana Ramirez",
+      "at": "00:34:17",
+      "quote": "collateral requirements that ramp up with the risk to the utility and other ratepayers",
+      "concepts": ["Contribution in Aid of Construction", "Collateral Requirement", "Large Load Tariff"],
+      "confidence": "high"
+    },
+    {
+      "text": "Rate design has always been about fair allocation of cost among customers; very large loads now force utilities and regulators to allocate risk as well.",
+      "kind": "opinion",
+      "speaker": "Arne Olson",
+      "at": "00:35:25",
+      "quote": "These data centers are large enough that we're now having to think about equitable allocation of risk",
+      "concepts": ["Rate Design", "Cost Causation", "Large Load Tariff"],
+      "confidence": "high"
+    },
+    {
+      "text": "New gas plants built for data center reliability need not lock in gas use, because later wind, solar and possibly nuclear can cut how often those plants run.",
+      "kind": "opinion",
+      "speaker": "Arne Olson",
+      "at": "00:38:36",
+      "quote": "then you can use those natural gas plants less and less over time",
+      "concepts": ["Capacity Factor", "Resource Adequacy"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Range of large load thresholds in US tariffs", "value": "1 to 100", "unit": "MW", "as_of": "2026", "region": "United States", "speaker": "Shana Ramirez", "at": "00:04:31" },
+    { "metric": "Time to build a data center", "value": "less than 1", "unit": "year", "as_of": "2026", "region": "United States", "speaker": "Shana Ramirez", "at": "00:05:32" },
+    { "metric": "Time to build transmission and generation for a large load", "value": "3 to 10", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "Shana Ramirez", "at": "00:05:32" },
+    { "metric": "Annual organic growth of a hypothetical 5,000 MW utility with a million customers", "value": "100 to 200", "unit": "MW per year", "as_of": "2026", "region": "United States", "speaker": "Arne Olson", "at": "00:06:38" },
+    { "metric": "Requests filed per one or two data centers actually intended", "value": "10", "unit": "requests", "as_of": "2026", "region": "United States", "speaker": "Arne Olson", "at": "00:11:00" },
+    { "metric": "Time from first plan to service for a high-voltage line", "value": "10 or more", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "Arne Olson", "at": "00:19:29" },
+    { "metric": "Age of the Idaho to Oregon transmission project, now under construction", "value": "19", "unit": "years", "as_of": "2026-01", "region": "Idaho and Oregon", "speaker": "Arne Olson", "at": "00:19:29" },
+    { "metric": "Typical time to develop a power plant", "value": "4 to 6", "unit": "years", "as_of": "2026", "region": "United States", "speaker": "Arne Olson", "at": "00:19:29" }
+  ],
+  "mental_models": [
+    {
+      "name": "Law of large numbers versus the binary customer",
+      "explanation": "Statistics can forecast many small customers but not one customer the size of two years of growth. When a few yes or no decisions dominate the total, plan for each outcome instead of averaging them.",
+      "speaker": "Arne Olson",
+      "at": "00:07:39"
+    },
+    {
+      "name": "Financial symmetry",
+      "explanation": "At each stage of a project, compare what the customer has at risk with what the utility and other ratepayers have at risk. Deposits and collateral should rise at the same points where the utility's own spending rises.",
+      "speaker": "Shana Ramirez",
+      "at": "00:33:08"
+    },
+    {
+      "name": "The hurricane cone",
+      "explanation": "A single forecast line implies precision that does not exist. Like a hurricane track, a load forecast should be read as a cone: places near the center line still prepare, and the cone is redrawn as information arrives.",
+      "speaker": "Shana Ramirez",
+      "at": "00:23:01"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The current pace of projected US large load growth will slow, mainly because of physical limits and equipment backlogs rather than vanishing demand.",
+      "speaker": "Shana Ramirez",
+      "at": "00:36:30",
+      "quote": "I expect that the current pace of the projected growth will eventually slow",
+      "deadline": null
+    },
+    {
+      "text": "Over the next five years some US utilities will spend money on large loads that then withdraw.",
+      "speaker": "Arne Olson",
+      "at": "00:37:31",
+      "quote": "There will be cases where the utility spends some money and the data center load goes away",
+      "deadline": "2031-01-31"
+    },
+    {
+      "text": "Serving new large loads reliably will probably bring a wave of US investment in fossil fuel plants.",
+      "speaker": "Arne Olson",
+      "at": "00:38:36",
+      "quote": "there probably is going to be a wave of investment in fossil fuel plants to ensure that these loads can be served reliably",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether better forecasts solve the large load problem",
+      "position": "Forecasts will never be right in this environment, so planning should manage exposure across a range of outcomes.",
+      "against": "The common framing that utilities and grid operators must get the forecast right",
+      "speaker": "Shana Ramirez",
+      "at": "00:17:24"
+    },
+    {
+      "topic": "How flexible AI data centers are",
+      "position": "Studies and developer conversations show less flexibility than claimed, and assuming flexibility is itself a forecast risk.",
+      "against": "Industry enthusiasm about curtailable data centers",
+      "speaker": "Shana Ramirez",
+      "at": "00:28:40"
+    }
+  ],
+  "concepts": [
+    "Long-Term Load Forecast",
+    "Load Growth",
+    "Large Load",
+    "Large Load Tariff",
+    "Data Center",
+    "Speculative Load",
+    "Duplicate Load Request",
+    "Load Interconnection Queue",
+    "Load Realization",
+    "Large Load Interconnection",
+    "Electric Service Agreement",
+    "Speed to Power",
+    "Stranded Cost",
+    "Resource Adequacy",
+    "Capacity Market",
+    "Variable Resource Requirement Curve",
+    "Long Range Transmission Planning",
+    "Demand Response",
+    "Load Flexibility",
+    "Flexible Data Center",
+    "Behind-the-Meter Generation",
+    "Non-Firm Load Service",
+    "Rate Design",
+    "Contribution in Aid of Construction",
+    "Collateral Requirement"
+  ],
+  "new_concepts": [
+    {
+      "name": "Financial Symmetry",
+      "definition": "The principle that a large load's financial commitment should rise in step with the capital and stranded cost risk the utility and other customers carry for it.",
+      "aliases": ["symmetric financial commitment"]
+    }
+  ],
+  "entities": [
+    { "name": "PJM Interconnection", "kind": "market" },
+    { "name": "Midcontinent Independent System Operator", "kind": "market" },
+    { "name": "Electric Reliability Council of Texas", "kind": "market" },
+    { "name": "Energy and Environmental Economics", "kind": "organization" },
+    { "name": "Kleinman Center for Energy Policy", "kind": "organization" },
+    { "name": "Shana Ramirez", "kind": "person" },
+    { "name": "Arne Olson", "kind": "person" },
+    { "name": "Andy Stone", "kind": "person" }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Forecasting Large Loads in the Age of AI Data Centers",
+      "author": "Energy and Environmental Economics",
+      "at": "00:07:39"
+    },
+    {
+      "kind": "report",
+      "title": "MISO Futures, including Future 2A, used in its 20-year transmission outlook",
+      "author": "MISO",
+      "at": "00:25:18"
+    }
+  ],
+  "open_questions": [
+    "What share of requested load has signed a service agreement in each RTO, and how would forecasts change if only that load counted?",
+    "Would a published map of low-cost connection sites reduce duplicate load requests?",
+    "At what level of collateral do real data center projects start to walk away along with the speculative ones?",
+    "Will large loads become price sensitive once speed to power stops being the constraint?"
+  ]
+}

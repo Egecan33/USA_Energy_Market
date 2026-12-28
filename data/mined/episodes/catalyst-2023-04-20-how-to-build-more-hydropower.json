@@ -1,0 +1,528 @@
+{
+  "episode_id": "catalyst-2023-04-20-how-to-build-more-hydropower",
+  "one_liner": "Natel Energy's Gia Schneider argues that hydropower grows again only through smaller distributed projects and fish-safe turbine upgrades, because megaprojects defeat both cost control and river health.",
+  "summary": "Guest host Lara Pierpoint interviews Gia Schneider, chief executive of turbine maker Natel Energy. Schneider starts with the asset: about 1.3 TW of hydropower worldwide, the third largest source of electricity, able to supply every grid service from black start to spinning reserve. The energy comes mainly from the height water falls, not its speed, which is why engineers built ever taller dams. That logic ended in projects of 15 to 20 GW that take 10 to 15 years, and time itself destroys the cost estimate. A river's drop can instead be split into several smaller plants of tens to hundreds of megawatts, easier to budget and less harmful. Run of river, properly used, means no months-long storage; turbines with no dam at all struggle because equipment must be guarded from logs and debris. The harm from dams is not a question of size but of whether water, sediment and fish can still pass, and she points to beaver dams as a model. Getting fish downstream is the hard part. Fine screens are costly, clog and leak fish, so Natel shapes thick, forward-swept blades that let more than 99% through without losing output. Climate change will strand some dams and favor others; better forecasts can replace some concrete, and in California groundwater recharge matters more than new reservoirs. About 130 GW of old plants need new equipment within a decade. If they are not upgraded, environmental rules will cut their output. For new projects she fears interconnection more than permitting.",
+  "why_it_matters": "It gives a usable frame for judging hydro proposals: head, storage, connectivity and build time, in place of size alone. The aging fleet is the near-term market, and Natel sells the replacement turbine, so the 99% fish passage and equal cost claims need independent tests.",
+  "signal": 4,
+  "pillars": [
+    "generation",
+    "reliability-resilience",
+    "regulation-institutions",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Gia Schneider",
+      "role": "Co-founder and CEO",
+      "org": "Natel Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:10",
+      "title": "What hydropower does today",
+      "summary": "About 1.3 TW balances grids beside gas and supplies a full set of reliability services."
+    },
+    {
+      "at": "00:04:21",
+      "title": "How the energy is made",
+      "summary": "Falling height gives most of the energy, which explains tall dams."
+    },
+    {
+      "at": "00:08:41",
+      "title": "What dams do to rivers",
+      "summary": "Hard barriers stop sediment, fish and water in ways that natural log jams and beaver dams do not."
+    },
+    {
+      "at": "00:15:22",
+      "title": "Why growth stalled",
+      "summary": "Projects grew from a few megawatts to 20 GW and became impossible to estimate or finish on time."
+    },
+    {
+      "at": "00:21:56",
+      "title": "Run of river and hydrokinetic",
+      "summary": "The first avoids long storage; the second needs costly protection from debris."
+    },
+    {
+      "at": "00:28:20",
+      "title": "Forecasts, floods and drought",
+      "summary": "Early release based on better forecasts can stand in for more concrete as extremes grow."
+    },
+    {
+      "at": "00:33:23",
+      "title": "California without snow",
+      "summary": "Groundwater recharge through flooded fields and restored streams is the lasting reservoir."
+    },
+    {
+      "at": "00:38:41",
+      "title": "Moving fish past turbines",
+      "summary": "Ladders help fish upstream; screens fail downstream; blade shape offers another answer."
+    },
+    {
+      "at": "00:45:09",
+      "title": "The upgrade wave and policy",
+      "summary": "About 130 GW turns over in a decade, helped by federal money, while new projects face interconnection delays."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The world has about 1.3 TW of operating hydropower, which makes it the largest source of renewable electricity and the third largest source of electricity after coal and gas.",
+      "kind": "number",
+      "speaker": "Gia Schneider",
+      "at": "00:02:10",
+      "quote": "today we have about 1.3 terawatts of installed operating hydropower",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In US power markets that have hydro, it is dispatched in parallel with gas each day to balance the system, because it can supply all the usual reliability services.",
+      "kind": "mechanism",
+      "speaker": "Gia Schneider",
+      "at": "00:03:15",
+      "quote": "hydro and gas are the two assets like basically dispatching in parallel with each other to balance the grid",
+      "concepts": [
+        "Conventional Hydropower",
+        "Security-Constrained Economic Dispatch",
+        "Duck Curve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hydropower can start a dead grid, regulate voltage, move up and down on signal and hold spinning reserve with the inertia of its heavy machines.",
+      "kind": "mechanism",
+      "speaker": "Gia Schneider",
+      "at": "00:05:58",
+      "quote": "it can provide spinning reserves because there's a lot of inertia",
+      "concepts": [
+        "Black Start Service",
+        "Synchronized Reserve",
+        "Inertia",
+        "Frequency Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most of the energy in a hydro plant comes from the height the water falls, and only a smaller part from its speed, so a dam works by collecting a river's drop at a single point.",
+      "kind": "mechanism",
+      "speaker": "Gia Schneider",
+      "at": "00:04:21",
+      "quote": "you're basically capturing that slope change um over it at one single point",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hydro megaprojects of 15 to 20 GW take 10 to 15 years to build, and the long schedule itself makes their cost very hard to estimate.",
+      "kind": "mechanism",
+      "speaker": "Gia Schneider",
+      "at": "00:16:23",
+      "quote": "We're talking 10 to 15 years to build, and that time compounds the cost estimation challenge",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Hydropower growth depends on moving from single giant dams to projects of tens to hundreds of megawatts, because smaller projects give tighter control over cost and schedule.",
+      "kind": "opinion",
+      "speaker": "Gia Schneider",
+      "at": "00:17:27",
+      "quote": "moving to more distributed projects allows allows a much tighter control over all of the things that end up driving cost on the project",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "One river slope can be developed with a single large dam at the bottom or several smaller plants along it; changes in material and labor cost have moved the balance toward the smaller ones.",
+      "kind": "mechanism",
+      "speaker": "Gia Schneider",
+      "at": "00:20:54",
+      "quote": "You could approach that by building five projects, you know, at different intervals down that slope",
+      "concepts": [
+        "Conventional Hydropower",
+        "Run-of-River Hydropower"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "River turbines with no dam have stayed costly because they must be shielded from logs and debris, and the shield adds construction and cleaning cost.",
+      "kind": "mechanism",
+      "speaker": "Gia Schneider",
+      "at": "00:22:58",
+      "quote": "the challenge in hydrokinetic is simply water can move through your turbine or around your turbine. You have to still protect your turbine",
+      "concepts": [
+        "Hydrokinetic Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Run-of-river hydro usually still has a dam or a drop; what defines it is that it has no large reservoir holding water for months.",
+      "kind": "fact",
+      "speaker": "Gia Schneider",
+      "at": "00:24:00",
+      "quote": "what we don't have is a massive reservoir that is that is storing water for months at a time",
+      "concepts": [
+        "Run-of-River Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The damage a dam does depends less on its size than on whether water, sediment, debris and fish can still move through; small dams can do major harm.",
+      "kind": "mechanism",
+      "speaker": "Gia Schneider",
+      "at": "00:25:08",
+      "quote": "It's not a size thing. You could have big dams, you could have small dams",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Aswan High Dam lost output quickly because it filled with silt and had no plan to let sediment keep moving.",
+      "kind": "fact",
+      "speaker": "Gia Schneider",
+      "at": "00:14:11",
+      "quote": "it rapidly unfortunately became a lot less productive as a hydropower asset because it filled up with silt",
+      "concepts": [
+        "Conventional Hydropower"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Fine screens that keep fish out of hydro turbines raise both capital and operating cost because they clog, and recent testing in Germany and Austria shows more fish get through than expected.",
+      "kind": "fact",
+      "speaker": "Gia Schneider",
+      "at": "00:40:53",
+      "quote": "screens have been increasingly shown to not necessarily keep as many fish out",
+      "concepts": [
+        "Fish-Safe Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Natel's turbine blades have a thick leading edge that pushes fish aside like an airbag and a forward sweep that turns hits into glancing ones; the company says over 99% of fish pass safely with no loss of power.",
+      "kind": "mechanism",
+      "speaker": "Gia Schneider",
+      "at": "00:42:59",
+      "quote": "greater than 99% safe for fish passage",
+      "concepts": [
+        "Fish-Safe Turbine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Climate change raises both the largest expected flood and the chance of drought at many dams; better forecasts that allow early release can replace part of the concrete that owners would otherwise add.",
+      "kind": "mechanism",
+      "speaker": "Gia Schneider",
+      "at": "00:29:26",
+      "quote": "do I use better forecast methodology to give me a heads up so that I can start releasing way in advance",
+      "concepts": [
+        "Conventional Hydropower",
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hydropower had a strong year in the western US in 2022 despite the drought, because the Pacific Northwest was wet enough and the intertie moved that power to California every day.",
+      "kind": "fact",
+      "speaker": "Gia Schneider",
+      "at": "00:31:31",
+      "quote": "despite the West being in an overall drought it was a pretty great year for hydropower",
+      "concepts": [
+        "Conventional Hydropower",
+        "Duck Curve"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 130 GW of existing hydropower worldwide needs new equipment within ten years; plants that are not upgraded risk forced cuts in output for environmental reasons.",
+      "kind": "number",
+      "speaker": "Gia Schneider",
+      "at": "00:45:09",
+      "quote": "There's something like 130 gigawatts or so of hydro that is going to turn over here in the next decade",
+      "concepts": [
+        "Conventional Hydropower",
+        "Hydropower Relicensing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "For new hydropower in the US, interconnection is a larger obstacle than permitting, where the industry and environmental groups have already made progress.",
+      "kind": "opinion",
+      "speaker": "Gia Schneider",
+      "at": "00:49:00",
+      "quote": "I think the thing I'm more concerned about actually, though, is interconnection",
+      "concepts": [
+        "Interconnection Queue",
+        "Generator Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The infrastructure law gave about $2.5 billion in federal money for hydropower, by Schneider's estimate, and the Inflation Reduction Act extended its tax credits to hydro.",
+      "kind": "number",
+      "speaker": "Gia Schneider",
+      "at": "00:47:19",
+      "quote": "something like two and a half billion dollars of you know directed uh federal dollars out through the DOE",
+      "concepts": [
+        "Investment Tax Credit",
+        "Production Tax Credit"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Operating hydropower capacity",
+      "value": "about 1.3",
+      "unit": "TW",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Gia Schneider",
+      "at": "00:02:10"
+    },
+    {
+      "metric": "Hydropower share of electricity generation",
+      "value": "16",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Lara Pierpoint",
+      "at": "00:01:06"
+    },
+    {
+      "metric": "New hydropower the IEA says is needed each year",
+      "value": "20",
+      "unit": "GW/year",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Gia Schneider",
+      "at": "00:07:25"
+    },
+    {
+      "metric": "Build time of a hydro megaproject",
+      "value": "10 to 15",
+      "unit": "years",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Gia Schneider",
+      "at": "00:16:23"
+    },
+    {
+      "metric": "Hydropower due for new equipment in the next decade",
+      "value": "about 130",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Gia Schneider",
+      "at": "00:45:09"
+    },
+    {
+      "metric": "Fish passing safely through Natel's blades, as claimed",
+      "value": "over 99",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Gia Schneider",
+      "at": "00:42:59"
+    },
+    {
+      "metric": "Highest head for Natel's turbines",
+      "value": "about 125",
+      "unit": "feet",
+      "as_of": "2023",
+      "region": null,
+      "speaker": "Gia Schneider",
+      "at": "00:44:01"
+    },
+    {
+      "metric": "Unit size in large run-of-river plants",
+      "value": "20 to 80",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Gia Schneider",
+      "at": "00:44:01"
+    },
+    {
+      "metric": "Net groundwater loss in California",
+      "value": "about 1 million",
+      "unit": "acre-feet/year",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Gia Schneider",
+      "at": "00:35:29"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Split the drop",
+      "explanation": "A river's fall is a fixed budget of energy that can be taken in one place or several. Taking it in steps gives up some scale but shortens each project, limits cost surprises and leaves more of the river connected.",
+      "speaker": "Gia Schneider",
+      "at": "00:20:54"
+    },
+    {
+      "name": "Connectivity, not size",
+      "explanation": "Judge a dam by what can still pass through it: water, sediment, wood and fish. A small barrier that blocks them all is worse than a large one that does not.",
+      "speaker": "Gia Schneider",
+      "at": "00:25:08"
+    },
+    {
+      "name": "Forecast in place of concrete",
+      "explanation": "When extremes grow, compare the cost of a stronger structure with the value of earlier warning. If water can be released in advance, information replaces part of the material.",
+      "speaker": "Gia Schneider",
+      "at": "00:29:26"
+    },
+    {
+      "name": "Beat the rule before it arrives",
+      "explanation": "If a cleaner design costs the same and gives the same output, use it even where no rule demands it, because it protects a 40-year asset from later regulation.",
+      "speaker": "Gia Schneider",
+      "at": "00:18:31"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Roughly 130 GW of existing hydropower will need re-equipping within ten years of 2023.",
+      "speaker": "Gia Schneider",
+      "at": "00:45:09",
+      "quote": "130 gigawatts or so of hydro that is going to turn over here in the next decade",
+      "deadline": "2033-12-31"
+    },
+    {
+      "text": "Hydro plants that do not improve their environmental performance will have their output curtailed over time.",
+      "speaker": "Gia Schneider",
+      "at": "00:46:12",
+      "quote": "more negative environmental performance will result over time in curtailment of the asset",
+      "deadline": null
+    },
+    {
+      "text": "Some existing dams in drying regions will need to be downsized or rethought.",
+      "speaker": "Gia Schneider",
+      "at": "00:30:26",
+      "quote": "an existing hydro facility will probably need to be downsized",
+      "deadline": null
+    },
+    {
+      "text": "Interconnection will stay a major obstacle for new hydropower and other clean generation in the US.",
+      "speaker": "Gia Schneider",
+      "at": "00:49:00",
+      "quote": "it already is today and will continue to be a major issue",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether bigger hydro is better",
+      "position": "Several smaller plants often beat one massive dam on cost control and environmental effect.",
+      "against": "The long-held industry belief that bigger is always better",
+      "speaker": "Gia Schneider",
+      "at": "00:19:54"
+    },
+    {
+      "topic": "How California should store water without snow",
+      "position": "Investment should go to groundwater recharge and distributed projects, not only to new reservoirs.",
+      "against": "The usual answer of building more large reservoirs",
+      "speaker": "Gia Schneider",
+      "at": "00:34:27"
+    }
+  ],
+  "concepts": [
+    "Conventional Hydropower",
+    "Run-of-River Hydropower",
+    "Hydrokinetic Power",
+    "Fish-Safe Turbine",
+    "Security-Constrained Economic Dispatch",
+    "Duck Curve",
+    "Black Start Service",
+    "Synchronized Reserve",
+    "Inertia",
+    "Frequency Regulation",
+    "Grid Resilience",
+    "Hydropower Relicensing",
+    "Interconnection Queue",
+    "Generator Interconnection",
+    "Investment Tax Credit",
+    "Production Tax Credit"
+  ],
+  "new_concepts": [
+    {
+      "name": "Run-of-River Hydropower",
+      "definition": "Hydroelectric generation that uses river flow with little or no reservoir, so output follows rainfall and the plant cannot store energy for later use.",
+      "aliases": [
+        "run of river hydro",
+        "run-of-river"
+      ]
+    },
+    {
+      "name": "Hydrokinetic Power",
+      "definition": "Electricity from turbines placed directly in a moving river or tidal current, with no dam or drop, so energy comes only from the speed of the water.",
+      "aliases": [
+        "hydrokinetic turbine",
+        "in-stream hydro"
+      ]
+    },
+    {
+      "name": "Fish-Safe Turbine",
+      "definition": "A hydropower turbine with blades shaped so that fish can pass through it unharmed, which removes the need for fine screens.",
+      "aliases": [
+        "fish-friendly turbine",
+        "safe fish passage turbine"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Natel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Gia Schneider",
+      "kind": "person"
+    },
+    {
+      "name": "Lara Pierpoint",
+      "kind": "person"
+    },
+    {
+      "name": "International Energy Agency",
+      "kind": "organization"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Infrastructure Investment and Jobs Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "title": "Peer-reviewed estimate of global hydropower potential",
+      "author": null,
+      "at": "00:01:06"
+    },
+    {
+      "kind": "paper",
+      "title": "German and Austrian study of fish passing through fine screens",
+      "author": null,
+      "at": "00:40:53"
+    }
+  ],
+  "open_questions": [
+    "Which of the 130 GW of plants due for upgrades lie within the 125 foot head limit of fish-safe turbines?",
+    "Do several smaller plants on one river cost less per MWh than a single dam once roads, lines and permits are counted?",
+    "Have independent tests confirmed 99% fish survival for species other than salmon and at full output?",
+    "How much federal hydropower money was actually awarded under the infrastructure law?",
+    "How much dam reinforcement can forecast-based release avoid?"
+  ]
+}

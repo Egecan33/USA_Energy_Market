@@ -1,0 +1,586 @@
+{
+  "episode_id": "energy-capital-2026-01-21-is-texas-ready-for-winter-now",
+  "one_liner": "Former Texas commissioner Will McAdams says batteries and enforced weatherization have broken the chain of failures behind Winter Storm Uri, and that small distributed resources need nodal prices before they can help with load growth.",
+  "summary": "Matt Boms talks with Will McAdams, who joined the Public Utility Commission of Texas right after Winter Storm Uri. McAdams describes Uri as a chain. About 4 GW of generation was lost in under 30 minutes, frequency became unstable, more plants tripped, deep load shed cut power to the gas system, and frozen gas lines then kept plants off for days. He argues that the chain is now broken at two points. Batteries, which he puts at 11 to 15 GW against 1 to 1.5 GW in 2021, would have caught the frequency drop, and generators must meet a weather standard that inspectors check and that carries fines of up to $1 million a day. He expects short disruptions in future but no repeat of the long outages. On growth, he compares today with the air conditioning boom after the war and warns that most of the queue will not be served within five years. Bills combine a market energy price and a regulated delivery charge. Delivery charges will rise, but new industrial users can spread the fixed cost if wires and loads arrive in step. The second half is about small resources. The ADER pilot pays aggregations a zonal price, which hides the value of a battery beside a busy substation, so he wants nodal settlement for distributed resources and demand response. He credits batteries with holding down price spikes, says that wires companies need access to them by ownership or lease, and sees factories arriving with their own generation, storage and solar.",
+  "why_it_matters": "It is a former regulator's own account of what the post-Uri rules changed and what they did not. The settlement point is concrete: whether ERCOT pays aggregated home batteries at the node or at the load zone decides where they get built. His claim that large loads lower residential delivery charges depends on timing, so it is testable as new lines and new loads arrive. He now runs an advisory firm and the host leads an advanced energy trade group, so both have a stake in distributed resources.",
+  "signal": 3,
+  "pillars": [
+    "reliability-resilience",
+    "regional-markets",
+    "storage-flexibility",
+    "retail-affordability",
+    "demand-load-growth"
+  ],
+  "guests": [
+    {
+      "name": "Will McAdams",
+      "role": "Founder; former commissioner, Public Utility Commission of Texas",
+      "org": "McAdams Energy Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:39",
+      "title": "How Uri unfolded",
+      "summary": "McAdams rebuilt the sequence of the 2021 outage: plant losses, frequency trouble, load shed and frozen gas supply."
+    },
+    {
+      "at": "00:04:52",
+      "title": "What changed since 2021",
+      "summary": "Far more batteries, a strict ambient temperature standard, seasonal inspections and large fines."
+    },
+    {
+      "at": "00:07:04",
+      "title": "Is this load growth unprecedented",
+      "summary": "He compares it with the 1950s and 1960s and says the queue cannot be served in five years."
+    },
+    {
+      "at": "00:10:51",
+      "title": "Why delivery charges are rising",
+      "summary": "Regulated wires costs grow, but large new users can spread them if their arrival is synchronized with construction."
+    },
+    {
+      "at": "00:16:52",
+      "title": "ADER and nodal pricing",
+      "summary": "Zonal settlement dilutes the value of aggregated home batteries and solar next to busy substations."
+    },
+    {
+      "at": "00:22:59",
+      "title": "Flexible residential demand",
+      "summary": "Flat data center load raises system use, but air conditioning still sets the peaks that demand response can shave."
+    },
+    {
+      "at": "00:29:03",
+      "title": "Batteries and price spikes",
+      "summary": "Granular price signals drew batteries, which then reduced visits to the system-wide offer cap."
+    },
+    {
+      "at": "00:32:14",
+      "title": "Should wires companies use batteries",
+      "summary": "McAdams says delivery operators need access to batteries, whether owned or rented."
+    },
+    {
+      "at": "00:35:55",
+      "title": "Factories bring their own tools",
+      "summary": "Reshoring companies arrive with behind-the-meter gas, batteries and solar to provide for themselves."
+    }
+  ],
+  "claims": [
+    {
+      "text": "At the start of Winter Storm Uri in February 2021, ERCOT lost about 4 GW of generation in less than 30 minutes, which made system frequency unstable and tripped more plants.",
+      "kind": "fact",
+      "speaker": "Will McAdams",
+      "at": "00:03:01",
+      "quote": "we lost four gigawatts of power generation in less than 30 minutes",
+      "concepts": [
+        "Winter Storm Uri",
+        "Grid Frequency",
+        "Cascading Outage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Load shed during Winter Storm Uri cut power to the natural gas system, and the gas then froze in place, so the blackouts fed on themselves and lasted about four more days.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "00:03:01",
+      "quote": "when those molecules stopped, when the power was cut off, they froze in place",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Firm Load Shed",
+        "Freeze-Off"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries on the scale Texas has in 2026 would have arrested the frequency drop in Winter Storm Uri and given the gas fleet time to catch up; McAdams says there may have been no outages, while calling this hindsight.",
+      "kind": "opinion",
+      "speaker": "Will McAdams",
+      "at": "00:03:01",
+      "quote": "They would have arrested the frequency freefall, stabilized the system, allowed the gas fleet to catch up",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Fast Frequency Response",
+        "Winter Storm Uri"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "McAdams puts ERCOT batteries at 11 to 15 GW in January 2026, against 1 to 1.5 GW during Winter Storm Uri. The show notes say less than 1 GW for 2021.",
+      "kind": "number",
+      "speaker": "Will McAdams",
+      "at": "00:04:52",
+      "quote": "we have 15 gigawatts of batteries, 11 to 15, many that are in development",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas requires generators to weatherize to a regional ambient temperature standard, for example minus 17 degrees in the Panhandle, with wrapped pipes, windbreaks, heaters and staff on site before a storm.",
+      "kind": "fact",
+      "speaker": "Will McAdams",
+      "at": "00:04:52",
+      "quote": "you have to weatherize your power plant to a minus 17 degree standard",
+      "concepts": [
+        "Extreme Cold Weather Temperature",
+        "Generator Weatherization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT has hired hundreds of inspectors who check generator weatherization every season, and the Texas commission can fine a non-compliant generator up to $1 million per day per incident.",
+      "kind": "fact",
+      "speaker": "Will McAdams",
+      "at": "00:04:52",
+      "quote": "the PUC can fine them up to a million dollars per day per incident",
+      "concepts": [
+        "Generator Weatherization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most of the energy users waiting in the ERCOT queue will not be served within five years, because distribution, long-distance transmission and generation capacity are all short.",
+      "kind": "forecast",
+      "speaker": "Will McAdams",
+      "at": "00:09:10",
+      "quote": "they are not all going to be served in the next five years",
+      "concepts": [
+        "Load Interconnection Queue",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A Texas power bill has two parts: a deregulated energy price set by the market, and a regulated delivery charge that recovers the cost of lines over about 30 years plus a return to the utility.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "00:10:51",
+      "quote": "that’s based on how much that big power line cost over 30 years",
+      "concepts": [
+        "Delivery Charge",
+        "Residential Electric Bill",
+        "Cost-of-Service Regulation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New industrial loads in Texas can lower what homes pay for delivery, because each unit they consume carries a delivery charge and spreads fixed wires costs over a broader base.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "00:12:14",
+      "quote": "socialize the cost of all the infrastructure that’s coming in across a broader base of ratepayers",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Delivery Charge",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large loads only relieve Texas households if they connect in step with new lines; a lag between building transmission and adding load leaves existing customers to pay for the wires.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "00:14:09",
+      "quote": "you don’t want there to be a lag in the big new transmission lines being built and those costs being imposed on people",
+      "concepts": [
+        "Large Load Rate Impact",
+        "Load Ramp",
+        "Transmission Cost Allocation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's ADER pilot settles aggregated home and business resources at a zonal price rather than the nodal price of the nearby substation, which dilutes what a well-placed battery can earn.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "00:17:43",
+      "quote": "They only get a price point that’s settled on a regional basis. And that dilutes the overall value",
+      "concepts": [
+        "Aggregate Distributed Energy Resource",
+        "Locational Marginal Pricing",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT was testing in January 2026 whether it can safely dispatch and settle small aggregations neighborhood by neighborhood, which McAdams hopes will bring nodal pricing to ADER within 6 to 12 months.",
+      "kind": "forecast",
+      "speaker": "Will McAdams",
+      "at": "00:20:30",
+      "quote": "in the next six months to 12 months, ERCOT is able to employ this technology and implement that",
+      "concepts": [
+        "Aggregate Distributed Energy Resource",
+        "DER Aggregation"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Around-the-clock industrial load will raise the average use of the ERCOT fleet from about 30% toward 70% of installed capacity, but air conditioning will still stack a peak on top.",
+      "kind": "forecast",
+      "speaker": "Will McAdams",
+      "at": "00:23:23",
+      "quote": "the peaks are still going to be there because AC load is going to fill in right on top of that",
+      "concepts": [
+        "Load Factor",
+        "Peak Demand",
+        "Demand Response"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Aggregated residential demand response has become dependable for ERCOT because software manages tens of thousands of homes and builds in a margin for customers who override their thermostats.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "00:25:54",
+      "quote": "they will build in a margin to where they know they are going to hit their number",
+      "concepts": [
+        "Demand Response",
+        "Virtual Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A study by Boms's trade group puts the value of distributed energy resources in ERCOT at about $1,850 per customer in savings over ten years.",
+      "kind": "number",
+      "speaker": "Matt Boms",
+      "at": "00:27:02",
+      "quote": "it came out to about $1,850 per customer over the next 10 years in savings",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas retail providers have a direct incentive to reduce their customers' demand at peak, because it cuts the amount of high-priced power they must buy, while the customer is shielded from the price risk.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "00:27:40",
+      "quote": "that retail electric provider has an interest in taking power needs off the system",
+      "concepts": [
+        "Retail Electric Provider",
+        "Demand Response"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT's granular nodal prices create volatility at the substation where something goes wrong, and that volatility is what attracted batteries that then dampen it.",
+      "kind": "mechanism",
+      "speaker": "Will McAdams",
+      "at": "00:31:00",
+      "quote": "We’ve created a system that at its core is volatile, but it attracts innovative solutions to help solve for volatility",
+      "concepts": [
+        "Locational Marginal Pricing",
+        "Battery Energy Storage System",
+        "Price Formation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "After ERCOT batteries grew from about 5 GW to 10 GW, prices reached the system-wide offer cap only about twice; McAdams credits batteries that discharge as each price step is passed.",
+      "kind": "number",
+      "speaker": "Will McAdams",
+      "at": "00:31:00",
+      "quote": "we haven’t hit the system wide offer cap, but like two times",
+      "concepts": [
+        "System-Wide Offer Cap",
+        "Battery Energy Storage System",
+        "Scarcity Pricing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas wires companies should have access to batteries as a grid tool, whether they own them or rent them.",
+      "kind": "opinion",
+      "speaker": "Will McAdams",
+      "at": "00:32:54",
+      "quote": "A wires delivery system operator should have access to the technology of batteries",
+      "concepts": [
+        "Transmission and Distribution Utility",
+        "Storage as a Transmission Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Factories moving to Texas increasingly bring their own behind-the-meter gas generation, batteries and solar, because they want the ability to provide for themselves.",
+      "kind": "fact",
+      "speaker": "Will McAdams",
+      "at": "00:35:55",
+      "quote": "They’re putting in their own behind the meter generation. They’re putting their own batteries in",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Reshoring"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Generation lost at the start of Winter Storm Uri, in under 30 minutes",
+      "value": "4",
+      "unit": "GW",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Will McAdams",
+      "at": "00:03:01"
+    },
+    {
+      "metric": "Battery capacity during Winter Storm Uri, as stated",
+      "value": "1 to 1.5",
+      "unit": "GW",
+      "as_of": "2021-02",
+      "region": "ERCOT",
+      "speaker": "Will McAdams",
+      "at": "00:03:01"
+    },
+    {
+      "metric": "Battery capacity in early 2026, as stated",
+      "value": "11 to 15",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Will McAdams",
+      "at": "00:04:52"
+    },
+    {
+      "metric": "Weatherization temperature standard in the Texas Panhandle",
+      "value": "minus 17",
+      "unit": "degrees (scale not stated)",
+      "as_of": "2026-01",
+      "region": "Texas Panhandle",
+      "speaker": "Will McAdams",
+      "at": "00:04:52"
+    },
+    {
+      "metric": "Maximum fine for weatherization non-compliance",
+      "value": "up to 1 million",
+      "unit": "$/day per incident",
+      "as_of": "2026-01",
+      "region": "Texas",
+      "speaker": "Will McAdams",
+      "at": "00:04:52"
+    },
+    {
+      "metric": "Interconnection queue, about 2,000 projects",
+      "value": "435",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:07:04"
+    },
+    {
+      "metric": "Battery storage in the interconnection queue",
+      "value": "174",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:29:03"
+    },
+    {
+      "metric": "Solar in the interconnection queue",
+      "value": "about 160",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:29:03"
+    },
+    {
+      "metric": "Natural gas in the interconnection queue",
+      "value": "about 53",
+      "unit": "GW",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:29:03"
+    },
+    {
+      "metric": "Aggregated DER pilots running in the ADER program",
+      "value": "7",
+      "unit": "aggregations",
+      "as_of": "2026-01",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:16:52"
+    },
+    {
+      "metric": "Savings from distributed energy resources over ten years",
+      "value": "about 1,850",
+      "unit": "$/customer",
+      "as_of": "2026",
+      "region": "ERCOT",
+      "speaker": "Matt Boms",
+      "at": "00:27:02"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Break the chain, not every link",
+      "explanation": "A grid disaster is a sequence in which each failure causes the next. You do not have to make every part perfect; you need enough protection at the early links, such as fast frequency support, for the later ones never to occur.",
+      "speaker": "Will McAdams",
+      "at": "00:06:19"
+    },
+    {
+      "name": "Volatility recruits its own cure",
+      "explanation": "Sharp local prices show where and when help is worth most. Fast resources build to capture them, and their response flattens the very spikes that drew them in.",
+      "speaker": "Will McAdams",
+      "at": "00:31:00"
+    },
+    {
+      "name": "Synchronize wires and loads",
+      "explanation": "Whether growth lowers or raises household bills depends on timing. Costs begin when a line enters rates, and relief begins when the new user pays delivery charges, so the gap between the two is the customer's exposure.",
+      "speaker": "Will McAdams",
+      "at": "00:14:09"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Texas may have temporary disruptions during its load growth but will not see long-lasting outages like those of February 2021.",
+      "speaker": "Will McAdams",
+      "at": "00:06:19",
+      "quote": "you will not have the long lasting outages like we saw in 2021",
+      "deadline": null
+    },
+    {
+      "text": "Delivery charges on Texas electricity bills will rise step by step because new infrastructure is needed.",
+      "speaker": "Will McAdams",
+      "at": "00:10:51",
+      "quote": "the delivery charge is actually going to start to incrementally go up on people’s bill",
+      "deadline": null
+    },
+    {
+      "text": "Not all of the large energy users in the ERCOT queue in January 2026 will be served within five years.",
+      "speaker": "Will McAdams",
+      "at": "00:09:10",
+      "quote": "they are not all going to be served in the next five years",
+      "deadline": "2031-01-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether today's load growth is unprecedented",
+      "position": "Load growth in the 1950s and 1960s was also extreme, and the industry built and innovated its way through it.",
+      "against": "The common view that current load growth has no historical parallel",
+      "speaker": "Will McAdams",
+      "at": "00:07:42"
+    },
+    {
+      "topic": "Whether price volatility is a flaw of the Texas market",
+      "position": "Volatility is a signal that attracts batteries and other solutions, which then reduce it.",
+      "against": "Other grids that criticize Texas for depending on volatility",
+      "speaker": "Will McAdams",
+      "at": "00:31:00"
+    }
+  ],
+  "concepts": [
+    "Winter Storm Uri",
+    "Grid Frequency",
+    "Cascading Outage",
+    "Gas-Electric Coordination",
+    "Firm Load Shed",
+    "Freeze-Off",
+    "Battery Energy Storage System",
+    "Fast Frequency Response",
+    "Extreme Cold Weather Temperature",
+    "Generator Weatherization",
+    "Load Interconnection Queue",
+    "Large Load",
+    "Delivery Charge",
+    "Residential Electric Bill",
+    "Cost-of-Service Regulation",
+    "Large Load Rate Impact",
+    "Load Growth",
+    "Load Ramp",
+    "Transmission Cost Allocation",
+    "Aggregate Distributed Energy Resource",
+    "Locational Marginal Pricing",
+    "Virtual Power Plant",
+    "DER Aggregation",
+    "Load Factor",
+    "Peak Demand",
+    "Demand Response",
+    "Distributed Energy Resource",
+    "Energy Affordability",
+    "Retail Electric Provider",
+    "Price Formation",
+    "System-Wide Offer Cap",
+    "Scarcity Pricing",
+    "Transmission and Distribution Utility",
+    "Storage as a Transmission Resource",
+    "Behind-the-Meter Generation",
+    "Reshoring"
+  ],
+  "new_concepts": [
+    {
+      "name": "Generator Weatherization",
+      "definition": "Physical and staffing measures, such as insulation, windbreaks and heat tracing, that keep a power plant running in extreme cold or heat, often required and inspected under a regulatory standard.",
+      "aliases": [
+        "power plant weatherization",
+        "winterization"
+      ]
+    },
+    {
+      "name": "Storage as a Transmission Resource",
+      "definition": "Batteries used by a wires company, by ownership or contract, to relieve lines or substations instead of or before building conventional grid equipment.",
+      "aliases": [
+        "storage as a transmission asset"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "Texas Weather Emergency Preparedness Rule",
+      "kind": "law"
+    },
+    {
+      "name": "CenterPoint Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Will McAdams",
+      "kind": "person"
+    },
+    {
+      "name": "Matt Boms",
+      "kind": "person"
+    },
+    {
+      "name": "McAdams Energy Group",
+      "kind": "company"
+    },
+    {
+      "name": "Texas Advanced Energy Business Alliance",
+      "kind": "organization"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "The Value of Integrating Distributed Energy Resources in Texas",
+      "author": "Texas Advanced Energy Business Alliance",
+      "at": "00:27:02"
+    }
+  ],
+  "open_questions": [
+    "Has ERCOT moved ADER settlement from load zones to nodes since January 2026?",
+    "The host calls the 435 GW queue load, but the solar, storage and gas split he gives later describes generation. Which queue was meant?",
+    "How long is the gap between new transmission entering Texas rates and large loads starting to pay for it?",
+    "Will Texas let wires companies own batteries, or only contract for them?",
+    "How much of the drop in price cap hours comes from batteries and how much from mild weather or new solar?"
+  ]
+}

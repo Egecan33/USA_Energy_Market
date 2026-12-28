@@ -1,0 +1,502 @@
+{
+  "episode_id": "semianalysis-weekly-2026-03-05-ep-004-the-impact-of-ai",
+  "one_liner": "SemiAnalysis's Jeremie Eliahou Ontiveros argues that PJM's bill increases come more from its administered capacity auction and accreditation rules than from data centers, and contrasts it with real-time pricing in ERCOT.",
+  "summary": "About the first half of this episode covers a SemiAnalysis article on whether AI data centers raise household power bills; the rest is about AI companies and coding tools. Jeremie Eliahou Ontiveros accepts that bills in PJM states rose 15 to 20% in two years and that data centers play some part, but puts most of the blame on market design. PJM buys capacity in an auction run about once a year, using its own forecast of demand and its own estimate of what each plant can supply. Both are judgment calls, and an error in either one costs every customer. ERCOT leaves those judgments to companies risking their own money in real time, so prices warn investors earlier. On supply, he says PJM's offered capacity fell by about 40 GW in four years, and host Jordan Nanos adds that about 14 GW of the fall came from a change in how thermal plants are accredited. Ontiveros calls that change legitimate, since a severe winter storm showed many plants failing together, a risk PJM had not counted. He then names the political bind: consumers want low prices, while new supply needs high ones. That is why developers turn to behind-the-meter power, although most data centers coming online in early 2026 were still grid connected. The real danger for households is a regulated asset built for load that never arrives, because its cost is passed on. Custom tariffs address this. His example is Oracle's Michigan site, with a long power agreement, a minimum demand charge and about $2 billion of batteries. The hosts close with AI revenue growth, which bears on energy only as evidence that the demand is real.",
+  "why_it_matters": "The cost question for AI load depends on who carries the volume risk. Minimum demand charges and customer-funded storage are the contract terms to watch in large load deals, and the PJM and ERCOT comparison helps separate rule changes from real demand when reading a price jump. The speakers sell data center research, and their account of PJM's auction mechanics is loose, so check details against PJM documents.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "capacity-adequacy",
+    "wholesale-design",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Jeremie Eliahou Ontiveros",
+      "role": "Head of Datacenter and Energy Infrastructure Research",
+      "org": "SemiAnalysis"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:05:25",
+      "title": "The article and its premise",
+      "summary": "The team set out to test the claim that AI data centers are to blame for higher household bills."
+    },
+    {
+      "at": "00:07:38",
+      "title": "Bills in PJM and market design",
+      "summary": "Bills rose 15 to 20% in two years; Ontiveros blames a design built for flat load more than data centers."
+    },
+    {
+      "at": "00:09:45",
+      "title": "Annual auction against real-time prices",
+      "summary": "PJM fixes demand and supply by administrative judgment, while ERCOT lets participants price them continuously."
+    },
+    {
+      "at": "00:11:48",
+      "title": "Why PJM's counted supply shrank",
+      "summary": "Offered capacity fell by about 40 GW, partly from coal retirements and partly from new thermal accreditation after a winter storm."
+    },
+    {
+      "at": "00:17:08",
+      "title": "Coal delays and the price dilemma",
+      "summary": "Federal orders and higher prices keep old coal plants open; consumers want low prices but new supply needs high ones."
+    },
+    {
+      "at": "00:19:36",
+      "title": "Custom tariffs and stranded cost",
+      "summary": "Long contracts, minimum demand charges and battery funding shift the risk of overbuilding to the data center."
+    },
+    {
+      "at": "00:22:50",
+      "title": "Timelines and financing mismatch",
+      "summary": "A large campus takes about four to five years, and suppliers must bet before demand is certain."
+    },
+    {
+      "at": "00:24:55",
+      "title": "AI revenue and coding tools",
+      "summary": "The hosts discuss Anthropic, OpenAI and Chinese models, with little on energy."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Household electricity bills in several large PJM states rose 15 to 20% over two years to early 2026. Ontiveros accepts that data centers contributed but says market design was the larger cause.",
+      "kind": "opinion",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:07:38",
+      "quote": "it's actually way more driven by uh market design",
+      "concepts": [
+        "Residential Electric Bill",
+        "Capacity Market",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's capacity construct was built during about 20 years of flat US load and does not suit a period of growth.",
+      "kind": "opinion",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:07:38",
+      "quote": "this market uh was not designed for an environment where load is growing",
+      "concepts": [
+        "Capacity Market",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's capacity price rests on two administrative estimates, its own load forecast and its own rating of supply, so an error in either one is paid for by all customers in the region.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:09:45",
+      "quote": "demand is based on their forecast, supply is based on the way they analyze supply",
+      "concepts": [
+        "Capacity Market",
+        "Long-Term Load Forecast",
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "SemiAnalysis argues that PJM's load forecasts are inaccurate because the operator does not track individual data center projects well enough. The firm sells a data center model that does this.",
+      "kind": "opinion",
+      "speaker": "Jordan Nanos",
+      "at": "00:08:44",
+      "quote": "the accuracy of their forecast is bad because they're not tracking the data centers properly",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "ERCOT lets market participants judge demand and supply continuously and prices them in real time, so investors can see tightness coming and place generation earlier than under PJM's yearly auction.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:09:45",
+      "quote": "in ERCOT you basically let market participants evaluate these items on a real time basis",
+      "concepts": [
+        "Energy-Only Market",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capacity counted as supply in PJM fell by about 40 GW, or roughly 20%, over four years, through both coal plant retirements and changes in how capacity is measured.",
+      "kind": "number",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:11:48",
+      "quote": "in the last four years it went down by something like 40 gigawatts",
+      "concepts": [
+        "Capacity Accreditation",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thermal accreditation reform explains about 14 GW, or 41%, of the decline in capacity counted in PJM, in SemiAnalysis's breakdown.",
+      "kind": "number",
+      "speaker": "Jordan Nanos",
+      "at": "00:14:05",
+      "quote": "is responsible for 41% or 14 gigawatts of decline in their total",
+      "concepts": [
+        "Capacity Accreditation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM used to rate each power plant on its own outage history and did not count the risk of many plants failing together in extreme cold. A severe winter storm in 2022 exposed that gap and led it to lower thermal ratings.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:14:05",
+      "quote": "they didn't uh account their supply for the risk of you know maybe 10 power plants at the same time not working",
+      "concepts": [
+        "Correlated Failure",
+        "Capacity Accreditation",
+        "Winter Storm Elliott"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In SemiAnalysis's breakdown of PJM supply, new gas added about 3 GW and new renewables about 1.5 GW, far less than the 14 GW removed by the accreditation change alone.",
+      "kind": "number",
+      "speaker": "Jordan Nanos",
+      "at": "00:15:19",
+      "quote": "new gas capacity on this same chart in PJM is plus three and new renewables is plus one point five",
+      "concepts": [
+        "Capacity Accreditation",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US coal retirements are being delayed for two separate reasons: federal orders that stop plants from closing, and power prices high enough to make 40 to 50 year old units economic again.",
+      "kind": "fact",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:17:08",
+      "quote": "A bunch of coal power plants were supposed to retire and uh basically they're not gonna retire anymore",
+      "concepts": [
+        "Stay-Open Order",
+        "Retirement Deferral",
+        "Planned Coal Retirement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid power faces a built-in conflict: consumers expect low prices, but new generation is only built when prices are high.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:17:08",
+      "quote": "to incentivize new generation to come online, you need prices to actually uh be high",
+      "concepts": [
+        "Energy Affordability",
+        "Scarcity Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "As of March 2026, most US data centers coming online were still grid connected rather than powered behind the meter, with onsite supply expected to matter much more from late 2026 or 2027.",
+      "kind": "fact",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:18:12",
+      "quote": "still the vast majority of data centers coming online right now are grid connected",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Data Center",
+        "Large Load Interconnection"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Regulated transmission shifts overbuilding risk to households: the owner earns a required return whether or not the line is used, so if expected data center load does not arrive, other customers pay for the unused asset.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:19:36",
+      "quote": "Those costs actually end up being passed on to the to the to the consumer",
+      "concepts": [
+        "Stranded Cost",
+        "Authorized Return on Equity",
+        "Large Load Rate Impact"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Utilities and hyperscalers are negotiating custom tariffs, separate from the standard rate, under which the data center covers the grid upgrades and generation built for it.",
+      "kind": "fact",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:18:12",
+      "quote": "negotiating directly with their big uh hyperskilled customers to build a custom tariff",
+      "concepts": [
+        "Large Load Tariff",
+        "Cost Causation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Oracle's 1.4 GW Michigan data center for OpenAI has a power agreement of about 20 years with a minimum demand charge, plus a commitment to pay for about $2 billion of grid batteries.",
+      "kind": "fact",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:21:49",
+      "quote": "two billion dollars of batteries, Oracle says I'm gonna pay for batteries to improve grid reliability",
+      "concepts": [
+        "Minimum Billing Demand",
+        "Battery Energy Storage System",
+        "Large Load Tariff"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A minimum demand charge protects other customers because the data center pays even if its load never materializes, so generation built for it is not left for households to fund.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:21:49",
+      "quote": "if the load somehow doesn't materialize, they're gonna have to pay a charge regardless",
+      "concepts": [
+        "Minimum Billing Demand",
+        "Stranded Cost"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Power supply for AI has a financing mismatch: solar, battery and other developers must commit capital before they know that data center demand will materialize.",
+      "kind": "mechanism",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:23:51",
+      "quote": "a financing mismatch which is like you have to take speculative risk",
+      "concepts": [
+        "Speculative Load"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Household bill increase over two years in several PJM states",
+      "value": "15 to 20",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "PJM",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:07:38"
+    },
+    {
+      "metric": "Decline in counted PJM supply over four years",
+      "value": "about 40",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "PJM",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:11:48"
+    },
+    {
+      "metric": "Decline attributed to thermal accreditation reform",
+      "value": "14",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "PJM",
+      "speaker": "Jordan Nanos",
+      "at": "00:14:05"
+    },
+    {
+      "metric": "Share of the supply decline attributed to thermal accreditation reform",
+      "value": "41",
+      "unit": "percent",
+      "as_of": "2026-03",
+      "region": "PJM",
+      "speaker": "Jordan Nanos",
+      "at": "00:14:05"
+    },
+    {
+      "metric": "New gas capacity in the PJM supply breakdown",
+      "value": "3",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "PJM",
+      "speaker": "Jordan Nanos",
+      "at": "00:15:19"
+    },
+    {
+      "metric": "New renewable capacity in the PJM supply breakdown",
+      "value": "1.5",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "PJM",
+      "speaker": "Jordan Nanos",
+      "at": "00:15:19"
+    },
+    {
+      "metric": "Oracle Michigan data center gross load",
+      "value": "1.4",
+      "unit": "GW",
+      "as_of": "2026-03",
+      "region": "Michigan",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:20:40"
+    },
+    {
+      "metric": "Oracle's total commitment to the Michigan utility, as stated",
+      "value": "4 billion",
+      "unit": "$",
+      "as_of": "2026-03",
+      "region": "Michigan",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:20:40"
+    },
+    {
+      "metric": "Oracle-funded grid batteries in Michigan",
+      "value": "2 billion",
+      "unit": "$",
+      "as_of": "2026-03",
+      "region": "Michigan",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:21:49"
+    },
+    {
+      "metric": "Anthropic annual run-rate revenue added in about two months, as stated",
+      "value": "10 billion",
+      "unit": "$",
+      "as_of": "2026-03",
+      "region": null,
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:31:30"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Who judges, and with whose money",
+      "explanation": "Compare market designs by asking who estimates demand and supply and who pays for a wrong estimate. An operator's error is spread over all customers, while a trader's or developer's error costs its owner, which makes the second group correct faster.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:12:57"
+    },
+    {
+      "name": "Worst case for households is the unused asset",
+      "explanation": "Load growth itself is not the main threat to bills. The threat is a regulated asset built for load that does not appear, since its return is guaranteed and its cost moves to everyone else.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:19:36"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Behind-the-meter power will supply a much larger share of new US data centers from late 2026 and in 2027.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:18:12",
+      "quote": "it's gonna be much bigger in in 27 or late 26",
+      "deadline": "2027-12-31"
+    },
+    {
+      "text": "Oracle's Michigan data center will be operational in 2027.",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:22:50",
+      "quote": "that data center is going to be operational in 27",
+      "deadline": "2027-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Cause of higher PJM household bills",
+      "position": "Market design and accounting changes explain more of the increase than data center load does.",
+      "against": "News coverage and politicians who put the blame on AI data centers",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:07:38"
+    },
+    {
+      "topic": "How to value supply for reliability",
+      "position": "Participants risking their own money judge supply better than an operator's administrative rating does.",
+      "against": "PJM's approach of setting accredited supply centrally",
+      "speaker": "Jeremie Eliahou Ontiveros",
+      "at": "00:12:57"
+    }
+  ],
+  "concepts": [
+    "Capacity Market",
+    "Capacity Accreditation",
+    "Energy-Only Market",
+    "Long-Term Load Forecast",
+    "Correlated Failure",
+    "Winter Storm Elliott",
+    "Data Center",
+    "Load Growth",
+    "Residential Electric Bill",
+    "Large Load Tariff",
+    "Minimum Billing Demand",
+    "Stranded Cost",
+    "Cost Causation",
+    "Authorized Return on Equity",
+    "Large Load Rate Impact",
+    "Large Load Interconnection",
+    "Behind-the-Meter Generation",
+    "Battery Energy Storage System",
+    "Planned Coal Retirement",
+    "Retirement Deferral",
+    "Stay-Open Order",
+    "Scarcity Pricing",
+    "Energy Affordability",
+    "Speculative Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "SemiAnalysis",
+      "kind": "organization"
+    },
+    {
+      "name": "Oracle",
+      "kind": "company"
+    },
+    {
+      "name": "OpenAI",
+      "kind": "company"
+    },
+    {
+      "name": "DTE Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Anthropic",
+      "kind": "company"
+    },
+    {
+      "name": "Jeremie Eliahou Ontiveros",
+      "kind": "person"
+    },
+    {
+      "name": "Jordan Nanos",
+      "kind": "person"
+    },
+    {
+      "name": "Doug O'Laughlin",
+      "kind": "person"
+    },
+    {
+      "name": "Winter Storm Elliott",
+      "kind": "event"
+    },
+    {
+      "name": "Federal Power Act Section 202(c)",
+      "kind": "law"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Are AI Datacenters Increasing Electric Bills for American Households? (SemiAnalysis newsletter article, title as described on air)",
+      "author": "SemiAnalysis",
+      "at": "00:02:15"
+    }
+  ],
+  "open_questions": [
+    "How much of PJM's bill increase would remain if the thermal accreditation change were removed from the calculation?",
+    "Do minimum demand charges cover the full cost of dedicated generation and transmission if a data center closes early?",
+    "Would ERCOT's real-time design have brought new supply sooner under the same load surge, or only made prices more volatile?",
+    "How does Oracle's $4 billion commitment split between power payments and batteries?"
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "episode_id": "rbn-blogcast-2025-12-08-suspicious-minds-separating-hype-from-reality",
+  "one_liner": "RBN ranks the largest US data centers by the grid power they use today and finds 11 campuses with about 3,000 MW, many built over a decade or more, which argues for doubt about fast gigawatt claims.",
+  "summary": "This RBN blog by Lisa Scheidler asks which US data centers draw the most grid power now, leaving expansion plans aside. The answer is hard to get. Operators quote design capacity, meaning the draw with every customer connected and all cooling running, while real use may be a fraction of that. Utilities rarely publish load by site, and campuses with their own generation file fewer public documents, so the list rests on filings, company statements and analyst estimates. The 11 campuses named hold about 3,000 MW of installed capacity. Google in Council Bluffs and Microsoft in Quincy lead, each estimated at 500 to 600 MW. Digital Realty in Ashburn once spoke of 400 to 500 MW, but filings show dedicated substations for 230 MW. Only two sites come with an annual energy figure, an estimate by Polaris Energy Insights: Meta's Prineville campus averaged about 157 MW in 2023 and its Altoona campus about 142 MW in 2024. Several others report capacity well above what appears energized, such as QTS in Atlanta with 278 MW listed and perhaps 150 MW available. Most of these campuses began construction between the late 1990s and 2016 and grew in steps. The post then names projects to watch, including Meta sites aimed at about 700 MW and xAI's Colossus in Memphis, whose mix of grid and on-site power is not public. Its conclusion is that large claims without evidence deserve suspicion.",
+  "why_it_matters": "It gives a base rate for load forecasts: many of the biggest operating campuses were begun ten years or more ago and grew in steps to a few hundred megawatts, and nameplate figures often run well above energized load. That helps when judging utility pipelines full of gigawatt requests. The ranking itself is soft, because most of the entries are analyst guesses and even the two annual energy figures are third-party estimates.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "data-analytics"
+  ],
+  "guests": [],
+  "sections": [
+    {
+      "at": "00:00:02",
+      "title": "Actual use against promised use",
+      "summary": "The blog looks only at grid power consumed by data centers operating in late 2025."
+    },
+    {
+      "at": "00:02:07",
+      "title": "Why the data are hard to find",
+      "summary": "Design capacity overstates draw, utilities do not disclose site load and on-site power hides use."
+    },
+    {
+      "at": "00:03:12",
+      "title": "The largest campuses",
+      "summary": "Google, Microsoft, Digital Realty, Equinix, Switch, Iron Mountain and QTS, with estimates and stated capacity."
+    },
+    {
+      "at": "00:07:20",
+      "title": "The two campuses with annual energy estimates",
+      "summary": "Polaris Energy Insights estimates annual MWh for Meta's Prineville and Altoona sites, which convert to average load."
+    },
+    {
+      "at": "00:09:36",
+      "title": "Sites to watch",
+      "summary": "Meta's planned campuses, Vantage, DataBank and xAI could join the list but lack confirmed figures."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Data center operators often quote design capacity, the draw if every customer were connected and all cooling ran around the clock. Actual consumption at a given time may be only a fraction of it.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:07",
+      "quote": "Operators often cite design capacity, which is what a facility would pull if it ran 24-7",
+      "concepts": [
+        "Data Center Utilization",
+        "Load Realization"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Public data on data center load are scarce because utilities rarely disclose use by site, so rankings depend on utility filings, company updates and regulatory documents.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:07",
+      "quote": "Utilities rarely disclose site-specific load, so we generally rely on utility filings, company updates and regulatory documents",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers that rely on on-site generation or renewables file fewer public interconnection documents than campuses served by the grid, so their real power draw can be large and still go unseen.",
+      "kind": "mechanism",
+      "speaker": "Lisa Scheidler",
+      "at": "00:02:07",
+      "quote": "That means their actual power draw may be significant, but the data isn't publicly available",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The 11 US data center campuses that RBN identified as the largest grid power users in December 2025 had about 3,000 MW of installed capacity combined.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:12",
+      "quote": "the 11 sites discussed in today's blog have about 3,000 MW of installed capacity",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many of the largest data center power users in 2025 sit on campuses begun a decade or more earlier and expanded many times, so very large loads have historically arrived in steps.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:12",
+      "quote": "large campuses built a decade or more ago and have undergone numerous expansions along the way",
+      "concepts": [
+        "Load Ramp",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Analysts put Google's Council Bluffs campus in Iowa at 500 to 600 MW of load, the top of RBN's list, although Google does not disclose the figure.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:12",
+      "quote": "analysts speculate it falls within 500 to 600 MW",
+      "concepts": [
+        "Hyperscale Data Center"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Microsoft's campus in Quincy, Washington is estimated at 500 to 600 MW of operating load after expansions since 2007, and work began in 2025 on a building that would add 210 MW.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:15",
+      "quote": "Most analysts estimate the operational load at 500 to 600 MW",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Load Ramp"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Digital Realty's Ashburn campus was described as needing 400 to 500 MW, but RBN found no evidence that it draws that much. Dominion's filings show two dedicated substations that deliver 230 MW.",
+      "kind": "fact",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:16",
+      "quote": "built two dedicated substations that deliver 230 MW to the data center, according to regulatory filings",
+      "concepts": [
+        "Load Realization",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Iron Mountain's Manassas campus in Virginia grew from 10.5 MW at launch in 2017 to more than 270 MW by the end of 2024, with a further 150 MW planned.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:20",
+      "quote": "It launched with just 10.5 MW, but the company stated at the end of 2024 that it had more than 270 MW online",
+      "concepts": [
+        "Load Ramp",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "QTS lists its Atlanta campus at 278 MW, but analysts believe only up to 150 MW was available in late 2025, a gap of nearly half between stated and usable capacity.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:20",
+      "quote": "analysts speculate that up to 150 MW is available today",
+      "concepts": [
+        "Load Realization",
+        "Data Center Utilization"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Meta's Prineville campus in Oregon used an estimated 1,375,321 MWh in 2023, according to Polaris Energy Insights, which divided by 8,760 hours is an average load of about 157 MW across 11 buildings.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:20",
+      "quote": "used 1,375,321 MWh in 2023, the most recent data available, averaging about 157 MW of continuous draw",
+      "concepts": [
+        "Load Factor",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Meta's Altoona campus in Iowa averaged about 142 MW in 2024, from 1,243,306 MWh as estimated by Polaris Energy Insights, after nearly ten years of expansion, and appears to be planned for about 250 MW.",
+      "kind": "number",
+      "speaker": "Lisa Scheidler",
+      "at": "00:08:31",
+      "quote": "the campus averaged about 142 MW of continuous power, annualized from 1,243,306 MWh in 2024",
+      "concepts": [
+        "Load Factor",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Given how long the largest US campuses took to reach their size, claims of very large data center loads without evidence should be treated with suspicion.",
+      "kind": "opinion",
+      "speaker": "Lisa Scheidler",
+      "at": "00:11:40",
+      "quote": "considering how long it took these facilities to scale up, we're suspicious of any center claiming impressive figures without evidence",
+      "concepts": [
+        "Speculative Load",
+        "Load Realization"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Installed capacity of the 11 largest data center campuses by grid use",
+      "value": "about 3,000",
+      "unit": "MW",
+      "as_of": "2025-12",
+      "region": "United States",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:12"
+    },
+    {
+      "metric": "Data centers in operation in Virginia",
+      "value": "more than 550",
+      "unit": "sites",
+      "as_of": "2025-12",
+      "region": "Virginia",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:02"
+    },
+    {
+      "metric": "Data centers in operation in Texas",
+      "value": "more than 350",
+      "unit": "sites",
+      "as_of": "2025-12",
+      "region": "Texas",
+      "speaker": "Lisa Scheidler",
+      "at": "00:01:02"
+    },
+    {
+      "metric": "Estimated load of Google's Council Bluffs campus",
+      "value": "500 to 600",
+      "unit": "MW",
+      "as_of": "2025-12",
+      "region": "Iowa",
+      "speaker": "Lisa Scheidler",
+      "at": "00:03:12"
+    },
+    {
+      "metric": "Estimated load of Microsoft's Quincy campus",
+      "value": "500 to 600",
+      "unit": "MW",
+      "as_of": "2025-12",
+      "region": "Washington",
+      "speaker": "Lisa Scheidler",
+      "at": "00:04:15"
+    },
+    {
+      "metric": "Dedicated substation capacity serving Digital Realty in Ashburn",
+      "value": "230",
+      "unit": "MW",
+      "as_of": "2025-12",
+      "region": "Virginia",
+      "speaker": "Lisa Scheidler",
+      "at": "00:05:16"
+    },
+    {
+      "metric": "Stated power capacity of Switch's Las Vegas core campus",
+      "value": "up to 315",
+      "unit": "MW",
+      "as_of": "2018",
+      "region": "Nevada",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:20"
+    },
+    {
+      "metric": "Capacity online at Iron Mountain's Manassas campus",
+      "value": "more than 270",
+      "unit": "MW",
+      "as_of": "2024-12",
+      "region": "Virginia",
+      "speaker": "Lisa Scheidler",
+      "at": "00:06:20"
+    },
+    {
+      "metric": "Average load of Meta's Prineville campus, Polaris Energy Insights estimate",
+      "value": "about 157",
+      "unit": "MW",
+      "as_of": "2023",
+      "region": "Oregon",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:20"
+    },
+    {
+      "metric": "Average load of Meta's Altoona campus, Polaris Energy Insights estimate",
+      "value": "about 142",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "Iowa",
+      "speaker": "Lisa Scheidler",
+      "at": "00:08:31"
+    },
+    {
+      "metric": "Energized capacity at CyrusOne in Chandler, against 169 MW stated",
+      "value": "110 to 120",
+      "unit": "MW",
+      "as_of": "2025-12",
+      "region": "Arizona",
+      "speaker": "Lisa Scheidler",
+      "at": "00:09:36"
+    },
+    {
+      "metric": "Rumored eventual size of Meta's Fort Worth campus",
+      "value": "about 729",
+      "unit": "MW",
+      "as_of": "2025-12",
+      "region": "Texas",
+      "speaker": "Lisa Scheidler",
+      "at": "00:10:39"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Three sizes of the same data center",
+      "explanation": "Keep announced capacity, energized capacity and average load apart. Annual MWh divided by 8,760 gives the last one, and it is the only figure that shows what the grid actually serves.",
+      "speaker": "Lisa Scheidler",
+      "at": "00:07:20"
+    },
+    {
+      "name": "Use past growth as the base rate",
+      "explanation": "Before accepting a promised load, look at how long existing campuses took to reach that size. Many of the largest ones have grown in steps for ten years or more, so a faster claim needs its own proof.",
+      "speaker": "Lisa Scheidler",
+      "at": "00:11:40"
+    }
+  ],
+  "predictions": [],
+  "disagreements": [
+    {
+      "topic": "Long-term data center power forecasts",
+      "position": "Actual use at today's largest sites is modest and slow to build, so big claims need evidence.",
+      "against": "Developers and forecasters who quote design capacity and expansion plans as future demand",
+      "speaker": "Lisa Scheidler",
+      "at": "00:11:40"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Data Center Utilization",
+    "Load Realization",
+    "Behind-the-Meter Generation",
+    "Hyperscale Data Center",
+    "Large Load",
+    "Load Ramp",
+    "Load Factor",
+    "Speculative Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "RBN Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Digital Realty",
+      "kind": "company"
+    },
+    {
+      "name": "Equinix",
+      "kind": "company"
+    },
+    {
+      "name": "Switch",
+      "kind": "company"
+    },
+    {
+      "name": "Iron Mountain",
+      "kind": "company"
+    },
+    {
+      "name": "QTS",
+      "kind": "company"
+    },
+    {
+      "name": "CyrusOne",
+      "kind": "company"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "MidAmerican Energy",
+      "kind": "company"
+    },
+    {
+      "name": "NV Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Lisa Scheidler",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Polaris Energy Insights estimates of campus electricity use",
+      "author": "Polaris Energy Insights",
+      "at": "00:07:20"
+    },
+    {
+      "kind": "other",
+      "title": "Sweet Virginia (RBN blog series on Virginia data centers)",
+      "author": "RBN Energy",
+      "at": "00:01:02"
+    }
+  ],
+  "open_questions": [
+    "How much of the power at xAI's Colossus campus in Memphis comes from the grid and how much from on-site turbines?",
+    "What share of stated capacity do large campuses use on average once they are fully leased?",
+    "Will new AI campuses reach hundreds of megawatts faster than the cloud campuses on this list did?",
+    "Should regulators require utilities to publish the load of very large single customers?"
+  ]
+}

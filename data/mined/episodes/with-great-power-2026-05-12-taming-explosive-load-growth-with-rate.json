@@ -1,0 +1,65 @@
+{
+  "episode_id": "with-great-power-2026-05-12-taming-explosive-load-growth-with-rate",
+  "one_liner": "GridX co-founder Scott Engstrom argues that rate design, not only new supply, is how utilities will absorb large loads, with new data centers carrying the cost of the wires built for them.",
+  "summary": "This is a rerun, produced by GridX, of an interview between its own Brad Langley and co-founder Scott Engstrom, so the company's product is the frame throughout. Engstrom recounts five years without a paying customer after 2010, until California regulators approved default time-of-use rates for residential customers in July 2015. The rule required utilities to tell each customer what the new rates would mean, and he works through the arithmetic: 12 bills a customer, for about 5 million customers, on the current rate and on two or three alternatives, comes to 180 to 240 million bill calculations. Rate comparison was an easier first sale than billing because small errors do not touch utility revenue. He then argues that utilities should treat rates as consumer products with a life cycle of design, regulatory testimony, enrollment and billing, a skill they did not need before electrification. The case for it used to rest on the duck curve and intermittent renewables; now large load growth adds a second reason, since requests exceed available capacity. For data centers the issue is tariff design: infrastructure costs are normally spread over all customers, so new tariffs make the newcomer pay for its own substation and lines, or commit to a minimum annual payment in case it never arrives. He closes on flexibility, citing a Southern California utility whose time-of-use customers cut 75 MW on a 2022 heat storm day, about the size of its third-largest demand response program, and says virtual power plants need both devices in homes and a rate that rewards giving up control of them.",
+  "why_it_matters": "It states the two cost-protection designs that now recur in large load dockets, upfront payment for dedicated infrastructure and a minimum take, in plain terms. It also gives one dated figure for what time-of-use rates delivered in a heat storm. The speaker sells rate software, so the claims about how well rates work need utility evaluations behind them.",
+  "signal": 2,
+  "pillars": ["retail-affordability", "demand-load-growth", "storage-flexibility"],
+  "guests": [
+    {"name": "Scott Engstrom", "role": "Co-founder and chief customer officer", "org": "GridX"}
+  ],
+  "sections": [
+    {"at": "00:00:00", "title": "Rerun introduction", "summary": "Brad Langley frames a repeat of last season's interview around rising public attention to utility bills."},
+    {"at": "00:02:20", "title": "Smart meters and the 2015 California order", "summary": "GridX built a rate engine for smart meter data and waited five years until California mandated default time-of-use rates."},
+    {"at": "00:06:36", "title": "The scale of rate education", "summary": "Telling 5 million customers how new rates affect them takes hundreds of millions of bill calculations."},
+    {"at": "00:08:48", "title": "The utility rate life cycle", "summary": "Engstrom says utilities should manage rates and programs as consumer products."},
+    {"at": "00:11:21", "title": "From duck curve to load growth", "summary": "Large load requests that exceed available capacity now add to renewables as a reason to redesign rates."},
+    {"at": "00:14:34", "title": "Tariffs for data centers", "summary": "Growth pays for growth and minimum payments keep other customers from funding stranded infrastructure."},
+    {"at": "00:17:40", "title": "Demand flexibility and virtual power plants", "summary": "Time-of-use rates cut 75 MW in a 2022 heat storm; virtual power plants need devices and the right tariff."}
+  ],
+  "claims": [
+    {"text": "The California Public Utilities Commission's July 2015 decision made time-of-use rates the default direction for residential customers and required utilities to explain the bill effects to them.", "kind": "fact", "speaker": "Scott Engstrom", "at": "00:03:31", "quote": "making time of use rates as the default rate for residential customers in California", "concepts": ["Time-of-Use Rate", "Rate Design"], "confidence": "high"},
+    {"text": "Comparing rates for a utility of 5 million residential customers takes 12 bills per customer for each rate, so the current rate plus two or three time-of-use options requires 180 to 240 million bill calculations.", "kind": "number", "speaker": "Scott Engstrom", "at": "00:07:45", "quote": "if there were two or three options they were considering, you know, that could be 180 or 240 million bills", "concepts": ["Time-of-Use Rate", "Advanced Metering Infrastructure"], "confidence": "high"},
+    {"text": "Utilities were readier to buy rate comparison software than billing software from a start-up, because a wrong comparison harms their reputation while a wrong bill harms their revenue.", "kind": "mechanism", "speaker": "Scott Engstrom", "at": "00:08:48", "quote": "If you get a rate comparison wrong, um, it doesn't affect the utilities financial", "concepts": ["Rate Design"], "confidence": "medium"},
+    {"text": "Utilities need to think of themselves as product companies, with rates and programs managed as products, because electrification and decarbonization require customers to choose and respond to more of them.", "kind": "opinion", "speaker": "Scott Engstrom", "at": "00:10:03", "quote": "think about themselves as a more of a product company because more products and services were going to be needed", "concepts": ["Rate Design", "Load Flexibility"], "confidence": "medium"},
+    {"text": "Large load growth has joined renewable intermittency as a reason to redesign rates, because customer demand requests now exceed the supply and capacity that utilities have.", "kind": "fact", "speaker": "Scott Engstrom", "at": "00:12:28", "quote": "the demands from customers are exceeding the supply and the capacity that the utilities have", "concepts": ["Load Growth", "Large Load", "Rate Design"], "confidence": "medium"},
+    {"text": "Utility load growth does not come only from AI data centers: many other large industrial customers are also asking for more power as their businesses expand.", "kind": "fact", "speaker": "Scott Engstrom", "at": "00:13:29", "quote": "there's a lot of other large industrial customers that are just growing uh their businesses and need more power", "concepts": ["Large Load", "Load Growth"], "confidence": "medium"},
+    {"text": "Conventional utility rates spread infrastructure investment across all customers, so a data center that needs a large dedicated build shifts cost to others unless a separate tariff assigns it.", "kind": "mechanism", "speaker": "Scott Engstrom", "at": "00:14:34", "quote": "oftentimes that investment is spread across all customers", "concepts": ["Cost Shifting", "Large Load Tariff", "Cost Causation"], "confidence": "high"},
+    {"text": "Under 'growth pays for growth', a new large customer is responsible for the cost of the substation, transmission and other infrastructure built to connect it; Engstrom uses $10 million or $100 million only as an illustration.", "kind": "mechanism", "speaker": "Scott Engstrom", "at": "00:14:34", "quote": "that's gonna cost whatever 10 million, 100 million dollars that customer is on the hook for for that amount", "concepts": ["Large Load Tariff", "Cost Causation"], "confidence": "medium"},
+    {"text": "Large load tariffs in dockets around the country require a minimum annual payment that covers infrastructure cost, so that other customers are not left paying if a data center never arrives.", "kind": "mechanism", "speaker": "Scott Engstrom", "at": "00:15:39", "quote": "the customer again is on the hook for a minimum payment on an annual basis", "concepts": ["Minimum Billing Demand", "Large Load Tariff", "Stranded Cost"], "confidence": "high"},
+    {"text": "AI load is both an opportunity and a large risk for utilities, because infrastructure would be built at a cost for demand that may be overstated or never materialize.", "kind": "opinion", "speaker": "Scott Engstrom", "at": "00:17:40", "quote": "The demand will never materialize or it's being way overstated", "concepts": ["Speculative Load", "Stranded Cost"], "confidence": "medium"},
+    {"text": "On a peak day in a 2022 California heat storm, time-of-use customers of one Southern California utility, a GridX client, cut load by 75 MW by its own calculation, about equal to that utility's third-largest demand response program.", "kind": "number", "speaker": "Scott Engstrom", "at": "00:18:44", "quote": "to reduce load by 75 megawatts, which is at the time was equivalent to about their third largest demand response programs", "concepts": ["Time-of-Use Rate", "Demand Response"], "confidence": "medium"},
+    {"text": "Time-of-use rates can be simpler and cheaper to run than demand response programs, which are clunky and expensive to administer.", "kind": "opinion", "speaker": "Scott Engstrom", "at": "00:18:44", "quote": "time of use rates can be uh a much more simple, elegant solution to that", "concepts": ["Time-of-Use Rate", "Demand Response"], "confidence": "low"},
+    {"text": "Virtual power plants depend on two things beyond aggregators: customers who understand the economics well enough to buy the devices, and a tariff that pays them for giving a third party control.", "kind": "mechanism", "speaker": "Scott Engstrom", "at": "00:21:01", "quote": "you have to have the right tariff, the right rate essentially for customers to be on, who then are willing to give over control of those devices to a third party", "concepts": ["Virtual Power Plant", "Rate Design", "Distributed Energy Resource"], "confidence": "medium"}
+  ],
+  "numbers": [
+    {"metric": "Residential customers at each of PG&E and Southern California Edison", "value": "around 5", "unit": "million customers", "as_of": null, "region": "California", "speaker": "Scott Engstrom", "at": "00:06:36"},
+    {"metric": "Bill calculations needed to compare time-of-use options for one utility", "value": "180 to 240", "unit": "million bills", "as_of": "2015", "region": "California", "speaker": "Scott Engstrom", "at": "00:07:45"},
+    {"metric": "Load reduction from time-of-use customers on a heat storm peak day", "value": "75", "unit": "MW", "as_of": "2022", "region": "Southern California", "speaker": "Scott Engstrom", "at": "00:18:44"},
+    {"metric": "Illustrative infrastructure cost to connect one data center", "value": "10 or 100", "unit": "$ million", "as_of": null, "region": "United States", "speaker": "Scott Engstrom", "at": "00:14:34"}
+  ],
+  "mental_models": [
+    {"name": "Growth pays for growth", "explanation": "New load should carry the cost of the infrastructure built for it, through upfront payment or a guaranteed minimum, so that existing customers can gain from the added load but cannot be harmed if it fails to appear.", "speaker": "Scott Engstrom", "at": "00:14:34"},
+    {"name": "The rate as a product with a life cycle", "explanation": "A rate passes through design, regulatory evidence, enrollment, customer response and billing. Treating it as a product means testing whether customers join and respond, not only whether the regulator approves it.", "speaker": "Scott Engstrom", "at": "00:10:03"}
+  ],
+  "predictions": [],
+  "disagreements": [
+    {"topic": "Whether demand flexibility burdens customers", "position": "Flexibility is an opportunity for customers to cut their bills by using less at times that cost them little.", "against": "The common framing of flexible rates and programs as an inconvenience imposed on customers", "speaker": "Scott Engstrom", "at": "00:18:44"}
+  ],
+  "concepts": ["Rate Design", "Time-of-Use Rate", "Advanced Metering Infrastructure", "Large Load Tariff", "Large Load", "Load Growth", "Cost Shifting", "Cost Causation", "Minimum Billing Demand", "Stranded Cost", "Speculative Load", "Demand Response", "Load Flexibility", "Virtual Power Plant", "Distributed Energy Resource", "Duck Curve"],
+  "new_concepts": [],
+  "entities": [
+    {"name": "GridX", "kind": "company"},
+    {"name": "Scott Engstrom", "kind": "person"},
+    {"name": "Brad Langley", "kind": "person"},
+    {"name": "California Public Utilities Commission", "kind": "agency"},
+    {"name": "Pacific Gas and Electric", "kind": "company"},
+    {"name": "Southern California Edison", "kind": "company"}
+  ],
+  "references": [],
+  "open_questions": [
+    "Which Southern California utility measured the 75 MW time-of-use reduction, and against what baseline?",
+    "How large must a minimum annual payment be to cover dedicated infrastructure if a data center leaves early?",
+    "Do time-of-use rates keep delivering peak reductions once enrollment is by default rather than by choice?"
+  ]
+}

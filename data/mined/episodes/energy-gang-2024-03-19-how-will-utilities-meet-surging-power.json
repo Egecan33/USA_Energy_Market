@@ -1,0 +1,328 @@
+{
+  "episode_id": "energy-gang-2024-03-19-how-will-utilities-meet-surging-power",
+  "one_liner": "In March 2024 the panel sees US data center growth being met by cheap gas and cheap solar together, argues flexible demand is untested rather than weak, and defends 1.5 C as a stretch goal.",
+  "summary": "Ed Crooks, Amy Myers Jaffe of New York University and Samantha Gross of Brookings discuss three subjects. The first is demand. US consumption was flat for about 15 years and is rising again with AI data centers now proposed at gigawatt scale, new factories and electrification. Utilities answer with renewables and gas. Jaffe notes that gas had fallen to about $1.50 per MMBtu and that a tariff holiday had pulled 54 GW of solar modules into the country against normal demand of 33 GW, so two cheap options compete. By her account solar beats gas with carbon capture even at $2 gas, though the panel notes this does not hold against gas without capture. Gross adds that cheap gas is an American condition and that electrification always meant a bigger grid. Technology companies are moving from annual certificates to hourly matching, and new SEC disclosure rules may make their claims more accurate, but small reactors and advanced geothermal are not yet ready at scale. When Crooks says utilities think flexible demand is too small to matter, both guests disagree: Jaffe blames the utility earnings model, and Gross says nobody has really tried, and that automation is what would make it work. The second subject is the 1.5 C limit. Gross stresses that warming has no cliff and that the expected path has moved from about 4 C to about 2.5 C. Jaffe fears that dropping the target would release companies from their pledges. The third is Chinese electric vehicles, where falling prices put pressure on US makers while charging, not range, holds back American buyers.",
+  "why_it_matters": "The episode is a useful time marker. It shows how the data center demand story was framed in early 2024, before capacity prices and large load tariffs dominated the debate, when gas under $2 made new gas plants look easy. The argument over demand flexibility is still open. Much of the rest is general climate discussion, and the solar and SEC points reflect policies of that moment.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "natural-gas",
+    "environmental-markets",
+    "storage-flexibility"
+  ],
+  "guests": [
+    {
+      "name": "Amy Myers Jaffe",
+      "role": "Director, Energy, Climate Justice and Sustainability Lab",
+      "org": "New York University"
+    },
+    {
+      "name": "Samantha Gross",
+      "role": "Director, Energy Security and Climate Initiative",
+      "org": "Brookings Institution"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:00",
+      "title": "Demand wakes up after 15 flat years",
+      "summary": "AI data centers, factories, hydrogen and electrification end a long period of flat US consumption."
+    },
+    {
+      "at": "00:04:17",
+      "title": "Cheap gas against cheap solar",
+      "summary": "Gas near $1.50 and a surplus of imported modules make both options look inexpensive."
+    },
+    {
+      "at": "00:07:35",
+      "title": "A bigger grid was always required",
+      "summary": "Electrification meant growth all along, and low gas prices are specific to the United States."
+    },
+    {
+      "at": "00:10:37",
+      "title": "Hourly matching and disclosure",
+      "summary": "Technology companies move beyond annual certificates while SEC rules demand accurate reporting."
+    },
+    {
+      "at": "00:13:53",
+      "title": "Dedicated clean supply for data centers",
+      "summary": "Small reactors, geothermal and biofuels are weighed, with doubts about scale and fuel."
+    },
+    {
+      "at": "00:22:19",
+      "title": "Is flexible demand too small to matter",
+      "summary": "The guests reject the utility view and blame incentives and lack of effort."
+    },
+    {
+      "at": "00:27:02",
+      "title": "Should the 1.5 C goal be dropped",
+      "summary": "The guests defend it as a stretch goal but warn against punitive policy that loses public support."
+    },
+    {
+      "at": "00:44:30",
+      "title": "Chinese electric vehicles and US charging",
+      "summary": "Rapid sales growth and price cuts in China contrast with charger anxiety in America."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US electricity demand was essentially flat for about 15 years, from before the 2008 financial crisis to about 2022, before data centers, new factories and electrification began to lift it.",
+      "kind": "fact",
+      "speaker": "Ed Crooks",
+      "at": "00:02:13",
+      "quote": "US power demand basically flatlined for about 15 years",
+      "concepts": ["Load Growth", "Electrification", "Reshoring"],
+      "confidence": "high"
+    },
+    {
+      "text": "Proposed AI data centers moved from tens and hundreds of megawatts to gigawatts by early 2024, so one site can use as much power as a small city.",
+      "kind": "fact",
+      "speaker": "Samantha Gross",
+      "at": "00:07:35",
+      "quote": "the fact that an AI data center may suck down as much power as a small city is something that's quite new to us",
+      "concepts": ["Data Center", "Hyperscale Data Center", "Load Growth"],
+      "confidence": "high"
+    },
+    {
+      "text": "US natural gas fell to about $1.50 per MMBtu in early 2024 and recovered only to $1.79 after Chesapeake and EQT cut about 1 Bcf/d of production.",
+      "kind": "number",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:04:17",
+      "quote": "we hit down to a dollar fifty per million BTU, we're back up to 179",
+      "concepts": ["Producer Curtailment", "Billion Cubic Feet per Day"],
+      "confidence": "medium"
+    },
+    {
+      "text": "A two-year holiday on US solar tariffs, due to end in June 2024, drew in about 54 GW of modules against normal demand of 33 GW and left a large surplus to work off.",
+      "kind": "number",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:05:22",
+      "quote": "imports were like 54 gigawatts versus, say, a normal demand of 33 gigawatts",
+      "concepts": ["Circumvention Inquiry", "Antidumping and Countervailing Duty"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Modeling that Jaffe requested from Robbie Orvis shows solar with Inflation Reduction Act credits still beating gas with carbon capture in 2030 when the gas price falls from $3.50 to $2; the panel notes it does not beat gas without capture.",
+      "kind": "number",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:06:23",
+      "quote": "what if we did it with $2 natural gas? Does that change anything? And ironically, no. Solar still beats natural gas with CCS.",
+      "concepts": ["Levelized Cost of Energy", "Carbon Capture and Storage"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Getting to zero carbon always required a much larger power system as well as a cleaner one, and planners gave too little thought to the size question.",
+      "kind": "opinion",
+      "speaker": "Samantha Gross",
+      "at": "00:08:36",
+      "quote": "not thinking enough about how to not just green the system but make it bigger",
+      "concepts": ["Electrification", "Load Growth"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Direct price competition between solar and gas is mostly a US condition, because gas became a premium fuel in Europe and Asia after Russian supply was lost and Europe bid for LNG.",
+      "kind": "mechanism",
+      "speaker": "Samantha Gross",
+      "at": "00:09:37",
+      "quote": "this intense competition between solar and gas on price is somewhat unique to the US",
+      "concepts": ["Liquefied Natural Gas", "Coal-Gas Switching"],
+      "confidence": "high"
+    },
+    {
+      "text": "Large data center companies are moving from certificates that cover yearly energy use to hourly matching, which is harder because clean power must be available when it is used.",
+      "kind": "mechanism",
+      "speaker": "Samantha Gross",
+      "at": "00:11:42",
+      "quote": "we're actually going to buy power at the time that we use it, which is a very different problem than just covering your kilowatt-hours",
+      "concepts": ["Hourly Matching", "Renewable Energy Certificate"],
+      "confidence": "high"
+    },
+    {
+      "text": "Small reactors and advanced geothermal could not meet near-term data center demand in 2024, since no small reactor ran in the US, enriched fuel was short and Fervo still had to repeat its first project.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:15:02",
+      "quote": "it's not a technology that's off the shelf",
+      "concepts": ["Small Modular Reactor", "High-Assay Low-Enriched Uranium", "Enhanced Geothermal System"],
+      "confidence": "high"
+    },
+    {
+      "text": "Biofuels are a poor choice for data center backup because waste oils are limited and should go to uses that have no other low-carbon option.",
+      "kind": "opinion",
+      "speaker": "Samantha Gross",
+      "at": "00:13:53",
+      "quote": "I'm not convinced that backup power for a data center is the highest and best use for those fuel sources",
+      "concepts": ["Renewable Diesel", "Data Center"],
+      "confidence": "medium"
+    },
+    {
+      "text": "US utilities undervalue flexible demand because executives earn more by raising electricity use, which makes it a pricing reform problem rather than a technical limit.",
+      "kind": "opinion",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:23:34",
+      "quote": "That is a pricing reform problem",
+      "concepts": ["Demand Response", "Revenue Decoupling", "Virtual Power Plant"],
+      "confidence": "medium"
+    },
+    {
+      "text": "The potential of US demand management is unknown because it has barely been tried, and households will take part only if it is automated, simple and cheaper.",
+      "kind": "opinion",
+      "speaker": "Samantha Gross",
+      "at": "00:24:55",
+      "quote": "I think we don't know how much potential is out there because we haven't tried",
+      "concepts": ["Demand Response", "Time-of-Use Rate", "Direct Load Control"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Any path to net zero has to allow for new uses of energy that nobody has yet imagined, since invention will not stop.",
+      "kind": "opinion",
+      "speaker": "Ed Crooks",
+      "at": "00:19:16",
+      "quote": "whatever our path to net zero is has to be consistent with new uses of energy turning up all the time",
+      "concepts": ["Load Growth", "Electrification"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Expected global warming has fallen from a path of about 4 C or more a decade ago to about 2.5 C, which Gross uses to argue that climate policy has worked even if 1.5 C is missed.",
+      "kind": "fact",
+      "speaker": "Samantha Gross",
+      "at": "00:30:29",
+      "quote": "if you look at the path we're on right now, it's two in change, maybe two and a half",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Climate policy that punishes people for missed goals risks losing public support, which Gross sees as the largest danger because voters respond first to their own bills.",
+      "kind": "opinion",
+      "speaker": "Samantha Gross",
+      "at": "00:37:48",
+      "quote": "my biggest concern in all of climate policy, everywhere in the world, is that we lose the public",
+      "concepts": ["Energy Affordability"],
+      "confidence": "medium"
+    },
+    {
+      "text": "Charger availability has replaced driving range as the main worry for US electric vehicle buyers, and private chargers do not pay until more vehicles are sold.",
+      "kind": "mechanism",
+      "speaker": "Samantha Gross",
+      "at": "00:51:08",
+      "quote": "we're not even talking about range anxiety anymore. We're talking about charger anxiety.",
+      "concepts": ["Electric Vehicle Charging Load"],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    { "metric": "Low point of US natural gas price in early 2024", "value": "1.50", "unit": "$/MMBtu", "as_of": "2024-03", "region": "United States", "speaker": "Amy Myers Jaffe", "at": "00:04:17" },
+    { "metric": "Gas production cut by Chesapeake and EQT", "value": "about 1", "unit": "Bcf/d", "as_of": "2024-03", "region": "United States", "speaker": "Amy Myers Jaffe", "at": "00:04:17" },
+    { "metric": "Solar module imports during the tariff holiday", "value": "about 54", "unit": "GW", "as_of": "2024-03", "region": "United States", "speaker": "Amy Myers Jaffe", "at": "00:05:22" },
+    { "metric": "Normal annual demand for solar modules", "value": "33", "unit": "GW", "as_of": "2024-03", "region": "United States", "speaker": "Amy Myers Jaffe", "at": "00:05:22" },
+    { "metric": "New gas plant proposed by Georgia Power", "value": "1,400", "unit": "MW", "as_of": "2024-03", "region": "Georgia", "speaker": "Amy Myers Jaffe", "at": "00:05:22" },
+    { "metric": "Global energy-related CO2 emissions, IEA; the speaker says added, but the figure is the annual total", "value": "37 billion", "unit": "tonnes", "as_of": "2023", "region": "World", "speaker": "Amy Myers Jaffe", "at": "00:31:30" },
+    { "metric": "Yearly emissions cut needed to 2030 on a 1.5 C path", "value": "8", "unit": "percent per year", "as_of": "2030", "region": "World", "speaker": "Amy Myers Jaffe", "at": "00:32:32" },
+    { "metric": "Growth in China's new energy vehicle sales, January and February 2024", "value": "37.5", "unit": "percent", "as_of": "2024-02", "region": "China", "speaker": "Ed Crooks", "at": "00:44:30" },
+    { "metric": "Average BYD price cut, Reuters estimate", "value": "17", "unit": "percent", "as_of": "2024-03", "region": "China", "speaker": "Ed Crooks", "at": "00:44:30" }
+  ],
+  "mental_models": [
+    {
+      "name": "Untested is not the same as small",
+      "explanation": "When an industry says a resource plays only a minor role, ask whether it was measured under a serious program or simply never offered. A low observed share may describe effort and incentives, not potential.",
+      "speaker": "Samantha Gross",
+      "at": "00:24:55"
+    },
+    {
+      "name": "Plan for uses not yet invented",
+      "explanation": "Demand forecasts built only from known uses will be low over long periods, because cheap new capability creates new consumption. A credible decarbonization plan has to work with rising and unknown demand.",
+      "speaker": "Ed Crooks",
+      "at": "00:19:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "A second Trump administration would oppose electric vehicles and try to slow their adoption.",
+      "speaker": "Ed Crooks",
+      "at": "00:52:12",
+      "quote": "we would see an administration that is very much set against EVs and is trying to slow adoption",
+      "deadline": "2029-01-20"
+    },
+    {
+      "text": "Large data center operators will use more dedicated low-carbon supply deals and fewer purchased certificates.",
+      "speaker": "Samantha Gross",
+      "at": "00:13:53",
+      "quote": "I think you may see more of these bespoke solutions than going out and buying wrecks like you see today",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether demand response can matter at system scale",
+      "position": "Its small role reflects utility earnings incentives and weak effort, so distributed resources and better pricing could make a large difference.",
+      "against": "The view Crooks hears from utility executives that demand response is too small to solve new load",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:23:34"
+    },
+    {
+      "topic": "Whether companies should drop 1.5 C scenarios",
+      "position": "Specialists should defend the goal, because calling it unachievable releases companies from promises they have made.",
+      "against": "Corporate managers who want to remove the IEA net zero scenario, and Crooks's question about targets nobody expects to meet",
+      "speaker": "Amy Myers Jaffe",
+      "at": "00:34:37"
+    }
+  ],
+  "concepts": [
+    "Load Growth",
+    "Data Center",
+    "Hyperscale Data Center",
+    "Electrification",
+    "Reshoring",
+    "Producer Curtailment",
+    "Circumvention Inquiry",
+    "Levelized Cost of Energy",
+    "Carbon Capture and Storage",
+    "Liquefied Natural Gas",
+    "Hourly Matching",
+    "Renewable Energy Certificate",
+    "Small Modular Reactor",
+    "High-Assay Low-Enriched Uranium",
+    "Enhanced Geothermal System",
+    "Demand Response",
+    "Virtual Power Plant",
+    "Time-of-Use Rate",
+    "Revenue Decoupling",
+    "Electric Vehicle Charging Load"
+  ],
+  "new_concepts": [],
+  "entities": [
+    { "name": "Duke Energy", "kind": "company" },
+    { "name": "Southern Company", "kind": "company" },
+    { "name": "EQT Corporation", "kind": "company" },
+    { "name": "Expand Energy", "kind": "company" },
+    { "name": "Fervo Energy", "kind": "company" },
+    { "name": "BYD", "kind": "company" },
+    { "name": "Brookings Institution", "kind": "organization" },
+    { "name": "International Energy Agency", "kind": "organization" },
+    { "name": "Securities and Exchange Commission", "kind": "agency" },
+    { "name": "Amy Myers Jaffe", "kind": "person" },
+    { "name": "Samantha Gross", "kind": "person" },
+    { "name": "Ed Crooks", "kind": "person" },
+    { "name": "Inflation Reduction Act", "kind": "law" }
+  ],
+  "references": [
+    {
+      "kind": "dataset",
+      "title": "Copernicus Climate Change Service analysis of 12 months above 1.5 C",
+      "author": "Copernicus Climate Change Service",
+      "at": "00:28:18"
+    },
+    {
+      "kind": "other",
+      "title": "Inundation District (documentary film)",
+      "author": "David Abel",
+      "at": "00:41:16"
+    }
+  ],
+  "open_questions": [
+    "How much electricity does AI-based demand management use compared with the demand it shifts?",
+    "What share of peak would US households shift if the program were automatic and paid?",
+    "How far did gas prices under $2 in early 2024 shape the utility gas plans announced that year?"
+  ]
+}

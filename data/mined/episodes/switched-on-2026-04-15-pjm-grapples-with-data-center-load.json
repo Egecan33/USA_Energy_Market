@@ -1,0 +1,496 @@
+{
+  "episode_id": "switched-on-2026-04-15-pjm-grapples-with-data-center-load",
+  "one_liner": "BloombergNEF's 2026 PJM outlook finds that faster new supply holds down average wholesale prices, while data center flexibility matters mainly in stress events, for reliability and for capacity.",
+  "summary": "Tom Rowlands-Rees talks with David Mohammadi and Lara Kammen of BloombergNEF's US power team about their PJM Power Market Outlook 2026. They call PJM the hardest US market to model because it combines every other region's problems, and data center growth is the largest of them. Stakeholders disagree about who should adapt. The market monitor wants data centers to bring their own generation, the Data Center Coalition wants curtailment to stay voluntary, and consumer advocates want either remedy as long as bills stay down. The team turned this into four scenarios built on two levers, how much supply can be added and how much data centers will curtail: a do-nothing case called Chicken Little, expedited supply only, flexibility only, and a base case with both. Prices in PJM South and West rise far more in the cases without expedited supply. Flexibility barely moves annual or monthly averages, but in a test that puts January 2025 polar vortex weather on the 2035 system, half of data centers taking part cuts prices by about 20%. The supply lever is hard to pull. The proposed expedited track covers ten projects on a three-year timeline, gas turbines are short, and the One Big Beautiful Bill Act removed key renewable tax credits. The capacity market shows the strain: the 2027/28 auction cleared at a record of about $333/MW-day under a cap, and might have passed $500 without it. Mohammadi calls the cap a band aid that moves the problem to the wholesale market. PJM East differs from the rest, with a carbon cost, dearer gas and behind-the-meter solar, and its prices stay below the other two regions. Both guests conclude that regions need a repeatable way to add supply, combined with flexibility for the worst days.",
+  "why_it_matters": "It gives a clear division of labor between the two remedies that dominate the PJM debate. Average prices respond to supply, and tail events respond to flexibility, so a study that reports only annual averages will understate what flexible load is worth. The results are BNEF model output with assumptions that are not shown in the episode, and the base case already assumes the expedited track works.",
+  "signal": 3,
+  "pillars": [
+    "regional-markets",
+    "demand-load-growth",
+    "capacity-adequacy",
+    "wholesale-design"
+  ],
+  "guests": [
+    {
+      "name": "Lara Kammen",
+      "role": "Analyst, US power",
+      "org": "BloombergNEF"
+    },
+    {
+      "name": "David Mohammadi",
+      "role": "Senior associate, US power",
+      "org": "BloombergNEF"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:04",
+      "title": "Why PJM is the hardest market to model",
+      "summary": "PJM combines the load growth, carbon, fuel switching and behind-the-meter questions of the other US regions."
+    },
+    {
+      "at": "00:04:54",
+      "title": "Stakeholders and their remedies",
+      "summary": "The market monitor, data center owners and consumer advocates each back the solution that suits them."
+    },
+    {
+      "at": "00:08:34",
+      "title": "Four scenarios from two levers",
+      "summary": "Chicken Little, expedited supply, demand flexibility and a base case with both."
+    },
+    {
+      "at": "00:10:42",
+      "title": "Supply holds prices, flexibility covers stress",
+      "summary": "Added supply lowers average prices; flexible load shows its value in extreme weather."
+    },
+    {
+      "at": "00:12:35",
+      "title": "What holds supply back",
+      "summary": "Gas turbine shortages and lost tax credits slow both thermal and renewable projects."
+    },
+    {
+      "at": "00:16:14",
+      "title": "Capacity prices and the cap",
+      "summary": "Record prices for 2027/28 hit a cap that softens bills and the build signal together."
+    },
+    {
+      "at": "00:21:11",
+      "title": "Carbon cost and regional differences",
+      "summary": "Fuel access, a three-state carbon cost and rooftop solar set PJM East apart from South and West."
+    },
+    {
+      "at": "00:25:28",
+      "title": "Lessons for other regions",
+      "summary": "Build a repeatable process for adding supply and keep flexibility for stress events."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In BNEF's 2026 PJM outlook, power prices in PJM South and West rise much more in the scenarios without expedited supply than in those with it, which makes faster supply the stronger lever on average prices.",
+      "kind": "forecast",
+      "speaker": "Lara Kammen",
+      "at": "00:10:42",
+      "quote": "bringing online more suppli at quicker rate is what is really going to be meaningful in suppressing power prices",
+      "concepts": [
+        "Load Growth",
+        "Expedited Interconnection Track",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data center flexibility does not lower PJM's average annual or monthly wholesale prices much in BNEF's modeling, but it helps grid reliability and the capacity market.",
+      "kind": "mechanism",
+      "speaker": "David Mohammadi",
+      "at": "00:11:51",
+      "quote": "it doesn't impact average annual wholesale power prices or even really average monthly wholesale power prices",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "BNEF applied January 2025 polar vortex weather to PJM's projected 2035 fleet and found that if 50% of data centers curtail, prices in the event fall by roughly 20%.",
+      "kind": "number",
+      "speaker": "David Mohammadi",
+      "at": "00:11:51",
+      "quote": "if fifty percent of data centers participate, it lowers prices by roughly twenty percent",
+      "concepts": [
+        "Flexible Data Center",
+        "Load Flexibility"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's market monitor, Monitoring Analytics, has been a main advocate of requiring large new loads to bring their own generation.",
+      "kind": "fact",
+      "speaker": "David Mohammadi",
+      "at": "00:04:54",
+      "quote": "there is bring your own Generation, which was advocated a lot by the internal market monitor",
+      "concepts": [
+        "Independent Market Monitor",
+        "Bring Your Own New Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Data Center Coalition asked PJM for voluntary curtailment and opposed rules that would force data centers off during stress events.",
+      "kind": "fact",
+      "speaker": "Lara Kammen",
+      "at": "00:05:41",
+      "quote": "a lot of their proposals hinged on voluntarily curtailing rather than being forced to do so during a stress event",
+      "concepts": [
+        "Flexible Data Center",
+        "Non-Firm Load Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Consumer advocates in PJM supported either data centers supplying their own generation or curtailing in stress events, because their priority is holding down prices for ratepayers.",
+      "kind": "fact",
+      "speaker": "Lara Kammen",
+      "at": "00:06:18",
+      "quote": "their main priority is to keep prices down for ratepayers",
+      "concepts": [
+        "Energy Affordability",
+        "Bring Your Own New Capacity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's proposed expedited interconnection track, which BNEF used to size its fast supply scenario, would approve ten projects with a three-year timeline to delivery. It was before FERC in April 2026.",
+      "kind": "fact",
+      "speaker": "David Mohammadi",
+      "at": "00:10:09",
+      "quote": "this framework is looking at getting ten projects approved with a three year timeline",
+      "concepts": [
+        "Expedited Interconnection Track",
+        "Generator Interconnection"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "PJM's process for adding supply is slower than data center load growth because the region never had to add this much load this quickly before.",
+      "kind": "opinion",
+      "speaker": "Lara Kammen",
+      "at": "00:09:38",
+      "quote": "this region hasn't really had to deal with this amount of load coming on this fast ever before",
+      "concepts": [
+        "Load Growth",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Regulatory speed is only part of PJM's supply problem: a gas turbine shortage delays new gas plants, and the One Big Beautiful Bill Act removed key tax credits for renewables.",
+      "kind": "fact",
+      "speaker": "Lara Kammen",
+      "at": "00:13:17",
+      "quote": "one of the major constraints that our gas team touches on a lot is the gas turbine shortage",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM's capacity auction for the 2027/28 delivery year cleared at a record of about $333/MW-day, with tight reserve margins that BNEF expects to stay low.",
+      "kind": "number",
+      "speaker": "Lara Kammen",
+      "at": "00:16:14",
+      "quote": "it had record clearing prices at about three hundred and thirty three dollars per megawatt day",
+      "concepts": [
+        "Base Residual Auction",
+        "Capacity Market",
+        "Planning Reserve Margin"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Without the price cap, PJM's 2027/28 capacity auction would have cleared above $500/MW-day, a level Mohammadi reads as the market being ready to fund new gas or storage.",
+      "kind": "number",
+      "speaker": "David Mohammadi",
+      "at": "00:18:13",
+      "quote": "if it was uncapped, it was going to be over five hundred dollars per megwad day",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Base Residual Auction",
+        "Missing Money"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Capping PJM's capacity price lowers bills now but leaves the shortage in place, so the cost may return later through the wholesale energy market.",
+      "kind": "opinion",
+      "speaker": "David Mohammadi",
+      "at": "00:19:35",
+      "quote": "it kind of seems like they're putting a band aid on the solution which is a greater issue",
+      "concepts": [
+        "PJM Capacity Price Collar",
+        "Capacity Market",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Trump administration's proposed auction of 15-year contracts for new plants in PJM works like a capacity market with a much longer term, so an energy-only design is not the obvious next step for the region.",
+      "kind": "opinion",
+      "speaker": "David Mohammadi",
+      "at": "00:20:33",
+      "quote": "that's almost like a capacity market, but just extended way out",
+      "concepts": [
+        "Reliability Backstop Auction",
+        "Capacity Market"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Thermal plants in PJM West earn an advantage from cheap Appalachian gas and coal with low transport costs, while PJM East and Dominion's territory pay more for gas because of pipeline constraints.",
+      "kind": "mechanism",
+      "speaker": "David Mohammadi",
+      "at": "00:22:10",
+      "quote": "Dominion and PGMEAST have to pay a premium due to pipeline constraints for gas",
+      "concepts": [
+        "Natural Gas Basis"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Only Maryland, Delaware and New Jersey, all in BNEF's PJM East region, carried a power sector carbon price in April 2026, which raises costs for thermal plants there but not for competitors in other PJM states.",
+      "kind": "fact",
+      "speaker": "Lara Kammen",
+      "at": "00:21:11",
+      "quote": "the carbon market only exists in three states in PGM",
+      "concepts": [
+        "Carbon Price",
+        "Carbon Leakage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data centers in PJM concentrate in Virginia because of its fiber network and workforce. New campuses in Ohio, northern Illinois and western Pennsylvania are chosen for land and available power.",
+      "kind": "fact",
+      "speaker": "David Mohammadi",
+      "at": "00:23:30",
+      "quote": "a lot of the data center pipeline sits in Virginia because of the strong fiber network that it can take advantage of",
+      "concepts": [
+        "Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM East power prices stay below South and West in BNEF's base case, helped by behind-the-meter solar in summer, although they grow slightly faster in percentage terms.",
+      "kind": "forecast",
+      "speaker": "David Mohammadi",
+      "at": "00:24:24",
+      "quote": "we do see it growing the strongest, just by a few percentage points",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "BNEF's PJM demand forecast already assumes that many early-stage and committed data center projects never operate, yet the remaining pipeline to 2035 is still large, with electric vehicles and gas production adding more load.",
+      "kind": "fact",
+      "speaker": "David Mohammadi",
+      "at": "00:15:00",
+      "quote": "a lot of the early stage in committed projects don't make it through to operation",
+      "concepts": [
+        "Long-Term Load Forecast",
+        "Speculative Load",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Rowlands-Rees uses a rule of thumb that half of the world's data centers are in the United States and half of those are in PJM. He offers it from memory and Mohammadi only says it sounds right.",
+      "kind": "number",
+      "speaker": "Tom Rowlands-Rees",
+      "at": "00:07:09",
+      "quote": "half of the data centers in the world are in the US, and half of the data centers in the US are in PGM",
+      "concepts": [
+        "Data Center"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "PJM capacity clearing price, 2027/28 delivery year",
+      "value": "about 333",
+      "unit": "$/MW-day",
+      "as_of": "2027",
+      "region": "PJM",
+      "speaker": "Lara Kammen",
+      "at": "00:16:14"
+    },
+    {
+      "metric": "PJM 2027/28 capacity price without the cap",
+      "value": "over 500",
+      "unit": "$/MW-day",
+      "as_of": "2027",
+      "region": "PJM",
+      "speaker": "David Mohammadi",
+      "at": "00:18:13"
+    },
+    {
+      "metric": "Price reduction in a 2035 polar vortex case with 50% of data centers curtailing",
+      "value": "roughly 20",
+      "unit": "percent",
+      "as_of": "2035",
+      "region": "PJM",
+      "speaker": "David Mohammadi",
+      "at": "00:11:51"
+    },
+    {
+      "metric": "Projects in PJM's proposed expedited interconnection track",
+      "value": "10",
+      "unit": "projects",
+      "as_of": "2026-04",
+      "region": "PJM",
+      "speaker": "David Mohammadi",
+      "at": "00:10:09"
+    },
+    {
+      "metric": "Timeline to delivery in PJM's proposed expedited track",
+      "value": "3",
+      "unit": "years",
+      "as_of": "2026-04",
+      "region": "PJM",
+      "speaker": "David Mohammadi",
+      "at": "00:10:09"
+    },
+    {
+      "metric": "Contract length in the federal proposal for new PJM generation",
+      "value": "15",
+      "unit": "years",
+      "as_of": "2026-04",
+      "region": "PJM",
+      "speaker": "David Mohammadi",
+      "at": "00:20:33"
+    },
+    {
+      "metric": "PJM states with a power sector carbon price",
+      "value": "3",
+      "unit": "states",
+      "as_of": "2026-04",
+      "region": "PJM",
+      "speaker": "Lara Kammen",
+      "at": "00:21:11"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Supply moves the average, flexibility moves the tail",
+      "explanation": "New capacity lowers prices in every hour. Curtailment acts only in the few hours when the system is short, so its value vanishes in an annual average and must be judged on stress events and capacity needs.",
+      "speaker": "David Mohammadi",
+      "at": "00:11:51"
+    },
+    {
+      "name": "Two levers, four scenarios",
+      "explanation": "A debate with many proposals can be reduced to the few variables they act on. Here each stakeholder plan changes either the supply added or the load curtailed, so four combinations cover the debate and show which lever does the work.",
+      "speaker": "David Mohammadi",
+      "at": "00:08:34"
+    },
+    {
+      "name": "A cap moves the cost, it does not remove it",
+      "explanation": "Limiting one regulated price while the shortage remains pushes the cost to another market or a later year. Ask which market will carry the scarcity once the capped one cannot.",
+      "speaker": "Tom Rowlands-Rees",
+      "at": "00:18:34"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Wholesale power prices in PJM South and West will rise sharply if neither expedited supply nor other new capacity arrives.",
+      "speaker": "David Mohammadi",
+      "at": "00:13:52",
+      "quote": "you'll see wholesale power prices increase",
+      "deadline": "2035-12-31"
+    },
+    {
+      "text": "PJM reserve margins will stay low for years after the 2027/28 auction.",
+      "speaker": "Lara Kammen",
+      "at": "00:16:14",
+      "quote": "tightening reserve margins that BNF also forecasts stay quite low going out into the future",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Mandatory curtailment of data centers in PJM",
+      "position": "Curtailment should be voluntary, because data centers want to keep running.",
+      "against": "Consumer advocates who favor requiring data centers to bring generation or curtail in stress events",
+      "speaker": "Lara Kammen",
+      "at": "00:05:41"
+    },
+    {
+      "topic": "Value of the capacity price cap",
+      "position": "The cap is a band aid that lets the shortage persist and shifts its cost to the wholesale market.",
+      "against": "State officials and PJM, who extended the cap to protect ratepayers",
+      "speaker": "David Mohammadi",
+      "at": "00:19:35"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Load Growth",
+    "Expedited Interconnection Track",
+    "Flexible Data Center",
+    "Load Flexibility",
+    "Capacity Market",
+    "Base Residual Auction",
+    "PJM Capacity Price Collar",
+    "Planning Reserve Margin",
+    "Independent Market Monitor",
+    "Reliability Backstop Auction",
+    "Energy Affordability",
+    "Carbon Price",
+    "Combined-Cycle Gas Turbine",
+    "Bring Your Own New Capacity"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "BloombergNEF",
+      "kind": "company"
+    },
+    {
+      "name": "Monitoring Analytics",
+      "kind": "company"
+    },
+    {
+      "name": "Data Center Coalition",
+      "kind": "organization"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Dominion Energy",
+      "kind": "company"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "PJM Capacity Price Collar",
+      "kind": "law"
+    },
+    {
+      "name": "Lara Kammen",
+      "kind": "person"
+    },
+    {
+      "name": "David Mohammadi",
+      "kind": "person"
+    },
+    {
+      "name": "Tom Rowlands-Rees",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "PJM Power Market Outlook 2026: Brace for Impact",
+      "author": "BloombergNEF",
+      "at": "00:00:00"
+    }
+  ],
+  "open_questions": [
+    "How many megawatts does BNEF's expedited supply case add, and what happens if only part of it arrives?",
+    "What is data center flexibility worth in capacity market savings, which the average energy price result leaves out?",
+    "How much new supply does the capacity price cap prevent, and what would that supply have saved in energy costs?",
+    "Will 15-year contracts for new plants add capacity or replace projects that would have been built anyway?"
+  ]
+}

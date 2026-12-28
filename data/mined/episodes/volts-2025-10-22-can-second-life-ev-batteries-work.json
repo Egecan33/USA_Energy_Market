@@ -1,0 +1,534 @@
+{
+  "episode_id": "volts-2025-10-22-can-second-life-ev-batteries-work",
+  "one_liner": "Redwood Materials' CTO says used EV packs, left intact and managed one by one by in-house power electronics, already beat new batteries on installed cost over life and suit storage of eight hours or more best.",
+  "summary": "David Roberts interviews Colin Campbell, chief technology officer of Redwood Materials, about Redwood Energy, which wires used electric vehicle packs into grid-scale storage before recycling them. The old objection was variety: every pack differs in chemistry, wear and software. Campbell says two choices solved it. Redwood does not open the packs, since labor would kill the economics, and it connects each one to a box it calls a universal translator, which controls voltage and power pack by pack and speaks each maker's protocol. Grid duty is gentle compared with driving, so no liquid cooling is needed, and sites are spread out, which lowers installed cost, eases swaps and lets a burning pack stop on its own. Testing takes under a minute and more than nine in ten packs pass. The remaining capacity is worth at least as much as the metals. Since a year or about 500 cycles is enough to pay, exact knowledge of battery health is unnecessary. Redwood claims to beat new lithium-ion systems on installed cost over life, without giving a number. Because its energy is cheap while power electronics cost the same, its edge grows with duration, and the first model was a 24-hour system. The pilot in Nevada, 12 MW and 63 MWh with solar and no grid connection, feeds two small Crusoe data centers and took about four months to build. Campbell expects projects five to ten times larger. Redwood receives about 5 GWh of batteries a year, which he sets against roughly 50 GWh of US storage additions, and supply should grow as cars made today retire in about a decade.",
+  "why_it_matters": "If used packs are close to free and duration is where they win, second-life storage competes for the long-duration and off-grid data center market instead of the crowded four-hour market. It also changes recycling economics, since residual capacity may be worth more than metals. The evidence is one pilot that had run for two or three months, described by the company's own CTO, and no price was given.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "project-finance-development",
+    "generation"
+  ],
+  "guests": [
+    {
+      "name": "Colin Campbell",
+      "role": "Chief technology officer",
+      "org": "Redwood Materials"
+    }
+  ],
+  "sections": [
+    {
+      "at": "p0017",
+      "title": "Solving battery variety",
+      "summary": "Volume finally arrived, and Redwood keeps packs whole and gives each one its own power control."
+    },
+    {
+      "at": "p0045",
+      "title": "Testing and residual value",
+      "summary": "A test of under a minute passes most packs, and remaining capacity is worth as much as the metals or more."
+    },
+    {
+      "at": "p0057",
+      "title": "Site design, density and safety",
+      "summary": "Spread-out sites lower cost, simplify pack swaps and allow passive fire safety."
+    },
+    {
+      "at": "p0085",
+      "title": "Ownership and logistics",
+      "summary": "Any commercial structure works as long as Redwood gets the packs back for recycling."
+    },
+    {
+      "at": "p0091",
+      "title": "Cost against new batteries",
+      "summary": "Cheap energy plus a simpler balance of system gives an edge that grows with duration."
+    },
+    {
+      "at": "p0103",
+      "title": "The Nevada microgrid and data centers",
+      "summary": "An off-grid solar and storage plant serves modular data centers and was built in about four months."
+    },
+    {
+      "at": "p0143",
+      "title": "Collecting packs and working with GM",
+      "summary": "Sources are scattered, transport is cheap, and new batteries could one day enter the same system."
+    },
+    {
+      "at": "p0159",
+      "title": "Design for recycling",
+      "summary": "Campbell expects bulk processing to win over packs designed for disassembly."
+    },
+    {
+      "at": "p0169",
+      "title": "How big it could get",
+      "summary": "Redwood's inflow equals 10 to 15 percent of the storage market now, with much larger projects lined up."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Used EV packs suit grid storage because they were built for vibration, salt spray and fast charging, while grid duty is mild by comparison.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "p0018",
+      "quote": "grid-scale energy storage is a relatively pastoral life for those batteries",
+      "concepts": [
+        "Second-Life Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Second-life storage is only profitable if packs are used whole: they are large and awkward, so labor to open and rebuild them would erase the margin.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "p0024",
+      "quote": "if you’re going to repurpose them and have a profitable business doing that, you really can’t spend a bunch of labor on it",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Redwood solves the mix of used batteries with a power electronics box per pack that sets voltage and power to that pack's own health and charge and translates its maker's protocol, so the site behaves as one battery.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "p0034",
+      "quote": "a way to control the voltage, control the power for each pack, depending on its own unique state of health, its own unique state of charge",
+      "concepts": [
+        "Second-Life Battery",
+        "State of Charge"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Redwood's pack controller accepts batteries from 200 to 900 volts and any lithium-ion chemistry, covering a share of EV packs on the market in the high 90s percent.",
+      "kind": "fact",
+      "speaker": "Colin Campbell",
+      "at": "p0040",
+      "quote": "it’s ready for battery packs anywhere from 200 to 900 volts",
+      "concepts": [
+        "Second-Life Battery",
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood handles more than 70 to 80 percent of the lithium-ion batteries recycled in the US, counting all types and not only car packs.",
+      "kind": "number",
+      "speaker": "Colin Campbell",
+      "at": "p0030",
+      "quote": "It’s north of 70 or 80%",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood needs no precise measure of a used pack's health, because the economics work with little remaining cycle life. A test of under a minute sorts packs, and more than nine in ten pass.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "p0046",
+      "quote": "you don’t need that much cycle life out of a used battery in order for it to make economic sense to put it into service",
+      "concepts": [
+        "Second-Life Battery",
+        "Cycle Aging"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The storage value left in a retired EV pack equals or exceeds the value of its recovered metals, and may be several times greater.",
+      "kind": "opinion",
+      "speaker": "Colin Campbell",
+      "at": "p0054",
+      "quote": "equal to or greater and maybe several times greater",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Where land is cheap, a storage site with lower energy density costs less per installed kilowatt-hour, because widely spaced packs need less care and are easier to service.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "p0062",
+      "quote": "you would actually get a lower cost dollars per kilowatt-hour installed with less energy density",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood designs second-life sites for passive safety: if one pack burns, the fire stops there without sprinklers or a fire crew. No thermal runaway had occurred as of October 2025.",
+      "kind": "fact",
+      "speaker": "Colin Campbell",
+      "at": "p0066",
+      "quote": "if you do have a fire for whatever reason, that it stops on its own, that no fire response is needed",
+      "concepts": [
+        "Thermal Runaway"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood does not yet know how long second-life packs last, but says one year or about 500 cycles of service is enough to make the business work.",
+      "kind": "fact",
+      "speaker": "Colin Campbell",
+      "at": "p0074",
+      "quote": "if we deploy them for a year, for 500 cycles, something like that, that makes sense",
+      "concepts": [
+        "Second-Life Battery",
+        "Cycle Aging"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood says its second-life systems already cost less per kilowatt-hour than new lithium-ion storage, measured as installed cost over life including pack replacement. Campbell declined to give the figure.",
+      "kind": "opinion",
+      "speaker": "Colin Campbell",
+      "at": "p0096",
+      "quote": "Yes, we can, and that’s installed over life. So there’s a little bit of pack replacement that has to happen",
+      "concepts": [
+        "Second-Life Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Because second-life energy is cheap while power electronics cost the same, the advantage over new batteries grows with duration: competitive at two and four hours, strongest at eight hours and beyond.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "p0100",
+      "quote": "we have a real advantage for eight-hour and beyond energy storage",
+      "concepts": [
+        "Storage Duration",
+        "Long-Duration Energy Storage",
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood's Nevada pilot is a 12 MW, 63 MWh second-life battery charged by solar with no grid connection, serving 2 to 3 MW of data centers. The company calls it the largest microgrid in North America.",
+      "kind": "fact",
+      "speaker": "Colin Campbell",
+      "at": "p0106",
+      "quote": "it’s a 12-megawatt AC, 63-megawatt-hour grid supporting about 2 or 3 megawatts of data centers and run by solar",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Microgrid",
+        "Second-Life Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Redwood's off-grid solar and storage plant went from bare ground to full operation in about four months. Campbell expects 12 to 18 months for projects in general, depending on scale.",
+      "kind": "fact",
+      "speaker": "Colin Campbell",
+      "at": "p0124",
+      "quote": "the one we built from empty dirt pad to fully commissioned was like four months",
+      "concepts": [
+        "Speed to Power",
+        "Off-Grid Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Solar plus storage can start a data center while its owner waits for a grid interconnection or a gas turbine, both of which take longer to arrive.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "p0116",
+      "quote": "You can go set up a data center quite quickly and run it off solar and storage while you wait for your grid interconnection",
+      "concepts": [
+        "Speed to Power",
+        "Data Center",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Second-life packs need no liquid cooling on the grid, even in a desert summer, because the fastest discharge takes about two hours instead of the 20 minutes of a fast charge.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "p0132",
+      "quote": "if we’re discharging, say at the fastest, over two hours, that’s pretty chill for a battery",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The hard part of battery collection is the number of places packs end up, such as junkyards, dealers and homes. Transport cost itself is a small part of the problem.",
+      "kind": "mechanism",
+      "speaker": "Colin Campbell",
+      "at": "p0152",
+      "quote": "Transportation costs for a battery are not a giant piece of the concern",
+      "concepts": [
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Battery recycling at industrial scale will favor bulk processes that take any pack whole, because designing packs for disassembly, by hand or by machine, costs too much.",
+      "kind": "opinion",
+      "speaker": "Colin Campbell",
+      "at": "p0162",
+      "quote": "having packs be disassembled by hand or even with automation, the sort of design for recyclability, that’s pretty expensive",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Redwood receives about 5 GWh of batteries a year, which Campbell compares with about 50 GWh of US storage installed in 2025, so its current inflow could serve 10 to 15 percent of the market.",
+      "kind": "number",
+      "speaker": "Colin Campbell",
+      "at": "p0184",
+      "quote": "we’re receiving something like 5 gigawatt-hours a year. And I think the US put 50 into service this year",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Second-Life Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If balance-of-system cost falls far enough, Redwood's design would not need used batteries at all and could compete as a general storage supplier, though that is not its current focus.",
+      "kind": "opinion",
+      "speaker": "Colin Campbell",
+      "at": "p0154",
+      "quote": "if we can do a good enough job on the balance of system costs, then they don’t",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Share of recycled US lithium-ion batteries handled by Redwood",
+      "value": "more than 70 to 80",
+      "unit": "percent",
+      "as_of": "2025-10",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "p0030"
+    },
+    {
+      "metric": "Redwood Nevada pilot storage capacity",
+      "value": "63",
+      "unit": "MWh",
+      "as_of": "2025-10",
+      "region": "Nevada",
+      "speaker": "Colin Campbell",
+      "at": "p0106"
+    },
+    {
+      "metric": "Redwood Nevada pilot power rating (AC)",
+      "value": "12",
+      "unit": "MW",
+      "as_of": "2025-10",
+      "region": "Nevada",
+      "speaker": "Colin Campbell",
+      "at": "p0106"
+    },
+    {
+      "metric": "Solar panels at the Nevada pilot, as stated in the introduction",
+      "value": "20",
+      "unit": "MW",
+      "as_of": "2025-10",
+      "region": "Nevada",
+      "speaker": "David Roberts",
+      "at": "p0002"
+    },
+    {
+      "metric": "Construction time of the Nevada pilot",
+      "value": "about 4",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "Nevada",
+      "speaker": "Colin Campbell",
+      "at": "p0124"
+    },
+    {
+      "metric": "Batteries received by Redwood per year",
+      "value": "about 5",
+      "unit": "GWh/year",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "Colin Campbell",
+      "at": "p0184"
+    },
+    {
+      "metric": "US storage put into service",
+      "value": "about 50",
+      "unit": "GWh",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "p0184"
+    },
+    {
+      "metric": "North American EV pack production",
+      "value": "100 to 150",
+      "unit": "GWh/year",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "Colin Campbell",
+      "at": "p0170"
+    },
+    {
+      "metric": "Share of battery cells in the US that go into storage",
+      "value": "about 25",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Colin Campbell",
+      "at": "p0172"
+    },
+    {
+      "metric": "Annual growth in batteries coming to Redwood",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "North America",
+      "speaker": "Colin Campbell",
+      "at": "p0210"
+    },
+    {
+      "metric": "Smallest pack likely worth using in second-life storage",
+      "value": "10 to 14",
+      "unit": "kWh",
+      "as_of": "2025",
+      "region": null,
+      "speaker": "Colin Campbell",
+      "at": "p0142"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Cheap energy favors long duration",
+      "explanation": "Storage cost has an energy part and a power part. When the energy part gets cheap, adding hours costs little and the power electronics dominate, so the product should be sold at longer durations.",
+      "speaker": "Colin Campbell",
+      "at": "p0100"
+    },
+    {
+      "name": "Good enough testing",
+      "explanation": "When an asset only has to survive a short time to pay back, precise measurement of its condition is wasted money. A fast pass or fail test captures most of the value.",
+      "speaker": "Colin Campbell",
+      "at": "p0046"
+    },
+    {
+      "name": "Density is a price, not a goal",
+      "explanation": "Packing storage tightly adds safety and service cost. It is worth paying for only where land is expensive, so the best layout depends on the site's land value.",
+      "speaker": "Colin Campbell",
+      "at": "p0062"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Used batteries will always cost less than new ones, even as new battery prices keep falling.",
+      "speaker": "Colin Campbell",
+      "at": "p0136",
+      "quote": "a used battery is always going to be cheaper than a new one",
+      "deadline": null
+    },
+    {
+      "text": "About 100 GWh a year of North American EV packs made in 2025 will come back ready for second life in roughly ten years.",
+      "speaker": "Colin Campbell",
+      "at": "p0212",
+      "quote": "in 10 years we’ll be seeing those come back ready for second life",
+      "deadline": "2035-12-31"
+    },
+    {
+      "text": "Redwood's next storage projects will be five to ten times or more the size of the 63 MWh Nevada pilot.",
+      "speaker": "Colin Campbell",
+      "at": "p0192",
+      "quote": "we have several of those lined up already in the 5 to 10 and bigger x the one we put in Nevada",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Round-the-clock power from solar and batteries",
+      "position": "Redwood's first design study was a 24-hour system that turns renewables into baseload, and it looks good on cost.",
+      "against": "Those who tell Roberts with confidence that this is impossible or uneconomic",
+      "speaker": "Colin Campbell",
+      "at": "p0102"
+    },
+    {
+      "topic": "Designing batteries for recycling",
+      "position": "Packs should be designed for the vehicle, and recycling should handle whatever arrives.",
+      "against": "The idea, raised by Roberts, that makers should standardize packs for easier recycling",
+      "speaker": "Colin Campbell",
+      "at": "p0162"
+    },
+    {
+      "topic": "Whether second-life storage is a side project",
+      "position": "Used packs will return in large volumes, so it is a durable business that could match recycling in size.",
+      "against": "Online critics who called it a boutique distraction from recycling",
+      "speaker": "Colin Campbell",
+      "at": "p0174"
+    }
+  ],
+  "concepts": [
+    "Second-Life Battery",
+    "Battery Energy Storage System",
+    "Long-Duration Energy Storage",
+    "Storage Duration",
+    "Cycle Aging",
+    "State of Charge",
+    "Lithium Iron Phosphate Battery",
+    "Thermal Runaway",
+    "Off-Grid Data Center",
+    "Microgrid",
+    "Hybrid Power Plant",
+    "Speed to Power",
+    "Virtual Inertia",
+    "Energy Arbitrage",
+    "Data Center"
+  ],
+  "new_concepts": [
+    {
+      "name": "Microgrid",
+      "definition": "A local group of generation, storage and load with its own controls that can run without the main grid, either all the time or when it disconnects.",
+      "aliases": [
+        "micro-grid"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Redwood Materials",
+      "kind": "company"
+    },
+    {
+      "name": "Colin Campbell",
+      "kind": "person"
+    },
+    {
+      "name": "David Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "J. B. Straubel",
+      "kind": "person"
+    },
+    {
+      "name": "Crusoe",
+      "kind": "company"
+    },
+    {
+      "name": "General Motors",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Moss Landing Battery Fire",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "What is Redwood's installed cost per kilowatt-hour over life, and how does it move as new battery prices fall?",
+    "How many cycles do second-life packs deliver in the field before replacement?",
+    "Do insurers and fire marshals accept passive safety at sites far larger than the Nevada pilot?",
+    "Is the pilot's solar array 20 MW, as the introduction says, or 12 MW, as Campbell says, and is the gap a DC and AC difference?",
+    "Will carmakers sell retired packs to recyclers cheaply once their storage value is widely known?"
+  ]
+}

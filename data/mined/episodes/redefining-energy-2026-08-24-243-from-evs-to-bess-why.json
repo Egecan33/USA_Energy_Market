@@ -1,0 +1,488 @@
+{
+  "episode_id": "redefining-energy-2026-08-24-243-from-evs-to-bess-why",
+  "one_liner": "Laurent Segalen argues that one standard LFP cell made batteries investable at every scale, so transport electrification will drive power demand more than data centers, with batteries as the buffer that spares the grid.",
+  "summary": "Laurent Segalen and Gerard Reid introduce an interview that Jonathan Gifford recorded with Segalen at a solar and storage summit in Brussels. They begin with how fast storage has grown: nine years after Tesla's Hornsdale battery in South Australia, lithium iron phosphate cells hold about 95% of the grid storage market, and Segalen expects global capacity to go from 300 GW at the end of 2025 to 500 GW a year later. In the interview he says that a renewable grid is balanced in only two ways, by space, meaning bigger grids, and by time, meaning batteries, and that the battery side is now proven and financeable. He expects transport, not data centers, to be the main driver of power demand over the next decade. Trucks will move faster than cars because their owners compare costs, and maintenance savings count as much as fuel. Charging networks have started to make money in Norway. He rejects the fear that truck charging will break the grid, because batteries at each level, from the transmission system to the charging depot, act as buffers. As an investor he likes small systems behind the meter that replace diesel generators, all built from the same prismatic cell. He is scornful of hydrogen for transport, which he prices at several times oil. He also doubts the scale of data center demand, since efficiency beat such forecasts before and only half of announced sites are under construction. Back in the studio, Reid expects long-duration storage to speed up data center connections, and Segalen expects grid operators to force batteries on data centers to smooth sudden load loss.",
+  "why_it_matters": "The outlook is European and comes from an investor in the sector, but two ideas carry over to the United States: storage at a site can stand in for a larger grid connection, and data centers may have to install batteries to control how fast their load appears and disappears. Treat the market shares and growth figures as talking points, since they are quoted from memory and the transcript is rough.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "demand-load-growth",
+    "oil-refined-products"
+  ],
+  "guests": [
+    {
+      "name": "Jonathan Gifford",
+      "role": "Co-founder; interviewer for this recording",
+      "org": "Climate Copy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:00:53",
+      "title": "Nine years of grid batteries",
+      "summary": "From Hornsdale to a market dominated by lithium iron phosphate cells."
+    },
+    {
+      "at": "00:02:21",
+      "title": "Growth and duration",
+      "summary": "Capacity grows from 300 to 500 GW in a year, and eight to twelve hour systems replace two hour ones."
+    },
+    {
+      "at": "00:04:34",
+      "title": "Space and time",
+      "summary": "Renewables are balanced by larger grids or by batteries."
+    },
+    {
+      "at": "00:05:40",
+      "title": "Electric transport as the main demand driver",
+      "summary": "Trucks change faster than cars because buyers compare total cost."
+    },
+    {
+      "at": "00:10:17",
+      "title": "Batteries as buffers for charging",
+      "summary": "Storage at every level lets megawatt charging happen without a large grid connection."
+    },
+    {
+      "at": "00:12:16",
+      "title": "Where investors put money",
+      "summary": "Large grid batteries are now comfortable, and smaller systems behind the meter are the next opening."
+    },
+    {
+      "at": "00:13:54",
+      "title": "Against hydrogen in transport",
+      "summary": "Segalen cites write-offs and a cost several times that of oil."
+    },
+    {
+      "at": "00:15:37",
+      "title": "Data centers and low-temperature heat",
+      "summary": "He doubts the scale of data center demand and sees large gains in electrifying simple heat."
+    },
+    {
+      "at": "00:18:15",
+      "title": "Storage inside data centers",
+      "summary": "Reid and Segalen expect batteries to speed connections and to smooth sudden load swings."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Lithium iron phosphate cells held about 95% of the global grid storage market in 2026, only about eight years after the first 100 MW system of that type was built in China.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:01:31",
+      "quote": "now LFP has a ninety five percent market chare in best around the world",
+      "concepts": [
+        "Lithium Iron Phosphate Battery",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Global battery storage capacity was about 300 GW at the end of 2025 and is expected to reach 500 GW by the end of 2026.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:02:21",
+      "quote": "there were three hundred gigawatt of batteries globally, and at the end of this year is going to be five hundred",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Grid batteries are moving from two hours to eight and twelve hours of storage, longer than developers forecast a few years ago.",
+      "kind": "fact",
+      "speaker": "Laurent Segalen",
+      "at": "00:03:11",
+      "quote": "now you've got eight hour batteries, twelve hour batteries",
+      "concepts": [
+        "Storage Duration"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A grid with much variable renewable power can be balanced in two ways: across space, with more interconnectors and larger networks, or across time, with batteries.",
+      "kind": "mechanism",
+      "speaker": "Laurent Segalen",
+      "at": "00:04:34",
+      "quote": "Space are more inter connector bigger grids, and time is batteries",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Segalen expects electric transport, not data centers, heat pumps or cooling, to be the main driver of electricity demand growth over the next ten years.",
+      "kind": "forecast",
+      "speaker": "Laurent Segalen",
+      "at": "00:05:40",
+      "quote": "the main driver of electricity growth is going to be the ctification of the transport",
+      "concepts": [
+        "Electrification",
+        "Electric Vehicle Charging Load",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Truck fleets can turn electric in about ten years against twenty for cars, because truck buyers decide on cost alone, and lower maintenance matters as much as cheaper fuel.",
+      "kind": "mechanism",
+      "speaker": "Laurent Segalen",
+      "at": "00:06:47",
+      "quote": "the great thing with the electric truck is that the maintenance costs are much lower",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The main electric vehicle charging networks in Norway made money for the first time in 2025, so charging takes about two to three years to turn profitable once vehicles are common.",
+      "kind": "fact",
+      "speaker": "Laurent Segalen",
+      "at": "00:06:47",
+      "quote": "it takes about two three years for the charging infrastructure to start being a very profitable investment",
+      "concepts": [
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About half of the 100 million barrels of oil used each day goes to land transport, which is the part of oil demand that electrification can realistically displace.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:09:07",
+      "quote": "roughly fifty percent of oil is for land transportation",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries placed at the transmission, distribution and charging station levels act as buffers, so fast truck charging does not hit the grid as a sudden peak.",
+      "kind": "mechanism",
+      "speaker": "Laurent Segalen",
+      "at": "00:10:17",
+      "quote": "inside the IV charging the station, you're going to have two, three, four megawatts, which means that we can create all those buffers",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "On-site storage at a truck charging depot reduces the need for a large grid connection, because the battery supplies the short bursts of power and recharges between trucks.",
+      "kind": "mechanism",
+      "speaker": "Jonathan Gifford",
+      "at": "00:11:17",
+      "quote": "You don't need that additional grid connection for this huge off take from the track",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Electric Vehicle Charging Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The 314 Ah prismatic LFP cell works like a building block: the same product goes into a battery of a few hundred cells or many thousands, which cuts cost and makes performance easier to understand.",
+      "kind": "mechanism",
+      "speaker": "Laurent Segalen",
+      "at": "00:13:22",
+      "quote": "because it's the same product, the price are going down and there's a better understanding",
+      "concepts": [
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Investors are now comfortable with grid batteries as large as 500 MW, while Segalen sees openings in systems from about 100 kW to 2 MW behind the meter that replace diesel generators.",
+      "kind": "opinion",
+      "speaker": "Laurent Segalen",
+      "at": "00:12:16",
+      "quote": "investors starts to be very comfortable in five hundred megawatt batteries",
+      "concepts": [
+        "Behind-the-Meter Storage",
+        "Standalone Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Segalen puts green hydrogen for transport at the equivalent of about $500 a barrel of oil when oil trades near $100, and nobody has agreed to pay the difference.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:14:35",
+      "quote": "the only question always has who's paying the difference between one hundred and five hundred",
+      "concepts": [],
+      "confidence": "low"
+    },
+    {
+      "text": "Only about half of the US data centers announced for 2026 are being built, because transformers and turbines are short.",
+      "kind": "number",
+      "speaker": "Laurent Segalen",
+      "at": "00:15:37",
+      "quote": "supply chain issue of getting your transformers, of getting your turbines, only half of the data doesn't announced this year are just being built right now",
+      "concepts": [
+        "Data Center",
+        "Speculative Load"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Existing equipment that electrifies low-temperature heat, below about 200 degrees Celsius, could cut half of industrial gas use in sectors such as food processing and hospitals.",
+      "kind": "opinion",
+      "speaker": "Laurent Segalen",
+      "at": "00:17:38",
+      "quote": "We can cut half of our industrial gas consumption if we concentrate on simple existing technologies",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Long-duration storage at a data center can speed its grid connection or let an existing one be upgraded, because the owner promises the operator less stress on the grid.",
+      "kind": "mechanism",
+      "speaker": "Gerard Reid",
+      "at": "00:18:15",
+      "quote": "what it allows you to do is to upgrade existing connections and also, by the way, to speed up connections",
+      "concepts": [
+        "Long-Duration Energy Storage",
+        "Speed to Power",
+        "Flexible Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Data centers will be made to install batteries to control how quickly their load rises and falls, after a US event in which hundreds of megawatts of load vanished within one second.",
+      "kind": "forecast",
+      "speaker": "Laurent Segalen",
+      "at": "00:18:56",
+      "quote": "hundreds of mega what of load disappeared within one second",
+      "concepts": [
+        "Load Ride-Through",
+        "Data Center",
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Size of the Hornsdale battery in South Australia at opening",
+      "value": "100 MW / 130 MWh",
+      "unit": null,
+      "as_of": "2017",
+      "region": "South Australia",
+      "speaker": "Laurent Segalen",
+      "at": "00:00:53"
+    },
+    {
+      "metric": "Lithium iron phosphate share of grid storage",
+      "value": "95",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Laurent Segalen",
+      "at": "00:01:31"
+    },
+    {
+      "metric": "Lithium iron phosphate share of electric vehicle batteries",
+      "value": "55",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Laurent Segalen",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "Lithium iron phosphate share of electric vehicle batteries in China",
+      "value": "80",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "China",
+      "speaker": "Laurent Segalen",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "Global battery storage capacity",
+      "value": "300",
+      "unit": "GW",
+      "as_of": "2025-12-31",
+      "region": "World",
+      "speaker": "Laurent Segalen",
+      "at": "00:02:21"
+    },
+    {
+      "metric": "Growth in power sold through electric vehicle charging, 2025 over 2024",
+      "value": "45",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "China",
+      "speaker": "Laurent Segalen",
+      "at": "00:06:47"
+    },
+    {
+      "metric": "Share of oil used in land transport",
+      "value": "about 50",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Laurent Segalen",
+      "at": "00:09:07"
+    },
+    {
+      "metric": "Cummins write-off on hydrogen systems, as stated",
+      "value": "500 million",
+      "unit": "$",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Laurent Segalen",
+      "at": "00:13:54"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Space and time",
+      "explanation": "Every fix for variable supply either moves power to another place or to another hour. Compare a transmission line and a battery as two answers to the same question.",
+      "speaker": "Laurent Segalen",
+      "at": "00:04:34"
+    },
+    {
+      "name": "The standard cell as a building block",
+      "explanation": "When one mass-produced unit serves small and large systems alike, demand from every segment lowers the same cost curve and lenders need to understand only one product.",
+      "speaker": "Laurent Segalen",
+      "at": "00:12:16"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Global battery storage capacity will reach about 500 GW by the end of 2026.",
+      "speaker": "Laurent Segalen",
+      "at": "00:02:21",
+      "quote": "at the end of this year is going to be five hundred",
+      "deadline": "2026-12-31"
+    },
+    {
+      "text": "Global battery storage capacity will reach about 1,000 GW by 2030, a forecast Segalen credits to Jan Rosenow.",
+      "speaker": "Laurent Segalen",
+      "at": "00:02:21",
+      "quote": "we expect one thousand gigawatt of batteries",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Global battery storage will grow much faster than the forecast of 1,000 GW by 2030.",
+      "speaker": "Gerard Reid",
+      "at": "00:02:54",
+      "quote": "I think it's going to be much quickerness because these are exponential technologies",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Data center power demand will arrive but will be smaller and less transformational than people expect.",
+      "speaker": "Laurent Segalen",
+      "at": "00:15:37",
+      "quote": "I don't think it's going to be as big or as transformational as people think it will be",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Hydrogen for long-haul trucks",
+      "position": "It will never compete on cost, and its momentum came from lobbying and not from economics.",
+      "against": "Hydrogen trade groups and equipment makers that promoted it for transport",
+      "speaker": "Laurent Segalen",
+      "at": "00:14:35"
+    },
+    {
+      "topic": "Whether vehicle charging will overload the grid",
+      "position": "Batteries at several grid levels can absorb the peaks.",
+      "against": "People who say that charging cars and trucks will break the grid",
+      "speaker": "Laurent Segalen",
+      "at": "00:10:17"
+    },
+    {
+      "topic": "How fast storage will grow",
+      "position": "The forecast of 1,000 GW by 2030 is far too cautious.",
+      "against": "Jan Rosenow's forecast, quoted by Laurent Segalen",
+      "speaker": "Gerard Reid",
+      "at": "00:02:54"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Lithium Iron Phosphate Battery",
+    "Sodium-Ion Battery",
+    "Storage Duration",
+    "Long-Duration Energy Storage",
+    "Behind-the-Meter Storage",
+    "Standalone Storage",
+    "Electrification",
+    "Electric Vehicle Charging Load",
+    "Load Growth",
+    "Data Center",
+    "Flexible Data Center",
+    "Speculative Load",
+    "Speed to Power",
+    "Load Ride-Through"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Hornsdale Power Reserve",
+      "kind": "company"
+    },
+    {
+      "name": "Tesla",
+      "kind": "company"
+    },
+    {
+      "name": "Ember",
+      "kind": "organization"
+    },
+    {
+      "name": "Cummins",
+      "kind": "company"
+    },
+    {
+      "name": "Air Products",
+      "kind": "company"
+    },
+    {
+      "name": "Hydrogen Europe",
+      "kind": "organization"
+    },
+    {
+      "name": "Climate Copy",
+      "kind": "company"
+    },
+    {
+      "name": "Laurent Segalen",
+      "kind": "person"
+    },
+    {
+      "name": "Gerard Reid",
+      "kind": "person"
+    },
+    {
+      "name": "Jonathan Gifford",
+      "kind": "person"
+    },
+    {
+      "name": "Jan Rosenow",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Ember report on global electricity growth",
+      "author": "Ember",
+      "at": "00:04:34"
+    },
+    {
+      "kind": "other",
+      "title": "Jan Rosenow's article on global battery growth to 2030",
+      "author": "Jan Rosenow",
+      "at": "00:02:21"
+    }
+  ],
+  "open_questions": [
+    "How much grid connection capacity can a truck depot avoid by adding storage, and at what cost?",
+    "Which US grid operators will require data centers to limit ramps with batteries?",
+    "Will transport or data centers add more US electricity demand by 2035?"
+  ]
+}

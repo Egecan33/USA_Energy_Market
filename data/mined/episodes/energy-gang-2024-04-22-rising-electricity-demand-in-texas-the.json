@@ -1,0 +1,584 @@
+{
+  "episode_id": "energy-gang-2024-04-22-rising-electricity-demand-in-texas-the",
+  "one_liner": "At the 2024 GCPA meeting, Beth Garza, Ken Medlock and Frank O'Sullivan say Texas shows the US its electric future: fast load growth, electric heating peaks and a grid tied to gas it cannot always reach.",
+  "summary": "Ed Crooks records at the Gulf Coast Power Association's spring 2024 meeting in Houston. Beth Garza says ERCOT load kept growing while the rest of the US was flat, and that LNG, industry and data centers now add to it. She credits an open market where a Bitcoin miner can choose its own price limit and investors carry their own mistakes, but says the system operator cannot see what flexible loads and retail programs will do. She blames Winter Storm Uri mostly on gas supply, doubts that new laws rule out a repeat, and worries that gas will be needed in shorter, higher bursts the gas system may not serve. Ken Medlock and Frank O'Sullivan then join. Medlock points out that about 62% of Texas homes heat with electricity, far above the national share, so Texas winters preview other regions. He reads Uri as a chain: load shedding cut power to unlisted compressor stations, storage gas could not flow, and gas plants derated slowly. He says dispatchable plants closed near cities while new supply rose in the west and south without enough lines. O'Sullivan expects many announced loads not to appear, wants system-wide solutions, and cites a UK line that gained 20% capacity from better ratings, which US utility rules do not reward. Both call net zero power by 2035 unrealistic. They expect the Inflation Reduction Act to survive an election because its benefits flow to Republican districts, see a real opening for hydrogen on the Gulf Coast, and criticize the draft hydrogen credit rules on hourly matching.",
+  "why_it_matters": "It is a dated snapshot, before the 2024 election and before large load queues exploded, so its forecasts can now be scored. The most durable parts are Medlock's account of how Uri's gas and power failures fed each other and Garza's point that decentralized demand response is hard for a system operator to see. The view that the Inflation Reduction Act was safe is a useful record of what informed people expected.",
+  "signal": 4,
+  "pillars": [
+    "regional-markets",
+    "demand-load-growth",
+    "reliability-resilience",
+    "natural-gas",
+    "federal-policy-tax"
+  ],
+  "guests": [
+    {
+      "name": "Beth Garza",
+      "role": "President",
+      "org": "Gulf Coast Power Association"
+    },
+    {
+      "name": "Ken Medlock",
+      "role": "Senior Director, Center for Energy Studies",
+      "org": "Rice University"
+    },
+    {
+      "name": "Frank O'Sullivan",
+      "role": "Managing Director for Clean Energy",
+      "org": "S2G Ventures"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:22",
+      "title": "Load growth in ERCOT",
+      "summary": "Garza describes steady past growth and a new push from LNG, industry and data centers."
+    },
+    {
+      "at": "00:05:35",
+      "title": "What an open market allows",
+      "summary": "Loads and investors act without approval and carry their own risk, but the operator loses visibility."
+    },
+    {
+      "at": "00:07:41",
+      "title": "Uri, legislation and the gas question",
+      "summary": "Garza blames gas supply first, describes the Texas Energy Fund and doubts that a repeat is ruled out."
+    },
+    {
+      "at": "00:13:01",
+      "title": "Demand response and visibility",
+      "summary": "Retailers expand programs, yet ERCOT may overcommit plants because it cannot see them."
+    },
+    {
+      "at": "00:20:45",
+      "title": "How unusual is the growth",
+      "summary": "Medlock and O'Sullivan point to West Texas electrification and warn that many projects will not materialize."
+    },
+    {
+      "at": "00:25:12",
+      "title": "Dispatchable capacity and wires",
+      "summary": "Intermittent supply grew while dispatchable plants near cities closed and transmission lagged."
+    },
+    {
+      "at": "00:29:30",
+      "title": "What happened during Uri",
+      "summary": "Power cuts to gas compressor stations blocked storage withdrawals and derated plants."
+    },
+    {
+      "at": "00:35:08",
+      "title": "Grid-enhancing technology and self-supply",
+      "summary": "Better line ratings could add capacity quickly, and large industrial sites look at their own generation."
+    },
+    {
+      "at": "00:40:27",
+      "title": "The election, the IRA and China",
+      "summary": "Benefits in Republican districts should protect the law, while solar panels may not be worth reshoring."
+    },
+    {
+      "at": "00:52:14",
+      "title": "Hydrogen on the Gulf Coast",
+      "summary": "Existing infrastructure favors growth, but draft tax credit rules raise the capital needed for green hydrogen."
+    }
+  ],
+  "claims": [
+    {
+      "text": "ERCOT's open market lets a load such as a Bitcoin miner decide its own maximum power price and stop above it, with no regulatory approval or special tariff.",
+      "kind": "mechanism",
+      "speaker": "Beth Garza",
+      "at": "00:06:36",
+      "quote": "You don't need a regulatory approval, you don't need a special writer",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Price Responsive Demand",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT has little visibility into retailers' demand response programs and price-sensitive loads, which can lead it to commit too much generation for demand that would have dropped anyway.",
+      "kind": "mechanism",
+      "speaker": "Beth Garza",
+      "at": "00:14:13",
+      "quote": "that could lead to overcommitment of resources for fear that there's demand there that we're expecting to go off",
+      "concepts": [
+        "Demand Response",
+        "Reliability Unit Commitment",
+        "Virtual Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "In ERCOT's competitive structure, investors who build the wrong plant lose their own capital, and the loss is not spread to other customers.",
+      "kind": "mechanism",
+      "speaker": "Beth Garza",
+      "at": "00:07:41",
+      "quote": "if they make a mistake, it's their capital at risk. It's not spread to everyone else",
+      "concepts": [
+        "Electricity Restructuring",
+        "Merchant Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Garza, giving a personal view, attributes much of the February 2021 blackout to the natural gas industry failing to deliver, and secondly to the power industry relying on it.",
+      "kind": "opinion",
+      "speaker": "Beth Garza",
+      "at": "00:07:41",
+      "quote": "I lay a lot of that failure on the feet of our natural gas industry not being there",
+      "concepts": [
+        "Winter Storm Uri",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "As zero-cost renewables grow, ERCOT will burn gas in fewer hours but at higher peaks, and it is unclear whether the gas system can meet shorter, higher demand.",
+      "kind": "forecast",
+      "speaker": "Beth Garza",
+      "at": "00:11:57",
+      "quote": "I'm concerned about the natural gas system's ability to meet that shorter but higher demand",
+      "concepts": [
+        "Gas-Electric Coordination",
+        "Power Burn",
+        "Net Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Texas Energy Fund set aside $5 billion of state money to lower the interest cost of new gas generation, and a conference panel of four in April 2024 expected it to be oversubscribed.",
+      "kind": "fact",
+      "speaker": "Beth Garza",
+      "at": "00:09:48",
+      "quote": "basically buy down interest rates on financing of natural gas generation",
+      "concepts": [
+        "Combustion Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "ERCOT decarbonized through resource quality and customer and investor choice, almost in spite of state policy, and stood ahead of some regions with mandates.",
+      "kind": "opinion",
+      "speaker": "Beth Garza",
+      "at": "00:17:23",
+      "quote": "not because of and almost in spite of state policy or state preferences",
+      "concepts": [
+        "Onshore Wind Power",
+        "Renewable Portfolio Standard"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About 62% of heating in Texas is electric against roughly 38% nationally, so winter load spikes in Texas preview what other regions will see as they electrify heat.",
+      "kind": "number",
+      "speaker": "Ken Medlock",
+      "at": "00:24:10",
+      "quote": "roughly 62% of heating in Texas is electric. And that is far above what the national average is, which is roughly 38% or so",
+      "concepts": [
+        "Winter Peaking",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Power demand in West Texas rose sharply because oil and gas producers in the Permian Basin electrified field operations, which tightened the link between the gas, oil and power systems.",
+      "kind": "mechanism",
+      "speaker": "Ken Medlock",
+      "at": "00:21:55",
+      "quote": "this is directly correlated to the drive to electrify operations in the field",
+      "concepts": [
+        "Oil and Gas Electrification",
+        "Load Growth",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Projected loads should be discounted heavily, because many announced green commodity and data center projects will not be delivered.",
+      "kind": "opinion",
+      "speaker": "Frank O'Sullivan",
+      "at": "00:23:04",
+      "quote": "what is the discount rate between the projections or the press releases and what will actually materialize",
+      "concepts": [
+        "Speculative Load",
+        "Load Realization"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas added almost no dispatchable capacity in the decade before 2024 while adding wind and solar, which raises how often operators face unexpected shortfalls and so the need for flexible supply.",
+      "kind": "mechanism",
+      "speaker": "Ken Medlock",
+      "at": "00:26:19",
+      "quote": "we have not actually added much dispatchable generation capacity at all over the last decade to the Texas grid",
+      "concepts": [
+        "Resource Adequacy",
+        "Operating Reserve",
+        "Inverter-Based Resource"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "ERCOT retired dispatchable plants inside the Dallas, Houston and San Antonio triangle where load grew, while new supply went to the west and south without enough transmission, so nodal prices often show congestion.",
+      "kind": "mechanism",
+      "speaker": "Ken Medlock",
+      "at": "00:28:28",
+      "quote": "the new builds have actually been west and south, but there's inadequate transmission to move power from the west and south",
+      "concepts": [
+        "Transmission Congestion",
+        "Locational Marginal Pricing"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "During Winter Storm Uri, mandatory load shedding cut power to gas pipeline compressor stations that had not been registered as critical load; more than 185 critical load applications followed within about a week.",
+      "kind": "mechanism",
+      "speaker": "Ken Medlock",
+      "at": "00:30:33",
+      "quote": "over 185 different applications to designate certain pieces of infrastructure's critical load",
+      "concepts": [
+        "Firm Load Shed",
+        "Winter Storm Uri",
+        "Gas-Electric Coordination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Medlock reads the slow derating of gas plants during Uri as a fuel delivery failure caused less by frozen wells than by storage gas that could not be withdrawn, though peak send-out should have been about 17.5 Bcf a day.",
+      "kind": "mechanism",
+      "speaker": "Ken Medlock",
+      "at": "00:31:40",
+      "quote": "It was largely because you couldn't access the amount of gas that was in storage",
+      "concepts": [
+        "Winter Storm Uri",
+        "Freeze-Off",
+        "Working Gas"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lines can carry 10% to 20% more power when ratings follow actual weather, and a UK line gained 20%, but US utility regulation gives little reason to adopt such tools.",
+      "kind": "mechanism",
+      "speaker": "Frank O'Sullivan",
+      "at": "00:35:08",
+      "quote": "they have delivered 20% more capacity on the single line through that type of tech",
+      "concepts": [
+        "Dynamic Line Rating",
+        "Grid-Enhancing Technology",
+        "Averch-Johnson Effect"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large industrial sites consider building their own baseload supply, as Dow did with a small modular reactor memorandum, because power loss at a chemical plant is a safety problem as well as a cost.",
+      "kind": "fact",
+      "speaker": "Ken Medlock",
+      "at": "00:36:09",
+      "quote": "If you're running a chemical plant, it's also a health and safety question",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Medlock expected the Inflation Reduction Act to survive a change of administration, because wind, solar and battery investment flows heavily to Republican districts and repeal would need new legislation.",
+      "kind": "forecast",
+      "speaker": "Ken Medlock",
+      "at": "00:41:35",
+      "quote": "I see very little latitude for the IRA to be overturned",
+      "concepts": [
+        "Production Tax Credit",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Rooftop solar cost about $0.65 a watt in Australia against about $2.30 to $2.40 in the US after the tax credit, because Australia accepts cheap Chinese panels and has lower soft costs.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:48:59",
+      "quote": "it's gonna be about maybe $2.30, $2.40 a watt",
+      "concepts": [
+        "Behind-the-Meter Solar",
+        "Investment Tax Credit"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Draft Treasury rules for the 45V hydrogen credit, with hourly matching and additionality, sharply raise the capital a green hydrogen project needs and make bank financing harder.",
+      "kind": "opinion",
+      "speaker": "Ken Medlock",
+      "at": "00:56:17",
+      "quote": "It raises the capital load required to capture the tax credits dramatically",
+      "concepts": [
+        "Hourly Matching",
+        "Additionality"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "State money allocated to the Texas Energy Fund",
+      "value": "5",
+      "unit": "billion $",
+      "as_of": "2024-04",
+      "region": "Texas",
+      "speaker": "Beth Garza",
+      "at": "00:09:48"
+    },
+    {
+      "metric": "Share of heating that is electric in Texas",
+      "value": "roughly 62",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Texas",
+      "speaker": "Ken Medlock",
+      "at": "00:24:10"
+    },
+    {
+      "metric": "Share of heating that is electric nationally",
+      "value": "roughly 38",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Ken Medlock",
+      "at": "00:24:10"
+    },
+    {
+      "metric": "Added load local networks can absorb before major upgrades",
+      "value": "10 to 15",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Texas",
+      "speaker": "Ken Medlock",
+      "at": "00:24:10"
+    },
+    {
+      "metric": "ERCOT solar capacity, two or three years earlier and in 2024",
+      "value": "about 4, rising to about 20",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "ERCOT",
+      "speaker": "Frank O'Sullivan",
+      "at": "00:27:24"
+    },
+    {
+      "metric": "Expected peak gas storage send-out at the time of Uri",
+      "value": "roughly 17.5",
+      "unit": "Bcf/d",
+      "as_of": "2021-02",
+      "region": "Texas",
+      "speaker": "Ken Medlock",
+      "at": "00:31:40"
+    },
+    {
+      "metric": "Applications to register gas infrastructure as critical load after Uri",
+      "value": "over 185",
+      "unit": "applications",
+      "as_of": "2021-02",
+      "region": "Texas",
+      "speaker": "Ken Medlock",
+      "at": "00:30:33"
+    },
+    {
+      "metric": "Capacity gain on one UK line from dynamic ratings",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United Kingdom",
+      "speaker": "Frank O'Sullivan",
+      "at": "00:35:08"
+    },
+    {
+      "metric": "Growth in world oil demand over 20 years",
+      "value": "20",
+      "unit": "million barrels/day",
+      "as_of": "2024",
+      "region": "Global",
+      "speaker": "Ken Medlock",
+      "at": "01:00:22"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Decentralized markets have no one to blame and no one to call",
+      "explanation": "Open competition brings fast entry and private risk, but when something fails there is no single company to order, and new practices such as demand visibility need many separate agreements.",
+      "speaker": "Beth Garza",
+      "at": "00:15:14"
+    },
+    {
+      "name": "Dispatchable capacity as an insurance policy",
+      "explanation": "Intermittent supply is cheap on average but raises how often the system meets an unexpected gap. Callable resources are the premium paid for that, whether gas now or storage later.",
+      "speaker": "Ken Medlock",
+      "at": "00:26:19"
+    },
+    {
+      "name": "Follow who receives the benefits",
+      "explanation": "To judge whether a subsidy law will be repealed, look at which districts receive the money once it starts to flow and give less weight to campaign promises.",
+      "speaker": "Ken Medlock",
+      "at": "00:41:35"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "The Inflation Reduction Act will not be overturned after the 2024 election; changes will come through guidance.",
+      "speaker": "Ken Medlock",
+      "at": "00:42:47",
+      "quote": "I don't think that it's going to be overturned. It's going to be about guidance interpretation",
+      "deadline": "2028-12-31"
+    },
+    {
+      "text": "Almost no US region will have net zero power by 2035.",
+      "speaker": "Ken Medlock",
+      "at": "00:37:12",
+      "quote": "I'm gonna hazard a guess that almost nowhere will be net zero by 2035",
+      "deadline": "2035"
+    },
+    {
+      "text": "The panel of industry speakers at the meeting expected the Texas Energy Fund's gas loan program to be oversubscribed.",
+      "speaker": "Beth Garza",
+      "at": "00:09:48",
+      "quote": "who universally expected that program to be oversubscribed",
+      "deadline": "2025"
+    },
+    {
+      "text": "ERCOT battery capacity will more than double in the year from April 2024.",
+      "speaker": "Ken Medlock",
+      "at": "00:25:12",
+      "quote": "tremendous growth in battery capacities over the last year, and that's projected to more than double over the next year",
+      "deadline": "2025-04"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Cause of the February 2021 blackout",
+      "position": "Low wind is common and normally covered by other plants; the failure came from everything breaking at once, above all the link between gas and power.",
+      "against": "Public claims after the storm that wind power caused the blackout",
+      "speaker": "Ken Medlock",
+      "at": "00:29:30"
+    },
+    {
+      "topic": "How dramatic load growth will be",
+      "position": "Growth will be large but not transformative, because many announced projects will never be built.",
+      "against": "Conference speakers who described the growth as unprecedented",
+      "speaker": "Frank O'Sullivan",
+      "at": "00:23:04"
+    },
+    {
+      "topic": "Hourly matching for the hydrogen tax credit",
+      "position": "The rule kills a young industry by making electrolysis projects too expensive to finance.",
+      "against": "Treasury's draft 45V guidance under the Biden administration",
+      "speaker": "Frank O'Sullivan",
+      "at": "00:55:17"
+    }
+  ],
+  "concepts": [
+    "Cryptocurrency Mining Load",
+    "Price Responsive Demand",
+    "Load Flexibility",
+    "Demand Response",
+    "Reliability Unit Commitment",
+    "Virtual Power Plant",
+    "Electricity Restructuring",
+    "Merchant Generation",
+    "Winter Storm Uri",
+    "Gas-Electric Coordination",
+    "Power Burn",
+    "Net Load",
+    "Combustion Turbine",
+    "Onshore Wind Power",
+    "Winter Peaking",
+    "Electrification",
+    "Oil and Gas Electrification",
+    "Load Growth",
+    "Speculative Load",
+    "Load Realization",
+    "Resource Adequacy",
+    "Operating Reserve",
+    "Transmission Congestion",
+    "Locational Marginal Pricing",
+    "Firm Load Shed",
+    "Freeze-Off",
+    "Working Gas",
+    "Dynamic Line Rating",
+    "Grid-Enhancing Technology",
+    "Behind-the-Meter Generation",
+    "Small Modular Reactor",
+    "Production Tax Credit",
+    "Investment Tax Credit",
+    "Hourly Matching",
+    "Additionality"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Gulf Coast Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "Rice University Center for Energy Studies",
+      "kind": "organization"
+    },
+    {
+      "name": "S2G Ventures",
+      "kind": "company"
+    },
+    {
+      "name": "Public Utility Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Railroad Commission of Texas",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Energy Fund",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Clean Hydrogen Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    },
+    {
+      "name": "HyVelocity Hub",
+      "kind": "organization"
+    },
+    {
+      "name": "Beth Garza",
+      "kind": "person"
+    },
+    {
+      "name": "Ken Medlock",
+      "kind": "person"
+    },
+    {
+      "name": "Frank O'Sullivan",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "How much of ERCOT's flexible load can the operator now see, and has better visibility reduced unit commitments?",
+    "How many of the gas sites that lost power in Uri are now registered as critical load and tested?",
+    "What share of the large loads announced in Texas in 2024 was in service two years later?",
+    "Can the Texas gas system deliver a short, very high burst of supply when renewables fall and heating load peaks together?",
+    "Did the final 45V rules change the financing case for green hydrogen on the Gulf Coast?"
+  ]
+}

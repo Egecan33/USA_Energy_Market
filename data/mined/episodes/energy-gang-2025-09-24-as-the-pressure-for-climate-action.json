@@ -1,0 +1,480 @@
+{
+  "episode_id": "energy-gang-2025-09-24-as-the-pressure-for-climate-action",
+  "one_liner": "At Climate Week 2025, Barclays' Will Thompson says power access, not AI returns, is the limit on hyperscaler spending, while Helen Clarkson warns that the US is falling behind a decarbonizing world.",
+  "summary": "Ed Crooks opens Wood Mackenzie's Climate Week coverage with two short interviews. Will Thompson of Barclays says investors have moved from climate to AI load. He cites DOE estimates that data centers used 4.4% of US power in 2024 and could reach 9% to 12% by 2030, and he reads DeepSeek's efficient model as a sign that reasoning raises inference demand, not that demand will shrink. The real risk to hyperscaler spending, he argues, is a power wall: capacity under construction has flattened while the project pipeline keeps growing. He blames two decades of flat demand, crowded primary markets, thin grid investment, permitting, a four year wait for gas turbines, three to four year waits for large transformers and a single US supplier of the steel they need. Developers respond with their own generation, as xAI has in Memphis and Meta plans in Ohio, and states such as Texas now require on-site backup. That raises near-term emissions, since most of these plants burn gas while companies still claim annual renewable matching. Helen Clarkson of the Climate Group then defends Climate Week as the place where countries prepare for COP30. She expects a smaller summit focused on implementation, sees a widening gap between the US and faster movers such as China and Pakistan, and says campaigners need several messages about daily life and the cost of inaction, without dropping the word climate.",
+  "why_it_matters": "The first half dates the moment when bank analysts began to treat electricity supply, not AI returns, as the constraint on data center growth, and it lists the equipment bottlenecks behind it. The numbers are round and second-hand, so use DOE and manufacturer sources instead. The second half is mostly about climate diplomacy and adds little for US power markets.",
+  "signal": 2,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "environmental-markets",
+    "retail-affordability"
+  ],
+  "guests": [
+    {
+      "name": "Will Thompson",
+      "role": "Director, thematic investment research",
+      "org": "Barclays Investment Bank"
+    },
+    {
+      "name": "Helen Clarkson",
+      "role": "CEO",
+      "org": "Climate Group"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:02:02",
+      "title": "Investors turn from climate to AI load",
+      "summary": "Thompson sizes data center demand and explains why DeepSeek did not reduce it."
+    },
+    {
+      "at": "00:05:39",
+      "title": "Bubble risk and the power wall",
+      "summary": "Hyperscalers fear missing AI more than poor returns, and access to power is what holds them back."
+    },
+    {
+      "at": "00:08:55",
+      "title": "Why power is short",
+      "summary": "Flat demand for two decades, crowded primary markets, permitting, rising bills and local resistance."
+    },
+    {
+      "at": "00:12:30",
+      "title": "Equipment bottlenecks",
+      "summary": "Turbines, large transformers and electrical steel all have long waits and few suppliers."
+    },
+    {
+      "at": "00:15:58",
+      "title": "Speed to power and state rules",
+      "summary": "Buyers care less about cost than timing, and Texas and West Virginia push on-site backup."
+    },
+    {
+      "at": "00:18:00",
+      "title": "What it means for emissions",
+      "summary": "On-site gas raises emissions while companies rely on annual renewable matching."
+    },
+    {
+      "at": "00:20:41",
+      "title": "Climate Week and COP30",
+      "summary": "Clarkson on record attendance, a smaller COP and late national targets."
+    },
+    {
+      "at": "00:26:50",
+      "title": "The US and the rest of the world",
+      "summary": "US policy retreat against electric vehicles in China and rooftop solar in Pakistan."
+    },
+    {
+      "at": "00:31:42",
+      "title": "Telling the climate story",
+      "summary": "Linking climate to daily life, countering misinformation and the cost of inaction."
+    }
+  ],
+  "claims": [
+    {
+      "text": "DOE put data centers at about 4.4% of US electricity demand in 2024, rising to roughly 9% to 12% by 2030, as Thompson recalls the figures; Barclays considers that range consistent with its own view.",
+      "kind": "number",
+      "speaker": "Will Thompson",
+      "at": "00:03:37",
+      "quote": "I think that was in 2024 and potentially growing to 9 to 12%",
+      "concepts": [
+        "Data Center",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "DeepSeek's efficient model did not reduce expected power demand, because reasoning models spend more compute answering each request, which moves growth from training to inference.",
+      "kind": "mechanism",
+      "speaker": "Will Thompson",
+      "at": "00:03:37",
+      "quote": "letting the models think and that's actually leading to a large surge in inference demand",
+      "concepts": [
+        "AI Inference Workload",
+        "AI Training Workload",
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Access to power, not the return on AI, is the main risk to hyperscaler capital spending, because the companies treat AI as an existential threat to their business and will keep investing.",
+      "kind": "opinion",
+      "speaker": "Will Thompson",
+      "at": "00:05:39",
+      "quote": "biggest concern is not the return of these investments but actually access to power",
+      "concepts": [
+        "Hyperscale Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "By September 2025 data center capacity under construction had flattened or begun to fall in the US and worldwide even as the project pipeline and pre-leasing stayed strong, which Thompson reads as a sign of power constraints.",
+      "kind": "fact",
+      "speaker": "Will Thompson",
+      "at": "00:07:41",
+      "quote": "data center capacity under construction has plateaued if not started to decline US and globally",
+      "concepts": [
+        "Data Center",
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers are moving to on-site power because the grid cannot serve them in time: xAI did so at its Colossus sites in Memphis, and Meta is building a 1 GW data center in Ohio that will run largely on distributed generation.",
+      "kind": "fact",
+      "speaker": "Will Thompson",
+      "at": "00:07:41",
+      "quote": "Meta is building a one gigawatt data center in Ohio that will be largely powered by distributed power solutions",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Hyperscale Data Center",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US electricity demand was flat for about two decades despite economic growth because of LED lighting, better appliances and industrial efficiency; Thompson thinks those easy gains are now used up.",
+      "kind": "mechanism",
+      "speaker": "Will Thompson",
+      "at": "00:08:55",
+      "quote": "the demand growth has been flat for two decades because of the efficiencies we've been able to get in terms of LED lights",
+      "concepts": [
+        "Load Growth"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A buyer ordering a new gas turbine in September 2025 would wait about four years on average, and sometimes much longer, by Wood Mackenzie's figures.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:12:30",
+      "quote": "if you order a new gas turbine you're going to wait four years for it today",
+      "concepts": [
+        "Combustion Turbine",
+        "Combined-Cycle Gas Turbine"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Large power transformers had lead times of three to four years in 2025. The US depends on European imports and has a single domestic supplier of the grain-oriented electrical steel they require.",
+      "kind": "fact",
+      "speaker": "Will Thompson",
+      "at": "00:12:30",
+      "quote": "We have one supplier of what's called grain electric steel in the United States",
+      "concepts": [],
+      "confidence": "medium"
+    },
+    {
+      "text": "Average US electricity bills were rising by about 7% in 2025, and the resulting anger fed political resistance to data centers even among Republicans such as Florida governor Ron DeSantis.",
+      "kind": "number",
+      "speaker": "Ed Crooks",
+      "at": "00:10:21",
+      "quote": "electricity bills rising on average by 7% or so in the US this year",
+      "concepts": [
+        "Residential Electric Bill",
+        "Energy Affordability",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Solar plus batteries is arguably the quickest way to add power in the US, but it would need a large expansion of battery capacity to serve data centers.",
+      "kind": "opinion",
+      "speaker": "Will Thompson",
+      "at": "00:15:58",
+      "quote": "arguably the best option for speed to power right now is is solar plus batteries",
+      "concepts": [
+        "Speed to Power",
+        "Co-Located Storage",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas Senate Bill 6 and a similar effort in West Virginia push large loads to keep backup power on site so they can leave the grid when it is constrained, such as in August peaks.",
+      "kind": "fact",
+      "speaker": "Will Thompson",
+      "at": "00:15:58",
+      "quote": "Bill Six which focuses on having backup power on site",
+      "concepts": [
+        "Large Load",
+        "Behind-the-Meter Generation",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers cover their annual electricity use with virtual power purchase agreements, but Thompson says the fair test is matching supply and demand around the clock on the same grid, where they were far from their 2030 targets.",
+      "kind": "fact",
+      "speaker": "Will Thompson",
+      "at": "00:18:00",
+      "quote": "we know that they're far behind the 100% target by 2030",
+      "concepts": [
+        "Virtual Power Purchase Agreement",
+        "Hourly Matching"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The push for speed to power raises near-term emissions, because most on-site data center projects run on natural gas and decarbonization is left for later.",
+      "kind": "mechanism",
+      "speaker": "Will Thompson",
+      "at": "00:18:00",
+      "quote": "most of these projects are being supported by natural gas. So, clearly there's an emission implication there",
+      "concepts": [
+        "Behind-the-Meter Gas Generation",
+        "Speed to Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "High grid prices, light regulation and cheap Chinese panels set off a household solar boom in Pakistan, where Clarkson says about half of rural village homes have rooftop solar.",
+      "kind": "fact",
+      "speaker": "Helen Clarkson",
+      "at": "00:28:01",
+      "quote": "Even in rural villages about 50% have solar on the roof",
+      "concepts": [
+        "Behind-the-Meter Solar"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Leaving climate policy will cost US businesses competitiveness, because the rest of the world is decarbonizing faster and the US will eventually have to catch up.",
+      "kind": "opinion",
+      "speaker": "Helen Clarkson",
+      "at": "00:28:01",
+      "quote": "this division between the rest of the world decarbonizing and the US kind of being left behind",
+      "concepts": [
+        "Electrification"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Data center share of US electricity demand, attributed to DOE",
+      "value": "4.4",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Will Thompson",
+      "at": "00:03:37"
+    },
+    {
+      "metric": "Potential data center share of US electricity demand, attributed to DOE",
+      "value": "9 to 12",
+      "unit": "percent",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Will Thompson",
+      "at": "00:03:37"
+    },
+    {
+      "metric": "Additional US electricity demand by 2030, as commonly quoted",
+      "value": "maybe 100",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:02:02"
+    },
+    {
+      "metric": "Average wait for a new gas turbine",
+      "value": "4",
+      "unit": "years",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:12:30"
+    },
+    {
+      "metric": "Lead time for large power transformers",
+      "value": "3 to 4",
+      "unit": "years",
+      "as_of": "2025-09",
+      "region": "United States",
+      "speaker": "Will Thompson",
+      "at": "00:12:30"
+    },
+    {
+      "metric": "Average rise in electricity bills",
+      "value": "7",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Ed Crooks",
+      "at": "00:10:21"
+    },
+    {
+      "metric": "Meta data center in Ohio to run largely on distributed power",
+      "value": "1",
+      "unit": "GW",
+      "as_of": "2025-09",
+      "region": "Ohio",
+      "speaker": "Will Thompson",
+      "at": "00:07:41"
+    },
+    {
+      "metric": "US share of world emissions",
+      "value": "approximately 10",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Helen Clarkson",
+      "at": "00:26:50"
+    },
+    {
+      "metric": "Affiliate events registered for Climate Week NYC",
+      "value": "1,000",
+      "unit": "events",
+      "as_of": "2025-09",
+      "region": "New York",
+      "speaker": "Helen Clarkson",
+      "at": "00:21:42"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "The power wall",
+      "explanation": "When demand for computing has no visible limit, watch the supply side. A flat construction figure beside a growing pipeline and strong pre-leasing points to a shortage of power, not a shortage of customers.",
+      "speaker": "Will Thompson",
+      "at": "00:07:41"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Whichever country wins the race to build energy supply will win the race for AI.",
+      "speaker": "Will Thompson",
+      "at": "00:15:58",
+      "quote": "I think whoever wins the energy race can win the",
+      "deadline": null
+    },
+    {
+      "text": "Local opposition and higher prices will make data center growth a highly politicized issue in the United States.",
+      "speaker": "Will Thompson",
+      "at": "00:11:29",
+      "quote": "I do worry that this will get highly politicized",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether to stop talking about climate",
+      "position": "Campaigners should tie climate to daily life but keep naming it, because people will not link rising insurance bills to climate on their own.",
+      "against": "Advocates who think climate goals can be reached by dropping the subject and using a single new narrative",
+      "speaker": "Helen Clarkson",
+      "at": "00:32:45"
+    },
+    {
+      "topic": "What annual renewable matching proves",
+      "position": "Companies should be measured by hour-by-hour matching on the same grid, not by annual contract volume.",
+      "against": "Hyperscalers that claim 100% renewable power through annual virtual power purchase agreements",
+      "speaker": "Will Thompson",
+      "at": "00:18:00"
+    }
+  ],
+  "concepts": [
+    "Data Center",
+    "Load Growth",
+    "AI Inference Workload",
+    "AI Training Workload",
+    "Hyperscale Data Center",
+    "Speed to Power",
+    "Interconnection Queue",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Combustion Turbine",
+    "Combined-Cycle Gas Turbine",
+    "Residential Electric Bill",
+    "Energy Affordability",
+    "Co-Located Storage",
+    "Battery Energy Storage System",
+    "Large Load",
+    "Peak Demand",
+    "Virtual Power Purchase Agreement",
+    "Hourly Matching",
+    "Behind-the-Meter Solar",
+    "Electrification"
+  ],
+  "new_concepts": [
+    {
+      "name": "Transformer Lead Time",
+      "definition": "The wait between ordering a power transformer and receiving it, a common limit on how fast new generation, substations and large loads can connect.",
+      "aliases": [
+        "large power transformer lead time"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "Barclays Bank",
+      "kind": "company"
+    },
+    {
+      "name": "Climate Group",
+      "kind": "organization"
+    },
+    {
+      "name": "xAI",
+      "kind": "company"
+    },
+    {
+      "name": "Meta Platforms",
+      "kind": "company"
+    },
+    {
+      "name": "Google",
+      "kind": "company"
+    },
+    {
+      "name": "US Department of Energy",
+      "kind": "agency"
+    },
+    {
+      "name": "Texas Senate Bill 6",
+      "kind": "law"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "PJM",
+      "kind": "market"
+    },
+    {
+      "name": "COP30",
+      "kind": "event"
+    },
+    {
+      "name": "Will Thompson",
+      "kind": "person"
+    },
+    {
+      "name": "Helen Clarkson",
+      "kind": "person"
+    },
+    {
+      "name": "Ed Crooks",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "Stern Review on the Economics of Climate Change",
+      "author": "Nicholas Stern",
+      "at": "00:33:56"
+    }
+  ],
+  "open_questions": [
+    "Is the plateau in data center construction caused by power shortages, or by land, labor and financing?",
+    "How much would on-site gas generation for data centers add to US emissions by 2030?",
+    "How far are the large technology companies from round-the-clock clean power on the grids where they operate?",
+    "Can a second US supplier of grain-oriented electrical steel shorten transformer waits?"
+  ]
+}

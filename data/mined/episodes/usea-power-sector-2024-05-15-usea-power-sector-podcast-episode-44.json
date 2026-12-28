@@ -1,0 +1,436 @@
+{
+  "episode_id": "usea-power-sector-2024-05-15-usea-power-sector-podcast-episode-44",
+  "one_liner": "ACP's Noah Roberts reports that US battery capacity almost doubled in 2023 to over 17 GW and expects it to nearly double again in 2024, driven by falling prices and a new tax credit for standalone storage.",
+  "summary": "Noah Roberts of the American Clean Power Association opens a USEA podcast series on energy storage with a status report from spring 2024. About 8 GW of batteries came online in 2023, which nearly doubled the fleet to more than 17 GW, and over 4,000 MW of that arrived in the fourth quarter alone. California and Texas led, but more than a dozen other states added meaningful capacity, and new storage nearly matched new gas capacity for the year. Roberts says there are documented cases in both leading states where the grid might have been in trouble without batteries. The Energy Information Administration expects 14 to 15 GW more in 2024, and Texas alone could match the whole country's 2023 total. He gives the driver as proof of performance: utilities in Nevada, Colorado and Indiana now plan storage in the same way as merchant developers in ERCOT. Lithium-ion prices were around $130/kWh in 2023 and falling about 14% a year, helped by lithium prices, more factories and weaker demand than expected. The Inflation Reduction Act extended the investment tax credit to batteries not paired with renewables, which he calls essential to growth, and factories followed in Arizona, West Virginia and Pennsylvania. The remaining barriers are permitting, interconnection and laws that left standalone storage out; Oregon and New Mexico show that a small statute change can fix the last. He closes with two projects: Plus Power's Kapolei battery, on Oahu where the last coal plant closed, and Ameresco's four batteries at Middle River Power gas plants.",
+  "why_it_matters": "It fixes a useful baseline for US storage just before the 2024 and 2025 build-out: fleet size, forecast, price and tax treatment in one place. Roberts speaks for the industry's trade group, so the benefits are stated without costs or failures, and the numbers should be checked against EIA data.",
+  "signal": 2,
+  "pillars": [
+    "storage-flexibility",
+    "generation",
+    "federal-policy-tax",
+    "reliability-resilience"
+  ],
+  "guests": [
+    {
+      "name": "Noah Roberts",
+      "role": "Senior Director of Energy Storage",
+      "org": "American Clean Power Association"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:22",
+      "title": "Record growth in 2023",
+      "summary": "About 8 GW was added in the year, half of it in the last quarter."
+    },
+    {
+      "at": "00:03:43",
+      "title": "Forecast and drivers",
+      "summary": "EIA expects another near doubling in 2024, with Texas in the lead and utilities joining in."
+    },
+    {
+      "at": "00:08:12",
+      "title": "Prices and the value stack",
+      "summary": "Cell prices fall about 14% a year, but Roberts puts more weight on the services storage can sell."
+    },
+    {
+      "at": "00:09:17",
+      "title": "US manufacturing",
+      "summary": "Billions of dollars go to battery factories in Arizona, West Virginia and Pennsylvania."
+    },
+    {
+      "at": "00:11:27",
+      "title": "Policy: tax credits and barriers",
+      "summary": "The standalone credit drives growth; permitting, interconnection and gaps in state law slow it."
+    },
+    {
+      "at": "00:15:22",
+      "title": "Projects to watch",
+      "summary": "Edwards and Sanborn, Kapolei in Hawaii, and batteries placed at gas plants in California."
+    }
+  ],
+  "claims": [
+    {
+      "text": "The US added about 8 GW of battery storage in 2023, nearly doubling the fleet to more than 17 GW of operating capacity.",
+      "kind": "number",
+      "speaker": "Noah Roberts",
+      "at": "00:01:22",
+      "quote": "That brings the total operating capacity in the United States to over 17 gigawatts",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "US developers installed more than 4,000 MW of storage in the fourth quarter of 2023, twice the third quarter and about half of the year's total.",
+      "kind": "number",
+      "speaker": "Noah Roberts",
+      "at": "00:01:22",
+      "quote": "over 4,000 megawatts installed in just that short period. That's a 100% increase from the third quarter",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "New US storage capacity in 2023 came close to matching new natural gas capacity, which Roberts reads as a sign that batteries are becoming a first choice for dispatchable supply.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:02:27",
+      "quote": "energy storage capacity brought online was nearly on pace uh with new natural gas capacity",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Roberts says there are documented cases in Texas and California in which the grid might have been in trouble without recently added storage; he names no specific event.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:02:27",
+      "quote": "but for these new additions of energy storage capacity, uh the grid might have been in trouble",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Operating Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The Energy Information Administration expected 14 to 15 GW of new US battery storage in 2024, nearly doubling capacity again.",
+      "kind": "forecast",
+      "speaker": "Noah Roberts",
+      "at": "00:03:43",
+      "quote": "more than 14 uh to 15 gigawatts of storage uh just in 2024",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Storage now spreads in both restructured markets such as ERCOT and regulated utility states such as Nevada, Indiana and Colorado, where Xcel plans to buy thousands of megawatts.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:06:58",
+      "quote": "whether it's unregulated markets like ERCOT or regulated states like Nevada or Indiana or Colorado",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Vertically Integrated Utility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Global lithium-ion battery prices were around $130/kWh in 2023 and were falling about 14% a year.",
+      "kind": "number",
+      "speaker": "Noah Roberts",
+      "at": "00:08:12",
+      "quote": "global lithium ion battery prices were around 130 dollars per kilowatt-hour. And we're tracking those prices falling at about 14% year over year",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Learning Rate"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Battery prices were falling in 2024 because of cheaper lithium, more factory capacity and weaker global demand than expected.",
+      "kind": "mechanism",
+      "speaker": "Noah Roberts",
+      "at": "00:09:17",
+      "quote": "decline in commodity prices, particularly lithium, combined with increased production capacity and lower than expected global demand",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Lithium Iron Phosphate Battery"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Extending the federal investment tax credit to storage that is not paired with renewables, under the Inflation Reduction Act, was essential to the growth of the US storage industry.",
+      "kind": "opinion",
+      "speaker": "Noah Roberts",
+      "at": "00:12:29",
+      "quote": "the expansion of availability of tax credits to standalone energy storage, that's that's been an essential aspect of the ongoing growth",
+      "concepts": [
+        "Standalone Storage",
+        "Investment Tax Credit"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some state barriers to storage are only gaps in old laws: Oregon opened its state permitting program to standalone storage, and New Mexico let such projects use industrial revenue bonds.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:14:01",
+      "quote": "in some cases, it's as simple as changing a law that benefits other pieces of energy infrastructure",
+      "concepts": [
+        "Standalone Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "How each regional operator carries out FERC's interconnection order will decide how fast storage can connect.",
+      "kind": "opinion",
+      "speaker": "Noah Roberts",
+      "at": "00:14:01",
+      "quote": "FERC's interconnection order, how that's implemented across RTOs to speed up the deployment of storage",
+      "concepts": [
+        "Generator Interconnection",
+        "Interconnection Queue"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The Kapolei battery in Hawaii, built by Plus Power where the state's last coal plant stood, lets Hawaiian Electric expand renewables by over 10% more than it had planned.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:17:35",
+      "quote": "enable the expansion of the state's renewable fleet by more than 10% of what uh Hawaiian Electric previously expected",
+      "concepts": [
+        "Standalone Storage",
+        "Renewable Curtailment"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries can also be added at gas plants: Ameresco is building four storage projects at plants owned by Middle River Power, which should make them more efficient and cut emissions.",
+      "kind": "fact",
+      "speaker": "Noah Roberts",
+      "at": "00:17:35",
+      "quote": "four co-located energy storage projects, which are going to be sited at gas power plants owned by Middle River Power",
+      "concepts": [
+        "Co-Located Storage",
+        "Hybrid Power Plant"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Edwards and Sanborn, at 3,287 MWh, passed Moss Landing in 2024 as the largest US battery storage facility.",
+      "kind": "number",
+      "speaker": "Herman K. Trabish",
+      "at": "00:16:25",
+      "quote": "Edwards and Sanborn, 3,287 megawatt-hours passed it by",
+      "concepts": [
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "US battery storage added in the year",
+      "value": "around 8",
+      "unit": "GW",
+      "as_of": "2023",
+      "region": "United States",
+      "speaker": "Noah Roberts",
+      "at": "00:01:22"
+    },
+    {
+      "metric": "US battery storage operating capacity",
+      "value": "over 17",
+      "unit": "GW",
+      "as_of": "2023-12",
+      "region": "United States",
+      "speaker": "Noah Roberts",
+      "at": "00:01:22"
+    },
+    {
+      "metric": "US battery storage added in the fourth quarter",
+      "value": "over 4,000",
+      "unit": "MW",
+      "as_of": "2023-12",
+      "region": "United States",
+      "speaker": "Noah Roberts",
+      "at": "00:01:22"
+    },
+    {
+      "metric": "EIA forecast of new US battery storage",
+      "value": "14 to 15",
+      "unit": "GW",
+      "as_of": "2024",
+      "region": "United States",
+      "speaker": "Noah Roberts",
+      "at": "00:03:43"
+    },
+    {
+      "metric": "Global lithium-ion battery price",
+      "value": "around 130",
+      "unit": "$/kWh",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Noah Roberts",
+      "at": "00:08:12"
+    },
+    {
+      "metric": "Yearly fall in lithium-ion battery price",
+      "value": "about 14",
+      "unit": "percent",
+      "as_of": "2023",
+      "region": "Global",
+      "speaker": "Noah Roberts",
+      "at": "00:08:12"
+    },
+    {
+      "metric": "Jobs expected from KORE Power and LG Energy Solution plants in Arizona",
+      "value": "well over 3,000",
+      "unit": "jobs",
+      "as_of": "2024-05",
+      "region": "Arizona",
+      "speaker": "Noah Roberts",
+      "at": "00:10:24"
+    },
+    {
+      "metric": "Moss Landing storage size, largest in the US in 2023",
+      "value": "3,000",
+      "unit": "MWh",
+      "as_of": "2023",
+      "region": "California",
+      "speaker": "Herman K. Trabish",
+      "at": "00:15:22"
+    },
+    {
+      "metric": "Edwards and Sanborn storage size, largest in the US in 2024",
+      "value": "3,287",
+      "unit": "MWh",
+      "as_of": "2024",
+      "region": "California",
+      "speaker": "Herman K. Trabish",
+      "at": "00:16:25"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Look for the law that left storage out",
+      "explanation": "Many benefits written for generation or renewables do not mention standalone storage. Before asking for a new program, check whether adding one word to an existing statute opens the same permit path or bond financing.",
+      "speaker": "Noah Roberts",
+      "at": "00:14:01"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US battery storage additions will reach about 14 to 15 GW in 2024, nearly doubling the fleet.",
+      "speaker": "Noah Roberts",
+      "at": "00:03:43",
+      "quote": "new uh batter energy storage capacity will nearly double",
+      "deadline": "2024-12-31"
+    },
+    {
+      "text": "Storage installed in Texas in 2024 could match the whole US total of 2023.",
+      "speaker": "Noah Roberts",
+      "at": "00:04:50",
+      "quote": "could rival the total US deployment in 2023",
+      "deadline": "2024-12-31"
+    }
+  ],
+  "disagreements": [],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Resource Adequacy",
+    "Operating Reliability",
+    "Vertically Integrated Utility",
+    "Learning Rate",
+    "Lithium Iron Phosphate Battery",
+    "Standalone Storage",
+    "Investment Tax Credit",
+    "Generator Interconnection",
+    "Interconnection Queue",
+    "Renewable Curtailment",
+    "Co-Located Storage",
+    "Hybrid Power Plant",
+    "Revenue Stacking",
+    "Long-Duration Energy Storage",
+    "Tax Credit Transfer"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "American Clean Power Association",
+      "kind": "organization"
+    },
+    {
+      "name": "United States Energy Association",
+      "kind": "organization"
+    },
+    {
+      "name": "US Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Federal Energy Regulatory Commission",
+      "kind": "agency"
+    },
+    {
+      "name": "Wood Mackenzie",
+      "kind": "company"
+    },
+    {
+      "name": "NV Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Xcel Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Plus Power",
+      "kind": "company"
+    },
+    {
+      "name": "Hawaiian Electric",
+      "kind": "company"
+    },
+    {
+      "name": "Ameresco",
+      "kind": "company"
+    },
+    {
+      "name": "Middle River Power",
+      "kind": "company"
+    },
+    {
+      "name": "KORE Power",
+      "kind": "company"
+    },
+    {
+      "name": "LG Energy Solution",
+      "kind": "company"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "FERC Order 2023",
+      "kind": "law"
+    },
+    {
+      "name": "ERCOT",
+      "kind": "market"
+    },
+    {
+      "name": "CAISO",
+      "kind": "market"
+    },
+    {
+      "name": "Noah Roberts",
+      "kind": "person"
+    },
+    {
+      "name": "Herman K. Trabish",
+      "kind": "person"
+    }
+  ],
+  "references": [
+    {
+      "kind": "report",
+      "title": "US Energy Storage Monitor",
+      "author": "Wood Mackenzie",
+      "at": "00:01:22"
+    }
+  ],
+  "open_questions": [
+    "Did US storage additions in 2024 reach the 14 to 15 GW that EIA forecast, and did Texas match the 2023 national total?",
+    "Which documented events show that batteries prevented load shedding in Texas or California?",
+    "How much of the fourth quarter 2023 surge came from the standalone tax credit rather than delayed projects?",
+    "Which markets still do not pay storage for the full set of services it can provide?"
+  ]
+}

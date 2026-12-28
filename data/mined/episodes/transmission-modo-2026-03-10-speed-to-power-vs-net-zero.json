@@ -1,0 +1,503 @@
+{
+  "episode_id": "transmission-modo-2026-03-10-speed-to-power-vs-net-zero",
+  "one_liner": "Clarke Energy's Alex Marshall says US data centers buy gas engines because the grid cannot deliver in time, and skip heat recovery and lower-carbon options that a bridging project has too few years to pay back.",
+  "summary": "Alejandro De Diego of Modo Energy interviews Alex Marshall of Clarke Energy, the largest distributor of Jenbacher gas engines, which sells, installs and maintains on-site plants and does not own them. Marshall says his firm chased data centers for ten years while operators were content with grid power and wanted engines only for backup. Projects of one or two megawatts were normal and 20 to 50 MW was rare. Irish projects of 60 and 90 MW came first, then a 200 MW US order. He puts the change down to one thing: the local network has no spare power or cannot deliver it by the date the customer needs. Cost savings drive ordinary commercial and industrial heat and power projects, but not data centers. That explains what US sites buy, which is diesel backup, gas for baseload or bridging, and some storage. Combined cooling and power uses fuel far better, yet a bridge of three to five years is too short to pay back the extra equipment. Marshall sees engines and batteries as partners: batteries respond faster and engines cover windless, sunless weeks. He lists steps toward lower emissions, from heat recovery to grid support, carbon capture, renewable gas and hydrogen. He admits that engineering and sustainability departments rarely talk, that engineering wins, and that few companies will meet their net zero goals. On policy, he wants the 45Y production credit to cover the thermal output of combined heat and power, which had not been settled. His contrarian case is for digesting food waste and sewage, with data centers paying a premium for the gas.",
+  "why_it_matters": "It is a vendor's first-hand account of what data center developers order, and it links two facts that are often discussed apart: the length of the grid wait and the efficiency of the plant that fills it. If bridges turn into permanent supply, the case for heat recovery and for the 45Y credit changes. Marshall sells gas engines and service contracts, so his comparisons with batteries and his praise for quality suppliers should be read as a seller's view. He is also a vice president of the Cogen World Coalition and sits on the council of the World Biogas Association, which bears on his case for the 45Y credit and for biogas.",
+  "signal": 3,
+  "pillars": [
+    "demand-load-growth",
+    "generation",
+    "federal-policy-tax",
+    "natural-gas"
+  ],
+  "guests": [
+    {
+      "name": "Alex Marshall",
+      "role": "Vice president of business development",
+      "org": "Clarke Energy"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:10",
+      "title": "Marshall and Clarke Energy",
+      "summary": "A distributor of Jenbacher gas engines that designs, installs and maintains on-site power across several countries."
+    },
+    {
+      "at": "00:04:21",
+      "title": "From one megawatt to 200",
+      "summary": "Data centers were content with grid power for years; Irish projects came first and a 200 MW US project followed."
+    },
+    {
+      "at": "00:06:27",
+      "title": "The London peaking station",
+      "summary": "A 450 MW plant runs when wind and solar fall and prices rise, a role batteries cannot fill for a week."
+    },
+    {
+      "at": "00:08:37",
+      "title": "What US data centers buy",
+      "summary": "Diesel backup, gas for baseload or bridging, and storage; heat recovery only when the asset will run long enough."
+    },
+    {
+      "at": "00:12:00",
+      "title": "Steps to lower emissions",
+      "summary": "Heat recovery first, then grid support, carbon capture, renewable natural gas and hydrogen."
+    },
+    {
+      "at": "00:14:08",
+      "title": "Cost savings and islanded sites",
+      "summary": "Commercial sites use combined heat and power to save money; islanded AI loads need engines and batteries together."
+    },
+    {
+      "at": "00:17:25",
+      "title": "The 45Y question",
+      "summary": "A production credit for combined heat and power could pay for absorption cooling at the start of a project."
+    },
+    {
+      "at": "00:19:36",
+      "title": "Two departments that do not talk",
+      "summary": "Engineering speed takes priority over sustainability goals, and few net zero pledges will be met."
+    },
+    {
+      "at": "00:24:54",
+      "title": "The case for organic waste",
+      "summary": "Food waste and sewage could supply biogas if data centers paid a premium for it."
+    }
+  ],
+  "claims": [
+    {
+      "text": "About ten years ago data center operators were content with grid electricity and wanted gas engines only as backup, so on-site baseload power was a market that Clarke Energy saw but could not sell into.",
+      "kind": "fact",
+      "speaker": "Alex Marshall",
+      "at": "00:05:21",
+      "quote": "They wanted energy generation as a backup, not for baseline power",
+      "concepts": [
+        "Behind-the-Meter Generation",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas engine projects have grown by one to two orders of magnitude: Clarke Energy's usual job was one or two megawatts and 20 to 50 MW was exceptional, before Irish data centers of 60 and 90 MW and a 200 MW US data center order.",
+      "kind": "number",
+      "speaker": "Alex Marshall",
+      "at": "00:05:21",
+      "quote": "A 20 or a 50 megawatt project was a unicorn project",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Data Center"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Data center developers choose on-site generation over a grid connection for two reasons: the local network has no available power, or the power cannot reach the site by the date it is needed.",
+      "kind": "mechanism",
+      "speaker": "Alex Marshall",
+      "at": "00:09:39",
+      "quote": "the ability to bring that level of power to that facility in a given point of time",
+      "concepts": [
+        "Speed to Power",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US data centers that generate on site mainly buy diesel backup, gas engines for baseload or bridging power, and energy storage; combined cooling and power appears only where the operator is more conscious of energy use.",
+      "kind": "fact",
+      "speaker": "Alex Marshall",
+      "at": "00:08:37",
+      "quote": "We're looking at baseload gas or bridging power gas, and then energy storage",
+      "concepts": [
+        "Bridge Power",
+        "Behind-the-Meter Gas Generation",
+        "Combined Heat and Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Bridging projects of three to five years rarely add combined cooling and power, because the extra equipment must pay for itself within that window; the case improves when the engines are baseload for the life of the asset.",
+      "kind": "mechanism",
+      "speaker": "Alex Marshall",
+      "at": "00:09:39",
+      "quote": "those solutions are less likely to want to see combined cooling power because it means additional capital expenditure",
+      "concepts": [
+        "Bridge Power",
+        "Combined Heat and Power"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Batteries of one to two hours cannot cover a week of low wind and sun in winter, so gas peaking plants fill that gap, while batteries ramp faster than engines; Marshall presents the two as complementary.",
+      "kind": "mechanism",
+      "speaker": "Alex Marshall",
+      "at": "00:07:29",
+      "quote": "gas engines and gas peaking stations will fill that gap when batteries can't do that",
+      "concepts": [
+        "Peaking Power Plant",
+        "Storage Duration",
+        "Reciprocating Internal Combustion Engine"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A 90 MW gas engine plant at an Irish data center was split into 40 MW of baseload for the site and 40 MW of flexible output for the grid, with the rest as redundancy, so the data center also supported the system.",
+      "kind": "fact",
+      "speaker": "Alex Marshall",
+      "at": "00:07:29",
+      "quote": "40 megawatts baseload for that facility, 40 megawatts flexible energy in support of the grid",
+      "concepts": [
+        "Flexible Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Clarke Energy sees new US on-site plants going mostly to less populated states with space and cheap power, such as Utah and Ohio, while Virginia is crowded and over capacity.",
+      "kind": "fact",
+      "speaker": "Alex Marshall",
+      "at": "00:10:45",
+      "quote": "more along the the less populated central states of the US, the likes of Utah",
+      "concepts": [
+        "Data Center",
+        "Large Load"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Lead times for gas engines are lengthening and suppliers hold the advantage, though Clarke Energy says its delivery times remain attractive against other options and it has turned no customer away.",
+      "kind": "fact",
+      "speaker": "Alex Marshall",
+      "at": "00:10:45",
+      "quote": "we haven't said no to any customers, but yes, lead times are expanding",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Speed to Power"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Marshall says a gas engine that also supplies heat or cooling can reach about 90% system efficiency and emits less carbon than grid electricity in almost every location, even on natural gas.",
+      "kind": "number",
+      "speaker": "Alex Marshall",
+      "at": "00:12:00",
+      "quote": "you can achieve a system efficiency of 90% in almost all locations in the world that still has lower carbon emissions than the grid electricity",
+      "concepts": [
+        "Combined Heat and Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Installed gas engines can run on renewable natural gas unchanged, and Marshall says they are ready for hydrogen blends from zero to 100%, so a site can lower emissions in stages as local fuel allows.",
+      "kind": "mechanism",
+      "speaker": "Alex Marshall",
+      "at": "00:13:00",
+      "quote": "the engines are hydrogen ready and can operate anywhere from zero percent hydrogen to 100% hydrogen",
+      "concepts": [
+        "Reciprocating Internal Combustion Engine",
+        "Carbon Capture and Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In commercial and industrial sites, unlike data centers, combined heat and power is bought almost entirely to cut costs and often pays back within one to two years of operation.",
+      "kind": "number",
+      "speaker": "Alex Marshall",
+      "at": "00:14:08",
+      "quote": "you'll see a return investment within you know one to two years of operation",
+      "concepts": [
+        "Combined Heat and Power",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Islanded data centers need generators that absorb sharp swings, because AI load is notoriously peaky and there is no grid to lean on; engines paired with batteries or ultracapacitors handle the steps.",
+      "kind": "mechanism",
+      "speaker": "Alex Marshall",
+      "at": "00:15:16",
+      "quote": "AI is notoriously peaky, uh, and you've got very large loads coming on and dropping off",
+      "concepts": [
+        "Off-Grid Data Center",
+        "Computational Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Gas-fired data centers in Europe will almost always include combined heat and power from the start, while in the US speed comes first and efficiency is considered later.",
+      "kind": "opinion",
+      "speaker": "Alex Marshall",
+      "at": "00:17:25",
+      "quote": "if they're gas fuel, they're gonna be CHP from the outset",
+      "concepts": [
+        "Combined Heat and Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If the 45Y production credit covered the thermal output of combined heat and power, a developer could sell the lifetime credits to a bank in year one and use the cash to pay for absorption cooling at a data center.",
+      "kind": "mechanism",
+      "speaker": "Alex Marshall",
+      "at": "00:18:30",
+      "quote": "you could monetize the production tax credit for the thermal value of the energy over the life of the installation at year one",
+      "concepts": [
+        "Combined Heat and Power",
+        "Tax Credit Transfer"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Marshall says a recent Treasury note favored 45Y treatment for combined heat and power but had not been ratified by the federal government as of March 2026.",
+      "kind": "fact",
+      "speaker": "Alex Marshall",
+      "at": "00:17:25",
+      "quote": "they they approved of this yet it hasn't been ratified by the federal government",
+      "concepts": [
+        "Combined Heat and Power"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "At large US companies the engineering department building the data center and the sustainability department setting carbon goals seldom talk, and the need for speed wins.",
+      "kind": "opinion",
+      "speaker": "Alex Marshall",
+      "at": "00:19:36",
+      "quote": "These two functions don't really talk to each other",
+      "concepts": [
+        "Speed to Power",
+        "Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Biogas from organic waste would cost data centers roughly 20 to 30% more than natural gas by Marshall's rough estimate, and he says their willingness to pay could build a US market for it.",
+      "kind": "number",
+      "speaker": "Alex Marshall",
+      "at": "00:27:58",
+      "quote": "I think it's in the region of uh 20 to 30 percent higher than natural gas",
+      "concepts": [
+        "Renewable Natural Gas"
+      ],
+      "confidence": "low"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Recent Clarke Energy data center project in the US",
+      "value": "200",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Alex Marshall",
+      "at": "00:06:27"
+    },
+    {
+      "metric": "Gas engine peaking station outside London",
+      "value": "450",
+      "unit": "MW",
+      "as_of": "2026",
+      "region": "United Kingdom",
+      "speaker": "Alex Marshall",
+      "at": "00:06:27"
+    },
+    {
+      "metric": "Irish data center gas engine projects",
+      "value": "60 and 90",
+      "unit": "MW",
+      "as_of": null,
+      "region": "Ireland",
+      "speaker": "Alex Marshall",
+      "at": "00:05:21"
+    },
+    {
+      "metric": "Typical length of a bridging power solution",
+      "value": "3 to 5",
+      "unit": "years",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Alex Marshall",
+      "at": "00:09:39"
+    },
+    {
+      "metric": "System efficiency of combined heat and power",
+      "value": "90",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Alex Marshall",
+      "at": "00:12:00"
+    },
+    {
+      "metric": "Payback for commercial and industrial combined heat and power",
+      "value": "1 to 2",
+      "unit": "years",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Alex Marshall",
+      "at": "00:14:08"
+    },
+    {
+      "metric": "Length of a typical Clarke Energy maintenance commitment",
+      "value": "10 to 15",
+      "unit": "years",
+      "as_of": "2026",
+      "region": null,
+      "speaker": "Alex Marshall",
+      "at": "00:04:21"
+    },
+    {
+      "metric": "Possible cut in global carbon emissions from anaerobic digestion of organic waste",
+      "value": "around 11",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "World",
+      "speaker": "Alex Marshall",
+      "at": "00:24:54"
+    },
+    {
+      "metric": "Price premium of biogas over natural gas, rough estimate",
+      "value": "20 to 30",
+      "unit": "percent",
+      "as_of": "2026",
+      "region": "United States",
+      "speaker": "Alex Marshall",
+      "at": "00:27:58"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Bridge length decides plant efficiency",
+      "explanation": "The years a plant is expected to run set how much efficiency equipment it can pay back. A short bridge favors simple engines, and the same site on permanent supply would justify heat recovery, so ask how long the bridge will really last.",
+      "speaker": "Alex Marshall",
+      "at": "00:09:39"
+    },
+    {
+      "name": "The cost, carbon and resilience triangle",
+      "explanation": "Ask a customer which of cost, emissions and availability matters most, then combine engines, batteries, solar and controls to fit. For data centers in 2026 the answer was availability by a date, and the other two gave way.",
+      "speaker": "Alex Marshall",
+      "at": "00:03:15"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "Most companies with ambitious decarbonization or net zero goals will miss them, and only one or two will get there.",
+      "speaker": "Alex Marshall",
+      "at": "00:19:36",
+      "quote": "I don't think many people will actually achieve that",
+      "deadline": null
+    },
+    {
+      "text": "Data center operators that now ignore efficiency will come to value it as they learn to make the most of their fuel.",
+      "speaker": "Alex Marshall",
+      "at": "00:09:39",
+      "quote": "I think we'll see those customers go through a you know a um a learning process themselves",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether renewables and batteries can replace thermal plants",
+      "position": "They will take share, but grids still need rotating equipment for stability and engines for long low-wind periods.",
+      "against": "The view, raised by host Alejandro De Diego, that renewables with batteries could fully replace thermal plants",
+      "speaker": "Alex Marshall",
+      "at": "00:15:16"
+    }
+  ],
+  "concepts": [
+    "Speed to Power",
+    "Behind-the-Meter Generation",
+    "Behind-the-Meter Gas Generation",
+    "Reciprocating Internal Combustion Engine",
+    "Data Center",
+    "Flexible Data Center",
+    "Off-Grid Data Center",
+    "Computational Load",
+    "Large Load",
+    "Peaking Power Plant",
+    "Storage Duration",
+    "Carbon Capture and Storage",
+    "Tax Credit Transfer",
+    "Inertia"
+  ],
+  "new_concepts": [
+    {
+      "name": "Bridge Power",
+      "definition": "Temporary onsite generation that runs a large load until its grid connection arrives.",
+      "aliases": [
+        "bridge generation",
+        "bridging power"
+      ]
+    },
+    {
+      "name": "Combined Heat and Power",
+      "definition": "Generation that uses both the electricity and the waste heat of one engine or turbine on site, or turns the heat into cooling through absorption chillers, to raise total fuel efficiency.",
+      "aliases": [
+        "CHP",
+        "cogeneration",
+        "combined cooling and power"
+      ]
+    },
+    {
+      "name": "Renewable Natural Gas",
+      "definition": "Biogas from landfills, manure, sewage or food waste that is upgraded to pipeline quality and used in place of fossil natural gas.",
+      "aliases": [
+        "RNG",
+        "biomethane",
+        "upgraded biogas"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Clarke Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Rehlko",
+      "kind": "company"
+    },
+    {
+      "name": "INNIO Jenbacher",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Citigroup",
+      "kind": "company"
+    },
+    {
+      "name": "World Biogas Association",
+      "kind": "organization"
+    },
+    {
+      "name": "Alex Marshall",
+      "kind": "person"
+    },
+    {
+      "name": "Alejandro De Diego",
+      "kind": "person"
+    },
+    {
+      "name": "Clean Electricity Production Credit",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "Iberian Blackout",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Did Treasury finalize 45Y treatment for combined heat and power, and does it cover data center cooling?",
+    "How many US bridging plants will still be running after five years, when heat recovery would have paid off?",
+    "What are current delivery times for large gas engines compared with gas turbines?",
+    "Would data center buyers pay a 20 to 30% premium for biogas, and how much supply could they get?"
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "episode_id": "factor-this-2026-07-10-this-week-in-cleantech-07-10",
+  "one_liner": "The Financial Times' Martha Muir reports that US clean energy PPA prices could rise 40% to 120% as tax credits end, with hyperscaler demand and supply chain costs pushing smaller buyers out.",
+  "summary": "Paul Gerke hosts a weekly news roundup without his usual partner Mike Casey. He first summarizes four stories. Researchers in Maine study tree microbes that consume methane. In India, about a third of 54.8 GW of newly built renewable capacity relies on temporary grid access, and curtailment reaches 50% to 60% at peak solar hours because transmission is late. European climate tech companies raise plenty of money for mature assets but stall at the Series B stage. A European heat wave shows how roads, rails and cables need to adapt. The main segment is an interview with Martha Muir of the Financial Times. She expects US clean energy power purchase agreements to cost 40% to 120% more over the next few years, depending on region. She names three causes. Wind and solar projects that start construction after July 4, 2026 lose the tax credits. Demand from data centers and electrification keeps growing. Transformers, labor and interconnection are scarce and slow. Developers told her that the loss of credits alone is manageable, because it only corrects the price to what it should have been. Hyperscalers can pay the higher prices, so industrial buyers that use these contracts as a hedge or to match their fossil fuel use are squeezed out. Asked whether subsidies will return under Democrats, she says part of the industry would prefer stable rules without credits to constant change, and notes that solar should still lead US capacity additions through 2030. Gerke adds that storage credits remain in place.",
+  "why_it_matters": "The price range and its three causes give buyers a frame for clean power contracts signed after the July 2026 construction deadline. The point about hyperscalers outbidding industrial buyers matters for anyone selling hedges or supply to mid-sized companies. Most of the episode is second-hand news summary, so the original articles are the better source for any number.",
+  "signal": 2,
+  "pillars": [
+    "project-finance-development",
+    "federal-policy-tax",
+    "demand-load-growth",
+    "transmission-interconnection"
+  ],
+  "guests": [
+    {
+      "name": "Martha Muir",
+      "role": "Reporter",
+      "org": "Financial Times"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:08",
+      "title": "Methane-eating microbes in Maine",
+      "summary": "Early research, and a bipartisan bill to fund methane removal science."
+    },
+    {
+      "at": "00:03:36",
+      "title": "Curtailment in India",
+      "summary": "New renewable plants outrun transmission, with 50% to 60% curtailment at prime solar hours."
+    },
+    {
+      "at": "00:05:15",
+      "title": "Europe's Series B gap",
+      "summary": "European climate funds raise more than US ones, but few companies reach later venture rounds."
+    },
+    {
+      "at": "00:06:25",
+      "title": "Heat adaptation in Europe",
+      "summary": "Extreme heat damages roads, rails and grids and may redirect infrastructure spending."
+    },
+    {
+      "at": "00:08:45",
+      "title": "US clean power prices after the tax credits",
+      "summary": "Muir explains the forecast 40% to 120% rise in PPA prices and its causes."
+    },
+    {
+      "at": "00:12:08",
+      "title": "Hyperscalers against other buyers",
+      "summary": "Deep-pocketed data center owners outbid industrial companies for clean energy contracts."
+    },
+    {
+      "at": "00:13:21",
+      "title": "Will subsidies return",
+      "summary": "Certainty may be worth more to the industry than credits that come and go."
+    }
+  ],
+  "claims": [
+    {
+      "text": "US clean energy PPA prices are expected to rise by about 40% to 120% over the few years after mid-2026, depending on the region, according to Martha Muir's Financial Times reporting.",
+      "kind": "forecast",
+      "speaker": "Martha Muir",
+      "at": "00:08:45",
+      "quote": "skyrocket over the next few years from about 40 to 120% depending on where you are in the country",
+      "concepts": [
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "US wind and solar projects that begin construction after July 4, 2026 do not qualify for the federal tax credits kept from the Inflation Reduction Act, which Muir ranks as the largest driver of higher PPA prices.",
+      "kind": "fact",
+      "speaker": "Martha Muir",
+      "at": "00:08:45",
+      "quote": "projects which begin construction after that are not eligible for the Biden era tax credits",
+      "concepts": [
+        "Wind and Solar Credit Termination",
+        "Beginning of Construction",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Some US developers see the end of wind and solar tax credits as a correction of PPA prices to their true level, and worry more about supply chain costs.",
+      "kind": "opinion",
+      "speaker": "Martha Muir",
+      "at": "00:10:57",
+      "quote": "we can manage the tax credits rolling off, because this is just a correction to what the price should have been",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Wind and Solar Credit Termination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Competition for the same transformers and labor, together with long interconnection timelines, pushes up US clean power prices on top of the lost tax credits.",
+      "kind": "mechanism",
+      "speaker": "Martha Muir",
+      "at": "00:10:57",
+      "quote": "everyone's also competing for the same transformers, labor, long interconnection timelines",
+      "concepts": [
+        "Interconnection Queue",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The median interconnection time for a US utility-scale project was above 60 months in 2025, by data that Gerke recalls without naming the source.",
+      "kind": "number",
+      "speaker": "Paul Gerke",
+      "at": "00:10:57",
+      "quote": "utility-scale project in the US right now is north of 60 months as of last year",
+      "concepts": [
+        "Interconnection Queue"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Hyperscalers can pay more for clean energy PPAs than other companies, so solar and wind developers prefer to sell to them and other buyers find little left.",
+      "kind": "mechanism",
+      "speaker": "Martha Muir",
+      "at": "00:09:52",
+      "quote": "clean energy buyers who aren't hyperscalers are being a bit squeezed",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Hyperscale Data Center"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Large industrial companies buy clean energy PPAs to match their fossil fuel use or to hedge against power prices, so losing contracts to hyperscalers also removes a risk management tool.",
+      "kind": "mechanism",
+      "speaker": "Martha Muir",
+      "at": "00:12:08",
+      "quote": "you might want to buy them to match your fossil fuel energy use or as a hedge against power prices",
+      "concepts": [
+        "Virtual Power Purchase Agreement",
+        "Power Purchase Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Repeated changes in US clean energy tax policy may hurt developers more than the loss of the credits, because projects cannot be priced while rules are being written.",
+      "kind": "opinion",
+      "speaker": "Martha Muir",
+      "at": "00:13:21",
+      "quote": "more damaging than not having the tax credits is the constant uncertainty",
+      "concepts": [
+        "Project Certainty",
+        "Wind and Solar Credit Termination"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "About a third of 54.8 GW of recently commissioned renewable capacity in India uses temporary grid access, and curtailment reaches 50% to 60% in prime solar hours, according to the ratings agency ICRA.",
+      "kind": "number",
+      "speaker": "Paul Gerke",
+      "at": "00:03:36",
+      "quote": "with curtailment hitting 50 to 60% during prime solar generation hours",
+      "concepts": [
+        "Renewable Curtailment",
+        "Transmission Congestion"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only 12% of Indian transmission projects awarded by competitive bidding finished on schedule, and the median delay was over 10 months, in ICRA figures that Gerke reads out.",
+      "kind": "number",
+      "speaker": "Paul Gerke",
+      "at": "00:03:36",
+      "quote": "Only 12% of projects commissioned through competitive bidding actually hit their scheduled completion date",
+      "concepts": [
+        "Competitive Transmission Process"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Only 15% of European climate tech companies that raised a seed round between 2010 and 2020 reached a Series B, against about a quarter in the United States.",
+      "kind": "number",
+      "speaker": "Paul Gerke",
+      "at": "00:05:15",
+      "quote": "Only 15% of European climate tech companies that raised a seed round from 2010 to 2020 actually made it to a series B",
+      "concepts": [],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Expected rise in US clean energy PPA prices over the next few years",
+      "value": "40 to 120",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "United States",
+      "speaker": "Martha Muir",
+      "at": "00:08:45"
+    },
+    {
+      "metric": "Median interconnection time for utility-scale projects",
+      "value": "more than 60",
+      "unit": "months",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Paul Gerke",
+      "at": "00:10:57"
+    },
+    {
+      "metric": "Curtailment in prime solar hours",
+      "value": "50 to 60",
+      "unit": "percent",
+      "as_of": "2026-07",
+      "region": "India",
+      "speaker": "Paul Gerke",
+      "at": "00:03:36"
+    },
+    {
+      "metric": "Recently commissioned renewable capacity, about a third on temporary grid access",
+      "value": "54.8",
+      "unit": "GW",
+      "as_of": "2026-07",
+      "region": "India",
+      "speaker": "Paul Gerke",
+      "at": "00:03:36"
+    },
+    {
+      "metric": "Transmission investment needed through 2032",
+      "value": "about 52",
+      "unit": "billion $",
+      "as_of": "2026-07",
+      "region": "India",
+      "speaker": "Paul Gerke",
+      "at": "00:03:36"
+    },
+    {
+      "metric": "Capital raised by European climate-focused funds in 2025",
+      "value": "61",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "Europe",
+      "speaker": "Paul Gerke",
+      "at": "00:05:15"
+    },
+    {
+      "metric": "Capital raised by US climate-focused funds in 2025",
+      "value": "about 37",
+      "unit": "billion $",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Paul Gerke",
+      "at": "00:05:15"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Certainty can be worth more than the subsidy",
+      "explanation": "A stable rule can be priced into a contract, even an unfavorable one. A generous rule that may change must be discounted for risk, so its value to a developer is smaller than its face amount.",
+      "speaker": "Martha Muir",
+      "at": "00:13:21"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "US clean energy PPA prices will rise by 40% to 120% over the next few years, depending on the region.",
+      "speaker": "Martha Muir",
+      "at": "00:08:45",
+      "quote": "the prices of clean energy PPAs are just going to skyrocket over the next few years",
+      "deadline": null
+    },
+    {
+      "text": "Solar will be the largest source of new US generating capacity through 2030, even without tax credits.",
+      "speaker": "Martha Muir",
+      "at": "00:13:21",
+      "quote": "even without the tax credits solar is still going to be the leading source of any energy additions through 2030",
+      "deadline": "2030-12-31"
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "What drives higher clean power prices",
+      "position": "Tax credit cuts are the largest driver but not the only one; supply chain costs, slow interconnection and hyperscaler demand also matter.",
+      "against": "The view that the Trump administration's tax credit cuts alone explain the rise",
+      "speaker": "Martha Muir",
+      "at": "00:10:57"
+    }
+  ],
+  "concepts": [
+    "Power Purchase Agreement",
+    "Virtual Power Purchase Agreement",
+    "Wind and Solar Credit Termination",
+    "Beginning of Construction",
+    "Hyperscale Data Center",
+    "Interconnection Queue",
+    "Project Certainty",
+    "Renewable Curtailment",
+    "Transmission Congestion",
+    "Competitive Transmission Process"
+  ],
+  "new_concepts": [],
+  "entities": [
+    {
+      "name": "Financial Times",
+      "kind": "organization"
+    },
+    {
+      "name": "Martha Muir",
+      "kind": "person"
+    },
+    {
+      "name": "Paul Gerke",
+      "kind": "person"
+    },
+    {
+      "name": "One Big Beautiful Bill Act",
+      "kind": "law"
+    },
+    {
+      "name": "Inflation Reduction Act",
+      "kind": "law"
+    },
+    {
+      "name": "ICRA",
+      "kind": "company"
+    }
+  ],
+  "references": [
+    {
+      "kind": "other",
+      "title": "US clean power prices set to soar as AI demand coincides with subsidy cuts",
+      "author": "Martha Muir, Financial Times",
+      "at": "00:08:45"
+    },
+    {
+      "kind": "other",
+      "title": "One-third of India's new renewable energy capacity faces curtailment",
+      "author": "Uma Gupta, PV Magazine",
+      "at": "00:02:33"
+    },
+    {
+      "kind": "other",
+      "title": "Why Europe Still Struggles to Scale Its Homegrown Climate Tech",
+      "author": "Katie Brigham, Heatmap News",
+      "at": "00:05:15"
+    },
+    {
+      "kind": "other",
+      "title": "Europe's next climate adaptation boom isn't solar panels, it's asphalt",
+      "author": "Gavin Maguire, Reuters",
+      "at": "00:06:25"
+    },
+    {
+      "kind": "other",
+      "title": "In the woods of Maine, searching for an answer to a ticking climate bomb",
+      "author": "Sabrina Shankman, The Boston Globe",
+      "at": "00:01:08"
+    }
+  ],
+  "open_questions": [
+    "Which US regions sit at the 40% end of the forecast PPA price rise, and which at 120%?",
+    "How much of the rise comes from lost tax credits, and how much from equipment, labor and interconnection costs?",
+    "Will industrial buyers that lose clean energy PPAs to hyperscalers move to other hedges, or go without?",
+    "How many wind and solar projects began construction before July 4, 2026, and when will that protected pipeline run out?"
+  ]
+}

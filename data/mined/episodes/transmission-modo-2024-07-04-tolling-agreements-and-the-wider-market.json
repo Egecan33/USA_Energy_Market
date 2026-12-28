@@ -1,0 +1,508 @@
+{
+  "episode_id": "transmission-modo-2024-07-04-tolling-agreements-and-the-wider-market",
+  "one_liner": "Ben Guest explains why Gresham House tolled 568 MW of British batteries to Octopus for two years: a utility values the hedge above merchant income, and he expects dispatch reform to lift prices after that.",
+  "summary": "Quentin Scrimshire of Modo interviews Ben Guest, who runs the listed Gresham House Energy Storage Fund, about its 2024 toll with Octopus Energy. The deal covers 568 MW at 14 sites, about 53% of the target portfolio, for a fixed fee that Modo estimates at about £56,000 per MW a year, and the fund keeps capacity market income on top. Guest had refused earlier floor contracts because they priced below any plausible low case and took the capacity revenue. This offer differed because the buyer was a utility. A supplier must balance its own supply and customers, so battery flexibility is worth its market income plus a hedge. He illustrates with a fee 10% above merchant value: about £5,000 per MW a year, or under £1/MWh spread over the year, small against retail prices. Two years reflects his view that the market will repair itself. He places the fault in reserve, not in skip rates: gas plants must be warmed up hours ahead, so the system operator secures them early, while batteries limited by a 30 minute rule cannot be booked in advance. Bulk dispatch, a state of energy rule and a new quick reserve product should fix that as renewables pass 50%. Half the portfolio stays open to keep upside while protecting the debt. The rest covers the fund's share price, about 45% below net asset value, its dividend cut, asset sales to recycle capital, longer durations and interest in California and other markets with contracted revenue.",
+  "why_it_matters": "It is an early, clear account of why utilities outbid optimizers for battery tolls, a structure that later spread to ERCOT and other US markets. The logic of fee equals merchant value plus hedge value, and of choosing tenor and share from a view on the price cycle and debt limits, applies directly to US storage deals. Guest is a fund manager with a listed vehicle to defend, so his forecasts lean hopeful.",
+  "signal": 4,
+  "pillars": [
+    "storage-flexibility",
+    "project-finance-development",
+    "wholesale-design",
+    "trading-risk"
+  ],
+  "guests": [
+    {
+      "name": "Ben Guest",
+      "role": "Managing director of new energy and fund manager",
+      "org": "Gresham House Energy Storage Fund"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:01:06",
+      "title": "The Octopus deal",
+      "summary": "A two year fixed price toll on 568 MW across 14 projects, phased in over the second half of 2024."
+    },
+    {
+      "at": "00:05:07",
+      "title": "Why a toll now and not a floor before",
+      "summary": "Old floors were priced below the low case and took capacity revenue, while this offer does neither."
+    },
+    {
+      "at": "00:08:48",
+      "title": "The utility as customer",
+      "summary": "Suppliers must balance their own books, so battery capacity has a hedge value that optimizers cannot pay for."
+    },
+    {
+      "at": "00:14:21",
+      "title": "Contract terms and pricing",
+      "summary": "Availability terms borrow from PPAs, and a premium over merchant income is small per MWh."
+    },
+    {
+      "at": "00:19:57",
+      "title": "Why two years and why half",
+      "summary": "Tenor follows an expected market recovery, and the share keeps upside while protecting the debt."
+    },
+    {
+      "at": "00:21:06",
+      "title": "The problem is in reserve",
+      "summary": "Gas plants are booked hours ahead while batteries have no product that lets them be secured in advance."
+    },
+    {
+      "at": "00:28:08",
+      "title": "Share price, dividend and investor trust",
+      "summary": "Higher interest rates and volatile revenue pushed the fund far below its net asset value."
+    },
+    {
+      "at": "00:33:54",
+      "title": "Entering a market without policy support",
+      "summary": "Battery owners skipped subsidies and found that regulators had never learned to value them."
+    },
+    {
+      "at": "00:37:20",
+      "title": "Revenue cycles and longer duration",
+      "summary": "Frequency response booms and saturation, falling battery costs and a move toward four hours and beyond."
+    },
+    {
+      "at": "00:42:48",
+      "title": "Abroad and asset sales",
+      "summary": "Interest in markets with contracted revenue, and selling assets to raise money and prove value."
+    }
+  ],
+  "claims": [
+    {
+      "text": "In 2024 Gresham House Energy Storage Fund tolled 568 MW across 14 British battery projects to Octopus Energy for two years each, giving Octopus free use of the batteries within technical limits for a fixed price.",
+      "kind": "fact",
+      "speaker": "Ben Guest",
+      "at": "00:01:06",
+      "quote": "the deal is to contract 568 megawatts from our portfolio",
+      "concepts": [
+        "Battery Toll",
+        "Physical Toll"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Modo estimated the Octopus toll at about £56,000 per MW a year, and Guest called that a reasonable figure as a weighted average across durations. Capacity market revenue comes on top and stays with the owner.",
+      "kind": "number",
+      "speaker": "Quentin Scrimshire",
+      "at": "00:02:26",
+      "quote": "our analysis puts this at around £56,000 per megawatt",
+      "concepts": [
+        "Battery Toll",
+        "Capacity Market"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Early floor contracts for British batteries were a poor trade because the floor sat below the low case in merchant models and the owner also had to hand over capacity market revenue.",
+      "kind": "mechanism",
+      "speaker": "Ben Guest",
+      "at": "00:05:07",
+      "quote": "it was so far below the low case, if you like, um, in terms of the merchant models",
+      "concepts": [
+        "Floor and Revenue Share",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A utility can pay more for a battery toll than an optimizer because it must balance its own supply and customer demand, so the battery is worth its market income plus protection from imbalance costs.",
+      "kind": "mechanism",
+      "speaker": "Ben Guest",
+      "at": "00:10:56",
+      "quote": "The value of this hedging capacity is is incremental to the to the value of the asset",
+      "concepts": [
+        "Battery Toll",
+        "Optimization Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If a toll pays 10% more than merchant income, about £5,000 per MW a year, dividing by 8,760 hours puts the utility's hedge cost below £1/MWh, which is small beside a retail price near £200/MWh.",
+      "kind": "mechanism",
+      "speaker": "Ben Guest",
+      "at": "00:16:57",
+      "quote": "you divide that through by 8760, which is your hours of the year",
+      "concepts": [
+        "Battery Toll",
+        "Hedge Ratio"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "If every supplier balanced its own supply and demand, national balancing would not be needed, so tolls to utilities let batteries earn flexibility income when the system operator does not dispatch them well.",
+      "kind": "mechanism",
+      "speaker": "Ben Guest",
+      "at": "00:13:18",
+      "quote": "if each utility managed to balance their book, then there would be no need for national level balancing",
+      "concepts": [
+        "Battery Toll",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Batteries lose British balancing work mainly in reserve: gas plants must be started hours ahead, so the operator books them early, and by real time their flexibility is already paid for.",
+      "kind": "mechanism",
+      "speaker": "Ben Guest",
+      "at": "00:21:06",
+      "quote": "the flexibility provided by CCGTs has already been contracted hours in advance",
+      "concepts": [
+        "Combined-Cycle Gas Turbine",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A rule that limits battery instructions to 30 minutes made the operator chain about six batteries to match one three hour gas plant run, so the more transparent gas offer usually won.",
+      "kind": "mechanism",
+      "speaker": "Ben Guest",
+      "at": "00:22:15",
+      "quote": "chain six sets of batteries together because there's a 30-minute rule",
+      "concepts": [
+        "State of Charge",
+        "Operating Reserve"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The two year term of the Octopus toll reflects a view that British battery revenue was near its low in 2024 and that dispatch reform and more renewables would raise it by 2026.",
+      "kind": "opinion",
+      "speaker": "Ben Guest",
+      "at": "00:19:57",
+      "quote": "I do have a fairly strong view that the market will write itself for batteries",
+      "concepts": [
+        "Battery Toll",
+        "Merchant Storage"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Gresham House contracted about half its portfolio, enough to keep its debt facilities out of danger and meet the buyer's minimum size, while leaving the other half exposed to a price recovery.",
+      "kind": "mechanism",
+      "speaker": "Ben Guest",
+      "at": "00:24:43",
+      "quote": "We did enough to make sure that there was no risk of the debt facilities getting into a risky territory",
+      "concepts": [
+        "Hedge Ratio"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The best time for an owner to sign a long battery toll is at the top of the merchant market, because the fee is set from current merchant income plus the value of the hedge.",
+      "kind": "mechanism",
+      "speaker": "Ben Guest",
+      "at": "00:18:46",
+      "quote": "the revenues that you can lock in on a long term toll will be a function of that merchant element",
+      "concepts": [
+        "Battery Toll",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The fund's net asset value fell from 155 to 130 pence a share while its share price stood near 70, because higher interest rates, volatile revenue and a dividend cut drove out investors who had bought it for yield.",
+      "kind": "number",
+      "speaker": "Ben Guest",
+      "at": "00:29:23",
+      "quote": "from 155 to 130 with stock price even after a significant recovery, still trading at 70",
+      "concepts": [
+        "Discount to Net Asset Value"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Because British battery developers entered on commercial merit without subsidies, policymakers never had to learn the technology, whereas Italy, California and Texas built market rules that ease the path for batteries.",
+      "kind": "opinion",
+      "speaker": "Ben Guest",
+      "at": "00:35:01",
+      "quote": "in entering a market without the need for subsidies for political support",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "British battery economics had moved in two years from a choice between one and two hours to a choice between two and four hours by 2024, thanks to cheaper and denser batteries.",
+      "kind": "fact",
+      "speaker": "Ben Guest",
+      "at": "00:39:33",
+      "quote": "Two to four hours is now rapidly becoming the trade-off at current incremental prices",
+      "concepts": [
+        "Storage Duration",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "British battery revenue has moved in cycles: strong in 2018 and 2019, a fall during COVID, a boom in 2022 on volatile gas prices, saturation of frequency response in early 2023 and a low at the start of 2024.",
+      "kind": "fact",
+      "speaker": "Ben Guest",
+      "at": "00:40:38",
+      "quote": "then the saturation in in early 23 of frequency response",
+      "concepts": [
+        "Ancillary Service Saturation",
+        "Frequency Regulation",
+        "Merchant Storage"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "British electricity demand fell about 20% from 2007 to 2024, leaving a system built for higher load, which hides the need for flexibility until demand grows again.",
+      "kind": "number",
+      "speaker": "Ben Guest",
+      "at": "00:27:01",
+      "quote": "Demand has fallen 20% since 2007",
+      "concepts": [
+        "Load Growth",
+        "Peak Demand"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Battery capacity tolled to Octopus Energy",
+      "value": "568",
+      "unit": "MW",
+      "as_of": "2024",
+      "region": "Great Britain",
+      "speaker": "Ben Guest",
+      "at": "00:01:06"
+    },
+    {
+      "metric": "Number of projects in the toll",
+      "value": "14",
+      "unit": "projects",
+      "as_of": "2024",
+      "region": "Great Britain",
+      "speaker": "Ben Guest",
+      "at": "00:01:06"
+    },
+    {
+      "metric": "Estimated toll price before capacity market revenue",
+      "value": "around 56,000",
+      "unit": "GBP/MW-year",
+      "as_of": "2024",
+      "region": "Great Britain",
+      "speaker": "Quentin Scrimshire",
+      "at": "00:02:26"
+    },
+    {
+      "metric": "Share of target portfolio under the toll",
+      "value": "53",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "Great Britain",
+      "speaker": "Ben Guest",
+      "at": "00:03:31"
+    },
+    {
+      "metric": "Target portfolio once fully built",
+      "value": "1,072",
+      "unit": "MW",
+      "as_of": "2024-12",
+      "region": "Great Britain",
+      "speaker": "Ben Guest",
+      "at": "00:03:31"
+    },
+    {
+      "metric": "Portfolio at the start of the year",
+      "value": "690",
+      "unit": "MW",
+      "as_of": "2024-01",
+      "region": "Great Britain",
+      "speaker": "Ben Guest",
+      "at": "00:41:47"
+    },
+    {
+      "metric": "Average portfolio duration, start of 2024",
+      "value": "a little over 1.1",
+      "unit": "hours",
+      "as_of": "2024-01",
+      "region": "Great Britain",
+      "speaker": "Ben Guest",
+      "at": "00:41:47"
+    },
+    {
+      "metric": "Average portfolio duration after upgrades",
+      "value": "about 1.6",
+      "unit": "hours",
+      "as_of": "2024",
+      "region": "Great Britain",
+      "speaker": "Ben Guest",
+      "at": "00:41:47"
+    },
+    {
+      "metric": "Fund net asset value after reduction",
+      "value": "130",
+      "unit": "pence per share",
+      "as_of": "2024",
+      "region": "Great Britain",
+      "speaker": "Ben Guest",
+      "at": "00:29:23"
+    },
+    {
+      "metric": "Fund share price after recovery",
+      "value": "70",
+      "unit": "pence per share",
+      "as_of": "2024",
+      "region": "Great Britain",
+      "speaker": "Ben Guest",
+      "at": "00:29:23"
+    },
+    {
+      "metric": "Fall in electricity demand since 2007",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United Kingdom",
+      "speaker": "Ben Guest",
+      "at": "00:27:01"
+    },
+    {
+      "metric": "Solar and wind share of generation",
+      "value": "about 40",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": "United Kingdom",
+      "speaker": "Ben Guest",
+      "at": "00:23:20"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Toll price equals merchant value plus hedge value",
+      "explanation": "A buyer with its own supply and customers to balance can pay the expected market income of a battery plus what it saves on imbalance. A pure trader can pay only the first part, less a margin. Look for buyers with a physical book when selling a toll.",
+      "speaker": "Ben Guest",
+      "at": "00:15:55"
+    },
+    {
+      "name": "Set tenor by your view of the cycle and size by your debt",
+      "explanation": "Sign short when prices are low and expected to recover, and long when they are high. Contract at least the share that keeps lenders safe, and leave the rest open so that being wrong about the recovery does not cost everything.",
+      "speaker": "Ben Guest",
+      "at": "00:24:43"
+    },
+    {
+      "name": "What can be booked early wins",
+      "explanation": "A system operator facing uncertainty prefers a resource it can secure hours ahead, even at higher cost. A fast resource needs a forward reserve product, or its speed counts for little because the need is already filled.",
+      "speaker": "Ben Guest",
+      "at": "00:21:06"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "British dispatch and reserve problems that hurt batteries will be resolved within the two years after mid-2024.",
+      "speaker": "Ben Guest",
+      "at": "00:23:20",
+      "quote": "are going to sort themselves out over the next two years",
+      "deadline": "2026-07"
+    },
+    {
+      "text": "Britain will have more than 20 GW of batteries by the end of the decade, and perhaps 50 to 70 GW if demand grows as projected.",
+      "speaker": "Ben Guest",
+      "at": "00:47:57",
+      "quote": "we have upwards of 20 gigawatts of batteries by the end of the decade",
+      "deadline": "2030-12-31"
+    },
+    {
+      "text": "Batteries in Britain will eventually be built with at least 10 hours of duration.",
+      "speaker": "Ben Guest",
+      "at": "00:39:33",
+      "quote": "in this country will go to at least 10 hour duration",
+      "deadline": null
+    },
+    {
+      "text": "More utilities will offer battery tolls, with different lengths.",
+      "speaker": "Ben Guest",
+      "at": "00:10:56",
+      "quote": "more utilities will get into this market and maybe offer, you know, tolls of different durations",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Where British battery dispatch fails",
+      "position": "The main fault is that gas plants are reserved hours ahead, before batteries can compete.",
+      "against": "The industry focus on skip rates inside each half hour settlement period",
+      "speaker": "Ben Guest",
+      "at": "00:21:06"
+    },
+    {
+      "topic": "Batteries and long periods without wind or sun",
+      "position": "Batteries can meet most storage needs, with existing gas plants and demand side measures covering rare long gaps.",
+      "against": "Policymakers who see batteries as a short duration tool and look to other long duration technologies",
+      "speaker": "Ben Guest",
+      "at": "00:36:11"
+    }
+  ],
+  "concepts": [
+    "Battery Toll",
+    "Physical Toll",
+    "Capacity Market",
+    "Floor and Revenue Share",
+    "Merchant Storage",
+    "Optimization Agreement",
+    "Hedge Ratio",
+    "Combined-Cycle Gas Turbine",
+    "Operating Reserve",
+    "State of Charge",
+    "Discount to Net Asset Value",
+    "Battery Energy Storage System",
+    "Resource Adequacy",
+    "Storage Duration",
+    "Ancillary Service Saturation",
+    "Frequency Regulation",
+    "Load Growth",
+    "Peak Demand",
+    "Asset Recycling"
+  ],
+  "new_concepts": [
+    {
+      "name": "Skip Rate",
+      "definition": "The share of cases in which a system operator passes over a cheaper available resource, often a battery, and dispatches a more expensive one.",
+      "aliases": [
+        "battery skip rate"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Gresham House Energy Storage Fund",
+      "kind": "company"
+    },
+    {
+      "name": "Octopus Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "National Grid Electricity System Operator",
+      "kind": "organization"
+    },
+    {
+      "name": "Harmony Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Ben Guest",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Did merchant revenue for British batteries end up above or below £56,000 per MW a year between 2024 and 2026?",
+    "How is degradation priced when a toll buyer may use the battery freely within technical limits?",
+    "Can independent optimizers win tolls without a supply book, perhaps by partnering with utilities?",
+    "How much of the gap between share price and net asset value would asset sales close?"
+  ]
+}

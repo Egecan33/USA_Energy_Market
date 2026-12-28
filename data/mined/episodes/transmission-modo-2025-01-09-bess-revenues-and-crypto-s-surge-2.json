@@ -1,0 +1,488 @@
+{
+  "episode_id": "transmission-modo-2025-01-09-bess-revenues-and-crypto-s-surge-2",
+  "one_liner": "GridBeyond's Ali Karimian ranks battery markets at the end of 2024: ERCOT after a bad year, CAISO steady on ten-year contracts, PJM newly rich but hard to enter, and shows how bitcoin miners sell flexibility to cut their power cost.",
+  "summary": "Quentin Scrimshire of Modo Energy asks Ali Karimian, who runs market optimization at GridBeyond, where batteries make money. Karimian describes a business that sells forecasts, software or full trading, and says reusable code cut the time to enter a market from a year for ERCOT to four months for Japan. Scrimshire doubts it, since Modo had to rebuild its models for each market. On ERCOT, Karimian says owners used to pay off a battery in two to three years, but 2024 was poor because a change in how ancillary services were dispatched pushed prices down. He expects volatility to return with crypto load. CAISO is calmer because ten-year resource adequacy contracts hedge much of the revenue. PJM turned attractive when capacity prices jumped, and he expects 50 GW of new load and 40 GW of retirements by 2030 to keep them high, yet an entrant faces about four years in the queue. Japan opened its ancillary market to new companies in 2024 and pays each winner its own bid. On rules, he points to ERCOT's plan to buy ancillary services in real time and to political pressure on PJM's capacity prices, with Baltimore bills expected to rise 20%. The second half covers miners. Those that mine for themselves can flex, while those that rent out space promise 99% uptime. They can sell slower reserves, avoid high prices, or sell the right to shut down as a call option, which brings a premium and carries the tail risk that others left after Winter Storm Uri.",
+  "why_it_matters": "It is a clear snapshot of how an optimizer compared US battery markets just after PJM's 2024 capacity auction, and it explains the miner's option sale in plain terms, which applies to any load that can shut down. Karimian sells optimization and financing, so the payback figures are a vendor's. Two years on, his calls on an ERCOT rebound and lasting PJM prices can be checked.",
+  "signal": 3,
+  "pillars": [
+    "storage-flexibility",
+    "regional-markets",
+    "demand-load-growth",
+    "capacity-adequacy"
+  ],
+  "guests": [
+    {
+      "name": "Ali Karimian",
+      "role": "Market optimization director",
+      "org": "GridBeyond"
+    }
+  ],
+  "sections": [
+    {
+      "at": "00:04:17",
+      "title": "What an optimizer sells",
+      "summary": "Forecasts, a trading platform or full operation of a battery for a share of revenue."
+    },
+    {
+      "at": "00:06:28",
+      "title": "Entering a new market",
+      "summary": "Modular software shortens each entry, though Modo's experience is that models hardly carry over."
+    },
+    {
+      "at": "00:11:39",
+      "title": "ERCOT, CAISO and PJM compared",
+      "summary": "One volatile market after a bad year, one hedged market and one with a sudden capacity price."
+    },
+    {
+      "at": "00:16:54",
+      "title": "Japan's new ancillary market",
+      "summary": "Open to private owners since 2024, short of supply and paid as bid."
+    },
+    {
+      "at": "00:23:10",
+      "title": "Rule changes ahead",
+      "summary": "ERCOT's real-time co-optimization and the political fight over PJM's capacity price."
+    },
+    {
+      "at": "00:27:31",
+      "title": "Which crypto miners can flex",
+      "summary": "Self-mining owners can cut load; hosting sites are bound by uptime promises."
+    },
+    {
+      "at": "00:33:01",
+      "title": "Selling shutdown as an option",
+      "summary": "A miner can sell out-of-the-money calls to a buyer that must serve load, like an insurer."
+    },
+    {
+      "at": "00:35:05",
+      "title": "Where clients are looking",
+      "summary": "Mid-Atlantic batteries, with payback Karimian puts at two to five years."
+    }
+  ],
+  "claims": [
+    {
+      "text": "Until 2023 owners of ERCOT batteries could pay them off in two to three years; 2024 was a bad year, which Karimian puts down partly to weather and renewables and partly to changes in how ancillary services were dispatched.",
+      "kind": "fact",
+      "speaker": "Ali Karimian",
+      "at": "00:12:41",
+      "quote": "people could pay off their batteries in two to three years",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Ancillary Service",
+        "ERCOT Contingency Reserve Service"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "California batteries have steadier income than ERCOT ones because resource adequacy contracts, usually for ten years, hedge a large part of revenue, though nobody there has made exceptional profits.",
+      "kind": "mechanism",
+      "speaker": "Ali Karimian",
+      "at": "00:13:42",
+      "quote": "they've hedged a big chunk of their revenues for 10 years",
+      "concepts": [
+        "Resource Adequacy",
+        "Bilateral Capacity Contract",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM capacity payments were unattractive for batteries until 2024, when changes to procurement and to the price formulas led to very high clearing prices for any resource already operating.",
+      "kind": "fact",
+      "speaker": "Ali Karimian",
+      "at": "00:13:42",
+      "quote": "PJM made some changes in how they procure capacity and formulas that they use for market clearing price",
+      "concepts": [
+        "Capacity Market",
+        "Base Residual Auction",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "PJM may need to fill a gap of about 90 GW by 2030, from an expected 50 GW of added load and 40 GW of retirements, which is why Karimian expects high capacity prices to last.",
+      "kind": "forecast",
+      "speaker": "Ali Karimian",
+      "at": "00:14:47",
+      "quote": "by 2030 there's going to be 50 gigawatt extra load coming in PJM",
+      "concepts": [
+        "Load Growth",
+        "Capacity Market",
+        "Resource Adequacy"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Interconnection approval took under two years in ERCOT and about four years in PJM as of early 2025, so high PJM prices mostly rewarded the few batteries already running.",
+      "kind": "number",
+      "speaker": "Ali Karimian",
+      "at": "00:14:47",
+      "quote": "even before any construction starts, just the approve all this four years",
+      "concepts": [
+        "Interconnection Queue",
+        "Battery Energy Storage System"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Karimian puts the payback for new batteries in PJM, in front of or behind the meter, at around five years or less, with the best cases in the Baltimore and Dominion zones, where capacity cleared highest.",
+      "kind": "number",
+      "speaker": "Ali Karimian",
+      "at": "00:15:54",
+      "quote": "we expect people to have like payback in the range of five years",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Behind-the-Meter Storage",
+        "Capacity Market"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Japan opened its ancillary service market to companies other than utilities in April 2024, and prices cleared very high because the operator wanted far more than was available.",
+      "kind": "fact",
+      "speaker": "Ali Karimian",
+      "at": "00:18:00",
+      "quote": "the Japanese ISO wants to procure is still way above how much is actually available",
+      "concepts": [
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Japan's ancillary services are paid as bid, so a bidder tries to guess the highest price that will still clear, while US markets pay every winner the clearing price.",
+      "kind": "mechanism",
+      "speaker": "Ali Karimian",
+      "at": "00:19:04",
+      "quote": "as long as you're cleared, you're gonna get paid exactly how much you were bid",
+      "concepts": [
+        "Pay-as-Bid Auction",
+        "Ancillary Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Paying the clearing price holds costs down when everyone bids marginal cost, but in thin markets there is an argument that paying each bidder its own price costs consumers less.",
+      "kind": "opinion",
+      "speaker": "Quentin Scrimshire",
+      "at": "00:20:04",
+      "quote": "Payers Clear makes sense if everyone's bidding at their marginal cost",
+      "concepts": [
+        "Pay-as-Bid Auction"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "GridBeyond says reusable code cut its time to enter a market from almost a year for ERCOT to six months for CAISO and four for Japan, while Modo Energy found that almost nothing carried over between its market models.",
+      "kind": "number",
+      "speaker": "Ali Karimian",
+      "at": "00:10:38",
+      "quote": "It took us almost a year, a full year, to write aircut from scratch",
+      "concepts": [
+        "Battery Energy Storage System",
+        "Optimization Agreement"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "High PJM capacity prices moved the political pressure from generators to consumer groups, and bills in Baltimore were expected to rise about 20% in 2025 as a result.",
+      "kind": "number",
+      "speaker": "Ali Karimian",
+      "at": "00:25:18",
+      "quote": "electricity prices in my hometown of Baltimore are going to go up by 20%",
+      "concepts": [
+        "Capacity Market",
+        "Energy Affordability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bitcoin miners that own their site and mine for themselves can sell flexibility, while hosting companies that rent out space usually cannot, because they promise tenants about 99% availability.",
+      "kind": "mechanism",
+      "speaker": "Ali Karimian",
+      "at": "00:28:37",
+      "quote": "people that own the facility and they mine the Bitcoin or any other crypto asset on their own",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Load Flexibility"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Giving up only two to four points of yearly availability is enough for a miner to earn market revenue that lowers its effective power price, its largest cost.",
+      "kind": "mechanism",
+      "speaker": "Ali Karimian",
+      "at": "00:29:38",
+      "quote": "that brings down their effective cost of electricity, which for a Bitcoin miner is the largest expense",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "In ERCOT miners are fast enough for contingency reserve, responsive reserve and non-spinning reserve but not for regulation, because they ramp more slowly than batteries.",
+      "kind": "fact",
+      "speaker": "Ali Karimian",
+      "at": "00:29:38",
+      "quote": "they can participate in ECRS, RRS in aircut and non-spin. Uh not regulation",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "ERCOT Contingency Reserve Service",
+        "Responsive Reserve Service",
+        "Non-Spinning Reserve Service"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "Most miners in ERCOT are non-controllable loads, which can only be fully on or off; a controllable load works like a dimmer, can sell more services and earns more, but gives up some control of its site.",
+      "kind": "mechanism",
+      "speaker": "Ali Karimian",
+      "at": "00:30:52",
+      "quote": "A controllable load is a situation that like you have a dimmer",
+      "concepts": [
+        "Controllable Load Resource",
+        "Non-Controllable Load Resource",
+        "Cryptocurrency Mining Load"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "A miner can sell the right to shut it down as an out-of-the-money call option, a year or a season ahead, to a utility or retailer that must serve load; the premium lowers the miner's power cost.",
+      "kind": "mechanism",
+      "speaker": "Ali Karimian",
+      "at": "00:33:01",
+      "quote": "You can sell the right to shut down your facility as a call option",
+      "concepts": [
+        "Cryptocurrency Mining Load",
+        "Load-Serving Entity"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "After Winter Storm Uri fewer sellers would write out-of-the-money power calls in ERCOT for fear of extreme price spikes, which left room for loads that can physically shut down.",
+      "kind": "mechanism",
+      "speaker": "Ali Karimian",
+      "at": "00:34:04",
+      "quote": "Not everybody underwrites call options out of the money in aircut anymore",
+      "concepts": [
+        "Winter Storm Uri",
+        "Cryptocurrency Mining Load"
+      ],
+      "confidence": "medium"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Payback for an ERCOT battery before 2024",
+      "value": "2 to 3",
+      "unit": "years",
+      "as_of": "2023",
+      "region": "ERCOT",
+      "speaker": "Ali Karimian",
+      "at": "00:12:41"
+    },
+    {
+      "metric": "Expected load growth in PJM by 2030",
+      "value": "50",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "PJM",
+      "speaker": "Ali Karimian",
+      "at": "00:14:47"
+    },
+    {
+      "metric": "Expected generator retirements in PJM by 2030",
+      "value": "40",
+      "unit": "GW",
+      "as_of": "2030",
+      "region": "PJM",
+      "speaker": "Ali Karimian",
+      "at": "00:14:47"
+    },
+    {
+      "metric": "Time from interconnection request to approval in PJM",
+      "value": "4",
+      "unit": "years",
+      "as_of": "2025-01",
+      "region": "PJM",
+      "speaker": "Ali Karimian",
+      "at": "00:14:47"
+    },
+    {
+      "metric": "Time from interconnection request to approval in ERCOT",
+      "value": "less than 2",
+      "unit": "years",
+      "as_of": "2025-01",
+      "region": "ERCOT",
+      "speaker": "Ali Karimian",
+      "at": "00:14:47"
+    },
+    {
+      "metric": "Payback for a battery in the mid-Atlantic, vendor estimate",
+      "value": "2 to 5",
+      "unit": "years",
+      "as_of": "2025-01",
+      "region": "PJM",
+      "speaker": "Ali Karimian",
+      "at": "00:36:07"
+    },
+    {
+      "metric": "Expected increase in Baltimore electricity prices",
+      "value": "20",
+      "unit": "percent",
+      "as_of": "2025",
+      "region": "Maryland",
+      "speaker": "Ali Karimian",
+      "at": "00:25:18"
+    },
+    {
+      "metric": "Yearly availability kept by miners that sell flexibility",
+      "value": "96 to 97",
+      "unit": "percent",
+      "as_of": "2025-01",
+      "region": "ERCOT",
+      "speaker": "Ali Karimian",
+      "at": "00:28:37"
+    }
+  ],
+  "mental_models": [
+    {
+      "name": "Shutdown rights are insurance",
+      "explanation": "A load that can stop at a known price owns a physical hedge. It can keep the hedge for itself by avoiding high prices, or sell it for a premium to someone who must serve load, taking the tail risk that a paper seller could not cover.",
+      "speaker": "Ali Karimian",
+      "at": "00:33:01"
+    },
+    {
+      "name": "Switch or dimmer",
+      "explanation": "Sort flexible loads by whether they have two states or many. A switch can sell a few slow products, and a dimmer can follow the grid and sell more, at the cost of handing over more control.",
+      "speaker": "Ali Karimian",
+      "at": "00:30:52"
+    }
+  ],
+  "predictions": [
+    {
+      "text": "ERCOT battery revenues will recover from their 2024 low as volatility returns with new crypto load.",
+      "speaker": "Ali Karimian",
+      "at": "00:12:41",
+      "quote": "aircut is gonna come back, especially with all the crypto assets that are being installed",
+      "deadline": null
+    },
+    {
+      "text": "PJM capacity prices will stay high for the foreseeable future, including the next three years.",
+      "speaker": "Ali Karimian",
+      "at": "00:14:47",
+      "quote": "this is going to continue for the foreseeable future",
+      "deadline": "2028-01-31"
+    },
+    {
+      "text": "Consumer groups will not succeed in bringing PJM's capacity price down, because load growth and retirements leave no spare supply.",
+      "speaker": "Ali Karimian",
+      "at": "00:25:18",
+      "quote": "We don't think if that's going to happen, mainly because with all of this load retirement loads going up",
+      "deadline": null
+    }
+  ],
+  "disagreements": [
+    {
+      "topic": "Whether battery models carry over between markets",
+      "position": "A modular platform needs only small changes for each new market, and entry time falls with every one.",
+      "against": "Quentin Scrimshire, who says Modo Energy hoped to reuse 80% of its model and found that very little transferred, even between ERCOT and California",
+      "speaker": "Ali Karimian",
+      "at": "00:10:38"
+    }
+  ],
+  "concepts": [
+    "Battery Energy Storage System",
+    "Ancillary Service",
+    "ERCOT Contingency Reserve Service",
+    "Responsive Reserve Service",
+    "Non-Spinning Reserve Service",
+    "Frequency Regulation",
+    "Real-Time Co-Optimization",
+    "Resource Adequacy",
+    "Bilateral Capacity Contract",
+    "Capacity Market",
+    "Base Residual Auction",
+    "Interconnection Queue",
+    "Load Growth",
+    "Cryptocurrency Mining Load",
+    "Controllable Load Resource",
+    "Non-Controllable Load Resource",
+    "Demand Response",
+    "Load Flexibility",
+    "Load-Serving Entity",
+    "Behind-the-Meter Storage",
+    "Optimization Agreement",
+    "Energy Affordability",
+    "Winter Storm Uri"
+  ],
+  "new_concepts": [
+    {
+      "name": "Pay-as-Bid Auction",
+      "definition": "An auction in which each winner is paid its own offer instead of the common clearing price, so bidders try to guess the highest offer that will still be accepted.",
+      "aliases": [
+        "pay as bid",
+        "paid as bid",
+        "discriminatory price auction"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Electric Reliability Council of Texas",
+      "kind": "market"
+    },
+    {
+      "name": "PJM Interconnection",
+      "kind": "market"
+    },
+    {
+      "name": "California Independent System Operator",
+      "kind": "market"
+    },
+    {
+      "name": "Southwest Power Pool",
+      "kind": "market"
+    },
+    {
+      "name": "GridBeyond",
+      "kind": "company"
+    },
+    {
+      "name": "Modo Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Key Capture Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Constellation Energy",
+      "kind": "company"
+    },
+    {
+      "name": "Ali Karimian",
+      "kind": "person"
+    },
+    {
+      "name": "Quentin Scrimshire",
+      "kind": "person"
+    },
+    {
+      "name": "ERCOT RTC+B Go-Live",
+      "kind": "event"
+    },
+    {
+      "name": "Winter Storm Uri",
+      "kind": "event"
+    }
+  ],
+  "references": [],
+  "open_questions": [
+    "Did ERCOT battery revenues recover in 2025 and 2026, and was crypto load the cause?",
+    "What did real-time co-optimization do to ERCOT ancillary prices after it began?",
+    "How large are the premiums miners earn on call options, and what loss would a storm like Uri bring?",
+    "How many batteries have entered PJM since the 2024 capacity auction?",
+    "Which feature of the 2023 to 2024 ancillary service change lowered prices, and by how much compared with new battery supply?"
+  ]
+}
