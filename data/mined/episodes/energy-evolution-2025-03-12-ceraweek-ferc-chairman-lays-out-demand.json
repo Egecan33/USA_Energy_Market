@@ -1,8 +1,8 @@
 {
   "episode_id": "energy-evolution-2025-03-12-ceraweek-ferc-chairman-lays-out-demand",
-  "one_liner": "FERC Chairman Mark Christie says US reliability is threatened by rising data center demand and the loss of dispatchable plants, and that fast-growing local transmission projects escape review of need and cost.",
+  "one_liner": "FERC Chairman Mark Christie says US reliability is threatened by rising data center demand and the loss of dispatchable plants, and that regional operators do not vet fast-growing local transmission projects for need or cost.",
   "summary": "In a short interview during CERAWeek in March 2025, FERC Chairman Mark Christie explains his agency's duties and then sets out two worries. The first is reliability. A grid must match supply and demand at every moment, and he sees both sides moving the wrong way. Demand was flat for most of his 20 years as a regulator; now data centers, which he says may use perhaps ten times more power when they run AI, push growth to rates that once looked like fantasy. Meanwhile the country is losing plants that can be scheduled, coal but also gas, many with years of useful life left, and is not building enough replacements. The reason differs by region. In areas with a regional transmission organization, one must ask whether the markets work, and he insists that capacity markets are administrative constructs, not real markets. Elsewhere the answer lies in state resource planning. He does not prejudge whether small changes or something more fundamental is needed. The second worry is cost. The host asks how to protect customers from paying for grid upgrades that mainly serve large technology companies. Christie rejects the assumption that they are the main beneficiaries but shares the concern. His rule is that a monopoly utility exists to provide reliable power at the least cost. Regional projects are generally planned well, he says, but the growth in spending over the last decade has come from local projects inside one utility's territory, and regional operators do not vet them for need or prudent cost. He links this to his dissent from FERC's 2024 transmission planning order.",
-  "why_it_matters": "The chairman of the federal regulator says in plain terms that capacity markets are administrative designs and that a large, growing part of transmission spending is not reviewed. Both point to possible policy work, though he commits to no specific action and gives no figures for either problem.",
+  "why_it_matters": "The chairman of the federal regulator says in plain terms that capacity markets are administrative designs and that regional operators do not vet the fastest-growing part of transmission spending. Both point to possible policy work, though he commits to no specific action and gives no figures for either problem.",
   "signal": 3,
   "pillars": [
     "reliability-resilience",
@@ -55,8 +55,8 @@
       "text": "The largest challenge for the US power system is reliability, as demand rises while dispatchable generation is lost, according to FERC Chairman Mark Christie in March 2025.",
       "kind": "opinion",
       "speaker": "Mark Christie",
-      "at": "00:06:25",
-      "quote": "We're not building enough new dispatchable resources",
+      "at": "00:03:12",
+      "quote": "the biggest overall challenge that we face as a country and that we face here at FERC comes under the heading of reliability",
       "concepts": [
         "Resource Adequacy",
         "Load Growth"
@@ -111,7 +111,7 @@
       "confidence": "high"
     },
     {
-      "text": "Many US generating units are retiring with years of useful, depreciable life remaining, which Christie says calls existing arrangements into question. The losses are largely coal but include natural gas.",
+      "text": "Many US generating units are retiring with years of useful, depreciable life remaining, which Christie says calls existing arrangements into question. A lot of the lost plants are coal, but natural gas plants are going as well.",
       "kind": "fact",
       "speaker": "Mark Christie",
       "at": "00:08:29",
@@ -200,7 +200,7 @@
       "at": "00:05:21"
     },
     {
-      "metric": "Transmission permit cases Christie decided as a Virginia regulator, nearly all approved",
+      "metric": "Transmission permit cases Christie decided as a Virginia regulator; he thinks he voted to approve every one",
       "value": "over 100",
       "unit": "cases",
       "as_of": null,

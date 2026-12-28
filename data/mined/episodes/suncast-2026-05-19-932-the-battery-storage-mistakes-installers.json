@@ -1,7 +1,7 @@
 {
   "episode_id": "suncast-2026-05-19-932-the-battery-storage-mistakes-installers",
   "one_liner": "Sam Buffington of battery maker Pylontech warns that virtual power plant dispatch works home batteries hard, exposing undersized wiring and unbalanced stacks that once went unnoticed.",
-  "summary": "Nico Johnson interviews Sam Buffington, business development manager at battery supplier Pylontech, about residential storage. Buffington says demand comes from weaker net metering and, more, from peak pricing: in Texas afternoons he cites a move from 15 or 20 cents a kilowatt-hour to 40 or 50. Virtual power plants are the main way homes earn from discharging then, and some share the payment with installers. He gives installers tests for a supplier: ask for the safety certificate itself and not just the data sheet, read whether the warranty is prorated, check for payment terms, and ask about failure rates, since in his experience about 1 percent of installations have a warranty event. The most useful part is technical. Lithium iron phosphate cells can rupture if charged when too cold, so outdoor units need heat, but heating can cost 30 to 40 percent of system efficiency in a day, and insulation turns the same box into an oven in summer. Wiring is the common design mistake. Undersized or badly arranged cables do little harm in a system used only for backup, but frequent hard discharge for a virtual power plant in high heat pulls cells out of balance, and the failures appear three to five years later. Looking ahead, he expects home systems to lean less on solar and more on storage as power costs rise. He says payback in parts of Texas is already about two years, helped by plans with free night power, and expects virtual power plants to compete harder for installers.",
+  "summary": "Nico Johnson interviews Sam Buffington, business development manager at battery supplier Pylontech, about residential storage. Buffington says demand comes from weaker net metering and, more, from peak pricing: in Texas afternoons he cites a move from 15 or 20 cents a kilowatt-hour to 40 or 50. Virtual power plants are the main way homes earn from discharging then, and some share the payment with installers. He gives installers tests for a supplier: ask for the safety certificate itself and not just the data sheet, read whether the warranty is prorated, check for payment terms, and ask about failure rates, since in his experience about 1 percent of installations have a warranty event. The most useful part is technical. Lithium iron phosphate cells can rupture if charged when too cold, so outdoor units need heat, but heating can cost 30 to 40 percent of system efficiency in a day, and insulation turns the same box into an oven in summer. Wiring is the common design mistake. Undersized or badly arranged cables do little harm in a system used only for backup, but frequent hard discharge for a virtual power plant in high heat pulls cells out of balance, and the failures appear three to five years later. Looking ahead, he expects home systems to lean a little less on solar, and by implication more on storage, as power costs rise. He says payback in parts of Texas is already about two years, helped by plans with free night power, and expects virtual power plants to compete harder for installers.",
   "why_it_matters": "Virtual power plant revenue and battery life are linked: a program that calls on home batteries daily also tests how they were wired, and the cost shows up years after the installer was paid. Buffington works for a battery maker, so his advice favors suppliers like his own, and his failure rate and payback figures are personal estimates without data.",
   "signal": 3,
   "pillars": [
@@ -44,7 +44,7 @@
     {
       "at": "00:14:59",
       "title": "Home systems in five years",
-      "summary": "Less weight on solar, more on storage and price arbitrage."
+      "summary": "A little less weight on solar, by implication more on storage, and price arbitrage."
     },
     {
       "at": "00:17:14",
@@ -79,7 +79,7 @@
       "confidence": "medium"
     },
     {
-      "text": "After price and supply, installers choose batteries by ease of installation: complete kits with the small parts included can save four to ten hours a job, by Buffington's estimate.",
+      "text": "Installers' choice of battery usually comes down to ease of installation and procurement, Buffington says: complete kits with the small parts included can save four to ten hours a job, by his estimate.",
       "kind": "number",
       "speaker": "Sam Buffington",
       "at": "00:03:14",
@@ -206,7 +206,7 @@
       "confidence": "low"
     },
     {
-      "text": "Buffington expects the average home system in five years to lean less on solar and more on storage, because data centers and new industry raise power costs while leaving windows of low demand.",
+      "text": "Buffington expects the average home system in five years to lean a little less on solar and, by implication, more on storage, because data centers and new industry raise power costs while leaving windows of low demand.",
       "kind": "forecast",
       "speaker": "Sam Buffington",
       "at": "00:14:59",
@@ -225,6 +225,17 @@
       "quote": "everyone just kind of understands it's a risk",
       "concepts": [],
       "confidence": "medium"
+    },
+    {
+      "text": "Getting a battery onto approved vendor lists is a long road, and Pylontech is still working on more of them. Buffington argues that installers can function without a listed supplier, at the price of somewhat lower margins and possibly no financing options.",
+      "kind": "opinion",
+      "speaker": "Sam Buffington",
+      "at": "00:05:32",
+      "quote": "The AVL side of things, that's a long road",
+      "concepts": [
+        "Behind-the-Meter Storage"
+      ],
+      "confidence": "low"
     }
   ],
   "numbers": [
@@ -299,7 +310,7 @@
   ],
   "predictions": [
     {
-      "text": "In five years the average US home energy system will rely somewhat less on solar panels and more on storage.",
+      "text": "In five years the average US home solar system will lean a little less heavily on solar than it used to.",
       "speaker": "Sam Buffington",
       "at": "00:14:59",
       "quote": "your average solar residential system is going to lean a little less heavily on solar",

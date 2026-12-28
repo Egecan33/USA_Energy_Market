@@ -1,8 +1,8 @@
 {
   "episode_id": "back-on-the-grid-2024-10-09-power-plant-retirements-and-demand-response",
   "one_liner": "Duke student Nick Sorokin doubts the Sierra Club's case for counting plants kept open for reliability in PJM's capacity auction, and argues that demand response sold in advance is close enough to a wholesale trade.",
-  "summary": "Nick Sorokin, a master's student at Duke University, works through two questions on his own and says openly that he may be wrong. The first is about reliability must-run plants, which want to retire but are paid under cost-based contracts to stay because the grid operator needs them. PJM left such plants out of its latest capacity auction. The Sierra Club complained to FERC that this raised prices artificially and made customers around Baltimore pay twice: about $830 million in fixed costs over three and a half years for two Talen Energy plants, plus the cost of buying further backup through the auction. Sorokin grants the double payment on its face but is not persuaded. A capacity market, in his view, buys future reliability and signals new construction, so a plant that has announced its exit should not be counted in it. He also concedes the weak point of that logic: supply chains and the interconnection queue take longer than the three years between auction and delivery, so the signal may not work anyway. The second question is whether demand response is a retail or a wholesale activity, which decides whether states or FERC regulate it. Using a sandwich shop as an example, he argues that a buyer who gives up a booked purchase frees supply for the next in line, so reductions sold a day ahead resemble wholesale trades. Very close to real time he sees guesswork about what would have been consumed, and room for fraud. He has not yet read the Supreme Court case that settled the issue.",
-  "why_it_matters": "The first half sets out both sides of the dispute over must-run plants in PJM in plain terms, including the double payment argument and the question of what a capacity price is for. Treat it as a student's reasoning and not as authority: the legal half is offered before reading the governing case, and the single-state description of ISOs is too simple.",
+  "summary": "Nick Sorokin, a master's student at Duke University, works through two questions on his own and says openly that he may be wrong. The first is about reliability must-run plants, which want to retire but are paid under cost-based contracts to stay because the grid operator needs them. PJM left such plants out of its latest capacity auction. The Sierra Club complained to FERC that this raised prices artificially and made customers around Baltimore pay twice: about $830 million in fixed costs over three and a half years for two Talen Energy plants, plus the cost of buying further backup through the auction. Sorokin grants the double payment on its face but is not persuaded. A capacity market, in his view, buys future reliability and signals new construction, so a plant that has announced its exit should not be counted in it. He also concedes the weak point of that logic: supply chains and the interconnection queue take longer than the three years between auction and delivery, so the signal may not work anyway. The second question is whether demand response is a retail or a wholesale activity, which decides whether states or FERC regulate it. Using a sandwich shop as an example, he argues that a buyer who gives up a booked purchase frees supply for the next in line, so reductions sold a day ahead resemble wholesale trades. Very close to real time he sees guesswork about what would have been consumed, and room for fraud. He concedes that demand response does not meet the legal definition of a wholesale trade, and he has not yet read the Supreme Court case that settled the issue.",
+  "why_it_matters": "The first half sets out both sides of the dispute over must-run plants in PJM in plain terms, including the double payment argument and the question of what a capacity price is for. Treat it as a student's reasoning and not as authority: he offers the legal half before reading the governing case.",
   "signal": 2,
   "pillars": [
     "capacity-adequacy",
@@ -66,7 +66,7 @@
       "confidence": "high"
     },
     {
-      "text": "Capacity payments exist because plants that run only a few days a year, such as oil peakers, do not earn enough from energy sales to stay open for the hours when demand is very high.",
+      "text": "Capacity payments exist because plants that run only on certain days of the year, such as oil peakers, do not earn enough from energy sales to stay open for the hours when demand is very high.",
       "kind": "mechanism",
       "speaker": "Nick Sorokin",
       "at": "00:02:10",
@@ -177,7 +177,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Sorokin thinks demand response makes less sense very close to real time, because payment rests on what someone would have consumed the next moment, a claim that is hard to check and easy to abuse.",
+      "text": "Sorokin would treat demand response as wholesale in the day-ahead market and even in 15-minute real-time intervals, but not in second-by-second trading, where payment rests on what someone would have consumed the next moment and is open to abuse.",
       "kind": "opinion",
       "speaker": "Nick Sorokin",
       "at": "00:14:16",
@@ -200,6 +200,18 @@
         "Curtailment Service Provider"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Sorokin concedes that demand response does not meet the legal definition of a wholesale trade; his argument is only that it is enough like one to be treated as wholesale when it is sold in advance.",
+      "kind": "opinion",
+      "speaker": "Nick Sorokin",
+      "at": "00:15:30",
+      "quote": "for the legal definition of what a wholesale trade is, demand response definitely isn't that",
+      "concepts": [
+        "Demand Response",
+        "Federal-State Jurisdictional Divide"
+      ],
+      "confidence": "low"
     }
   ],
   "numbers": [
@@ -225,7 +237,7 @@
   "mental_models": [
     {
       "name": "The sandwich queue",
-      "explanation": "If buyer 100 gives up a sandwich already on order, buyer 101 can have it and nobody has to pay the next, more expensive maker. A booked purchase given up in advance does the work of new supply.",
+      "explanation": "If buyer 100 gives up a sandwich already on order, buyer 101 can have it and nobody has to pay the next maker in line. A booked purchase given up in advance does the work of new supply.",
       "speaker": "Nick Sorokin",
       "at": "00:10:54"
     },
@@ -313,6 +325,7 @@
     "How much would PJM's capacity price have changed if the Baltimore area must-run plants had been counted as supply?",
     "Should a must-run plant's megawatts lower the amount PJM buys, even if the plant cannot set the price?",
     "How should a market prove what a customer would have used, when reductions are sold close to real time?",
-    "What payment would make a coal plant that has announced retirement reverse its decision?"
+    "What payment would make a coal plant that has announced retirement reverse its decision?",
+    "Sorokin describes RTOs as multi-state and ISOs as single-state operators. Does that distinction hold for every US operator?"
   ]
 }

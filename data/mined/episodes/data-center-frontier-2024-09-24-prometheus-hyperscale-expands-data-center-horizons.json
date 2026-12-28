@@ -1,6 +1,6 @@
 {
   "episode_id": "data-center-frontier-2024-09-24-prometheus-hyperscale-expands-data-center-horizons",
-  "one_liner": "Prometheus Hyperscale's founders describe a 1 GW Wyoming campus built up in stages: utility supply first, then contracted distributed generation and gas engines on their own ranch, and Oklo reactors only when the land runs out.",
+  "one_liner": "Prometheus Hyperscale's CEO describes a 1 GW Wyoming campus powered in stages: utility supply, then contracted distributed generation, then solar backed by gas engines on the ranch, and Oklo reactors only when the land runs out.",
   "summary": "Matt Vincent interviews three people behind Prometheus Hyperscale, the renamed and enlarged Wyoming Hyperscale project near Evanston: CEO Trenton Thornock, president Trevor Neilson and cooling engineer John Gross. Thornock tells how the site was chosen. A data center needs a lot of power and long-haul fiber, and an earlier plan was dropped because the fiber there was only metro grade. His family's ranch had several long-haul routes, nearby wind farms and a gas pipeline network. The first plan was 120 MW, which some in the industry thought too large at the time. Neilson, a climate investor, says his job is to explain the project's sustainability and investment case. Gross says a colocation building must support several cooling methods side by side, because chip makers see only 18 months to two years ahead while a data center is a 15 to 20 year asset. On power, Thornock lays out a sequence. The utility supplies the base, a signed 140 MW take-or-pay contract with a distributed generation developer comes next, and another 860 MW could be built on the ranch with solar and gas engines as backup. When the land is used up the campus would turn to Oklo's small reactors. He notes that TerraPower is the first mover in Wyoming and that a 2020 state law streamlined permits at state level but not at the Nuclear Regulatory Commission. He warns that distributed generation projects take five to seven years, so companies that turn to them now should not expect relief before 2030. The conversation is friendly and promotional, and nobody tests the claims on cost, customers or financing.",
   "why_it_matters": "It shows how a landowner who is new to data center development planned to assemble a gigawatt in 2024: control land, contract power in layers and treat nuclear as the last step. The guests are selling the project to investors, so the useful parts are the siting checks and the lead times, not the claims about demand or sustainability.",
   "signal": 2,
@@ -162,7 +162,7 @@
       "confidence": "medium"
     },
     {
-      "text": "The planned gigawatt comes in layers: utility supply as the base, a 140 MW distributed generation contract, up to 860 MW more on 4,000 of the ranch's 12,000 acres with gas reciprocating engines as backup, and Oklo reactors once that land is used.",
+      "text": "The planned gigawatt comes in layers: utility supply as the base, a 140 MW distributed generation contract, up to 860 MW more on 4,000 of the ranch's 12,000 acres from solar with gas reciprocating engines as backup, and Oklo reactors once that land is used.",
       "kind": "fact",
       "speaker": "Trenton Thornock",
       "at": "00:20:30",
@@ -317,7 +317,7 @@
   "mental_models": [
     {
       "name": "Power, then fiber, then water",
-      "explanation": "Screen a data center site in order: confirm the power, confirm long-haul fiber, then confirm that local water supports the cooling design. Failing an early test ends the review before money goes into land.",
+      "explanation": "Screen a data center site in order: confirm the power, then confirm long-haul fiber, and only then move forward. Thornock also checks that the local aquifer can support the cooling design; placing water third is the note writer's ordering.",
       "speaker": "Trenton Thornock",
       "at": "00:24:57"
     },

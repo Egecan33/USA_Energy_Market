@@ -1,7 +1,7 @@
 {
   "episode_id": "in-basin-observations-2026-05-24-episode-64-jason-downie-on-ai",
   "one_liner": "Tailwater Capital's Jason Downie says US gas demand has shifted from supply push to contracted demand pull, led by LNG and AI, and that small on-site power looks like work midstream teams already do.",
-  "summary": "Bill Austin of Daniel Energy Partners talks with Jason Downie, co-founder of the private equity firm Tailwater Capital, in a conversation recorded at the end of April 2026. Downie first explains the firm's model: it owns non-operated stakes in wells to get real production data, then uses that data to judge midstream investments without competing with its customers. He argues that investors who left the industry around COVID still underrate how capital intensive and complex it is, and that management pay tied to cash returns rather than reserve growth has made producers slow to add rigs even at high prices. Longer laterals explain much of why output grows with flat rig counts, and he thinks inventory is larger than people assume, though lower-tier rock needs sustained prices. On gas, he separates the old Permian pattern, where drilling pushes gas into a constrained market, from new demand that pulls it. He sees LNG export demand rising from about 17 to 18 Bcf/d to about 27 on projects already decided, with reshoring and electrification adding 5 to 6 Bcf/d each, and calls AI demand understated on top of that. Data centers should build their own power so they do not bid against households, and units of about 16 MW resemble the large compressors midstream crews already install. Local opposition worries him, because blocking supply now raises prices later. He expects some oil and gas buying to move permanently from the Strait of Hormuz to the US. Private ownership, he says, suits greenfield projects better than quarterly reporting. His main worry is a Middle East crisis that lasts into the third quarter and slows the economy.",
+  "summary": "Bill Austin of Daniel Energy Partners talks with Jason Downie, co-founder of the private equity firm Tailwater Capital, in a conversation recorded at the end of April 2026. Downie first explains the firm's model: it owns non-operated stakes in wells to get real production data, then uses that data to judge midstream investments without competing with its customers. He argues that investors who left the industry around COVID still underrate how capital intensive and complex it is, and that management pay tied to cash returns rather than reserve growth has made producers slow to add rigs even at high prices. Longer laterals explain much of why output grows with flat rig counts, and he thinks inventory is larger than people assume, though lower-tier rock needs sustained prices. On gas, he separates the old Permian pattern, where drilling pushes gas into a constrained market, from new demand that pulls it. He sees LNG export demand rising from about 17 to 18 Bcf/d to about 27 on projects already decided, with reshoring and electrification adding 5 to 6 Bcf/d each, and calls AI demand understated on top of that. Data centers should build their own power so they do not bid against households, and units of about 16 MW resemble the large compressors midstream crews already install. Local opposition worries him, and he and the host agree that blocking supply now raises prices later. He expects some oil and gas buying to move permanently from the Strait of Hormuz to the US. Private ownership, he says, suits greenfield projects better than quarterly reporting. His main worry is a Middle East crisis that lasts into the third quarter and slows the economy.",
   "why_it_matters": "It shows how a mid-sized private equity investor sizes the gas demand case and where it is putting money: last-mile gas delivery, on-site power and LNG logistics. The demand figures are his firm's rounded estimates or recalled research, and Tailwater owns businesses that gain from each trend while raising three funds at once, so they are best read as an investor's thesis.",
   "signal": 3,
   "pillars": [
@@ -237,7 +237,7 @@
       "confidence": "medium"
     },
     {
-      "text": "AI companies should build their own generation, as in the pledge some signed with President Trump, because they are insensitive to power prices and would otherwise outbid households, for whom 7 against 25 cents per kWh matters a great deal.",
+      "text": "AI companies should build their own generation, as in the pledge some signed with President Trump, because they are not sensitive to power prices: by Downie's unsourced figures they sell computing for about $3.50 per kWh of power that costs about 14 cents from the grid. Households, for whom 7 against 25 cents per kWh matters a great deal, should not have to compete with them.",
       "kind": "opinion",
       "speaker": "Jason Downie",
       "at": "00:28:50",
@@ -250,7 +250,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Small on-site gas units of about 16 MW resemble the large compressors that midstream teams already install, so pipeline companies with gas supply can move into data center power without learning a new trade.",
+      "text": "Small on-site gas units of about 16 MW resemble the large compressors that Tailwater's midstream teams already install, so Downie says it is not a stretch for them to move into on-site power, where the firm is already investing.",
       "kind": "opinion",
       "speaker": "Jason Downie",
       "at": "00:29:52",
@@ -262,11 +262,11 @@
       "confidence": "medium"
     },
     {
-      "text": "Data centers are meeting the same local opposition as nuclear plants, over water use and power prices, and blocking new supply only raises power prices later.",
+      "text": "Data centers are meeting the same local opposition as nuclear plants, over water use and power prices. Downie and host Bill Austin agree that blocking new supply only raises power prices later; the transcript does not label who says it first.",
       "kind": "opinion",
       "speaker": "Jason Downie",
-      "at": "00:32:09",
-      "quote": "if you're gonna put blockades in front of that it only increases the price of power at a later date",
+      "at": "00:30:54",
+      "quote": "They're getting the not in my backyard the NIMBY that nuclear is getting",
       "concepts": [
         "Data Center Community Opposition",
         "Energy Affordability"
@@ -427,6 +427,24 @@
       "at": "00:29:52"
     },
     {
+      "metric": "AI computing sales per kWh of power used, low end, as recalled",
+      "value": "3.50",
+      "unit": "$/kWh",
+      "as_of": "2026-04",
+      "region": null,
+      "speaker": "Jason Downie",
+      "at": "00:28:50"
+    },
+    {
+      "metric": "Grid power price set against AI computing sales, as recalled",
+      "value": "14",
+      "unit": "cents/kWh",
+      "as_of": "2026-04",
+      "region": null,
+      "speaker": "Jason Downie",
+      "at": "00:28:50"
+    },
+    {
       "metric": "Geopolitical risk premium in oil at $80 to $85",
       "value": "10 to 12",
       "unit": "$/bbl",
@@ -439,7 +457,7 @@
   "mental_models": [
     {
       "name": "Full immersion",
-      "explanation": "Own small positions along the whole value chain, from wells to pipelines to byproducts, so that second and third order links show where the next bottleneck will be before it is obvious.",
+      "explanation": "Understand the whole value chain, from wells to pipelines to byproducts, because second and third order links show where the next opportunity will be before it is obvious.",
       "speaker": "Jason Downie",
       "at": "00:05:35"
     },

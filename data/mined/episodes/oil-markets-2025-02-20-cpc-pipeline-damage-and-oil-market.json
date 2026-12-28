@@ -2,7 +2,7 @@
   "episode_id": "oil-markets-2025-02-20-cpc-pipeline-damage-and-oil-market",
   "one_liner": "Platts reporters say the first direct drone strike on the CPC route could cut Kazakhstan's main export flow by about 30% for up to two months, yet a weak Mediterranean sweet crude market barely reacted at first.",
   "summary": "Joel Hanley hosts three Platts colleagues days after drones hit the Kropotkinskaya pumping station in southern Russia on February 17, 2025. Nick Coleman explains why it matters. The Caspian Pipeline Consortium route carries close to 1.5 million barrels a day, about 80% of Kazakh output, over 1,500 kilometers to Novorossiysk on the Black Sea, and the crude is not under sanctions. Russian authorities blame Ukraine, though he notes there is no independent proof. Flows are expected to fall by about 30%, and Transneft says repairs could take one and a half to two months, with port storage as a short buffer. Luke Stuart reports that traders were not alarmed. The Mediterranean sweet market was already depressed by refinery outages, more CPC supply and competing US crude, and Platts had assessed CPC Blend at $4 a barrel below Dated Brent on February 13, the widest discount since March 2023. That discount had reopened sales to Asia. Elza Turner covers a rise in attacks on Russian refineries, tank farms and pipelines since January. Volgograd, Ryazan and Saratov stopped and were at various stages of restart, but Russia is limiting news of damage, so gasoline prices swing on rumors, and she expects an export ban to return if shortages threaten. Coleman reviews the alternatives for Kazakh crude: a pipeline to China, the Transneft system with its sanctions problems, or small tankers across the shallow Caspian to Baku. All are possible and none is good. The open question is whether this is a blip or the start of a trend.",
-  "why_it_matters": "It shows how one export route through a country at war ties Kazakhstan's oil, and Europe's sweet crude supply, to the conflict. It also shows that the price effect of an outage depends on the state of the market it hits: ample sweet crude and storage muted the first reaction. The views come from Platts, which assesses the prices it discusses, and were recorded within days of the strike, so the outage figures are early estimates.",
+  "why_it_matters": "It shows how one export route through a country at war ties Kazakhstan's oil, and Europe's sweet crude supply, to the conflict. The first price reaction was muted: traders wanted to see how much flow would be lost and for how long, and port storage delays the effect. That an oversupplied sweet market also softened the reaction is our inference. The views come from Platts, which assesses the prices it discusses, and were recorded within days of the strike, so the outage figures are early estimates.",
   "signal": 3,
   "pillars": [
     "oil-refined-products",
@@ -104,7 +104,7 @@
       "confidence": "high"
     },
     {
-      "text": "Kazakh CPC Blend is not under sanctions although it moves through Russia, so buyers avoid the complications of Russian Urals crude, which also differs in quality.",
+      "text": "Kazakh CPC Blend is not under sanctions although it moves through Russia, so it carries far fewer complications than Russian Urals crude, which also differs in quality.",
       "kind": "fact",
       "speaker": "Nick Coleman",
       "at": "00:02:06",
@@ -139,6 +139,19 @@
         "Crude Oil Differential"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "In February 2025 several light sweet crude grades held no premium over heavy sour grades, which Hanley links to the OPEC situation and to sanctions pressure on Russia.",
+      "kind": "opinion",
+      "speaker": "Joel Hanley",
+      "at": "00:05:20",
+      "quote": "absolutely not at a premium to to heavy sour grades given the OPEC situation",
+      "concepts": [
+        "Crude Oil Differential",
+        "Sour Crude Oil",
+        "Sweet Crude Oil"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Platts assessed CPC Blend at a $4 a barrel discount to Dated Brent on February 13, 2025, four days before the strike, the steepest discount since March 2023.",
@@ -331,7 +344,7 @@
   "mental_models": [
     {
       "name": "The same outage in a long or a short market",
-      "explanation": "The price effect of lost supply depends on the market it hits. With refineries down, sweet crude plentiful and tanks at the port, a 30% cut in a big grade first draws a wait-and-see response.",
+      "explanation": "Hanley points out that a loss of about 30% falls into a market where several light sweet grades hold no premium over heavy sour ones, so an outage has to be read together with the market it hits. That the surplus muted the reaction is our inference; Stuart's reasons for the wait-and-see mood were port storage and doubt about the size and length of the loss.",
       "speaker": "Joel Hanley",
       "at": "00:05:20"
     },
@@ -367,7 +380,8 @@
     "Working Storage Capacity",
     "Refinery Turnaround",
     "Refinery Utilization",
-    "Export Arbitrage"
+    "Export Arbitrage",
+    "Sour Crude Oil"
   ],
   "new_concepts": [
     {

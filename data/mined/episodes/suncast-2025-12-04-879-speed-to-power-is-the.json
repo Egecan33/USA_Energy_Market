@@ -1,7 +1,7 @@
 {
   "episode_id": "suncast-2025-12-04-879-speed-to-power-is-the",
   "one_liner": "A grid engineering firm's growth chief says data centers now put speed first: where the grid cannot serve them they build onsite microgrids, which should be designed from the start to connect to the grid later.",
-  "summary": "Nico Johnson talks on a live stage with Hugo Mena, chief growth officer of Electric Power Engineers (EPE), a consultancy that sells interconnection and grid design work to developers, utilities and data centers. Mena says speed to power is what sets data center companies apart today. His firm's approach has three steps. First find the location where the utility can connect the load with the least effect on the system. If the grid can supply only part of the need, add generation behind the meter. If there is no capacity, pair the data center with generation developers and build an isolated microgrid, which may connect to the grid three to five years later.\n\nJohnson worries that fast builders will create assets that cannot be financed or connected later. Mena accepts that this could happen but expects most large users to want a grid connection in the long run, so EPE designs isolated systems to FERC, NERC and system operator requirements from the start. He explains his phrase best available electron: it may be neither the cleanest nor the cheapest, but the one that can be online first, combined with others to run around the clock. Storage is quicker to build than gas plants, gas is needed, and nuclear is still at pilot stage for the next three to five years.\n\nHis advice is to developers to use tax incentives now but plan for 2029 and later, to utilities to get more from existing lines while building new ones, and to investors to fund wind, solar and storage while preparing for a market without credits.",
+  "summary": "Nico Johnson talks on a live stage with Hugo Mena, chief growth officer of Electric Power Engineers (EPE), a consultancy that sells interconnection and grid design work to developers, utilities and data centers. Mena says speed to power is what sets data center companies apart today. His firm's approach has three steps. First find the location where the utility can connect the load with the least effect on the system. If the grid can supply only part of the need, add generation behind the meter. If there is no capacity, pair the data center with generation developers and build an isolated microgrid, which may connect to the grid three to five years later.\n\nJohnson worries that fast builders will create assets that cannot be financed or connected later. Mena accepts that this could happen but believes that data centers in a hurry still aim for a grid connection in the long run, so EPE designs isolated systems to FERC, NERC and system operator requirements from the start. He explains his phrase best available electron: it may be neither the cleanest nor the cheapest, but the one that can be online first, combined with others to run around the clock. Storage is quicker to build than gas plants, gas is needed, and nuclear is still at pilot stage for the next three to five years.\n\nHis advice is to developers to use tax incentives now but plan for 2029 and later, to utilities to get more from existing lines while building new ones, and to investors to fund wind, solar and storage while preparing for a market without credits.",
   "why_it_matters": "The order of steps is a compact picture of how large loads are being served in late 2025, and the point about designing for later connection is a practical one for lenders. It is a short, sponsored stage talk by a consultant whose firm sells this service, with no project data, prices or named cases.",
   "signal": 2,
   "pillars": [
@@ -190,6 +190,15 @@
         "Grid-Enhancing Technology"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Mena advises companies that scale energy projects to spread their portfolio across regions to find the best ones. He credits his own firm's growth to diversified services and client types, which carried it through ups and downs in single industries.",
+      "kind": "opinion",
+      "speaker": "Hugo Mena",
+      "at": "00:14:15",
+      "quote": "think about the different regions that you can play, diversify your portfolio",
+      "concepts": [],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -198,7 +207,7 @@
       "value": "3 to 5",
       "unit": "years",
       "as_of": "2025",
-      "region": "United States",
+      "region": null,
       "speaker": "Hugo Mena",
       "at": "00:02:05"
     },
@@ -215,20 +224,20 @@
   "mental_models": [
     {
       "name": "Best available electron",
-      "explanation": "When a customer values time most, rank supply options by how soon they can deliver, then blend them for round-the-clock output. Cost and carbon become second-order criteria until the load is served.",
+      "explanation": "When a customer values time most, rank supply options by how soon they can deliver, then blend them for round-the-clock output. The result may be neither the cleanest nor the cheapest source.",
       "speaker": "Hugo Mena",
       "at": "00:05:25"
     },
     {
       "name": "Build isolated, design connected",
-      "explanation": "Treat an off-grid system as a first phase. Meeting grid rules at the design stage keeps the option of connecting later and avoids an asset that no operator will accept.",
+      "explanation": "Treat an off-grid system as a first phase. Meeting grid rules at the design stage keeps the option of connecting later, which Mena says would give the data center a more resilient power supply.",
       "speaker": "Hugo Mena",
       "at": "00:04:15"
     }
   ],
   "predictions": [
     {
-      "text": "Nuclear pilot projects will be installed in the US in the three to five years after late 2025.",
+      "text": "Nuclear pilot projects will be installed in the three to five years after late 2025.",
       "speaker": "Hugo Mena",
       "at": "00:06:28",
       "quote": "projects that are gonna be installed in the next, let's say, three to five years",

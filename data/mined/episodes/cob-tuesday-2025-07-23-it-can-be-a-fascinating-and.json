@@ -1,7 +1,7 @@
 {
   "episode_id": "cob-tuesday-2025-07-23-it-can-be-a-fascinating-and",
   "one_liner": "Nuclear advocate Isabelle Boemeke says US public opinion on nuclear is near its recorded high, so the work now lies with the industry: financing, project management and cost control, starting with large reactors that exist today.",
-  "summary": "Isabelle Boemeke, a former fashion model who promotes nuclear power on social media as Isodope and has a book, Rad Future, coming out in August 2025, talks about how opinion on nuclear changed within a few years. She sees a generational split: older opponents tied nuclear power to the bomb and the anti-establishment politics of the 1970s, while younger people grew up with climate change as the main fear and carry less baggage. She expected strong protest over keeping Diablo Canyon open and restarting Three Mile Island and saw hardly any. Support still differs by sex, by up to 32 points in the US, which she links, with caution, to risk perception, to nuclear's image as a top-down technology and to how technically it is presented. Her advice is to simplify, use everyday comparisons and let people see the plants and the waste handling, as at Finland's Onkalo repository. She lists what could stop the revival: a major accident, or a political change that ends subsidies, which she says would kill the industry because nuclear is still expensive in the US. Brett Rampal asks what is missing now that support, funding and hyperscaler interest are there. She answers that financing over 30 to 40 years is unsolved and that the industry must manage projects and costs better. She wants large reactors built now, because small modular reactors cannot yet be bought. She also draws a parallel with AI, which the public met through chatbots rather than through a disaster. Michael Bradley opens with markets, including the July 2025 PJM capacity auction result.",
+  "summary": "Isabelle Boemeke, a former fashion model who promotes nuclear power on social media as Isodope and has a book, Rad Future, coming out in August 2025, talks about how opinion on nuclear changed within a few years. She sees a generational split: older opponents tied nuclear power to the bomb and the anti-establishment politics of the 1970s, while younger people grew up with climate change as the main fear and carry less baggage. She expected strong protest over keeping Diablo Canyon open, for which she led a grassroots campaign, and over restarting Three Mile Island, and saw hardly any. Support still differs by sex, by up to 32 points in the US, which she links, with caution, to risk perception, to nuclear's image as a top-down technology and to how technically it is presented. Her advice is to simplify, use everyday comparisons and let people see the plants and the waste handling, as at Finland's Onkalo repository. She lists what could stop the revival: a major accident, or a political change that ends subsidies, which she says would kill the industry because nuclear is still expensive in the US. Brett Rampal asks what is missing now that support, funding and hyperscaler interest are there. She answers that financing over 30 to 40 years is unsolved and that the industry must manage projects and costs better. She wants large reactors built now, because small modular reactors cannot yet be bought. She also draws a parallel with AI, which the public met through chatbots rather than through a disaster. Michael Bradley opens with markets, including the July 2025 PJM capacity auction result.",
   "why_it_matters": "It is a useful record of nuclear sentiment in mid 2025 from someone who worked on persuasion rather than engineering, and it states clearly that public acceptance is no longer her main worry while cost and delivery are. She is an advocate and author, not a neutral analyst, and the episode offers no cost figures for the large reactors she wants built.",
   "signal": 2,
   "pillars": [
@@ -71,7 +71,7 @@
   ],
   "claims": [
     {
-      "text": "PJM's July 2025 capacity auction cleared at about $330/MW-day against about $270 a year earlier, and total cost rose about 10%, from $14.7 billion to $16.1 billion.",
+      "text": "PJM's July 2025 capacity auction cleared at about $330 a megawatt against about $270 a year earlier (Bradley names no time unit), and total cost rose about 10%, from $14.7 billion to $16.1 billion.",
       "kind": "number",
       "speaker": "Michael Bradley",
       "at": "00:03:14",
@@ -115,7 +115,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Extending Diablo Canyon to 2030 and planning to reopen Three Mile Island caused barely any outrage, which surprised Boemeke and which she takes as proof of a change in public opinion.",
+      "text": "Extending Diablo Canyon to 2030 and planning to reopen Three Mile Island caused barely any outrage, which surprised Boemeke, who led a grassroots campaign to save Diablo Canyon, and which she takes as proof of a change in public opinion.",
       "kind": "opinion",
       "speaker": "Isabelle Boemeke",
       "at": "00:10:10",
@@ -216,7 +216,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Small modular reactors were not commercially available in July 2025, so Boemeke argues for building large reactors now while startups prove prototypes at Idaho National Laboratory or on other federal land.",
+      "text": "Small modular reactors were not commercially available in July 2025, so Boemeke argues for building large reactors now while startups prove prototypes at Idaho National Laboratory or on other federal land. She thinks President Trump ordered 10 large reactors to be built.",
       "kind": "opinion",
       "speaker": "Isabelle Boemeke",
       "at": "00:37:54",
@@ -308,7 +308,7 @@
     {
       "metric": "PJM capacity clearing price, July 2025 auction",
       "value": "around 330",
-      "unit": "$/MW-day",
+      "unit": "$/MW as spoken, no time unit given",
       "as_of": "2025-07",
       "region": "PJM",
       "speaker": "Michael Bradley",
@@ -317,7 +317,7 @@
     {
       "metric": "PJM capacity clearing price, 2024 auction",
       "value": "around 269 to 270",
-      "unit": "$/MW-day",
+      "unit": "$/MW as spoken, no time unit given",
       "as_of": "2024-07",
       "region": "PJM",
       "speaker": "Michael Bradley",
@@ -358,6 +358,15 @@
       "region": "France",
       "speaker": "Isabelle Boemeke",
       "at": "00:23:24"
+    },
+    {
+      "metric": "Large reactors President Trump ordered to be built, as Boemeke recalls",
+      "value": "10",
+      "unit": "reactors",
+      "as_of": "2025",
+      "region": "United States",
+      "speaker": "Isabelle Boemeke",
+      "at": "00:37:54"
     }
   ],
   "mental_models": [

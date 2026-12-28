@@ -1,7 +1,7 @@
 {
   "episode_id": "interchange-recharged-2025-07-01-the-oil-and-gas-majors-are",
   "one_liner": "Oil majors cut low-carbon spending to about 10 to 20% of budgets; Tom Ellacott and Ben Dell say pace, integration and a low place on the cost curve separate strategies that last from damaging flip-flops.",
-  "summary": "Host Sylvia Leyva Martinez asks why oil majors are retreating from renewables. Tom Ellacott of Wood Mackenzie starts with cash. Shareholders of a mature sector want returns, so about half of the majors' operating cash flow goes to dividends and buybacks, which caps investment. BP and Equinor had guided to half of their budgets for low carbon by 2030; the average for the majors is now about 10 to 20%, with TotalEnergies, Eni and Repsol as outliers. Ben Dell of Kimmeridge, which invests in gas, LNG and alternative energy, says every dollar must earn a competitive return and calls hydrogen the most value-destructive area. He sees gas as a growth fuel for 20 to 30 years and thinks the cheapest reliable system pairs solar and wind with small batteries and gas plants. Ellacott holds up TotalEnergies as the test case: $20 billion invested over five years, a 10% return on capital, and growth in oil and gas at the same time, while BP planned to cut output by 40% and later admitted it went too far too fast. Dell adds Shell's LNG and trading business as another success. Both favor integration and assets low on the cost curve, and Dell warns that a position created by subsidies is a policy risk. He calls the Inflation Reduction Act one of the greatest misallocations of capital in history. On demand, he expects tech and energy to converge as tech reinvests more and energy less, perhaps with a tech company owning gas assets within ten years. He closes by noting that US oil output is slowing, with no new oil play found in about a decade.",
+  "summary": "Host Sylvia Leyva Martinez asks why oil majors are retreating from renewables. Tom Ellacott of Wood Mackenzie starts with cash. Shareholders of a mature sector want returns, so about half of the majors' operating cash flow goes to dividends and buybacks, which caps investment. BP and Equinor had guided to half of their budgets for low carbon by 2030; the average for the majors is now about 10 to 20%, with TotalEnergies, Eni and Repsol as outliers. Ben Dell of Kimmeridge, which invests in gas, LNG and alternative energy, says every dollar must earn a competitive return and calls hydrogen one of the most value-destructive areas. He sees gas as a growth fuel for 20 to 30 years and thinks the cheapest reliable system pairs solar and wind with small batteries and gas plants. Ellacott holds up TotalEnergies as the test case: $20 billion invested over five years, a 10% return on capital, and growth in oil and gas at the same time, while BP planned to cut output by 40% and later admitted it went too far too fast. Dell adds Shell's LNG and trading business as another success. Both favor integration and assets low on the cost curve, and Dell warns that a position created by subsidies is a policy risk. He calls the Inflation Reduction Act one of the greatest misallocations of capital in history. On demand, he expects tech and energy to converge as tech reinvests more and energy less, perhaps with a tech company owning gas assets within ten years. He closes by noting that US oil output is slowing, with no new oil play found in about a decade.",
   "why_it_matters": "It gives a checklist for judging any energy company's low-carbon plan: the pace of entry, the existing cash engine behind it, integration along the chain, and whether low costs come from the asset or from policy. The TotalEnergies figures show what a working integrated power business must deliver to match upstream returns. Dell's case for gas fits his firm's own investments, and the show belongs to Wood Mackenzie, Ellacott's employer.",
   "signal": 3,
   "pillars": [
@@ -150,13 +150,24 @@
       "confidence": "high"
     },
     {
-      "text": "Placing renewables in a subsidiary or joint venture can improve capital allocation, reveal the value of the portfolio and draw money from specialist investors; BP announced such a venture for offshore wind.",
+      "text": "Placing renewables in subsidiary companies can improve capital allocation, reveal the value of the portfolio and draw money from specialist investors; Ellacott also points to a strategic venture BP announced for offshore wind.",
       "kind": "mechanism",
       "speaker": "Tom Ellacott",
       "at": "00:13:37",
       "quote": "you should be able to attract capital from more specialist capital providers",
       "concepts": [
         "Asset Recycling"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Ben Dell says nobody has yet managed to decouple GDP growth from growth in energy consumption, and he expects AI to tighten that link; he sees stalled growth in Europe as the effect of higher power prices.",
+      "kind": "opinion",
+      "speaker": "Ben Dell",
+      "at": "00:17:58",
+      "quote": "nobody has yet managed to do is decouple GDP growth from energy consumption growth",
+      "concepts": [
+        "Load Growth"
       ],
       "confidence": "medium"
     },
@@ -398,7 +409,7 @@
     },
     {
       "name": "Integration as a margin hedge",
-      "explanation": "When you cannot know which stage of a chain will earn the margin in a given year, owning several stages captures it wherever it appears. Dell applies this to gas wells and LNG; TotalEnergies applies the same logic to power.",
+      "explanation": "When you cannot know which stage of a chain will earn the margin in a given year, owning several stages captures it wherever it appears. Dell applies this to gas wells and LNG.",
       "speaker": "Ben Dell",
       "at": "00:32:11"
     },
@@ -459,7 +470,8 @@
     "Investment Tax Credit",
     "Production Tax Credit",
     "LNG Netback",
-    "Tight Oil"
+    "Tight Oil",
+    "Load Growth"
   ],
   "new_concepts": [
     {

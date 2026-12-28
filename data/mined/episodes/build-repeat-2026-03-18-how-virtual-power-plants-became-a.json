@@ -1,8 +1,8 @@
 {
   "episode_id": "build-repeat-2026-03-18-how-virtual-power-plants-became-a",
   "one_liner": "Voltus president Matt Plante says the capacity crunch turned demand response from an emergency tool into a daily one, names closed states as a remaining barrier, and argues that data centers should not be forced to flex.",
-  "summary": "James McWalter of Paces brings Matt Plante, president of the aggregator Voltus, back after a 2021 interview. Plante's main evidence that virtual power plants are now mainstream is his own dispatch record: a grid operator has called on Voltus every day since April 20, 2024. The causes differ by region. In SPP it is wind output that misses its forecast; in New York it was Winter Storm Fern, which brought six straight days of calls in a program that usually sees one or two a year. He says FERC Order 2222 has not made participation easier, but that operators short of capacity have changed rules on their own, so home thermostats now provide ancillary services in PJM. Batteries behind the meter have started to pay as their cost fell, energy and capacity prices rose and some states added incentives. He calls entry into the business easy and scale hard, and concedes that aggregators differ in performance far more than power plants do. On data centers, he says targets of 5 to 10 percent flexibility are aspirational but technically possible, and he opposes forcing any load to be flexible; McWalter adds that pressure would push large users toward generation behind the meter. The remaining barrier Plante stresses is states that bar third-party demand response, which he puts down to a history of utility monopoly. McWalter supplies the developer's view: studies for a large load can finish in six to nine months while the substation work takes four years, so existing assets will have to stretch further.",
-  "why_it_matters": "Daily dispatch is a better test of demand response than enrolled megawatts, and the SPP and New York examples show two different needs it serves: balancing and long cold spells. Plante sells this service and gives no totals for megawatts or delivery rates, so the performance claims are the company's own. The state-by-state access question is where the next supply could come from.",
+  "summary": "James McWalter of Paces brings Matt Plante, president of the aggregator Voltus, back after a 2021 interview. Plante's main evidence that virtual power plants are now mainstream is his own dispatch record: a grid operator has called on Voltus every day since April 20, 2024. The causes differ by region. In SPP it is wind output that misses its forecast; in New York it was Winter Storm Fern, which brought six straight days of calls in a program that usually sees one or two a year. He says FERC Order 2222 has not made participation easier, but that operators short of capacity have changed rules on their own, so home thermostats now provide ancillary services in PJM. Batteries behind the meter have started to pay as their cost fell, energy and capacity prices rose and some states added incentives. He calls entry into the business easy and scale hard, and concedes that aggregators differ in performance more than power plants do. On data centers, he says targets of 5 to 10 percent flexibility are aspirational but technically possible, and he opposes forcing any load to be flexible; McWalter adds that pressure would push large users toward generation behind the meter. The remaining barrier Plante stresses is states that bar third-party demand response, which he puts down to a history of utility monopoly. McWalter supplies the developer's view: studies for a large load can finish in six to nine months while the substation work takes four years, so existing assets will have to stretch further.",
+  "why_it_matters": "Daily dispatch shows demand response in regular use, and the SPP and New York examples show two different needs it serves: balancing wind forecast errors and getting through a winter storm. Plante sells this service and gives no totals for megawatts or delivery rates, so the performance claims are the company's own. The state-by-state access question is where the next supply could come from.",
   "signal": 3,
   "pillars": [
     "storage-flexibility",
@@ -167,7 +167,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Demand response aggregators vary in how well they deliver far more than power plants do, which Plante gives as one reason some grid operators remain skeptical.",
+      "text": "Demand response aggregators vary more in how well they deliver than power plants do, which Plante gives as one reason some grid operators remain skeptical.",
       "kind": "mechanism",
       "speaker": "Matt Plante",
       "at": "00:10:47",
@@ -394,7 +394,7 @@
     },
     {
       "name": "Dispatch frequency as proof",
-      "explanation": "Judge a flexible resource by how often operators choose to call it, not by how much is enrolled. Daily use in ordinary conditions shows it has become part of operations.",
+      "explanation": "Plante's favorite statistic is that operators have dispatched Voltus every day, which he takes as a sign that these assets moved from emergency use to standard operating procedure.",
       "speaker": "Matt Plante",
       "at": "00:10:47"
     }

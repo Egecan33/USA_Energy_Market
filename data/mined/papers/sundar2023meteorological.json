@@ -60,7 +60,7 @@
       "concepts": ["Capacity Expansion Model", "Battery Energy Storage System"]
     },
     {
-      "text": "The weather year used changes the fleet that a planning model builds. At 60% renewables, solar capacity ranges from 27 GW with 2017 weather to 70 GW with 2019 weather, storage from 7 GW (2019) to 19 GW (2018), and gas combined-cycle from 35 GW to 45 GW.",
+      "text": "The weather year used changes the fleet that a planning model builds, above all its solar and storage. At 60% renewables, solar capacity ranges from 27 GW with 2017 weather to 70 GW with 2019 weather, and storage from 7 GW (2019) to 19 GW (2018). The authors say gas combined-cycle (35 to 45 GW) and wind (95 to 116 GW) do not differ significantly between years.",
       "kind": "number",
       "page": 4,
       "quote": "across weather years, e.g., ranging from 27 GW in 2017 to 70 GW in",
@@ -139,7 +139,7 @@
   "implications": [
     "Miner's inference: adequacy studies for the West should check that their stress periods include regional high-pressure patterns, not only the highest load hours.",
     "Miner's inference: imports are a weaker hedge when the same pattern covers the whole region, since any risk hours in other WECC regions coincided with those in CAMX in all but one modeled scenario.",
-    "Miner's inference: results from a planning model run on one weather year deserve caution, given how far solar, storage and gas capacity moved between years here."
+    "Miner's inference: results from a planning model run on one weather year deserve caution, given how far solar and storage capacity moved between years here."
   ],
   "concepts": [
     "Weather Regime",

@@ -1,7 +1,7 @@
 {
   "episode_id": "data-center-frontier-2025-12-12-beyond-the-grid-natural-gas-speed",
   "one_liner": "A turbine maker, a merchant power developer and a data center operator argue that on-site gas is becoming permanent supply for data centers, and that firm fuel, unit size and load swings decide whether it works.",
-  "summary": "Stu Dyer of CBRE opens this 2025 Data Center Frontier Trends Summit panel by contrasting a 48 MW campus in 2014 with customers who now refuse sites under 500 MW. Creede Williams, an independent power developer, says nothing but gas offers speed and scale, and that merchant plants get hard to finance below 750 MW. Aad den Elzen of Solar Turbines, a Caterpillar company that sells turbines up to 40 MW, agrees only in part: gas also fits smaller sites, and it is a permanent solution, not just a bridge to the grid. Adam Michaelis of PointOne says data center firms still find gas new and scary, but expects it to stay once it proves itself. Williams then sets out what makes a plant bankable: water, gas and transmission, with gas on a firm contract. He contrasts two 750 MW plants in one market, where the one with two pipelines paid off in 72 months and the other failed. The panel compares technologies. Reciprocating engines start faster and burn less fuel; turbines take less space and staff, switch fuels on the fly and may later run on hydrogen. Many small units suit phased campuses better than one large one, because a single outage costs less and financing can follow the load. The hard part is AI load that can swing 30 to 40 percent in 200 milliseconds, which no rotating machine can follow alone, so batteries and capacitors are needed. On rates, the panel says self-supply spares other customers, and Williams describes utilities as betting citizens' money if they build ahead of uncertain load. They split on policy: Williams sees air permits loosening, while Michaelis sees no change locally.",
+  "summary": "Stu Dyer of CBRE opens this 2025 Data Center Frontier Trends Summit panel by contrasting a 48 MW campus in 2014 with customers who now refuse sites under 500 MW. Creede Williams, an independent power developer, says nothing but gas offers speed and scale, and that the economics of merchant plants get really tough below 750 MW. Aad den Elzen of Solar Turbines, a Caterpillar company that sells turbines up to 40 MW, agrees only in part: gas also fits smaller sites, and it is a permanent solution, not just a bridge to the grid. Adam Michaelis of PointOne, which works with Williams's firm on power, says data center firms still find gas new and scary, but expects it to stay once it proves itself. Williams then sets out what makes a plant bankable: water, gas and transmission, with gas on a firm contract. He contrasts two 750 MW plants in one market, where the one with two pipelines paid off in 72 months and the other failed. The panel compares technologies. Reciprocating engines start faster and burn less fuel; turbines take less space and staff, switch fuels on the fly and may later run on hydrogen. Many small units suit phased campuses better than one large one, because a single outage costs less and financing can follow the load. The hard part is AI load that can swing 30 to 40 percent in 200 milliseconds, which no rotating machine can follow alone, so batteries and capacitors are needed. On rates, the panel says self-supply spares other customers, and Williams describes utilities as betting citizens' money if they build ahead of uncertain load. They split on policy: Williams sees air permits loosening, while Michaelis sees no change locally.",
   "why_it_matters": "It shows how suppliers and developers of on-site gas were framing it in 2025: as lasting infrastructure, sized in small blocks and dependent on firm pipeline contracts. All three panelists sell or buy such plants, so the claims that gas is cheap, clean and good for ratepayers come from interested parties, and nobody gave a current cost per megawatt-hour.",
   "signal": 3,
   "pillars": [
@@ -222,7 +222,7 @@
       "confidence": "medium"
     },
     {
-      "text": "PointOne hired a specialist with 18 years in behind-the-meter projects and works with an outside power plant owner, because it considers it ludicrous for a data center company to assume it can build a power plant.",
+      "text": "PointOne hired a specialist with 18 years in behind-the-meter projects and works with Exigent, co-panelist Williams's company, which owns and operates power plants, because it considers it ludicrous for a data center company to assume it can build one.",
       "kind": "fact",
       "speaker": "Adam Michaelis",
       "at": "00:26:07",
@@ -460,7 +460,7 @@
       "at": "00:14:14"
     },
     {
-      "metric": "Gas projects Williams says he has built",
+      "metric": "Power projects Williams says he has built, most of them gas",
       "value": "about 8",
       "unit": "GW",
       "as_of": "2025",
@@ -517,13 +517,13 @@
   "mental_models": [
     {
       "name": "The holy trinity of plant siting",
-      "explanation": "A gas plant needs water, gas and transmission. If one is missing there is no project, so check all three before price or design.",
+      "explanation": "A gas plant needs water, gas and transmission. If one of the three is missing, there is no project.",
       "speaker": "Creede Williams",
       "at": "00:15:20"
     },
     {
       "name": "Interruptible gas is interruptible power",
-      "explanation": "The reliability promised to a customer cannot exceed that of the fuel contract behind it. Ask how the gas is contracted before asking about the machine.",
+      "explanation": "The reliability promised to a customer cannot exceed that of the fuel contract behind it.",
       "speaker": "Creede Williams",
       "at": "00:16:23"
     },

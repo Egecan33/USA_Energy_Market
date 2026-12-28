@@ -1,66 +1,350 @@
 {
   "episode_id": "power-podcast-2024-06-13-165-how-to-improve-u-s",
   "one_liner": "Mike Edmonds of equipment maker S&C Electric argues that US reliability work has mostly stopped at the substation, and that automated devices replacing fuses on distribution lines can pay for themselves in two to three years.",
-  "summary": "Mike Edmonds, chief commercial officer of S&C Electric, tells POWER magazine's Aaron Larson that the US grid cannot be judged as one system. Average annual outage time ranges from 20 or 30 minutes per customer in some places to 200 or 300 in others. The industry has done well on transmission planning, he says, but generally stopped after the substation, and a strong transmission grid does not give customers resilience if the last part is weak.\n\nHis model is Florida Power & Light, an S&C customer, which has invested in distribution for about ten years. Its devices test a line with a pulse and restore power if the fault has cleared, instead of waiting for a crew. Many faults are temporary: he says storm gusts last 23 to 26 seconds, so a palm branch may be off the line within half a minute. He says about half of transformer fuse operations turn out to have no fault, so the crew's trip was avoidable.\n\nHe calls resilience the ability to bounce back and says that reliability then comes free. The utility saves enough on operations to recover the cost in two to three years, on devices he appears to say last 20 years, and he adds avoided losses to state GDP. He praises Texas House Bill 2555, which encourages and rewards utilities for resilience spending.\n\nLooking ahead, he expects AI data centers, vehicles charging at home and working from home to raise both load and customers' dislike of outages at the edge of the grid. The show notes add national data that support the concern: outage minutes per customer, without major events, rose from 106.1 in 2013 to 125.7 in 2022.",
+  "summary": "Mike Edmonds, chief commercial officer of S&C Electric, tells POWER magazine's Aaron Larson that the US grid cannot be judged as one system. Average annual outage time ranges from 20 or 30 minutes per customer in some places to 200 or 300 in others. The industry has done well on transmission planning, he says, but generally stopped after the substation, and a strong transmission grid does not give customers resilience if the last part is weak.\n\nHis model is Florida Power & Light, an S&C customer, which has invested in distribution for about ten years. S&C's devices test a line with a pulse and restore power if the fault has cleared, instead of waiting for a crew. Many faults are temporary: he says storm gusts last 23 to 26 seconds, so a palm branch may be off the line within half a minute. He says about half of transformer fuse operations turn out to have no fault, so the crew's trip was avoidable.\n\nHe calls resilience the ability to bounce back and says that reliability then comes free. The utility saves enough on operations to recover the cost in two to three years, on devices he appears to say last 20 years, and he adds avoided losses to state GDP. He praises Texas House Bill 2555, which encourages and rewards utilities for resilience spending.\n\nLooking ahead, he expects AI data centers, vehicles charging at home and working from home to raise both load and customers' dislike of outages at the edge of the grid. The show notes add national data that support the concern: outage minutes per customer, without major events, rose from 106.1 in 2013 to 125.7 in 2022.",
   "why_it_matters": "It moves attention from transmission to distribution, where Edmonds says the industry has done too little and where Texas now rewards utilities for resilience spending. S&C sells the devices described, and Florida Power & Light is its customer, so the payback and avoided-fault figures are vendor claims; nobody on air discusses what the programs cost customers.",
   "signal": 2,
-  "pillars": ["reliability-resilience", "grid-fundamentals", "utilities-finance"],
+  "pillars": [
+    "reliability-resilience",
+    "grid-fundamentals",
+    "utilities-finance"
+  ],
   "guests": [
-    {"name": "Mike Edmonds", "role": "Chief Commercial Officer (the show notes say Chief Operating Officer)", "org": "S&C Electric Company"}
+    {
+      "name": "Mike Edmonds",
+      "role": "Chief Commercial Officer (the show notes say Chief Operating Officer)",
+      "org": "S&C Electric Company"
+    }
   ],
   "sections": [
-    {"at": "00:01:02", "title": "A grid that varies by state", "summary": "Outage time differs widely, and strong transmission alone does not make customers resilient."},
-    {"at": "00:04:28", "title": "New demands at the edge", "summary": "Data centers, electric vehicles and home working change how the grid is used and how outages are felt."},
-    {"at": "00:06:33", "title": "Pulse testing and reliability against resilience", "summary": "Devices that test and restore lines during a storm shorten outages; resilience means recovering quickly."},
-    {"at": "00:08:48", "title": "The business case", "summary": "He claims a payback of two to three years for the utility and adds avoided GDP losses."},
-    {"at": "00:10:54", "title": "Undergrounding and life without fuses", "summary": "New devices automate underground loops and replace transformer fuses."},
-    {"at": "00:12:58", "title": "Texas law and other countries", "summary": "House Bill 2555 rewards resilience work, and grids in Europe, Australia and the Philippines face different limits."}
+    {
+      "at": "00:01:02",
+      "title": "A grid that varies by state",
+      "summary": "Outage time differs widely, and strong transmission alone does not make customers resilient."
+    },
+    {
+      "at": "00:04:28",
+      "title": "New demands at the edge",
+      "summary": "Data centers, electric vehicles and home working change how the grid is used and how outages are felt."
+    },
+    {
+      "at": "00:06:33",
+      "title": "Pulse testing and reliability against resilience",
+      "summary": "Devices that test and restore lines during a storm shorten outages; resilience means recovering quickly."
+    },
+    {
+      "at": "00:08:48",
+      "title": "The business case",
+      "summary": "He claims a payback of two to three years for the utility and adds avoided GDP losses."
+    },
+    {
+      "at": "00:10:54",
+      "title": "Undergrounding and life without fuses",
+      "summary": "New devices automate underground loops and replace transformer fuses."
+    },
+    {
+      "at": "00:12:58",
+      "title": "Texas law and other countries",
+      "summary": "House Bill 2555 rewards resilience work, and grids in Europe, Australia and the Philippines face different limits."
+    }
   ],
   "claims": [
-    {"text": "Average annual outage time varies widely between US utilities, from about 20 or 30 minutes per customer to 200 or 300 minutes.", "kind": "number", "speaker": "Mike Edmonds", "at": "00:02:03", "quote": "that varies widely across the United States, anything anything from 20, 30 minutes to two, 300 minutes", "concepts": ["System Average Interruption Duration Index", "Distribution Reliability"], "confidence": "medium"},
-    {"text": "A strong transmission grid does not give customers a resilient supply unless the distribution grid is also improved all the way to the point of use.", "kind": "mechanism", "speaker": "Mike Edmonds", "at": "00:02:03", "quote": "you can have a great transmission grid, which is still not going to have a resilient grid unless you're actually taking the grid all the way to the point of consumption", "concepts": ["Distribution Reliability", "Grid Resilience"], "confidence": "high"},
-    {"text": "The US power industry built redundancy and planning tools for transmission but has generally not carried the same approach past the substation into distribution.", "kind": "opinion", "speaker": "Mike Edmonds", "at": "00:11:55", "quote": "What we as an industry have done generally has stopped after the substation.", "concepts": ["N-1 Criterion", "Distribution Reliability"], "confidence": "medium"},
-    {"text": "Pulse-testing switches on Florida Power & Light's grid check if a fault is still present and re-energize the line if it is not, so power is restored during a storm instead of after inspection.", "kind": "mechanism", "speaker": "Mike Edmonds", "at": "00:06:33", "quote": "if there's a problem, it'll pulse to see if the problem's there or not on the grid. If it's not, it re energizes.", "concepts": ["Automatic Reclosing", "Grid Resilience"], "confidence": "high"},
-    {"text": "Resilience is the grid's ability to hold up to massive changes and recover quickly, not a guarantee of constant supply; Edmonds argues that a resilient grid delivers everyday reliability for free.", "kind": "opinion", "speaker": "Mike Edmonds", "at": "00:07:37", "quote": "if you have a resilient grid, you get reliability for free", "concepts": ["Grid Resilience", "Distribution Reliability"], "confidence": "medium"},
-    {"text": "Many storm faults are temporary: gusts typically last 23 to 26 seconds by S&C's ten years of data, so waiting about 30 seconds lets a palm branch fall clear before power is restored.", "kind": "mechanism", "speaker": "Mike Edmonds", "at": "00:07:37", "quote": "there's those storm gusts typically last 23 to 26 seconds, uh based on 10 years' worth of data", "concepts": ["Automatic Reclosing"], "confidence": "medium"},
-    {"text": "S&C says its device that replaces fuses on side lines typically pays back in two to three years through avoided crew trips, although the utility must pay up front.", "kind": "number", "speaker": "Mike Edmonds", "at": "00:09:48", "quote": "around two to three years it takes to save the money, the operational cost", "concepts": ["Automatic Reclosing", "Distribution Reliability"], "confidence": "low"},
-    {"text": "About half of the times a transformer fuse operates no fault is found and a new fuse solves the problem, so a device that restores itself would avoid the crew visit.", "kind": "number", "speaker": "Mike Edmonds", "at": "00:11:55", "quote": "there was no need to come out to roll a truck because you couldn't find the problem, and a new fuse fixed it", "concepts": ["Distribution Reliability"], "confidence": "medium"},
-    {"text": "Edmonds values faster storm recovery through GDP: at $1.5 billion a day for half of Florida's output, he says three days saved are worth well over $5 billion, although three times $1.5 billion is $4.5 billion.", "kind": "number", "speaker": "Mike Edmonds", "at": "00:09:48", "quote": "half of Florida's daily GDP is 1.5 billion dollars a day", "concepts": ["Value of Service Reliability"], "confidence": "low"},
-    {"text": "Florida Power & Light is moving residential lines underground in a program Edmonds describes as 20 years long, using S&C devices that switch the underground loops automatically with existing equipment.", "kind": "fact", "speaker": "Mike Edmonds", "at": "00:10:54", "quote": "a 20-year program in Florida to take wires from out of the air to put them underground", "concepts": ["Undergrounding", "Distribution Reliability"], "confidence": "medium"},
-    {"text": "Texas House Bill 2555 encourages and rewards utilities for making their distribution grids more resilient, which Edmonds calls truly innovative legislation.", "kind": "fact", "speaker": "Mike Edmonds", "at": "00:12:58", "quote": "a bill specifically designed to encourage and reward utilities in Texas to provide a more resilient distribution grid", "concepts": ["System Resiliency Plan", "Grid Resilience"], "confidence": "high"},
-    {"text": "If transmission cannot grow quickly enough for AI data centers, smaller local grids will be built close to data center parks.", "kind": "forecast", "speaker": "Mike Edmonds", "at": "00:04:28", "quote": "if transmission can't grow quick enough, you're gonna have smaller grids more locally to the uh data center parks", "concepts": ["Data Center", "Behind-the-Meter Generation"], "confidence": "medium"},
-    {"text": "Electric vehicle charging could require hundreds of amps at the edge of a grid designed for tens of amps, which will need more wires or a more intelligent grid.", "kind": "opinion", "speaker": "Mike Edmonds", "at": "00:16:06", "quote": "get you know hundreds of amps of charge at the edge of the grid that was designed for tens of amps of charge", "concepts": ["Electric Vehicle Charging Load", "Electrification"], "confidence": "medium"}
+    {
+      "text": "Average annual outage time varies widely between US utilities, from about 20 or 30 minutes per customer to 200 or 300 minutes.",
+      "kind": "number",
+      "speaker": "Mike Edmonds",
+      "at": "00:02:03",
+      "quote": "that varies widely across the United States, anything anything from 20, 30 minutes to two, 300 minutes",
+      "concepts": [
+        "System Average Interruption Duration Index",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "A strong transmission grid does not give customers a resilient supply unless the distribution grid is also improved all the way to the point of use.",
+      "kind": "mechanism",
+      "speaker": "Mike Edmonds",
+      "at": "00:02:03",
+      "quote": "you can have a great transmission grid, which is still not going to have a resilient grid unless you're actually taking the grid all the way to the point of consumption",
+      "concepts": [
+        "Distribution Reliability",
+        "Grid Resilience"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "The US power industry built redundancy and planning tools for transmission but has generally not carried the same approach past the substation into distribution.",
+      "kind": "opinion",
+      "speaker": "Mike Edmonds",
+      "at": "00:11:55",
+      "quote": "What we as an industry have done generally has stopped after the substation.",
+      "concepts": [
+        "N-1 Criterion",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "S&C's pulse-testing devices on Florida Power & Light's grid check if a fault is still present and re-energize the line if it is not, so power is restored during a storm instead of after inspection.",
+      "kind": "mechanism",
+      "speaker": "Mike Edmonds",
+      "at": "00:06:33",
+      "quote": "if there's a problem, it'll pulse to see if the problem's there or not on the grid. If it's not, it re energizes.",
+      "concepts": [
+        "Automatic Reclosing",
+        "Grid Resilience"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Resilience is the grid's ability to hold up to massive changes and recover quickly, not a guarantee of constant supply; Edmonds argues that a resilient grid delivers everyday reliability for free.",
+      "kind": "opinion",
+      "speaker": "Mike Edmonds",
+      "at": "00:07:37",
+      "quote": "if you have a resilient grid, you get reliability for free",
+      "concepts": [
+        "Grid Resilience",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Many storm faults are temporary: gusts typically last 23 to 26 seconds, based on ten years of data whose source Edmonds does not name, so waiting about 30 seconds lets a palm branch fall clear before power is restored.",
+      "kind": "mechanism",
+      "speaker": "Mike Edmonds",
+      "at": "00:07:37",
+      "quote": "there's those storm gusts typically last 23 to 26 seconds, uh based on 10 years' worth of data",
+      "concepts": [
+        "Automatic Reclosing"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Edmonds says devices such as TripSaver, which clears temporary faults without a crew visit, typically pay back in two to three years through saved operating cost, although the utility must invest up front. His company, S&C, sells such devices.",
+      "kind": "number",
+      "speaker": "Mike Edmonds",
+      "at": "00:09:48",
+      "quote": "around two to three years it takes to save the money, the operational cost",
+      "concepts": [
+        "Automatic Reclosing",
+        "Distribution Reliability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "About half of the times a transformer fuse operates no fault is found and a new fuse solves the problem, says Edmonds, whose company S&C sells a device to replace that fuse and avoid the crew visit.",
+      "kind": "number",
+      "speaker": "Mike Edmonds",
+      "at": "00:11:55",
+      "quote": "there was no need to come out to roll a truck because you couldn't find the problem, and a new fuse fixed it",
+      "concepts": [
+        "Distribution Reliability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Edmonds values faster storm recovery through GDP: at $1.5 billion a day for half of Florida's output, he says three days saved are worth well over $5 billion, although three times $1.5 billion is $4.5 billion.",
+      "kind": "number",
+      "speaker": "Mike Edmonds",
+      "at": "00:09:48",
+      "quote": "half of Florida's daily GDP is 1.5 billion dollars a day",
+      "concepts": [
+        "Value of Service Reliability"
+      ],
+      "confidence": "low"
+    },
+    {
+      "text": "Florida Power & Light is moving residential lines underground in a program Edmonds describes as 20 years long, using S&C devices that switch the underground loops automatically with existing equipment.",
+      "kind": "fact",
+      "speaker": "Mike Edmonds",
+      "at": "00:10:54",
+      "quote": "a 20-year program in Florida to take wires from out of the air to put them underground",
+      "concepts": [
+        "Undergrounding",
+        "Distribution Reliability"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Texas House Bill 2555 encourages and rewards utilities for making their distribution grids more resilient, which Edmonds calls truly innovative legislation.",
+      "kind": "fact",
+      "speaker": "Mike Edmonds",
+      "at": "00:12:58",
+      "quote": "a bill specifically designed to encourage and reward utilities in Texas to provide a more resilient distribution grid",
+      "concepts": [
+        "System Resiliency Plan",
+        "Grid Resilience"
+      ],
+      "confidence": "high"
+    },
+    {
+      "text": "If transmission cannot grow quickly enough for AI data centers, smaller local grids will be built close to data center parks.",
+      "kind": "forecast",
+      "speaker": "Mike Edmonds",
+      "at": "00:04:28",
+      "quote": "if transmission can't grow quick enough, you're gonna have smaller grids more locally to the uh data center parks",
+      "concepts": [
+        "Data Center",
+        "Behind-the-Meter Generation"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Electric vehicle charging could require hundreds of amps at the edge of a grid designed for tens of amps, which will need more wires or a more intelligent grid.",
+      "kind": "opinion",
+      "speaker": "Mike Edmonds",
+      "at": "00:16:06",
+      "quote": "get you know hundreds of amps of charge at the edge of the grid that was designed for tens of amps of charge",
+      "concepts": [
+        "Electric Vehicle Charging Load",
+        "Electrification"
+      ],
+      "confidence": "medium"
+    }
   ],
   "numbers": [
-    {"metric": "US average outage minutes per customer, all events (show notes, citing EIA)", "value": "335.5", "unit": "minutes per year", "as_of": "2022", "region": "United States", "speaker": "Aaron Larson", "at": "00:00:00"},
-    {"metric": "US average outage minutes per customer without major events (show notes, citing EIA)", "value": "125.7", "unit": "minutes per year", "as_of": "2022", "region": "United States", "speaker": "Aaron Larson", "at": "00:00:00"},
-    {"metric": "US average outage minutes per customer (show notes, citing EIA; compared there with 125.7 in 2022)", "value": "106.1", "unit": "minutes per year", "as_of": "2013", "region": "United States", "speaker": "Aaron Larson", "at": "00:00:00"},
-    {"metric": "Florida Power & Light outage minutes per customer (show notes, from NextEra's 2023 report)", "value": "47.1", "unit": "minutes per year", "as_of": "2023", "region": "Florida", "speaker": "Aaron Larson", "at": "00:00:00"},
-    {"metric": "Payback on S&C lateral line devices, vendor figure", "value": "2 to 3", "unit": "years", "as_of": "2024", "region": null, "speaker": "Mike Edmonds", "at": "00:09:48"},
-    {"metric": "Transformer fuse operations with no fault found, vendor figure", "value": "50", "unit": "percent", "as_of": "2024", "region": null, "speaker": "Mike Edmonds", "at": "00:11:55"},
-    {"metric": "Annual time without power in the Philippines", "value": "over 7", "unit": "hours", "as_of": "2024", "region": "Philippines", "speaker": "Mike Edmonds", "at": "00:14:00"}
+    {
+      "metric": "US average outage minutes per customer, all events (show notes, citing EIA)",
+      "value": "335.5",
+      "unit": "minutes per year",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Aaron Larson",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "US average outage minutes per customer without major events (show notes, citing EIA)",
+      "value": "125.7",
+      "unit": "minutes per year",
+      "as_of": "2022",
+      "region": "United States",
+      "speaker": "Aaron Larson",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "US average outage minutes per customer (show notes, citing EIA; compared there with 125.7 in 2022)",
+      "value": "106.1",
+      "unit": "minutes per year",
+      "as_of": "2013",
+      "region": "United States",
+      "speaker": "Aaron Larson",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Florida Power & Light outage minutes per customer (show notes, from NextEra's 2023 report)",
+      "value": "47.1",
+      "unit": "minutes per year",
+      "as_of": "2023",
+      "region": "Florida",
+      "speaker": "Aaron Larson",
+      "at": "00:00:00"
+    },
+    {
+      "metric": "Payback on devices such as TripSaver, vendor figure",
+      "value": "2 to 3",
+      "unit": "years",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Mike Edmonds",
+      "at": "00:09:48"
+    },
+    {
+      "metric": "Transformer fuse operations with no fault found, vendor figure",
+      "value": "50",
+      "unit": "percent",
+      "as_of": "2024",
+      "region": null,
+      "speaker": "Mike Edmonds",
+      "at": "00:11:55"
+    },
+    {
+      "metric": "Annual time without power in the Philippines",
+      "value": "over 7",
+      "unit": "hours",
+      "as_of": "2024",
+      "region": "Philippines",
+      "speaker": "Mike Edmonds",
+      "at": "00:14:00"
+    }
   ],
   "mental_models": [
-    {"name": "Plan the grid from the customer back", "explanation": "Start at the customer's meter and work toward the substation. Upgrades upstream do not help a customer whose last line is protected by a fuse that needs a crew to replace.", "speaker": "Mike Edmonds", "at": "00:02:03"},
-    {"name": "Test before you send a crew", "explanation": "If many faults clear by themselves, the best first response is a brief wait and an automatic test. The value comes from fewer trips as well as shorter outages.", "speaker": "Mike Edmonds", "at": "00:08:48"}
+    {
+      "name": "Plan the grid from the customer back",
+      "explanation": "Start at the customer's meter and work toward the substation. Upgrades upstream do not help a customer whose last line is protected by a fuse that needs a crew to replace.",
+      "speaker": "Mike Edmonds",
+      "at": "00:02:03"
+    },
+    {
+      "name": "Test before you send a crew",
+      "explanation": "If many faults clear by themselves, the best first response is a brief wait and an automatic test. The value comes from fewer trips as well as shorter outages.",
+      "speaker": "Mike Edmonds",
+      "at": "00:08:48"
+    }
   ],
   "predictions": [],
   "disagreements": [
-    {"topic": "Where grid investment should go", "position": "Distribution needs the same concentrated effort as transmission, because that is where a resilient supply is won or lost for customers.", "against": "An industry discussion that is almost exclusively about transmission", "speaker": "Mike Edmonds", "at": "00:02:03"}
+    {
+      "topic": "Where grid investment should go",
+      "position": "Distribution needs the same concentrated effort as transmission, because that is where a resilient supply is won or lost for customers.",
+      "against": "An industry discussion that is almost exclusively about transmission",
+      "speaker": "Mike Edmonds",
+      "at": "00:02:03"
+    }
   ],
-  "concepts": ["Distribution Reliability", "Grid Resilience", "System Average Interruption Duration Index", "System Average Interruption Frequency Index", "Automatic Reclosing", "Undergrounding", "System Resiliency Plan", "Value of Service Reliability", "Major Event Day", "Data Center", "Electric Vehicle Charging Load"],
+  "concepts": [
+    "Distribution Reliability",
+    "Grid Resilience",
+    "System Average Interruption Duration Index",
+    "System Average Interruption Frequency Index",
+    "Automatic Reclosing",
+    "Undergrounding",
+    "System Resiliency Plan",
+    "Value of Service Reliability",
+    "Major Event Day",
+    "Data Center",
+    "Electric Vehicle Charging Load"
+  ],
   "new_concepts": [],
   "entities": [
-    {"name": "S&C Electric Company", "kind": "company"},
-    {"name": "Mike Edmonds", "kind": "person"},
-    {"name": "Florida Power & Light", "kind": "company"},
-    {"name": "Texas House Bill 2555", "kind": "law"},
-    {"name": "Energy Information Administration", "kind": "agency"},
-    {"name": "Eversource Energy", "kind": "company"}
+    {
+      "name": "S&C Electric Company",
+      "kind": "company"
+    },
+    {
+      "name": "Mike Edmonds",
+      "kind": "person"
+    },
+    {
+      "name": "Florida Power & Light",
+      "kind": "company"
+    },
+    {
+      "name": "Texas House Bill 2555",
+      "kind": "law"
+    },
+    {
+      "name": "Energy Information Administration",
+      "kind": "agency"
+    },
+    {
+      "name": "Eversource Energy",
+      "kind": "company"
+    }
   ],
   "references": [
-    {"kind": "dataset", "title": "Electric Power Annual (outage indices, cited in the show notes)", "author": "US Energy Information Administration", "at": "00:00:00"},
-    {"kind": "report", "title": "NextEra Energy Sustainability Report 2023 (cited in the show notes)", "author": "NextEra Energy", "at": "00:00:00"}
+    {
+      "kind": "dataset",
+      "title": "Electric Power Annual (outage indices, cited in the show notes)",
+      "author": "US Energy Information Administration",
+      "at": "00:00:00"
+    },
+    {
+      "kind": "report",
+      "title": "NextEra Energy Sustainability Report 2023 (cited in the show notes)",
+      "author": "NextEra Energy",
+      "at": "00:00:00"
+    }
   ],
   "open_questions": [
     "What did Florida Power & Light's distribution program cost customers for each outage minute avoided?",

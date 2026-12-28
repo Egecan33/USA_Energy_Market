@@ -1,6 +1,6 @@
 {
   "episode_id": "power-podcast-2025-08-07-196-building-chatgpt-for-the-power",
-  "one_liner": "EPRI's Jeremy Renshaw explains why the Open Power AI Consortium is building smaller, power-specific AI models: general tools misread grid terms, and an accuracy that wins praise elsewhere is far too low for the power industry.",
+  "one_liner": "EPRI's Jeremy Renshaw explains why the Open Power AI Consortium is building smaller, power-specific AI models: general tools may misread grid terms, and an accuracy that wins praise elsewhere is far too low for the power industry.",
   "summary": "Jeremy Renshaw leads AI and quantum research at EPRI, the nonprofit research institute for utilities, and describes the Open Power AI Consortium that EPRI launched in March 2025. He says more than 125 organizations have joined, among them Duke Energy, Southern Company, EDF, Microsoft, AWS and Google. The aim is a shared set of AI models trained on power sector data, plus test environments and good practice. He does not dismiss general models, but argues that they can misread terms such as islanding or black start, and that the sector's safety needs are higher: 99% on a test would be celebrated elsewhere, while power that is on 99% of the time is unacceptable. EPRI, Articul8 and NVIDIA have an alpha version of the first models, not yet released in August 2025. Members can try applications in secure cloud sandboxes with synthetic or anonymized data, and EPRI has a library of more than 250 use cases, from maintenance based on equipment condition to customer service, planning studies and forecasting. Trust depends on testing, documentation and people in the loop, and AI is not necessarily meant to make automated decisions on critical infrastructure. Asked about the energy use of AI itself, he cites the Jevons paradox: tokens take less energy, but use grows faster, so total demand still rises. His answer is smaller models, edge computing and data centers that act as flexible grid resources. He expects digital assistants for many workers and, perhaps in five or more years, microgrids that optimize themselves. The benefits he lists are expectations, and he gives no measured results from utilities.",
   "why_it_matters": "It shows how the utility industry's own research body frames AI adoption: shared models, controlled tests and people in the loop rather than quick automation. It is an invitation to join from the program's leader, so readers should wait for benchmark results that compare the domain models with general ones before counting on the promised gains.",
   "signal": 2,
@@ -185,7 +185,7 @@
       "confidence": "high"
     },
     {
-      "text": "AI could make demand response hard to notice by stacking very many small actions, such as five to ten minutes without air conditioning or a slightly dimmed television, instead of long interruptions for a few customers.",
+      "text": "AI could make demand response hard to notice by stacking very many small actions, such as five to ten minutes without air conditioning or a slightly dimmed television, instead of switching off air conditioning for 30 minutes or an hour.",
       "kind": "mechanism",
       "speaker": "Jeremy Renshaw",
       "at": "00:20:39",
@@ -237,7 +237,7 @@
     },
     {
       "name": "Lining up to be fourth",
-      "explanation": "Utilities adopt a technology after others have proved it. Whoever sells to them should plan for references, explainable results and a way to trace failures.",
+      "explanation": "Energy companies rarely want to go first; they want a robust, proven tool before they start. Renshaw therefore wants AI tools to be explainable and repeatable, with a way to trace how and why something went wrong.",
       "speaker": "Jeremy Renshaw",
       "at": "00:13:59"
     },

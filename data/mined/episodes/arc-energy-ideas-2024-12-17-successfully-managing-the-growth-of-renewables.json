@@ -151,7 +151,7 @@
       "confidence": "high"
     },
     {
-      "text": "Geothermal will grow in California, mainly near the Salton Sea and through Nevada imports, but Mainzer doubts it can reach the scale needed to replace the gas fleet.",
+      "text": "California will see some additional geothermal, with some interest near the Salton Sea and Nevada as a potential source, but Mainzer does not know if it can reach the scale needed to replace the gas fleet.",
       "kind": "opinion",
       "speaker": "Elliot Mainzer",
       "at": "00:13:02",
@@ -364,6 +364,15 @@
         "Offshore Wind Power"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "CAISO is developing an extended day-ahead market alongside its energy imbalance market, and Mainzer names PacifiCorp, Idaho Power, Portland General, LADWP and California's big investor-owned utilities as participants.",
+      "kind": "fact",
+      "speaker": "Elliot Mainzer",
+      "at": "00:41:19",
+      "quote": "We're actually now developing an extended day-ahead market",
+      "concepts": [],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -488,13 +497,13 @@
   "mental_models": [
     {
       "name": "One set of gearing",
-      "explanation": "Resource planning, transmission planning, interconnection and procurement are gears of one machine. If different bodies turn them separately, projects queue where no line is planned and lines are planned where no one buys. Fix the coupling before speeding up any single gear.",
+      "explanation": "Resource planning, transmission planning, interconnection and procurement are gears of one machine. They were largely integrated until the 1980s and 90s, and separating them has created many problems. The bodies responsible have to synchronize them again so that resources do not get stranded.",
       "speaker": "Elliot Mainzer",
       "at": "00:16:53"
     },
     {
       "name": "Transmission first",
-      "explanation": "Let the transmission plan lead and rank queue requests by fit with it. Requests that do not fit then tend to withdraw, which shortens the queue without studying each one in full.",
+      "explanation": "Let the transmission plan lead and rank queue requests by fit with it. Requests that do not fit then tend to withdraw, which shortens the queue.",
       "speaker": "Elliot Mainzer",
       "at": "00:18:57"
     },

@@ -1,7 +1,7 @@
 {
   "episode_id": "green-giants-2026-08-21-can-nuclear-energy-scale-tony-roulstone",
   "one_liner": "Cambridge lecturer and former Rolls-Royce nuclear head Tony Roulstone argues that small reactors cost more if built the old way, and pay off only with standard designs, factory-made modules and a steady run of repeat units.",
-  "summary": "Wes Ashworth interviews Tony Roulstone, who teaches nuclear engineering at Cambridge and formerly ran Rolls-Royce's nuclear engineering business. Roulstone starts with an aerospace failure: Rolls-Royce could not deliver digital engine controls, so 747s sat in Seattle without engines, and the cure was to raise systems engineers in the organization. He says nuclear has a similar problem of delivery, not physics. A large plant is as complex as a 747 but is built in a field, by people who have mostly never done it before. France in the 1980s and Korea more recently did well because the same crews repeated similar designs. The industry answered cost problems with bigger reactors, yet statisticians could not find economies of scale in about 100 US units, perhaps because larger ones take longer and overheads consume the savings. Small reactors do not escape this automatically: built in the traditional way, they would cost more than large ones. His case rests on three steps in order: radical standardization, modularization that moves work into factories, and production learning from a steady flow of units. Smaller unit cost also makes finance easier. He is optimistic because he expects GE and Rolls-Royce, his former employer, to get close to a minimum order book, and because private equity has arrived. He then reviews gas-cooled, liquid-metal and molten salt reactors, blames Chernobyl on an unstable design and poor safety management, and rejects a choice between nuclear and renewables, expecting at least 50% renewables almost everywhere. His test for 2035 is predictability: cost within 10% and delivery on the promised date. His cost figures for small reactors are rough, and he gives no example of a series already built this way.",
+  "summary": "Wes Ashworth interviews Tony Roulstone, who teaches nuclear engineering at Cambridge and formerly ran Rolls-Royce's nuclear engineering business. Roulstone starts with an aerospace failure: Rolls-Royce could not deliver digital engine controls, so 747s sat in Seattle without engines, and the cure was to raise systems engineers in the organization. He says nuclear has a similar problem of delivery, not physics. A large plant is as complex as a 747 but is built in a field, by people who have mostly never done it before. France in the 1980s and Korea more recently did well because the same crews repeated similar designs. The industry answered cost problems with bigger reactors, yet statisticians could not find economies of scale in about 100 US units, perhaps because larger ones take longer and overheads consume the savings. Small reactors do not escape this automatically: built in the traditional way, they would cost more than large ones, and he grants that critics also point to operating staff that does not shrink with reactor size. His case rests on three steps in order: radical standardization, modularization that moves work into factories, and production learning from a steady flow of units. Smaller unit cost also makes finance easier. He is optimistic because he expects GE and Rolls-Royce, his former employer, to get close to a minimum order book, and because private equity has arrived. He then reviews gas-cooled, liquid-metal and molten salt reactors, blames Chernobyl on an unstable design and poor safety management, and rejects a choice between nuclear and renewables, expecting at least 50% renewables almost everywhere. His test for 2035 is predictability: cost within 10% and delivery on the promised date. His cost figures for small reactors are rough, and he gives no example of a series already built this way.",
   "why_it_matters": "It gives a clear test for small modular reactor claims: ask about the order book, the share of work done in factories and design freeze, not about reactor size. Roulstone's points that economies of scale did not show up in US cost data, and that the nuclear data show no learning, cut against both large-reactor and small-reactor sales pitches. He formerly ran a business at one of the vendors he praises, and several figures are recalled from memory.",
   "signal": 4,
   "pillars": [
@@ -113,6 +113,17 @@
         "Overnight Capital Cost"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Small reactors also face an operating cost objection: critics say each reactor needs about the same minimum number of operators, security and health physics staff, which Roulstone thinks is a legal requirement in the US; he sets it aside to discuss capital cost.",
+      "kind": "mechanism",
+      "speaker": "Tony Roulstone",
+      "at": "00:14:53",
+      "quote": "you sort of need the same minimum number of people to operate a reactor",
+      "concepts": [
+        "Small Modular Reactor"
+      ],
+      "confidence": "medium"
     },
     {
       "text": "Statisticians who examined the cost of about 100 US reactors could not find the economies of scale that designers assume, according to Roulstone.",

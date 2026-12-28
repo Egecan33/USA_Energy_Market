@@ -1,7 +1,7 @@
 {
   "episode_id": "green-giants-2026-06-12-fusion-gets-real-will-regan-on",
   "one_liner": "Pacific Fusion founder Will Regan gives a five-step scorecard for judging fusion and says his firm aims for net facility gain by 2030 and first plants by the mid-2030s, with durability and shot rate still to be engineered.",
-  "summary": "Will Regan, founder and chief scientist of Pacific Fusion, tells Wes Ashworth why he thinks fusion has moved from science to execution. He dates the change to 2022. The National Ignition Facility got more energy from a fuel target than its lasers delivered to it, Sandia's Z machine showed a more efficient route with electrical pulses, and a team led by Keith LeChien, now his CTO, demonstrated modular pulsed-power hardware that could be mass produced.\n\nHe explains his company's method by contrast. Magnetic confinement is like a furnace that burns all the time; inertial confinement is like a diesel engine that squeezes a little fuel, burns it and repeats. Pacific Fusion sends current straight from capacitors to a small metal can of fuel. Modularity is the economic argument, since small repeated units should cost less, teach faster and allow repairs while the plant runs.\n\nTo cut through headlines he offers five stages: proof of concept, scientific gain, facility gain, net power, and affordable power. The field has reached the second, at the laser facility. His demonstration machine in Albuquerque, built from 156 modules, is meant to reach facility gain by 2030 at one shot a day.\n\nHe is open about what comes after. A power plant needs about one shot a second and parts that last hundreds of millions of cycles or more over 30 to 40 years, plus very cheap targets. He expects first plants by the mid-2030s, sized at 300 MW or less to fit existing grids, and predicts very fast adoption. He gives no cost figure for power, and every claim comes from a founder who is also recruiting.",
+  "summary": "Will Regan, founder and chief scientist of Pacific Fusion, tells Wes Ashworth why he thinks fusion has moved from science to execution. He dates the change to 2022. The National Ignition Facility got more energy from a fuel target than its lasers delivered to it, Sandia's Z machine showed a more efficient route with electrical pulses, and a team led by Keith LeChien, now his CTO, demonstrated modular pulsed-power hardware that could be mass produced.\n\nHe explains his company's method by contrast. Magnetic confinement is like a furnace that burns all the time; inertial confinement is like a diesel engine that squeezes a little fuel, burns it and repeats. Pacific Fusion sends current straight from capacitors to a small metal can of fuel. Modularity is the economic argument, since small repeated units should cost less, teach faster and allow repairs while the plant runs.\n\nTo cut through headlines he offers five stages: proof of concept, scientific gain, facility gain, net power, and affordable power. The field has reached the second, at the laser facility. His demonstration machine in Albuquerque, built from 156 modules, is meant to reach facility gain by 2030 at one shot a day.\n\nHe is open about what comes after. A power plant needs about one shot a second and parts that last hundreds of millions of cycles or more over 30 to 40 years or are cheap to service, plus very cheap targets. He expects first plants by the mid-2030s, sized at 300 MW or less to fit existing grids, and predicts very fast adoption. He gives no cost figure for power, and every claim comes from a founder who is also recruiting.",
   "why_it_matters": "The five-stage scorecard is a practical filter for fusion news: ignition is a statement about fuel, not about a power plant. The interview also names the real engineering gap, from one shot a day in a demonstrator to about one a second in a plant, so readers can judge the company's mid-2030s target for themselves.",
   "signal": 3,
   "pillars": [
@@ -160,7 +160,7 @@
       "confidence": "high"
     },
     {
-      "text": "Pacific Fusion's demonstration machine is to be made of 156 pulsed-power modules, each roughly the size of a shipping container, and the company's main task in 2026 is to show that one full-scale module works.",
+      "text": "Pacific Fusion's demonstration machine is to be made of 156 pulsed-power modules, each roughly the size of a shipping container, and one of the company's main tasks in 2026 is to show that one full-scale module works.",
       "kind": "fact",
       "speaker": "Will Regan",
       "at": "00:17:46",
@@ -183,7 +183,7 @@
       "confidence": "medium"
     },
     {
-      "text": "After net facility gain, a commercial pulsed fusion plant needs about one shot per second and components that last hundreds of millions or billions of cycles over a 30 to 40 year life, including every capacitor and switch.",
+      "text": "After net facility gain, a commercial pulsed fusion plant needs about one shot per second and components that last hundreds of millions or billions of cycles over a 30 to 40 year life, including every capacitor and switch, or that can be serviced cheaply at long intervals, maybe once or twice a year.",
       "kind": "mechanism",
       "speaker": "Will Regan",
       "at": "00:20:39",
@@ -311,7 +311,7 @@
       "at": "00:20:39"
     },
     {
-      "metric": "Component life needed in a commercial plant",
+      "metric": "Component life needed in a commercial plant, unless parts can be serviced cheaply at long intervals",
       "value": "30 to 40",
       "unit": "years",
       "as_of": null,
@@ -324,7 +324,7 @@
       "value": "16,000",
       "unit": "projects",
       "as_of": null,
-      "region": "Global",
+      "region": null,
       "speaker": "Will Regan",
       "at": "00:13:35"
     }
@@ -332,7 +332,7 @@
   "mental_models": [
     {
       "name": "Five stages of fusion progress",
-      "explanation": "Place any fusion headline on this ladder: credible proof of concept, scientific gain at the fuel, facility gain over the whole machine, net power from repeated operation, and power that is affordable against alternatives. A result at one stage says nothing about the later ones.",
+      "explanation": "Place any fusion headline on this ladder: credible proof of concept, scientific gain at the fuel, facility gain over the whole machine, net power from repeated operation, and power that is affordable against alternatives. A result at one stage is not yet the next one, although Regan says facility gain would show that commercial power is possible.",
       "speaker": "Will Regan",
       "at": "00:15:20"
     },

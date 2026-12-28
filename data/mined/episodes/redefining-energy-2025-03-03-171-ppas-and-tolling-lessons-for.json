@@ -99,7 +99,7 @@
       "concepts": [
         "Power Purchase Agreement"
       ],
-      "confidence": "high"
+      "confidence": "medium"
     },
     {
       "text": "The average European PPA fell below 50 MW in 2024 from 70 to 80 MW before, so reported PPA volume dropped to about 15 GW, although the plants behind those contracts total about 20 GW.",
@@ -159,7 +159,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Two battery structures are emerging in European PPAs. In one, the battery backs a volume commitment in high-value hours; in the other, the buyer takes control of both assets and pays a premium over the PPA price.",
+      "text": "Pedretti describes two extremes among the few battery structures emerging in European PPAs. In one, the battery backs a volume commitment in high-value hours; in the other, the buyer takes control of both assets and pays a premium over the PPA price.",
       "kind": "mechanism",
       "speaker": "Luca Pedretti",
       "at": "00:12:08",
@@ -271,7 +271,7 @@
       "confidence": "medium"
     },
     {
-      "text": "Laurent Segalen, who speaks as an infrastructure investor, prefers standalone storage tolls that swap a fixed return for the upside, since co-located batteries share a grid connection with solar and miss opportunities.",
+      "text": "Laurent Segalen, who speaks as an infrastructure investor, favors standalone storage tolls: he gives up much of the upside in exchange for a set return, while co-located batteries share a grid connection with solar and miss opportunities.",
       "kind": "opinion",
       "speaker": "Laurent Segalen",
       "at": "00:10:01",
@@ -314,6 +314,19 @@
         "Power Purchase Agreement"
       ],
       "confidence": "high"
+    },
+    {
+      "text": "Pexapark's five predictions for 2025, as Gerard Reid reads them out: negative price clauses become standard, multi-technology PPAs double, battery offtakes expand, utility PPA volumes flatten and corporate PPA volumes are uncertain. The transcript is garbled at this point.",
+      "kind": "forecast",
+      "speaker": "Gerard Reid",
+      "at": "00:17:40",
+      "quote": "negative price clauses, standardize, multi technology PPA is double",
+      "concepts": [
+        "Power Purchase Agreement",
+        "Negative Pricing",
+        "Battery Toll"
+      ],
+      "confidence": "medium"
     }
   ],
   "numbers": [
@@ -420,7 +433,7 @@
   "mental_models": [
     {
       "name": "From cheap production to the shape the buyer needs",
-      "explanation": "A technology market matures in two steps. First it proves it can produce cheaply, then buyers have enough of the simple product and pay only for the hours they lack. The premium moves from generation to shaping.",
+      "explanation": "European renewables have matured in two steps, as Pedretti tells it. First producers showed they could build cheaply. Now demand for the standalone solar profile is saturated in some markets, so they must work to deliver the firmer profile that clients want.",
       "speaker": "Luca Pedretti",
       "at": "00:02:19"
     },
@@ -545,6 +558,7 @@
     "Did multi-technology deals double in Europe in 2025, as Pexapark predicted?",
     "When will US solar regions show the same drop in demand for standalone solar PPAs that Spain saw?",
     "How do toll prices react when four or five gigawatts of storage remove most negative price hours?",
-    "Why are large technology companies other than Amazon, Google and Microsoft mostly absent from European PPA lists?"
+    "Why are large technology companies other than Amazon, Google and Microsoft mostly absent from European PPA lists?",
+    "How many European PPAs were signed in 2024? Pedretti says more than 300, while the show notes give a rise of 16% or 37 deals, which by our own arithmetic would mean about 268."
   ]
 }

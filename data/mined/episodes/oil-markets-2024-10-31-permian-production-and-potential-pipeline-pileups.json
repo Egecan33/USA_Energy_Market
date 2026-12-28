@@ -1,8 +1,8 @@
 {
   "episode_id": "oil-markets-2024-10-31-permian-production-and-potential-pipeline-pileups",
   "one_liner": "S&P Global editors expect spare Permian crude outlet capacity to shrink from under 400,000 to 196,000 barrels a day by July 2025, while weak export demand and slow permits hold back new Gulf Coast terminals.",
-  "summary": "Three S&P Global Commodity Insights editors review the balance between Permian output and the ways out of the basin in late October 2024. Host Jeff Mower sets production of 6.7 million barrels a day against 6.5 million of pipeline capacity and a little over 600,000 of local refining, which leaves less than 400,000 spare. Binish Azhar says the firm expects that margin to fall to 196,000 in July 2025, even after an expansion of Gray Oak, because one Enterprise line was moved to natural gas liquids. It should return to crude after a new liquids pipeline opens in 2025. Mower recalls August 2018, when Midland crude fell to nearly $20 under Houston although the shortage was only about 60,000 barrels a day on paper. At 62 cents, the current discount shows no such squeeze. On exports, Azhar reports falling sales to China and total exports down from 4.2 to 3.4 million barrels a day during 2024. Four offshore terminal projects are slowed by permits, and midstream executives also doubt that demand will justify them. Starr Spencer explains why output still rises with flat drilling: producers complete two or three wells at once and drill faster and at lower cost. EOG says the oil price it needs for a 10% return fell from $85 in 2014 to $44 in 2023. The firm expects about 7 million barrels a day from the Permian by late 2025.",
-  "why_it_matters": "It lays out the arithmetic for judging a Permian bottleneck: output against pipelines plus local refining. The 2018 example shows how a small shortage on paper can cause a very large discount, so the size of the spare margin matters more than the absolute capacity. The forecasts are the firm's own, made before the 2024 election.",
+  "summary": "Three S&P Global Commodity Insights editors review the balance between Permian output and the ways out of the basin in late October 2024. Host Jeff Mower sets production of 6.7 million barrels a day against 6.5 million of pipeline capacity and a little over 600,000 of local refining, which leaves less than 400,000 spare. Binish Azhar says the firm expects that margin to fall to 196,000 in July 2025, even after an expansion of Gray Oak. One Enterprise line was moved to natural gas liquids in late 2023 and should return to crude after a new liquids pipeline opens in 2025. Mower recalls August 2018, when Midland crude fell to nearly $20 under Houston although the shortage was only about 60,000 barrels a day on paper. At 62 cents, the current discount shows no such squeeze. On exports, Azhar reports falling sales to China and total exports down from 4.2 to 3.4 million barrels a day during 2024. Four offshore terminal projects are slowed by permits, and midstream executives also doubt that demand will justify them. Starr Spencer explains why output still rises with flat drilling: producers complete two or three wells at once and drill faster and at lower cost. EOG says the oil price it needs to make a 10% profit on a well fell from $85 in 2014 to $44 in 2023. The firm expects about 7 million barrels a day from the Permian by late 2025.",
+  "why_it_matters": "It lays out the arithmetic for judging a Permian bottleneck: output against pipelines plus local refining. The 2018 example shows how a small shortage on paper can cause a very large discount. The forecasts are the firm's own, made before the 2024 election.",
   "signal": 3,
   "pillars": [
     "oil-refined-products",
@@ -151,11 +151,22 @@
       "confidence": "high"
     },
     {
-      "text": "Even a permitted export terminal needs customers. Plains All American's Willie Chiang doubts that a project on the scale of Enterprise's terminal is needed and says commitments are the key, as reported by S&P Global.",
+      "text": "Even a permitted export terminal needs customers. Plains All American's Willie Chiang thinks the jury is still out on whether a project on the scale of Enterprise's terminal is needed, with commitments as the key, as reported by S&P Global.",
       "kind": "opinion",
       "speaker": "Binish Azhar",
       "at": "00:08:19",
       "quote": "Commitments are key and whether this kind of project at this scale is needed is is the big question",
+      "concepts": [
+        "Crude Export Terminal Capacity"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "The 2024 US election would play a big part in the progress of the Gulf Coast crude export terminals, Azhar said, after citing Jim Teague's comment that the regulatory climate was like night and day once Biden replaced Trump.",
+      "kind": "opinion",
+      "speaker": "Binish Azhar",
+      "at": "00:08:19",
+      "quote": "The election will play a big part in how these projects come forward",
       "concepts": [
         "Crude Export Terminal Capacity"
       ],
@@ -185,7 +196,7 @@
       "confidence": "high"
     },
     {
-      "text": "EOG said the oil price it needs for a 10% return on a well fell from $85 a barrel in 2014 to $44 in 2023, with most of the gain made in the first five years.",
+      "text": "EOG said the oil price it needs to make a 10% profit on a well fell from $85 a barrel in 2014 to $44 in 2023, with most of the gain made in the first five years.",
       "kind": "number",
       "speaker": "Starr Spencer",
       "at": "00:14:59",
@@ -290,7 +301,7 @@
       "at": "00:10:26"
     },
     {
-      "metric": "Oil price EOG needs for a 10% return on a well",
+      "metric": "Oil price EOG needs to make a 10% profit on a well",
       "value": "44",
       "unit": "$/barrel",
       "as_of": "2023",

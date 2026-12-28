@@ -1,6 +1,6 @@
 {
   "episode_id": "suncast-2026-06-25-943-the-data-center-deal-that",
-  "one_liner": "Accenture's Molly Bauch wants data centers to fund solar and batteries on low-income homes as grants for social license, because banks could not yet make the virtual power plant returns work.",
+  "one_liner": "Accenture's Molly Bauch wants data centers to fund solar and batteries on low-income homes as grants for social license, because virtual power plant returns were not yet good enough for bank finance.",
   "summary": "Nico Johnson interviews Molly Bauch, who leads connected energy for North America at Accenture, about a program built with the nonprofit GRID Alternatives. The starting point is a cancelled federal grant. GRID Alternatives had won about $350 million under the $7 billion Solar for All program and spent a year planning with national low-income housing groups before the Trump administration pulled the money, a decision now in court. It asked Accenture for a private source of capital. Bauch's answer is data centers. They need power quickly and are unpopular, so she offers them community credit in return for paying for solar and storage on low-income homes. Accenture is writing the playbook without charge: find the homes, engage the data centers, hire local installers, and document the results from jobs to emissions. Every system is ready to join a virtual power plant, although that is not yet part of the program. She is open about the limits. Her team first asked large banks to invest, but virtual power plant payments do not give a full payback, the assets are hard to use as collateral and tenants may move. So the present version is a grant for social license, not an investment. The data center gets no capacity credit from the utility today, though she says those talks are in motion. She thinks the model can become more durable in a few years with market reform, and hopes that it becomes bankable. Her cost and speed comparisons with gas plants are stated without sources. Johnson closes with the potential of balcony solar in California. The episode is friendly and promotional, but the reason why banks declined is the useful part.",
   "why_it_matters": "It shows where one effort to replace Solar for All money stands in mid-2026: a plan for grants from data centers that want local acceptance, not finance based on grid value. The missing piece Bauch names, payment and accreditation for home batteries as capacity, is the thing to track. She is promoting her own program, and the episode names no data center that has signed.",
   "signal": 3,
@@ -72,6 +72,18 @@
         "Energy Affordability"
       ],
       "confidence": "medium"
+    },
+    {
+      "text": "Rewiring America argued in a recent paper that dispatchable assets placed on US homes could satisfy all of data center peak load, as Bauch reports it. She presents the Accenture and GRID Alternatives program as a version of that idea.",
+      "kind": "opinion",
+      "speaker": "Molly Bauch",
+      "at": "00:05:21",
+      "quote": "you could satisfy all of data center peak load",
+      "concepts": [
+        "Distributed Energy Resource",
+        "Data Center"
+      ],
+      "confidence": "low"
     },
     {
       "text": "GRID Alternatives was the largest non-state winner among 60 Solar for All awardees, with about $350 million of the $7 billion program, before the Trump administration withdrew the money; the withdrawal is in litigation.",
@@ -147,7 +159,7 @@
       "confidence": "high"
     },
     {
-      "text": "Bauch says a virtual power plant costs 20 to 40% less than a peaker plant and can bring 20 MW in six to twelve months, against five to seven years for a gas plant of the same size. She cites no source.",
+      "text": "Bauch says a virtual power plant costs 20 to 40% less than a peaker plant and can bring 20 MW in six to twelve months, against five to seven years for a gas plant of the same size. She cites no source, and her own phrase, three times faster, does not match those ranges.",
       "kind": "number",
       "speaker": "Molly Bauch",
       "at": "00:11:44",
@@ -169,6 +181,17 @@
         "Virtual Power Plant",
         "Capacity Accreditation",
         "Demand Response"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "text": "Bauch says the program's housing partners represent gigawatts of potential capacity and that talks are under way with some very large aggregators in Texas about bringing those homes to them. She names no aggregator or contract.",
+      "kind": "fact",
+      "speaker": "Molly Bauch",
+      "at": "00:13:49",
+      "quote": "some very large aggregators in Texas right now",
+      "concepts": [
+        "Virtual Power Plant"
       ],
       "confidence": "medium"
     },

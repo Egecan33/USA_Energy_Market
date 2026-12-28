@@ -3,7 +3,7 @@
   "kind": "paper",
   "fulltext": true,
   "one_liner": "A scheduling model that sets energy, inertia, fast and primary response and the size of the largest unit together shows the services both help and displace each other, in simulations of Great Britain's 2030 system.",
-  "summary": "When wind replaces thermal plants, the grid loses inertia and frequency falls faster after a large unit trips. The paper asks how a rolling 24-hour scheduling model can choose the right mix of protection at least cost instead of holding a fixed amount of response.\n\nThe authors solve the swing equation and turn three security limits into constraints: the rate of change of frequency at the moment of the outage, the lowest point of frequency, and the settled frequency afterwards. The lowest-point constraint is the hard one. It multiplies inertia by primary response and squares the size of the lost unit, so they approximate it with linear terms that always err on the safe side. The constraints sit inside a stochastic unit commitment that represents wind uncertainty with a scenario tree. For the first time, according to the authors, one model decides synchronised and synthetic inertia, a sub-second battery service called Enhanced Frequency Response, primary response and a reduced output of the largest unit.\n\nCase studies use a simulated British system for 2030. Scheduling battery response hour by hour saves at least a third more than a fixed amount from the same 200 MW battery. Reducing the output of large nuclear units in advance can also save money and even cut emissions, because fewer part-loaded conventional plants are needed. The two options compete: with plenty of both, their joint savings are well below the sum of the separate ones. If wind turbines supply inertia close to that of conventional plants, the other new services add very little. A deterministic version of the model still finds savings, but smaller ones.\n\nThe results cover one simulated system, treat battery response as free, assume the same frequency everywhere on the grid, and leave pricing of these services to later work.",
+  "summary": "When wind replaces thermal plants, the grid loses inertia and frequency falls faster after a large unit trips. The paper asks how a rolling 24-hour scheduling model can choose the right mix of protection at least cost instead of holding a fixed amount of response.\n\nThe authors solve the swing equation and turn three security limits into constraints: the rate of change of frequency at the moment of the outage, the lowest point of frequency, and the settled frequency afterwards. The lowest-point constraint is the hard one. It multiplies inertia by primary response and squares the lost output that fast response does not cover, so they approximate it with linear terms that always err on the safe side. The constraints sit inside a stochastic unit commitment that represents wind uncertainty with a scenario tree. For the first time, according to the authors, one model decides synchronised and synthetic inertia, a sub-second battery service called Enhanced Frequency Response, primary response and a reduced output of the largest unit.\n\nCase studies use a simulated British system for 2030. Scheduling battery response hour by hour saves at least a third more than a fixed amount from the same 200 MW battery. Reducing the output of large nuclear units in advance can also save money and even cut emissions, because fewer part-loaded conventional plants are needed. The two options compete: with plenty of both, their joint savings are well below the sum of the separate ones. If wind turbines supply inertia close to that of conventional plants, the other new services add very little. A deterministic version of the model still finds savings, but smaller ones.\n\nThe results cover one simulated system, treat battery response as free, assume the same frequency everywhere on the grid, and leave pricing of these services to later work.",
   "why_it_matters": "It gives explicit formulas for how inertia, response speed and the largest contingency trade off, and shows that the value of a fast frequency service depends on what else is available. That is a caution against valuing battery, inertia or contingency-reduction services one at a time.",
   "signal": 4,
   "pillars": [
@@ -157,6 +157,17 @@
       "concepts": [
         "Co-Optimization",
         "Ancillary Service Saturation"
+      ]
+    },
+    {
+      "text": "Higher load damping hardly changes the savings from battery response and nuclear reduction when little of either is available, but the savings become much more sensitive to it when availability is high. The authors suggest that more damping would reduce the volume of these services the system needs rather than their competitiveness.",
+      "kind": "mechanism",
+      "page": 9,
+      "quote": "available, but the savings become much more sensitive to",
+      "concepts": [
+        "Load Damping",
+        "Enhanced Frequency Response",
+        "Largest-Infeed Deloading"
       ]
     },
     {
