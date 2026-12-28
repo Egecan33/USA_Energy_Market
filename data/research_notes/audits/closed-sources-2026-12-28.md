@@ -5,7 +5,7 @@ Audited 2026-12-28. Lessons: `ercot-kitlik`, `uzlasma-araligi`, `muzayedesiz-yet
 `gridstatus`, `veri-haritasi`, `surum-saat-tuzaklari`. No lesson was edited.
 
 The last two sections answer questions from the session that edits the lessons. They touch
-`gazdan-lmp-ye`, `gaz-gunu` and `nyiso-isone-kapasite`, which are outside the list above.
+`gazdan-lmp-ye`, `gaz-gunu`, `iletim-bedeli` and `nyiso-isone-kapasite`, which are outside the list above.
 
 ## Method
 
@@ -76,6 +76,11 @@ then approved an environment that allows these hosts.
 | [CAISO comments, R.23-10-011][caisora] | 2025-06-11, 17 pages |
 | CAISO tariff, [Section 39][s39], [Section 30][s30], [Appendix A][appa] | 2026-05-01, 2026-05-01, 2026-05-29 |
 | [CAISO BPM for Market Instruments][bpmmi] | v96, 2026-12-07 |
+| [ERCOT Verifiable Cost Manual][vcm] | December 1, 2026 |
+| [NPRR1172 status page][i1172] | Read 2026-12-28 |
+| [PUCT Project 58000, proposal for publication][pfp] | For the meeting of 2026-07-09, 37 pages |
+| [ERCOT SB 6 status deck][sb6] | September 2026, 34 pages |
+| [ERCOT data center report][dcr] | 2026-12-10 |
 
 ## `ercot-kitlik`
 
@@ -228,9 +233,51 @@ with a floor of −$251.
 
 **The lesson's example does not fit metered generation.** The $1,250 result holds for schedules and trades,
 which settle at that time-weighted price. A generator's metered energy settles at a meter price weighted by
-base point × seconds (6.6.3.1(4), section from p. 6-167). With base points of 0, 36 and 84 MW the lesson's
-10 MWh would earn $2,290, the same as five-minute settlement, not $1,250. The lesson labels the example as
-illustrative, but it should say that metered generation is not paid this way.
+base point × seconds. With base points of 0, 36 and 84 MW the lesson's 10 MWh would earn **$2,289.98**, not
+$1,250.00. The lesson labels the example as illustrative, but it should say that metered generation is not
+paid this way.
+
+### Resource node meter price
+
+[Section 6][np6], 6.6.3.1(4), December 1, 2026 (section from p. 6-167). For the meter at bus $b$, over the SCED
+intervals $y$ of the 15 minutes:
+
+$$
+\mathrm{RTRMPR}_b = \max\left[-251,\ \sum_y \mathrm{RNWF}_{b,y}\,\mathrm{RTLMP}_{b,y} + \mathrm{RTRDP}\right]
+$$
+
+$$
+\mathrm{RNWF}_{b,y} = \frac{\max\left(0.001,\ \sum_r \max(0, \mathrm{BP}_{r,y})\right)\mathrm{TLMP}_y}
+{\sum_y \max\left(0.001,\ \sum_r \max(0, \mathrm{BP}_{r,y})\right)\mathrm{TLMP}_y}
+$$
+
+- $\mathrm{BP}_{r,y}$ is the base point of resource $r$ in MW, summed over all resources tied to the meter.
+  Negative base points count as zero. $\mathrm{TLMP}_y$ is the length of the interval in seconds.
+- **There is a minimum.** The summed base point is at least 0.001 MW, so the weights never divide by zero. If
+  every base point is zero, the price becomes the plain time-weighted average.
+- RTRDP is the energy deployment adder, weighted by seconds only.
+- The payment is this price × the metered MWh. The dispatch sets the weights, not the meter's own path within
+  the 15 minutes.
+- The sum over $r$ is an embedded symbol in the Word file and disappears in some conversions.
+
+**The example to the cent.** Prices $25, $40 and $310, base points 0, 36 and 84 MW, 300 seconds each, no
+adder:
+
+| Interval | Weight before scaling, MW | Share | Price | Share × price |
+|---|---:|---:|---:|---:|
+| 1 | 0.001 | 0.00000833 | $25 | 0.000208 |
+| 2 | 36 | 0.29999750 | $40 | 11.999900 |
+| 3 | 84 | 0.69999417 | $310 | 216.998192 |
+| Meter price | | | | **$228.9983** |
+
+10 MWh × 228.9983 = **$2,289.98**. Five-minute settlement would give $2,290.00; the two cents come from the
+0.001 MW minimum.
+
+**What changed between the editions.** The formula in force, the 0.001 minimum included, is the same in the
+December 5, 2025 file (`06-120525_Nodal.docx` in the [January 1, 2026 zip][npjan]) and in the December 1, 2026
+file. Only text that is not in force yet changed in paragraph (4): NPRR1188 used to replace two metering
+definitions, and now NPRR1188 and NPRR1214 replace the whole paragraph. That version keeps the weights and
+drops RTRDP from the price.
 
 ## `muzayedesiz-yeterlilik`
 
@@ -332,7 +379,7 @@ EST from 2026-12-18 to 2026-12-28.
 | MIS stopped updating the load forecast and behind-the-meter files in October 2026 | [P-7][p7], [P-70A][p70a], [P-70C][p70c] | wrong, should be: still updated on 2026-12-28 | See `nyiso-isone-veri` |
 | Only the last 7 days are plain CSV | [P-2A][p2a] | wrong, should be about 10 days | See `nyiso-isone-veri` |
 
-## Other lessons: gas index and market times
+## Other lessons: gas index, offer cap, 12CP and market times
 
 **ERCOT fuel index price (`gazdan-lmp-ye`, "fuel index rule not read").** [Section 2][np2], p. 2-38,
 December 1, 2026: the daily midpoint or average gas price for the Katy area, in $/MMBtu. A Market Notice
@@ -340,8 +387,90 @@ names the source. Where it is used:
 
 - Mitigated offer cap, [Section 4][np4] 4.4.9.4.1, p. 4-50: MOC = max[GIHR × max(FIP, WAFP),
   IHR × FPRC + OM]. GIHR is 10.5 for units in commercial operation by 2004-01-01, otherwise 14.5. WAFP is
-  the unit's own weighted average fuel price.
+  the unit's own weighted average fuel price. All terms are defined in the next section.
 - Peaker Net Margin, 4.4.11.1(1)(b), p. 4-78: POC = 10 × FIP. The lesson's row is right.
+
+### ERCOT mitigated offer cap, term by term
+
+[Section 4][np4], 4.4.9.4.1(1), pp. 4-50 to 4-52, December 1, 2026. For a generation resource, per hour:
+
+$$
+\mathrm{MOC} = \max\left[\mathrm{GIHR}\cdot\max(\mathrm{FIP},\mathrm{WAFP}),\;
+\mathrm{IHR}\cdot\mathrm{FPRC} + \mathrm{OM}\right]
+$$
+
+With approved verifiable costs and an energy offer curve submitted by the QSE:
+
+$$
+\mathrm{FPRC} = \max(\mathrm{WAFP},\ \mathrm{FIP} + \mathrm{FA})\cdot\frac{\mathrm{RTPERFIP}}{100}
++ \mathrm{FOP}\cdot\frac{\mathrm{RTPERFOP}}{100}
+$$
+
+Without a submitted curve the approved shares GASPEROL and OILPEROL replace the two percentages, and a solid
+fuel term is added: (SFP + FA) × SFPEROL / 100.
+
+| Term | Unit | Meaning |
+|---|---|---|
+| MOC | $/MWh | Mitigated offer cap, one point for each output level on the curve |
+| IHR | MMBtu/MWh | Verifiable incremental heat rate curve, approved in the verifiable cost process |
+| FPRC | $/MMBtu | Fuel price for the unit, weighted by its fuel mix |
+| OM | $/MWh | Variable O&M above the low sustained limit, approved as verifiable cost, including an emissions cost adjustment |
+| GIHR | MMBtu/MWh | Generic incremental heat rate: 10.5 or 14.5 |
+| FIP, FOP | $/MMBtu | Gas and fuel oil index prices |
+| WAFP | $/MMBtu | The unit's volume-weighted fuel price, submitted for the hour as an Exceptional Fuel Cost |
+| FA | $/MMBtu | Fuel adder: average cost above the index the unit has paid for fuel |
+| SFP | $/MMBtu | Solid fuel price, fixed at 1.50 |
+| RTPERFIP, RTPERFOP | percent | Gas and oil shares submitted with the offer curve |
+
+**What the short form leaves out**
+
+- **The fuel adder FA**, inside FPRC. The default is $0.50/MMBtu unless ERCOT approves an actual one
+  ([Verifiable Cost Manual][vcm], December 1, 2026, 3.4(1), p. 26).
+- **The fuel mix percentages**, also inside FPRC.
+- **No multiplier.** [NPRR1172][i1172], effective 2024-03-01, removed the MOC multipliers. Older texts that
+  show one are out of date.
+- **A condition on WAFP.** It counts only above FIP + $1/MMBtu + the fuel adder (paragraph (1)(f)(i),
+  p. 4-53).
+- **Special cases,** paragraph (1)(a) to (e), pp. 4-52 to 4-53. Storage is capped at the real-time offer cap,
+  $2,000/MWh. Capacity bought under 6.5.1.1(4) is set above VOLL, or by shadow price caps for a local
+  constraint. Quick-start and hydro units follow manual appendices 7 and 10.
+
+The cap binds only in the second SCED step and only for a unit that fails the competitiveness test. The offer
+is then held to the greater of the MOC or the reference LMP plus at most 0.01 × MOC at the low sustained
+limit ([Section 6][np6], 6.5.7.3(14)(b)(i), section from p. 6-61). That 0.01 is part of the test, not of the
+MOC.
+
+### Transmission cost by 12CP
+
+**Question:** does ERCOT state a PUCT decision of 2026-12-17 to replace 4CP with 12CP, with its start date
+and terms? **Answer: no, nothing was found on ercot.com on 2026-12-28.** This audit neither confirms nor
+denies the decision. The places read:
+
+| Place on ercot.com | What it says |
+|---|---|
+| [4CP page][p4cp] and product [NP9-83-M][p983] | Still 4CP, June to September. No mention of 12CP |
+| [Market notices][mna] listed for 2026-12-11 to 2026-12-23 | No title about 4CP, 12CP or transmission cost |
+| [Pending NPRRs][nprrs] and the [full NPRR list][nprrall] | No NPRR on 12CP |
+| [PUCT meeting of 2026-12-17][m1217], [news releases][rel1217] | The meeting is listed without an agenda or result. No release on the topic |
+| [Data center report][dcr] of 2026-12-10, PDF p. 17 | The PUCT "is still reviewing" the allocation, Project No. 58000 |
+| [SB 6 status deck][sb6], September 2026, p. 13 | Rulemaking in progress, target 2026-12-31. ERCOT's own process change "Not Started", date "TBD" |
+
+What ERCOT does host is the [proposal for publication][pfp] in Project No. 58000, for the PUCT meeting of
+2026-07-09, 37 pages. The word "adopted" in its file name refers to the proposal, not to a final rule. Its terms
+**as proposed**, not as decided:
+
+- **Load:** average of a distribution provider's demand in the 12 monthly ERCOT peak intervals of 30 minutes,
+  October to September, including block load transfers, excluding exports and wholesale storage load
+  (§25.192(b)(2) to (4), p. 10).
+- **Filing:** ERCOT files the values by December 1 each year (§25.192(f)(1), p. 18). It adds the gap between
+  each large load's minimum billing demand and its measured 12CP (§25.192(f)(1)(B), p. 19).
+- **Start:** no calendar date. The first 12CP billing demands take effect with the order in the next docket
+  that sets the annual transmission charges, and transmission providers update their tariffs within 30 days
+  of adoption (§25.192(j), p. 26).
+
+The final order can differ from this text and has to be read at the PUCT.
+
+### Day-ahead times and the CAISO gas index
 
 **Day-ahead times (`gaz-gunu`).**
 
@@ -386,6 +515,7 @@ The winter values match the lesson: right. Two cautions on the summer values:
 [np2]: https://www.ercot.com/files/docs/2024/06/28/02-120126_Nodal.docx
 [np4]: https://www.ercot.com/files/docs/2024/06/28/04-120126_Nodal.docx
 [np6]: https://www.ercot.com/files/docs/2024/06/28/06-120126_Nodal.docx
+[npjan]: https://www.ercot.com/files/docs/2025/12/22/January-1-2026-Nodal-Protocols.zip
 [n1269]: https://www.ercot.com/files/docs/2025/05/19/1269NPRR-18-PUCT-Report-051525.docx
 [n1309]: https://www.ercot.com/files/docs/2026/07/11/1309NPRR-35-PUCT-Report-070926.docx
 [n1315]: https://www.ercot.com/files/docs/2026/07/13/1315NPRR-24-PUCT-Report-070926.docx
@@ -410,6 +540,18 @@ The winter values match the lesson: right. Two cautions on the summer values:
 [p791]: https://www.ercot.com/mp/data-products/data-product-details?id=NP4-791-CD
 [p905]: https://www.ercot.com/mp/data-products/data-product-details?id=NP6-905-CD
 [p190]: https://www.ercot.com/mp/data-products/data-product-details?id=NP4-190-CD
+[vcm]: https://www.ercot.com/files/docs/2026/11/18/ERCOT-Verifiable-Cost-Manual-120126.docx
+[i1172]: https://www.ercot.com/mktrules/issues/NPRR1172
+[p4cp]: https://www.ercot.com/mktinfo/data_agg/4cp
+[p983]: https://www.ercot.com/mp/data-products/data-product-details?id=NP9-83-M
+[mna]: https://www.ercot.com/services/comm/mkt_notices/archives
+[nprrs]: https://www.ercot.com/mktrules/issues/nprr
+[nprrall]: https://www.ercot.com/mktrules/issues/reports/nprr
+[m1217]: https://www.ercot.com/calendar/12172026-PUCT-Meeting
+[rel1217]: https://www.ercot.com/news/releases
+[dcr]: https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf
+[sb6]: https://www.ercot.com/files/docs/2025/09/15/89th-Legislative-Session-PPTX-ERCOT-Status-September-2026.pdf
+[pfp]: https://www.ercot.com/files/docs/2026/07/23/PUCT-Project-58000-pfp_adopted-9-July-2026.pdf
 [rt15]: https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%2015-Minute%20Price%20Adders/
 [rtsced]: https://developer.ercot.com/applications/ews/Market%20Information%20Messages/RT%20SCED%20Price%20Adders/
 [rel]: https://developer.ercot.com/applications/pubapi/relnotes/

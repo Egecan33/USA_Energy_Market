@@ -151,7 +151,7 @@ rules:
             url: https://www.ercot.com/files/docs/2026/11/17/2026_11-Real-Time-Market-Energy-Settlement.pdf
             reproduces: "a half-owned generator that sold more than it made ($2,325 revenue, $675 charge), and a generator with storage charging (-$135)"
         notes:
-          - "NMSAMTTOT, the site's metered energy times its meter prices, is an input. The formula for the meter price is long and its wording changed between the two files we compared, so it is not encoded."
+          - "NMSAMTTOT, the site's metered energy times its meter prices, is an input. The meter price weights each SCED LMP by base point times seconds, 6.6.3.1(4). It is the same in both files we compared and is not encoded."
           - "The deck leaves out self-schedules and ESRNWSLAMTTOT, so no example checks them."
           - "NPRR1188 will add controllable load. It is still grey-boxed."
           - "The imbalance formula is the same in the December 5, 2025 file (06-120525_Nodal.docx in the January 1, 2026 protocols zip)."
